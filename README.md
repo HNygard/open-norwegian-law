@@ -13,6 +13,18 @@ Running as JAR locally (same as heroku):
     mvn install
     java -jar target/norway-law-java-1.0-SNAPSHOT.jar
 
+# Reading amendments
+
+Package `no.law.amendment`. `InstructionReader` reads one instruction in an amending law:
+
+| Instruction | Gives |
+|---|---|
+| § 5 annet og nytt tredje ledd skal lyde: | `replace § 5/ledd 2`, `insert § 5/ledd 3` |
+| § 5 annet ledd oppheves. Nåværende tredje ledd blir nytt annet ledd. | `repeal § 5/ledd 2`, `renumber § 5/ledd 3 -> § 5/ledd 2` |
+| I § 5 skal ordet «helserådet» erstattes med «styret». | `replace_words § 5: «helserådet» -> «styret»` |
+
+Rules only. A line with a word or a combination the rules do not know gives nothing; it is never guessed.
+
 # Heroku
 
 Setup:

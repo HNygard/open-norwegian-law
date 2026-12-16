@@ -1,0 +1,370 @@
+package no.law.amendment;
+
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
+
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
+import java.util.Optional;
+import java.util.stream.Collectors;
+
+/** One line of an amending law gives what it does, and where. The lines are from real announcements. */
+public class InstructionReaderTest {
+    @Test
+    void replaceParagraph() {
+        assertReads("§ 5 skal lyde:",
+                "replace § 5");
+        assertReads("§ 10-4 skal lyde:",
+                "replace § 10-4");
+        assertReads("§ 1 a skal lyde:",
+                "replace § 1a");
+        assertReads("§ 22 A-3 skal lyda:",
+                "replace § 22A-3");
+    }
+
+    @Test
+    void replaceLeddAndSentence() {
+        assertReads("§ 16 første ledd første punktum skal lyde:",
+                "replace § 16/ledd 1/punktum 1");
+        assertReads("§ 4, første punktum, skal lyde:",
+                "replace § 4/punktum 1");
+        assertReads("§ 13 første leddet nr. 2 tredje punktum skal lyde:",
+                "replace § 13/ledd 1/nr 2/punktum 3");
+    }
+
+    @Test
+    void replaceOrderIsKept() {
+        assertReads("§ 3 bokstav c femte ledd skal lyde:",
+                "replace § 3/bokstav c/ledd 5");
+        assertReads("§ 3 femte ledd bokstav c skal lyde:",
+                "replace § 3/ledd 5/bokstav c");
+    }
+
+    @Test
+    void replaceLast() {
+        assertReads("§ 3 siste ledd skal lyde:",
+                "replace § 3/ledd siste");
+    }
+
+    @Test
+    void replaceSeveral() {
+        assertReads("§ 7, fjerde og femte ledd skal lyde:",
+                "replace § 7/ledd 4",
+                "replace § 7/ledd 5");
+        assertReads("§ 7 første til tredje ledd skal lyde:",
+                "replace § 7/ledd 1",
+                "replace § 7/ledd 2",
+                "replace § 7/ledd 3");
+        assertReads("§ 10-8 tredje leddet bokstavane a og b skal lyde:",
+                "replace § 10-8/ledd 3/bokstav a",
+                "replace § 10-8/ledd 3/bokstav b");
+        assertReads("§ 3 første ledd og tredje ledd bokstav b skal lyde:",
+                "replace § 3/ledd 1",
+                "replace § 3/ledd 3/bokstav b");
+        assertReads("§ 4 nr. 1 bokstav a og nr. 3 skal lyde:",
+                "replace § 4/nr 1/bokstav a",
+                "replace § 4/nr 3");
+    }
+
+    @Test
+    void replaceHeadingAndIntro() {
+        assertReads("§ 7 overskriften skal lyde:",
+                "replace § 7/overskrift");
+        assertReads("Overskriften til § 7 skal lyde:",
+                "replace § 7/overskrift");
+        assertReads("I § 7 skal overskriften lyde:",
+                "replace § 7/overskrift");
+        assertReads("Overskrifta i § 7 skal lyde:",
+                "replace § 7/overskrift");
+        assertReads("§ 7 paragrafoverskriften skal lyde:",
+                "replace § 7/overskrift");
+        assertReads("§ 7 overskriften og første ledd skal lyde:",
+                "replace § 7/overskrift",
+                "replace § 7/ledd 1");
+        assertReads("I § 7 skal innledningen til annet ledd lyde:",
+                "replace § 7/ledd 2/innledning");
+        assertReads("Overskriften til kapittel 4 skal lyde:",
+                "replace kapittel 4/overskrift");
+        assertReads("Lovens tittel skal lyde:",
+                "replace tittel");
+    }
+
+    @Test
+    void replaceColonAlone() {
+        assertReads("§ 42 nytt annet ledd:",
+                "insert § 42/ledd 2");
+        assertReads("§ 42 annet ledd:",
+                "replace § 42/ledd 2");
+    }
+
+    @Test
+    void insert() {
+        assertReads("Ny § 10 a skal lyde:",
+                "insert § 10a");
+        assertReads("§ 43 (ny) skal lyde:",
+                "insert § 43");
+        assertReads("§ 5 første ledd nytt fjerde punktum skal lyde:",
+                "insert § 5/ledd 1/punktum 4");
+        assertReads("Nye §§ 9 a til 9 c skal lyde:",
+                "insert § 9a",
+                "insert § 9b",
+                "insert § 9c");
+        assertReads("I kapittel 3 skal ny § 3-7 lyde:",
+                "insert kapittel 3/§ 3-7");
+        assertReads("Nytt kapittel 7 A skal lyde:",
+                "insert kapittel 7A");
+    }
+
+    /** The i in "§ 55 i" is a letter, the one in "§ 42 i kapittel 6" is a word. */
+    @Test
+    void letterOrWord() {
+        assertReads("Ny § 55 i skal lyde:",
+                "insert § 55i");
+        assertReads("§ 216 i første ledd tredje punktum skal lyde:",
+                "replace § 216i/ledd 1/punktum 3");
+        assertReads("Nåværende § 44 blir § 42 i kapittel 6.",
+                "renumber § 44 -> kapittel 6/§ 42");
+        assertReads("Nåværende § 43 blir ny § 52 i nytt kapittel XI.",
+                "renumber § 43 -> kapittel XI/§ 52");
+    }
+
+    /** "§§ 10–13" is four §§, "§ 10-13" is one, and "§§ 3-7 og 3-8" is two. */
+    @Test
+    void rangeOrNumberWithDash() {
+        assertReads("§§ 10–13 i kapittel III skal lyde:",
+                "replace kapittel III/§ 10",
+                "replace kapittel III/§ 11",
+                "replace kapittel III/§ 12",
+                "replace kapittel III/§ 13");
+        assertReads("§ 10-13 skal lyde:",
+                "replace § 10-13");
+        assertReads("§§ 3-7 og 3-8 oppheves.",
+                "repeal § 3-7",
+                "repeal § 3-8");
+    }
+
+    @Test
+    void insertChangedAndNew() {
+        assertReads("§ 5 annet og nytt tredje ledd skal lyde:",
+                "replace § 5/ledd 2",
+                "insert § 5/ledd 3");
+        assertReads("§ 5 nye tredje og fjerde ledd skal lyde:",
+                "insert § 5/ledd 3",
+                "insert § 5/ledd 4");
+        assertReads("§ 4-8 annet ledd nr. 2, 3 og nytt nr. 4 skal lyde:",
+                "replace § 4-8/ledd 2/nr 2",
+                "replace § 4-8/ledd 2/nr 3",
+                "insert § 4-8/ledd 2/nr 4");
+    }
+
+    @Test
+    void insertChapterNamedAfterTheParagraph() {
+        assertReads("Ny § 217 a i kapittel 10 skal lyde:",
+                "insert kapittel 10/§ 217a");
+    }
+
+    @Test
+    void rangeWhereOnlyTheLastIsNew() {
+        assertReads("§ 5 nåværende bokstav s til v blir bokstav t til ny bokstav w.",
+                "renumber § 5/bokstav s -> § 5/bokstav t",
+                "renumber § 5/bokstav t -> § 5/bokstav u",
+                "renumber § 5/bokstav u -> § 5/bokstav v",
+                "renumber § 5/bokstav v -> § 5/bokstav w");
+        assertReads("§ 5 nr. 2 til nytt nr. 4 skal lyde:",
+                "replace § 5/nr 2",
+                "replace § 5/nr 3",
+                "insert § 5/nr 4");
+    }
+
+    @Test
+    void chapterWithItsParagraphsNamed() {
+        assertReads("Nytt kapittel V A med nye §§ 19 a til 19 h skal lyde:",
+                "insert kapittel VA");
+        assertReads("Kapittel 11 nytt avsnitt III med §§ 11-16 til 11-20 skal lyde:",
+                "insert kapittel 11/avsnitt III");
+    }
+
+    @Test
+    void moveToAnotherKindOfPlace() {
+        assertUnknown("§ 5 tredje ledd blir ny § 6.");
+        assertUnknown("§ 5 overskriften blir § 6.");
+    }
+
+    @Test
+    void repealWithTheVerbFirst() {
+        assertReads("oppheves § 30 nr. 8.",
+                "repeal § 30/nr 8");
+        assertReads("oppheves §§ 5 til og med 7.",
+                "repeal § 5",
+                "repeal § 6",
+                "repeal § 7");
+    }
+
+    @Test
+    void spellingsRomanChaptersAndTheirParts() {
+        assertReads("Nytt kapittel VIII skal lyde:",
+                "insert kapittel VIII");
+        assertReads("Nåværende kapittel VI blir kapittel V.",
+                "renumber kapittel VI -> kapittel V");
+        assertReads("I kapittel II skal ny § 12 a lyde:",
+                "insert kapittel II/§ 12a");
+        assertReads("Kapittel 5 avsnitt III overskriften skal lyde:",
+                "replace kapittel 5/avsnitt III/overskrift");
+        assertReads("Overskriften til 3. kapittel skal lyde:",
+                "replace kapittel 3/overskrift");
+    }
+
+    @Test
+    void spellingsStopAfterTheNumber() {
+        assertReads("§ 4. oppheves.",
+                "repeal § 4");
+        assertReads("§ 4. annet ledd oppheves.",
+                "repeal § 4/ledd 2");
+        assertReads("§ 8, 2. ledd skal lyde:",
+                "replace § 8/ledd 2");
+    }
+
+    @Test
+    void spellingsLetterWithoutTheWord() {
+        assertReads("§ 44 første ledd g nr. 7 annet ledd femte punktum skal lyde:",
+                "replace § 44/ledd 1/bokstav g/nr 7/ledd 2/punktum 5");
+    }
+
+    @Test
+    void spellingsOldAndOdd() {
+        assertReads("§ 3 skal heretter lyde:",
+                "replace § 3");
+        assertReads("§ 3 første leden skal lyde:",
+                "replace § 3/ledd 1");
+        assertReads("§§ 3 – 5 oppheves.",
+                "repeal § 3",
+                "repeal § 4",
+                "repeal § 5");
+    }
+
+    @Test
+    void words() {
+        assertReads("§ 4-1 tredje ledd, «handelsregisteret» erstattes med «Foretaksregisteret»",
+                "replace_words § 4-1/ledd 3: «handelsregisteret» -> «Foretaksregisteret»");
+        assertReads("I § 5 endres ordet «helserådet» til «styret».",
+                "replace_words § 5: «helserådet» -> «styret»");
+        assertReads("I § 5 skal ordet «helserådet» endres til «styret».",
+                "replace_words § 5: «helserådet» -> «styret»");
+        assertReads("I § 5 skal ordet «helserådet» erstattes med «styret».",
+                "replace_words § 5: «helserådet» -> «styret»");
+    }
+
+    @Test
+    void wordsSeveralPlacesAndWords() {
+        assertReads("I § 22-12 andre og tredje ledd skal ordene «uførepensjon» og «uførepensjonen» erstattes med «uføretrygd» og «uføretrygden».",
+                "replace_words § 22-12/ledd 2: «uførepensjon» -> «uføretrygd»",
+                "replace_words § 22-12/ledd 2: «uførepensjonen» -> «uføretrygden»",
+                "replace_words § 22-12/ledd 3: «uførepensjon» -> «uføretrygd»",
+                "replace_words § 22-12/ledd 3: «uførepensjonen» -> «uføretrygden»");
+    }
+
+    @Test
+    void wordsNotTheSameNumber() {
+        assertUnknown("I § 5 skal ordene «a» og «b» erstattes med «c».");
+    }
+
+    /** 'I § 5 gjøres følgende endringer:' changes nothing, but says where the next lines are. */
+    @Test
+    void openingChangesNothing() {
+        assertReads("I § 5-2 gjøres følgende endringer:",
+                "context § 5-2");
+        assertReads("I § 5-2 nr. 3 vert det gjort følgjande endringar:",
+                "context § 5-2/nr 3");
+        assertReads("Overskriften skal lyde:", Arrays.asList(new Place(Place.Kind.PARAGRAF, "5")),
+                "replace § 5/overskrift");
+    }
+
+    @Test
+    void repeal() {
+        assertReads("§ 55 D oppheves.",
+                "repeal § 55D");
+        assertReads("§§ 4 og 6 oppheves.",
+                "repeal § 4",
+                "repeal § 6");
+        assertReads("§ 1 bokstav b blir oppheva.",
+                "repeal § 1/bokstav b");
+        assertReads("Kapittel 5 vert oppheva.",
+                "repeal kapittel 5");
+    }
+
+    @Test
+    void repealAndMove() {
+        assertReads("§ 5 annet ledd oppheves. Nåværende tredje ledd blir nytt annet ledd.",
+                "repeal § 5/ledd 2",
+                "renumber § 5/ledd 3 -> § 5/ledd 2");
+        assertReads("§ 51 andre til fjerde ledd blir oppheva. Noverande femte ledd blir andre ledd.",
+                "repeal § 51/ledd 2",
+                "repeal § 51/ledd 3",
+                "repeal § 51/ledd 4",
+                "renumber § 51/ledd 5 -> § 51/ledd 2");
+    }
+
+    @Test
+    void renumber() {
+        assertReads("Nåværende § 7 blir ny § 8.",
+                "renumber § 7 -> § 8");
+        assertReads("§ 5 syvende og åttende ledd blir § 5 åttende og nytt niende ledd.",
+                "renumber § 5/ledd 7 -> § 5/ledd 8",
+                "renumber § 5/ledd 8 -> § 5/ledd 9");
+        assertReads("Nåværende § 5-11 andre ledd tredje punktum blir nytt fjerde punktum.",
+                "renumber § 5-11/ledd 2/punktum 3 -> § 5-11/ledd 2/punktum 4");
+    }
+
+    @Test
+    void renumberWithNewText() {
+        assertReads("Nåværende § 7 blir § 8 og skal lyde:",
+                "renumber § 7 -> § 8",
+                "replace § 8");
+    }
+
+    /** 'Nytt annet ledd skal lyde:' says nothing of the §: the line before did. */
+    @Test
+    void contextFromTheLineBefore() {
+        assertReads("Nytt annet ledd skal lyde:", Arrays.asList(new Place(Place.Kind.PARAGRAF, "5"), new Place(Place.Kind.LEDD, "1")),
+                "insert § 5/ledd 2");
+        assertReads("§ 6 skal lyde:", Arrays.asList(new Place(Place.Kind.PARAGRAF, "5"), new Place(Place.Kind.LEDD, "1")),
+                "replace § 6");
+        assertReads("Nytt annet ledd skal lyde:", Arrays.asList(new Place(Place.Kind.PARAGRAF, "5"), new Place(Place.Kind.OVERSKRIFT, null)),
+                "insert § 5/ledd 2");
+        assertUnknown("Nytt annet ledd skal lyde:");
+    }
+
+    /** What the rules do not know is said to be unknown, never guessed. */
+    @Test
+    void unknownWord() {
+        assertUnknown("§ 5 annet ledd tabellen skal lyde:");
+        assertUnknown("Tillegget fastsettes slik:");
+        assertUnknown("Endringane i § 79 blir oppheva.");
+    }
+
+    /** What the rules do not know is said to be unknown, never guessed. */
+    @Test
+    void ambiguousPlace() {
+        assertUnknown("§§ 3 og 4 første ledd skal lyde:");
+        assertUnknown("§ 5 annet og tredje ledd blir fjerde ledd.");
+    }
+
+    private static void assertReads(String line, String... expected) {
+        assertReads(line, Collections.emptyList(), expected);
+    }
+
+    private static void assertReads(String line, List<Place> context, String... expected) {
+        Optional<List<Operation>> found = InstructionReader.read(line, context);
+        Assertions.assertTrue(found.isPresent(), "Not understood: " + line);
+        Assertions.assertEquals(
+                Arrays.asList(expected),
+                found.get().stream().map(Operation::toString).collect(Collectors.toList()),
+                line
+        );
+    }
+
+    private static void assertUnknown(String line) {
+        Assertions.assertEquals(Optional.empty(), InstructionReader.read(line, Collections.emptyList()), line);
+    }
+}
