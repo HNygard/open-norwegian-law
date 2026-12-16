@@ -330,6 +330,8 @@ public class InstructionReaderTest {
                 "insert § 5/ledd 2");
         assertReads("§ 6 skal lyde:", Arrays.asList(new Place(Place.Kind.PARAGRAF, "5"), new Place(Place.Kind.LEDD, "1")),
                 "replace § 6");
+        assertReads("Nytt annet ledd skal lyde:", Arrays.asList(new Place(Place.Kind.PARAGRAF, "5"), new Place(Place.Kind.OVERSKRIFT, null)),
+                "insert § 5/ledd 2");
         assertUnknown("Nytt annet ledd skal lyde:");
     }
 

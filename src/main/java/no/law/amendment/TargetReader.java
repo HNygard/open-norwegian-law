@@ -51,6 +51,7 @@ final class TargetReader {
     private TargetReader(List<Token> tokens, List<Place> context) {
         this.tokens = tokens;
         this.path = new ArrayList<>(context);
+        path.removeIf(place -> place.kind.isWithoutValue()); // nothing is inside a heading
     }
 
     /**
