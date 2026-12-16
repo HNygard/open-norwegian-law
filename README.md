@@ -64,8 +64,8 @@ Deploying:
 - [x] Lese ledd
 - [x] Lese punktum fra ledd
 - [ ] Lese bokstav fra ledd
-- [ ] Lese lover fra Norsk Lovtidend
-- [ ] Konsolidere lover fra Norsk Lovtidend
+- [x] Lese lover fra Norsk Lovtidend
+- [x] Konsolidere lover fra Norsk Lovtidend (det som ikke kan settes inn, listes med grunn)
 - [ ] Lov-sammenligner. Hente konsolidert fra Lovdata (privat formål) og sjekke mot konsolidert fra kode.
 
 # TODO - Ajourføring
