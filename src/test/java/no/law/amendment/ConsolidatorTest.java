@@ -1,0 +1,347 @@
+package no.law.amendment;
+
+import no.law.text.Chapter;
+import no.law.text.Provision;
+import no.law.text.StructuredLaw;
+import no.law.text.Unit;
+import org.junit.jupiter.api.Test;
+
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
+import java.util.stream.Collectors;
+
+import static no.law.amendment.Pages.read;
+import static no.law.amendment.Pages.real;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+/** The changes put into the law. What does not fit is said, not guessed. */
+public class ConsolidatorTest {
+    private static final String LAW = "LOV-1990-02-01-7";
+
+    /** § 5 with three ledd, § 6 with one. */
+    private static StructuredLaw threeLedd() {
+        return law(new Chapter(null, 0),
+                provision("§ 5", "Formål", new Unit("En. To. Tre."), new Unit("Andre."), new Unit("Tredje.")),
+                provision("§ 6", null, new Unit("Seks.")));
+    }
+
+    /** § 5 with a list in its first ledd. */
+    private static StructuredLaw withList() {
+        Unit list = new Unit("Dette er:");
+        list.items.addAll(Arrays.asList(new Unit("a", "ah"), new Unit("b", "be"), new Unit("c", "se")));
+        return law(new Chapter(null, 0), provision("§ 5", null, list, new Unit("Andre.")));
+    }
+
+    private static StructuredLaw twoChapters() {
+        StructuredLaw law = law(new Chapter("Kapittel 1. Formål", 1), provision("§ 1", null, new Unit("En.")));
+        Chapter second = new Chapter("Kapittel 2. Slutt", 1);
+        second.provisions.add(provision("§ 8", null, new Unit("Åtte.")));
+        second.provisions.add(provision("§ 9", null, new Unit("Ni.")));
+        law.chapters.add(second);
+        return law;
+    }
+
+    private static StructuredLaw law(Chapter chapter, Provision... provisions) {
+        StructuredLaw law = new StructuredLaw(LAW, "Lov om testing");
+        chapter.provisions.addAll(Arrays.asList(provisions));
+        law.chapters.add(chapter);
+        return law;
+    }
+
+    private static Provision provision(String name, String title, Unit... ledd) {
+        Provision provision = new Provision(name, title);
+        provision.ledd.addAll(Arrays.asList(ledd));
+        return provision;
+    }
+
+    private static Consolidated change(StructuredLaw law, String... lines) {
+        Announcement announcement = Pages.changes(lines);
+        assertEquals(Collections.emptyList(), announcement.unknown);
+        return Consolidator.consolidate(law, Collections.singletonList(announcement), null);
+    }
+
+    // ---- Ledd
+
+    @Test
+    void replaceLedd() {
+        StructuredLaw before = threeLedd();
+        Consolidated result = change(before, "! § 5 annet ledd skal lyde:", "Ny andre.");
+        assertLedd(result, "§ 5", "En. To. Tre.", "Ny andre.", "Tredje.");
+        assertNotApplied(result);
+        assertEquals(1, result.applied.size());
+        assertEquals(Collections.singletonList("LOV-2000-01-01-1"), result.law.provision("5").changedBy);
+        assertEquals("Andre.", before.provision("5").ledd.get(1).text, "the law given is not changed");
+    }
+
+    /** With and without the line that says so, and whichever comes first. */
+    @Test
+    void insertLeddMovesTheRest() {
+        String[][] variants = {
+                {"! § 5 nytt annet ledd skal lyde:", "Ny.", "! § 5 nåværende annet og tredje ledd blir tredje og fjerde ledd."},
+                {"! § 5 nåværende annet og tredje ledd blir tredje og fjerde ledd.", "! § 5 nytt annet ledd skal lyde:", "Ny."},
+                {"! § 5 nytt annet ledd skal lyde:", "Ny."},
+                {"! § 5 annet ledd skal lyde:", "Ny.", "! Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd."}
+        };
+        for (String[] lines : variants) {
+            Consolidated result = change(threeLedd(), lines);
+            assertLedd(result, "§ 5", "En. To. Tre.", "Ny.", "Andre.", "Tredje.");
+            assertNotApplied(result);
+        }
+    }
+
+    @Test
+    void repealLeddClosesTheGap() {
+        for (String[] lines : new String[][]{
+                {"! § 5 annet ledd oppheves."},
+                {"! § 5 annet ledd oppheves.", "! Nåværende tredje ledd blir nytt annet ledd."}}) {
+            Consolidated result = change(threeLedd(), lines);
+            assertLedd(result, "§ 5", "En. To. Tre.", "Tredje.");
+            assertNotApplied(result);
+        }
+        assertLedd(change(threeLedd(), "! § 5 siste ledd oppheves."), "§ 5", "En. To. Tre.", "Andre.");
+    }
+
+    @Test
+    void missingLedd() {
+        Consolidated result = change(threeLedd(), "! § 5 sjette ledd skal lyde:", "Ny.");
+        assertNotApplied(result, "§ 5 has no ledd 6");
+        assertTrue(result.applied.isEmpty());
+        assertFalse(result.isComplete());
+        assertLedd(result, "§ 5", "En. To. Tre.", "Andre.", "Tredje.");
+        assertEquals(Collections.singletonList("LOV-2000-01-01-1"), result.law.provision("5").uncertain);
+    }
+
+    @Test
+    void moveToAnotherProvision() {
+        Consolidated result = change(threeLedd(), "! § 5 tredje ledd blir § 6 første ledd.");
+        assertNotApplied(result, "moves to another place");
+        assertLedd(result, "§ 5", "En. To. Tre.", "Andre.", "Tredje.");
+    }
+
+    // ---- Punktum
+
+    @Test
+    void sentences() {
+        assertFirstLedd("En. Ny to. Tre.", "! § 5 første ledd annet punktum skal lyde:", "Ny to.");
+        assertFirstLedd("En. Ny. To. Tre.", "! § 5 første ledd nytt annet punktum skal lyde:", "Ny.");
+        assertFirstLedd("En. To. Tre. Fire.", "! § 5 første ledd nytt fjerde punktum skal lyde:", "Fire.");
+        assertFirstLedd("En. To.", "! § 5 første ledd siste punktum oppheves.");
+        assertLedd(change(threeLedd(), "! § 6 nytt annet punktum skal lyde:", "Ny."), "§ 6", "Seks. Ny.");
+    }
+
+    private static void assertFirstLedd(String expected, String... lines) {
+        Consolidated result = change(threeLedd(), lines);
+        assertNotApplied(result);
+        assertEquals(expected, result.law.provision("5").ledd.get(0).text);
+    }
+
+    @Test
+    void sentenceWithList() {
+        assertNotApplied(change(withList(), "! § 5 første ledd første punktum skal lyde:", "Ny."), "the sentence has a list");
+    }
+
+    // ---- Bokstav
+
+    @Test
+    void items() {
+        assertLedd(change(withList(), "! § 5 første ledd bokstav b skal lyde:", "b) ny"), "§ 5", "Dette er:\na) ah\nb) ny\nc) se", "Andre.");
+        assertLedd(change(withList(), "! § 5 første ledd ny bokstav d skal lyde:", "d) de"), "§ 5", "Dette er:\na) ah\nb) be\nc) se\nd) de", "Andre.");
+        assertLedd(change(withList(), "! § 5 bokstav b oppheves."), "§ 5", "Dette er:\na) ah\nc) se", "Andre.");
+        assertLedd(change(withList(), "! § 5 første ledd innledningen skal lyde:", "Nytt er:"), "§ 5", "Nytt er:\na) ah\nb) be\nc) se", "Andre.");
+    }
+
+    @Test
+    void insertItemInTheMiddle() {
+        Consolidated result = change(withList(), "! § 5 første ledd ny bokstav b skal lyde:", "b) ny", "! Nåværende bokstav b og c blir bokstav c og d.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Dette er:\na) ah\nb) ny\nc) be\nd) se", "Andre.");
+        assertNotApplied(change(withList(), "! § 5 første ledd ny bokstav b skal lyde:", "b) ny"), "there is a bokstav b already");
+    }
+
+    // ---- §
+
+    @Test
+    void replaceProvision() {
+        Consolidated result = change(threeLedd(), "! § 5 skal lyde:", "§ 5 Ny tittel", "Alt nytt.");
+        assertEquals("Ny tittel", result.law.provision("5").title);
+        assertLedd(result, "§ 5", "Alt nytt.");
+        assertEquals("Virkeområde", change(threeLedd(), "! § 5 overskriften skal lyde:", "§ 5 Virkeområde").law.provision("5").title);
+    }
+
+    @Test
+    void insertProvisionInOrder() {
+        assertOutline(change(threeLedd(), "! Ny § 5 a skal lyde:", "Nytt."), "null: § 5, § 5 a, § 6");
+        assertOutline(change(threeLedd(), "! Ny § 10 skal lyde:", "Nytt."), "null: § 5, § 6, § 10");
+    }
+
+    @Test
+    void repealAndRenumberProvision() {
+        Consolidated result = change(threeLedd(), "! § 5 oppheves.", "! § 6 blir § 5.");
+        assertOutline(result, "null: § 5");
+        assertLedd(result, "§ 5", "Seks.");
+        result = change(threeLedd(), "! Nåværende § 6 blir ny § 7 og skal lyde:", "Ny.");
+        assertOutline(result, "null: § 5, § 7");
+        assertLedd(result, "§ 7", "Ny.");
+    }
+
+    /** It stays where it is, so its text is as uncertain as the one that has the number. */
+    @Test
+    void provisionThatCouldNotMove() {
+        Consolidated result = change(threeLedd(), "! Nåværende § 5 blir § 6.");
+        assertNotApplied(result, "there is a § 6 already");
+        assertEquals(Collections.singletonList("LOV-2000-01-01-1"), result.law.provision("5").uncertain);
+        assertEquals(Collections.singletonList("LOV-2000-01-01-1"), result.law.provision("6").uncertain);
+    }
+
+    @Test
+    void listOfProvisionsMayHaveNewOnes() {
+        Announcement a = read("LOV-2000-01-01-1", "I lov 1. februar 1990 nr. 7 om testing skal følgende bestemmelser lyde:",
+                "§ 5 Ny tittel", "Nytt.", "§ 7 Helt ny", "Sju.");
+        Consolidated result = Consolidator.consolidate(threeLedd(), Collections.singletonList(a), null);
+        assertNotApplied(result);
+        assertOutline(result, "null: § 5, § 6, § 7");
+    }
+
+    @Test
+    void words() {
+        assertLedd(change(threeLedd(), "! I § 5 annet ledd endres «Andre» til «Neste»."), "§ 5", "En. To. Tre.", "Neste.", "Tredje.");
+        assertNotApplied(change(threeLedd(), "! I § 5 annet ledd endres «finnes ikke» til «Neste»."), "«finnes ikke» is not there");
+    }
+
+    /** A law with a convention in it has two § 5: we cannot know which, so both are marked. */
+    @Test
+    void severalWithTheSameNumber() {
+        StructuredLaw law = threeLedd();
+        law.chapters.get(0).provisions.add(provision("§ 5", "I konvensjonen", new Unit("En.")));
+        Consolidated result = change(law, "! § 5 annet ledd skal lyde:", "Ny.");
+        assertNotApplied(result, "several § 5");
+        assertEquals(2, result.law.chapters.get(0).provisions.stream().filter(p -> p.uncertain.contains("LOV-2000-01-01-1")).count());
+    }
+
+    // ---- Chapters
+
+    @Test
+    void replaceChapter() {
+        Consolidated result = change(twoChapters(), "! Kapittel 2 skal lyde:", "! Kapittel 2. Ny slutt", "§ 8 Åtte", "Ett.", "To.",
+                "! I. Del", "§ 10 Ti", "Tre.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Ny slutt: § 8", "I. Del: § 10");
+        assertLedd(result, "§ 8", "Ett.", "To.");
+        assertEquals(result.law.chapters.get(1), result.law.chapters.get(2).parent);
+    }
+
+    @Test
+    void insertChapterAndRenumber() {
+        Consolidated result = change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Nytt", "§ 5 Fem", "Fem.",
+                "! Nåværende kapittel 2 blir nytt kapittel 3.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Nytt: § 5", "Kapittel 3. Slutt: § 8, § 9");
+    }
+
+    @Test
+    void newPartOfChapter() {
+        Consolidated result = change(twoChapters(), "! I kapittel 2 skal nytt avsnitt II lyde:", "! II. Mer", "§ 10 Ti", "Ti.", "§ 11 Elleve", "Elleve.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Slutt: § 8, § 9, § 10, § 11");
+        assertEquals("II. Mer", result.law.provision("10").headingBefore);
+    }
+
+    @Test
+    void provisionThatIsInAnotherChapter() {
+        assertNotApplied(change(twoChapters(), "! Nytt kapittel 3 skal lyde:", "! Kapittel 3. Nytt", "§ 8 Åtte", "x"), "there is a § 8 already");
+    }
+
+    // ---- Several announcements
+
+    private static Announcement newSix(String lawId, String text, String law) {
+        return read(lawId, "I lov " + law + " om noe gjøres følgende endringer:", "! § 6 skal lyde:", text);
+    }
+
+    @Test
+    void onlyThisLawAndInOrder() {
+        Consolidated result = Consolidator.consolidate(threeLedd(), Arrays.asList(
+                newSix("LOV-2002-01-01-1", "Sist.", "1. februar 1990 nr. 7"),
+                newSix("LOV-2001-01-01-10", "Midt.", "1. februar 1990 nr. 7"),
+                newSix("LOV-2001-01-01-9", "Først.", "1. februar 1990 nr. 7"),
+                newSix("LOV-2003-01-01-1", "Annen lov.", "2. mai 1991 nr. 3")), null);
+        assertLedd(result, "§ 6", "Sist.");
+        assertEquals(Arrays.asList("LOV-2001-01-01-9", "LOV-2001-01-01-10", "LOV-2002-01-01-1"),
+                result.applied.stream().map(c -> c.changedBy).collect(Collectors.toList()));
+    }
+
+    @Test
+    void upToADay() {
+        List<Announcement> a = Collections.singletonList(read("LOV-2002-01-01-1", Pages.TEST_LAW, "! § 6 oppheves."));
+        assertOutline(Consolidator.consolidate(threeLedd(), a, "2001-12-31"), "null: § 5, § 6");
+        assertOutline(Consolidator.consolidate(threeLedd(), a, "2002-01-01"), "null: § 5");
+    }
+
+    @Test
+    void inForce() {
+        assertEquals("2002-07-01", inForce("Loven trer i kraft 1. juli 2002."));
+        assertEquals("Kongen", inForce("Loven trer i kraft fra den tid Kongen bestemmer."));
+        assertEquals("2000-01-01", inForce("Endringene under I trer i kraft straks."));
+        assertEquals("null", inForce("Endringene under II trer i kraft straks."));
+        assertEquals("null", inForce("Endringen i § 6 trer i kraft 1. juli 2002, resten 1. januar 2003."));
+    }
+
+    private static String inForce(String line) {
+        return String.valueOf(change(threeLedd(), "! § 6 oppheves.", "# III", line).applied.get(0).inForce);
+    }
+
+    @Test
+    void unknownMakesItIncomplete() {
+        Announcement a = Pages.changes("! § 6 tabellen skal lyde:", "x");
+        Consolidated result = Consolidator.consolidate(threeLedd(), Collections.singletonList(a), null);
+        assertNotApplied(result, "not understood");
+        assertFalse(result.isComplete());
+    }
+
+    @Test
+    void listedAsChangedButNothingRead() {
+        Announcement a = new Announcement("LOV-2002-01-01-1", "Lov om endringer i lover", Arrays.asList("LOV-1980-01-01-1", LAW));
+        assertNotApplied(Consolidator.consolidate(threeLedd(), Collections.singletonList(a), null), "listed as changed, but no change was read");
+    }
+
+    @Test
+    void repealedLaw() {
+        Announcement a = read("LOV-2002-01-01-1", "Fra samme tid oppheves lov 1. februar 1990 nr. 7 om testing.");
+        assertEquals("LOV-2002-01-01-1", Consolidator.consolidate(threeLedd(), Collections.singletonList(a), null).repealedBy);
+    }
+
+    // ---- A real law
+
+    /**
+     * The law of 2001 with the amending law of 2009, which moves §§ 12 and 13 to numbers that are taken, without a
+     * word on what was there.
+     */
+    @Test
+    void realVaktvirksomhetsloven() {
+        StructuredLaw law = Pages.realPage("LOV-2001-01-05-1").law("LOV-2001-01-05-1");
+        Consolidated result = Consolidator.consolidate(law, Collections.singletonList(real("LOV-2009-06-19-85")), null);
+        assertEquals(Arrays.asList("Nåværende § 12 blir § 14. (there is a § 14 already)", "Nåværende § 13 blir § 15. (there is a § 15 already)"),
+                result.notApplied.stream().map(c -> c.instruction + " (" + c.why + ")").collect(Collectors.toList()));
+        assertEquals("Lov 5. januar 2001 nr. 1 om vaktvirksomhet (vaktvirksomhetsloven)", result.law.name);
+        assertEquals("Formål", result.law.provision("1").title);
+        assertEquals(4, result.law.provision("1").ledd.get(0).items.size());
+        String text = result.toString();
+        assertTrue(text.contains("IKKE FULLSTENDIG: 2 endringer er ikke satt inn"), text);
+        assertTrue(text.contains("§ 1. Formål\nFormålet med denne loven er å\n  a) ivareta rettssikkerheten"), text);
+    }
+
+    private static void assertLedd(Consolidated result, String name, String... expected) {
+        assertEquals(Arrays.asList(expected), result.law.provision(Provision.number(name)).ledd.stream().map(Unit::allText).collect(Collectors.toList()));
+    }
+
+    private static void assertNotApplied(Consolidated result, String... why) {
+        assertEquals(Arrays.asList(why), result.notApplied.stream().map(c -> c.why).collect(Collectors.toList()));
+    }
+
+    private static void assertOutline(Consolidated result, String... expected) {
+        assertEquals(Arrays.asList(expected), result.law.chapters.stream()
+                .map(c -> c.name + ": " + c.provisions.stream().map(p -> p.name).collect(Collectors.joining(", "))).collect(Collectors.toList()));
+    }
+}

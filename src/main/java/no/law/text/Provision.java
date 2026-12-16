@@ -9,10 +9,25 @@ public class Provision {
     public String name;
     public String title;
     public List<Unit> ledd = new ArrayList<>();
+    /** The heading of a part that starts with this §. */
+    public String headingBefore;
+    /** The laws that changed it, "LOV-2009-06-19-85". */
+    public final List<String> changedBy = new ArrayList<>();
+    /** The laws that changed it in a way that could not be put in. */
+    public final List<String> uncertain = new ArrayList<>();
 
     public Provision(String name, String title) {
         this.name = name;
         this.title = title;
+    }
+
+    public Provision copy() {
+        Provision copy = new Provision(name, title);
+        ledd.forEach(l -> copy.ledd.add(l.copy()));
+        copy.headingBefore = headingBefore;
+        copy.changedBy.addAll(changedBy);
+        copy.uncertain.addAll(uncertain);
+        return copy;
     }
 
     /** "2-5a" */

@@ -33,6 +33,19 @@ Rules only. A line with a word or a combination the rules do not know gives noth
 What looks like an instruction but is not fully understood, or whose text does not fit its places, is in
 `announcement.unknown` with the reason.
 
+# Consolidated laws
+
+`Consolidator` puts the changes into the law as it was announced. `Consolidate` does it from a copy of norsk-lovtidend:
+
+    mvn compile dependency:build-classpath -Dmdep.outputFile=target/classpath
+    java -cp target/classes:$(cat target/classpath) no.law.amendment.Consolidate ../norsk-lovtidend/cache LOV-2001-01-05-1 [2008-12-31]
+
+- The text is the law as adopted, up to the day given. Each change says when it came into force: a date, `Kongen`
+  (decided later by the King), or null when the announcement says more than the rules read.
+- A change that does not fit is left out, with the reason, and the law says `IKKE FULLSTENDIG`. Its § is marked `usikker`.
+- Not official texts. Not read: corrections, laws announced before the pages in norsk-lovtidend begin, and
+  decisions by the King on when a law comes into force.
+
 # Heroku
 
 Setup:

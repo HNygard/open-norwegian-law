@@ -106,6 +106,57 @@ public class LawPage {
         }
     }
 
+    /**
+     * The announced law itself.
+     */
+    public StructuredLaw law(String lawId) {
+        StructuredLaw law = new StructuredLaw(lawId, title);
+        Chapter outside = new Chapter(null, 0);
+        law.chapters.add(outside);
+        addChapter(law, outside, body.nodes());
+        law.chapters.removeIf(c -> c.name == null && c.provisions.isEmpty() && c.texts.isEmpty());
+        law.chapters.stream().flatMap(c -> c.provisions.stream()).forEach(LawPage::findTitle);
+        return law;
+    }
+
+    private static void addChapter(StructuredLaw law, Chapter chapter, List<Node> nodes) {
+        Chapter current = chapter;
+        for (Node node : nodes) {
+            if (node.is(Node.SECTION)) {
+                List<Node> inside = node.nodes();
+                boolean named = !inside.isEmpty() && inside.get(0).isHeading();
+                Chapter part = new Chapter(named && !inside.get(0).line().isEmpty() ? inside.get(0).line() : null, chapter.level + 1);
+                part.parent = chapter.level == 0 ? null : chapter;
+                law.chapters.add(part);
+                addChapter(law, part, named ? inside.subList(1, inside.size()) : inside);
+                // what follows belongs to the outer chapter again: it goes on in a nameless part
+                current = new Chapter(null, chapter.level);
+                current.parent = chapter.parent;
+                law.chapters.add(current);
+            } else if (node.is(Node.PROVISION)) {
+                current.provisions.add(readProvision(node));
+            } else if (!node.is("h1")) {
+                Unit unit = readUnit(node);
+                if (!unit.isEmpty()) {
+                    current.texts.add(unit);
+                }
+            }
+        }
+    }
+
+    /** Laws of the 1990s: the title of a § is a paragraph of its own, before the first ledd. */
+    private static void findTitle(Provision provision) {
+        if (provision.title != null || provision.ledd.size() < 2) {
+            return;
+        }
+        Unit first = provision.ledd.get(0);
+        if (first.outsideLedd && !provision.ledd.get(1).outsideLedd && !first.hasMore()
+                && first.text.length() < 200 && !first.text.matches("(?s).*[.:;,]")) {
+            provision.title = first.text;
+            provision.ledd.remove(0);
+        }
+    }
+
     /** A § inside a quoted § is the next one, and the paragraph before it is its instruction. So is "§ 7 skal lyde:". */
     private static int endOfQuotedProvision(List<Object> children) {
         for (int i = 0; i < children.size(); i++) {

@@ -1,0 +1,111 @@
+package no.law.amendment;
+
+import no.law.amendment.Announcement.InForce;
+import no.law.amendment.Announcement.Unknown;
+import no.law.amendment.Consolidated.Change;
+import no.law.amendment.Operation.Action;
+import no.law.amendment.Place.Kind;
+import no.law.text.Provision;
+import no.law.text.StructuredLaw;
+
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import java.util.stream.Collectors;
+
+/**
+ * The law as announced + the amendments since = the law as it reads after them.
+ * <p>
+ * Nothing is guessed. A change whose place is not there, or that does not fit what is there, is left out and listed in
+ * {@link Consolidated#notApplied} with the reason.
+ */
+public class Consolidator {
+    private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+");
+    private static final Pattern LAW_ID = Pattern.compile("^\\w+-(\\d{4}-\\d{2}-\\d{2})(?:-(\\d+))?");
+
+    /**
+     * @param law   as announced. It is not changed.
+     * @param until only the amending laws adopted up to this day, "2008-12-31". Null for all.
+     */
+    public static Consolidated consolidate(StructuredLaw law, List<Announcement> announcements, String until) {
+        Consolidated out = new Consolidated(law.copy());
+        announcements.stream()
+                .filter(a -> until == null || day(a.lawId).compareTo(until) <= 0)
+                .sorted(Comparator.comparing((Announcement a) -> day(a.lawId)).thenComparing(a -> number(a.lawId)))
+                .forEach(a -> apply(out, a));
+        return out;
+    }
+
+    private static Matcher lawId(String lawId) {
+        Matcher matcher = LAW_ID.matcher(lawId);
+        if (!matcher.find()) {
+            throw new IllegalArgumentException("Not a law id: " + lawId);
+        }
+        return matcher;
+    }
+
+    private static String day(String lawId) {
+        return lawId(lawId).group(1);
+    }
+
+    private static int number(String lawId) {
+        String number = lawId(lawId).group(2);
+        return number == null ? 0 : Integer.parseInt(number);
+    }
+
+    private static void apply(Consolidated out, Announcement announcement) {
+        String by = announcement.lawId;
+        String lawId = out.law.lawId;
+        List<Amendment> mine = announcement.amendments.stream().filter(a -> lawId.equals(a.lawId)).collect(Collectors.toList());
+        if (mine.removeIf(a -> a.operation.action == Action.REPEAL_LAW)) {
+            out.repealedBy = by;
+        }
+        int before = out.applied.size() + out.notApplied.size();
+        Map<Amendment, String> failed = LawEditor.apply(out.law, mine);
+        for (Amendment amendment : mine) {
+            String why = failed.get(amendment);
+            (why == null ? out.applied : out.notApplied).add(
+                    new Change(by, amendment.instruction, inForce(announcement, amendment.part), why));
+            mark(out.law, amendment.operation, by, why == null);
+        }
+        for (Unknown unknown : announcement.unknown) {
+            if (lawId.equals(unknown.lawId)) {
+                out.notApplied.add(new Change(by, unknown.instruction, inForce(announcement, unknown.part), unknown.why));
+            }
+        }
+        boolean nothingRead = out.applied.size() + out.notApplied.size() == before && !by.equals(out.repealedBy);
+        if (nothingRead && announcement.changedLaws.contains(lawId)) {
+            out.notApplied.add(new Change(by, announcement.title, null, "listed as changed, but no change was read"));
+        }
+    }
+
+    /** On the § itself: the laws that changed it, and those it could not take. */
+    private static void mark(StructuredLaw law, Operation operation, String by, boolean applied) {
+        List<Place> places = new ArrayList<>(operation.to == null || !applied ? operation.place : operation.to);
+        if (operation.to != null && !applied) { // it stayed where it was
+            places.addAll(operation.to);
+        }
+        Set<String> numbers = places.stream().filter(p -> p.kind == Kind.PARAGRAF).map(p -> Provision.number(p.value)).collect(Collectors.toSet());
+        law.chapters.stream().flatMap(c -> c.provisions.stream()).filter(p -> numbers.contains(p.number())).forEach(provision -> {
+            List<String> marks = applied ? provision.changedBy : provision.uncertain;
+            if (!marks.contains(by)) {
+                marks.add(by);
+            }
+        });
+    }
+
+    /** A date, "Kongen", or null when it takes a reader to say. */
+    private static String inForce(Announcement announcement, String part) {
+        Matcher number = PART_NUMBER.matcher(part == null ? "" : part);
+        String partNumber = number.find() ? number.group() : "";
+        List<InForce> said = announcement.inForce.stream().filter(f -> f.parts.contains(partNumber)).collect(Collectors.toList());
+        if (said.isEmpty()) {
+            said = announcement.inForce.stream().filter(f -> f.parts.isEmpty()).collect(Collectors.toList());
+        }
+        return said.size() != 1 ? null : said.get(0).date != null ? said.get(0).date : said.get(0).decidedBy;
+    }
+}
