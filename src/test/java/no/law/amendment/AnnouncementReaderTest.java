@@ -246,6 +246,37 @@ public class AnnouncementReaderTest {
 
     // ---- Repealed laws
 
+    /** Seen in LOV-2005-06-17-102 and LOV-2008-03-07-4. */
+    @Test
+    void repealedPartOfLaw() {
+        for (String line : new String[]{
+                "Fra samme tid oppheves kapittel 5 i lov 3. mai 1985 nr. 9 om gammelt.",
+                "I lov 3. mai 1985 nr. 9 om endringer i andre lover oppheves del VII.",
+                "I lov 3. mai 1985 nr. 9 oppheves del IV og V annet punktum.",
+                "I lov 3. mai 1985 nr. 9 om smittevern oppheves nr. 2 i lovens del II."}) {
+            Announcement a = read("LOV-2000-01-01-1", line);
+            assertTrue(a.amendments.stream().noneMatch(m -> m.operation.action == Operation.Action.REPEAL_LAW), line);
+            assertEquals(1, a.amendments.size() + a.unknown.size(), line);
+            assertEquals("LOV-1985-05-03-9", a.unknown.isEmpty() ? a.amendments.get(0).lawId : a.unknown.get(0).lawId, line);
+        }
+    }
+
+    /** Seen in LOV-2016-04-22-3: the law named is only where the ledd came from. */
+    @Test
+    void repealedLeddThatAnotherLawAdded() {
+        Announcement a = read("LOV-2000-01-01-1", Pages.TEST_LAW, "! § 5 skal lyde:", "En.",
+                "! Fjerde ledd vedtatt ved lov 6. juni 2003 nr. 39 oppheves.");
+        assertAmendments(a, "LOV-1990-02-01-7: replace § 5");
+        assertEquals("LOV-1990-02-01-7", a.unknown.get(0).lawId);
+    }
+
+    /** Seen in LOV-2016-06-17-71. */
+    @Test
+    void listOfRepealedLawsEndsAtTheNextList() {
+        assertAmendments(read("LOV-2000-01-01-1", "! Følgende lover oppheves:", "! Lov 3. mai 1985 nr. 9 om gammelt.",
+                "! Endringer i følgende lov:", "! Lov 1. februar 1990 nr. 7 om testing."), "LOV-1985-05-03-9: repeal_law ");
+    }
+
     @Test
     void repealedLaw() {
         assertAmendments(read("LOV-2000-01-01-1", "Fra samme tid oppheves lov 3. mai 1985 nr. 9 om gammelt."), "LOV-1985-05-03-9: repeal_law ");

@@ -54,8 +54,14 @@ public class AnnouncementReader {
                     + "|(?:endres|endrast|(?:blir|vert)\\s+endr[ae])\\s+(?:slik|som\\s+følg\\w+))\\s*:?\\s*$");
     private static final Pattern LISTS_PROVISIONS = pattern("lyd[ea]|føresegn|bestemmelse|paragraf");
     private static final Pattern REPEALED = pattern("(?<!\\w)(?:oppheves|opphevast|opph[ae]ves|(?:blir|vert|er)\\s+(?:\\w+\\s+)?opphev[ae]t?)(?!\\w)");
-    private static final Pattern NOT_THE_LAW_ITSELF = pattern("(?:endring\\w*|tillegg|opphevelse\\w*|oppheving\\w*|gjennomføring\\w*)\\s+(?:i|av|til)\\s+$");
+    private static final Pattern NOT_THE_LAW_ITSELF = pattern("(?:endring\\w*|tillegg|opphevelse\\w*|oppheving\\w*|gjennomføring\\w*)\\s+(?:i|av|til)\\s+$"
+            + "|vedtatt\\s+(?:ved|i)\\s+$");
     private static final Pattern OTHER_THAN_LAWS = pattern("(?:forskrift|vedtak|tillatelse)\\w*\\s+(?:gitt|fastsatt|som)");
+    /** "oppheves kapittel 5 i lov ...", "I lov ... oppheves del II" */
+    private static final Pattern PART_REPEALED = pattern("\\boppheves\\s+(?:i\\s+)?(?:\\w+\\s+)?(?:kapittel|kap|avsnitt|del|nr|ledd|punktum)(?!\\w)"
+            + "|\\boppheves\\s+i\\s+avsnitt\\b");
+    /** "Fjerde ledd vedtatt ved lov 6. juni 2003 nr. 39 oppheves." */
+    private static final Pattern ADDED_BY_LAW = pattern("\\bvedtatt\\s+(?:ved|i)\\s+lov\\b");
     private static final Pattern REPEALED_LIST = pattern("^(?:Følgende|Følgjande|Disse|Desse)\\s+lov(?:er|ar|bestemmelser)\\b");
     private static final Pattern THIS_LAW_REPEALED = Pattern.compile("^(?:Loven|Lova)\\s+(?:oppheves|(?:blir|vert)\\s+opph[ae]v[ae]t?)\\.?$");
     private static final Pattern LAW_BY_NAME = pattern("^(?:I\\s+)?((?:[\\w-]+\\s+){0,4}?[\\w-]*(?:loven|lova))"
@@ -330,6 +336,13 @@ public class AnnouncementReader {
 
     /** Gives true when the line was an instruction, or said which law the next ones are about. */
     private boolean readInstruction(Block block, String text) {
+        if (!block.lawText && ADDED_BY_LAW.matcher(text).find() && REPEALED.matcher(text).find()) {
+            startUnknown(text, "which of them?");
+            return true;
+        }
+        if (readRepealedPart(text)) {
+            return true;
+        }
         List<String> repealed = repealedLaws(text);
         if (!repealed.isEmpty()) {
             repealLaws(text, repealed);
@@ -436,6 +449,23 @@ public class AnnouncementReader {
         return found;
     }
 
+    /** Not the whole law, and the rules do not read which part when the law's name is in between. */
+    private boolean readRepealedPart(String text) {
+        for (String sentence : Sentences.split(text)) {
+            Matcher law = LawIds.LAW.matcher(sentence);
+            if (!sentence.contains("§") && PART_REPEALED.matcher(sentence).find() && law.find()) {
+                close();
+                String before = lawId;
+                lawId = LawIds.id(law);
+                startUnknown(text, "which part is repealed?");
+                close();
+                lawId = before;
+                return true;
+            }
+        }
+        return false;
+    }
+
     private void repealLaws(String text, List<String> lawIds) {
         close();
         lawIds.forEach(id -> out.amendments.add(
@@ -454,7 +484,7 @@ public class AnnouncementReader {
             }
             return true;
         }
-        if (law != null || opens && LawIds.LAW.matcher(text).find()) {
+        if (law != null || text.endsWith(":") || opens && LawIds.LAW.matcher(text).find()) {
             listing = Listing.NONE;
         } else if (block.lawText && !IN_FORCE.matcher(text).find()) {
             startUnknown(text, "repealed, but not a law with a date");
