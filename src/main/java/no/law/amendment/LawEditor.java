@@ -1,0 +1,507 @@
+package no.law.amendment;
+
+import no.law.amendment.Operation.Action;
+import no.law.amendment.Place.Kind;
+import no.law.text.Block;
+import no.law.text.Chapter;
+import no.law.text.Provision;
+import no.law.text.StructuredLaw;
+import no.law.text.Unit;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.HashSet;
+import java.util.IdentityHashMap;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.function.Consumer;
+import java.util.function.Predicate;
+import java.util.function.UnaryOperator;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import java.util.stream.Collectors;
+
+/**
+ * Puts the changes of one announcement into a law.
+ * <p>
+ * They are read together, as they are meant: "nytt annet ledd" and "nåværende annet ledd blir tredje ledd" are one move,
+ * whichever line comes first. Places are the places before the announcement; only new texts and the right side of
+ * "blir" use the new numbers.
+ */
+final class LawEditor {
+    private final StructuredLaw law;
+    private final Map<Amendment, String> failed = new IdentityHashMap<>();
+
+    private LawEditor(StructuredLaw law) {
+        this.law = law;
+    }
+
+    /** Gives those that could not be put in, with the reason. */
+    static Map<Amendment, String> apply(StructuredLaw law, List<Amendment> amendments) {
+        LawEditor editor = new LawEditor(law);
+        editor.apply(amendments);
+        return editor.failed;
+    }
+
+    static Place last(List<Place> place) {
+        return place.get(place.size() - 1);
+    }
+
+    private static Kind kind(Amendment amendment) {
+        return last(amendment.operation.place).kind;
+    }
+
+    private static String value(Amendment amendment) {
+        return last(amendment.operation.place).value;
+    }
+
+    private static boolean is(Amendment amendment, Action action) {
+        return amendment.operation.action == action;
+    }
+
+    private static List<Amendment> only(List<Amendment> amendments, Predicate<Amendment> which) {
+        return amendments.stream().filter(which).collect(Collectors.toList());
+    }
+
+    private void apply(List<Amendment> amendments) {
+        each(only(amendments, a -> is(a, Action.REPLACE_WORDS)), this::replaceWords);
+        List<Amendment> others = only(amendments, a -> !is(a, Action.REPLACE_WORDS));
+        each(only(others, a -> kind(a).isWithoutValue()), this::replaceHeading);
+        applyInside(only(others, a -> !kind(a).isWithoutValue() && !kind(a).isOuter() && kind(a) != Kind.AVSNITT));
+        applyProvisions(only(others, a -> kind(a) == Kind.PARAGRAF));
+        applyChapters(only(others, a -> kind(a) == Kind.KAPITTEL || kind(a) == Kind.AVSNITT));
+    }
+
+    private void each(List<Amendment> amendments, Consumer<Amendment> change) {
+        amendments.forEach(a -> attempt(Collections.singletonList(a), () -> change.accept(a)));
+    }
+
+    /** All or nothing: a change that fails half way leaves the law as it was. */
+    private void attempt(List<Amendment> amendments, Runnable change) {
+        StructuredLaw before = law.copy();
+        try {
+            change.run();
+        } catch (CannotApply e) {
+            law.name = before.name;
+            law.chapters = before.chapters;
+            amendments.forEach(a -> failed.put(a, e.getMessage()));
+        }
+    }
+
+    // ---- Places
+
+    private Provision provision(String number) {
+        List<Provision> found = law.chapters.stream().flatMap(c -> c.provisions.stream())
+                .filter(p -> p.number().equals(Provision.number(number))).collect(Collectors.toList());
+        if (found.size() != 1) {
+            throw new CannotApply((found.isEmpty() ? "no" : "several") + " § " + number);
+        }
+        return found.get(0);
+    }
+
+    private Chapter chapter(String number) {
+        List<Chapter> found = law.chapters.stream()
+                .filter(c -> Provision.number(number).equals(NewTexts.chapterNumber(c.name))).collect(Collectors.toList());
+        if (found.size() != 1) {
+            throw new CannotApply((found.isEmpty() ? "no" : "several") + " chapter " + number);
+        }
+        return found.get(0);
+    }
+
+    /** The steps that say where a place is. The chapter around a § does not. */
+    private static List<Place> insideLaw(List<Place> place) {
+        return place.stream().filter(p -> p.kind != Kind.KAPITTEL && p.kind != Kind.AVSNITT)
+                .map(p -> new Place(p.kind, p.value == null ? null : Provision.number(p.value))).collect(Collectors.toList());
+    }
+
+    private static List<Place> parent(List<Place> place) {
+        return place.subList(0, place.size() - 1);
+    }
+
+    /** The list that the last step of a place is in. */
+    private Siblings siblings(List<Place> place) {
+        List<Place> steps = insideLaw(place);
+        if (steps.size() < 2 || steps.get(0).kind != Kind.PARAGRAF) {
+            throw new CannotApply("not a place in a §");
+        }
+        StringBuilder where = new StringBuilder("§ " + steps.get(0).value);
+        Siblings siblings = inProvision(provision(steps.get(0).value), steps.get(1).kind, where.toString());
+        for (int i = 2; i < steps.size(); i++) {
+            Unit unit = siblings.get(steps.get(i - 1).value);
+            where.append(' ').append(steps.get(i - 1));
+            siblings = inUnit(unit, steps.get(i).kind, where.toString());
+        }
+        return siblings;
+    }
+
+    private static Siblings inProvision(Provision provision, Kind kind, String where) {
+        if (kind == Kind.LEDD) {
+            return Siblings.ledd(provision, where);
+        }
+        if (kind == Kind.NR && !provision.ledd.isEmpty()
+                && provision.ledd.stream().allMatch(l -> l.marker != null && l.marker.matches("\\d.*"))) {
+            return Siblings.numberedLedd(provision, where);
+        }
+        if (kind == Kind.PUNKTUM) {
+            if (provision.ledd.size() != 1) {
+                throw new CannotApply(where + " has " + provision.ledd.size() + " ledd");
+            }
+            return Siblings.sentences(provision.ledd.get(0), where);
+        }
+        return Siblings.items(onlyList(provision, where), kind, where);
+    }
+
+    private static Unit onlyList(Provision provision, String where) {
+        List<Unit> lists = provision.ledd.stream().filter(l -> !l.items.isEmpty()).collect(Collectors.toList());
+        if (lists.size() != 1) {
+            throw new CannotApply(where + " has " + lists.size() + " lists");
+        }
+        return lists.get(0);
+    }
+
+    private static Siblings inUnit(Unit unit, Kind kind, String where) {
+        if (kind == Kind.PUNKTUM) {
+            return Siblings.sentences(unit, where);
+        }
+        if (kind == Kind.LEDD) {
+            throw new CannotApply("ledd in " + where);
+        }
+        return Siblings.items(unit, kind, where);
+    }
+
+    // ---- Words, headings, and what is inside a §
+
+    private void replaceWords(Amendment amendment) {
+        Operation operation = amendment.operation;
+        Pattern words = Pattern.compile("(?<!\\w)" + Pattern.quote(operation.oldWords) + "(?!\\w)", Pattern.UNICODE_CHARACTER_CLASS);
+        UnaryOperator<String> replace = text -> words.matcher(text).replaceAll(Matcher.quoteReplacement(operation.newWords));
+        boolean changed = false;
+        if (kind(amendment) == Kind.PARAGRAF) {
+            Provision provision = provision(value(amendment));
+            if (provision.title != null) {
+                String title = replace.apply(provision.title);
+                changed = !title.equals(provision.title);
+                provision.title = title;
+            }
+            for (Unit ledd : provision.ledd) {
+                changed |= ledd.changeTexts(replace);
+            }
+        } else if (kind(amendment).isWithoutValue()) {
+            changed = replaceWordsInHeading(operation.place, replace);
+        } else {
+            changed = siblings(operation.place).get(value(amendment)).changeTexts(replace);
+        }
+        if (!changed) {
+            throw new CannotApply("«" + operation.oldWords + "» is not there");
+        }
+    }
+
+    private boolean replaceWordsInHeading(List<Place> place, UnaryOperator<String> replace) {
+        if (last(place).kind != Kind.OVERSKRIFT || place.size() < 2 || last(parent(place)).kind != Kind.PARAGRAF) {
+            throw new CannotApply("words in " + last(place).kind.text);
+        }
+        Provision provision = provision(last(parent(place)).value);
+        String before = provision.title;
+        if (before != null) {
+            provision.title = replace.apply(before);
+        }
+        return before != null && !before.equals(provision.title);
+    }
+
+    private void replaceHeading(Amendment amendment) {
+        if (!amendment.hasNewText()) {
+            throw new CannotApply(amendment.operation.action.name().toLowerCase() + " of a heading");
+        }
+        String text = amendment.unit.text;
+        if (kind(amendment) == Kind.TITTEL) {
+            law.name = text;
+            return;
+        }
+        List<Place> of = parent(amendment.operation.place);
+        Place outer = last(of);
+        if (kind(amendment) == Kind.INNLEDNING) {
+            Unit unit = outer.kind == Kind.PARAGRAF ? onlyList(provision(outer.value), outer.toString()) : siblings(of).get(outer.value);
+            if (unit.items.isEmpty()) {
+                throw new CannotApply("no list to introduce");
+            }
+            unit.text = text;
+        } else if (outer.kind == Kind.PARAGRAF) {
+            provision(outer.value).title = text;
+        } else if (outer.kind == Kind.KAPITTEL) {
+            chapter(outer.value).name = text;
+        } else {
+            throw new CannotApply("a heading of " + outer.kind.text);
+        }
+    }
+
+    /** Changes of the same list are one change. */
+    private void applyInside(List<Amendment> amendments) {
+        Map<List<Object>, List<Amendment>> lists = new LinkedHashMap<>();
+        for (Amendment amendment : amendments) {
+            List<Place> in = parent(insideLaw(amendment.operation.place));
+            if (is(amendment, Action.RENUMBER) && !in.equals(parent(insideLaw(amendment.operation.to)))) {
+                failed.put(amendment, "moves to another place");
+                continue;
+            }
+            List<Object> key = new ArrayList<>(in);
+            key.add(kind(amendment));
+            lists.computeIfAbsent(key, k -> new ArrayList<>()).add(amendment);
+        }
+        // the innermost first: their places are told in the numbers before the change
+        lists.values().stream()
+                .sorted(Comparator.comparing(group -> -group.get(0).operation.place.size()))
+                .forEach(group -> attempt(group, () -> siblings(group.get(0).operation.place).change(group)));
+    }
+
+    // ---- Whole §§
+
+    /** One by one, after all moves are known: a § that fails does not stop the others. */
+    private void applyProvisions(List<Amendment> amendments) {
+        Set<String> before = numbers(law.chapters);
+        each(only(amendments, a -> is(a, Action.REPEAL)), a -> remove(provision(value(a))));
+
+        // free the new number first: "§ 5 blir § 6, § 6 blir § 7" is done from the end
+        Map<String, Amendment> waiting = new LinkedHashMap<>();
+        only(amendments, a -> is(a, Action.RENUMBER)).forEach(a -> waiting.put(Provision.number(value(a)), a));
+        Set<String> arrived = waiting.values().stream().map(LawEditor::newNumber).collect(Collectors.toSet());
+        while (!waiting.isEmpty()) {
+            List<String> ready = waiting.keySet().stream()
+                    .filter(n -> !waiting.containsKey(newNumber(waiting.get(n))) || newNumber(waiting.get(n)).equals(n)).collect(Collectors.toList());
+            if (ready.isEmpty()) {
+                waiting.values().forEach(a -> failed.put(a, "the §§ change places"));
+                break;
+            }
+            ready.forEach(n -> each(Collections.singletonList(waiting.remove(n)), this::renumberProvision));
+        }
+        each(only(amendments, Amendment::hasNewText), a -> putProvision(a, before, arrived));
+    }
+
+    private static String newNumber(Amendment amendment) {
+        return Provision.number(last(amendment.operation.to).value);
+    }
+
+    private static Set<String> numbers(List<Chapter> chapters) {
+        return chapters.stream().flatMap(c -> c.provisions.stream()).map(Provision::number).collect(Collectors.toCollection(HashSet::new));
+    }
+
+    private void remove(Provision provision) {
+        law.chapters.forEach(c -> c.provisions.removeIf(p -> p == provision));
+    }
+
+    private void renumberProvision(Amendment amendment) {
+        Provision provision = provision(value(amendment));
+        String to = last(amendment.operation.to).value;
+        remove(provision);
+        if (numbers(law.chapters).contains(Provision.number(to))) {
+            throw new CannotApply("there is a § " + to + " already");
+        }
+        provision.name = name(to);
+        place(provision, amendment.operation.to);
+    }
+
+    /** "5a" gives "§ 5 a", as the laws write it. */
+    private static String name(String number) {
+        return "§ " + number.replaceAll("(?<=\\d)([a-zæøåA-ZÆØÅ]+)$", " $1");
+    }
+
+    private void putProvision(Amendment amendment, Set<String> before, Set<String> arrived) {
+        String number = Provision.number(value(amendment));
+        Provision text = amendment.provision.copy();
+        text.name = name(value(amendment));
+        for (Chapter chapter : law.chapters) {
+            for (int i = 0; i < chapter.provisions.size(); i++) {
+                Provision old = chapter.provisions.get(i);
+                if (old.number().equals(number)) {
+                    if (is(amendment, Action.INSERT) && !arrived.contains(number)) {
+                        throw new CannotApply("there is a § " + value(amendment) + " already");
+                    }
+                    text.headingBefore = old.headingBefore;
+                    text.changedBy.addAll(old.changedBy);
+                    text.uncertain.addAll(old.uncertain);
+                    chapter.provisions.set(i, text);
+                    return;
+                }
+            }
+        }
+        if (is(amendment, Action.REPLACE) && !before.contains(number) && !amendment.listed) {
+            throw new CannotApply("no § " + value(amendment));
+        }
+        place(text, amendment.operation.place);
+    }
+
+    /** A new § goes after the last one with a lower number. */
+    private void place(Provision provision, List<Place> place) {
+        if (place.size() > 1 && place.get(0).kind == Kind.KAPITTEL) {
+            Chapter chapter = chapter(place.get(0).value);
+            if (chapter.provisions.isEmpty()) {
+                chapter.provisions.add(provision);
+                return;
+            }
+        }
+        for (int c = law.chapters.size() - 1; c >= 0; c--) {
+            List<Provision> provisions = law.chapters.get(c).provisions;
+            for (int i = provisions.size() - 1; i >= 0; i--) {
+                if (NumberOrder.PLAIN.compare(provisions.get(i).number(), provision.number()) < 0) {
+                    provisions.add(i + 1, provision);
+                    return;
+                }
+            }
+        }
+        if (law.chapters.isEmpty()) {
+            law.chapters.add(new Chapter(null, 0));
+        }
+        law.chapters.stream().filter(c -> !c.provisions.isEmpty()).findFirst().orElse(law.chapters.get(0)).provisions.add(0, provision);
+    }
+
+    // ---- Whole chapters
+
+    private void applyChapters(List<Amendment> amendments) {
+        each(only(amendments, a -> is(a, Action.REPEAL)), this::repealChapter);
+        List<Amendment> moves = only(amendments, a -> is(a, Action.RENUMBER));
+        Comparator<Amendment> byNumber = Comparator.comparing(a -> Provision.number(value(a)), NumberOrder.CHAPTERS);
+        moves.sort(byNumber.reversed()); // 3 to 4 before 2 to 3
+        each(moves, this::renumberChapter);
+        each(only(amendments, Amendment::hasNewText), this::putChapter);
+    }
+
+    private static void mustBeChapter(Amendment amendment) {
+        if (kind(amendment) != Kind.KAPITTEL) {
+            throw new CannotApply("a change of a whole " + kind(amendment).text);
+        }
+    }
+
+    private void repealChapter(Amendment amendment) {
+        mustBeChapter(amendment);
+        for (Chapter chapter : withParts(chapter(value(amendment)))) {
+            chapter.provisions.clear();
+            chapter.repealed = true;
+        }
+    }
+
+    private void renumberChapter(Amendment amendment) {
+        mustBeChapter(amendment);
+        Chapter chapter = chapter(value(amendment));
+        String to = last(amendment.operation.to).value;
+        String number = String.join("\\s?", Provision.number(value(amendment)).split(""));
+        chapter.name = Pattern.compile("(?<!\\w)" + number + "(?!\\w)", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS)
+                .matcher(chapter.name).replaceFirst(Matcher.quoteReplacement(to));
+        if (!Provision.number(to).equals(NewTexts.chapterNumber(chapter.name))) {
+            throw new CannotApply("the number is not in the chapter's name");
+        }
+    }
+
+    /** The chapter and everything in it. */
+    private List<Chapter> withParts(Chapter chapter) {
+        List<Chapter> out = new ArrayList<>();
+        out.add(chapter);
+        law.chapters.stream().filter(c -> out.contains(c.parent) && !out.contains(c)).forEach(out::add);
+        return out;
+    }
+
+    private void putChapter(Amendment amendment) {
+        if (kind(amendment) == Kind.AVSNITT && is(amendment, Action.INSERT)) {
+            putPart(amendment);
+            return;
+        }
+        mustBeChapter(amendment);
+        List<Chapter> text = readChapter(amendment.blocks, value(amendment));
+        List<Chapter> old = is(amendment, Action.REPLACE) ? withParts(chapter(value(amendment))) : Collections.emptyList();
+        mustBeFree(text, law.chapters.stream().filter(c -> !old.contains(c)).collect(Collectors.toList()));
+        int at;
+        if (old.isEmpty()) {
+            at = positionOfChapter(Provision.number(value(amendment)));
+        } else {
+            at = law.chapters.indexOf(old.get(0));
+            text.get(0).parent = old.get(0).parent;
+        }
+        law.chapters.addAll(at, text);
+        law.chapters.removeAll(old);
+    }
+
+    private static void mustBeFree(List<Chapter> text, List<Chapter> others) {
+        Set<String> taken = numbers(others);
+        for (Chapter chapter : text) {
+            for (Provision provision : chapter.provisions) {
+                if (!taken.add(provision.number())) {
+                    throw new CannotApply("there is a " + provision.name + " already");
+                }
+            }
+        }
+    }
+
+    /** After the last chapter with a lower number and its parts. */
+    private int positionOfChapter(String number) {
+        int at = law.chapters.size();
+        for (int i = law.chapters.size() - 1; i >= 0; i--) {
+            String other = NewTexts.chapterNumber(law.chapters.get(i).name);
+            if (other != null && law.chapters.get(i).level <= 1 && NumberOrder.CHAPTERS.compare(other, number) < 0) {
+                at = i + 1;
+                break;
+            }
+        }
+        while (at < law.chapters.size() && (law.chapters.get(at).parent != null || NewTexts.chapterNumber(law.chapters.get(at).name) == null)) {
+            at++;
+        }
+        return at;
+    }
+
+    /** A new part ("II. ...") of a chapter: its §§ where their numbers say, its heading on the first. */
+    private void putPart(Amendment amendment) {
+        if (amendment.blocks.get(0).type == Block.Type.PROVISION) {
+            throw new CannotApply("the part has no heading");
+        }
+        List<Block> blocks = new ArrayList<>(amendment.blocks);
+        blocks.add(0, Block.heading(new Unit("Kapittel 1")));
+        List<Chapter> text = readChapter(blocks, "1");
+        mustBeFree(text, law.chapters);
+        for (Chapter part : text) {
+            for (Provision provision : part.provisions) {
+                if (part != text.get(0) && provision == part.provisions.get(0)) {
+                    provision.headingBefore = part.name;
+                }
+                List<Place> place = new ArrayList<>(parent(amendment.operation.place));
+                place.add(new Place(Kind.PARAGRAF, provision.number()));
+                place(provision, place);
+            }
+        }
+    }
+
+    /** The text of a whole chapter: its heading, its §§, and its parts ("I. ...") with theirs. */
+    private static List<Chapter> readChapter(List<Block> blocks, String number) {
+        if (blocks.isEmpty() || !Provision.number(number).equals(NewTexts.chapterNumber(blocks.get(0).text()))) {
+            throw new CannotApply("the chapter's text does not start with its heading");
+        }
+        List<Chapter> out = new ArrayList<>();
+        out.add(new Chapter(blocks.get(0).text().replaceAll("\\s+", " "), 1));
+        for (Block block : blocks.subList(1, blocks.size())) {
+            List<Provision> provisions = out.get(out.size() - 1).provisions;
+            Provision last = provisions.isEmpty() ? null : provisions.get(provisions.size() - 1);
+            if (block.type == Block.Type.PROVISION) {
+                provisions.add(block.provision.copy());
+            } else if (block.lawText || !block.items().isEmpty() && block.text().isEmpty()) {
+                if (last == null) {
+                    throw new CannotApply("text before the first § of the chapter");
+                }
+                NewTexts.addUnit(last.ledd, block.unit);
+            } else if (block.text().length() < 200 && block.items().isEmpty() && (last == null || !last.ledd.isEmpty())) {
+                Chapter part = new Chapter(block.text().replaceAll("\\s+", " "), 2);
+                part.parent = out.get(0);
+                out.add(part);
+            } else {
+                throw new CannotApply("a text in the chapter that is neither a heading nor a ledd");
+            }
+        }
+        for (Chapter chapter : out) {
+            for (Provision provision : chapter.provisions) {
+                if (provision.ledd.isEmpty()) {
+                    throw new CannotApply(provision.name + " has no text");
+                }
+                provision.ledd.forEach(l -> l.outsideLedd = false);
+            }
+        }
+        return out;
+    }
+}

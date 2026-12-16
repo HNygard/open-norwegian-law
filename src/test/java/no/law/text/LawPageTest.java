@@ -1,0 +1,56 @@
+package no.law.text;
+
+import org.junit.jupiter.api.Test;
+
+import java.util.Arrays;
+import java.util.stream.Collectors;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNull;
+
+public class LawPageTest {
+    private static StructuredLaw law(String body) {
+        return LawPage.read("<div id='documentMeta'><h1>Lov om testing</h1></div><div id='documentBody'>" + body + "</div>").law("LOV-1990-02-01-7");
+    }
+
+    private static String provision(String content) {
+        return "<div class='paragraf' data-name='§5'><span class='paragrafValue'>§ 5</span>" + content + "</div>";
+    }
+
+    /** Laws of the 1990s: the title of a § is the first paragraph in it. */
+    @Test
+    void titleSetAsParagraph() {
+        Provision provision = law(provision("<p class='marg'>Formål</p><p class='morTag_a'>En.</p><p class='morTag_a'>To.</p>")).provision("5");
+        assertEquals("§ 5. Formål", provision.toString());
+        assertEquals(Arrays.asList("En.", "To."), provision.ledd.stream().map(Unit::allText).collect(Collectors.toList()));
+    }
+
+    @Test
+    void firstSentenceIsNotATitle() {
+        Provision provision = law(provision("<p class='marg'>Dette gjelder.</p><p class='morTag_a'>En.</p>")).provision("5");
+        assertEquals("§ 5", provision.toString());
+        assertEquals(2, provision.ledd.size());
+    }
+
+    @Test
+    void chaptersInChapters() {
+        StructuredLaw law = law("<div class='kapittel'><h2>Kapittel 1. Først</h2><div class='kapittel'><h3>I. Del</h3>"
+                + provision("<p class='morTag_a'>En.</p>") + "</div></div><div class='kapittel'><h2>Kapittel 2. Sist</h2><p>Tekst.</p></div>");
+        assertEquals(Arrays.asList("Kapittel 1. Først 0 null", "I. Del 1 Kapittel 1. Først", "Kapittel 2. Sist 0 null"), law.chapters.stream()
+                .map(c -> c.name + " " + c.provisions.size() + " " + (c.parent == null ? null : c.parent.name)).collect(Collectors.toList()));
+        assertEquals("Tekst.", law.chapters.get(2).texts.get(0).text);
+    }
+
+    @Test
+    void emptyHeading() {
+        StructuredLaw law = law("<div class='kapittel'><h2> </h2>" + provision("<p class='morTag_a'>En.</p>") + "</div>");
+        assertNull(law.chapters.get(0).name);
+        assertEquals("En.", law.provision("5").ledd.get(0).text);
+    }
+
+    @Test
+    void sentences() {
+        assertEquals(Arrays.asList("Se nr. 5 og jf. § 3 bokstav a.", "Kongen gir forskrift 13. mai mv. (loven).", "I 2020.", "Slutt"),
+                Sentences.split("Se nr. 5 og jf. § 3 bokstav a. Kongen gir forskrift 13. mai mv. (loven). I 2020. Slutt"));
+    }
+}

@@ -1,0 +1,264 @@
+package no.law.amendment;
+
+import no.law.amendment.Operation.Action;
+import no.law.amendment.Place.Kind;
+import no.law.text.Provision;
+import no.law.text.Sentences;
+import no.law.text.Unit;
+
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Comparator;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.TreeMap;
+import java.util.function.Consumer;
+import java.util.regex.Pattern;
+import java.util.stream.Collectors;
+
+/** The ledd of a §, the items of a ledd or the sentences of a text: a list where each has a number. */
+final class Siblings {
+    private static final class Numbered {
+        final String number;
+        final Unit unit;
+
+        Numbered(String number, Unit unit) {
+            this.number = number;
+            this.unit = unit;
+        }
+    }
+
+    private final Kind kind;
+    /** "§ 5 ledd 2", for the reasons */
+    private final String where;
+    private final List<Numbered> list;
+    /** Puts the changed list back where it came from. */
+    private final Consumer<List<Numbered>> store;
+
+    private Siblings(Kind kind, String where, List<Numbered> list, Consumer<List<Numbered>> store) {
+        this.kind = kind;
+        this.where = where;
+        this.list = list;
+        this.store = store;
+    }
+
+    // ---- Where the lists are
+
+    static Siblings ledd(Provision provision, String where) {
+        if (provision.ledd.stream().anyMatch(l -> l.outsideLedd)) {
+            throw new CannotApply(where + " has text between its ledd");
+        }
+        return new Siblings(Kind.LEDD, where, counted(provision.ledd), changed -> provision.ledd = units(changed));
+    }
+
+    /** Older laws: "nr. 2" is a ledd with its own number. */
+    static Siblings numberedLedd(Provision provision, String where) {
+        return new Siblings(Kind.NR, where, byMarker(provision.ledd), changed -> provision.ledd = withMarkers(changed));
+    }
+
+    static Siblings items(Unit unit, Kind kind, String where) {
+        return kind == Kind.STREKPUNKT
+                ? new Siblings(kind, where, counted(unit.items), changed -> unit.items = units(changed))
+                : new Siblings(kind, where, byMarker(unit.items), changed -> unit.items = withMarkers(changed));
+    }
+
+    static Siblings sentences(Unit unit, String where) {
+        if (unit.after != null) {
+            throw new CannotApply(where + " goes on after its list");
+        }
+        List<Numbered> sentences = counted(Sentences.split(unit.text).stream().map(Unit::new).collect(Collectors.toList()));
+        Unit lastBefore = sentences.isEmpty() ? null : sentences.get(sentences.size() - 1).unit;
+        return new Siblings(Kind.PUNKTUM, where, sentences, changed -> {
+            if (changed.isEmpty()) {
+                throw new CannotApply(where + " would be empty");
+            }
+            Unit last = changed.get(changed.size() - 1).unit;
+            if (unit.hasMore() && last != lastBefore) {
+                throw new CannotApply("the sentence has a list");
+            }
+            if (changed.stream().anyMatch(n -> n.unit != last && n.unit.hasMore())) {
+                throw new CannotApply("a list in the middle of " + where);
+            }
+            unit.text = changed.stream().map(n -> n.unit.text).collect(Collectors.joining(" "));
+            if (last.hasMore()) {
+                unit.items = last.items;
+                unit.table = last.table;
+                unit.after = last.after;
+            }
+        });
+    }
+
+    private static List<Numbered> counted(List<Unit> units) {
+        List<Numbered> out = new ArrayList<>();
+        units.forEach(u -> out.add(new Numbered(String.valueOf(out.size() + 1), u)));
+        return out;
+    }
+
+    private static List<Numbered> byMarker(List<Unit> units) {
+        return units.stream().map(u -> new Numbered(Provision.number(u.marker), u)).collect(Collectors.toList());
+    }
+
+    private static List<Unit> units(List<Numbered> list) {
+        return list.stream().map(n -> n.unit).collect(Collectors.toList());
+    }
+
+    private static List<Unit> withMarkers(List<Numbered> list) {
+        for (Numbered n : list) {
+            if (!Provision.number(n.unit.marker).equals(n.number)) {
+                n.unit.marker = n.number;
+            }
+        }
+        return units(list);
+    }
+
+    // ---- Finding and changing
+
+    private String resolve(String value) {
+        if (!value.equals("siste")) {
+            return Provision.number(value);
+        }
+        if (list.isEmpty()) {
+            throw new CannotApply(where + " has no " + kind.text);
+        }
+        return list.get(list.size() - 1).number;
+    }
+
+    private CannotApply missing(String number) {
+        return new CannotApply(where + " has no " + kind.text + " " + number);
+    }
+
+    Unit get(String value) {
+        String number = resolve(value);
+        List<Unit> found = list.stream().filter(n -> n.number.equals(number)).map(n -> n.unit).collect(Collectors.toList());
+        if (found.isEmpty()) {
+            throw missing(value);
+        }
+        if (found.size() > 1) {
+            throw new CannotApply(where + " has several " + kind.text + " " + value);
+        }
+        return found.get(0);
+    }
+
+    /** All the changes of one announcement to this list, read together. */
+    void change(List<Amendment> amendments) {
+        Map<String, Unit> old = new LinkedHashMap<>();
+        list.forEach(n -> old.put(n.number, n.unit));
+        if (old.size() != list.size()) {
+            throw new CannotApply(where + " has the same " + kind.text + " twice");
+        }
+        Map<String, String> moved = new LinkedHashMap<>();
+        Set<String> gone = new HashSet<>();
+        for (Amendment amendment : amendments) {
+            String at = resolve(LawEditor.last(amendment.operation.place).value);
+            if (amendment.operation.action == Action.RENUMBER) {
+                moved.put(at, Provision.number(LawEditor.last(amendment.operation.to).value));
+            } else if (amendment.operation.action == Action.REPEAL) {
+                if (!old.containsKey(at)) {
+                    throw missing(at);
+                }
+                gone.add(at);
+            }
+        }
+        moved.keySet().stream().filter(at -> !old.containsKey(at)).findFirst().ifPresent(at -> {
+            throw missing(at);
+        });
+        boolean isCounted = kind == Kind.LEDD || kind == Kind.PUNKTUM || kind == Kind.STREKPUNKT;
+        Map<String, Unit> texts = new LinkedHashMap<>();
+        Set<String> replaced = new HashSet<>();
+        for (Amendment amendment : amendments) {
+            if (!amendment.hasNewText()) {
+                continue;
+            }
+            String value = LawEditor.last(amendment.operation.place).value;
+            boolean newLast = isCounted && value.equals("siste") && amendment.operation.action == Action.INSERT;
+            String at = newLast ? String.valueOf(list.size() + 1) : resolve(value);
+            if (texts.put(at, amendment.unit.copy()) != null) {
+                throw new CannotApply("two texts for " + kind.text + " " + at);
+            }
+            if (amendment.operation.action == Action.REPLACE) {
+                replaced.add(at);
+                if (!old.containsKey(at) && !moved.containsValue(at)) {
+                    throw missing(at);
+                }
+                if (old.containsKey(at) && !moved.containsKey(at)) {
+                    gone.add(at); // the new text takes its place
+                }
+            }
+        }
+        store.accept(isCounted ? byPosition(old, moved, gone, texts, replaced) : byNumber(old, moved, gone, texts));
+    }
+
+    /** Bokstav and nr carry their own number. */
+    private List<Numbered> byNumber(Map<String, Unit> old, Map<String, String> moved, Set<String> gone, Map<String, Unit> texts) {
+        Map<String, Unit> out = new LinkedHashMap<>();
+        moved.forEach((at, to) -> {
+            if (!texts.containsKey(to)) { // "blir nr. 7 og skal lyde": the new text is all of it
+                out.put(to, old.get(at));
+            }
+        });
+        old.forEach((at, unit) -> {
+            if (!moved.containsKey(at) && !gone.contains(at)) {
+                if (out.containsKey(at) || texts.containsKey(at)) {
+                    throw new CannotApply("there is a " + kind.text + " " + at + " already");
+                }
+                out.put(at, unit);
+            }
+        });
+        out.putAll(texts);
+        return order(old.keySet(), out.keySet(), !moved.isEmpty()).stream().map(n -> new Numbered(n, out.get(n))).collect(Collectors.toList());
+    }
+
+    /** The old order is kept, and each new number comes after the last lower one. */
+    private static List<String> order(Collection<String> old, Set<String> all, boolean hasMoves) {
+        List<String> order = old.stream().filter(all::contains).collect(Collectors.toCollection(ArrayList::new));
+        Set<String> added = new LinkedHashSet<>(all);
+        added.removeAll(order);
+        added.stream().sorted(NumberOrder.PLAIN).forEach(number -> {
+            int at = order.size();
+            while (at > 0 && NumberOrder.PLAIN.compare(order.get(at - 1), number) >= 0) {
+                at--;
+            }
+            order.add(at, number);
+        });
+        if (hasMoves) { // the moved ones are out of their old order
+            order.sort(NumberOrder.PLAIN);
+        }
+        return order;
+    }
+
+    /**
+     * Ledd, punktum and strekpunkt are counted: what stays keeps its order around the new texts, and "nåværende annet
+     * ledd blir tredje ledd" is checked against that.
+     */
+    private List<Numbered> byPosition(Map<String, Unit> old, Map<String, String> moved, Set<String> gone, Map<String, Unit> texts, Set<String> replaced) {
+        List<String> stays = old.keySet().stream().filter(at -> !gone.contains(at)).collect(Collectors.toList());
+        moved.forEach((at, to) -> {
+            if (texts.containsKey(to) && !to.equals(at) && replaced.contains(to) && !old.containsKey(to)) {
+                stays.remove(at); // "blir tredje ledd og skal lyde:"
+            }
+        });
+        int size = stays.size() + texts.size();
+        TreeMap<Integer, Unit> out = new TreeMap<>(Comparator.naturalOrder());
+        texts.forEach((at, unit) -> {
+            if (!Pattern.matches("\\d{1,4}", at) || Integer.parseInt(at) < 1 || Integer.parseInt(at) > size) {
+                throw missing(at);
+            }
+            out.put(Integer.parseInt(at), unit);
+        });
+        int position = 1;
+        for (String at : stays) {
+            while (out.containsKey(position)) {
+                position++;
+            }
+            if (moved.containsKey(at) && !moved.get(at).equals(String.valueOf(position))) {
+                throw new CannotApply(kind.text + " " + at + " became " + position + ", not " + moved.get(at));
+            }
+            out.put(position, old.get(at));
+        }
+        return out.entrySet().stream().map(e -> new Numbered(String.valueOf(e.getKey()), e.getValue())).collect(Collectors.toList());
+    }
+}
