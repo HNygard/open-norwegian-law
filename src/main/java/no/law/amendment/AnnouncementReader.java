@@ -1,0 +1,543 @@
+package no.law.amendment;
+
+import no.law.amendment.Announcement.InForce;
+import no.law.amendment.Announcement.Unknown;
+import no.law.amendment.Operation.Action;
+import no.law.amendment.Place.Kind;
+import no.law.text.Block;
+import no.law.text.LawIds;
+import no.law.text.LawPage;
+import no.law.text.Provision;
+import no.law.text.Sentences;
+import no.law.text.Unit;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import java.util.stream.Collectors;
+
+/**
+ * Reads an announced law and gives what it changes in other laws: which law, which place, which text, and when.
+ * <p>
+ * Rules only. A line that looks like an instruction and is not fully understood, or whose text does not fit its
+ * places, goes to {@link Announcement#unknown} with the reason.
+ * <p>
+ * Newer pages also have Lovdata's machine-readable targets. They are not used: older pages lack them, and they are
+ * what the rules can be compared with.
+ */
+public class AnnouncementReader {
+    private static final int FLAGS = Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS;
+
+    private static Pattern pattern(String regex) {
+        return Pattern.compile(regex, FLAGS);
+    }
+
+    private static final String INSTRUCTION = "\\b(?:skal lyde|skal lyda|skal heite|skal ha følgende|oppheves|vert oppheva|blir oppheva"
+            + "|opphevast|utgår|går ut|endres|endrast|vert endra|blir endra|tilføyes|tilføyast|blir ny|vert ny|erstattes|føyes)\\b";
+    private static final Pattern LIKE_INSTRUCTION = pattern(INSTRUCTION + "|\\blyd[ea]\\b.{0,20}:$");
+    private static final Pattern STARTS_LIKE_INSTRUCTION = Pattern.compile("^(?:I\\s|§|Ny|Nå|No|Kap|Overskr|Endring)");
+    private static final Pattern MOVE = pattern("^(?:§[^.]{1,60})?(?:nåværende|noverande|nåverende|någjeldende|någjeldande|gjeldende)"
+            + "\\s.{2,200}\\s(?:blir|vert|flytt\\w+)\\s");
+    /** "1. ", "a) " in front of a line. */
+    private static final Pattern NUMBERED = pattern("^\\s*(?:\\(?\\d{1,3}[.)]|[a-zæøå]\\))\\s+");
+    /** "... gjøres følgende endringer:" */
+    private static final Pattern OPENING = pattern(
+            "(?:(?:gjøres|gjerast|gjer\\s+ein|(?:blir|vert)\\s+(?:det\\s+)?gjort|foretas|skal)\\s+(?:det\\s+)?(?:\\w+\\s+)?"
+                    + "(?:følgende|følgjande|følgande|disse|desse|denne|slike?)(?:\\s+(?:endring\\w*|føresegn\\w*|bestemmelse\\w*|paragraf\\w*))?"
+                    + "(?:\\s+(?:lyde|lyda|gjøres|gjerast))?(?:\\s+slik)?"
+                    + "|(?:endres|endrast|(?:blir|vert)\\s+endr[ae])\\s+(?:slik|som\\s+følg\\w+))\\s*:?\\s*$");
+    private static final Pattern LISTS_PROVISIONS = pattern("lyd[ea]|føresegn|bestemmelse|paragraf");
+    private static final Pattern REPEALED = pattern("(?<!\\w)(?:oppheves|opphevast|opph[ae]ves|(?:blir|vert|er)\\s+(?:\\w+\\s+)?opphev[ae]t?)(?!\\w)");
+    private static final Pattern NOT_THE_LAW_ITSELF = pattern("(?:endring\\w*|tillegg|opphevelse\\w*|oppheving\\w*|gjennomføring\\w*)\\s+(?:i|av|til)\\s+$"
+            + "|vedtatt\\s+(?:ved|i)\\s+$");
+    private static final Pattern OTHER_THAN_LAWS = pattern("(?:forskrift|vedtak|tillatelse)\\w*\\s+(?:gitt|fastsatt|som)");
+    /** "oppheves kapittel 5 i lov ...", "I lov ... oppheves del II" */
+    private static final Pattern PART_REPEALED = pattern("\\boppheves\\s+(?:i\\s+)?(?:\\w+\\s+)?(?:kapittel|kap|avsnitt|del|nr|ledd|punktum)(?!\\w)"
+            + "|\\boppheves\\s+i\\s+avsnitt\\b");
+    /** "Fjerde ledd vedtatt ved lov 6. juni 2003 nr. 39 oppheves." */
+    private static final Pattern ADDED_BY_LAW = pattern("\\bvedtatt\\s+(?:ved|i)\\s+lov\\b");
+    private static final Pattern REPEALED_LIST = pattern("^(?:Følgende|Følgjande|Disse|Desse)\\s+lov(?:er|ar|bestemmelser)\\b");
+    private static final Pattern THIS_LAW_REPEALED = Pattern.compile("^(?:Loven|Lova)\\s+(?:oppheves|(?:blir|vert)\\s+opph[ae]v[ae]t?)\\.?$");
+    private static final Pattern LAW_BY_NAME = pattern("^(?:I\\s+)?((?:[\\w-]+\\s+){0,4}?[\\w-]*(?:loven|lova))"
+            + "(?=\\s+(?:§|skal|gjøres|gjerast|blir|vert|kap))");
+    private static final Pattern INSTRUCTION_START = pattern("(?<!\\w)(?:skal|oppheves|kapittel|nytt?|nye)(?!\\w)|§+");
+    private static final Pattern SENTENCE_OR_COLON = Pattern.compile("[a-zæøå]\\.\\s+[A-ZÆØÅ]|:$");
+    private static final Pattern TEXT_ON_SAME_LINE = Pattern.compile("^(.{3,200}?(?<!\\w)(?:lyde|lyda)(?:\\s+slik)?\\s*:)\\s+(\\S.*)$",
+            Pattern.UNICODE_CHARACTER_CLASS);
+    private static final Pattern PROVISION_HEADER = Pattern.compile("^§\\s*(\\d[\\d-]*(?:\\s?[a-zæøå](?!\\w))?)\\.?\\s+([A-ZÆØÅ(].*)$",
+            Pattern.UNICODE_CHARACTER_CLASS);
+    private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+\\b");
+
+    private static final Pattern IN_FORCE = pattern("\\b(?:tre[r]?|sett?es|tek|tar|ta)\\b.{0,60}?\\b(?:i\\s+kraft|til\\s+å\\s+gjelde?)"
+            + "|\\b(?:gjelder|gjeld)\\s+(?:fra|frå|straks)");
+    private static final Pattern IN_FORCE_START = pattern("^(?:Loven|Lova|Denne\\s+lov(?:en|a)?|Endrings?lov(?:en|a)"
+            + "|Endring(?:en|a|ene|ane)|Del|Resten|For\\s+øvrig)\\b");
+    private static final Pattern IN_FORCE_PARTS = Pattern.compile(
+            "\\b(?:under|i\\s+del|del|avsnitt|romertall)\\s+([IVXL]+(?:(?:\\s*,\\s*|\\s+og\\s+)[IVXL]+)*)(?!\\w)", Pattern.UNICODE_CHARACTER_CLASS);
+    private static final Pattern IN_FORCE_PARTLY = pattern("§|kapit|med\\s+unntak|med\\s+mindre|for\\s+øvrig|resten|med\\s+virkning\\s+(?!fra)");
+    private static final Pattern DECIDED_BY = Pattern.compile("\\b(Kongen|departementet)\\s+(?:bestemme|fastset|fastsett|avgjer)");
+    private static final Pattern AT_ONCE = Pattern.compile("\\b(?:straks|med\\s+en\\s+gang|med\\s+ein\\s+gong)\\b");
+
+    private enum Listing {
+        NONE,
+        /** Whole §§ follow. */
+        PROVISIONS,
+        /** Laws that are repealed follow. */
+        REPEALED_LAWS
+    }
+
+    /** An instruction, and the text that follows it. */
+    private static final class Open {
+        final String part;
+        final String lawId;
+        final String line;
+        final List<Operation> operations;
+        final boolean listed;
+        final List<Block> blocks = new ArrayList<>();
+        String why;
+
+        Open(String part, String lawId, String line, List<Operation> operations, boolean listed, String why) {
+            this.part = part;
+            this.lawId = lawId;
+            this.line = line;
+            this.operations = operations;
+            this.listed = listed;
+            this.why = why;
+        }
+
+        boolean wantsText() {
+            return why != null || operations.stream().anyMatch(o -> o.action == Action.REPLACE || o.action == Action.INSERT);
+        }
+
+        boolean isAbout(Kind... kinds) {
+            return operations.stream().anyMatch(o -> Arrays.asList(kinds).contains(last(o.place).kind));
+        }
+    }
+
+    private final Announcement out;
+    private final Map<String, String> lawNames;
+    /** The law every part is about, unless the part names another. */
+    private String onlyLaw;
+    private String lawId;
+    private String part;
+    private List<Place> context = Collections.emptyList();
+    private Listing listing = Listing.NONE;
+    private Open open;
+
+    private AnnouncementReader(Announcement out, Map<String, String> lawNames) {
+        this.out = out;
+        this.lawNames = lawNames;
+        this.onlyLaw = onlyLaw(out);
+        this.lawId = onlyLaw;
+    }
+
+    /**
+     * @param lawId    the announced law, "LOV-1999-12-10-83"
+     * @param lawNames "straffeloven" to "LOV-2005-05-20-28", for the laws an announcement calls by name only
+     */
+    public static Announcement read(LawPage page, String lawId, Map<String, String> lawNames) {
+        AnnouncementReader reader = new AnnouncementReader(new Announcement(lawId, page.getTitle(), page.getChangedLaws()), lawNames);
+        page.blocks(AnnouncementReader::changesLaw).forEach(reader::readBlock);
+        reader.close();
+        return reader.out;
+    }
+
+    /** The one law an amending law is about, for lines that do not say which. */
+    private static String onlyLaw(Announcement announcement) {
+        Set<String> named = new HashSet<>();
+        Matcher law = LawIds.LAW.matcher(announcement.title);
+        while (law.find()) {
+            named.add(LawIds.id(law));
+        }
+        if (named.size() == 1 && announcement.title.toLowerCase().contains("endring")) {
+            return named.iterator().next();
+        }
+        List<String> listed = announcement.changedLaws.stream().filter(id -> id.startsWith("LOV-")).collect(Collectors.toList());
+        return listed.size() == 1 ? listed.get(0) : null;
+    }
+
+    /** "I lov 5. mai 1999 nr. 1 ... :" and the like: a law named, and something done to it. */
+    private static boolean changesLaw(String text) {
+        String line = oneLine(text);
+        line = line.length() > 500 ? line.substring(0, 500) : line;
+        Matcher law = findLaw(line);
+        return law != null && law.start() < 60
+                && (OPENING.matcher(line).find() || text.length() < 500 && LIKE_INSTRUCTION.matcher(line).find());
+    }
+
+    private static Matcher findLaw(String text) {
+        Matcher law = LawIds.LAW.matcher(text);
+        if (law.find()) {
+            return law;
+        }
+        law = LawIds.LAW_WITH_NAME.matcher(text);
+        return law.find() ? law : null;
+    }
+
+    /** A law named first in the text. */
+    private static Matcher startsWithLaw(String text) {
+        for (Pattern pattern : new Pattern[]{LawIds.LAW, LawIds.LAW_WITH_NAME}) {
+            Matcher law = pattern.matcher(text);
+            if (law.lookingAt()) {
+                return law;
+            }
+        }
+        return null;
+    }
+
+    private static String oneLine(String text) {
+        return text.replaceAll("\\s+", " ").trim();
+    }
+
+    private static String withoutNumber(String text) {
+        return NUMBERED.matcher(text).replaceFirst("");
+    }
+
+    private static Place last(List<Place> place) {
+        return place.get(place.size() - 1);
+    }
+
+    private static List<Operation> operations(String line, List<Place> context) {
+        return InstructionReader.read(line, context).orElse(Collections.emptyList());
+    }
+
+    // ---- The open instruction
+
+    private void start(String line, List<Operation> operations, boolean listed, String why) {
+        close();
+        open = new Open(part, lawId, line, operations, listed, why);
+        Operation last = operations.isEmpty() ? null : operations.get(operations.size() - 1);
+        context = last == null ? Collections.emptyList() : last.to != null ? last.to : last.place;
+    }
+
+    private void startUnknown(String line, String why) {
+        start(line, Collections.emptyList(), false, why);
+    }
+
+    private void close() {
+        Open done = open;
+        open = null;
+        if (done == null) {
+            return;
+        }
+        List<Amendment> amendments = done.operations.stream().filter(o -> o.action != Action.CONTEXT)
+                .map(o -> new Amendment(done.part, done.lawId, o, done.line, done.listed)).collect(Collectors.toList());
+        List<Amendment> wanting = amendments.stream().filter(Amendment::hasNewText).collect(Collectors.toList());
+        if (done.why == null && done.lawId == null) {
+            done.why = "which law?";
+        }
+        if (done.why == null && !wanting.isEmpty()) {
+            try {
+                NewTexts.assign(wanting, done.blocks);
+            } catch (NotUnderstood e) {
+                done.why = e.getMessage();
+            }
+        }
+        if (done.why == null) {
+            out.amendments.addAll(amendments);
+        } else {
+            out.unknown.add(new Unknown(done.part, done.lawId, done.line, done.why, done.blocks.stream()
+                    .map(b -> b.type == Block.Type.PROVISION ? b.provision.toString() : b.unit.allText()).collect(Collectors.joining("\n"))));
+        }
+    }
+
+    /** An instruction waits for its first text. */
+    private boolean awaitsText() {
+        return open != null && open.blocks.isEmpty() && open.wantsText();
+    }
+
+    private boolean takesText() {
+        return open != null && (!open.blocks.isEmpty() || awaitsText());
+    }
+
+    // ---- The blocks of the page
+
+    private void readBlock(Block block) {
+        switch (block.type) {
+            case PART:
+                readPart(block.name);
+                break;
+            case OWN_PROVISION:
+                close();
+                out.newLaw = true;
+                break;
+            case PROVISION:
+                readProvision(block);
+                break;
+            default:
+                readLine(block);
+        }
+    }
+
+    /** A part ends the one before, unless it is a heading inside a chapter that is quoted. */
+    private void readPart(String name) {
+        if (takesText() && !PART_NUMBER.matcher(name).find() && open.isAbout(Kind.KAPITTEL, Kind.AVSNITT)) {
+            open.blocks.add(Block.heading(new Unit(name)));
+            return;
+        }
+        close();
+        part = name.isEmpty() ? part : name;
+        context = Collections.emptyList();
+        listing = Listing.NONE;
+        lawId = onlyLaw;
+        if (!name.isEmpty()) {
+            readLawLine(name.replaceFirst("^[IVXL]+\\.?\\s+", ""));
+        }
+    }
+
+    private void readProvision(Block block) {
+        if (takesText() && (listing != Listing.PROVISIONS || awaitsText())) {
+            open.blocks.add(block);
+        } else if (listing == Listing.PROVISIONS && lawId != null) {
+            Place place = new Place(Kind.PARAGRAF, block.provision.number());
+            start(block.provision.name, Collections.singletonList(Operation.of(Action.REPLACE, Collections.singletonList(place))), true, null);
+            open.blocks.add(block);
+        } else {
+            close();
+            out.newLaw = true;
+        }
+    }
+
+    private void readLine(Block block) {
+        String text = oneLine(block.text());
+        boolean isShort = text.length() < 600;
+        boolean hasList = !block.items().isEmpty();
+        if (block.lawText && awaitsText()) {
+            open.blocks.add(block);
+            return;
+        }
+        if (isShort && !block.lawText && hasList && text.endsWith(":")) { // the list is the instruction's text
+            readLine(Block.text(new Unit(text), false));
+            Unit list = block.unit.copy();
+            list.text = "";
+            readLine(Block.text(list, true));
+            return;
+        }
+        if (isShort && !hasList && readInstruction(block, text)) {
+            return;
+        }
+        if (!awaitsText() && IN_FORCE_START.matcher(text).find() && IN_FORCE.matcher(text).find()) {
+            close();
+            readInForce(text);
+        } else if (isShort && !block.lawText && !hasList
+                && (LIKE_INSTRUCTION.matcher(text).find() || MOVE.matcher(text).find())
+                && (text.endsWith(":") || STARTS_LIKE_INSTRUCTION.matcher(text).find())) {
+            startUnknown(text, "not understood");
+        } else if (takesText()) {
+            open.blocks.add(block);
+        }
+    }
+
+    /** Gives true when the line was an instruction, or said which law the next ones are about. */
+    private boolean readInstruction(Block block, String text) {
+        if (!block.lawText && ADDED_BY_LAW.matcher(text).find() && REPEALED.matcher(text).find()) {
+            startUnknown(text, "which of them?");
+            return true;
+        }
+        if (readRepealedPart(text)) {
+            return true;
+        }
+        List<String> repealed = repealedLaws(text);
+        if (!repealed.isEmpty()) {
+            repealLaws(text, repealed);
+            return true;
+        }
+        if (REPEALED_LIST.matcher(text).find() && REPEALED.matcher(text).find()) {
+            close();
+            listing = Listing.REPEALED_LAWS;
+            return true;
+        }
+        if (listing == Listing.REPEALED_LAWS && readRepealedListItem(block, text)) {
+            return true;
+        }
+        if (lawId != null && THIS_LAW_REPEALED.matcher(text).find()) {
+            repealLaws(text, Collections.singletonList(lawId));
+            return true;
+        }
+        boolean awaitsLawTitle = awaitsText() && open.isAbout(Kind.TITTEL);
+        if (!awaitsLawTitle && (readLawLine(text) || readLawHeading(text))) {
+            return true;
+        }
+        if (!block.lawText && readWithTextOnSameLine(text)) {
+            return true;
+        }
+        List<Operation> operations = operations(withoutNumber(text), context);
+        if (!operations.isEmpty()) {
+            start(text, operations, false, null);
+        }
+        return !operations.isEmpty();
+    }
+
+    // ---- Which law
+
+    /** A line that says which law, maybe with the instruction in it. */
+    private boolean readLawLine(String text) {
+        String bare = withoutNumber(text);
+        Matcher law = findLaw(bare);
+        String name = null;
+        if (law == null || law.start() > 60) {
+            law = LAW_BY_NAME.matcher(bare);
+            if (!law.find()) {
+                return false;
+            }
+            name = law.group(1).toLowerCase().replaceFirst("^i\\s+", "");
+            if (name.equals("loven") || name.equals("lova")) {
+                return false;
+            }
+        }
+        String rest = bare.substring(law.end());
+        Matcher opening = OPENING.matcher(rest);
+        boolean opens = opening.find();
+        List<Operation> operations = Collections.emptyList();
+        Matcher start = INSTRUCTION_START.matcher(rest);
+        while (!opens && operations.isEmpty() && start.find()) {
+            operations = operations(rest.substring(start.start()), Collections.emptyList());
+        }
+        if (!opens && operations.isEmpty()) {
+            return false;
+        }
+        close();
+        lawId = name != null ? lawNames.get(name) : LawIds.id(law);
+        if (part == null) { // before part I: for every part that names no other
+            onlyLaw = lawId;
+        }
+        listing = opens && LISTS_PROVISIONS.matcher(opening.group()).find() ? Listing.PROVISIONS : Listing.NONE;
+        context = Collections.emptyList();
+        if (!operations.isEmpty()) {
+            start(text, operations, false, null);
+        }
+        return true;
+    }
+
+    /** "1. Lov 26 mai 1866 om Politivæsenet" alone on its line: the changes after it are in that law. */
+    private boolean readLawHeading(String text) {
+        String bare = withoutNumber(text);
+        Matcher law = startsWithLaw(bare);
+        if (law == null || bare.length() > 300 || LIKE_INSTRUCTION.matcher(bare).find()
+                || SENTENCE_OR_COLON.matcher(bare.substring(law.end())).find()) {
+            return false;
+        }
+        close();
+        lawId = LawIds.id(law);
+        listing = Listing.NONE;
+        context = Collections.emptyList();
+        return true;
+    }
+
+    // ---- Repealed laws
+
+    /** "Fra samme tid oppheves lov ... nr. 9 om ..." */
+    private static List<String> repealedLaws(String text) {
+        List<String> found = new ArrayList<>();
+        for (String sentence : Sentences.split(text)) {
+            if (!REPEALED.matcher(sentence).find() || sentence.contains("§") || OTHER_THAN_LAWS.matcher(sentence).find()) {
+                continue;
+            }
+            Matcher law = LawIds.LAW.matcher(sentence);
+            while (law.find()) {
+                if (!NOT_THE_LAW_ITSELF.matcher(sentence.substring(0, law.start())).find()) {
+                    found.add(LawIds.id(law));
+                }
+            }
+        }
+        return found;
+    }
+
+    /** Not the whole law, and the rules do not read which part when the law's name is in between. */
+    private boolean readRepealedPart(String text) {
+        for (String sentence : Sentences.split(text)) {
+            Matcher law = LawIds.LAW.matcher(sentence);
+            if (!sentence.contains("§") && PART_REPEALED.matcher(sentence).find() && law.find()) {
+                close();
+                String before = lawId;
+                lawId = LawIds.id(law);
+                startUnknown(text, "which part is repealed?");
+                close();
+                lawId = before;
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private void repealLaws(String text, List<String> lawIds) {
+        close();
+        lawIds.forEach(id -> out.amendments.add(
+                new Amendment(part, id, Operation.of(Action.REPEAL_LAW, Collections.emptyList()), text, false)));
+    }
+
+    private boolean readRepealedListItem(Block block, String text) {
+        Matcher law = startsWithLaw(withoutNumber(text));
+        boolean opens = OPENING.matcher(text).find();
+        int provision = text.indexOf('§');
+        if (law != null && !opens && (provision < 0 || operations(text.substring(provision), Collections.emptyList()).isEmpty())) {
+            if (provision < 0) {
+                repealLaws(text, Collections.singletonList(LawIds.id(law)));
+            } else {
+                startUnknown(text, "which part is repealed?");
+            }
+            return true;
+        }
+        if (law != null || text.endsWith(":") || opens && LawIds.LAW.matcher(text).find()) {
+            listing = Listing.NONE;
+        } else if (block.lawText && !IN_FORCE.matcher(text).find()) {
+            startUnknown(text, "repealed, but not a law with a date");
+            return true;
+        }
+        return false;
+    }
+
+    // ---- Other lines
+
+    /** "§ 5 overskriften skal lyde: § 5. Ny tittel" */
+    private boolean readWithTextOnSameLine(String text) {
+        Matcher matcher = TEXT_ON_SAME_LINE.matcher(text);
+        if (!matcher.find()) {
+            return false;
+        }
+        List<Operation> operations = operations(withoutNumber(matcher.group(1)), context);
+        if (operations.isEmpty()) {
+            return false;
+        }
+        start(matcher.group(1), operations, false, null);
+        Matcher header = PROVISION_HEADER.matcher(matcher.group(2));
+        Kind kind = last(operations.get(operations.size() - 1).place).kind;
+        if ((kind == Kind.PARAGRAF || kind == Kind.OVERSKRIFT) && header.find()) {
+            open.blocks.add(Block.provision(new Provision("§ " + header.group(1), header.group(2))));
+        } else {
+            open.blocks.add(Block.text(new Unit(matcher.group(2)), true));
+        }
+        return true;
+    }
+
+    private void readInForce(String text) {
+        Matcher parts = IN_FORCE_PARTS.matcher(text);
+        List<String> named = parts.find() ? Arrays.asList(parts.group(1).split("\\s*,\\s*|\\s+og\\s+")) : Collections.emptyList();
+        boolean partly = IN_FORCE_PARTLY.matcher(text).find() || !named.isEmpty() && parts.find();
+        InForce inForce = new InForce(part, text, named);
+        out.inForce.add(inForce);
+
+        Set<String> days = new HashSet<>();
+        Matcher day = LawIds.DAY.matcher(LawIds.LAW.matcher(text).replaceAll(""));
+        while (day.find()) {
+            days.add(LawIds.day(day));
+        }
+        Matcher decidedBy = DECIDED_BY.matcher(text);
+        boolean decided = decidedBy.find();
+        boolean atOnce = AT_ONCE.matcher(text).find();
+        if (partly || days.size() + (decided ? 1 : 0) + (atOnce ? 1 : 0) != 1) {
+            return; // more than one thing: for a reader
+        }
+        if (decided) {
+            inForce.decidedBy = decidedBy.group(1);
+        } else { // at once: the day of the law
+            inForce.date = atOnce ? out.lawId.replaceAll("^\\D*(\\d{4}-\\d{2}-\\d{2}).*$", "$1") : days.iterator().next();
+        }
+    }
+}

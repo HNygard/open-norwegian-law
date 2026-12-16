@@ -25,6 +25,14 @@ Package `no.law.amendment`. `InstructionReader` reads one instruction in an amen
 
 Rules only. A line with a word or a combination the rules do not know gives nothing; it is never guessed.
 
+`AnnouncementReader` reads a whole announcement, as https://github.com/HNygard/norsk-lovtidend has the pages
+(`cache/<year>/LTI-lov/*.html`): for each change which law, which place, the new text and when it comes into force.
+
+    AnnouncementReader.read(LawPage.read(html), "LOV-1999-12-10-83", Collections.emptyMap())
+
+What looks like an instruction but is not fully understood, or whose text does not fit its places, is in
+`announcement.unknown` with the reason.
+
 # Heroku
 
 Setup:

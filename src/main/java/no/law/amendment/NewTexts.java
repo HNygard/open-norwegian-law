@@ -1,0 +1,277 @@
+package no.law.amendment;
+
+import no.law.amendment.Place.Kind;
+import no.law.text.Block;
+import no.law.text.Provision;
+import no.law.text.Sentences;
+import no.law.text.Unit;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+import java.util.Objects;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import java.util.stream.Collectors;
+
+/** Gives each place in an instruction its part of the text that follows. One text for each place, or none at all. */
+final class NewTexts {
+    private static final int FLAGS = Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS;
+
+    private NewTexts() {
+    }
+
+    /**
+     * @param amendments those of one instruction that have a new text
+     * @throws NotUnderstood when the text does not fit the places
+     */
+    static void assign(List<Amendment> amendments, List<Block> blocks) {
+        if (blocks.isEmpty()) {
+            throw new NotUnderstood(amendments.size() + " places, no text");
+        }
+        Kind first = last(amendments.get(0)).kind;
+        if (first == Kind.KAPITTEL || first == Kind.AVSNITT) {
+            assignChapters(amendments, blocks);
+        } else if (amendments.stream().allMatch(a -> last(a).kind == Kind.PARAGRAF)) {
+            assignProvisions(amendments, blocks);
+        } else {
+            assignUnits(amendments, blocks);
+        }
+    }
+
+    private static Place last(Amendment amendment) {
+        List<Place> place = amendment.operation.place;
+        return place.get(place.size() - 1);
+    }
+
+    // ---- Chapters and §§
+
+    private static void assignChapters(List<Amendment> amendments, List<Block> blocks) {
+        if (amendments.size() == 1) {
+            amendments.get(0).blocks = blocks;
+            return;
+        }
+        List<Integer> starts = new ArrayList<>();
+        for (Amendment amendment : amendments) {
+            String number = Provision.number(last(amendment).value);
+            int from = starts.isEmpty() ? 0 : starts.get(starts.size() - 1) + 1;
+            int at = from;
+            while (at < blocks.size() && !isHeadingOf(blocks.get(at), number)) {
+                at++;
+            }
+            if (at == blocks.size() || starts.isEmpty() && at != 0) {
+                throw new NotUnderstood("several chapters in one instruction");
+            }
+            starts.add(at);
+        }
+        for (int i = 0; i < amendments.size(); i++) {
+            int end = i + 1 < starts.size() ? starts.get(i + 1) : blocks.size();
+            amendments.get(i).blocks = new ArrayList<>(blocks.subList(starts.get(i), end));
+        }
+    }
+
+    private static boolean isHeadingOf(Block block, String number) {
+        return block.type != Block.Type.PROVISION && !block.lawText && number.equals(chapterNumber(block.text()));
+    }
+
+    private static final Pattern CHAPTER = Pattern.compile("^kap(?:ittel|itel|\\.)?\\s*(\\d+(?:[-–]\\d+)*\\s?(?:[a-zæøå](?!\\w))?|[ivxlc]+(?!\\w))", FLAGS);
+    private static final Pattern NUMBER_FIRST = Pattern.compile("^(\\d+(?:\\s?[a-z])?)\\.?\\s*kap", FLAGS);
+    private static final Pattern ROMAN_ONLY = Pattern.compile("^([IVXLC]+)\\b");
+
+    /** "Kapittel 4. Straff", "Kap. 4", "4. kapittel" and "IV. Straff" give "4", "4", "4" and "iv". Else null. */
+    static String chapterNumber(String name) {
+        for (Pattern pattern : new Pattern[]{CHAPTER, NUMBER_FIRST, ROMAN_ONLY}) {
+            Matcher matcher = pattern.matcher(name == null ? "" : name);
+            if (matcher.find()) {
+                return Provision.number(matcher.group(1));
+            }
+        }
+        return null;
+    }
+
+    private static void assignProvisions(List<Amendment> amendments, List<Block> blocks) {
+        List<Provision> provisions = new ArrayList<>();
+        List<Block> before = new ArrayList<>();
+        for (Block block : blocks) {
+            if (block.type == Block.Type.PROVISION) {
+                Provision provision = new Provision(block.provision.name, block.provision.title);
+                provision.ledd = units(Collections.singletonList(block));
+                provisions.add(provision);
+            } else if (provisions.isEmpty()) {
+                before.add(block);
+            } else { // the ledd may follow the header
+                addUnit(provisions.get(provisions.size() - 1).ledd, block.unit);
+            }
+        }
+        if (provisions.isEmpty() && amendments.size() == 1) {
+            Amendment only = amendments.get(0);
+            only.provision = new Provision("§ " + last(only).value, null);
+            only.provision.ledd = units(blocks);
+            return;
+        }
+        if (!before.isEmpty()) {
+            throw new NotUnderstood("text before the first §");
+        }
+        List<String> wanted = amendments.stream().map(a -> Provision.number(last(a).value)).collect(Collectors.toList());
+        List<String> given = provisions.stream().map(Provision::number).collect(Collectors.toList());
+        if (!wanted.equals(given)) {
+            throw new NotUnderstood("§ " + String.join(", ", wanted) + " wanted, § " + String.join(", ", given) + " given");
+        }
+        for (int i = 0; i < amendments.size(); i++) {
+            amendments.get(i).provision = provisions.get(i);
+        }
+    }
+
+    // ---- Ledd and smaller
+
+    private static final Pattern PROVISION_NUMBER = Pattern.compile("^§\\s*[\\d-]+(?:\\s?[a-zæøå])?\\.\\s*");
+
+    private static void assignUnits(List<Amendment> all, List<Block> blocks) {
+        List<Amendment> amendments = all;
+        List<Block> rest = new ArrayList<>(blocks);
+        Kind first = last(all.get(0)).kind;
+        if (first == Kind.OVERSKRIFT || first == Kind.TITTEL) {
+            Block heading = rest.remove(0);
+            if (heading.type != Block.Type.PROVISION) {
+                all.get(0).unit = new Unit(PROVISION_NUMBER.matcher(heading.text()).replaceFirst(""));
+            } else if (heading.provision.title == null) {
+                throw new NotUnderstood("no heading in the text");
+            } else {
+                all.get(0).unit = new Unit(heading.provision.title);
+                if (!heading.provision.ledd.isEmpty()) {
+                    rest.add(0, heading);
+                }
+            }
+            amendments = all.subList(1, all.size());
+        }
+        List<Unit> units = units(rest);
+        if (amendments.isEmpty()) {
+            if (!units.isEmpty()) {
+                throw new NotUnderstood("more text than the heading");
+            }
+            return;
+        }
+        Kind kind = last(amendments.get(0)).kind;
+        if (amendments.stream().anyMatch(a -> last(a).kind != kind)) {
+            throw new NotUnderstood("several kinds of places");
+        }
+        if (units.isEmpty()) {
+            throw new NotUnderstood(amendments.size() + " places, no text");
+        }
+        List<Unit> texts = units;
+        if (kind == Kind.BOKSTAV || kind == Kind.NR) {
+            texts = items(amendments.stream().map(a -> last(a).value).collect(Collectors.toList()), units);
+        } else if (kind == Kind.PUNKTUM && units.size() == 1) {
+            texts = sentences(units.get(0), amendments.size());
+        } else if (kind == Kind.STREKPUNKT && units.size() == 1 && units.get(0).text.isEmpty()) {
+            texts = units.get(0).items;
+        }
+        if (texts.size() != amendments.size()) {
+            throw misfit(amendments.size(), texts.size());
+        }
+        for (int i = 0; i < amendments.size(); i++) {
+            amendments.get(i).unit = texts.get(i);
+        }
+    }
+
+    private static NotUnderstood misfit(int places, int texts) {
+        return new NotUnderstood(places + " places, " + texts + " texts");
+    }
+
+    /** The ledd in the blocks. */
+    static List<Unit> units(List<Block> blocks) {
+        List<Unit> out = new ArrayList<>();
+        for (Block block : blocks) {
+            if (block.type == Block.Type.PROVISION) {
+                block.provision.ledd.forEach(l -> out.add(asLedd(l)));
+            } else {
+                addUnit(out, block.unit);
+            }
+        }
+        return out;
+    }
+
+    /** A list without a text of its own goes to the ledd before. */
+    static void addUnit(List<Unit> ledd, Unit unit) {
+        Unit last = ledd.isEmpty() ? null : ledd.get(ledd.size() - 1);
+        if (last != null && unit.text.isEmpty() && !unit.items.isEmpty() && last.after == null) {
+            unit.items.forEach(i -> last.items.add(i.copy()));
+        } else {
+            ledd.add(asLedd(unit));
+        }
+    }
+
+    private static Unit asLedd(Unit unit) {
+        Unit copy = unit.copy();
+        copy.outsideLedd = false;
+        return copy;
+    }
+
+    /** The text of each bokstav or nr, by its marker. */
+    private static List<Unit> items(List<String> values, List<Unit> units) {
+        Unit first = units.get(0);
+        if (units.size() == 1 && !first.items.isEmpty() && first.text.isEmpty() && first.after == null) {
+            List<Unit> found = values.stream()
+                    .map(v -> first.items.stream().filter(i -> Provision.number(i.marker).equals(v)).findFirst().orElse(null))
+                    .filter(Objects::nonNull).collect(Collectors.toList());
+            if (found.size() == values.size() && first.items.size() == values.size()) {
+                return found;
+            }
+            if (values.size() == 1 && first.items.size() == 1 && first.items.get(0).marker.equals("-")) {
+                return first.items;
+            }
+            throw new NotUnderstood(String.join(", ", values) + " wanted, "
+                    + first.items.stream().map(i -> i.marker).collect(Collectors.joining(", ")) + " given");
+        }
+        if (values.size() == 1) {
+            // "a) ..." and then more paragraphs, or the text without its marker
+            if (first.text.isEmpty() && first.items.size() == 1 && first.items.get(0).marker.equalsIgnoreCase(values.get(0))) {
+                return Collections.singletonList(chain(first.items.get(0), units.subList(1, units.size())));
+            }
+            if (!first.text.isEmpty()) {
+                return Collections.singletonList(chain(withoutMarker(first, values.get(0)), units.subList(1, units.size())));
+            }
+        } else if (units.size() == values.size() && units.stream().noneMatch(u -> u.text.isEmpty())) {
+            List<Unit> out = new ArrayList<>();
+            for (int i = 0; i < units.size(); i++) {
+                out.add(withoutMarker(units.get(i), values.get(i)));
+            }
+            return out;
+        }
+        throw misfit(values.size(), units.size());
+    }
+
+    private static Unit withoutMarker(Unit unit, String value) {
+        Unit out = unit.copy();
+        out.marker = value;
+        out.text = Pattern.compile("^\\(?" + Pattern.quote(value) + "\\s?[.)]+\\s*", FLAGS).matcher(out.text).replaceFirst("");
+        return out;
+    }
+
+    /** Several paragraphs in one nr or bokstav: the first, then the others after it. */
+    private static Unit chain(Unit first, List<Unit> rest) {
+        Unit out = first.copy();
+        if (!rest.isEmpty()) {
+            if (out.after != null) {
+                throw misfit(1, rest.size() + 1);
+            }
+            out.after = chain(rest.get(0), rest.subList(1, rest.size()));
+        }
+        return out;
+    }
+
+    private static List<Unit> sentences(Unit unit, int count) {
+        if (count == 1) {
+            return Collections.singletonList(unit);
+        }
+        List<Unit> out = Sentences.split(unit.text).stream().map(Unit::new).collect(Collectors.toList());
+        if (out.size() != count) {
+            throw new NotUnderstood(count + " places, " + out.size() + " sentences");
+        }
+        Unit last = out.get(count - 1); // a list belongs to the sentence before it
+        last.items = unit.items;
+        last.table = unit.table;
+        last.after = unit.after;
+        return out;
+    }
+}

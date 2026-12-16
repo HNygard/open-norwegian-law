@@ -14,6 +14,8 @@ public final class Operation {
         RENUMBER,
         /** {@link #oldWords} become {@link #newWords}. */
         REPLACE_WORDS,
+        /** The whole law, so there is no place. */
+        REPEAL_LAW,
         /** Changes nothing, but says where the next instructions are: "I § 5 gjøres følgende endringer:" */
         CONTEXT
     }

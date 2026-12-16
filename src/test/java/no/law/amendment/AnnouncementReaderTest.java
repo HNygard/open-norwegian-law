@@ -1,0 +1,342 @@
+package no.law.amendment;
+
+import no.law.text.Block;
+import no.law.text.LawPage;
+import no.law.text.Unit;
+import org.junit.jupiter.api.Test;
+
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
+import java.util.function.Function;
+import java.util.stream.Collectors;
+
+import static no.law.amendment.Pages.changes;
+import static no.law.amendment.Pages.page;
+import static no.law.amendment.Pages.read;
+import static no.law.amendment.Pages.real;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+public class AnnouncementReaderTest {
+    // ---- Real announcements
+
+    @Test
+    void realOneSentence() {
+        Announcement a = real("LOV-1999-12-10-83");
+        assertUnknown(a);
+        assertAmendments(a, "LOV-1981-03-13-6: replace § 16/ledd 1/punktum 1");
+        Amendment only = a.amendments.get(0);
+        assertEquals("I", only.part);
+        assertEquals("§ 16 første ledd første punktum skal lyde:", only.instruction);
+        assertTrue(only.unit.text.startsWith("I tillatelse etter loven eller forskrift"), only.unit.text);
+        assertInForce(a, "II: 2000-01-01");
+    }
+
+    @Test
+    void realRepealAndRenumber() {
+        Announcement a = real("LOV-2004-12-10-78");
+        assertUnknown(a);
+        assertEquals(Arrays.asList(
+                "I LOV-1975-06-13-35: replace § 3/bokstav c/ledd 5",
+                "II LOV-1975-06-13-35: repeal § 3/bokstav c/ledd 6",
+                "II LOV-1975-06-13-35: repeal § 3/bokstav c/ledd 7",
+                "II LOV-1975-06-13-35: renumber § 3/bokstav c/ledd 8 -> § 3/bokstav c/ledd 6",
+                "II LOV-1975-06-13-35: insert § 3/bokstav f/ledd 5"
+        ), list(a.amendments.subList(0, 5), x -> x.part + " " + x));
+    }
+
+    @Test
+    void realWholeProvision() {
+        Amendment whole = real("LOV-2024-06-21-51").amendments.stream()
+                .filter(a -> Place.toString(a.operation.place).equals("§ 21-8")).findFirst().get();
+        assertEquals("§ 21-8. Offentliggjøring av valgresultater og prognoser på valgdagen", whole.provision.toString());
+        assertEquals(2, whole.provision.ledd.get(0).items.size());
+    }
+
+    /** "I lov ... skal følgende bestemmelser lyde:" and then the new §§ themselves. */
+    @Test
+    void realListOfWholeProvisions() {
+        Announcement a = real("LOV-2009-06-19-85");
+        assertEquals(Arrays.asList("LOV-1997-06-13-55", "LOV-2001-01-05-1"), a.changedLaws);
+        List<Amendment> mine = a.amendments.stream().filter(x -> x.lawId.equals("LOV-2001-01-05-1")).collect(Collectors.toList());
+        assertEquals(Arrays.asList("replace tittel", "replace § 1", "replace § 2", "replace § 3"),
+                list(mine.subList(0, 4), x -> x.operation.toString()));
+        assertEquals(Arrays.asList("a", "b", "c", "d"), list(mine.get(1).provision.ledd.get(0).items, i -> i.marker));
+    }
+
+    @Test
+    void realChangesAtTheEndOfNewLaw() {
+        Announcement a = real("LOV-2006-05-19-16");
+        assertTrue(a.newLaw);
+        assertEquals(Arrays.asList(
+                "LOV-1915-08-13-5: replace § 33b/ledd 1/punktum 1",
+                "LOV-1915-08-13-5: replace § 55i/ledd 1",
+                "LOV-1915-08-13-5: replace § 238/ledd 1",
+                "LOV-1925-07-17-11: replace § 32"
+        ), list(a.amendments.subList(0, 4), Amendment::toString));
+    }
+
+    // ---- Which text
+
+    @Test
+    void textOfProvision() {
+        Amendment a = changes("! § 5 skal lyde:", "§ 5 Formål", "Første ledd:", "a) en", "b) to", "Andre ledd.").amendments.get(0);
+        assertEquals("LOV-1990-02-01-7: replace § 5", a.toString());
+        assertEquals("§ 5. Formål", a.provision.toString());
+        assertEquals(Arrays.asList("Første ledd:\na) en\nb) to", "Andre ledd."), list(a.provision.ledd, Unit::allText));
+    }
+
+    @Test
+    void textOfProvisionWithoutHeader() {
+        Amendment a = changes("! § 5 skal lyde:", "Ett ledd.", "Ett til.").amendments.get(0);
+        assertEquals("§ 5", a.provision.toString());
+        assertEquals(Arrays.asList("Ett ledd.", "Ett til."), list(a.provision.ledd, Unit::allText));
+    }
+
+    @Test
+    void oneTextForEachPlace() {
+        assertTexts(changes("! § 5 annet og nytt tredje ledd skal lyde:", "To.", "Tre."),
+                "replace § 5/ledd 2 = To.", "insert § 5/ledd 3 = Tre.");
+        assertTexts(changes("! § 5 første og annet punktum skal lyde:", "Dette er en. Dette er to."),
+                "replace § 5/punktum 1 = Dette er en.", "replace § 5/punktum 2 = Dette er to.");
+        assertTexts(changes("! § 5 bokstav b og ny bokstav c skal lyde:", "b) to", "c) tre"),
+                "replace § 5/bokstav b = to", "insert § 5/bokstav c = tre");
+        assertTexts(changes("! § 5 overskriften og første ledd skal lyde:", "§ 5 Ny tittel", "Ett."),
+                "replace § 5/overskrift = Ny tittel", "replace § 5/ledd 1 = Ett.");
+    }
+
+    @Test
+    void wrongNumberOfTexts() {
+        Announcement a = changes("! § 5 annet og tredje ledd skal lyde:", "Bare en.");
+        assertAmendments(a);
+        assertUnknown(a, "LOV-1990-02-01-7: § 5 annet og tredje ledd skal lyde: (2 places, 1 texts)");
+        assertEquals("Bare en.", a.unknown.get(0).text);
+    }
+
+    /** The list is the text of the instruction before it, also when another text came first. */
+    @Test
+    void listRightAfterInstruction() {
+        assertTexts(changes("! § 4 første ledd skal lyde:", "Et ledd.", "! § 5 bokstav b skal lyde:", "b) to"),
+                "replace § 4/ledd 1 = Et ledd.", "replace § 5/bokstav b = to");
+    }
+
+    @Test
+    void textOnTheSameLine() {
+        Announcement a = changes("! § 5 overskriften skal lyde: § 5. Ny tittel", "! Ny § 6 a skal lyde: § 6 a. Lisens", "Ett ledd.",
+                "! § 7 første ledd skal lyde: Alt.");
+        assertUnknown(a);
+        assertAmendments(a, "LOV-1990-02-01-7: replace § 5/overskrift", "LOV-1990-02-01-7: insert § 6a", "LOV-1990-02-01-7: replace § 7/ledd 1");
+        assertEquals("Ny tittel", a.amendments.get(0).unit.text);
+        assertEquals("§ 6 a. Lisens", a.amendments.get(1).provision.toString());
+        assertEquals(Collections.singletonList("Ett ledd."), list(a.amendments.get(1).provision.ledd, Unit::allText));
+        assertEquals("Alt.", a.amendments.get(2).unit.text);
+    }
+
+    @Test
+    void severalChapters() {
+        Announcement a = changes("! Kapittel 2 og 3 skal lyde:", "! Kapittel 2. To", "§ 4 Fire", "F.", "! Kapittel 3. Tre", "§ 5 Fem", "G.");
+        assertAmendments(a, "LOV-1990-02-01-7: replace kapittel 2", "LOV-1990-02-01-7: replace kapittel 3");
+        assertEquals(Arrays.asList("TEXT Kapittel 2. To", "PROVISION § 4. Fire", "TEXT F."), list(a.amendments.get(0).blocks, Block::toString));
+        assertEquals(Arrays.asList("TEXT Kapittel 3. Tre", "PROVISION § 5. Fem", "TEXT G."), list(a.amendments.get(1).blocks, Block::toString));
+    }
+
+    /** Quoted text is set as a ledd, an instruction is not. */
+    @Test
+    void lawTextThatLooksLikeAnInstruction() {
+        assertAmendments(changes("! § 5 skal lyde:", "Kapittel 3 oppheves."), "LOV-1990-02-01-7: replace § 5");
+    }
+
+    /** Seen in LOV-1996-06-21-36: the page has the next instruction and its § inside the § before. */
+    @Test
+    void instructionInsideQuotedProvision() {
+        LawPage page = LawPage.read("<div id='documentMeta'><h1>Lov om endringer i testloven</h1></div><div id='documentBody'>"
+                + "<p>" + Pages.TEST_LAW + "</p><p>Ny § 5 skal lyde:</p>"
+                + "<div class='display-only paragraf'><a>§ 5</a>. <em>Fem</em><p class='morTag_a'>Ett ledd.</p><p>§ 7 skal lyde:</p>"
+                + "<div class='display-only paragraf'><a>§ 7</a>. <em>Sju</em><p class='morTag_a'>Et annet.</p></div></div></div>");
+        Announcement a = AnnouncementReader.read(page, "LOV-2000-01-01-1", Collections.emptyMap());
+        assertAmendments(a, "LOV-1990-02-01-7: insert § 5", "LOV-1990-02-01-7: replace § 7");
+        assertEquals(Collections.singletonList("Ett ledd."), list(a.amendments.get(0).provision.ledd, Unit::allText));
+        assertEquals("§ 7. Sju", a.amendments.get(1).provision.toString());
+    }
+
+    /** Seen in LOV-2022-01-28-3: the next instruction is inside the quoted §, with nothing after it but a ledd. */
+    @Test
+    void instructionAsLastLinesOfQuotedProvision() {
+        LawPage page = LawPage.read("<div id='documentMeta'><h1>Lov om endringer i testloven</h1></div><div id='documentBody'>"
+                + "<p>" + Pages.TEST_LAW + "</p><p>Ny § 6 a skal lyde:</p>"
+                + "<div class='display-only paragraf'><a>§ 6 a</a>. <em>Seks</em><p class='morTag_a'>Ett ledd.</p>"
+                + "<p>§ 7 første ledd skal lyde:</p><p class='morTag_a'>Et annet.</p></div></div>");
+        Announcement a = AnnouncementReader.read(page, "LOV-2000-01-01-1", Collections.emptyMap());
+        assertAmendments(a, "LOV-1990-02-01-7: insert § 6a", "LOV-1990-02-01-7: replace § 7/ledd 1");
+        assertEquals(Collections.singletonList("Ett ledd."), list(a.amendments.get(0).provision.ledd, Unit::allText));
+        assertEquals("Et annet.", a.amendments.get(1).unit.allText());
+    }
+
+    // ---- What is not understood is said, with its text
+
+    @Test
+    void unknownInstruction() {
+        Announcement a = changes("! § 5 annet ledd tabellen skal lyde:", "En tabell.", "! § 6 oppheves.");
+        assertUnknown(a, "LOV-1990-02-01-7: § 5 annet ledd tabellen skal lyde: (not understood)");
+        assertEquals("En tabell.", a.unknown.get(0).text);
+        assertAmendments(a, "LOV-1990-02-01-7: repeal § 6");
+    }
+
+    @Test
+    void unknownMoveIsNotTakenAsText() {
+        Announcement a = changes("! § 5 bokstav s skal lyde:", "s) es", "! Nåværende bokstav s flyttes og blir bokstav t.");
+        assertTexts(a, "replace § 5/bokstav s = es");
+        assertUnknown(a, "LOV-1990-02-01-7: Nåværende bokstav s flyttes og blir bokstav t. (not understood)");
+    }
+
+    // ---- Which law
+
+    @Test
+    void lawAndInstructionInOneLine() {
+        assertTexts(read("LOV-2000-01-01-1", "I lov 1. februar 1990 nr. 7 om testing skal § 5 første ledd lyde:", "Nytt."),
+                "replace § 5/ledd 1 = Nytt.");
+    }
+
+    /** The law is for all the parts, until a part names another. */
+    @Test
+    void lawNamedBeforePartOne() {
+        assertAmendments(read("LOV-2000-01-01-1", "% " + Pages.TEST_LAW, "# I", "! § 5 oppheves.", "# II", "! § 6 oppheves.", "# III",
+                "I lov 3. mai 1985 nr. 9 om annet gjøres følgende endringer:", "! § 7 oppheves.", "# IV", "! § 8 oppheves."),
+                "LOV-1990-02-01-7: repeal § 5", "LOV-1990-02-01-7: repeal § 6", "LOV-1985-05-03-9: repeal § 7", "LOV-1990-02-01-7: repeal § 8");
+    }
+
+    @Test
+    void lawAsHeading() {
+        assertAmendments(AnnouncementReader.read(page("Lov om noe nytt", "Fra samme tid gjøres følgende endringer i andre lover:",
+                "! 1. Lov 26 mai 1866 om Politivæsenet", "! § 4 oppheves.", "! 2. Lov 3. mai 1985 nr. 9 om annet", "! Loven oppheves."),
+                "LOV-2000-01-01-1", Collections.emptyMap()),
+                "LOV-1866-05-26: repeal § 4", "LOV-1985-05-03-9: repeal_law ");
+    }
+
+    @Test
+    void lawByNameAndDate() {
+        for (String law : Arrays.asList("I straffeloven 22. mai 1902 nr. 10", "I Almindelig borgerlig Straffelov av 22. mai 1902 nr. 10",
+                "I Alminnelig borgerlig Straffelov 22. mai 1902 nr. 10 (straffeloven)")) {
+            assertAmendments(read("LOV-2000-01-01-1", law + " gjøres følgende endringer:", "! § 5 oppheves."), "LOV-1902-05-22-10: repeal § 5");
+        }
+    }
+
+    @Test
+    void lawByNameOnly() {
+        String[] lines = {"I straffeprosessloven gjøres følgende endringer:", "! § 5 oppheves."};
+        assertAmendments(AnnouncementReader.read(page("Lov om endringer i lover", lines), "LOV-2000-01-01-1",
+                Collections.singletonMap("straffeprosessloven", "LOV-1981-05-22-25")), "LOV-1981-05-22-25: repeal § 5");
+        assertUnknown(read("LOV-2000-01-01-1", lines), "null: § 5 oppheves. (which law?)");
+    }
+
+    @Test
+    void repealInTheLawLine() {
+        assertAmendments(read("LOV-2000-01-01-1", "3. I lov av 23. oktober 1959 nr. 3 om oreigning av fast eigedom oppheves § 30 nr. 8.",
+                "4. Lov av 20. desember 1974 nr. 68 om veifraktavtaler endres slik:", "! § 2 oppheves."),
+                "LOV-1959-10-23-3: repeal § 30/nr 8", "LOV-1974-12-20-68: repeal § 2");
+    }
+
+    @Test
+    void theLineBeforeGivesTheProvision() {
+        assertTexts(changes("! I § 5 gjøres følgende endringer:", "! Annet ledd oppheves.", "! Nytt tredje ledd skal lyde:", "Tre."),
+                "repeal § 5/ledd 2", "insert § 5/ledd 3 = Tre.");
+    }
+
+    // ---- Repealed laws
+
+    /** Seen in LOV-2005-06-17-102 and LOV-2008-03-07-4. */
+    @Test
+    void repealedPartOfLaw() {
+        for (String line : new String[]{
+                "Fra samme tid oppheves kapittel 5 i lov 3. mai 1985 nr. 9 om gammelt.",
+                "I lov 3. mai 1985 nr. 9 om endringer i andre lover oppheves del VII.",
+                "I lov 3. mai 1985 nr. 9 oppheves del IV og V annet punktum.",
+                "I lov 3. mai 1985 nr. 9 om smittevern oppheves nr. 2 i lovens del II."}) {
+            Announcement a = read("LOV-2000-01-01-1", line);
+            assertTrue(a.amendments.stream().noneMatch(m -> m.operation.action == Operation.Action.REPEAL_LAW), line);
+            assertEquals(1, a.amendments.size() + a.unknown.size(), line);
+            assertEquals("LOV-1985-05-03-9", a.unknown.isEmpty() ? a.amendments.get(0).lawId : a.unknown.get(0).lawId, line);
+        }
+    }
+
+    /** Seen in LOV-2016-04-22-3: the law named is only where the ledd came from. */
+    @Test
+    void repealedLeddThatAnotherLawAdded() {
+        Announcement a = read("LOV-2000-01-01-1", Pages.TEST_LAW, "! § 5 skal lyde:", "En.",
+                "! Fjerde ledd vedtatt ved lov 6. juni 2003 nr. 39 oppheves.");
+        assertAmendments(a, "LOV-1990-02-01-7: replace § 5");
+        assertEquals("LOV-1990-02-01-7", a.unknown.get(0).lawId);
+    }
+
+    /** Seen in LOV-2016-06-17-71. */
+    @Test
+    void listOfRepealedLawsEndsAtTheNextList() {
+        assertAmendments(read("LOV-2000-01-01-1", "! Følgende lover oppheves:", "! Lov 3. mai 1985 nr. 9 om gammelt.",
+                "! Endringer i følgende lov:", "! Lov 1. februar 1990 nr. 7 om testing."), "LOV-1985-05-03-9: repeal_law ");
+    }
+
+    @Test
+    void repealedLaw() {
+        assertAmendments(read("LOV-2000-01-01-1", "Fra samme tid oppheves lov 3. mai 1985 nr. 9 om gammelt."), "LOV-1985-05-03-9: repeal_law ");
+    }
+
+    @Test
+    void listOfRepealedLaws() {
+        Announcement a = read("LOV-2000-01-01-1", "! Følgende lover oppheves:", "! 1", "Lov 14. juni 1921 om kjøpstadens grenser.",
+                "Tilleggslov 9. juli 1948 nr. 8 til midlertidig lov 5. september 1945 om tiltak.",
+                "Forordning 23. august 1672 om kirkens forsvarere.", "! 2", "Lov 7. juni 1946 nr. 2 § 5 om annet.", "! 3",
+                "Lov 20. august 1915 om Skien.");
+        assertAmendments(a, "LOV-1921-06-14: repeal_law ", "LOV-1948-07-09-8: repeal_law ", "LOV-1915-08-20: repeal_law ");
+        assertEquals(Arrays.asList("Forordning 23. august 1672 om kirkens forsvarere.", "Lov 7. juni 1946 nr. 2 § 5 om annet."),
+                list(a.unknown, u -> u.instruction));
+    }
+
+    @Test
+    void changedLawAfterTheListIsNotRepealed() {
+        assertAmendments(read("LOV-2000-01-01-1", "! Følgende lover oppheves:", "Lov 14. juni 1921 om kjøpstadens grenser.",
+                "! 1. I lov 20. juli 1893 nr. 2 om Stranding gjøres følgende endringer:", "! § 5 oppheves."),
+                "LOV-1921-06-14: repeal_law ", "LOV-1893-07-20-2: repeal § 5");
+    }
+
+    // ---- When
+
+    @Test
+    void inForce() {
+        assertInForce(changes("# II", "Loven trer i kraft 1. juli 2001."), "II: 2001-07-01");
+        assertInForce(changes("# II", "Loven trer i kraft straks."), "II: 2000-01-01");
+        assertInForce(changes("# II", "Lova tek til å gjelde frå den tid Kongen fastset."), "II: Kongen");
+        assertInForce(changes("# II", "Endringene under I trer i kraft straks."), "II [I]: 2000-01-01");
+    }
+
+    /** More than one date, or only for some §§: for a reader, not a guess. */
+    @Test
+    void inForceInParts() {
+        Announcement a = changes("# II", "Endringen i § 6 trer i kraft 1. juli 2002, resten 1. januar 2003.");
+        assertEquals(1, a.inForce.size());
+        assertNull(a.inForce.get(0).date);
+        assertNull(a.inForce.get(0).decidedBy);
+    }
+
+    private static <T> List<String> list(List<T> from, Function<T, String> show) {
+        return from.stream().map(show).collect(Collectors.toList());
+    }
+
+    private static void assertAmendments(Announcement a, String... expected) {
+        assertEquals(Arrays.asList(expected), list(a.amendments, Amendment::toString));
+    }
+
+    private static void assertTexts(Announcement a, String... expected) {
+        assertEquals(Arrays.asList(expected), list(a.amendments, x -> x.operation + (x.unit == null ? "" : " = " + x.unit.allText())));
+    }
+
+    private static void assertUnknown(Announcement a, String... expected) {
+        assertEquals(Arrays.asList(expected), list(a.unknown, Announcement.Unknown::toString));
+    }
+
+    private static void assertInForce(Announcement a, String... expected) {
+        assertEquals(Arrays.asList(expected), list(a.inForce, f -> f.part + (f.parts.isEmpty() ? "" : " " + f.parts) + ": "
+                + (f.date != null ? f.date : f.decidedBy)));
+    }
+}
