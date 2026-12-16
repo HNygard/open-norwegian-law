@@ -166,13 +166,16 @@ final class Siblings {
         moved.keySet().stream().filter(at -> !old.containsKey(at)).findFirst().ifPresent(at -> {
             throw missing(at);
         });
+        boolean isCounted = kind == Kind.LEDD || kind == Kind.PUNKTUM || kind == Kind.STREKPUNKT;
         Map<String, Unit> texts = new LinkedHashMap<>();
         Set<String> replaced = new HashSet<>();
         for (Amendment amendment : amendments) {
             if (!amendment.hasNewText()) {
                 continue;
             }
-            String at = resolve(LawEditor.last(amendment.operation.place).value);
+            String value = LawEditor.last(amendment.operation.place).value;
+            boolean newLast = isCounted && value.equals("siste") && amendment.operation.action == Action.INSERT;
+            String at = newLast ? String.valueOf(list.size() + 1) : resolve(value);
             if (texts.put(at, amendment.unit.copy()) != null) {
                 throw new CannotApply("two texts for " + kind.text + " " + at);
             }
@@ -186,7 +189,6 @@ final class Siblings {
                 }
             }
         }
-        boolean isCounted = kind == Kind.LEDD || kind == Kind.PUNKTUM || kind == Kind.STREKPUNKT;
         store.accept(isCounted ? byPosition(old, moved, gone, texts, replaced) : byNumber(old, moved, gone, texts));
     }
 

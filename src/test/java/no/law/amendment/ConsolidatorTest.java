@@ -104,6 +104,14 @@ public class ConsolidatorTest {
         assertLedd(change(threeLedd(), "! § 5 siste ledd oppheves."), "§ 5", "En. To. Tre.", "Andre.");
     }
 
+    /** Seen in LOV-2022-01-28-3: a new last one comes after the old last one. */
+    @Test
+    void newLast() {
+        assertLedd(change(threeLedd(), "! § 5 nytt siste ledd skal lyde:", "Ny."), "§ 5", "En. To. Tre.", "Andre.", "Tredje.", "Ny.");
+        assertFirstLedd("En. To. Tre. Ny.", "! § 5 første ledd nytt siste punktum skal lyde:", "Ny.");
+        assertLedd(change(threeLedd(), "! § 5 siste ledd skal lyde:", "Ny."), "§ 5", "En. To. Tre.", "Andre.", "Ny.");
+    }
+
     @Test
     void missingLedd() {
         Consolidated result = change(threeLedd(), "! § 5 sjette ledd skal lyde:", "Ny.");
