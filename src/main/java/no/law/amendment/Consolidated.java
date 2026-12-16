@@ -73,13 +73,17 @@ public class Consolidated {
         for (Unit item : unit.items) {
             List<String> lines = new ArrayList<>();
             addUnit(lines, item, "");
-            out.add(indent + "  " + item.marker + (item.marker.equals("-") ? " " : ") ") + (lines.isEmpty() ? "" : lines.get(0)));
+            out.add(indent + "  " + marker(item) + (lines.isEmpty() ? "" : lines.get(0)));
             lines.stream().skip(1).forEach(line -> out.add(indent + "     " + line));
         }
         unit.table.forEach(row -> out.add(indent + String.join(" | ", row)));
         if (unit.after != null) {
             addUnit(out, unit.after, indent);
         }
+    }
+
+    private static String marker(Unit item) {
+        return item.marker == null ? "" : item.marker + (item.marker.equals("-") ? " " : ") ");
     }
 
     public static class Change {

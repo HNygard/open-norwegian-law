@@ -189,12 +189,26 @@ final class LawEditor {
             for (Unit ledd : provision.ledd) {
                 changed |= ledd.changeTexts(replace);
             }
+        } else if (kind(amendment).isWithoutValue()) {
+            changed = replaceWordsInHeading(operation.place, replace);
         } else {
             changed = siblings(operation.place).get(value(amendment)).changeTexts(replace);
         }
         if (!changed) {
             throw new CannotApply("«" + operation.oldWords + "» is not there");
         }
+    }
+
+    private boolean replaceWordsInHeading(List<Place> place, UnaryOperator<String> replace) {
+        if (last(place).kind != Kind.OVERSKRIFT || place.size() < 2 || last(parent(place)).kind != Kind.PARAGRAF) {
+            throw new CannotApply("words in " + last(place).kind.text);
+        }
+        Provision provision = provision(last(parent(place)).value);
+        String before = provision.title;
+        if (before != null) {
+            provision.title = replace.apply(before);
+        }
+        return before != null && !before.equals(provision.title);
     }
 
     private void replaceHeading(Amendment amendment) {

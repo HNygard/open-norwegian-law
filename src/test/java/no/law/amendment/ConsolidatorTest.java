@@ -208,6 +208,7 @@ public class ConsolidatorTest {
     @Test
     void words() {
         assertLedd(change(threeLedd(), "! I § 5 annet ledd endres «Andre» til «Neste»."), "§ 5", "En. To. Tre.", "Neste.", "Tredje.");
+        assertEquals("Mål", change(threeLedd(), "! I § 5 overskriften endres «Formål» til «Mål».").law.provision("5").title);
         assertNotApplied(change(threeLedd(), "! I § 5 annet ledd endres «finnes ikke» til «Neste»."), "«finnes ikke» is not there");
     }
 
@@ -330,6 +331,14 @@ public class ConsolidatorTest {
         String text = result.toString();
         assertTrue(text.contains("IKKE FULLSTENDIG: 2 endringer er ikke satt inn"), text);
         assertTrue(text.contains("§ 1. Formål\nFormålet med denne loven er å\n  a) ivareta rettssikkerheten"), text);
+    }
+
+    /** Seen in LOV-2005-06-17-79. */
+    @Test
+    void printsItemWithoutMarker() {
+        StructuredLaw law = withList();
+        law.provision("5").ledd.get(0).items.get(1).marker = null;
+        assertTrue(Consolidator.consolidate(law, Collections.emptyList(), null).toString().contains("  a) ah\n  be\n  c) se"));
     }
 
     private static void assertLedd(Consolidated result, String name, String... expected) {
