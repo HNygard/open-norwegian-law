@@ -161,6 +161,19 @@ public class AnnouncementReaderTest {
         assertEquals("§ 7. Sju", a.amendments.get(1).provision.toString());
     }
 
+    /** Seen in LOV-2022-01-28-3: the next instruction is inside the quoted §, with nothing after it but a ledd. */
+    @Test
+    void instructionAsLastLinesOfQuotedProvision() {
+        LawPage page = LawPage.read("<div id='documentMeta'><h1>Lov om endringer i testloven</h1></div><div id='documentBody'>"
+                + "<p>" + Pages.TEST_LAW + "</p><p>Ny § 6 a skal lyde:</p>"
+                + "<div class='display-only paragraf'><a>§ 6 a</a>. <em>Seks</em><p class='morTag_a'>Ett ledd.</p>"
+                + "<p>§ 7 første ledd skal lyde:</p><p class='morTag_a'>Et annet.</p></div></div>");
+        Announcement a = AnnouncementReader.read(page, "LOV-2000-01-01-1", Collections.emptyMap());
+        assertAmendments(a, "LOV-1990-02-01-7: insert § 6a", "LOV-1990-02-01-7: replace § 7/ledd 1");
+        assertEquals(Collections.singletonList("Ett ledd."), list(a.amendments.get(0).provision.ledd, Unit::allText));
+        assertEquals("Et annet.", a.amendments.get(1).unit.allText());
+    }
+
     // ---- What is not understood is said, with its text
 
     @Test

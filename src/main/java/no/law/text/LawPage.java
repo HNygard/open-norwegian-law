@@ -21,6 +21,7 @@ import java.util.stream.Collectors;
  */
 public class LawPage {
     private static final int FLAGS = Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS;
+    private static final Pattern NEXT_INSTRUCTION = Pattern.compile("(?:Nye? |Nytt |I |Nåværende )?§ ?\\d.{0,200}\\bskal (?:lyde|lyda):?");
     private static final String[] BUTTONS_AND_ANCHORS = {"share-paragraf", "break", "namedAnchor", "documentPart_scrollMargin"};
 
     private final String title;
@@ -91,7 +92,7 @@ public class LawPage {
                     out.add(Block.ownProvision());
                     addBlocks(out, node.nodes().stream().filter(n -> !n.is(Node.PROVISION_HEADER)).collect(Collectors.toList()), changesLaw);
                 } else {
-                    int end = endBeforeNestedProvision(node.children);
+                    int end = endOfQuotedProvision(node.children);
                     out.add(Block.provision(readProvision(new Node(node.tag, node.value, node.children.subList(0, end)))));
                     addBlocks(out, new Node(node.tag, node.value, node.children.subList(end, node.children.size())).nodes(), changesLaw);
                 }
@@ -105,17 +106,24 @@ public class LawPage {
         }
     }
 
-    /** A § inside a quoted § is the next one, and the paragraph before it is its instruction. */
-    private static int endBeforeNestedProvision(List<Object> children) {
+    /** A § inside a quoted § is the next one, and the paragraph before it is its instruction. So is "§ 7 skal lyde:". */
+    private static int endOfQuotedProvision(List<Object> children) {
         for (int i = 0; i < children.size(); i++) {
-            if (children.get(i) instanceof Node && ((Node) children.get(i)).is(Node.PROVISION)) {
-                while (i > 0 && children.get(i - 1) instanceof Node && ((Node) children.get(i - 1)).is(Node.PARAGRAPH)) {
+            if (is(children, i, Node.PROVISION)) {
+                while (i > 0 && is(children, i - 1, Node.PARAGRAPH)) {
                     i--;
                 }
                 return i;
             }
+            if (is(children, i, Node.PARAGRAPH) && NEXT_INSTRUCTION.matcher(((Node) children.get(i)).line()).matches()) {
+                return i;
+            }
         }
         return children.size();
+    }
+
+    private static boolean is(List<Object> children, int i, String kind) {
+        return children.get(i) instanceof Node && ((Node) children.get(i)).is(kind);
     }
 
     /** A numbered list of changes ("1. I lov ... skal § 10 lyde:") is lines, not law text. */
