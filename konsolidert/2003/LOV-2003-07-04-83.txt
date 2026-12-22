@@ -1,0 +1,730 @@
+Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
+Lov: LOV-2003-07-04-83
+Kunngjort: 2003-07-04
+Siste endring: 2021-06-18
+Endringslover: LOV-2004-03-05-12, LOV-2004-06-25-53, LOV-2005-06-17-84, LOV-2006-05-19-16, LOV-2007-01-26-3, LOV-2008-01-11-2, LOV-2009-06-19-74, LOV-2011-04-15-11, LOV-2012-06-22-52, LOV-2013-06-14-54, LOV-2015-06-19-65, LOV-2017-03-17-9, LOV-2017-05-11-26, LOV-2019-06-21-52, LOV-2019-06-21-56, LOV-2020-05-07-40, LOV-2020-06-19-77, LOV-2021-06-18-131
+
+---
+
+Lov om elektronisk kommunikasjon (ekomloven).
+
+IKKE FULLSTENDIG: 17 endringer er ikke satt inn:
+  LOV-2004-03-05-12: 5. I lov 4. juli 2003 nr. 83 om elektronisk kommunikasjon (ekomloven) skal § 9-6 annet ledd annet punktum lyde: (§ 9-6 ledd 2 has no punktum 2)
+  LOV-2008-01-11-2: § 3-4 annet ledd annet punktum skal lyde: (§ 3-4 ledd 2 has no punktum 2)
+  LOV-2008-01-11-2: Nåværende annet til fjerde punktum blir nytt fjerde ledd første til tredje punktum. (moves to another place)
+  LOV-2008-01-11-2: Nåværende annet til fjerde punktum blir nytt fjerde ledd første til tredje punktum. (moves to another place)
+  LOV-2008-01-11-2: Nåværende annet til fjerde punktum blir nytt fjerde ledd første til tredje punktum. (moves to another place)
+  LOV-2008-01-11-2: § 2-10 annet ledd nr. 4 blir nytt første ledd tredje punktum og skal lyde: (not understood)
+  LOV-2008-01-11-2: § 9-3 første og annet ledd skal lyde: (2 places, 3 texts)
+  LOV-2008-01-11-2: I artikkel 1 i direktiv 2002/21/EF (rammedirektivet) skal nytt nr. 5 lyde: (not understood)
+  LOV-2011-04-15-11: § 2-7 annet ledd skal lyde: (1 places, 2 texts)
+  LOV-2013-06-14-54: § 4-1 annet ledd tredje punktum skal lyde: (the sentence has a list)
+  LOV-2013-06-14-54: § 9-3 nytt annet ledd skal lyde: (§ 9-3 has text between its ledd)
+  LOV-2013-06-14-54: Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd. (§ 9-3 has text between its ledd)
+  LOV-2013-06-14-54: Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd. (§ 9-3 has text between its ledd)
+  LOV-2015-06-19-65: § 12-4 tredje ledd oppheves. (§ 12-4 has no ledd 3)
+  LOV-2017-03-17-9: § 9-3 første ledd skal lyde: (§ 9-3 has text between its ledd)
+  LOV-2019-06-21-56: Ny 11-8 skal lyde: (not understood)
+  LOV-2021-06-18-131: § 2-7 femte ledd skal lyde: (1 places, 2 texts)
+
+Ot.prp.nr.58 (2002–2003), Innst.O.nr.121 (2002–2003) og Besl.O.nr.121 (2002–2003). Odels- og lagtingsvedtak hhv. 11. og 17. juni 2003. Fremmet av Samferdselsdepartementet. Jf. EØS-avtalen vedlegg XI (direktiv 2002/19/EF, direktiv 2002/20/EF, direktiv 2002/21/EF, direktiv 2002/22/EF, direktiv 2002/58/EF, direktiv 2002/77/EF og beslutning 2002/676/EF).
+Følgende lover oppheves:
+  1) Lov av 23. juni 1995 nr. 39 om telekommunikasjon (teleloven).
+  2) Lov av 25. juni 1999 nr. 50 om standarder ved overføring av fjernsynssignaler.
+Endringer i følgende lover:
+  1) Almindelig borgerlig Straffelov (Straffeloven) av 22. mai 1902 nr. 10.
+  2) Lov av 24. juni 1915 nr. 5 om kontroll med post og telegrafforsendelser og med telefonsamtaler.
+  3) Lov av 13. august 1915 nr. 6 om rettergangsmåten for tvistemål (tvistemålsloven).
+  4) Lov av 9. juli 1923 nr. 1 om anbringelse av signaler og merker for målearbeider.
+  5) Lov av 17. juli 1925 nr. 11 om Svalbard.
+  6) Lov av 23. oktober 1959 nr. 3 om oreigning av fast eigedom.
+  7) Lov av 19. juni 1969 nr. 66 om merverdiavgift.
+  8) Lov av 16. juni 1972 nr. 47 om kontroll med markedsføring og avtalevilkår (markedsføringsloven).
+  9) Lov av 21. desember 1979 nr. 77 om jordskifte o.a. (jordskifteloven).
+  10) Lov av 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker (Straffeprosessloven).
+  11) Lov av 16. juli 1999 nr. 69 om offentlige anskaffelser.
+Kapittel 1 Innledende bestemmelser
+
+§ 1-1. Formål
+Lovens formål er å sikre brukerne i hele landet gode, rimelige og fremtidsrettede elektroniske kommunikasjonstjenester, gjennom effektiv bruk av samfunnets ressurser ved å legge til rette for bærekraftig konkurranse, samt stimulere til næringsutvikling og innovasjon.
+
+§ 1-2. Saklig virkeområde
+Loven gjelder virksomhet knyttet til elektronisk kommunikasjon og tilhørende utstyr. Forvaltning og bruk av det elektromagnetiske frekvensspekteret og nummer, navn og adresser er omfattet. Det samme gjelder all utstråling av elektromagnetiske bølger fra elektronisk kommunikasjon og all utilsiktet utstråling av elektromagnetiske bølger som kan forstyrre elektronisk kommunikasjon. Innholdstjenester som faktureres sammen med den elektroniske kommunikasjonstjenesten, omfattes.
+Kongen kan ved enkeltvedtak eller forskrift avgjøre hva som skal anses å falle innenfor lovens saklige virkeområde.
+
+§ 1-3. Geografisk virkeområde
+Loven gjelder også for norske skip og luftfartøy og for anlegg og innretninger av enhver art med tilknytning til petroleumsvirksomhet på kontinentalsokkelen eller for utnyttelse av fornybare energiressurser til havs innenfor havenergilovas virkeområde.
+Kongen fastsetter i hvilken utstrekning loven gjelder for Jan Mayen, bilandene og Antarktis og fastsetter de unntaks- og særregler som følger av internasjonale overenskomster som Norge har sluttet seg til, eller som er nødvendige på grunn av de stedlige forhold.
+Kongen kan avgrense lovens geografiske virkeområde og fastsette bestemmelser om lovens anvendelse på utenlandsregistrert skip i norsk territorialfarvann og utenlandsregistrert luftfartøy i norsk luftrom.
+
+§ 1-4. Myndighet etter loven
+Myndighet etter loven er Kongen, departementet og Post- og teletilsynet. Kongen kan bestemme funksjonsfordelingen innen myndigheten, og kan bestemme at andre offentlige organer eller private skal ha myndighet på begrensede områder etter loven.
+
+§ 1-5. Definisjoner
+  1) elektronisk kommunikasjon: kommunikasjon ved bruk av et elektronisk kommunikasjonsnett.
+  2) elektronisk kommunikasjonsnett: system for signaltransport som muliggjør overføring av lyd, tekst, bilder eller andre data ved hjelp av elektromagnetiske signaler i fritt rom eller kabel der radioutstyr, svitsjer, annet koplings- og dirigeringsutstyr, tilhørende utstyr eller funksjoner inngår, herunder nettverkselementer som ikke er aktive.
+  3) elektronisk kommunikasjonstjeneste: tjeneste som helt eller i det vesentlige omfatter formidling av signaler i elektronisk kommunikasjonsnett og som normalt ytes mot vederlag.
+  4) offentlig elektronisk kommunikasjonstjeneste: elektronisk kommunikasjonstjeneste som er tilgjengelig for allmennheten eller beregnet til bruk for allmennheten.
+  5) offentlig telefontjeneste: elektronisk kommunikasjonstjeneste som direkte eller indirekte oppretter og mottar nasjonale eller nasjonale og internasjonale taleforbindelser ved hjelp av ett eller flere numre i en nasjonal eller internasjonal telefonnummerplan og som er tilgjengelig for allmennheten eller beregnet til bruk for allmennheten.
+  6) tilhørende fasilitet: fysisk infrastruktur og annen innretning eller element i tilknytning til et elektronisk kommunikasjonsnett og/eller en elektronisk kommunikasjonstjeneste, som muliggjør og/eller støtter eller kan støtte tilbud av elektronisk kommunikasjonstjeneste via slikt nett og/eller tjeneste.
+  7) tilhørende tjeneste: tjeneste i tilknytning til elektronisk kommunikasjonsnett og/eller elektronisk kommunikasjonstjeneste, som muliggjør og/eller støtter tilbud av tjenester via slikt nett og/eller tjeneste eller har potensial til å gjøre det.
+  8) nettermineringspunkt: tilkoplingspunkt mellom elektronisk kommunikasjonsnett og terminalutstyr.
+  9) radioutstyr: et elektrisk eller elektronisk produkt, som enten alene eller sammen med ekstrautstyr, for eksempel en antenne, tilsiktet utstråler eller mottar radiobølger for radiokommunikasjon eller radiobestemmelse.
+  10) skadelig interferens: interferens som setter radionavigasjonstjeneste eller annen nød- eller sikkerhetstjeneste i fare eller som alvorlig reduserer kvaliteten på, hindrer eller gjentatte ganger avbryter radiokommunikasjon som drives i samsvar med fastsatte krav.
+  11) overføringskapasitet: elektronisk kommunikasjonstjeneste i form av fast etablert kapasitet for signaltransport som innsatsfaktor for produksjon av tjeneste eller som transport mellom ulike geografiske adresser for sluttbrukere.
+  12) terminalutstyr: produkt eller deler av produkt som kan nyttes til elektronisk kommunikasjon og som er beregnet for direkte eller indirekte tilknytning til nettermineringspunkt i elektronisk kommunikasjonsnett.
+  13) samtrafikk: funksjon som tilrettelegger for formidling av trafikk mellom tilbydere slik at sluttbrukere kan kommunisere med hverandre og ha tilgang til offentlig elektronisk kommunikasjonstjeneste uavhengig av tilbydertilknytning.
+  14) bruker: enhver fysisk eller juridisk person som bruker elektronisk kommunikasjonsnett eller -tjeneste til egen bruk eller som innsatsfaktor for produksjon av andre tjenester.
+  15) sluttbruker: enhver fysisk eller juridisk person som inngår avtale om tilgang til elektronisk kommunikasjonsnett eller -tjeneste til eget bruk eller utlån.
+  16) tilbyder: enhver fysisk eller juridisk person som tilbyr andre tilgang til elektronisk kommunikasjonsnett eller -tjeneste.
+  17) samlokalisering: felles bruk av infrastruktur eller felles bruk av tilhørende fasiliteter som brukes eller kan bli brukt til plassering av utstyr for elektronisk kommunikasjon.
+  18) fellesfakturert tjeneste: forhåndsbetalt og etterskuddsbetalt innholdstjeneste som tilbys over elektronisk kommunikasjonsnett og som faktureres sammen med elektronisk kommunikasjonstjeneste.
+  19) mobilregulert sone: et begrenset geografisk område der kommunikasjon i elektronisk kommunikasjonsnett til bruk for offentlig mobilkommunikasjon påvirkes eller hindres ved hjelp av lovlig identitetsfanging og/eller jamming.
+  20) identitetsfanging: manipulering av kommunikasjon i elektronisk kommunikasjonsnett til bruk for offentlig mobilkommunikasjon ved mottak og sending av radiosignaler i den hensikt å avdekke elektronisk identitet til terminalutstyr.
+  21) jamming: aktiv utsending av radiosignaler i den hensikt å hindre bestemte radiokommunikasjonssystemer eller deler av disse i å virke i et begrenset geografisk område.
+
+Kapittel 2 Generelle bestemmelser
+
+§ 2-1. Registreringsplikt
+Myndigheten kan gi forskrifter om registreringsplikt for tilbyder av elektronisk kommunikasjonsnett eller offentlig elektronisk kommunikasjonstjeneste dersom det er nødvendig for å føre tilsyn med markedet.
+
+§ 2-2. Måling og informasjon om kvalitet
+Tilbyder med leveringsplikt etter § 5-1 første ledd skal måle og informere om kvalitet på nett og tjeneste som tilbys til sluttbruker.
+Myndigheten kan pålegge tilbyder av offentlig elektronisk kommunikasjonstjeneste som ikke omfattes av første ledd å måle og informere om kvalitet på tjeneste som tilbys til sluttbruker i samsvar med de kriterier, definisjoner og målemetoder som myndigheten fastsetter.
+Myndigheten kan gi forskrifter om måling og informasjon.
+
+§ 2-3. Krav til nett, tjeneste, tilhørende utstyr og fasiliteter
+Myndigheten kan stille krav til elektronisk kommunikasjonsnett, -tjeneste, tilhørende utstyr og fasiliteter og bruk av standarder for å sikre samvirke mellom nett og tjeneste, kvalitet, effektiv utnyttelse av kapasitet i nett som nyttes av flere tilbydere, sikre liv og helse eller unngå skadelig interferens.
+Myndigheten kan gi forskrift eller treffe enkeltvedtak om forhold regulert i første ledd, herunder at tilbyder skal gjennomføre tiltak som forebygger og begrenser mengden av massedistribuerte elektroniske meldinger, ondartet programvare og lignende.
+
+§ 2-4. Leveringsvilkår og avtale
+Tilbyder av offentlig elektronisk kommunikasjonstjeneste til sluttbruker kan pålegges å utarbeide og offentliggjøre leveringsvilkår for slikt tilbud og tilby sluttbruker avtale for offentlig elektronisk kommunikasjonstjeneste, herunder forhåndsbetalt offentlig elektronisk kommunikasjonstjeneste.
+Tilbyder av offentlig telefontjeneste skal ved inngåelse, endring eller opphør av avtalen sikre at sluttbruker er entydig identifisert. Tilbyder skal kunne dokumentere identitetskontrollen.
+Tilbyder av offentlig elektronisk kommunikasjonstjeneste skal varsle sluttbruker om endring i eller opphør av avtalen. Endring i eller opphør av avtale kan tidligst tre i kraft en måned etter at varsel er sendt sluttbruker. Sluttbruker som ikke godtar nye avtalevilkår, kan uten ekstra kostnader heve avtalen med virkning fra det tidspunktet endringen trer i kraft. I varselet til sluttbruker skal det informeres om retten til å heve avtalen.
+Avtale mellom tilbyder av offentlig elektronisk kommunikasjonstjeneste og sluttbruker skal ikke være bindende for en lengre periode enn 12 måneder. I særlige tilfeller kan det avtales lengre bindingstid, likevel ikke lengre enn 24 måneder. Vilkår om bindingstid forutsetter at tilbyder gir sluttbruker en økonomisk fordel. Tilbyder skal vederlagsfritt opplyse sluttbruker om operatørlåskode når bindingstiden utløper. Sluttbruker som ikke godtar nye avtalevilkår for abonnementsavtale med bindingstid, kan heve avtalen etter tredje ledd når endringen er til ugunst for sluttbruker.
+Tredje og fjerde ledd kan fravikes utenfor forbrukerforhold.
+Tilbyder av offentlig telefontjeneste skal tilby avtale som bortfaller etter 12 måneder.
+Myndigheten kan gi forskrifter om leveringsvilkår og avtale med sluttbruker, herunder entydig identifisering av sluttbruker.
+
+§ 2-4 a. Formidlingsplikt
+Tilbyder av elektronisk kommunikasjonsnett og -tjeneste skal sikre at sluttbruker, med mindre B-abonnent har valgt å begrense tilgang fra A-abonnenter lokalisert i særskilte geografiske områder, kan få forbindelse med alle nummer:
+  1) i nasjonal nummerplan, herunder stedsuavhengige nummer
+  2) i den europeiske nummerserien +3883 (European Telephony Numbering Space (ETNS))
+  3) i nummerserien +800 (Universal International Freephone Number (UIFN) (internasjonale grønne nummer))
+  4) i andre EØS-lands nummerplaner, herunder stedsuavhengige nummer
+Formidlingsplikten etter nr. 2 til 4 gjelder ikke dersom formidlingsplikten ikke er teknisk eller økonomisk mulig for tilbyder.
+Myndigheten kan pålegge tilbyder av elektronisk kommunikasjonsnett eller -tjeneste å sperre tilgang til nummer eller tjeneste når det foreligger overtredelse av markedsføringsloven kapittel 2 og 3. Myndigheten kan også pålegge tilbyder å holde tilbake relevante samtrafikkinntekter eller andre relevante inntekter.
+Myndigheten kan gi forskrifter om formidling av samtaler etter første ledd, om sperring og sanksjoner etter annet ledd, og om formidling av nummer til og fra andre internasjonale geografiske områder enn nevnt i første ledd.
+
+§ 2-5. Tillatte bruksbegrensninger
+Myndigheten kan pålegge tilbyder å gjennomføre bruksbegrensning i elektronisk kommunikasjonsnett og -tjeneste av hensyn til rikets sikkerhet eller andre viktige samfunnsinteresser.
+Tilbyder skal gjennomføre nødvendige bruksbegrensninger i nødssituasjoner som innebærer alvorlige trusler mot liv eller helse, sikkerhet eller offentlig orden eller fare for sabotasje mot nett eller tjeneste.
+Tilbyder kan straks frakople radio- og terminalutstyr når det er nødvendig av hensyn til kommunikasjonssikkerhet eller nettets integritet og dersom tilbyder uten forsinkelse tilbyr alternativ løsning. Kostnadene med å tilby alternativ løsning bæres av tilbyder.
+Myndigheten kan gi tilbyder tillatelse til å nekte tilkopling eller å frakople radio- og terminalutstyr som ikke tilfredsstiller krav etter § 8-1, eller som forårsaker skadelig interferens eller alvorlig skade på nettet.
+Bruksbegrensning som følge av betalingsmislighold krever ikke tillatelse fra myndigheten.
+I andre tilfeller enn nevnt i annet, tredje og femte ledd krever gjennomføring av bruksbegrensning tillatelse fra myndigheten.
+Frakopling og andre bruksbegrensninger skal straks varsles til myndigheten. Tilbyder som bruksbegrensningen som nevnt i femte ledd rettes mot, skal varsles senest én måned før frakopling. Slik tilbyder skal straks varsle berørte tilbydere og sluttbrukere. Myndigheten kan i særlige tilfeller informere berørt tilbyder og sluttbruker på egnet måte om varslede bruksbegrensninger.
+Bruksbegrensning etter annet ledd skal avbrytes så snart nødssituasjonen er over, og etter tredje ledd og fjerde ledd så snart sluttbruker godtgjør at nødvendig tillatelse foreligger eller ulovlig radio- og terminalutstyr er frakoplet nettet.
+Myndigheten kan gi forskrifter om bruksbegrensninger og om unntak fra kravet om tillatelse.
+
+§ 2-6. Anrop til nødmeldingstjeneste og geografisk lokalisering av nødanrop
+Tilbyder som tilbyr sluttbruker en elektronisk kommunikasjonstjeneste som gir mulighet for å foreta innenlandsk anrop til ett eller flere nummer i den nasjonale nummerplanen, skal sikre at sluttbruker kan foreta anrop til nødetatenes nødmeldingstjeneste. Tilbyder plikter å rute eCall til valgt mottakssentral for nødanrop. eCall er et system for automatisk eller manuell varsling av trafikkulykker eller andre nødsituasjoner fra kjøretøy til en mottakssentral.
+Anrop til nødetatenes nødmeldingstjeneste skal kunne foretas uten vederlag og uten bruk av mynt, kort, kode eller annet tilgangsmiddel. Nummer til nødmeldingstjeneste skal være oppslått og godt synlig i eller ved allment tilgjengelig terminal for telefontjeneste.
+Tilbyder som nevnt i første ledd og tilbyder av elektroniske kommunikasjonsnett som brukes til levering av tjeneste som nevnt i første ledd, skal for egen regning sikre at telefonnummer, sluttbrukers navn og nødvendige opplysninger for geografisk lokalisering av nødanrop overføres for alle anrop til nødetatene. Tilbyder plikter også å sikre overføring av datasett ved eCall til valgt mottakssentral for nødanrop. Det samme skal gjelde selv om sluttbruker har avtale om hemmelig telefonnummer eller har reservert seg mot fremvisning av anropende nummer hos oppringt sluttbruker.
+Tilbyder kan etter søknad gis tidsbegrenset unntak fra plikten til å tilby nødvendige opplysninger for geografisk lokalisering av nødanrop, såkalt opprinnelsesmarkering.
+Myndigheten kan gi forskrifter om anrop til nødmeldingstjeneste, herunder om plikt til å videreformidle anrop ved bruk av SMS og om geografisk lokalisering av nødanrop. Myndigheten kan også gi forskrifter og treffe enkeltvedtak om eCall og en videreutvikling av eCall basert på internasjonale standarder. Myndigheten kan i forskrift eller enkeltvedtak gjøre unntak fra plikten til eCall i særlige tilfeller.
+
+§ 2-7. Vern av kommunikasjon og data
+Tilbyder skal gjennomføre nødvendige sikkerhetstiltak for vern av kommunikasjon og data i egne elektroniske kommunikasjonsnett og -tjenester.
+Tilbyder skal uten ugrunnet opphold og senest innen 24 timer varsle abonnent eller bruker dersom det foreligger
+  1) særlig risiko for brudd på sikkerheten,
+  2) sikkerhetsbrudd som har skadet eller ødelagt lagrede data, eller
+  3) sikkerhetsbrudd som har krenket personvernet til abonnent eller bruker.
+Varsling av abonnent eller bruker etter annet ledd nr. 3 er ikke nødvendig der tilbyder overfor myndigheten har dokumentert at tilfredsstillende tekniske beskyttelsestiltak er gjennomført for dataene omfattet av sikkerhetsbruddet.
+Tilbyder plikter å varsle myndigheten straks i tilfeller omfattet av annet ledd nr. 1 og 3.
+Trafikkdata, lokaliseringsdata og data nødvendige for å identifisere abonnenten eller brukeren skal slettes eller anonymiseres så snart de ikke lenger er nødvendig:
+  1) til kommunikasjons- eller faktureringsformål
+  2) for å oppfylle plikten etter § 2-7 a til å lagre data eller
+  3) for å oppfylle andre krav fastsatt i medhold av lov.
+Annen behandling av slike data krever samtykke fra bruker.
+Myndigheten kan gi forskrifter om vern av kommunikasjon og data.
+
+§ 2-7 a. Plikt til lagring av data
+Tilbyder av elektronisk kommunikasjonsnett som anvendes til offentlig elektronisk kommunikasjonstjeneste og tilbyder av slik tjeneste skal lagre trafikkdata, lokaliseringsdata og data nødvendig for å identifisere abonnenten eller brukeren i 6 måneder til bruk for etterforskning, oppklaring og straffeforfølgning av alvorlige straffbare forhold. Plikten etter første punktum gjelder data som genereres eller behandles i tilbyders elektroniske kommunikasjonsnett ved bruk av fasttelefon, mobiltelefon, internettelefoni, internettaksess og e-post.
+Myndigheten kan gi forskrift, treffe enkeltvedtak eller inngå avtale om plikten til å lagre data, herunder om tiltak for å ivareta dataenes konfidensialitet, integritet og tilgjengelighet. Myndigheten kan gi forskrift om at tilbyder kan kreve fremlagt politiattest fra personer som skal behandle lagringspliktige data på tilbyderens vegne. Myndigheten kan ved forskrift eller enkeltvedtak helt eller delvis frita fra plikten til å lagre data etter første ledd eller helt eller delvis pålegge andre enn de som omfattes av første ledd, plikt til å lagre data dersom dette må til for å oppnå formålet med bestemmelsen.
+
+§ 2-7 b. Bruk av informasjonskapsler/cookies
+Lagring av opplysninger i brukers kommunikasjonsutstyr, eller å skaffe seg adgang til slike, er ikke tillatt uten at brukeren er informert om hvilke opplysninger som behandles, formålet med behandlingen, hvem som behandler opplysningene, og har samtykket til dette. Første punktum er ikke til hinder for teknisk lagring av eller adgang til opplysninger:
+  1) utelukkende for det formål å overføre kommunikasjon i et elektronisk kommunikasjonsnett
+  2) som er nødvendig for å levere en informasjonssamfunnstjeneste etter brukerens uttrykkelige forespørsel.
+
+§ 2-8. Tilrettelegging for lovbestemt tilgang til informasjon
+Tilbyder av elektronisk kommunikasjonsnett som anvendes til offentlig elektronisk kommunikasjonstjeneste og tilbyder av slik tjeneste skal tilrettelegge nett og tjeneste slik at lovbestemt tilgang til informasjon om sluttbruker og elektronisk kommunikasjon sikres.
+Tilbyders driftskostnader knyttet til oppfyllelse av tilretteleggingsplikten dekkes av staten for de merkostnader som følger av disse tjenestene.
+Myndigheten kan gi forskrifter om tilretteleggingsplikten etter første ledd, herunder om plikt til å lagre trafikkdata i en bestemt periode. Myndigheten kan også gi forskrifter om tilbyders krav på dekning av kostnader som følge av bistand til fremmede stater for å oppfylle forpliktelser i henhold til overenskomst som Norge er part i.
+Bestemmelser om tilrettelegging for innhenting av elektronisk kommunikasjon som transporteres over den norske grensen, er gitt i etterretningstjenesteloven kapittel 7.
+
+§ 2-8 a. Plikt til lagring av IP-adresser
+Tilbyder av elektronisk kommunikasjonsnett som anvendes til offentlig elektronisk kommunikasjonstjeneste og tilbyder av slik tjeneste skal til bruk for etterforsking av alvorlig kriminalitet, lagre de opplysninger som er nødvendige for å identifisere abonnenten med utgangspunkt i
+  a) offentlig IP-adresse og et tidspunkt for kommunikasjon, eller
+  b) offentlig IP-adresse, et tidspunkt for kommunikasjon og portnummer benyttet ved kommunikasjonen, dersom samme offentlige IP-adresse er tildelt flere abonnenter samtidig.
+Det skal ikke lagres destinasjonsinformasjon.
+Opplysningene skal lagres i tolv måneder fra den dagen kommunikasjonen avsluttes.
+Tilbyder skal dekke investerings- og driftskostnader som påløper for å oppfylle lagringsplikten. Staten dekker kostnadene for utlevering av informasjon etter § 2-8 b første ledd.
+Myndigheten kan gi forskrift om lagringsplikten, om et nærmere system for kostnadsfordelingen og om bruk av revisor for kostnader som dekkes av staten. Myndigheten kan ved enkeltvedtak eller forskrift gi unntak fra lagringsplikten.
+
+§ 2-8 b. Utlevering av opplysninger lagret etter § 2-8 a
+Opplysninger lagret etter § 2-8 a skal uten hinder av taushetsplikt etter § 2-9 utleveres til politiet eller påtalemyndigheten når det er nødvendig for å etterforske en handling som etter loven kan medføre straff av fengsel i 3 år eller mer, eller som rammes av straffeloven §§ 125, 168, 184, 201, 202, 204, 205, 251, 263, 266, 297, 298, 305, 306 eller 309, eller åndsverkloven § 104 jf. § 79.
+Anmodninger om utlevering etter første ledd skal fremsettes skriftlig og skal så vidt mulig opplyse om hva saken gjelder, formålet med anmodningen og hva den omfatter. Det skal fremgå at kravet om nødvendighet etter første ledd er vurdert.
+Politiet og påtalemyndigheten skal oversende en årlig rapport om uthentingen av IP-adresser til myndigheten.
+Opplysninger som kun er lagret etter § 2-8 a kan ikke gis ut i medhold av tvisteloven § 22-3 andre og tredje ledd eller åndsverkloven § 87, eller andre lover eller i andre tilfeller enn angitt i første ledd.
+Myndigheten kan gi forskrift om utlevering av data etter denne bestemmelsen og om politiet og påtalemyndighetens rapportering om innhenting av opplysninger.
+
+§ 2-9. Taushetsplikt
+Tilbyder og installatør plikter å bevare taushet om innholdet av elektronisk kommunikasjon og andres bruk av elektronisk kommunikasjon, herunder opplysninger om tekniske innretninger og fremgangsmåter. De plikter å gjennomføre tiltak for å hindre at andre enn de som opplysningene gjelder får anledning til selv å skaffe seg kjennskap til slike opplysninger. Opplysningene kan heller ikke utover lovlige behandlingsformål nyttes i egen virksomhet eller i tjeneste eller arbeid for andre, med unntak av statistiske opplysninger om nettrafikk som er anonymisert og ikke gir informasjon om innretninger eller tekniske løsninger.
+Taushetsplikt etter første ledd gjelder også for enhver som utfører arbeid eller tjeneste for tilbyder av elektronisk kommunikasjonsnett eller -tjeneste, installatør, teknisk kontrollorgan eller myndigheten, også etter at vedkommende har avsluttet arbeidet eller tjenesten.
+Taushetsplikten er ikke til hinder for at det gis opplysninger til påtalemyndigheten eller politiet om avtalebasert hemmelig telefonnummer eller andre abonnementsopplysninger, samt elektronisk kommunikasjonsadresse. Det samme gjelder ved vitnemål for retten. Taushetsplikten er heller ikke til hinder for at opplysninger som nevnt i første punktum gis til annen myndighet i medhold av lov.
+Anmodning fra påtalemyndigheten eller politiet om opplysninger som omhandlet i tredje ledd skal etterkommes med mindre særlige forhold gjør det utilrådelig.
+Taushetsplikten er heller ikke til hinder for at andre data enn de som er nevnt i tredje ledd, kan utleveres til politi og påtalemyndighet i medhold av straffeprosessloven §§ 210 b, 210 c, 216 b eller 222 d, eller til Politiets sikkerhetstjeneste i medhold av politiloven § 17 d, eller til Finanstilsynet i medhold av verdipapirhandelloven § 15-3 annet ledd nr. 3.
+Myndigheten kan gi forskrifter om taushetsplikt, om unntak fra taushetsplikt ved effektiv ruting av trafikk, om omfanget av unntaket etter tredje ledd og opplysningsplikten etter fjerde ledd.
+Annen lovbestemt taushetsplikt gjelder i tillegg til denne paragrafen.
+
+§ 2-10. Sikkerhet og beredskap
+Tilbyder skal tilby elektronisk kommunikasjonsnett og -tjeneste med forsvarlig sikkerhet for brukerne i fred, krise og krig. Tilbyder skal opprettholde nødvendig beredskap, og viktige samfunnsaktører skal prioriteres ved behov. Tilbyder skal formidle viktig melding fra statsmyndighet. Myndigheten kan treffe enkeltvedtak for å sikre at tilbyder iverksetter tiltak som gir forsvarlig sikkerhet og nødvendig beredskap. Tilbyder skal dekke kostnadene ved oppfyllelsen av dette.
+Myndigheten kan treffe enkeltvedtak eller inngå avtale om at tilbyder skal gjennomføre tiltak for å sikre oppfyllelse av nasjonale behov for sikkerhet, beredskap og funksjonalitet i elektronisk kommunikasjonsnett og -tjeneste utover det som følger av første ledd. Tilbyders merkostnader ved levering av slike tiltak skal kompenseres av staten med basis i fyllestgjørende dokumentasjon som fremskaffes av tilbyder.
+Tilbyder kan nektes tilgang til markedet dersom dette er nødvendig av hensyn til offentlig sikkerhet, helse eller andre særlige forhold.
+Myndigheten kan pålegge tilbyder å inngå samarbeid med annen nasjonal eller internasjonal virksomhet når dette følger av internasjonal avtale.
+Myndigheten kan gi forskrifter om oppfyllelsen av pliktene etter paragrafen her, herunder om finansiering. Myndigheten kan i forskrift fastsette at bestemmelsen gjelder andre enn tilbydere.
+
+§ 2-11. Sikring av fortsatt levering ved konkurs hos tilbyder mv.
+Tilbyder skal legge planer som sikrer fortsatt levering til egne kunder i minimum to uker i tilfelle konkurs, åpning av gjeldsforhandling eller som følge av betalingsinnstilling. Slike planer kan omfatte forsikringsordning, avtale om samarbeid mellom tilbydere, privat fondsordning eller lignende.
+Myndigheten skal føre tilsyn med planene og kan sette krav til innhold. Myndigheten kan frita tilbyder av elektronisk kommunikasjonsnett og -tjeneste fra plikten til å utarbeide planer.
+Tilbyder skal underrette myndigheten om begjæring om gjeldsforhandlinger eller konkurs som tilbyder sender til tingretten. Tingretten skal straks underrette myndigheten om gjeldsforhandlinger eller konkurs som åpnes hos tilbyder.
+Når det som følge av konkursåpning hos en tilbyder oppstår fare for driftsstans, kan myndigheten i særlige tilfeller så langt det er nødvendig for å sikre brukernes kommunikasjon, pålegge fortsatt drift i inntil to uker, herunder pålegge boet å tre inn i hele eller deler av skyldnerens løpende avtaler. I vurderingen av om slike pålegg skal gis, skal det tas hensyn til om viktige samfunnsinteresser vil bli skadelidende som følge av driftsstans. Det skal også tas hensyn til boets økonomi. Tilsvarende gjelder dersom åpning av gjeldsforhandling etter konkursloven ellers vil føre til driftsstans.
+Pålagt drift etter fjerde ledd er uten innvirkning på boets rett til å velge om det vil tre inn i skyldneres avtaler etter dekningsloven § 7-3 og på boets ansvar etter dekningsloven § 7-4, etter påleggets utløp. Avtalefestet oppsigelsestid og frister for oppsigelse i dekningsloven § 7-6 første ledd er ikke til hinder for at pålegg om å tre inn i løpende avtale gis for en periode som angitt i fjerde ledd i paragrafen her.
+Myndigheten kan gi forskrifter om planene etter første ledd, unntak fra plikten til å utarbeide planer, og sikring av fortsatt levering i situasjoner som nevnt i fjerde ledd.
+
+§ 2-12. Fellesfakturert tjeneste
+Myndigheten kan gi forskrifter om fellesfakturerte tjenester, herunder om klage- og tilsynsordninger for slike tjenester og om finansiering av slike ordninger.
+
+§ 2-13. Maritim oppgjørsvirksomhet
+Tilbyder av avregning og betalingsformidling for bruk av elektronisk kommunikasjonstjeneste fra skip (maritim oppgjørsvirksomhet) må registrere seg hos myndigheten for å kunne foreta avregning og betalingsformidling for norske skip.
+Myndigheten kan gi forskrifter om registrering av maritim oppgjørsvirksomhet og krav til utøvelse av denne, herunder om pålegg om sikkerhetsstillelse for ansvar som foretaket kan pådra seg under utøvelse av virksomheten, varighet og opphør og begrensning i antall virksomheter som kan registreres eller godkjennes.
+
+§ 2-14. Installatør
+Tilbyder av installasjon, vedlikehold eller sammenkopling av elektronisk kommunikasjonsnett eller utstyr for elektronisk kommunikasjon, skal være kvalifisert og ha tillatelse fra myndigheten. Det samme gjelder den som i næringsøyemed foretar installasjon, vedlikehold eller sammenkopling til eget bruk.
+Eier og tilbyder av tilgang til elektronisk kommunikasjonsnett skal nytte installatør som nevnt i første ledd ved installasjon, vedlikehold og sammenkopling av nett.
+Myndigheten kan tilbakekalle tillatelse dersom installatør i sin virksomhet ikke overholder krav fastsatt i eller i medhold av denne lov.
+Myndigheten kan gi forskrifter om krav til installatør.
+
+§ 2-15. Hemmelig nummer
+Tilbyder skal på anmodning fra sluttbruker tilby tjenesten hemmelig nummer.
+Myndigheten kan gi forskrifter om tjenesten hemmelig nummer og kan ved enkeltvedtak frita tilbyder fra plikten til å tilby denne tjenesten.
+
+§ 2-16. Nettnøytralitet
+Myndigheten kan i forskrift gi regler om nettnøytralitet. Med nettnøytralitet menes at all internettrafikk skal behandles likt uavhengig av avsender, mottaker, utstyr, applikasjon, tjeneste eller innhold.
+
+Kapittel 3 Sterk markedsstilling
+
+§ 3-1. Sterk markedsstilling
+En tilbyder har sterk markedsstilling når tilbyder alene eller sammen med andre har økonomisk styrke i et relevant marked som gjør at tilbyder i stor grad kan opptre uavhengig av konkurrenter, kunder og forbrukere. Sterk markedsstilling i ett marked kan føre til at en tilbyder har sterk markedsstilling i et tilgrensende marked.
+Myndigheten kan gi forskrifter om sterk markedsstilling.
+
+§ 3-2. Relevante markeder
+Myndigheten skal definere relevante produkt- og tjenestemarkeder og geografiske markeder i henhold til EFTAs overvåkningsorgans anbefaling om relevante produkt- og tjenestemarkeder innenfor området for elektronisk kommunikasjon.
+Når myndigheten definerer markeder etter første ledd som avviker fra forhåndsdefinerte felleseuropeiske markeder, skal konsultasjonsprosedyren i § 9-3 følges.
+
+§ 3-3. Markedsanalyse og utpeking av tilbyder med sterk markedsstilling
+Myndigheten skal foreta markedsanalyser i henhold til EFTAs overvåkningsorgans retningslinjer for markedsanalyser og beregning av sterk markedsstilling på området for elektronisk kommunikasjon. Myndigheten utpeker, opprettholder eller trekker tilbake utpeking av tilbyder med sterk markedsstilling på bakgrunn av markedsanalyser.
+Myndigheten skal notifisere markedsanalyser i henhold til frister angitt i § 9-3 annet ledd.
+Myndigheten kan gi forskrifter om markedsanalyser.
+
+§ 3-4. Plikter for tilbyder med sterk markedsstilling
+Tilbyder som har sterk markedsstilling skal pålegges en eller flere særlige plikter som følger av §§ 4-1, 4-4, 4-5, 4-6, 4-7, 4-8, 4-9, 4-9 a og 4-10.
+Myndigheten kan i særlige tilfeller pålegge tilbyder som har sterk markedsstilling plikter utover det som følger av §§ 4-1, 4-4, 4-5, 4-6, 4-7, 4-8, 4-9, 4-9 a og 4-10. I slike tilfeller skal EFTAs overvåkningsorgan konsulteres.
+Plikter etter første og annet ledd som pålegges i det enkelte tilfelle skal være egnet til å fremme bærekraftig konkurranse, samt legge forholdene til rette for nasjonal og internasjonal utvikling i markedet. Myndigheten kan endre pålagte plikter.
+Myndigheten kan gi forskrifter om plikter som pålegges tilbyder med sterk markedsstilling.
+[usikker: LOV-2008-01-11-2]
+
+§ 3-5. Frivillig utskillelse av aksessnett
+Tilbyder med sterk markedsstilling skal informere myndigheten dersom tilbyder planlegger å overføre rådigheten over hele eller vesentlige deler av sitt aksessnett til annet eierskap eller til forretningsenhet organisert på tilsvarende måte som ved funksjonelt skille etter § 4-9 a. Tilbyder skal også informere myndigheten om endringer i slike planer og om det endelige resultatet av prosessen.
+Varsel om planlagt overføring etter første ledd skal gis på et tidspunkt som gir myndigheten mulighet til å vurdere virkningene av den planlagte utskillelsen for reguleringen i det relevante marked. Myndigheten skal foreta markedsanalyser av de markeder som berøres.
+
+Kapittel 4 Tilgang mv.
+
+§ 4-1. Tilgang
+Myndigheten kan pålegge tilbyder med sterk markedsstilling å imøtekomme enhver rimelig anmodning om å inngå eller endre avtale om tilgang til elektronisk kommunikasjonsnett og -tjeneste.
+I vurderingen av om en anmodning er rimelig skal det blant annet foretas en avveining av tilbyders interesse i å disponere egen infrastruktur mot behovet for å gi andre tilgang som er nødvendig for å kunne tilby konkurrerende tjenester. I vurderingen av hva som er nødvendig skal det tas hensyn til om det i lys av markedsutviklingen er teknisk og bedriftsøkonomisk mulig å anlegge eller bruke konkurrerende infrastruktur. I vurderingen av om en anmodning er rimelig skal det i tillegg tas hensyn til:
+  1) tilgjengelig kapasitet
+  2) tilbyders investeringer i forhold til risikoen investeringene har vært forbundet med
+  3) bærekraftig konkurranse
+  4) behov for å ivareta nettets integritet
+  5) immaterielle rettigheter
+  6) etablering av felles-europeiske tjenester.
+Tilbyder med sterk markedsstilling skal dokumentere og begrunne avslag på anmodning om tilgang.
+Myndigheten kan når det er nødvendig for å sikre alle-til-alle-kommunikasjon, pålegge enhver tilbyder tilgangsforpliktelser. Slike forpliktelser kan omfatte plikt til å inngå avtale. Pålegg etter dette ledd skal følge prosedyrene i §§ 9-2 og 9-3.
+Myndigheten kan gi forskrifter om tilgang, herunder om fast forvalg og forvalg ved bruk av prefiks. Myndigheten kan også fastsette tekniske og administrative vilkår for tilgang.
+[usikker: LOV-2013-06-14-54]
+
+§ 4-2. Samtrafikk
+Enhver tilbyder av tilgang til elektronisk kommunikasjonsnett og -tjeneste har rett og plikt til å forhandle med andre tilbydere om samtrafikk for tilbud av offentlig elektronisk kommunikasjonstjeneste.
+Myndigheten kan når det er nødvendig for å sikre alle-til-alle-kommunikasjon, pålegge enhver tilbyder samtrafikkforpliktelser. Slike forpliktelser kan omfatte plikt til å inngå avtale. Pålegg etter dette ledd skal følge prosedyrene i §§ 9-2 og 9-3.
+Tilbyder skal innenfor de områdene vedkommende har sterk markedsstilling, imøtekomme enhver rimelig anmodning om å inngå eller endre avtale om samtrafikk. I vurderingen av om en anmodning er rimelig skal det foretas en avveining i samsvar med § 4-1 annet ledd. Tilbyder med sterk markedsstilling skal dokumentere og begrunne avslag på anmodning om samtrafikk.
+Myndigheten kan gi forskrifter om samtrafikk.
+
+§ 4-3. Tilgang til radio og fjernsyn
+Tilbyder av adgangskontrolltjeneste for digital radio og fjernsyn skal imøtekomme enhver rimelig anmodning om tilgang fra innholdsleverandører. Vilkårene for tilgang skal være objektive, rimelige og ikke-diskriminerende, bygge på saklige kriterier og være offentlig tilgjengelig. Tilbyder skal dokumentere og begrunne avslag på anmodning om tilgang. Samme krav kan pålegges tilbyder av andre funksjoner som kan begrense tilgangen til digital radio og fjernsyn.
+Myndigheten kan gjøre unntak fra kravet i første ledd, dersom en markedsanalyse viser at en tilbyder ikke har sterk markedsstilling i det relevante markedet, og tilgangen på digital radio- og fjernsynstjeneste ikke blir redusert.
+Myndigheten kan gi forskrifter om adgangskontrolltjenester og andre funksjoner som kan begrense tilgangen til radio og fjernsyn, herunder fastsette krav til overføring og mottak av digitale fjernsynstjenester og fjernsynsprogrammer og stille krav til innehaver av immaterielle rettigheter til produkter og adgangskontrolltjeneste.
+
+§ 4-4. Samlokalisering
+Myndigheten kan pålegge tilbyder som får rett til ekspropriasjon etter § 12-3 plikt til å gi annen tilbyder uten tilsvarende rett adgang til samlokalisering.
+Myndigheten kan pålegge enhver kabeleier plikt til felles utnyttelse av kabler i bygning eller til første tilkoblingspunkt hvor dette er plassert utenfor bygning, når duplisering av slik infrastruktur er vanskelig å gjennomføre, eller ikke er samfunnsøkonomisk effektivt.
+Myndigheten kan pålegge tilbyder plikt til samlokalisering når hensynet til effektiv bruk av ressurser, hensynet til helse, miljø, sikkerhet eller andre samfunnsmessige hensyn tilsier at duplisering av infrastruktur bør unngås.
+Myndigheten kan pålegge tilbyder med sterk markedsstilling plikt til å imøtekomme rimelig anmodning om samlokalisering innenfor det marked der tilbyderen har sterk markedsstilling, når dette er egnet til å fremme bærekraftig konkurranse.
+Tilbyder med sterk markedsstilling i marked for produktene full og delt tilgang til fast aksessnett skal tilby samlokalisering til annen tilbyder ved rimelig anmodning om slik tilgang.
+I vurderingen av om en anmodning er rimelig etter fjerde og femte ledd skal det foretas en avveining i samsvar med § 4-1 annet ledd. Tilbyder med sterk markedsstilling skal dokumentere og begrunne avslag på anmodning om samlokalisering.
+Pålegg etter første til fjerde ledd skal følge prosedyren i § 9-2.
+Myndigheten kan pålegge tilbyder og eier av privat elektronisk kommunikasjonsnett å gi opplysninger om type, tilgjengelighet og plassering av tilhørende fasiliteter.
+Myndigheten kan gi forskrifter om samlokalisering.
+
+§ 4-5. Informasjons- og støttesystemer
+Myndigheten kan pålegge tilbyder med sterk markedsstilling en plikt til å imøtekomme enhver rimelig anmodning om å gi tilgang til informasjons- og støttesystemer, dersom slik tilgang er nødvendig for at anmoder skal kunne levere konkurrerende tjenester. I vurderingen av om en anmodning er rimelig skal det foretas en avveining i samsvar med § 4-1 annet ledd.
+Tilbyder med sterk markedsstilling på marked for produktene full og delt tilgang til fast aksessnett skal gi tilgang til informasjons- og støttesystemer.
+Myndigheten kan gi forskrifter om tilgang til informasjons- og støttesystemer.
+
+§ 4-6. Offentliggjøring og standardtilbud
+Myndigheten kan pålegge tilbyder med sterk markedsstilling å offentliggjøre spesifisert informasjon eller utarbeide og offentliggjøre standard-tilbud for elektronisk kommunikasjonsnett og -tjeneste. Plikten til å offentliggjøre spesifisert informasjon kan blant annet omfatte:
+  1) regnskapsinformasjon
+  2) tekniske spesifikasjoner, herunder grensesnitt som brukes ved nettermineringspunktene, samt hvilke standarder som er nyttet
+  3) nettverksegenskaper
+  4) priser
+  5) andre vilkår og betingelser for levering og bruk.
+Myndigheten kan kreve at tilbud etter første ledd er tilstrekkelig oppdelt i enkeltelementer med tilhørende vilkår basert på behov i markedet slik at bruker ikke må akseptere tjenester, funksjoner eller ytelser som det ikke er anmodet om.
+Tilbyder med sterk markedsstilling på marked for produktene full og delt tilgang til fast aksessnett skal utarbeide et standardtilbud om tilgang til fast aksessnett. Tilbudet skal være tilstrekkelig oppdelt slik at den som anmoder ikke betaler for tjenester, funksjoner eller ytelser som det ikke er anmodet om.
+Myndigheten kan gi pålegg om hvor, hvordan og på hvilke vilkår informasjonen skal gjøres offentlig tilgjengelig, samt pålegge endringer i tilbudet.
+Myndigheten kan gi forskrifter om offentliggjøring og standardtilbud.
+
+§ 4-7. Ikke-diskriminering
+Myndigheten kan pålegge tilbyder med sterk markedsstilling å tilby samtrafikk og tilgang til eksterne tilbydere på ikke-diskriminerende vilkår.
+Myndigheten kan pålegge tilbyder med sterk markedsstilling å tilby samtrafikk og tilgang til andre tilbydere på samme eller likeverdige vilkår og til samme eller likeverdig kvalitet som det tilbys egen virksomhet, datterselskaper eller partnervirksomheter.
+På forespørsel skal anvendelse i egen virksomhet rapporteres til myndigheten, jf. § 10-3.
+Myndigheten kan gi forskrifter om ikke-diskriminering.
+
+§ 4-8. Strukturelt og regnskapsmessig skille
+Myndigheten kan pålegge tilbyder med sterk markedsstilling å opprette regnskapsmessig skille mellom ulike virksomhetsområder eller mellom spesifiserte aktiviteter knyttet til samtrafikk og tilgang.
+Tilbyder som gir tilgang til adgangskontrollsystemer for digital radio og fjernsyn skal opprette regnskapsmessig skille mellom slik virksomhet og annen virksomhet. Dersom myndigheten etter markedsanalyse, jf. § 3-3, finner at slikt pålegg ikke er forholdsmessig, skal plikten til regnskapsmessig skille oppheves.
+Tilbyder med ene- eller særrettsvirksomhet innen andre områder enn elektronisk kommunikasjon, kan pålegges å organisere tilbud om elektronisk kommunikasjonsnett som anvendes til offentlig elektronisk kommunikasjonstjeneste og slik tjeneste regnskapsmessig utskilt eller i egen juridiske enhet.
+Myndigheten kan pålegge tilbyder som er vertikalt integrert å offentliggjøre engrospriser, samt internpriser.
+Myndigheten kan gi pålegg om hvilke regnskapsmetoder og -prinsipper som skal anvendes.
+Tilbyder skal gjøre regnskapsinformasjon tilgjengelig på forespørsel, jf. § 10-3.
+Myndigheten kan gi forskrifter om strukturelt og regnskapsmessig skille.
+
+§ 4-9. Pris- og regnskapsregulering
+Myndigheten kan pålegge tilbyder med sterk markedsstilling prisforpliktelser for tilgang og samtrafikk i tilfeller hvor tilbyder kan utnytte sin markedsstilling til skade for sluttbrukerne i markedet ved å opprettholde et uforholdsmessig høyt prisnivå, eller ved å etablere prisklemmer for konkurrerende tilbyder.
+Myndigheten kan pålegge tilbyder etter første ledd bruk av bestemte metoder for prisregulering. Myndigheten kan pålegge tilbyder å dokumentere at prisene er i samsvar med forpliktelsene.
+Myndigheten kan pålegge tilbyder som nevnt i første ledd bruk av bestemte systemer for føring av kostnadsregnskap. Beskrivelse av pålagte systemer for føring av kostnadsregnskap, herunder en oversikt over hovedkategorier for kostnader og hvilke fordelingsnøkler som anvendes, skal offentliggjøres. Bekreftelse på at kostnadsregnskapet er i samsvar med fastsatt system for føring av kostnadsregnskap skal utarbeides av ekstern revisor, og offentliggjøres årlig.
+Myndigheten kan gi forskrifter om pris- og regnskapsregulering.
+
+§ 4-9 a. Funksjonelt skille
+Myndigheten kan pålegge vertikalt integrert tilbyder med sterk markedsstilling å innføre funksjonelt skille når:
+  1) det foreligger viktige og vedvarende konkurranseproblemer eller markedssvikt ved grossistsalg i markeder for aksessprodukter
+  2) pålagte plikter ikke har ført til bærekraftig konkurranse
+  3) det er ingen eller liten mulighet for at bærekraftig infrastrukturbasert konkurranse vil oppnås innenfor en rimelig tidshorisont og
+  4) funksjonelt skille vil være det mest effektive virkemiddelet for å avhjelpe aktuelle konkurranseproblemer eller markedssvikt.
+Med funksjonelt skille menes at aktiviteter knyttet til relevante aksessprodukter og -tjenester skilles ut i en driftsmessig uavhengig forretningsenhet atskilt fra tilbyders øvrige virksomhetsområder. Den atskilte forretningsenhet skal tilby aksessprodukter og -tjenester til alle tilbydere, inkludert den vertikalt integrerte tilbyders øvrige forretningsenheter, på samme vilkår, til samme tidsfrister og ved bruk av samme systemer og prosesser.
+Pålegg etter første ledd skal følge prosedyrene i §§ 9-2 og 9-3.
+Myndigheten kan gi forskrifter om funksjonelt skille.
+
+§ 4-10. Regulering av sluttbrukertjeneste
+Når plikter etter §§ 4-1 til 4-9 a ikke vil være tilstrekkelig for å legge til rette for bærekraftig konkurranse, kan myndigheten pålegge tilbyder med sterk markedsstilling i sluttbrukermarkedene vilkår for tilbud av sluttbrukertjeneste. Vilkårene kan blant annet omfatte offentliggjøring, standardtilbud, ikke-diskriminering, pris- og regnskapsregulering og forbud mot urimelig koblingssalg.
+
+§ 4-13. Taushetsplikt ved tilgang og samtrafikk
+Enhver tilbyder plikter å bevare taushet om opplysninger som mottas fra annen tilbyder før, under eller etter forhandlinger om tilgangs- eller samtrafikkavtaler. Slik informasjon skal heller ikke brukes innad i egen virksomhet til annet enn det informasjonen var forutsatt brukt til ved avgivelsen av informasjonen.
+
+§ 4-14. Internasjonal gjesting i mobilnett
+Myndigheten kan gi forskrifter om internasjonal gjesting i mobilnett, herunder pålegge tilbyder prisforpliktelser.
+
+§ 4-15. Maksimalpriser for internasjonale nummerbaserte kommunikasjonstjenester innenfor EØS-området
+Myndigheten kan gi forskrift om maksimalpriser for internasjonale nummerbaserte kommunikasjonstjenester innenfor EØS-området.
+
+Kapittel 5 Leveringspliktige tjenester og spesielle samfunnspålagte oppgaver
+
+§ 5-1. Leveringspliktige tjenester
+Myndigheten kan inngå avtale med eller ved pålegg utpeke, en eller flere tilbydere av elektroniske kommunikasjonsnett og -tjenester for å sikre tilbud av følgende leveringspliktige tjenester:
+  1) tilgang til offentlig telefontjeneste og digitalt elektronisk kommunikasjonsnett over hele landet
+  2) offentlige betalingstelefoner og andre tilgangspunkter til offentlig telefontjeneste
+  3) nummeropplysningstjeneste
+  4) telefonkatalog
+  5) særlige tjenester til funksjonshemmede og andre sluttbrukere med spesielle behov.
+Myndigheten kan stille nærmere krav til innhold i pliktene etter første ledd, blant annet om priser til sluttbrukere, geografisk enhetspris, kvalitetskrav til tjenestene, måling av kvalitet og informasjon.
+Myndigheten kan gi forskrifter om leveringspliktige tjenester.
+
+§ 5-2. Finansiering av leveringspliktige tjenester
+Når tilbyder etter § 5-1 påføres en urimelig byrde ved å tilby leveringspliktig tjeneste og tilbyder anmoder om det, kan kostnadene dekkes av et finansieringsfond. Tilbyderen må sammen med kravet om kostnadsdekning legge frem en beregning over nettokostnadene knyttet til de leveringspliktige tjenestene.
+Myndigheten kan pålegge tilbyder å bidra til finansiering av et finansieringsfond. Anbudskonkurranse skal avholdes dersom leveringspliktig tjeneste finansieres gjennom et finansieringsfond.
+Myndigheten kan gi forskrifter om beregning av kostnader ved å tilby leveringspliktig tjeneste, finansieringsfond og plikt for tilbyder av elektronisk kommunikasjonsnett og -tjeneste til å bidra til finansieringsfond eller på annen måte dele kostnadene ved å tilby leveringspliktige tjenester.
+
+§ 5-3. Spesielle samfunnspålagte oppgaver
+Myndigheten kan inngå avtale med eller ved pålegg utpeke, en eller flere tilbydere av elektronisk kommunikasjonsnett og -tjeneste for å sikre tilbud av følgende spesielle samfunnspålagte oppgaver:
+  1) ytelser til nød- og sikkerhetstjenesten (kystradioen) til dekning av de oppgaver innen kystradioens dekningsområde som Norge har påtatt seg gjennom internasjonale overenskomster
+  2) ytelser vedrørende Svalbard.
+Merkostnader ved avtaler eller pålegg etter denne paragrafen skal dekkes av staten.
+Myndigheten kan gi forskrifter om spesielle samfunnspålagte oppgaver etter første ledd.
+
+§ 5-4. Avhendelse av aksessnettet
+Tilbyder med leveringsplikt etter § 5-1 første ledd skal informere myndigheten dersom tilbyder planlegger å overføre rådigheten over hele eller vesentlige deler av sitt aksessnett til annet eierskap. Tilbyder skal også informere myndigheten om endringer i slike planer og om det endelige resultatet av prosessen.
+Varsel om planlagt overføring etter første ledd skal gis på et tidspunkt som gir myndigheten mulighet til å vurdere konsekvensen av den planlagte avhendelsen for tjenester etter § 5-1 første ledd nr. 1.
+
+Kapittel 6 Frekvensforvaltning og satellittbaneposisjoner
+
+§ 6-1. Nasjonal frekvensplan
+Myndigheten skal fastsette nasjonal plan for bruk av det elektromagnetiske frekvensspekteret. Nasjonal frekvensplan skal fremme effektiv bruk av samfunnets ressurser og hensynet til å unngå skadelig interferens, og skal fastsettes innenfor rammene av internasjonale overenskomster som Norge har sluttet seg til.
+Nasjonal frekvensplan skal være offentlig tilgjengelig.
+
+§ 6-2. Tillatelse til bruk av frekvenser
+Frekvenser i det elektromagnetiske frekvensspekteret kan ikke tas i bruk uten at det foreligger tillatelse fra myndigheten.
+Tildeling av frekvenser skal skje gjennom åpne, objektive, transparente, ikke-diskriminerende og forholdsmessige prosedyrer. Ved tildeling av frekvenser skal det tas hensyn til effektiv bruk av samfunnets ressurser gjennom bærekraftig konkurranse, fri bevegelighet for tjenester, teknologi- og tjenestenøytralitet og harmonisert bruk av frekvenser.
+Myndigheten kan sette forholdsmessige og ikke-diskriminerende krav til valg av teknologi for elektroniske kommunikasjonstjenester for å unngå skadelig interferens, beskytte liv og helse, sikre tjenestekvalitet, sikre effektiv bruk av frekvenser eller for å oppfylle andre allmenne hensyn som fremgår av femte ledd.
+Myndigheten kan sette forholdsmessige og ikke-diskriminerende krav til hva slags elektronisk kommunikasjonstjeneste som kan tilbys på basis av de frekvensressurser som gjøres tilgjengelig.
+Myndigheten kan blant annet kreve at en elektronisk kommunikasjonstjeneste tilbys i nærmere avgrensede frekvensbånd for å sikre liv og helse, frekvenser til samfunnsviktige kringkastingsformål, effektiv bruk av frekvenser og for å fremme sosial samhørighet. Av hensyn til å beskytte nød- og sikkerhetstjenester, og i særlige tilfeller for å sikre andre allmenne hensyn, kan myndigheten nekte bruk av annet enn én bestemt elektronisk kommunikasjonstjeneste i et særskilt frekvensbånd.
+Myndigheten kan nekte å gi tillatelse etter første ledd når det følger av hensyn som angitt i annet ledd. Myndigheten kan også nekte å gi tillatelse dersom det ikke utstedes tilhørende konsesjon etter kringkastingsloven.
+Myndigheten kan gi forskrifter om bruk av frekvenser.
+
+§ 6-2 a. Mobilregulert sone
+Politiet kan uten tillatelse fra myndigheten ta i bruk frekvenser som er tildelt andre, dersom vilkårene for identifisering av kommunikasjonsanlegg etter straffeprosessloven § 216 a tredje ledd annet punktum, § 216 b annet ledd bokstav c eller § 222 d er oppfylt, eller vilkårene for bruk av tvangsmidler i forebyggende øyemed etter politiloven § 17 d foreligger. Nasjonal sikkerhetsmyndighet kan i særskilte tilfelle og i korte tidsrom uten tillatelse fra myndigheten ta i bruk frekvenser som er tildelt andre, når dette er nødvendig tiltak for forsvarlig sikring av konferanserom, jf. sikkerhetsloven § 5-5. Etterretningstjenesten kan i særskilte tilfeller og i korte tidsrom uten tillatelse fra myndigheten ta i bruk frekvenser som er tildelt andre til identitetsfanging, når dette er strengt nødvendig for å innhente informasjon om en person som omfattes av etterretningstjenesteloven § 4-2 første ledd.
+Politiet, Etterretningstjenesten og Nasjonal sikkerhetsmyndighet skal varsle myndigheten uten ugrunnet opphold etter at frekvenser som er tildelt andre, er tatt i bruk. Varsel skal angi frekvensområde, tidsrom og sted. Myndigheten avgjør i samråd med politiet, Etterretningstjenesten eller Nasjonal sikkerhetsmyndighet om og i tilfelle når rettighetshaverne skal underrettes.
+Myndigheten kan i særskilte tilfeller etter søknad gi tillatelse til Forsvaret og politiet til bruk av frekvenser som er tildelt andre, for etablering av mobilregulert sone for øvingsformål. Tillatelsene skal være avgrenset i tid og bare gis for nærmere avgrenset område. Tillatelser til Forsvaret, med unntak for Etterretningstjenesten, kan bare gis til øvelser innenfor Forsvarets permanente øvingsområder. Rettighetshaverne skal underrettes i god tid før Forsvaret og politiet i henhold til slik tillatelse tar i bruk frekvenser som er tildelt andre.
+Myndigheten kan etter søknad gi Kriminalomsorgen tillatelse til bruk av frekvenser som er tildelt andre for etablering av mobilregulert sone i og i tilknytning til fengsel med høyt sikkerhetsnivå. Myndigheten skal konsultere relevante tilbydere.
+Frekvensbruken etter første til fjerde ledd skal skje på en måte som i minst mulig grad griper inn i rettigheter som følger av allerede tildelte frekvenstillatelser.
+Myndigheten kan gi forskrifter om mobilregulert sone.
+
+§ 6-3. Vilkår for frekvenstillatelser
+Det kan knyttes vilkår til tillatelser om bruk av frekvenser i det elektromagnetiske frekvensspekteret. Slike vilkår kan kun gjelde:
+  1) angivelse av tjeneste, nettype eller teknologi frekvensene skal brukes til
+  2) faktisk og effektiv bruk av frekvensene
+  3) geografisk og befolkningsmessig dekning
+  4) tekniske og operasjonelle forhold for å unngå skadelig interferens og for å begrense risikoen ved elektromagnetisk stråling
+  5) tillatelsens varighet, under hensyntagen til tilstrekkelig tilbakebetalingstid for den aktuelle tjeneste
+  6) retten til å overdra tillatelse
+  7) vederlag for tillatelse
+  8) individuelle forpliktelser i samsvar med tilbud
+  9) forpliktelser i henhold til relevante internasjonale overenskomster om bruk av frekvenser
+  10) forpliktelser knyttet til prøvedrift, forskning og annen eksperimentell bruk av frekvenser.
+Myndigheten kan etter søknad endre teknologi- eller tjenestespesifikke restriksjoner, jf. første ledd nr. 1. Myndigheten kan etter søknad fjerne begrensninger i retten til å overdra tillatelse, jf. nr. 6.
+
+§ 6-4. Fremgangsmåte ved begrensning av antallet frekvenstillatelser
+Myndigheten kan begrense antallet tillatelser til bruk av nærmere bestemte frekvenser i det elektromagnetiske frekvensspekteret dersom dette er nødvendig for å ivareta brukernes interesser og for å legge til rette for bærekraftig konkurranse. Begrensning av antallet frekvenstillatelser skal skje i samsvar med følgende fremgangsmåte:
+  1) interesserte skal gis anledning til å uttale seg i samsvar med § 9-2
+  2) avgjørelse om å begrense antallet tillatelser til bruk av frekvenser skal begrunnes og offentliggjøres
+  3) interesserte skal inviteres til å søke de ledige frekvenstillatelsene.
+Ved utlysing av et begrenset antall tillatelser skal utvelgelseskriteriene være objektive, transparente, ikke-diskriminerende og forholdsmessige.
+Myndigheten kan når det er nødvendig gi tillatelse til bruk av frekvenser til særskilte allmennyttige formål, herunder til bruk i nød- og beredskapstjeneste, til Forsvaret og til forskningsformål uten at prosedyren i første ledd kommer til anvendelse. Direktetildelte frekvenstillatelser kan ikke overdras etter § 6-5. Når myndigheten anser at det ikke lenger er behov for å anvende direktetildelte frekvenser, kan tillatelse trekkes tilbake.
+
+§ 6-4 a. Frekvenstillatelser til kringkasting
+I frekvensbånd som etter nasjonal frekvensplan er avsatt til kringkasting, kan myndigheten uten at prosedyren i § 6-4 første ledd kommer til anvendelse, på objektive, transparente og ikke-diskriminerende vilkår tildele frekvenstillatelse til virksomheter som i medhold av kringkastingsloven §§ 2-1 og 2-2 har adgang til opprettelse og drift av anlegg for kringkasting.
+Frekvenstillatelse gjelder for samme geografiske område som tillatelse gitt etter kringkastingsloven. Direktetildelte frekvenstillatelser kan ikke overdras etter § 6-5.
+Myndigheten kan trekke tilbake tillatelse etter annet ledd og frekvenstillatelse til kringkasting etter § 6-2 når tildelte frekvenser ikke lenger nyttes etter sitt formål, eller dersom tillatelsen etter kringkastingsloven bortfaller.
+
+§ 6-5. Overdragelse ved salg eller ved utleie av tillatelse til bruk av frekvenser
+Myndigheten kan fatte enkeltvedtak som gir innehaver av tillatelse til bruk av frekvenser i det elektromagnetiske frekvensspekteret rett til å overdra tillatelsen ved salg eller ved utleie.
+Før salg finner sted, skal innehaver underrette myndigheten om den planlagte overdragelsen. Innehaver skal også underrette myndigheten om planlagt overdragelse i form av endringer i eiersammensetning eller eierstruktur dersom overdragelsen kan ha konkurranseskadelig virkning. Myndigheten kan gi pålegg om at overdragelsen skal skje i samsvar med fastlagte prosedyrer, samt på en måte som bidrar til å sikre konkurransen og harmonisert bruk av frekvensene i tråd med nasjonal frekvensplan. Myndigheten kan nekte salg av frekvenser for å hindre konkurranseskadelig virkning.
+Myndigheten skal offentliggjøre informasjon om overdragelse ved salg av tillatelse til bruk av frekvenser i det elektromagnetiske frekvensspekteret.
+Innehaver skal underrette myndigheten om planlagt utleie av frekvenser som kan ha konkurranseskadelig virkning. Myndigheten kan nekte utleie av frekvenser for å hindre konkurranseskadelig virkning.
+Myndigheten kan gi forskrifter om adgang til og vilkår for overdragelse ved salg og ved utleie av tillatelse til bruk av frekvenser.
+
+§ 6-5 a. Frekvenshamstring
+Innehaver av tillatelse til bruk av frekvenser skal utnytte tildelte frekvensressurser effektivt og på en slik måte at det ikke er til skade for konkurransen.
+Myndigheten kan gi pålegg om tilbakekall, salg eller utleie av frekvenser for å hindre konkurranseskadelig virkning.
+Myndigheten kan gi forskrifter om frekvenshamstring.
+
+§ 6-6. Satellittnettverk
+Etter anmodning skal myndigheten på åpne, transparente, objektive og ikke-diskriminerende vilkår gjennomføre innmelding av satellittnettverk til internasjonalt register.
+Myndigheten kan gi forskrifter om krav til anmodning og innmeldingsprosessen.
+
+§ 6-7. Regressansvar for skade voldt av romgjenstand
+I den utstrekning Norge i henhold til internasjonal overenskomst har utbetalt erstatning for skade voldt av romgjenstand, kan myndigheten kreve regress hos ansvarlig virksomhet.
+Den som direkte anmoder om oppskyting av romgjenstand må stille sikkerhet gjennom forsikring eller garanti for erstatningsforpliktelse som den norske stat kan pådra seg etter internasjonal overenskomst som Norge har sluttet seg til.
+
+Kapittel 7 Forvaltning av nummer, navn og adresser
+
+§ 7-1. Planer for nummer, navn og adresser. Tillatelse til bruk
+Myndigheten fastsetter nummerplaner og planer for navn og adresser for elektronisk kommunikasjonsnett og -tjeneste.
+Myndigheten kan gi tillatelse til bruk av nummer, nummerserier, navn og adresser i samsvar med de fastsatte planene. Nummer, nummerserier, navn og adresser kan ikke tas i bruk uten at det foreligger tillatelse fra myndigheten.
+Myndigheten kan utpeke andre offentlige organer eller private for administrering av nummer, navn og adresser for nærmere avgrensede formål, herunder adresseringsdatabaser.
+Myndigheten kan gi forskrift om tillatelse til bruk av nummer, navn og adresser, om bruk av nummerplaner og planer for navn og adresser, og om nærmere vilkår for utpekt offentlig organ eller private som administrerer nummer, navn, adresser etter tredje ledd. Myndigheten kan gi forskrift om takstprinsipper og maksimalpriser for anrop til enkelte spesifikke nummerserier, både på sluttbruker- og grossistnivå.
+Kompetansen etter første til fjerde ledd omfatter også private nummer-, navn- og adresseressurser. Forbudet i annet ledd annet punktum omfatter ikke private ressurser.
+Myndigheten kan gi forskrifter om tillatelse til bruk av nummer, navn og adresser og om bruk av nummerplaner og planer for navn og adresser.
+Kompetansen etter første til tredje ledd omfatter også private nummer-, navn- og adresseressurser. Forbudet i annet ledd annet punktum omfatter ikke private ressurser.
+
+§ 7-2. Pålegg om bruk av nummer, navn og adresser
+Myndigheten kan gi pålegg om å ta i bruk og overta nummer, nummerserier, navn og adresser, samt å ta i bruk planer for nummer, navn og adresser.
+Myndigheten kan gi nærmere forskrifter om slike pålegg.
+
+§ 7-3. Nummerportabilitet
+Tilbyder av offentlig elektronisk kommunikasjonstjeneste skal tilby nummerportabilitet i form av tilbyderportabilitet til kostnadsorientert pris.
+Myndigheten kan ved enkeltvedtak pålegge tilbyder å yte kompensasjon til sluttbruker ved forsinket tilbyderportering eller ved misbruk av portering.
+Myndigheten kan gi forskrifter om nummerportabilitet, herunder fastsette plikt for tilbyder av offentlig elektronisk kommunikasjonstjeneste til å tilby geografisk portabilitet og tjenesteportabilitet.
+
+§ 7-4. Nummer, navn og adresseopplysning
+Tilbyder skal løpende melde opplysninger om bruk av nummer, navn og adresser og tilknyttede sluttbrukere til tilbydere av nummeropplysningstjenester og telefonkatalog, jf. § 5-1 første ledd.
+Myndigheten kan gi forskrifter om krav til tilbyders plikter og sluttbrukeres rettigheter i forhold til opplysningstjenester.
+
+§ 7-5. Database
+Myndigheten kan gi pålegg om bruk av database som anvendes i forbindelse med elektronisk kommunikasjon og som inneholder opplysninger om eller er knyttet til nummer, navn eller adresser.
+Myndigheten kan utpeke organisasjon for administrasjon av slike databaser.
+Myndigheten kan gi forskrifter om bruk av database og om utpeking.
+
+Kapittel 8 Om tillatt utstyr, innførsel, omsetning og bruk
+
+§ 8-1. Rett til å besitte, omsette og ta i bruk radio- og terminalutstyr
+Radio- og terminalutstyr som omfattes av internasjonal overenskomst som Norge har sluttet seg til, og som oppfyller krav etter slik overenskomst, kan besittes, omsettes og tas i bruk. Slike krav omfatter krav til sikkerhet for liv og helse, krav til elektromagnetisk kompatibilitet, krav til hensiktsmessig bruk av det elektromagnetiske frekvensspekteret, øvrige krav i forskrifter fastsatt med hjemmel i siste ledd og krav til prosedyrer og merking. Frekvenstillatelse etter § 6-2 må om nødvendig foreligge.
+Besittelse, omsetning og bruk av radio- og terminalutstyr som ikke omfattes av overenskomst etter første ledd, krever utstyrstillatelse fra myndigheten. Myndigheten kan nekte tillatelse dersom utstyret ikke oppfyller krav som angitt i første ledd. Det kan stilles vilkår for utstyrstillatelse eller gjøres unntak fra kravet om tillatelse.
+Myndigheten kan gi forskrifter om krav til og vilkår for omsetning og bruk av radio- og terminalutstyr og om registrering av forhandlere av slikt utstyr. Den som er registrert etter forskrift fastsatt med hjemmel i dette ledd, kan innføre radio- og terminalutstyr selv om kravene i første og annet ledd ikke er oppfylt.
+
+§ 8-2. Teknisk kontrollorgan
+Myndigheten kan gi forskrifter om krav til teknisk kontrollorgan.
+
+Kapittel 9 Saksbehandlingsregler
+
+§ 9-1. Forholdet til forvaltningsloven
+Når ikke annet er bestemt gjelder forvaltningsloven for behandling av saker etter denne lov.
+
+§ 9-2. Høring av enkeltvedtak
+Alle interesserte aktører skal gis anledning til å uttale seg innenfor en rimelig frist før det treffes enkeltvedtak som kan ha betydelig innvirkning på det relevante marked. Det samme gjelder for enkeltvedtak etter § 4-4 første til fjerde ledd. Høringen gjelder ikke for enkeltvedtak som fattes med hjemmel i § 9-3 fjerde ledd eller §§ 11-2 og 11-3.
+Forslag til enkeltvedtak og uttalelser som nevnt i første ledd er offentlige, men likevel slik at opplysninger som er underlagt lovbestemt taushetsplikt skal unntas fra offentlighet. Offentleglova § 12 gjelder tilsvarende.
+Paragrafen gjør ingen innskrenking i varslingsplikten etter forvaltningsloven § 16.
+
+§ 9-3. Konsultasjonsprosedyre
+Når enkeltvedtak etter §§ 3-2 annet ledd, 3-3, 3-4, 4-1 fjerde ledd og 4-2 annet ledd vil kunne påvirke handelen mellom EØS-landene, skal begrunnet forslag til vedtak sendes til EFTAs overvåkningsorgan for konsultasjon med sikte på europeisk harmonisering. EFTAs overvåkningsorgan og andre berørte myndigheter innenfor EØS-området kan kommentere forslag til vedtak innen en frist på en måned etter konsultasjonsprosedyrens start.
+Når forslag til enkeltvedtak definerer nye markeder eller utpeker eller trekker tilbake utpeking av sterk markedsstilling, og EFTAs overvåkningsorgan finner at enkeltvedtaket:
+  1) kan påvirke handelen mellom EØS-landene eller
+  2) kan utgjøre en handelshindring i strid med EØS-avtalen eller
+  3) EFTAs overvåkningsorgan er i alvorlig tvil om forslaget til vedtak er i samsvar med EØS-retten
+kan EFTAs overvåkningsorgan innen tre måneder etter konsultasjonsprosedyrens start, kreve at forslaget trekkes tilbake.
+Når det av hensyn til å sikre konkurransen eller ivareta brukernes interesser er behov for en rask avklaring, kan det treffes vedtak uten forutgående konsultasjon. Slike vedtak skal, etter at de er truffet, følge prosedyren i første og annet ledd. Myndigheten kan omgjøre eller trekke vedtaket tilbake på bakgrunn av resultatene fra konsultasjonsprosedyren.
+[usikker: LOV-2013-06-14-54, LOV-2017-03-17-9]
+
+§ 9-4. Saksbehandlingstid ved søknad om frekvenstillatelse
+Søknad om tillatelse til bruk av frekvenser i det elektromagnetiske frekvensspekteret skal avgjøres uten ugrunnet opphold og senest seks uker fra søknaden er mottatt. Saksbehandlingstiden kan i særlige tilfeller forlenges til åtte måneder.
+For søknad som er omfattet av en folkerettslig plikt til å koordinere frekvenser i forhold til andre lands frekvensbruk, løper tidsfristen fra det tidspunkt myndigheten mottar svar på koordineringsforespørselen.
+
+§ 9-5. Saksbehandlingstid ved søknad om bruk av nummer
+Søknad om tillatelse til bruk av nummer som er reservert til særlige formål skal avgjøres uten ugrunnet opphold, og senest tre uker fra søknad er mottatt. Saksbehandlingstiden for nummer som skal tildeles ved auksjon eller liknende kan forlenges med inntil tre uker.
+
+§ 9-6. Utveksling av taushetsbelagt informasjon mellom myndigheten og konkurransemyndighetene
+Uten hinder av lovbestemt taushetsplikt skal myndigheten og konkurransemyndighetene gjensidig og etter forespørsel utveksle den informasjon som er nødvendig etter artikkel 3(5) i direktiv 2002/21/EF om et felles rammeverk for elektroniske kommunikasjonsnett og -tjenester.
+Organet som mottar informasjon etter første ledd skal ikke uten skriftlig samtykke fra avsenderorganet gi innsyn i informasjon som på tidspunktet for utveksling var unntatt offentlighet av avsenderorganet etter offentleglova §§ 12, 14, 15 eller §§ 20 til 26.
+[usikker: LOV-2004-03-05-12]
+
+§ 9-7. Utlevering av informasjon underlagt taushetsplikt til annen myndighet
+Uten hinder av lovbestemt taushetsplikt skal myndigheten utlevere informasjon til EFTAs overvåkningsorgan når det er fremmet en begrunnet forespørsel og informasjonen er nødvendig og forholdsmessig for gjennomføringen av oppgaver pålagt gjennom EØS-avtalen. Den opplysningene gjelder skal underrettes om videreformidling av taushetsbelagt informasjon dersom opplysningene opprinnelig er innhentet fra vedkommende.
+For å oppfylle Norges øvrige avtaleforpliktelser overfor annen stat eller internasjonal organisasjon kan myndigheten, uten hinder av lovbestemt taushetsplikt, gi myndigheter i andre stater eller tilsvarende organer i internasjonale organisasjoner opplysninger som er nødvendige for å fremme håndhevelsen av norsk, vedkommende stats eller organisasjons regulering på området for elektronisk kommunikasjon.
+Ved utlevering av opplysninger etter første og annet ledd skal myndigheten stille som vilkår at opplysningene bare kan formidles videre med samtykke fra myndigheten, og bare for det formål som samtykket omfatter.
+Myndigheten kan gi forskrifter om utlevering av opplysninger.
+
+§ 9-8. Unntak fra taushetsplikt
+Myndigheten kan uten hinder av forvaltningsloven § 13 første ledd nr. 2 eller avtalebestemt taushetsplikt offentliggjøre opplysninger om avtalevilkårene til tilbyder av elektroniske kommunikasjonsnett eller -tjenester i det omfang dette er nødvendig for å sikre at kravene om tilgang til elektroniske kommunikasjonsnett og -tjeneste blir oppfylt.
+Tilsvarende kan opplysninger innhentet etter § 10-3 offentliggjøres, dersom dette vil kunne bidra til å fremme bærekraftig konkurranse.
+Ved offentliggjøring etter første og annet ledd skal det gis forutgående skriftlig underretning og det skal tas hensyn til den ervervsdrivendes berettigede interesse i å bevare forretningshemmeligheter.
+Taushetsbelagte opplysninger om tekniske innretninger eller løsninger skal ikke offentliggjøres.
+
+Kapittel 10 Tilsyn
+
+§ 10-1. Tilsyn
+Myndigheten skal føre tilsyn med at krav fastsatt i eller i medhold av loven er oppfylt. Myndigheten kan nytte bistand fra andre ved utførelsen av tilsynet og kan ta stikkprøver og foreta målinger og annen kontroll uten forhåndsvarsel.
+Myndigheten kan gi forskrifter om tilsyn.
+
+§ 10-2. Instruksjonsadgang
+Departementet kan pålegge Post- og teletilsynet å behandle saker innenfor lovens virkeområde.
+Post- og teletilsynet kan ikke instrueres, verken generelt eller vedrørende den enkelte sak, ved behandling av saker etter §§ 3-1 til 3-5, §§ 4-1 til 4-10 og §§ 11-1 til 11-3.
+
+§ 10-3. Opplysningsplikt
+Myndigheten kan kreve opplysninger som er nødvendige for gjennomføringen av denne lov, vedtak gitt i medhold av loven, eller forpliktelser som følger av internasjonale overenskomster som Norge har sluttet seg til.
+Tilbyder skal på forespørsel fra myndigheten gi opplysninger, herunder sikkerhetsgraderte opplysninger om elektroniske kommunikasjonsnett og -tjenester, tilhørende fasiliteter og om infrastruktur knyttet til drifts- og styringssystemene. Dette omfatter også opplysninger om fremtidige endringer i elektroniske kommunikasjonsnett og -tjenester som kan ha betydning for tjenester som tilbys konkurrenter.
+Opplysningene kan kreves utlevert skriftlig eller muntlig innen en fastsatt frist. Tilbyder kan kreve begrunnelse for pålegget om å utlevere informasjon.
+Taushetsplikt for tilbyder og installatør som følger av § 2-9, annen lovgivning, pålegg eller avtale, er ikke til hinder for opplysningsplikten.
+Myndigheten kan gi forskrifter om opplysningsplikten.
+
+§ 10-4. Medvirkning ved tilsyn
+Den som er gjenstand for tilsyn har plikt til å sørge for at myndigheten har uhindret adgang til virksomheten og lokaler med utstyr for elektronisk kommunikasjon. Nødvendig dokumentasjon skal gjøres tilgjengelig for myndigheten. Innehaver eller dennes representant kan pålegges å være til stede under tilsynet.
+
+§ 10-5. Intern kontroll
+Myndigheten kan gi pålegg om etablering eller endring av interne kontrollsystem for å sikre at kravene fastsatt i eller i medhold av denne lov er oppfylt. Det skal utarbeides dokumentasjon som viser at kravene til intern kontroll er oppfylt. Dokumentasjonen skal være tilgjengelig for myndigheten.
+Myndigheten kan gi forskrifter om intern kontroll og om dokumentasjon.
+
+§ 10-6. Pålegg om retting og opphør av ulovlige forhold
+Myndigheten kan gi pålegg om retting eller opphør av ulovlige forhold og fastsette vilkår som må oppfylles for at virksomheten skal være i samsvar med krav fastsatt i eller i medhold av denne lov. Herunder kan myndigheten gi pålegg om avtaleinngåelse og om utforming av avtalevilkår i avtaler mellom tilbydere og mellom tilbyder og sluttbruker.
+Myndigheten kan iverksette særskilte tiltak ved brudd på vilkår i tillatelse, forpliktelse for tilbyder med sterk markedsstilling eller forpliktelse for tilbyder av leveringspliktig tjeneste og spesielle samfunnspålagte oppgaver.
+Myndigheten kan påby tiltak for å hindre utstråling som forstyrrer elektronisk kommunikasjon uavhengig av hvilken type utstyr som forårsaker forstyrrelsen. Tiltakene som påbys skal være forholdsmessige basert på en helhetsvurdering av partenes interesser og samfunnsmessige interesser.
+Krav om retting eller opphør etter første ledd kan kreves iverksatt umiddelbart eller innen en rimelig tidsfrist etter at rettighetshaver er informert om at forholdet er i strid med krav fastsatt i eller i medhold av denne lov.
+
+§ 10-7. Tvangsmulkt
+For å sikre at krav fastsatt i eller i medhold av denne lov oppfylles, kan myndigheten fastsette en løpende tvangsmulkt for hver dag som går inntil lovstridig virksomhet er opphørt eller pålegg med hjemmel i loven er oppfylt.
+Myndigheten bestemmer når mulkten begynner å løpe. Myndigheten kan i særlige tilfeller redusere eller frafalle påløpt tvangsmulkt.
+Myndigheten kan gi forskrift om tvangsmulkt.
+
+§ 10-8. Tilbakekall
+Myndigheten kan kalle tilbake tillatelse gitt i medhold av kapittel 6 og 7 ved alvorlige eller gjentatte brudd på vilkår i tillatelsen når det er gitt pålegg etter §§ 10-6 eller 10-7 uten at brudd på vilkårene for tillatelsen er opphørt. Myndigheten kan trekke tilbake tillatelse gitt i medhold av kapittel 6 og 7 ved manglende betaling av gebyr eller avgift etter §§ 12-1 og 12-2, og ved manglende betaling av overtredelsesgebyr etter § 10-13. Myndigheten kan kalle tilbake radioamatørlisens når innehaver har opptrådt i strid med forskrift om radioamatørlisens.
+Myndigheten kan kalle tilbake tillatelse gitt i medhold av kapittel 2 og 8 ved alvorlige eller gjentatte brudd på vilkår i tillatelsen når det er gitt pålegg etter § 10-6 uten at brudd på vilkårene for tillatelsen er opphørt.
+Enhver tillatelse gitt i medhold av denne lov kan kalles tilbake umiddelbart dersom brudd på vilkår utgjør en umiddelbar og alvorlig trussel mot sikkerhet eller helse.
+
+§ 10-9. Stenging
+Myndigheten kan stenge elektronisk kommunikasjonsnett og -tjeneste og stanse bruk av radio- og terminalutstyr når det ikke foreligger nødvendig tillatelse etter denne lov, når pålegg etter § 10-6 og § 10-7 ikke er oppfylt, eller når fortsatt drift eller bruk kan medføre alvorlige trusler mot sikkerhet for liv eller helse eller forårsake skadelig interferens. Myndigheten kan også stenge andre installasjoner eller stanse bruk av annet utstyr som forstyrrer elektronisk kommunikasjon når fortsatt drift eller bruk kan medføre alvorlige trusler mot sikkerhet for liv eller helse. Manglende betaling av overtredelsesgebyr etter § 10-13 kan også føre til stenging.
+Stenging kan skje uten forhåndsvarsel dersom virksomheten kan medføre alvorlige trusler mot liv, helse eller sikkerhet eller forårsake skadelig interferens.
+Myndigheten kan kreve bistand fra tilbydere som tilbyr andre tilgang til elektronisk kommunikasjonsnett og -tjeneste, og kan pålegge disse å gjennomføre stenging. Myndigheten kan kreve bistand fra politiet når det er nødvendig for å gjennomføre stengingen.
+
+§ 10-10. Pålegg om stans i omsetning og tilbakekall av radio- og terminalutstyr
+Myndigheten kan gi pålegg om stans i omsetning av radio- og terminalutstyr og om gjennomføring av tiltak for å kalle tilbake utstyr som er omsatt dersom bruk av utstyret kan medføre trusler mot sikkerhet for liv og helse eller elektromagnetisk kompatibilitet, medfører uhensiktsmessig bruk av det elektromagnetiske frekvensspektret eller strider mot andre krav i forskrifter fastsatt med hjemmel i § 8-1 tredje ledd. Pålegg om stans i omsetning og gjennomføring av tiltak for tilbakekalling kan rettes mot produsent, importør og forhandler av radio- og terminalutstyr.
+Myndigheten kan forby omsetning av utstyr som ikke er i samsvar med merkekrav fastsatt i forskrift med hjemmel i § 8-1 tredje ledd.
+
+§ 10-11. Ugyldighet
+Avtale i strid med denne lov eller med vedtak etter loven er ugyldig mellom partene.
+Ugyldigheten rekker bare så langt plikter etter denne lov er overtrådt, med mindre det etter avtaleloven § 36 vil være urimelig å gjøre resten av avtalen gjeldende.
+
+§ 10-12. Tilbakebetaling mellom tilbydere
+Tilbyder som har betalt for høy pris i forhold til en prisforpliktelse fastsatt i eller i medhold av denne lov, kan kreve overprisen tilbakebetalt. Dette gjelder også overpris som følge av brudd på plikten til ikke-diskriminering.
+Etter anmodning fra den berettigede kan myndigheten fatte enkeltvedtak om tilbakebetaling av overpris mellom tilbydere. I vurderingen av om det bør treffes vedtak om tilbakebetaling, skal myndigheten blant annet ta hensyn til tilbakebetalingsbeløpets størrelse og om det i tidligere perioder for den aktuelle tjenesten har blitt tatt for lav pris. Myndighetens avgjørelse om ikke å treffe vedtak om tilbakebetaling, kan ikke påklages.
+Det skal beregnes renter av tilbakebetalingskravet i samsvar med forsinkelsesrenteloven. Frem til forsinkelsesrenten begynner å løpe skal Norges Banks pengemarkedsrente tillagt fire prosent benyttes som rentesats.
+
+§ 10-13. Overtredelsesgebyr
+Myndigheten kan pålegge en fysisk person eller et foretak overtredelsesgebyr dersom personen, foretaket eller noen som handler på vegne av foretaket forsettlig eller uaktsomt:
+  1) overtrer § 2-2 første ledd, §§ 2-4 til 2-10, § 2-14, § 3-5, § 4-1 tredje ledd, § 4-2 første eller tredje ledd, § 4-3 første ledd, § 4-4 femte eller sjette ledd, § 4-5 annet ledd, § 4-6 tredje ledd, § 4-7 tredje ledd, § 4-8 annet eller sjette ledd, § 4-13, § 5-4, § 6-2, § 6-5 a, § 7-1 annet ledd, § 7-3 første ledd, § 7-4 første ledd, § 8-1 annet ledd eller § 10-4
+  2) overtrer forskrift gitt med hjemmel i §§ 2-1 til 2-9, § 2-10 femte ledd, § 2-12, § 2-14, § 2-15, §§ 4-1 til 4-8, § 4-14, § 4-15, § 5-1, § 6-2, § 6-5, §§ 7-1 til 7-4, § 8-1, § 10-3 eller § 10-5
+  3) overtrer enkeltvedtak fastsatt med hjemmel i §§ 2-3 til 2-5, § 2-7a annet ledd, § 2-10 annet ledd, § 4-1, § 4-2 annet ledd, § 4-4 første til fjerde ledd, § 4-5 første ledd, § 4-6 første, annet eller fjerde ledd, § 4-7 første eller annet ledd, § 4-8 første, tredje til femte ledd, §§ 4-9 a første ledd, § 4-10, § 4-15, § 5-3, § 6-2, § 6-5 annet ledd, § 7-2, § 7-5, § 8-1, § 10-3, § 10-4, § 10-6 eller § 10-10
+  4) overtrer beslutning fastsatt med hjemmel i § 10-3
+  5) gir uriktige eller ufullstendige opplysninger til myndigheten eller
+  6) medvirker til overtredelser som nevnt i nr. 1 til 5.
+Ved fastsettelse av overtredelsesgebyrets størrelse skal det særlig legges vekt på overtredelsens grovhet, overtredelsens varighet, utvist skyld og foretakets omsetning. Overtredelsesgebyr forfaller til betaling to måneder etter vedtaksdato. Vedtak om overtredelsesgebyr er tvangsgrunnlag for utlegg. Dersom det anlegges søksmål mot staten for å prøve vedtaket, suspenderes tvangskraften. Retten kan prøve alle sider av saken.
+Adgangen til å pålegge overtredelsesgebyr foreldes etter fem år. Fristen avbrytes når myndigheten meddeler en fysisk person eller et foretak at vedkommende er mistenkt for overtredelse av loven eller vedtak fastsatt med hjemmel i loven.
+Myndigheten kan gi forskrifter om utmåling av overtredelsesgebyr.
+
+§ 10-14. Inndragning av utstyr
+Myndigheten kan inndra utstyr ved alvorlige eller gjentatte brudd på vedtak fattet med hjemmel i §§ 10-6 og 10-9.
+Inndragning kan skje uten forutgående varsel dersom bruken utgjør en umiddelbar fare for liv, helse og sikkerhet, og det ikke er sannsynlig at andre sanksjoner etter kapittel 10 forhindrer ulovlig bruk. Myndigheten kan kreve bistand fra politiet når det er nødvendig for å gjennomføre inndragning.
+Ved avgjørelse om inndragning skal foretas, skal det legges vekt på om inndragning er forholdsmessig. Det skal særlig tas hensyn til alvorlighetsgrad og varighet av den rettsstridige handlingen.
+Myndigheten kan tilintetgjøre det inndratte utstyret tidligst seks måneder etter at vedtaket om inndragning ikke lenger kan påklages, og vedtaket ikke har blitt gjenstand for omgjøring eller domstolskontroll.
+
+Kapittel 11 Konfliktløsning og klage
+
+§ 11-1. Megling i konflikter mellom tilbydere
+I konflikter mellom tilbydere om forpliktelser som følger av eller i medhold av denne lov kan myndigheten etter anmodning fra en part megle for å oppnå enighet mellom partene. Myndigheten kan etter konsultasjon med partene fastsette tidsfrister og andre vilkår knyttet til meglingen. Myndigheten kan på ethvert tidspunkt avbryte meglingen. Meglingsperioden skal ikke overstige fire måneder.
+Det avskjærer ikke adgang til søksmål for de alminnelige domstoler at en sak er brakt inn for myndigheten etter første ledd. Forvaltningsloven § 27 b gjelder ikke.
+Myndigheten kan gi forskrifter om megling.
+
+§ 11-2. Konfliktløsning i tvister mellom tilbydere
+Tvist mellom tilbydere om rettigheter og plikter etter enkeltvedtak gitt med hjemmel i eller i medhold av denne lov, kan av en part bringes inn for myndigheten til avgjørelse.
+Vedtak i tvisten skal treffes så snart som mulig og senest innen fire måneder etter at saken er brakt inn for myndigheten. I særlige tilfeller kan tidsfristen utvides.
+Myndigheten kan unnlate å treffe vedtak dersom konflikten kan løses ved andre midler, jf. f.eks. § 11-1. Har forsøk på konfliktløsning pågått i fire måneder eller blitt avbrutt uten resultat og saken ikke er brakt inn for domstolen, skal myndigheten etter ny anmodning fra en part treffe vedtak i saken, jf. tidsfristen i annet ledd.
+Det avskjærer ikke adgang til søksmål for de alminnelige domstoler at en sak er brakt inn for myndigheten etter første ledd. Forvaltningsloven § 27 b gjelder ikke.
+Myndigheten kan gi forskrifter om konfliktløsning i tvister om enkeltvedtak.
+
+§ 11-3. Konflikter over landegrensen
+Tvist om elektroniske kommunikasjonsnett eller -tjenester som ligger innenfor mer enn ett EØS-lands jurisdiksjon, kan av en part bringes inn for myndigheten så fremt tvistegjenstanden omfattes av § 1-2. Tvist etter kapittel 8 er ikke omfattet av ordningen.
+Myndigheten skal samarbeide med andre involverte lands myndigheter med sikte på å løse konflikten. Myndighetene kan bli enige om å unnlate å gripe inn i konflikter som kan løses ved andre midler. Tilbyderne skal straks varsles om avgjørelsen.
+Har forsøk på tvisteløsning pågått i fire måneder eller blitt avbrutt uten resultat, og saken ikke er brakt inn for en domstol, skal myndighetene i de involverte land etter ny anmodning fra en part samarbeide for å bidra til at konflikten løses.
+Det avskjærer ikke adgang til søksmål for de alminnelige domstoler at en sak er brakt inn for myndigheten etter første ledd. Forvaltningsloven § 27 b gjelder ikke.
+
+§ 11-4. Voldgift
+Avtale om å avgjøre konflikter om tilgang til elektronisk kommunikasjonsnett og -tjeneste ved voldgift er bare bindende når avtalen om voldgift er inngått etter at konflikten oppstod.
+En voldgiftsavgjørelse hindrer ikke myndigheten i å pålegge forpliktelser eller fatte andre vedtak i medhold av loven.
+
+§ 11-5. Brukerklagenemnda for elektronisk kommunikasjon
+Brukerklagenemnda skal behandle klager fra sluttbruker vedrørende tvister mellom sluttbruker og tilbyder av elektronisk kommunikasjonstjeneste, når sluttbruker er en fysisk person eller en liten bedrift. Brukerklagenemnda skal sikre en rimelig, rettferdig og hurtig behandling av slike tvister. Nemndas organisering og sammensetning skal ivareta balansen mellom nærings- og forbrukerinteresser.
+Sluttbruker kan kreve nemndsbehandling av enhver tvist hvor nemnda er kompetent, såfremt sluttbrukeren har saklig interesse i å få nemndas uttalelse i saken. Tilbyder av elektronisk kommunikasjonstjeneste som omfattes av klageordningen, plikter å la nemnda behandle tvister med sluttbruker. Myndigheten kan unnta tilbyder eller gruppe av tilbydere fra klageordningen. Så lenge en tvist er til behandling i nemnda, kan ikke en part bringe den inn for de alminnelige domstoler.
+Brukerklagenemndas virksomhet skal finansieres av tilbyderne av de tjenestene som omfattes av klageordningen. Skyldige bidrag er tvangsgrunnlag for utlegg.
+Myndigheten kan i enkeltvedtak eller forskrift fastsette nærmere bestemmelser om Brukerklagenemnda, herunder nærmere bestemmelser om finansiering og hvilke tjenester som skal omfattes av klageordningen, og kan i forskrift presisere og avgrense nemndas kompetanse.
+
+§ 11-6. Klage over enkeltvedtak
+Departementet avgjør klager over enkeltvedtak Post- og teletilsynet gjør med hjemmel i eller i medhold av denne lov.
+Klagen skal fremsettes overfor Post- og teletilsynet, jf. forvaltningsloven § 32. Post- og teletilsynet skal foreta de undersøkelser klagen gir grunn til, jf. forvaltningsloven § 33. Dersom vilkårene for å behandle klagen ikke foreligger skal den avvises. Dersom det ikke er grunn til å omgjøre klagen, skal klagesaken uten ugrunnet opphold oversendes departementet.
+Departementet skal avgjøre klagesaken så snart forsvarlig saksbehandling gjør det tilrådelig, jf. forvaltningsloven § 33.
+Forvaltningsloven § 34 tredje ledd annet punktum gjelder ikke for klager på vedtak fattet med hjemmel i eller i medhold av kapittel 3, 4 og 10. Melding om endring av vedtak til skade for klageren må være sendt klageren innen seks måneder etter at underinstansen mottok klagen.
+Bare departementet kan treffe avgjørelser som nevnt i forvaltningsloven § 42.
+Vedtak som departementet fatter som klageinstans kan ikke påklages til Kongen med mindre annet følger av forvaltningsloven § 28 tredje ledd.
+
+§ 11-7. Omgjøring
+Departementet kan omgjøre vedtak fattet av Post- og teletilsynet i samsvar med forvaltningsloven § 35 første ledd.
+Departementet kan, med unntak for saker av prinsipiell eller stor samfunnsmessig betydning, jf. tredje ledd, omgjøre vedtak i samsvar med forvaltningsloven § 35 tredje og femte ledd.
+I saker av prinsipiell eller stor samfunnsmessig betydning kan Kongen i statsråd omgjøre vedtak i samsvar med forvaltningsloven § 35 tredje og femte ledd.
+[usikker: LOV-2008-01-11-2]
+
+Kapittel 12 Gebyr, vederlag, ekspropriasjon og straff
+
+§ 12-1. Gebyr og sektoravgift
+Nasjonal kommunikasjonsmyndighet kan kreve gebyr og sektoravgift til dekning av kostnader knyttet til forvaltningsoppgaver etter denne lov.
+Gebyr og sektoravgift kan pålegges tilbydere av elektroniske kommunikasjonsnett og -tjenester og aktører i markeder for utstyr for elektronisk kommunikasjon. Det samme gjelder den som får tilgang til frekvens-, nummer-, navn- og adresseressurser.
+Pålegg om å betale gebyr og sektoravgift skal dekke Nasjonal kommunikasjonsmyndighets relevante kostnader. Utgifts- og inntektssiden av Nasjonal kommunikasjonsmyndighets budsjett skal offentliggjøres årlig.
+Pålegg om gebyr og sektoravgift er tvangsgrunnlag for utlegg.
+Myndigheten kan gi forskrifter om gebyr og sektoravgift.
+
+§ 12-2. Vederlag
+For å fremme effektiv bruk av ressurser kan det kreves vederlag for tilgang til frekvens-, nummer-, navn- og adresseressurser. Vederlaget kan fastsettes ved vedtak eller ved at ressursene tildeles etter auksjon eller annen konkurranse.
+Krav om vederlag er tvangsgrunnlag for utlegg.
+Myndigheten kan gi forskrifter om vederlag, herunder innkrevingen og måten vederlaget skal innkreves på.
+
+§ 12-3. Ekspropriasjon
+Kongen kan gjøre vedtak om eller gi samtykke til ekspropriasjon av eiendomsrett eller bruksrett til fast eiendom for anbringelse av elektronisk kommunikasjonsnett og utstyr for elektronisk kommunikasjon.
+For å ivareta det offentliges eller brukernes interesser i en hensiktsmessig bruk av ressurser som nyttes eller kan nyttes til elektronisk kommunikasjon, kan Kongen gjøre vedtak om eller samtykke til ekspropriasjon av eiendomsrett eller bruksrett til elektronisk kommunikasjonsnett og utstyr for elektronisk kommunikasjon. I denne sammenheng kan Kongen også vedta eller gi samtykke til ekspropriasjon av eiendomsrett eller bruksrett til fast eiendom som nyttes i driften av elektronisk kommunikasjonsnett og elektronisk kommunikasjonsutstyr.
+Det skal ytes vederlag for den byrden ekspropriasjonsvedtaket antas å påføre eieren eller den bruksberettigete. Dette gjelder likevel ikke hvis formålet er å knytte eiendommen til elektronisk kommunikasjonsnett. Vederlaget fastsettes ved skjønn, med mindre partene blir enige. Skjønnet styres av jordskifteretten. Kongen kan likevel gjøre vedtak for den enkelte sak om at skjønnet skal styres av tingretten. Skjønnet har ikke utsettende virkning for gjennomføringen av ekspropriasjonsvedtaket.
+Eier eller bruksberettiget som ikke er et organ for stat eller kommune, kan kreve at elektronisk kommunikasjonsnett og utstyr for elektronisk kommunikasjon flyttes eller fjernes fra eiendommen dersom dette er nødvendig av hensyn til en hensiktsmessig utnyttelse av eiendommen eller bruksretten. Ved manglende enighet skal kravet avgjøres ved skjønn. Det samme gjelder eventuelle krav om tilbakebetaling av vederlag mottatt etter tredje ledd i forbindelse med krav om flytting eller fjerning.
+Paragrafene i lov 23. oktober 1959 nr. 3 om oreigning av fast eigedom gjelder tilsvarende så langt det passer. Myndigheten kan gi nærmere forskrifter om når ekspropriasjon etter denne paragraf kan skje og om inngrepets omfang.
+Det kreves særskilt tillatelse etter veglova for å anbringe elektronisk kommunikasjonsnett eller utstyr for elektronisk kommunikasjon over, under, langs eller nær offentlig veg, når dette er fastsatt i veglova.
+
+§ 12-4. Straff
+Med bøter eller fengsel inntil seks måneder straffes den som forsettlig eller uaktsomt:
+  1) overtrer § 2-5 annet ledd jf. åttende ledd, eller syvende ledd, § 2-6 første eller annet ledd, §§ 2-7 til 2-9, § 2-13, § 4-7 tredje ledd, § 4-8 sjette ledd eller § 6-2, § 7-1 eller § 8-1
+  2) overtrer forskrift gitt med hjemmel i § 2-3, §§ 2-7 til 2-9, § 2-10 annet og femte ledd, eller § 2-13, § 6-2, § 7-1 eller § 8-1
+  3) overtrer enkeltvedtak fastsatt med hjemmel i § 2-3, § 2-5 første ledd, § 2-10 annet ledd, § 3-4, § 4-1, § 4-2 annet ledd, § 4-4 første til fjerde ledd, § 4-5 første ledd, § 4-6 første, annet eller fjerde ledd, § 4-7 første eller annet ledd, § 4-8 første, eller tredje til femte ledd, § 4-9 første til tredje ledd, § 4-10, § 6-2, § 7-1, § 7-2, § 8-1 eller § 10-6 eller
+  4) gir uriktige eller ufullstendige opplysninger til myndigheten, jf. § 10-3.
+Hvis hensikten med å overtre § 2-9 er å skaffe seg eller andre en uberettiget vinning, eller gjerningspersonen i slik hensikt på annen måte utnytter opplysninger som er omfattet av taushetsplikten, kan fengsel i inntil tre år anvendes.
+[usikker: LOV-2015-06-19-65]
+
+Kapittel 13 Avsluttende bestemmelser
+
+§ 13-1. Ikrafttredelse
+Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.
+Fra samme tid oppheves lov 23. juni 1995 nr. 39 om telekommunikasjon (teleloven) og lov 25. juni 1999 nr. 50 om standarder ved overføring av fjernsynssignaler.
+
+§ 13-2. Overgangsbestemmelser
+Enkeltvedtak og forskrifter med hjemmel i teleloven eller eldre lover på området for elektronisk kommunikasjon og som er i kraft ved denne lovs ikrafttredelse skal fortsatt gjelde. Herunder opprettholdes forpliktelser som er pålagt tilbyder med sterk markedsstilling med hjemmel i eller i medhold av lov, inntil markedsanalyse er gjennomført og nye enkeltvedtak med hjemmel i denne lov er iverksatt. Ved behov kan myndighetene treffe vedtak om opphør av forpliktelser for tilbyder med sterk markedsstilling.
+Nasjonale frekvensplaner og nasjonale nummerplaner som er fastsatt med hjemmel i teleloven eller telegrafloven og som er i kraft ved denne lovs ikrafttredelse videreføres.
+Klager som er under behandling hos klageinstansen når loven trer i kraft skal behandles etter denne loven. Megling som er igangsatt når loven trer i kraft følger reglene i teleloven.
+For vedtak fattet før lovens ikrafttredelse må søksmål reises innen seks måneder etter ikrafttredelsen. Forvaltningsloven § 27 tredje ledd tredje punktum gjelder ikke for slike vedtak.
+
+§ 13-3. Endring i andre lover
+Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover:
+1. I lov 22. mai 1902 nr. 10 Almindelig borgerlig Straffelov skal § 151 b første ledd lyde:
+Den som ved å ødelegge, skade eller sette ut av virksomhet informasjonssamling eller anlegg for energiforsyning, kringkasting, elektronisk kommunikasjon eller samferdsel volder omfattende forstyrrelse i den offentlige forvaltning eller i samfunnslivet for øvrig, straffes med fengsel inntil 10 år.
+2. I lov 24. juni 1915 nr. 5 om kontroll med post og telegrafforsendelser og med telefonsamtaler skal § 1 annet ledd lyde:
+Utenfor krigstid kan kontrollen bare settes i verk overfor personer som mistenkes for noen overtredelse av lov om forsvarshemmeligheter av 18. august 1914, den borgerlige straffelovs kapitler 8, 9, 12, 13 eller 14, lov 4. juli 2003 nr. 83 om elektronisk kommunikasjon § 12-4, eller lov av 14. mai 1917 om salg og utførsel av fødevarer mv. § 5.
+3. I lov 13. august 1915 nr. 6 om rettergangsmåten for tvistemål skal § 204 nr. 2 annet og tredje punktum lyde:
+Tilsvarende gjelder for vitne som har taushetsplikt som følge av tjeneste eller arbeid for familievernkontor, postoperatør, tilbyder eller installatør av elektronisk kommunikasjonsnett eller -tjeneste, eller statens lufthavnselskap. Tilsvarende gjelder også for vitne som har lovbestemt taushetsplikt som følge av tjeneste eller arbeid i teknisk kontrollorgan.
+Nåværende tredje punktum blir nytt fjerde punktum.
+4. I lov 9. juli 1923 nr. 1 om anbringelse av signaler og merker for målearbeider skal § 1 annet ledd lyde:
+Nærværende lov gjelder ikke målearbeide som utføres i henhold til lov 4. juli 2003 nr. 83 om elektronisk kommunikasjon § 12-3. Derimot kommer den til anvendelse på målearbeider som utføres for arbeider i vassdragene, på jordskiftemålinger og på målearbeider etter veglova.
+5. I lov 17. juli 1925 nr. 11 om Svalbard skal § 3 lyde:
+Lovene om offentlige tjenestemenn, om betaling for offentlige forretninger, om mynt, mål og vekt, om formidling av landsdekkende postsendinger, om elektronisk kommunikasjon, om arbeidervern og om arbeidstvister skal gjelde for Svalbard med de endringer som Kongen fastsetter av hensyn til de stedlige forhold.
+6. I lov 23. oktober 1959 nr. 3 om oreigning av fast eigedom skal § 30 nr. 2 lyde:
+  2) Lov 4. juli 2003 nr. 83 om elektronisk kommunikasjon § 12-3.
+7. I lov 19. juni 1969 nr. 66 om merverdiavgift gjøres følgende endringer:
+§ 5 b tredje ledd skal lyde:
+Unntakene i første ledd gjelder ikke når tjenestene omsettes eller formidles av tilbyder av elektronisk kommunikasjon ved bruk av elektronisk kommunikasjonstjeneste og vederlaget for tjenesten oppkreves av den som yter kommunikasjonstjenesten.
+§ 48 a skal lyde:
+Når særlige hensyn gjør det nødvendig, og det foreligger mistanke om overtredelse av bestemmelser gitt i eller i medhold av denne lov, kan Skattedirektoratet, eller den direktoratet gir fullmakt, pålegge tilbyder av tilgang til elektronisk kommunikasjonsnett eller -tjeneste å gi opplysninger om navn og adresse til en abonnent som ikke har offentlig telefonnummer, telefaksnummer eller personsøkernummer.
+8. I lov 16. juni 1972 nr. 47 om kontroll med markedsføring og avtalevilkår (markedsføringsloven) skal § 2 b første ledd lyde:
+Det er forbudt i næringsvirksomhet uten mottakerens forutgående samtykke å rette markedsføringshenvendelser til forbrukere ved hjelp av elektroniske kommunikasjonsmetoder som tillater individuell kommunikasjon, som for eksempel elektronisk post, tekstmelding til mobiltelefon, telefaks eller automatisert oppringningssystem (talemaskin).
+9. I lov 21. desember 1979 nr. 77 om jordskifte o.a. skal § 74 niende ledd lyde:
+Partane betaler elles jordskiftekostnadene så nær som fast kontorhald, porto, elektronisk kommunikasjon og løn, skyss- og kostpengar til tenestemennene.
+10. I lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker gjøres følgende endringer:
+§ 118 første ledd annet punktum skal lyde:
+Tilsvarende gjelder for vitne som har taushetsplikt som følge av tjeneste eller arbeid for familievernkontor, postoperatør, tilbyder av tilgang til elektronisk kommunikasjonsnett eller elektronisk kommunikasjonstjeneste, elektronisk kommunikasjonsinstallatør, eller statens lufthavnselskap.
+§ 211 første ledd skal lyde:
+Brev, telegram eller annen sending som besittes av en postoperatør eller en tilbyder av tilgang til elektronisk kommunikasjonsnett eller elektronisk kommunikasjonstjeneste, kan ved rettens kjennelse beslaglegges dersom sendingen etter reglene i §§ 203 og 204 vil kunne beslaglegges hos mottakeren, og mistanken gjelder en handling som etter loven kan medføre straff av fengsel i mer enn 6 måneder.
+§ 216 a tredje ledd skal lyde:
+Kommunikasjonsavlytting kan bestå i å avlytte samtaler eller annen kommunikasjon til og fra bestemte telefoner, datamaskiner eller andre anlegg for elektronisk kommunikasjon som den mistenkte besitter eller kan antas å ville bruke.
+11. Lov 1. juli 1999 nr. 50 om standarder ved overføring av fjernsynssignaler oppheves.
+12. I lov 16. juli 1999 nr. 69 om offentlige anskaffelser skal § 2 første ledd bokstav c lyde:
+  c) Rettssubjekter som driver virksomhet innenfor sektorene vannforsyning, energi, transport eller elektronisk kommunikasjon i den grad de foretar anskaffelser som er knyttet til denne delen av virksomheten. Dette gjelder likevel bare i den utstrekning rettssubjektet
+       1) er gitt særlige eller eksklusive rettigheter av offentlig myndighet til å drive virksomheten eller
+       2) er kontrollert av det offentlige.

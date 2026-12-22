@@ -1,0 +1,842 @@
+Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
+Lov: LOV-1989-06-16-69
+Kunngjort: 1989-06-16
+Siste endring: 2024-06-21
+Endringslover: LOV-1991-07-04-47, LOV-1992-11-27-113, LOV-1993-06-11-83, LOV-1994-06-24-39, LOV-1994-06-24-40, LOV-1996-11-22-67, LOV-1997-01-24-14, LOV-1997-06-13-46, LOV-1998-06-26-46, LOV-1998-07-17-56, LOV-2000-03-24-16, LOV-2000-09-22-79, LOV-2000-11-24-81, LOV-2001-12-14-98, LOV-2001-12-21-117, LOV-2002-01-25-2, LOV-2002-08-30-67, LOV-2004-04-23-18, LOV-2004-06-25-51, LOV-2005-04-29-22, LOV-2008-06-27-65, LOV-2008-12-19-112, LOV-2009-06-19-77, LOV-2013-04-05-12, LOV-2016-06-17-29, LOV-2018-06-15-38, LOV-2019-12-13-79, LOV-2020-04-17-25, LOV-2020-12-18-149, LOV-2022-02-18-5, LOV-2022-06-17-59, LOV-2024-06-21-41
+
+---
+
+Lov om forsikringsavtaler.
+
+IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
+  LOV-1992-11-27-113: Ny § 10-4 skal lyde: (1 places, no text)
+  LOV-1994-06-24-40: § 10-4 skal lyde: (no § 10-4)
+  LOV-1998-07-17-56: Lov 16. juni 1989 nr. 69 om forsikringsavtaler § 1-3 annet ledd bokstav a nr. 2 skal lyde: (§ 1-3 ledd 2 bokstav a has no nr 2)
+  LOV-2000-11-24-81: Lov om innskuddspensjon i arbeidsforhold (innskuddspensjonsloven). (listed as changed, but no change was read)
+  LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
+  LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
+  LOV-2005-04-29-22: § 12-5 annet ledd blir nytt tredje punktum i første ledd. Nytt annet og tredje ledd skal lyde: (moves to another place)
+  LOV-2005-04-29-22: § 3-2 til § 3-6 skal lyde: (not understood)
+  LOV-2008-06-27-65: Tittelen på loven skal lyde: (not understood)
+  LOV-2013-04-05-12: § 17-1 femte ledd tredje punktum skal lyde: (§ 17-1 ledd 5 has no punktum 3)
+  LOV-2016-06-17-29: § 3-5 annet ledd skal lyde: (no § 3-5)
+  LOV-2022-02-18-5: Ny første del skal lyde: (not understood)
+  LOV-2022-06-17-59: Lov om endringer i naturskadeforsikringsloven mv. (etablering av naturskadekapital i Norsk Naturskadepool mv.) (listed as changed, but no change was read)
+  LOV-2024-06-21-41: 1. I lov 16. juni 1989 nr. 69 om forsikringsavtaler skal § 22-3 tredje ledd lyde: (no § 22-3)
+
+Ot.prp.nr.49 (1988–1989), Innst.O.nr.98 (1988–1989), Besl.O.nr.126 (1988–1989), Odels- og Lagtingsvedtak hhv. 6. og 12. juni 1989. Fremmet av Justis- og politidepartementet.
+Oppheving:
+  - Lov 6. juni 1930 nr. 20 om forsikringsavtaler
+Endringer i følgende lover:
+  1) Lov 20. mai 1927 nr. 1 om ektefellers formuesforhold
+  2) Lov 3. februar 1961 om ansvar for skade som motorvogn gjer
+  3) Lov 8. februar 1980 nr. 2 om pant
+  4) Lov 23. desember 1988 nr. 104 om produktansvar
+Del A Avtaler om skadeforsikring (skadeforsikringsdelen)
+
+Kapittel 1 Innledende bestemmelser
+
+§ 1-1. (virkeområde for lovens del A)
+Lovens del A gjelder for avtaler om skadeforsikring.
+Med skadeforsikring menes forsikring mot skade på eller tap av ting, rettigheter eller andre fordeler, forsikring mot erstatningsansvar eller kostnader, og annen forsikring som ikke er personforsikring.
+I tvilstilfeller avgjør Kongen om en forsikring er skadeforsikring.
+Bestemmelsene i del A gjelder ikke for avtaler om gjenforsikring og kreditt og kausjonsforsikring. Kongen kan bestemme at loven heller ikke skal gjelde for andre liknende forsikringsbransjer.
+
+§ 1-2. (definisjoner)
+I lovens del A betyr
+  a) selskapet: den som ved avtalen påtar seg å yte forsikring,
+  b) forsikringstakeren: den som inngår en individuell eller kollektiv forsikringsavtale med selskapet,
+  c) sikrede: den som etter forsikringsavtalen vil ha krav på erstatning eller forsikringssum. I ansvarsforsikring er sikrede den hvis erstatningsansvar er dekket,
+  d) kollektiv forsikring: Forsikring hvor rettigheter og plikter for medlemmene av en gruppe blir fastlagt gjennom en avtale som forsikringstakeren inngår på vegne av eller til fordel for medlemmene. I tvilstilfeller avgjør Kongen om en forsikring er kollektiv,
+  e) sikkerhetsforskrift: et påbud i forsikringsavtalen om:
+       1) at sikrede skal sørge for bestemte anordninger eller treffe bestemte tiltak som er egnet til å forebygge eller begrense skade,
+       2) at sikrede eller andre ved bruk, oppbevaring eller vedlikehold av forsikringsgjenstanden skal ha bestemte kvalifikasjoner eller sertifikater,
+       3) at sikrede eller andre ved bruk, oppbevaring eller vedlikehold av forsikringsgjenstanden skal gå fram på bestemte angitte måter.
+
+§ 1-3. (bestemmelsenes tvingende karakter)
+Når ikke annet er sagt, kan bestemmelsene i del A ikke fravikes til skade for den som utleder rett mot selskapet av forsikringsavtalen. og bør forstå kan være av betydning for selskapet.
+Med unntak for ansvarsforsikring etter § 7-8 kan bestemmelsene likevel fravikes ved forsikring i tilknytning til næringsvirksomhet:
+  a) når forsikringen gjelder foretak som ved avtaleinngåelsen eller senere fornyelse oppfyller minst to av følgende vilkår:
+       1) har mer enn 250 ansatte,
+       82) har en omsetning på minst 100 millioner kroner ifølge siste årsoppgjør,
+       3) har eiendeler ifølge siste balanse på minst 50 millioner kroner.
+  b) når virksomheten hovedsakelig foregår i utlandet,
+  c) når forsikringen knytter seg til registreringspliktig skip, jf sjøloven § 11, eller til innretninger som nevnt i sjøloven § 33 første ledd og §§ 39 og 507,
+  d) når forsikringen knytter seg til luftfartøy, eller
+  e) når forsikringen gjelder varer under internasjonal transport, herunder transport til og fra norsk kontinentalsokkel.
+For forsikringssøkere som er omfattet av annet ledd, gjelder ikke bestemmelsene i § 3-10.
+[usikker: LOV-1998-07-17-56]
+
+§ 1-4
+Når det er nødvendig som følge av avtale med fremmed stat, kan Kongen gi supplerende bestemmelser til del A.
+
+Kapittel 2 Selskapets informasjonsplikt
+
+§ 2-1. (informasjon i forbindelse med tegningen)
+I forbindelse med tegningen av en forsikring skal selskapet i nødvendig utstrekning legge forholdene til rette for at forsikringstakeren kan vurdere forsikringstilbudet. Herunder skal det gi opplysninger om det er vesentlige begrensninger i dekningen i forhold til det forsikringstakeren med rimelighet kan vente er dekket under vedkommende forsikring, om alternative dekningsformer og om tilleggsdekninger som det markedsfører. Gjelder tegningen flere forsikringer, skal det opplyses om premien for hver av forsikringene.
+Om selskapet tilbyr en forsikringstaker forsikring bare til en særlig høy premie, skal forsikringstakeren underrettes skriftlig om hvilke forhold som ligger til grunn for dette, og om de individuelle risikovurderingene som eventuelt er foretatt. Det skal også redegjøres for eventuell praksis i selskapet, bransjenormer, lov eller forskrift, som innebærer at kunden etter en viss tid eller etter endrede forhold vil kunne søke den aktuelle forsikringen til en lavere premie.
+Hvis partene ikke kan velge hvilket lands lovgivning som skal gjelde for avtalen, skal selskapet dessuten opplyse om hvilken lovgivning som skal gjelde. Hvis partene kan velge lovgivning, skal selskapet opplyse hvilken lovgivning det foreslår skal gjelde.
+Selskapet skal også opplyse om reglene for å bringe tvister om forsikringsavtalen inn for utenrettslige tvisteløsningsordninger.
+
+§ 2-2. (forsikringsbevis)
+Så snart avtalen er inngått og det er bestemt hvilke vilkår som skal gjelde for forsikringen, skal selskapet gi forsikringstakeren et skriftlig forsikringsbevis som fastslår at avtale er inngått, og som henviser til vilkårene. Sammen med beviset skal selskapet gi forsikringstakeren disse vilkårene.
+I forsikringsbeviset skal selskapet fremheve:
+  a) om det har forbeholdt seg at ansvaret først skal begynne å løpe når første premie er betalt, jf § 3-1 første ledd,
+  b) hvilke forbehold det har tatt om begrensning av ansvaret i forbindelse med endring av risikoen, jf §§ 4-6 og 4-7,
+  c) hvilke sikkerhetsforskrifter det har fastsatt. Selskapet kan henvise til sikkerhetsforskrift gitt av andre hvis det er rimelig å kreve at forsikringstakeren kjenner til innholdet. I forsikringsbeviset skal det opplyses at selskapet på forespørsel vil gi forsikringstakeren et eksemplar av den forskriften det er henvist til,
+  d) frist for å gi melding om forsikringstilfellet, jf § 8-5 første ledd,
+  e) retten til å kreve nemndbehandling etter § 20-1, eller andre liknende ordninger som er etablert for å løse tvister.
+Har selskapet forsømt sin plikt til å gi informasjon i samsvar med annet ledd bokstavene a til d, kan det bare påberope seg vedkommende bestemmelse dersom forsikringstakeren eller sikrede likevel var kjent med vilkåret.
+
+§ 2-3. (tilsynsmyndighetens kontroll)
+Kongen bestemmer hvem som skal føre tilsyn med at informasjonsplikten etter del A blir oppfylt. Tilsynsmyndigheten kan gi nærmere regler om informasjonsplikten.
+
+Kapittel 3 Forsikringsavtalen m m
+
+§ 3-1. (ansvarstiden)
+Er ikke annet lovbestemt eller avtalt, begynner selskapets ansvar å løpe når forsikringstakeren eller selskapet har godtatt de vilkår som den annen part har stilt.
+Har selskapet sendt skriftlig aksept til forsikringstakeren, løper selskapets ansvar fra kl 0000 den dag da aksepten ble sendt, dersom anmodning om forsikring var kommet til selskapet senest dagen før.
+Har forsikringstakeren sendt skriftlig anmodning om en bestemt forsikring, og er det på det rene at anmodningen uten videre ville ha blitt imøtekommet av selskapet, svarer selskapet allerede for forsikringstilfeller som inntreffer etter at det har mottatt anmodningen.
+Skal selskapets ansvar begynne å løpe en bestemt dag uten at tidspunktet er angitt, begynner ansvaret kl 0000. Gjelder en forsikring til en bestemt dag uten at tidspunktet er angitt, opphører ansvaret kl 2400.
+
+§ 3-2. (forsikringstakerens rett til å si opp forsikringsforholdet)
+Vil forsikringstakeren si opp forsikringen fra utløpet av forsikringstiden, må han eller hun varsle selskapet om dette senest en måned fra den dag selskapet har sendt ordinært premievarsel for den nye perioden til forsikringstakeren.
+Forsikringstakeren kan i forsikringstiden si opp et løpende forsikringsforhold dersom forsikringsbehovet faller bort eller det foreligger andre særlige grunner.
+Ved kollektiv forsikring kan bestemmelsen i annet ledd fravikes i forsikringavtalen.
+
+§ 3-6. (fornyelse og endring av vilkårene i forbindelse med fornyelse)
+Gjelder en forsikring for et bestemt tidsrom på ett år eller mer, og ønsker selskapet ikke å forlenge forsikringen ut over den avtalte perioden, må det varsle forsikringstakeren om dette senest to måneder før utløpet av forsikringstiden. I motsatt fall fornyes forsikringsforholdet for ett år.
+Selskapet kan bare unnlate å fornye en forsikring som nevnt i første ledd når det foreligger særlige grunner som gjør det rimelig å gå til oppsigelse. Når fornyelse nektes, gjelder § 3-3 annet ledd annet og fjerde punktum tilsvarende. Det som er bestemt i leddet her, gjelder ikke dersom det er uttrykkelig avtalt at forsikringen skal opphøre ved utløpet av forsikringstiden.
+Vil selskapet endre vilkårene i forbindelse med fornyelse, skal det sammen med premievarslet for den nye forsikringsperioden gi forsikringstakeren de nye vilkår med en redegjørelse for de endringer som er gjort. Innføres det nye sikkerhetsforskrifter, skal selskapet gi forsikringstakeren et eksemplar av forskriften med en redegjørelse for hovedinnholdet. Det kan henvise til forskriften hvis det er rimelig å kreve at forsikringstakeren kjenner til innholdet. I tilfelle skal det opplyses at selskapet på forespørsel vil gi forsikringstakeren et eksemplar av den forskrift det er henvist til. En vilkårsendring som det ikke er redegjort for på denne måten, kan selskapet ikke påberope.
+
+§ 3-7. (selskapets rett til å avbryte forsikringsforholdet i forsikringstiden)
+Selskapet kan si opp en løpende forsikring i samsvar med reglene i §§ 4-3 og 8-1 femte ledd. For øvrig kan det bare si opp en løpende forsikring når det foreligger et særlig forhold som er bestemt angitt i vilkårene, og oppsigelse er rimelig.
+Oppsigelsen må foretas uten ugrunnet opphold etter at selskapet ble kjent med det forhold som medfører at det kan si opp forsikringen. Oppsigelsen skal skje skriftlig og være grunngitt. Er ikke en kortere frist fastsatt i loven, skal oppsigelsesfristen være minst to måneder. Selskapet skal i oppsigelsen gi orientering om adgangen til å benytte utenrettslige tvisteløsningsordninger, eventuelt om andre muligheter for å få prøvd om oppsigelsen er lovlig.
+Det som er bestemt om oppsigelse i første ledd annet punktum, gjelder tilsvarende for forbehold om at forsikringen skal opphøre dersom en bestemt hendelse inntreffer.
+
+§ 3-8. (endring av vilkårene i forsikringstiden)
+Selskapet kan ikke ta forbehold om å endre vilkårene i forsikringstiden.
+
+§ 3-9. (oppgjøret når forsikringsforholdet blir avbrutt i forsikringstiden)
+Opphører forsikringen i forsikringstiden, skal forsikringstakeren godskrives overskytende premie. Dette gjelder selv om selskapet for øvrig er helt eller delvis fri for ansvar. Vilkårene skal inneholde regler om premieberegningen for disse tilfellene eller henvise til slike regler.
+Premien som skal godskrives forsikringstakeren, skal utgjøre en forholdsmessig andel av premien som den gjenstående forsikringstiden utgjør i antall hele måneder i forhold til den samlede forsikringstiden. Er risikoen vesentlig ujevnt fordelt i forsikringstiden, kan det fastsettes i vilkårene at det ved beregningen av premien som skal godskrives forsikringstakeren, skal tas hensyn til slike svingninger i risikoen. Kongen kan i forskrift gi regler om når det kan fastsettes vilkår som nevnt i annet punktum, og om innholdet av slike vilkår.
+Selskapet kan ikke kreve gebyr for kostnader ved at forsikringen opphører i forsikringstiden.
+
+§ 3-10. (avslag på forsikring)
+Selskapet kan ikke uten saklig grunn nekte noen på vanlige vilkår en forsikring som selskapet ellers tilbyr allmennheten.
+Forhold som medfører en særlig risiko, skal regnes som saklig grunn, forutsatt at det er en rimelig sammenheng mellom den særlige risikoen og avslaget. Andre særlige forhold utgjør saklig grunn når de medfører at avslaget ikke kan regnes som urimelig overfor den enkelte.
+Forhold som det etter bestemmelse i eller i medhold av lov er forbudt å legge vekt på ved risikovurderinger i forsikring, kan ikke utgjøre saklig grunn. Det samme gjelder opplysninger som selskapet etter bestemmelse i eller i medhold av lov er avskåret fra å kreve fra forsikringstakeren eller den sikrede.
+Forsikringssøkeren skal uten ugrunnet opphold underrettes skriftlig om avslaget og om begrunnelsen for det. Dette gjelder også ved muntlige henvendelser til selskapet. Begrunnelsen skal angi hvilke forhold som ligger til grunn for avslaget, herunder de individuelle risikovurderingene som eventuelt er foretatt. Det skal også redegjøres for eventuell praksis i selskapet, bransjenormer, lov eller forskrift, som innebærer at forsikringssøkeren etter en viss tid eller etter endrede forhold vil kunne søke den aktuelle forsikringen uten å få et tilsvarende avslag.
+Underretningen om avslag skal inneholde opplysninger om reglene for å bringe tvister om forsikringsavtalen inn for utenrettslige tvisteløsningsordninger, samt opplysning om tidsfristen i sjette ledd.
+En forsikringssøker som vil påberope seg at det foreligger en ulovlig forsikringsnektelse, må gi selskapet skriftlig melding om dette eller bringe saken inn for en klagenemnd som nevnt i femte ledd innen seks måneder etter at forsikringssøkeren mottok skriftlig underretning om avslaget.
+
+Kapittel 4 Alminnelige forutsetninger for selskapets ansvar
+
+§ 4-1. (forsikringstakerens plikt til å gi opplysninger om risikoen)
+I forbindelse med inngåelsen eller fornyelse av en forsikringsavtale kan selskapet be om opplysninger om forhold som kan ha betydning for dets vurdering av risikoen. Forsikringstakeren skal gi riktige og fullstendige svar på selskapets spørsmål. Forsikringstakeren skal også av eget tiltak gi opplysninger om særlige forhold som han eller hun må forstå er av vesentlig betydning for selskapets vurdering av risikoen. Ved innhenting av helseopplysninger gjelder § 13-1, § 13-1 a, § 13-1 b og § 13-1 c tilsvarende.
+Blir forsikringstakeren klar over at han eller hun har gitt uriktige eller ufullstendige opplysninger om risikoen, skal forsikringstakeren uten ugrunnet opphold melde fra til selskapet om dette.
+
+§ 4-2. (nedsettelse av selskapets ansvar når opplysningsplikten er forsømt)
+Har forsikringstakeren svikaktig forsømt opplysningsplikten etter § 4-1, og er det inntruffet et forsikringstilfelle, er selskapet uten ansvar overfor forsikringstakeren.
+Har forsikringstakeren ellers forsømt sin opplysningsplikt, og det ikke bare er lite å legge ham eller henne til last, kan selskapets ansvar overfor forsikringstakeren settes ned eller falle bort.
+Ved avgjørelsen etter annet ledd skal det tas hensyn til hvilken betydning feilen har hatt for selskapets vurdering av risikoen, til skyldgraden, skadeforløpet og forholdene ellers.
+
+§ 4-3. (selskapets rett til å si opp forsikringen når det har fått uriktige opplysninger)
+Blir selskapet kjent med at de opplysninger det har fått om risikoen er uriktige eller ufullstendige på noe vesentlig punkt, kan det si opp forsikringen med 14 dagers varsel. § 3-7 annet ledd får tilsvarende anvendelse. Har forsikringstakeren opptrådt svikaktig, kan selskapet likevel si opp denne og andre forsikringsavtaler det har med forsikringstakeren med øyeblikkelig virkning.
+
+§ 4-4. (begrensning av selskapets rett til å påberope seg mangelfulle opplysninger)
+Selskapet kan ikke påberope seg at det har fått uriktige eller ufullstendige opplysninger dersom det kjente eller burde ha kjent til dette forhold da det fikk opplysningene. Det samme gjelder dersom det forhold som opplysningene gjaldt, var uten betydning for selskapet, eller senere har opphørt å ha betydning. Er det utvist svik, gjelder begrensningen i første punktum bare dersom selskapet var klar over at de opplysningene det fikk, var uriktige eller ufullstendige.
+
+§ 4-5. (ansvarsbegrensning på grunn av forhold som ikke kan opplyses)
+Er selskapet av særlige grunner avskåret fra å få opplysninger om et bestemt forhold, kan det ta forbehold om ansvarsfrihet eller ansvarsbegrensning knyttet til dette forholdet. Kan spørsmålet avklares innen en viss tid, gjelder forbeholdet bare for dette tidsrommet.
+
+§ 4-6. (ansvarsbegrensning på grunn av endring av risikoen)
+Selskapet kan ta forbehold om at det skal være helt eller delvis uten ansvar dersom et bestemt angitt forhold av vesentlig betydning for risikoen blir endret. Et slikt forbehold kan ikke gjøres gjeldende dersom sikrede verken visste eller burde vite at forholdet ble endret, eller dersom forsikringstilfellet ikke skyldes det endrede forhold.
+
+§ 4-7. (forbehold om å sette ned erstatningen ved endring av risikoen)
+Selskapet kan ta forbehold om at dets ansvar for forsikringstilfelle skal bli forholdsmessig satt ned dersom premieberegningen uttrykkelig er gjort avhengig av hvordan forsikringsgjenstanden blir brukt, at det er gjennomført visse sikkerhetstiltak e l, og det er skjedd en endring som betinger høyere premie.
+Et forbehold som nevnt i første ledd, kan ikke gjøres gjeldende dersom forsikringstilfelle ikke skyldes endringen. Det kan heller ikke gjøres gjeldende dersom sikrede verken har foretatt eller samtykket i endringen, og sikrede har tatt rimelige skritt for å varsle selskapet så snart han eller hun har fått vite om den.
+
+§ 4-8. (overtredelse av sikkerhetsforskrifter)
+Selskapet kan ta forbehold om at det skal være helt eller delvis uten ansvar dersom en sikkerhetsforskrift er overtrådt, jf § 1-2 bokstav e. Et slikt forbehold kan ikke gjøres gjeldende dersom det ikke er noe eller bare lite å legge sikrede til last, eller dersom forsikringstilfellet ikke skyldes overtredelsen. Selv om selskapet etter denne bestemmelsen kan gjøre gjeldende at en sikkerhetsforskrift er overtrådt, kan det likevel pålegges delvis ansvar under hensyn til arten av den sikkerhetsforskrift som er overtrådt, skyldgraden, skadeforløpet og forholdene ellers.
+
+§ 4-9. (sikredes fremkalling av forsikringstilfellet)
+Har sikrede forsettlig fremkalt forsikringstilfellet, er selskapet ikke ansvarlig. Er det ikke utvist svik, kan selskapet likevel pålegges delvis ansvar. § 4-12 gjelder i så fall tilsvarende.
+Har sikrede ved annen forsikring enn ansvarsforsikring grovt uaktsomt fremkalt forsikringstilfellet, kan selskapets ansvar settes ned eller falle bort. Ved avgjørelsen skal det legges vekt på skyldgraden, skadeforløpet, om sikrede var i selvforskyldt rus, og forholdene ellers.
+Selskapet kan ikke påberope seg at sikrede har fremkalt forsikringstilfellet ved en uaktsomhet som ikke er grov.
+I motorvognforsikring kan selskapet uten hinder av bestemmelsene i første, annet og tredje ledd ta forbehold om ansvarsfrihet for forsikringstilfelle som sikrede har voldt mens han eller hun kjørte vognen under selvforskyldt påvirkning av alkohol eller annet berusende eller bedøvende middel. Det samme gjelder for forsikringstilfelle som er voldt av en annen mens denne kjørte vognen i slik tilstand, dersom sikrede har medvirket til vognens bruk enda han eller hun visste eller måtte forstå at føreren var påvirket. Forbehold om ansvarsfrihet som nevnt i dette leddet kan likevel settes helt eller delvis til side dersom det må antas at forsikringstilfellet ville ha inntruffet selv om vognføreren ikke hadde vært påvirket, eller dersom det ellers ville virke urimelig om selskapet skulle være fri for ansvar. Hadde føreren større alkoholkonsentrasjon i blodet enn 0,5 promille eller en alkoholmengde i kroppen som kan føre til så stor alkoholkonsentrasjon i blodet, eller større alkoholkonsentrasjon i utåndingsluften enn 0,25 milligram per liter luft, regnes føreren i alle tilfeller for påvirket av alkohol i forhold til bestemmelsen her.
+Selskapet kan ikke påberope seg reglene i denne paragrafen dersom sikrede eller en person som etter § 4-11 skal likestilles med sikrede, på grunn av alder eller sinnstilstand ikke kunne forstå rekkevidden av sin handling.
+
+§ 4-10. (sikredes plikt til å avverge og gi melding om forsikringstilfelle)
+Er det overhengende fare for at et forsikringstilfelle vil inntreffe, eller er et forsikringstilfelle inntruffet, skal sikrede gjøre det som med rimelighet kan ventes av ham eller henne for å avverge eller begrense tapet.
+Må sikrede forstå at selskapet kan få et regresskrav mot tredjeperson, skal sikrede gjøre det som er nødvendig for å sikre kravet inntil selskapet selv kan vareta sitt tarv.
+Er forsikringstilfellet inntruffet, skal sikrede uten ugrunnet opphold melde fra til selskapet.
+Er det oppstått skade eller tap som følge av at sikrede forsettlig eller grovt uaktsomt har satt til side sine plikter etter første, annet eller tredje ledd, kan selskapets ansvar settes ned eller falle bort. Ved avgjørelsen skal det legges vekt på skyldgraden, skadeforløpet og forholdene ellers.
+
+§ 4-11. (handlinger og unnlatelser fra sikredes slektninger, hjelpere og liknende personer)
+Ved forsikring som ikke har tilknytning til næringsvirksomhet, kan det ikke avtales at sikrede skal kunne tape sin rett til erstatning som følge av handlinger eller unnlatelser fra sikredes slektninger, hjelpere og andre liknende personer som sikrede har tilknytning til.
+Uten hinder av regelen i første ledd kan det avtales at selskapet
+  a) ved forsikring av motorvogner, fartøyer, luftfartøyer og husdyr skal kunne påberope seg handlinger og unnlatelser fra en person som med sikredes samtykke er ansvarlig for forsikringsgjenstanden,
+  b) ved forsikring av bolig, privat fritidssted og innbo skal kunne påberope seg handlinger og unnlatelser fra sikredes ektefelle som bor sammen med sikrede, eller fra personer som sikrede lever sammen med i et fast etablert forhold.
+Ved forsikring i tilknytning til næringsvirksomhet kan det, med den begrensning som følger av § 7-3 første ledd, avtales at sikrede helt eller delvis skal kunne tape sin rett til erstatning som følge av handlinger eller unnlatelser fra nærmere angitte personer eller persongrupper.
+
+§ 4-12. (hensynet til sikredes livsforhold)
+Ved vurderingen av om selskapets ansvar skal settes ned eller falle bort etter reglene i dette kapitlet, skal det ved forsikring av bolig, innbo og andre gjenstander som nevnt i lov 8. juni 1984 nr. 59 om fordringshavernes dekningsrett § 2-3 første ledd bokstavene a og b tas hensyn til hvilken virkning en avkortning vil få for sikrede eller for andre personer som er økonomisk avhengige av sikrede.
+
+§ 4-13. (handlinger foretatt for å avverge skade på person eller eiendom)
+Selskapet kan ikke påberope seg reglene i §§ 4-7 til 4-11 dersom den handling det er tale om, tok sikte på å forebygge skade på person eller eiendom, og handlingen etter de foreliggende forhold måtte anses som forsvarlig.
+
+§ 4-14. (selskapets plikt til å si fra om at det vil bruke sine rettigheter)
+Hvis selskapet vil gjøre gjeldende at det etter en av reglene i dette kapitlet er helt eller delvis fri for ansvar eller har rett til å si opp forsikringen, skal det gi forsikringstakeren eller sikrede skriftlig beskjed om sitt standpunkt. Beskjeden skal gis uten ugrunnet opphold etter at selskapet ble kjent med det forhold som medfører at regelen kan anvendes. I denne forbindelse skal selskapet også gi orientering om adgangen til å benytte utenrettslige tvisteløsningsordninger, eventuelt om andre muligheter for å få prøvd saken utenfor domstolene.
+Forsømmer selskapet å gi slik beskjed, mister det retten til å påberope seg forholdet.
+
+Kapittel 5 Premien
+
+§ 5-1. (forfallstid, første premievarsel)
+Dersom premiebetaling ikke er et vilkår for at selskapets ansvar skal begynne å løpe, forfaller premien ved påkrav i samsvar med forsikringsavtalen. Betalingsfristen skal være minst en måned fra den dag selskapet har sendt premievarsel til forsikringstakeren. Har selskapets ansvar begynt å løpe, fortsetter det å løpe selv om betaling ikke skjer innen fristen.
+
+§ 5-2. (forsinket premiebetaling, senere premievarsler)
+Dersom premien ikke er betalt ved utløpet av betalingsfristen etter § 5-1, og selskapets ansvar løper, må selskapet for å bli fri for ansvar sende et nytt premievarsel med minst 14 dagers betalingsfrist fra avsendelsen. Varslet skal klart angi at forsikringen opphører dersom premien ikke blir betalt innen den oppgitte fristen.
+Godtgjøres det at forsikringstakeren ikke har kunnet betale før fristens utløp på grunn av uforutsette hindringer som ikke kan bebreides forsikringstakeren, løper selskapets ansvar i inntil tre måneder etter utløpet av fristen.
+Betales premien i andre tilfeller enn nevnt i annet ledd etter utløpet av fristen i første ledd, anses betalingen som en anmodning om en ny forsikring. § 3-1 tredje ledd gjelder tilsvarende, likevel slik at selskapet først svarer fra dagen etter at premien er betalt.
+
+§ 5-3. (når betaling skal anses å ha skjedd)
+Selv om selskapet ikke har mottatt et premiebeløp, skal betaling i forhold til forfallsreglene i dette kapitlet anses å være skjedd når
+  a) penger, sjekk eller annen anvisning er sendt til selskapet i posten eller ved telegram,
+  b) beløpet er innbetalt til et postkontor eller en bank, eller
+  c) et betalingsoppdrag er sendt til en bank.
+
+Kapittel 6 Alminnelige regler om selskapets ansvar
+
+§ 6-1. (erstatningsberegningen)
+Når ikke annet er bestemt i forsikringsavtalen, har sikrede krav på full erstatning for sitt økonomiske tap.
+Skal erstatningen utmåles etter reparasjons- eller gjenanskaffelseskostnad, kan sikrede kreve erstatning for slik kostnad selv om reparasjon eller gjenanskaffelse ikke blir foretatt. Dette gjelder ikke dersom noe annet fremgår av vilkårene.
+Sikrede kan kreve erstatningen utbetalt i penger, når ikke annet framgår av vilkårene.
+
+§ 6-2. (taksert forsikringsverdi)
+Avtale om at et nærmere angitt tap skal erstattes med et bestemt beløp, kan settes til side etter krav fra selskapet bare dersom forsikringstakeren har gitt misvisende opplysninger om forhold av betydning for verdsettelsen. Reglene i §§ 4-1 til 4-5 og 4-14 gjelder tilsvarende.
+
+§ 6-3. (tapet dekkes av flere forsikringer)
+Dekkes samme tap av flere forsikringer, kan sikrede velge hvilke forsikringer han eller hun vil bruke, inntil sikrede har fått den erstatning han eller hun i alt har krav på.
+Er flere selskaper ansvarlige for sikredes tap etter første ledd, utliknes erstatningen forholdsmessig mellom selskapene etter omfanget av det enkelte selskaps ansvar for tapet, når ikke annet er avtalt mellom selskapene.
+
+§ 6-4. (selskapets ansvar for redningskostnader)
+Selskapet svarer for skade, ansvar, utgifter og annet tap som sikrede er påført under forhold som nevnt i § 4-10, når hensikten med tiltakene var å avverge eller begrense tap som faller inn under forsikringen, og tiltakene hadde en ekstraordinær karakter og måtte anses som forsvarlige. Det samme gjelder slikt tap påført en person som etter § 4-11 hadde plikt til å foreta redningstiltak.
+Dersom sikrede plikter å dekke tap påført en tredjeperson ved tiltak som nevnt i første ledd, gjelder § 7-6 for tredjepersons krav.
+
+Kapittel 7 Tredjepersons rett etter forsikringsavtalen
+
+§ 7-1. (hvem en forsikring gjelder til fordel for)
+Ved forsikring som ikke har tilknytning til næringsvirksomhet, gjelder forsikringen til fordel for forsikringstakeren, ektefellen og andre som er medlem av den faste husstand.
+Ved forsikring av fast eiendom gjelder forsikringen til fordel for forsikringstakeren og for innehaver av tinglyst eiendomsrett, panterett eller annen tinglyst sikkerhetsrett.
+Ved forsikring av løsøre som kan registreres særskilt i et realregister (panteloven § 1-1 fjerde ledd), driftstilbehør (panteloven § 3-4 annet ledd, jf § 5-4 første og annet ledd) og varelager (panteloven § 3-11 annet ledd, jf § 5-4 siste ledd), gjelder bestemmelsene i annet ledd tilsvarende, såfremt retten er tinglyst eller registrert i vedkommende register.
+Bestemmelsene i første til tredje ledd kan fravikes ved avtale.
+
+§ 7-2. (eierskifte)
+Skifter den ting forsikringen er knyttet til eier, og ikke annet er avtalt, gjelder forsikringen også til fordel for den nye eier. Ved forsikring som nevnt i § 7-1 annet og tredje ledd gjelder dette selv om retten ikke er tinglyst eller registrert. Er det avtalt at forsikringen skal falle bort om tingen skifter eier, svarer selskapet likevel for forsikringstilfeller som inntrer innen fjorten dager etter eierskiftet.
+Det som er bestemt i første ledd gjelder ikke hvor den nye eier har tegnet forsikring, og ved husdyrforsikring.
+
+§ 7-3. (medforsikredes vern mot selskapets innsigelser)
+Overfor en som er medforsikret etter § 7-1, jf § 7-2, kan selskapet ikke gjøre gjeldende at det er uten ansvar i forhold til forsikringstakeren eller en annen medforsikret på grunn av en handling eller unnlatelse som skal bedømmes etter reglene i kapittel 4 eller § 8-1.
+Selskapet kan likevel overfor medforsikret ektefelle og husstandsmedlem, jf § 7-1 første ledd, påberope seg et forbehold som nevnt i § 4-11 annet ledd.
+I forhold til rettighetshaver i løsøre som er medforsikret etter § 7-1 tredje ledd, jf § 7-2, kan bestemmelsene i første ledd fravikes ved avtale.
+
+§ 7-4. (medforsikredes stilling for øvrig)
+Er forsikringsavtalen endret, oppsagt eller bortfalt, gjelder dette ikke i forhold til medforsikrede etter § 7-1 annet og tredje ledd, hvis ikke selskapet har varslet vedkommende særskilt om forholdet med en måneds frist.
+Selskapet kan ikke med bindende virkning for medforsikrede etter § 7-1 annet og tredje ledd forhandle med forsikringstakeren om forsikringsoppgjøret eller utbetale erstatning til forsikringstakeren. De medforsikrede kan likevel ikke motsette seg at hele erstatningen utbetales til forsikringstakeren, når skaden er utbedret eller det er stilt betryggende sikkerhet for at erstatningen vil bli brukt til utbedring av skaden. De medforsikrede kan heller ikke motsette seg at erstatningen settes inn i bank hvor den disponeres av forsikringstakeren og medforsikrede i fellesskap.
+Bestemmelsene i annet ledd får anvendelse i forhold til medforsikrede etter §§ 7-1 første ledd og 7-2, hvis de har meldt seg til selskapet.
+
+§ 7-5. (avtalt medforsikredes stilling)
+Gjelder forsikringen ellers til fordel for andre enn forsikringstakeren, får § 7-3 første ledd og § 7-4 tilsvarende anvendelse når ikke annet er avtalt.
+
+§ 7-6. (skadelidtes stilling ved ansvarsforsikring)
+Dekker forsikringen sikredes erstatningsansvar, kan skadelidte kreve erstatning direkte fra selskapet. Selskapet og sikrede har plikt til på forespørsel å opplyse skadelidte om det foreligger ansvarsforsikring.
+Fremsettes krav om erstatning mot selskapet, skal dette varsle sikrede uten ugrunnet opphold og holde sikrede underrettet om den videre behandlingen av kravet. Selskapets innrømmelser overfor skadelidte binder ikke sikrede.
+Blir selskapet saksøkt, kan det kreve at skadelidte saksøker sikrede i samme sak.
+Selskapet kan gjøre gjeldende de innsigelser mot kravet som sikrede har i forhold til skadelidte. Selskapet kan også gjøre gjeldende sine innsigelser overfor sikrede, hvis ikke innsigelsene knytter seg til sikredes forhold etter at forsikringstilfellet er inntrådt.
+Søksmål mot selskapet etter denne paragraf må anlegges i Norge, hvis ikke noe annet følger av Norges folkerettslige forpliktelser.
+Bestemmelsene i denne paragrafen hindrer ikke at en næringsdrivende overfor sikrede frafaller sin rett til å kreve erstatning for skade i næring direkte fra selskapet. Slik avtale er likevel uten rettsvirkning ved sikredes insolvens.
+
+§ 7-7. (skadelidtes stilling ved tvungen ansvarsforsikring)
+Har forsikringstakeren tegnet ansvarsforsikring for å oppfylle pålegg gitt i eller i medhold av lov (tvungen ansvarsforsikring), gjelder § 7-6 tilsvarende i den utstrekning skadelidtes stilling ikke er særskilt regulert.
+Selskapet kan likevel ikke gjøre gjeldende innsigelser som det kunne ha gjort gjeldende mot forsikringstakeren eller sikrede, dersom det vet eller bør vite at det dreier seg om en tvungen ansvarsforsikring. Er en tvungen ansvarsforsikring oppsagt eller på annen måte bortfalt, får dette virkning i forhold til skadelidte en måned etter at vedkommende myndighet har mottatt varsel om forholdet.
+
+§ 7-8. (skadelidtes stilling ved ansvarsforsikring i tilknytning til større næringsvirksomhet m v)
+Hvis forsikring som nevnt i § 1-3 annet ledd dekker sikredes erstatningsansvar, er selskapet ansvarlig overfor skadelidte for at erstatningen ikke blir utbetalt til sikrede før denne godtgjør at skadelidte har fått dekning for sitt krav. Sikredes krav mot selskapet kan ikke være gjenstand for rettsforfølging til dekning av annet krav enn erstatningskravet.
+Er sikrede insolvent, gjelder bestemmelsene i §§ 7-6 og 7-7, jf § 8-3 annet og tredje ledd.
+Bestemmelsene i denne paragrafen kan ikke fravikes til skade for skadelidte.
+
+Kapittel 8 Erstatningsoppgjør, foreldelse m v
+
+§ 8-1. (sikredes opplysningsplikt ved skadeoppgjør)
+Ved oppgjør skal sikrede gi selskapet de opplysninger og dokumenter som er tilgjengelige for sikrede, og som selskapet trenger for å beregne sitt ansvar og utbetale erstatningen.
+Dersom selskapet ber om samtykke til innhenting av taushetsbelagte opplysninger fra en tredjeperson, skal samtykket begrenses til det som trengs på hvert trinn i saken. Samtykket skal oppfylle kravene i personopplysningsloven.
+Selskapet skal på forespørsel gi den som fremmer krav, innsyn i opplysninger om saken og medisinske vurderinger det har utarbeidet eller innhentet i saken, med mindre det er påkrevd å hemmeligholde opplysningene eller vurderingene av hensyn til forebygging, etterforskning, avsløring og rettslig forfølgning av straffbare handlinger.
+Gir sikrede ved skadeoppgjøret bevisst uriktige eller ufullstendige opplysninger som sikrede vet eller må forstå kan føre til at sikrede får utbetalt en erstatning han eller hun ikke har krav på, mister sikrede ethvert erstatningskrav mot selskapet etter denne og andre forsikringsavtaler i anledning samme hendelse. Hvis sikredes forhold bare er lite klanderverdig, bare angår en liten del av kravet, eller hvis det ellers foreligger særlige grunner, kan sikrede likevel få delvis erstatning. § 4-14 gjelder tilsvarende.
+I tilfeller som nevnt i fjerde ledd kan selskapet si opp enhver forsikringsavtale det har med sikrede med en ukes varsel. § 3-7 annet ledd første, annet og fjerde punktum gjelder tilsvarende.
+
+§ 8-2. (fastsetting og utbetaling av erstatning)
+Erstatningen skal utbetales så snart selskapet har hatt rimelig tid til å klarlegge ansvarsforholdet og beregne erstatningen.
+Er det på et tidligere tidspunkt på det rene at selskapet i hvert fall skal betale en del, skal selskapet utbetale et tilsvarende forskudd.
+Kongen kan i forskrift gi regler om saksbehandlingen og kostnadsfordelingen ved taksering av skade i forbindelse med skadeoppgjør.
+
+§ 8-3. (selskapets adgang til å motregne i erstatningen)
+I en erstatning som tilfaller forsikringstakeren, har selskapet bare rett til å motregne med forfalt premie fra samme eller andre forsikringsforhold med selskapet.
+I erstatning som tilfaller en medforsikret tredjeperson eller en skadelidt under en ansvarsforsikring, kan selskapet bare motregne med premie fra samme forsikringsforhold som er forfalt i løpet av de siste to år før erstatningsutbetalingen. Motregning kan bare skje for beløp som ikke kan dekkes ved motregning etter første ledd. Er det flere med forsikrede eller skadelidte som har krav på erstatning, fordeles motregningen med forholdsmessige beløp på hver enkelt.
+Ved tvungen ansvarsforsikring gjelder § 7-7 annet ledd første punktum tilsvarende for selskapets motregningsrett overfor skadelidte.
+
+§ 8-4. (renter av erstatningen)
+Sikrede har krav på rente av sitt tilgodehavende når det er gått to måneder etter at melding om forsikringstilfellet ble sendt til selskapet.
+Skal selskapet erstatte sikredes utlegg, inntrer renteplikten tidligst to måneder etter at utlegget er gjort. Som utlegg etter forrige punktum regnes også erstatning for gjenoppføring ved brannforsikring. For den del av erstatningen som skal utbetales uavhengig av gjenoppføring, gjelder første ledd.
+Skal selskapet erstatte sikredes avbruddstap eller tidstap, inntrer renteplikten først en måned etter utløpet av den periode selskapet svarer for.
+Forsømmer sikrede å gi opplysninger eller utlevere dokumenter som nevnt i § 8-1 første ledd, kan han eller hun ikke kreve rente for den tid som går tapt ved dette. Det samme gjelder hvis sikrede urettmessig avviser fullt eller delvis oppgjør. Renteplikten opphører også når selskapet setter erstatningsbeløpet inn i bank i samsvar med § 7-4 annet ledd siste punktum.
+For renten gjelder ellers lov 17. desember 1976 nr. 100 om renter ved forsinket betaling m m §§ 2 annet ledd og 3.
+Renter skal betales selv om forsikringssummen dermed overskrides. Forsikringsvilkårene skal gjøre oppmerksom på retten til rente etter denne paragrafen.
+
+§ 8-5. (frist for å gi melding om forsikringstilfellet og for å foreta rettslige skritt)
+Sikrede mister retten til erstatning dersom kravet ikke er meldt til selskapet innen ett år etter at sikrede fikk kunnskap om de forhold som begrunner det.
+Avslår selskapet et krav om erstatning helt eller delvis, mister sikrede retten til erstatningen dersom ikke sak er anlagt eller nemndbehandling krevd etter § 20-1 eller etter §§ 2 eller 3 i lov 16 juni 1989 nr 70 om naturskadeforsikring innen seks måneder etter at sikrede fikk skriftlig melding om avslaget. Meldingen må angi fristens lengde, hvordan den avbrytes og følgen av at den oversittes. Foreldelsesloven 18. mai 1979 nr. 18 § 10 nr. 2 og 4 gjelder tilsvarende.
+
+§ 8-6. (foreldelse)
+Krav på erstatning foreldes etter tre år. Fristen begynner å løpe ved utløpet av det kalenderår da sikrede fikk nødvendig kunnskap om de forhold som begrunner kravet. Kravet foreldes likevel senest 10 år etter utløpet av det kalenderår da forsikringstilfellet inntraff. Har selskapet sendt sikrede slik melding som nevnt i § 8-5 annet ledd, inntrer foreldelse tidligst ved utløpet av den fastsatte fristen.
+Ved ansvarsforsikring foreldes selskapets ansvar etter de samme regler som gjelder for sikredes erstatningsansvar, jf likevel tredje ledd.
+Krav som er meldt til selskapet før foreldelsesfristen er utløpt, foreldes tidligst seks måneder etter at sikrede, eller skadelidte (jf §§ 7-6 og 7-7), har fått særskilt skriftlig melding om at foreldelse vil bli påberopt. Meldingen må angi hvordan foreldelse avbrytes. Foreldelsesfristen forlenges ikke etter bestemmelsen her dersom det er gått mer enn 10 år fra kravet ble meldt til selskapet. Medfører første punktum ved ansvarsforsikring at skadelidtes krav mot sikrede foreldes før kravet mot selskapet, består likevel selskapets ansvar overfor skadelidte.
+For øvrig gjelder reglene i foreldelsesloven 18. mai 1979 nr. 18. Fristen i første ledd tredje punktum kan likevel ikke forlenges etter lovens § 10.
+
+Kapittel 9 Særlige regler om kollektive forsikringer
+
+§ 9-1. (forholdet til loven for øvrig)
+Når ikke annet følger av reglene i dette kapitlet, gjelder reglene i loven ellers for kollektive forsikringer så langt de passer.
+
+§ 9-2. (hva en kollektiv forsikringsavtale skal inneholde)
+En avtale om kollektiv forsikring skal inneholde vilkårene, eller regler om hvordan vilkårene skal fastsettes.
+Avtalen skal dessuten fastsette:
+  a) hvem som er eller kan bli medlemmer etter avtalen,
+  b) om det er adgang til å reservere seg mot medlemskap,
+  c) hvordan man skal forholde seg for å bli medlem, reservere seg mot å bli medlem dersom det er adgang til det, eller tre ut av ordningen,
+  d) om det skal føres fortegnelse over medlemmene, og om fortegnelsen i så fall skal føres av forsikringstakeren eller av selskapet,
+  e) om premien skal betales til selskapet av forsikringstakeren eller av de enkelte medlemmer,
+  f) forsikringstakerens plikter i forbindelse med melding til eller fra medlemmene, og
+  g) hvilke vilkår som må være oppfylt for at forsikringen skal bli effektiv eller skal kunne opprettholdes.
+
+§ 9-3. (informasjon om forsikringen)
+Når forsikringsordningen er etablert, og senere med passende mellomrom, skal selskapet og forsikringstakeren på forsvarlig måte sørge for at de som er eller kan bli medlemmer, blir orientert om forhold som er nevnt i § 9-2 og om tilleggsdekninger det kan være aktuelt for medlemmene å tegne. Hvis vilkårene ikke går fram av forsikringsavtalen, skal det også orienteres om dem. Bruksbegrensninger, sikkerhetsforskrifter og frist for å gi melding om forsikringstilfellet, jf § 2-2 bokstavene b til d skal særlig fremheves.
+
+§ 9-4. (forsikringsbevis)
+Blir det i henhold til § 9-2 annet ledd bokstav d ført fortegnelse over medlemmene, skal den som fører fortegnelsen, uten ugrunnet opphold sørge for at enhver som blir medlem får forsikringsbevis og de vilkår som gjelder for forsikringen.
+Overfor den som har fått forsikringsbevis kan det ikke gjøres gjeldende at han eller hun ikke fyller vilkårene for å være medlem av forsikringsordningen, eller at han eller hun ikke har krav på de ytelsene som fremgår av beviset. Dette gjelder likevel ikke dersom det klart går frem av beviset at han eller hun ikke fyller vilkårene eller ikke har krav på ytelsene. Heller ikke gjelder det hvis selskapet kan si seg helt eller delvis fri for ansvar etter reglene i § 4-2, eller hvis det er gitt varsel om opphør eller endring etter § 9-6.
+
+§ 9-5. (når selskapets ansvar begynner å løpe)
+Dersom ikke annet er avtalt eller følger av forholdet, begynner selskapets ansvar å løpe når avtalen er inngått.
+For et medlem som senere kommer til, trer forsikringen i kraft når det i samsvar med avtalen er sendt melding eller betalt premie, eller, om melding ikke er påkrevd, når vedkommende fyller vilkårene for å være medlem.
+§ 3-1 fjerde ledd gjelder tilsvarende.
+
+§ 9-6. (forsikringens opphør)
+Når et medlem av en kollektiv forsikring der det føres fortegnelse over medlemmene, trer ut av den gruppe som avtalen omfatter, opphører forsikringen for medlemmets vedkommende tidligst 14 dager etter at skriftlig påminnelse er sendt fra selskapet eller forsikringstakeren. I en forsikring hvor det ikke føres fortegnelse, eller hvor påminnelse som nevnt i forrige punktum ikke blir sendt, opphører forsikringen tidligst to måneder etter at medlemmet trådte ut av gruppen. Første og annet punktum gjelder ikke dersom medlemmet har tegnet annen forsikring eller gått inn i tilsvarende annen kollektiv forsikringsordning.
+Dersom forsikringstakeren eller selskapet sier opp eller unnlater å fornye forsikringen, eller dersom selskapets ansvar opphører å løpe på grunn av forsikringstakerens manglende premiebetaling, skal det sendes skriftlig melding til medlemmer som det er ført fortegnelse over, eller de skal varsles på annen forsvarlig måte. For det enkelte medlem opphører forsikringen i så fall tidligst en måned etter at melding er sendt eller medlemmet på annen måte er blitt kjent med forholdet. Første ledd tredje punktum gjelder tilsvarende.
+Reglene i denne paragrafen gjelder ikke ved forsikring som etter sitt formål bare skal gjelde i et begrenset tidsrom.
+
+§ 9-7. (endring av vilkårene)
+Dersom vilkårene for forsikringen blir endret til skade for medlemmene, gjelder reglene i § 9-6 annet ledd tilsvarende.
+
+§ 9-8. (meldinger fra eller til medlemmene av en kollektiv forsikring)
+Blir en melding i forsikringsforholdet gitt til forsikringstakeren, kan det ikke gjøres gjeldende at den ikke er kommet fram til selskapet. Dette gjelder likevel ikke dersom medlemmet hadde grunn til å tro at meldingen ikke ville komme fram til selskapet, og hadde mulighet for å varsle dette.
+Har forsikringstakeren etter denne loven eller etter avtalen plikt til å sende melding til medlemmene eller på annen måte varsle dem, og unnlater forsikringstakeren dette, får unnlatelsen i forhold til medlemmene samme virkning som om den var skjedd i selskapet. Dette gjelder likevel ikke dersom medlemmet på annet måte var blitt kjent med meldingen og hadde rimelig mulighet for å innrette seg etter den.
+
+Del B Avtaler om personforsikring (personforsikringsdelen)
+
+Kapittel 10 Innledende bestemmelser
+
+§ 10-1. (virkeområde for lovens del B)
+Lovens del B gjelder for avtaler om personforsikring som inngås med forsikringsselskap. Lovens regler gjelder også for andre avtaler om personforsikring, herunder forholdet mellom pensjonskasser og -fonds og medlemmene, så langt de passer.
+Med personforsikring menes livsforsikring, ulykkesforsikring og sykeforsikring. Forsikringen kan tegnes på forsikringstakerens eller på en eller flere andre personers liv eller helse.
+I tvilstilfeller avgjør Kongen om en forsikring er personforsikring, og om det foreligger livsforsikring eller annen personforsikring.
+Bestemmelsene i del B gjelder ikke for avtaler om gjenforsikring.
+
+§ 10-2. (definisjoner)
+I lovens Del B betyr:
+  a) selskapet: den som ved avtalen påtar seg å yte forsikring,
+  b) forsikringstakeren: den som inngår en individuell eller kollektiv forsikringsavtale med selskapet. Som forsikringstaker regnes også den som erverver eiendomsretten til forsikringen,
+  c) forsikrede: den persons liv eller helse forsikringen knytter seg til,
+  d) kapitalforsikring: forsikring hvor selskapet skal utbetale et bestemt beløp. Beløpet kan være oppdelt i terminer,
+  e) livrenteforsikring: forsikring hvor selskapet skal utbetale terminbeløp så lenge en person lever eller til personen når en bestemt alder,
+  f) pensjonsforsikring: kapital- eller livrenteforsikring som går inn under de særregler som er gitt om pensjonsforsikring i lovgivningen for øvrig,
+  g) kollektiv forsikring: forsikring som omfatter personer i en nærmere angitt gruppe, og eventuelt deres ektefelle, barn, e l. I tvilstilfeller avgjør Kongen om en forsikring er kollektiv.
+
+§ 10-3. (bestemmelsenes tvingende karakter)
+Når ikke annet er sagt, kan bestemmelsene i del B ikke fravikes til skade for den som utleder rett mot selskapet av forsikringsavtalen.
+
+Kapittel 11 Selskapets informasjonsplikt
+
+§ 11-1
+I forbindelse med tegningen av en forsikring skal selskapet så vidt mulig sørge for at forsikringstakeren får råd om dekningen av foreliggende forsikringsbehov.
+Selskapet skal gi forsikringstakeren opplysninger om viktige sider ved de forskjellige typer forsikring som kan dekke forsikringsbehovet. Blant annet skal selskapet gi opplysninger om forsikringsavtalens løpetid, vilkår, premiesatser, garanterte tillegg og utbetaling av dette samt om gjenkjøpsverdi. Selskapet skal også gi opplysninger om det er vesentlige begrensninger i dekningen i forhold til det forsikringstakeren med rimelighet kan vente er dekket under vedkommende forsikring. Gjelder tegningen flere forsikringer, skal det opplyses om premien for hver av forsikringene.
+Om selskapet tilbyr en forsikringstaker forsikring bare til en særlig høy premie, skal forsikringstakeren underrettes skriftlig om hvilke forhold som ligger til grunn for dette, og om de individuelle risikovurderingene som eventuelt er foretatt. Det skal også redegjøres for eventuell praksis i selskapet, bransjenormer, lov eller forskrift, som innebærer at kunden etter en viss tid eller etter endrede forhold vil kunne søke den aktuelle forsikringen til en lavere premie.
+Hvis partene ikke kan velge hvilket lands lovgivning som skal gjelde for avtalen, skal selskapet dessuten opplyse om hvilket lands lovgivning som skal gjelde. Hvis partene kan velge lovgivning, skal selskapet opplyse hvilken lovgivning det foreslår skal gjelde.
+Selskapet skal også opplyse om reglene for å bringe tvister om forsikringsavtalen inn for utenrettslige tvisteløsningsordninger.
+
+§ 11-2. (forsikringsbevis)
+Så snart avtalen er inngått, skal selskapet gi forsikringstakeren et skriftlig forsikringsbevis som fastslår at avtale er inngått og henviser til vilkårene. Sammen med beviset skal selskapet gi forsikringstakeren de vilkår som skal gjelde for avtalen.
+I forsikringsbeviset skal selskapet fremheve:
+  a) om det har forbeholdt seg at ansvaret først skal begynne å løpe når første premie er betalt, jf § 12-2 første ledd.
+  b) hvilke forbehold det har tatt om begrensning av ansvaret på grunn av den forsikredes helsetilstand eller i forbindelse med endring av risikoen, jf §§ 13-5 til 13-7, og hvilke sikkerhetsforskrifter som skal gjelde, jf § 13-9,
+  c) frist for å gi melding om forsikringstilfellet, jf. § 18-5 første ledd.
+  d) retten til å benytte utenrettslige tvisteløsningsordninger, eller andre liknende ordninger som er etablert for å løse tvister.
+Dersom det i forbindelse med tegningen er oppnevnt begunstiget, skal forsikringsbeviset opplyse om hvem som er oppnevnt.
+Har selskapet forsømt sin plikt til å gi informasjon i samsvar med annet ledd bokstavene a til c, kan det bare påberope seg vedkommende bestemmelse dersom forsikringstakeren likevel var kjent med vilkåret.
+
+§ 11-3. (informasjon til forsikringstaker)
+I forsikringstiden skal selskapet på forsvarlig måte holde forsikringstakeren orientert om de sider av forsikringsavtalen som det er viktig for forsikringstakeren å kjenne til, herunder premiebetaling, forsikringssum og garanterte tillegg og utbetaling av dette, gjenkjøpsverdi samt disposisjoner over forsikringen. Er det fastsatt særlige ansvarsbegrensninger som nevnt i § 13-6, eller sikkerhetsforskrifter, jf § 13-9, skal selskapet også minne om dem. Selskapet skal også orientere om alternative forsikringsformer eller nye tilleggsdekninger det har innført etter at forsikringen ble tegnet eller senest ble fornyet.
+Gjelder forsikringen for ett år eller mindre, skal informasjon etter første ledd gis ved fornyelse av forsikringen.
+Selskapet skal på anmodning fra tidligere medlemmer av kollektive pensjonsordninger og andre sikrede etter slike ordninger gi informasjon om verdien av opptjente pensjonsrettigheter og vilkårene for forvaltning og regulering av pensjonsrettighetene.
+
+§ 11-4
+Kongen bestemmer hvem som skal føre tilsyn med at informasjonsplikten etter loven del B blir oppfylt. Tilsynsmyndigheten kan gi nærmere regler om informasjonsplikten, blant annet om hvilke opplysninger som skal gis skriftlig, og hvilket språk opplysningene skal gis på.
+
+Kapittel 12 Forsikringsavtalen m m
+
+§ 12-1. (grunnlaget for selskapets vurdering)
+Når selskapet avgjør om det skal overta en forsikring, og vurderer risikoen, skal det legge til grunn den forsikredes helsetilstand på det tidspunkt da forsikringstakeren avga fullstendig søknad om en bestemt forsikring. Selskapet kan likevel ta hensyn til at den forsikredes helse er forverret etter at søknaden ble avgitt, dersom forverringen har sammenheng med forhold som forelå på søknadstidspunktet, og som blir avdekket ved selskapets undersøkelser.
+
+§ 12-2. (ansvarstiden)
+Er ikke annet lovbestemt eller avtalt, begynner selskapets ansvar å løpe når forsikringstakeren eller selskapet har godtatt de vilkår som den annen part har stilt.
+Har selskapet sendt skriftlig aksept til forsikringstakeren, løper selskapets ansvar fra kl 0000 den dag da aksepten ble sendt, dersom anmodning om forsikring var kommet til selskapet senest dagen før.
+Har forsikringstakeren sendt skriftlig anmodning om en bestemt forsikring, svarer selskapet allerede for forsikringstilfeller som inntreffer etter at det har mottatt anmodningen. Dette gjelder likevel ikke dersom selskapet under enhver omstendighet ville ha avslått forsikringen. Selskapet svarer heller ikke for følgene av forhold som forelå på søknadstidspunktet dersom disse forholdene ville ha blitt avdekket ved selskapets undersøkelser og ført til avslag.
+Skal selskapets ansvar begynne å løpe en bestemt dag uten at tidspunktet er angitt, begynner ansvaret kl 0000. Gjelder en forsikring til en bestemt dag uten at tidspunktet er angitt, opphører ansvaret kl 2400.
+
+§ 12-3. (forsikringstakerens rett til å si opp forsikringsforholdet)
+Forsikringstakeren kan ved livsforsikring når som helst avbryte et løpende forsikringsforhold.
+Forsikringstakeren kan i forsikringstiden si opp en løpende ulykkes- eller sykeforsikring dersom forsikringsbehovet faller bort eller det foreligger andre særlige grunner, eller for flytting av forsikringen til et annet selskap.
+Selskapet skal varsles om oppsigelse av en ulykkes- eller sykeforsikring med en frist på minst en måned. Ved flytting skal det i varslet opplyses om hvilket selskap forsikringen flyttes til og om tidspunktet for flyttingen.
+Ved kollektiv forsikring kan bestemmelsene i første og annet ledd fravikes i forsikringsavtalen.
+
+§ 12-4. (selskapets rett til å avbryte forsikringsforholdet i forsikringstiden)
+Ved livsforsikring kan selskapet ikke si opp forsikringen i andre tilfelle enn bestemt i § 13-3.
+Ved ulykkes- og sykeforsikring kan selskapet si opp en løpende forsikring i samsvar med reglene i §§ 13-3 og 18-1 femte ledd. For øvrig kan det bare si opp en løpende forsikring når det foreligger et særlig forhold som er bestemt angitt i vilkårene, og oppsigelse er rimelig. Selskapet kan likevel ikke ta forbehold om rett til oppsigelse på grunn av at den forsikredes helse er forverret etter at forsikringen ble tegnet.
+Oppsigelsen må foretas uten ugrunnet opphold etter at selskapet ble kjent med det forhold som medfører at det kan si opp forsikringen. Oppsigelsen skal skje skriftlig og være grunngitt. Er ikke kortere frist fastsatt i loven, skal oppsigelsesfristen være minst to måneder. Selskapet skal i oppsigelsen gi orientering om adgangen til å benytte utenrettslige tvisteløsningsordninger, eventuelt om andre muligheter for å få prøvd lovligheten av oppsigelsen.
+Det som er bestemt om oppsigelse i annet ledd annet jf tredje punktum, gjelder tilsvarende for forbehold om at forsikringen skal opphøre dersom en bestemt hendelse inntreffer.
+
+§ 12-5. (oppgjøret når forsikringsforholdet blir avbrutt i forsikringstiden)
+Opphører forsikringen, skal forsikringstakeren godskrives forsikringens verdi, herunder overskytende premie som er innbetalt. Dette gjelder selv om selskapet for øvrig er helt eller delvis fri for ansvar.
+Premien som skal godskrives forsikringstakeren, skal utgjøre en forholdsmessig andel av premien som den gjenstående forsikringstiden utgjør i antall hele måneder i forhold til den samlede forsikringstiden. Er risikoen vesentlig ujevnt fordelt i forsikringstiden, kan det fastsettes i vilkårene at det ved beregningen av premien som skal godskrives forsikringstakeren, skal tas hensyn til slike svingninger i risikoen. Kongen kan i forskrift gi regler om når det kan fastsettes vilkår som nevnt i annet punktum, og om innholdet av slike vilkår.
+Selskapet kan ikke kreve gebyr for kostnader ved at forsikringen opphører i forsikringstiden.
+Vilkårene skal inneholde regler om beregningen av forsikringens verdi og om premieberegningen for disse tilfellene eller henvise til slike regler.
+[usikker: LOV-2005-04-29-22]
+
+§ 12-6. (varsel om opphør av livsforsikring)
+Er en livsforsikring avtalt å gjelde for tre år eller mer, skal selskapet senest 3 måneder før utløpet av forsikringstiden varsle forsikringstakeren om at forsikringen vil opphøre, og om den rett til å forlenge forsikringsforholdet som forsikringstakeren eventuelt kan ha. Har forsikringen vært fornyet, regnes treårsfristen fra første gang forsikringen ble tegnet.
+
+§ 12-7. (automatisk fornyelse av ulykkes- og sykeforsikring og endring av vilkårene)
+Gjelder en ulykkes- eller sykeforsikring for et bestemt tidsrom på ett år eller mer, fornyes forsikringen automatisk for ett år ved utløpet av forsikringstiden, hvis ikke forsikringstakeren eller selskapet varsler om at forsikringen ikke skal fornyes etter reglene i §§ 12-8 og 12-9. Ved fornyelse skal selskapet i nødvendig utstrekning sende informasjon som nevnt i § 11-1 til forsikringstakeren senest en måned før forsikringstidens utløp. Selskapet skal på en tydelig måte opplyse forsikringstakeren skriftlig om når fristen løper ut for å gi varsel som nevnt i § 12-8.
+Er det uttrykkelig avtalt at forsikringen skal opphøre ved utløpet av forsikringstiden, gjelder ikke første ledd om automatisk fornyelse.
+Ønsker selskapet nye opplysninger om risikoen i forbindelse med fornyelsen, må det sende skriftlige spørsmål til forsikringstakeren. I motsatt fall skjer fornyelsen på det grunnlag som forelå da forsikringstakeren sist ga risikoopplysninger.
+Vil selskapet endre vilkårene i forbindelse med fornyelsen, skal det sammen med premievarslet for den nye forsikringsperioden gi forsikringstakeren de nye vilkår med en redegjørelse for de endringer som er gjort. En endring som det ikke er redegjort for på denne måten, kan selskapet ikke påberope seg.
+Selskapet kan i ulykkes- eller sykeforsikring ikke ta forbehold om å endre vilkårene i forsikringstiden.
+
+§ 12-8. (varsel fra forsikringstakeren om at forsikringen ikke skal fornyes)
+Vil ikke forsikringstakeren at forsikringen skal fornyes automatisk, må han eller hun varsle selskapet innen forsikringstidens utløp.
+
+§ 12-9. (varsel fra selskapet om at forsikringen ikke skal fornyes)
+Vil ikke selskapet at forsikringen skal fornyes automatisk, må det varsle forsikringstakeren om dette senest to måneder før forsikringstidens utløp. Varslet skal være skriftlig og grunngitt. I motsatt fall fornyes forsikringsforholdet for ett år.
+Selskapet kan bare unnlate å fornye en forsikring etter første ledd når det foreligger særlige grunner som gjør det rimelig å avbryte forsikringsforholdet. Selskapet skal i varslet orientere om adgangen til å benytte utenrettslige tvisteløsningsordninger, eventuelt om andre muligheter for å få prøvd om selskapet har rett til å unnlate fornyelse.
+
+§ 12-10. (retten til å fortsette en livsforsikring når gjenkjøpsverdien blir utbetalt)
+Er gjenkjøpsverdien av en individuell livsforsikring utbetalt til forsikringstakeren eller til en kreditor, jf §§ 15-8 og 16-2, kan forsikringstakeren uten å gi nye helseopplysninger kreve at forsikringen fortsetter i den gjenværende del av den opprinnelig fastsatte forsikringstid som ren risikoforsikring med fradrag av gjenkjøpsverdien.
+Selskapet skal, senest i forbindelse med utbetalingen av gjenkjøpsverdien, varsle forsikringstakeren om retten til fortsatt forsikring. Krav om slik forsikring må settes fram innen 6 måneder etter at varslet ble sendt.
+
+§ 12-11. (midlertidig dekning ved livsforsikring)
+Har selskapet i livsforsikring forbeholdt seg at ansvaret ikke skal løpe før første premie er betalt, skal selskapet tilby forsikringstakeren en midlertidig dekning for dødsfall som ikke har sammenheng med den forsikredes helsetilstand på det tidspunkt da den midlertidige dekningen trer i kraft.
+Hvis ikke annet er avtalt eller følger av fjerde ledd, trer den midlertidige dekningen i kraft så snart premien for den er betalt. Dekningen faller bort dersom fullstendig søknad om en bestemt forsikring ikke er sendt til selskapet senest en måned etter at den midlertidige dekningen trådte i kraft. Er slik søknad sendt, faller dekningen bort når den forsikring det er søkt om, enten trer i kraft eller blir avslått, likevel senest en måned etter at forsikringstakeren mottok premievarsel for den forsikring det er søkt om. Har selskapet sendt tilbud om forsikring på andre vilkår, faller dekningen bort når fristen for å akseptere tilbudet er utløpt.
+Den midlertidige dekning skal ha samme omfang som den forsikring det er søkt om, hvis det i vilkårene for den midlertidige dekning ikke er fastsatt en lavere beløpsgrense.
+Har selskapet ikke senest samtidig med at søknad om en bestemt forsikring er mottatt, gjort forsikringstakeren oppmerksom på muligheten for å få midlertidig dekning, svarer selskapet som om slik dekning var avtalt.
+
+§ 12-12. (avslag på forsikring)
+Selskapet kan ikke uten saklig grunn nekte noen på vanlige vilkår en forsikring som selskapet ellers tilbyr allmennheten.
+Forhold som medfører en særlig risiko, skal regnes som saklig grunn, forutsatt at det er en rimelig sammenheng mellom den særlige risikoen og avslaget. Andre særlige forhold utgjør saklig grunn når de medfører at avslaget ikke kan regnes som urimelig overfor den enkelte.
+Forhold som det etter bestemmelse i eller i medhold av lov er forbudt å legge vekt på ved risikovurderinger i forsikring, kan ikke utgjøre saklig grunn. Det samme gjelder opplysninger som selskapet etter bestemmelse i eller i medhold av lov er avskåret fra å kreve fra forsikringstakeren eller den sikrede.
+Forsikringssøkeren skal uten ugrunnet opphold underrettes skriftlig om avslaget og om begrunnelsen for det. Dette gjelder også ved muntlige henvendelser til selskapet. Begrunnelsen skal angi hvilke forhold som ligger til grunn for avslaget, herunder de individuelle risikovurderingene som eventuelt er foretatt. Det skal også redegjøres for eventuell praksis i selskapet, bransjenormer, lov eller forskrift, som innebærer at forsikringssøkeren etter en viss tid eller etter endrede forhold vil kunne søke den aktuelle forsikringen uten å få et tilsvarende avslag.
+Underretningen om avslag skal inneholde opplysninger om reglene for å bringe tvister om forsikringsavtalen inn for utenrettslige tvisteløsningsordninger, samt opplysning om tidsfristen i sjette ledd.
+En forsikringssøker som vil påberope seg at det foreligger en ulovlig forsikringsnektelse, må gi selskapet skriftlig melding om dette eller bringe saken inn for en klagenemnd som nevnt i femte ledd innen seks måneder etter at forsikringssøkeren mottok skriftlig underretning om avslaget.
+
+§ 13-1. (selskapets informasjonsplikt)
+Selskapet skal informere om opplysningsplikten som følger av reglene i dette kapitlet. Selskapets skriftlige spørsmål skal vedlegges en kort og lettfattelig forklaring av hvorfor selskapet mener spørsmålene har betydning for risikovurderingen, og hvilken betydning svarene kan ha.
+
+§ 13-1 a. (forsikringstakerens og den forsikredes plikt til å gi opplysninger om risikoen)
+Selskapet kan be om opplysninger som kan ha betydning for dets vurdering av risikoen.
+Så lenge selskapet ikke har påtatt seg å dekke forsikringen, skal forsikringstakeren og den forsikrede svare på de spørsmålene som selskapet stiller for å kunne vurdere risikoen. Forsikringstakeren og den forsikrede skal gi riktige og fullstendige svar på selskapets spørsmål. På oppfordring fra selskapet skal forsikringstakeren og den forsikrede gi opplysninger om særlige forhold som de må forstå er av vesentlig betydning for selskapets vurdering av risikoen.
+
+§ 13-1 b. (tidsgrense for helseopplysninger)
+Selskapet kan ikke be om helseopplysninger som ligger mer enn ti år tilbake i tid.
+
+§ 13-1 c. (opplysninger som ikke kan brukes)
+Helseopplysninger som er innsamlet eller unnlatt slettet i strid med lov, kan ikke påberopes av selskapet.
+
+Kapittel 13 Alminnelige forutsetninger for selskapets ansvar
+
+§ 13-2. (nedsettelse av selskapets ansvar når opplysningsplikten er forsømt)
+Har forsikringstakeren eller den forsikrede svikaktig forsømt opplysningsplikten etter § 13-1 a, og er det inntruffet et forsikringstilfelle, er selskapet uten ansvar.
+Har forsikringstakeren eller den forsikrede ellers forsømt sin opplysningsplikt, og det ikke bare er lite å legge vedkommende til last, kan selskapets ansvar settes ned eller falle bort.
+Ved avgjørelsen etter annet ledd skal det tas hensyn til hvilken betydning feilen har hatt for selskapets vurdering av risikoen, og til skyldgraden, skadeforløpet og forholdene ellers.
+
+§ 13-3. (selskapets rett til å si opp forsikringen og endring av avtalen når opplysningsplikten er forsømt)
+Blir selskapet i forsikringstiden kjent med at opplysningsplikten er forsømt, og det ikke bare er lite å legge forsikringstakeren eller den forsikrede til last, kan det si opp forsikringen med 14 dagers varsel. § 12-4 tredje ledd får tilsvarende anvendelse. Har forsikringstakeren opptrådt svikaktig, kan selskapet likevel si opp denne og andre forsikringsavtaler det har med forsikringstakeren med øyeblikkelig virkning.
+Må det antas at selskapet med kunnskap om det rette forhold hadde dekket forsikringen mot høyere premie eller for øvrig på andre vilkår, kan forsikringstakeren innen oppsigelsesfristens utløp kreve å få fortsette forsikringsforholdet på slike vilkår. Så lenge nye vilkår ikke er avtalt, løper den opprinnelige forsikring med den begrensing som følger av § 13-2 annet og tredje ledd, likevel ikke ut over tre måneder fra oppsigelsen. Retten til fortsatt forsikring etter dette leddet, gjelder ikke dersom det har vært utvist svik.
+Selskapet skal i oppsigelsen gjøre forsikringstakeren oppmerksom på den mulighet for fortsatt forsikring som forsikringstakeren kan ha. Krever forsikringstakeren fortsatt forsikring, kan selskapet forlange de nye opplysninger som det trenger for sin vurdering.
+
+§ 13-4. (begrensning av selskapets rett til å påberope seg mangelfulle opplysninger)
+Selskapet kan ikke påberope seg at opplysningsplikten er forsømt dersom det kjente eller burde kjent til at opplysningene var uriktige eller ufullstendige, da det fikk opplysningene. Det samme gjelder dersom det forhold som opplysningene gjaldt, var uten betydning for selskapet, eller senere har opphørt å ha betydning. Er det utvist svik, gjelder begrensningen i første punktum bare dersom selskapet var klar over at de opplysningene det fikk, var uriktige eller ufullstendige.
+Ved livsforsikring kan selskapet påberope seg at opplysningsplikten er forsømt bare dersom forsikringstilfellet er inntruffet eller selskapet har gitt varsel etter § 13-13 innen to år etter at selskapets ansvar begynte å løpe. Denne begrensningen gjelder ikke dersom det har vært utvist svik. Ved uføredekning gjelder begrensningen heller ikke der forsikringstakeren eller den forsikrede grovt uaktsomt har forsømt opplysningsplikten.
+
+§ 13-5. (ansvarsbegrensning på grunn av den forsikredes helsetilstand)
+Omfatter forsikringen følgen av sykdom eller lyte, kan selskapet ikke ta forbehold om at det er uten ansvar for det tilfelle at sykdommen eller lytet forelå allerede da selskapets ansvar begynte å løpe. Et slikt forbehold er likevel gyldig dersom
+  a) forbeholdet grunner seg på opplysninger som selskapet har fått om den forsikrede, eller
+  b) selskapet av særlige grunner er avskåret fra å innhente opplysninger fra den forsikrede. I slike tilfeller svarer selskapet likevel for sykdom eller lyte som den forsikrede ikke hadde kjennskap til da selskapets ansvar begynte å løpe.
+Ved sykeforsikring kan selskapet i vilkårene forbeholde seg at det bare svarer for sykdom som har vist symptomer etter et bestemt tidspunkt. Tilsvarende gjelder ved uføredekning i tilknytning til livsforsikring.
+Har en tidsbegrenset forsikring vært fornyet, kan forbeholdet bare gjelde sykdom eller lyte som den forsikrede hadde da forsikringen ble tegnet første gang.
+
+§ 13-6. (ansvarsbegrensning på grunn av farlig virksomhet o l)
+Har selskapet gjort sitt ansvar avhengig av at den forsikrede ikke deltar i en bestemt virksomhet eller utsetter seg for en bestemt fare, er det likevel ansvarlig for forsikringstilfeller som inntreffer mens forsikrede deltar i virksomheten eller utsetter seg for faren dersom forsikringstilfellet ikke skyldes forholdet.
+
+§ 13-7. (forbehold om tilpasning av premien til den forsikredes livsforhold)
+Har selskapet gjort premiens størrelse avhengig av den forsikredes livsforhold, slik som yrke e l, kan det pålegge forsikringstakeren å melde fra om endring av forholdet. Blir ikke slik melding gitt senest ved første premieinnbetaling etter at endringen fant sted, og fører forsømmelsen til at premien ikke blir forhøyet, kan selskapet kreve at dets ansvar for ethvert forsikringstilfelle blir forholdsmessig nedsatt. Ved beregningen av ansvaret skal den premien legges til grunn som selskapet ville ha krevd dersom det hadde visst at endringen skulle skje. Selskapet skal i forbindelse med premievarsler minne forsikringstakeren om pålegget.
+
+§ 13-8. (forsettlig fremkalling av forsikringstilfellet)
+Har den forsikrede forsettlig fremkalt forsikringstilfellet, er selskapet ikke ansvarlig. Selskapet er likevel ansvarlig hvis den forsikrede på grunn av alder eller sinnstilstand ikke kunne forstå rekkevidden av sin handling. Selskapet kan ved ulykkesforsikring ta forbehold om at det ikke svarer for selvmord eller forsøk på selvmord som følge av sinnslidelse.
+Har den forsikrede tatt eller forsøkt å ta sitt eget liv, svarer selskapet ved livsforsikring dersom det er gått mer enn ett år etter at selskapets ansvar begynte å løpe, eller dersom det må antas at forsikringen ble tegnet uten tanke på selvmord. Har en kortvarig livsforsikring som bare omfatter dødsrisiko, vært fornyet, regnes ett-årsfristen fra første gang forsikringen ble tegnet.
+
+§ 13-9. (uaktsom fremkalling av forsikringstilfellet)
+Har den forsikrede ved annen forsikring enn livsforsikring grovt uaktsomt fremkalt forsikringstilfellet eller økt skadens omfang, kan selskapets ansvar settes ned eller falle bort. Det samme gjelder dersom den forsikrede grovt uaktsomt har fremkalt forsikringstilfellet gjennom overtredelse av en sikkerhetsforskrift. Ved avgjørelsen skal det legges vekt på skyldgraden, skadeforløpet, om forsikrede var i selvforskyldt rus, hvilken virkning nedsettelse eller bortfall av selskapets ansvar vil få for den som har krav på forsikringen eller for andre personer som er økonomisk avhengige av ham eller henne og forholdene ellers.
+I andre tilfeller enn nevnt i første ledd kan selskapet ikke påberope seg at den forsikrede uaktsomt har fremkalt forsikringstilfellet.
+Selskapet kan ikke påberope seg reglene i første ledd dersom den forsikrede på grunn av alder eller sinnstilstand ikke kunne forstå rekkevidden av sin handling.
+
+§ 13-10. (handlinger foretatt for å avverge skade på person eller eiendom)
+Selskapet kan ikke påberope seg reglene i §§ 13-6, 13-8 eller 13-9 dersom den handling det er tale om, tok sikte på å forebygge skade på person eller eiendom, og handlingen etter de foreliggende forhold måtte anses forsvarlig.
+
+§ 13-11. (melding om forsikringstilfellet)
+Er forsikringstilfellet inntruffet, skal enhver som mener å ha et krav mot selskapet, uten ugrunnet opphold melde fra til det.
+Er selskapet blitt avskåret fra å undersøke forhold omkring forsikringstilfellet av betydning for selskapets ansvar eller fra å treffe tiltak som ville ha begrenset skaden, fordi noen som nevnt i første ledd forsettlig eller grovt uaktsomt har forsømt meldeplikten, kan selskapets ansvar overfor vedkommende settes ned eller falle bort.
+
+§ 13-12. (tiltak for å begrense skade)
+Selskapet kan gi den forsikrede pålegg om tiltak som åpenbart vil begrense omfanget av selskapets ansvar, og skal dekke kostnadene ved disse tiltak. Den forsikrede plikter ikke å følge et pålegg som gjør et urimelig inngrep i friheten til å råde over sin person.
+Har den forsikrede forsettlig eller grovt uaktsomt latt være å følge et pålegg som han eller hun plikter å etterkomme, kan selskapets ansvar settes ned eller falle bort.
+
+§ 13-13. (selskapets plikt til å si fra om at det vil bruke sine rettigheter)
+Vil selskapet gjøre gjeldende at det etter en av reglene i dette kapitlet er helt eller delvis fri for ansvar eller har rett til å si opp forsikringen, skal selskapet gi forsikringstakeren eller den som er berettiget til forsikringsytelsen, skriftlig beskjed om sitt standpunkt. Beskjeden skal gis uten ugrunnet opphold etter at selskapet ble kjent med det forhold som medfører at reglene kan anvendes. I denne forbindelse skal selskapet også gi orientering om adgangen til å benytte utenrettslige tvisteløsningsordninger, eventuelt om andre muligheter for å få prøvd saken utenfor domstolene.
+Forsømmer selskapet å gi slik beskjed, mister det retten til å påberope seg forholdet. Ved livsforsikring skal selskapet samtidig som det gir beskjed etter første ledd første punktum, registrere i livsforsikringsregisteret at det har påberopt seg forholdet.
+
+Kapittel 14 Premien
+
+§ 14-1. (forfallstid, første premievarsel)
+Dersom premiebetaling ikke er et vilkår for at selskapets ansvar skal begynne å løpe, forfaller premien ved påkrav i samsvar med forsikringsavtalen. Betalingsfristen skal være minst en måned fra den dag selskapet har sendt premievarsel til forsikringstakeren. Har selskapets ansvar begynt å løpe, fortsetter det å løpe selv om betaling ikke skjer innen fristen.
+
+§ 14-2. (forsinket premiebetaling, senere premievarsler)
+Dersom premien ikke er betalt ved utløpet av betalingsfristen etter § 14-1, og selskapets ansvar løper, må selskapet for å bli fri for ansvar sende et nytt premievarsel med minst 14 dagers betalingsfrist fra avsendelsen. Varslet skal klart angi at ansvaret opphører dersom premien ikke blir betalt innen den oppgitte fristen.
+Godtgjøres det at forsikringstakeren ikke har kunnet betale før fristens utløp på grunn av uforutsette hindringer som ikke kan bebreides forsikringstakeren, løper selskapets ansvar i inntil tre måneder etter fristens utløp.
+Betales premien i ulykkes- og sykeforsikring i andre tilfeller enn nevnt i annet ledd etter utløpet av fristen i første ledd, anses betalingen som en anmodning om en ny forsikring. § 12-2 tredje ledd gjelder tilsvarende, likevel slik at selskapet først svarer fra dagen etter at premien er betalt.
+
+§ 14-3. (gjenopptakelse av livsforsikring uten nye helseopplysninger)
+Har selskapets ansvar i livsforsikring opphørt å løpe etter at det er betalt premie for minst ett år, kan forsikringen settes i kraft igjen uten nye helseopplysninger dersom forfalte premier blir betalt innen seks måneder etter utløpet av den frist som er nevnt i § 14-2 første ledd. Dersom forsikringens gjenkjøpsverdi er utbetalt, må også gjenkjøpsverdien betales tilbake til selskapet innen samme frist, jf likevel § 12-10 første ledd. Selskapet kan kreve lovlig forsinkelsesrente av beløpene. Blir forsikringen gjenopptatt, løper selskapets ansvar fra dagen etter at beløpet er betalt.
+
+§ 14-4. (særskilt premievarsel ved livsforsikring)
+Ved livsforsikring skal selskapet også sende varsel etter § 14-2 første ledd til den som ifølge livsforsikringsregisteret er panthaver i forsikringen. Forsikringstakerens ektefelle, den forsikrede og den som er endelig oppnevnt som begunstiget, kan også kreve slikt varsel. Forsømmer selskapet å sende varsel, kan det ikke gjøres gjeldende overfor vedkommende at premiebetalingen er misligholdt.
+
+§ 14-5. (når betaling skal anses å ha skjedd)
+Selv om selskapet ikke har mottatt et premiebeløp, skal betaling i forhold til forfallsreglene i dette kapitlet anses å være skjedd når
+  a) penger, sjekk eller annen anvisning er sendt til selskapet i posten eller ved telegram,
+  b) beløpet er innbetalt til et postkontor eller en bank, eller
+  c) et betalingsoppdrag er sendt til en bank.
+
+Kapittel 15 Disposisjoner over forsikringen og retten til selskapets ytelser
+
+§ 15-1. (retten til selskapets ytelser når forsikringstakeren ikke har disponert over forsikringen)
+Dersom forsikringstakeren ikke har disponert over forsikringen på annen måte i samsvar med reglene i dette kapitlet, gjelder reglene i annet til sjette ledd.
+En forsikringssum som forfaller ved forsikringstakerens død, tilfaller ektefellen. Dette gjelder likevel ikke hvis det før dødsfallet var avsagt dom for eller gitt bevilling til separasjon eller skilsmisse, selv om avgjørelsen ikke er rettskraftig eller endelig. En forsikringssum som tilfaller ektefellen, regnes ikke til de midler som skal deles likt etter ekteskapsloven § 77, jf § 58, hvis ikke gjenlevende ektefelle overtar boet uskiftet i samsvar med arveloven kapittel 5.
+En forsikringssum som ikke tilfaller ektefelle etter reglene i annet ledd, tilfaller arvingene etter lov eller testament. Satt forsikringstakeren i uskiftet bo på grunnlag av ekteskap i samsvar med arveloven kapittel 5, inngår forsikringssummen i de midler som skal deles likt mellom førsteavdødes og lengstlevendes arvinger, jf arveloven § 29 første ledd.
+Er utbetalingen av et beløp knyttet til det vilkår at bestemte personer er i live, tilfaller beløpet dem.
+Har flere personer tegnet forsikring i fellesskap, og forsikringssummen kommer til utbetaling når den første av dem dør, tilfaller forsikringssummen den eller de gjenlevende av forsikringstakerne. Flere gjenlevende deler forsikringssummen likt, hvis ikke noe annet er avtalt.
+En forsikringssum som forfaller ved en annen begivenhet enn forsikringstakerens død, tilfaller forsikringstakeren.
+
+§ 15-2. (oppnevnelse av begunstiget)
+Forsikringstakeren kan oppnevne en eller flere personer til, som begunstiget, å motta forsikringssummen med eventuelle tillegg, eller en del av forsikringssummen, når den forfaller. Er forsikringstakeren gift, bør ektefellen underrettes om oppnevnelsen, jf § 15-6.
+En oppnevnelse av begunstiget kan tilbakekalles hvis ikke forsikringstakeren har gitt den begunstigede tilsagn om at den skal være endelig.
+
+§ 15-3. (fremgangsmåter ved oppnevnelse av begunstiget)
+En oppnevnelse av begunstiget og tilbakekall av oppnevnelse må gjøres i skriftlig melding til selskapet. I forbindelse med tegning av forsikring kan likevel oppnevnelse meldes til selskapet på annen måte.
+Er det i et testament disponert særskilt over en forsikring, regnes dette som oppnevnelse eller tilbakekall av begunstiget.
+Oppnevnelse og tilbakekall som ikke er gjort på en av de måtene som er nevnt i første og annet ledd, er ikke gyldig.
+
+§ 15-4. (tolkingsregler)
+Dersom ikke annet er bestemt eller følger av forholdet, gjelder følgende:
+  a) En oppnevnelse av en begunstiget omfatter bare forsikringssum som forfaller ved død.
+  b) Har forsikringstakeren foretatt flere oppnevnelser, gjelder arveloven § 58 bokstav e tilsvarende.
+  c) Dør den begunstigede før den forsikrede, gjelder arveloven § 58 bokstav b tilsvarende.
+  d) Er den forsikredes ektefelle oppnevnt, gjelder § 15-1 annet ledd tilsvarende.
+  e) Er den forsikredes arvinger oppnevnt, omfatter dette også arvinger etter testament.
+  f) Er forsikringen pantsatt ved forsikringstakerens død, gjelder arveloven § 58 bokstav d tilsvarende i forholdet mellom dødsboet og den begunstigede.
+
+§ 15-5. (retten etter forsikringsavtalen når det er oppnevnt en begunstiget)
+Oppnevnelse av en begunstiget medfører ingen innskrenkning i forsikringstakerens råderett over forsikringen eller rett etter forsikringsavtalen for øvrig. Blir forsikringen pantsatt, står den begunstigedes rett tilbake for panthaverens, hvis ikke noe annet er avtalt.
+Er oppnevnelsen endelig, har forsikringstakeren ikke rett til å disponere over forsikringen til skade for den begunstigede.
+Så lenge forsikringstilfellet ikke er inntruffet, kan den begunstigede ikke disponere over forsikringen. Er forsikringstakeren død og forsikringssummen først skal utbetales på et senere tidspunkt, går alle rettigheter etter forsikringsavtalen over på den begunstigede hvis ikke noe annet går fram av forholdet.
+
+§ 15-6. (omgjøring av begunstigelse etter krav fra forsørgede)
+Virker det klart urimelig i forhold til ektefelle eller livsarving som forsikringstakeren forsørget eller hadde plikt til å forsørge, og som ellers ville hatt krav på forsikringssummen etter § 15-1, at en begunstiget mottar beløpet, kan den forsørgede kreve forsikringssummen helt eller delvis utbetalt til seg. Ved avgjørelsen skal det legges vekt på motivet for oppnevnelsen, den forsørgedes og den begunstigedes behov, og om den forsørgede har fått varsel om oppnevnelsen i rimelig tid før dødsfallet.
+Tilsvarende gjelder i forhold til en livsarving når ektefellen har krav på forsikringssummen etter § 15-1 annet ledd.
+Krav etter første eller annet ledd må gjøres gjeldende ved saksanlegg mot den begunstigede eller ektefellen innen ett år etter dødsfallet.
+En begunstiget eller ektefelle som har fått utbetalt forsikringssummen, plikter ikke å betale tilbake mer enn det beløp som var i behold da vedkommende fikk vite om kravet.
+
+§ 15-7. (overdragelse av forsikringen)
+Blir en forsikring overdradd, går overdragerens rettigheter etter forsikringsavtalen over på erververen hvis ikke noe annet er avtalt. Ved overdragelsen faller tidligere oppnevnelser av begunstiget bort hvis ikke noe annet er avtalt eller følger av forholdet.
+
+§ 15-8. (pantsettelse av forsikringen)
+En kapitalforsikring kan pantsettes. Pantet omfatter retten til å få utbetalt forsikringssummen når den forfaller, og retten til forsikringens gjenkjøpsverdi. Tillegg til de opprinnelig bestemte ytelser omfattes ikke av pantsettelsen, hvis ikke noe annet er avtalt.
+Uten samtykke fra panthaveren kan selskapet ikke utbetale forfalte ytelser under forsikringen, jf panteloven § 1-6 annet ledd.
+Er pantekravet forfalt, kan panthaveren kreve gjenkjøpsverdien utbetalt til seg så langt det er nødvendig for å dekke pantekravet. Panthaveren skal i så fall først med to måneders varsel gi pantsetteren adgang til å avverge panthaverens krav ved enten å dekke pantekravet eller betale et beløp tilsvarende gjenkjøpsverdien. Panthaveren har ikke rett til å realisere pantet på annen måte.
+Er forsikringen pantsatt ved den forsikredes død, og blir pantekravet dekket av dødsboet, kan boet kreve vederlag av forsikringssummen hvis ikke noe annet følger av forholdet.
+
+§ 15-9. (bortfall av retten til å kreve forsikringssum)
+Reglene i arveloven § 72 gjelder tilsvarende for den som har rett til en forsikringssum etter bestemmelsene i dette kapitlet. Dette gjelder også for forsikringsytelser som utløses av invaliditet som er en følge av handlingen. Ved forsikring på fremmed liv tilfaller ytelser som frakjennes forsikringstakeren, den forsikrede, eller hvis den forsikrede er død, den forsikredes etterlatte etter reglene i § 15-1 annet og tredje ledd.
+
+§ 15-10. (livrenteforsikring)
+Reglene i dette kapitlet gjelder for livrenteforsikring så langt det ikke er fastsatt noe annet i eller i medhold av lovgivningen ellers, eller i forsikringsvilkårene med samtykke fra tilsynsmyndigheten.
+
+Kapittel 16 Forholdet til fordringshaverne
+
+§ 16-1. (alminnelige regler om kreditorvern)
+Før forsikringstilfellet er inntruffet, kan retten etter forsikringsavtalen ikke tjene til gjeldsdekning, hvis ikke forsikringen er overdradd til noen annen enn forsikringstakerens ektefelle eller den forsikrede. Vil i så fall erververens fordringshavere søke dekning i verdien av forsikringen, gjelder reglene i § 15-8 tredje ledd tilsvarende.
+Forsikringssum som utbetales ved død kan ikke beslaglegges av avdødes fordringshavere, hvis det ikke ved oppnevnelse av en begunstiget er bestemt noe annet. § 15-8 fjerde ledd gjelder i så fall tilsvarende.
+Forfaller forsikringssummen ved en annen begivenhet enn den forsikredes død, kan den forsikredes fordringshavere i ett år fra forfall ikke søke dekning i den forsikredes krav mot selskapet. Tilsvarende gjelder for ektefellens fordringshavere når den forsikredes ektefelle får rett til forsikringssummen ved forfall.
+Ved livrenteforsikring kan rentenyterens fordringshavere søke dekning i den løpende livrente i samsvar med lov 8. juni 1984 nr. 59 om fordringshavernes dekningsrett §§ 2-6, 2-7 og 2-11.
+
+§ 16-2. (omstøtelse av premiebetaling ved konkurs o l)
+Forsikringstakerens konkursbo, tvangsakkordbo eller insolvente dødsbo kan kreve vederlag av selskapet for premiebetaling som er skjedd i de siste tre år før fristdagen, jf lov 8 juni 1984 nr 59 om fordringshavernes dekningsrett § 1-2, i den utstrekning premiebetalingen da den skjedde var åpenbart urimelig, hensett til forsikringstakerens økonomiske stilling og forholdene ellers. Vederlaget utgjør den økning i forsikringens verdi som skyldes den urimelige premiebetalingen. Dersom boet vil gjøre vederlagskrav gjeldende mot selskapet, skal det også varsle forsikringstakeren og den som har krav på forsikringssummen ved forfall.
+Dersom forsikringssummen er utbetalt, kan boet kreve et beløp som nevnt i første ledd tilbakeført fra den som har fått forsikringssummen utbetalt. § 15-6 siste ledd gjelder i så fall tilsvarende.
+Er forsikringen pantsatt, og er pantsettelsen registrert senest dagen før fristdagen, jf lov 8. juni 1984 nr. 59 om fordringshaverens dekningsrett § 1-2, kan vederlagskrav etter paragrafen her ikke gjøres gjeldende i strid med panthaverens rett. Har forsikringstakeren overdradd forsikringen eller foretatt en endelig oppnevnelse av begunstiget, gjelder tilsvarende i den utstrekning erververen eller den begunstigede har gitt vederlag for retten.
+Har den begunstigede eller noen som har vern etter § 16-1 første ledd betalt premier, gjelder reglene i første til tredje ledd tilsvarende i forhold til deres fordringshavere.
+Betaling av premie for pensjonsforsikring i den utstrekning premiene var eller kunne ha vært fradragsberettiget ved beregningen av forsikringstakerens skattbare inntekt, skal ikke regnes som urimelig etter reglene i første ledd.
+
+Kapittel 17 Registrering av livsforsikring
+
+§ 17-1. (livsforsikringsregisteret)
+Et livsforsikringselskap skal registrere de livsforsikringsavtaler som det inngår. For den enkelte avtale skal registeret inneholde opplysninger om
+  a) de forsikringsvilkår som gjelder for avtalen,
+  b) de fastsatte rettigheter vedrørende fremtidige ytelser,
+  c) premiebetaling, og
+  d) hvem som er forsikringstaker og forsikret.
+Har noen ervervet en rett til forsikringen, skal selskapet på begjæring registrere ervervet. Bygger ervervet på en frivillig disposisjon, er det et vilkår for registrering at disposisjonen er foretatt av den som ifølge registeret er forsikringstaker. Selskapet skal gi melding om registreringen til forsikringstakeren og rettighetshaveren.
+Et tidligere registrert rettserverv kan kreves slettet dersom det legges fram bevis for at rettigheten er falt bort, eller at rettighetshaveren samtykker i slettingen.
+En gjenkallelig oppnevnelse av en begunstiget kan registreres eller slettes bare etter begjæring fra den som ifølge registeret er forsikringstaker. Melding fra forsikringstakeren etter § 15-3 første ledd anses som begjæring om registrering eller sletting.
+Er det åpnet offentlig skifte av forsikringstakerens bo, skal dette registreres dersom det begjæres av tingretten, jf arveloven § 91 annet ledd. Er det åpnet offentlige forhandlinger om tvangsakkord, eller er konkurs åpnet i forsikringstakerens bo, skal dette registreres på begjæring av gjeldsnemnda, eventuelt bostyreren eller skifteretten, jf konkursloven §§ 36 og 79. Tilsvarende gjelder dersom forsikringstakeren blir umyndiggjort, jf umyndiggjørelsesloven § 14 annet ledd nr 2.
+En begjæring om registrering skal føres inn i en journal samme dag som den kommer inn til selskap, og innføres i registeret snarest mulig.
+[usikker: LOV-2013-04-05-12]
+
+§ 17-2. (utskrift)
+Utskrift av registeret kan kreves av forsikringstakeren, forsikringstakerens ektefelle, den forsikrede, en endelig begunstiget, en panthaver i forsikringen eller i en panterett i forsikringen eller av skifteretten. En utskrift skal bygge på det som er innført i registeret på det tidspunkt den blir utlevert fra selskapet.
+Utskrift etter første ledd skal bare inneholde opplysninger av betydning for den som begjærer utskriften. For øvrig skal selskapet bevare taushet om innholdet av livsforsikringsregisteret.
+Kongen kan gi nærmere regler om innholdet av utskrift etter annet ledd første punktum, og kan gi bestemmelser om betaling av et nærmere fastsatt gebyr.
+
+§ 17-3. (kollisjon mellom rettserverv i forsikringen)
+Registrert rettserverv i forsikringen går i kollisjonstilfelle foran rettserverv i forsikringen som ikke er journalført senest samme dag. Flere rettserverv som er journalført samme dag, er likestilt.
+Et eldre rettserverv går uten hensyn til et som er bestemt i første ledd foran et yngre, dersom det yngre er stiftet ved frivillig disposisjon, og erververen, da erververens rett ble journalført, kjente eller burde kjent den eldre rett.
+
+§ 17-4. (godtroende rettighetshavers stilling overfor selskapet)
+Overfor den som i god tro har fått registrert en rettighet som er ervervet ved avtale, kan selskapet ikke gjøre gjeldende andre innsigelser enn dem som er nevnt i melding til rettighetshaveren etter § 17-1 annet ledd tredje punktum.
+Selskapet kan likevel gjøre gjeldende innsigelser som grunner seg på:
+  a) forhold som nevnt i kapittel 13, og som selskapet først ble kjent med etter at melding etter § 17-1 annet ledd ble sendt,
+  b) at premiebetalingen er misligholdt etter at melding etter § 17-1 annet ledd ble sendt, jf likevel § 14-4, eller
+  c) at det er utbetalt forfalt termin av pensjon, livrente eller rente som etter avtalen skal løpe i et bestemt antall år, selv om utbetalingen er skjedd før melding etter § 17-1 annet ledd ble sendt.
+
+§ 17-5. (utbetaling av forsikringssummen til den som fremtrer som berettiget)
+Har selskapet i god tro utbetalt forsikringssummen eller gjenkjøpsverdien til den som er innført i registeret som berettiget, eller som har rett til forsikringssummen etter § 15-1, kan det ikke gjøres gjeldende overfor selskapet at en annen har bedre rett.
+
+§ 17-6. (avskjæring av innsigelser fra hjemmelsperson)
+Overfor den som i god tro har registrert en rettighet stiftet ved avtale med den som ifølge registeret er forsikringstaker, kan det ikke gjøres gjeldende at vedkommendes råderett bygger på et ugyldig rettserverv. Dette gjelder likevel ikke dersom ugyldigheten skyldes falsk, forfalskning, sinnssykdom, grov tvang som nevnt i avtaleloven § 28, mindreårighet eller vergemål med fratakelse av rettslig handleevne.
+
+§ 17-7. (hva som menes med forsikringstaker)
+Det som i dette kapitlet er bestemt om disposisjoner foretatt av forsikringstakeren, gjelder tilsvarende for disposisjoner foretatt av den som har en begrenset rettighet i forsikringen.
+
+§ 17-8. (forskrifter)
+Kongen kan gi nærmere forskrifter om livsforsikringsregisteret.
+
+Kapittel 18 Erstatningsoppgjør, foreldelse m v
+
+§ 18-1. (opplysningsplikten ved erstatningsoppgjøret)
+Den som vil fremme krav mot selskapet, skal gi selskapet de opplysninger og dokumenter som er tilgjengelige for ham eller henne, og som selskapet trenger for å kunne ta stilling til kravet og utbetale forsikringsbeløpet.
+Dersom selskapet ber om samtykke til innhenting av taushetsbelagte opplysninger fra en tredjeperson, skal samtykket begrenses til det som trengs på hvert trinn i saken. Samtykket skal oppfylle kravene i personopplysningsloven.
+Selskapet skal på forespørsel gi den som fremmer krav, innsyn i opplysninger om saken og medisinske vurderinger det har utarbeidet eller innhentet i saken, med mindre det er påkrevd å hemmeligholde opplysningene eller vurderingene av hensyn til forebygging, etterforskning, avsløring og rettslig forfølgning av straffbare handlinger.
+Den som ved skadeoppgjøret gir uriktige eller ufullstendige opplysninger som han eller hun vet eller må forstå kan føre til at det blir utbetalt erstatning han eller hun ikke har krav på, mister ethvert erstatningskrav mot selskapet etter denne og andre forsikringsavtaler i anledning samme hending. Dersom forholdet bare er lite klanderverdig, bare angår en liten del av kravet eller dersom det ellers foreligger særlige grunner, kan han eller hun likevel få delvis erstatning. § 13-13 gjelder tilsvarende.
+I tilfeller som nevnt i fjerde ledd kan selskapet si opp enhver forsikringsavtale det har med vedkommende med en ukes varsel. § 12-4 tredje ledd første, annet og fjerde punktum gjelder tilsvarende.
+
+§ 18-2. (utbetaling av erstatning eller forsikringssum)
+Krav på erstatning eller forsikringssum forfaller til betaling så snart selskapet har hatt rimelig tid til å klarlegge ansvarsforholdet og beregne sitt endelige ansvar. Svarer selskapet for uførhet, kan det i forsikringsvilkårene fastsettes nærmere regler om vurdering av invaliditeten og forfall av kravet.
+Er det på et tidligere tidspunkt på det rene at selskapet i hvert fall skal betale en del av det beløp som kreves, skal selskapet utbetale et tilsvarende forskudd.
+
+§ 18-3. (selskapets adgang til å motregne i erstatnings- eller forsikringsbeløpet)
+I erstatnings- eller forsikringsbeløp som tilfaller forsikringstakeren, har selskapet bare rett til å motregne med forfalt premie fra samme eller andre forsikringsforhold med selskapet.
+I erstatning- eller forsikringsbeløp som tilfaller andre enn forsikringstakeren, kan selskapet bare motregne med premie fra samme forsikringsforhold som er forfalt i løpet av de siste to år før erstatningsutbetalingen. Skal beløpet deles på flere, fordeles motregningen med forholdsmessige beløp på hver enkelt.
+
+§ 18-4. (renter av erstatning eller forsikringssum)
+Selskapet skal svare rente av erstatning eller forsikringssum når det er gått to måneder etter at melding om forsikringstilfellet ble sendt til selskapet.
+Skal selskapet erstatte utlegg, inntrer renteplikten tidligst to måneder etter at utlegget er gjort. Skal selskapet erstatte dagpenger e l, svares rente først fra en måned etter utløpet av den periode selskapet svarer for. Skal selskapet betale bestemte beløp der forfallsdagen er fastsatt i forveien, regnes rente fra forfallsdag.
+Forsømmer den berettigede å gi opplysninger eller utlevere dokumenter som nevnt i § 18-1 første ledd, kan han eller hun ikke kreve renter for den tid som går tapt ved dette. Det samme gjelder hvis den berettigede urettmessig avviser fullt eller delvis oppgjør.
+For renten gjelder ellers lov 17 desember 1976 nr 100 om renter ved forsinket betaling m m §§ 2 annet ledd og 3.
+Renter skal betales selv om forsikringssummen dermed overskrides. Forsikringsvilkårene skal gjøre oppmerksom på retten til rente etter denne paragrafen.
+
+§ 18-5. (frist i ulykkes- og sykeforsikring for å gi melding om forsikringstilfellet og for å foreta rettslige skritt)
+Den som i ulykkes- eller sykeforsikring har rett til erstatning, mister retten dersom kravet ikke er meldt til selskapet innen ett år etter at den berettigede fikk kunnskap om de forhold som begrunner kravet.
+Avslår selskapet i ulykkes- eller sykeforsikring et krav om erstatning helt eller delvis, mister vedkommende retten til erstatning dersom ikke sak er anlagt, eller behandling i utenrettslig tvisteløsningsorgan godkjent i medhold av lov er krevd, innen seks måneder etter at han eller hun fikk skriftlig melding om avslaget. Meldingen må angi fristens lengde, hvordan den avbrytes og følgen av at den oversittes. Foreldelsesloven 18. mai 1979 nr. 18 § 10 nr. 2 og 4 gjelder tilsvarende.
+
+§ 18-6. (foreldelse)
+Krav på forsikringssum ved kapitalforsikring i livsforsikring foreldes etter 10 år, og andre krav på erstatning eller forsikringssum etter 3 år. Fristen begynner å løpe ved utløpet av det kalenderår da den berettigede fikk nødvendig kunnskap om de forhold som begrunner kravet. Kravet foreldes likevel senest 20 år, henholdsvis 10 år, etter utløpet av det kalenderår da forsikringstilfellet inntraff. Har selskapet i ulykkes- eller sykeforsikring sendt slik melding som nevnt i § 18-5 annet ledd, inntrer foreldelse tidligst ved utløpet av den fastsatte fristen.
+Krav på pensjons- eller livrenteforsikring foreldes når det er gått 10 år fra den dag da det siste gang ble utbetalt en termin. Er det ikke betalt noen terminer, løper fristen fra den dag da den berettigede kunne ha krevd første termin. Krav på forfalte terminer foreldes dessuten 3 år fra forfall.
+Krav som er meldt til selskapet før foreldelsesfristen er utløpt, foreldes tidligst seks måneder etter at sikrede har fått særskilt skriftlig melding om at foreldelse vil bli påberopt. Meldingen må angi hvordan foreldelse avbrytes. Foreldelsesfristen forlenges ikke etter bestemmelsen her dersom det er gått mer enn 10 år fra kravet ble meldt til selskapet.
+For øvrig gjelder reglene i foreldelsesloven 18 mai 1979 nr 18. Fristen i første ledd tredje punktum kan likevel ikke forlenges etter lovens § 10.
+
+Kapittel 19 Særlige regler om kollektive forsikringer
+
+§ 19-1. (forholdet til loven for øvrig)
+Når ikke annet følger av reglene i dette kapitlet, gjelder reglene i loven ellers for kollektive forsikringer så langt de passer.
+
+§ 19-2. (hva en kollektiv forsikringsavtale skal inneholde)
+En avtale om kollektiv forsikring skal fastsette:
+  a) selskapets ytelser under avtalen,
+  b) om det er adgang til å reservere seg mot medlemskap,
+  c) hvem som er eller kan bli medlemmer etter avtalen,
+  d) hvordan man skal forholde seg for å bli medlem, reservere seg mot å bli medlem dersom det er adgang til det, eller tre ut av ordningen.
+  e) om det skal føres fortegnelse over medlemmene, og om fortegnelsen i så fall skal føres av forsikringstakeren eller av selskapet,
+  f) om premien skal betales til selskapet av forsikringstakeren eller av de enkelte medlemmer,
+  g) forsikringstakerens plikter i forbindelse med meldinger til eller fra medlemmene,
+  h) hvem som har krav på forsikringssummen, dersom reglene i § 15-1 skal fravikes,
+  i) hvilke vilkår som må være oppfylt for at forsikringen skal bli effektiv eller skal kunne opprettholdes, og
+  j) medlemmenes adgang til å disponere over sine rettigheter etter avtalen, jf §§ 19-12 og 19-13.
+Avtale om kollektiv pensjonsforsikring skal fastsette om forsikringens overskudd skal godskrives forsikringstakeren eller medlemmene. Overskudd på midler tilknyttet foretakspensjonsordning med skattefordel skal likevel anvendes i samsvar med regler gitt i lov om foretakspensjon.
+
+§ 19-3. (informasjon om forsikringen)
+Når forsikringsordningen er etablert, og senere med passende mellomrom, skal selskapet og forsikringstakeren på forsvarlig måte sørge for at de som er eller kan bli medlemmer, blir orientert om de forhold som er nevnt i § 19-2 og om tilleggsdekninger det kan være aktuelt for medlemmene å tegne.
+Selskapet og forsikringstakeren skal på anmodning fra medlemmer gi informasjon om vilkårene for opptjening av rett til pensjon, hvilken betydning det har for pensjonsrettighetene å avslutte arbeidsforholdet, verdien av de opptjente pensjonsrettigheter og vilkårene for forvaltning og regulering av opptjente pensjonsrettigheter.
+
+§ 19-4. (forsikringsbevis)
+Blir det i henhold til § 19-2 bokstav e ført fortegnelse over medlemmene, skal den som fører fortegnelsen, uten ugrunnet opphold sørge for at enhver som blir medlem, får forsikringsbevis og de vilkår som gjelder for forsikringen.
+Overfor den som har fått forsikringsbevis, kan det ikke gjøres gjeldende at han eller hun ikke fyller vilkårene for å være medlem av forsikringsordningen, eller at han eller hun ikke har krav på de ytelser som fremgår av beviset. Dette gjelder likevel ikke dersom det klart går frem av beviset at vedkommende ikke fyller vilkårene eller ikke har krav på ytelsene. Heller ikke gjelder det dersom selskapet kan si seg helt eller delvis fri for ansvar etter reglene i § 13-2, eller dersom det er gitt varsel om opphør eller endring av avtalen etter § 19-6 eller § 19-8.
+
+§ 19-5. (når selskapets ansvar begynner å løpe)
+Dersom ikke annet er avtalt eller følger av forholdet, begynner selskapets ansvar å løpe når avtalen er inngått.
+For et medlem som senere kommer til, trer forsikringen i kraft når det i samsvar med avtalen er sendt melding eller betalt premie, eller, om melding ikke er påkrevd, når vedkommende fyller vilkårene for å være medlem.
+§ 12-2 fjerde ledd gjelder tilsvarende.
+
+§ 19-6. (forsikringens opphør)
+Når et medlem av en kollektiv forsikring der det føres fortegnelse over medlemmene, trer ut av den gruppe som avtalen omfatter, opphører forsikringen for medlemmets vedkommende tidligst 14 dager etter at skriftlig påminnelse er sendt fra selskapet eller forsikringstakeren. I en forsikring der det ikke føres fortegnelse over medlemmene, eller hvor påminnelse som nevnt i første punktum ikke blir sendt, opphører forsikringen tidligst to måneder etter at medlemmet trådte ut av gruppen. Ved forsikringstilfeller som selskapet svarer for etter første eller annet punktum, kan selskapet gjøre fradrag i erstatningen i den utstrekning vedkommende i mellomtiden er kommet inn under en tilsvarende forsikring og får erstatning under den.
+Hvis forsikringstakeren eller selskapet sier opp eller unnlater å fornye forsikringen, eller selskapets ansvar opphører å løpe på grunn av forsikringstakerens manglende premiebetaling, skal medlemmene varsles ved skriftlig melding eller på annen forsvarlig måte. For det enkelte medlem opphører forsikringen i så fall tidligst en måned etter at varsel er gitt eller medlemmet på annen måte er blitt kjent med forholdet. Første ledd tredje punktum gjelder tilsvarende.
+Reglene i denne paragrafen gjelder ikke for en forsikring som etter sitt formål bare skal gjelde i et begrenset tidsrom.
+
+§ 19-7. (medlemmets rett til å fortsette en livsforsikring individuelt)
+Når en kollektiv livsforsikring opphører, har medlemmene hver for seg rett til å fortsette forsikringsforholdet med individuell premieberegning uten å gi nye helseopplysninger. Samme rett har et medlem som av annen grunn enn alder trer ut av den gruppen som forsikringen omfatter. Medlemmet skal i skriftlig melding eller på annen forsvarlig måte varsles om adgangen til å tegne fortsettelsesforsikring. Medlemmet må benytte seg av denne adgangen innen seks måneder etter at selskapets ansvar er falt bort.
+Første ledd gjelder bare for en forsikring som er dekket i selskap som har tillatelse til å drive livsforsikringsvirksomhet.
+Retten til å fortsette forsikringsforholdet etter første ledd gjelder tilsvarende for arbeidstaker som er medlem av foretakets pensjonsordning under permittering iht. innskuddspensjonsloven § 4-3 fjerde ledd, foretakspensjonsloven § 3-7 fjerde ledd eller tjenestepensjonsloven § 3-6 fjerde ledd. Forsikringsselskapet skal sende melding som nevnt i første ledd tredje punktum til medlemmene. Fristen i første ledd siste punktum gjelder tilsvarende. Ved gjeninntreden i arbeidsforholdet etter permittering har medlemmet rett til å avslutte forsikringsforholdet og få tilbakebetalt uavløpt premie. Det skal ikke stilles krav om ny egenerklæring, arbeidsdyktighetserklæring eller karensperiode ved gjeninntreden i arbeidsforholdet.
+
+§ 19-8. (endring av vilkårene)
+Selskapet kan ta forbehold om at det kan endre vilkår og premie i forsikringstiden.
+Dersom vilkårene for forsikringen blir endret til skade for medlemmene, gjelder reglene i § 19-6 annet ledd tilsvarende.
+
+§ 19-9. (meldinger fra eller til medlemmene)
+Blir en melding i forsikringsforholdet gitt til forsikringstakeren, kan det ikke gjøres gjeldende at den ikke er kommet fram til selskapet. Dette gjelder likevel ikke dersom medlemmet hadde grunn til å tro at meldingen ikke ville komme fram til selskapet, og hadde mulighet for å varsle dette.
+Hvis forsikringstakeren etter denne loven eller etter avtalen har plikt til å sende melding til medlemmene eller på annen måte varsle dem, og forsikringstakeren unnlater dette, får unnlatelsen i forhold til medlemmene samme virkning som om den var skjedd i selskapet. Dette gjelder likevel ikke dersom medlemmet på annen måte var blitt kjent med meldingen, og hadde rimelig mulighet til å innrette seg etter den.
+
+§ 19-10. (tegning av livsforsikring uten opplysninger om risikoen)
+I kollektiv livsforsikring kan det uten hinder av § 13-5 avtales at selskapet ikke svarer for arbeidsuførhet som inntrer innen to år etter at selskapets ansvar begynte å løpe, og som skyldes sykdom eller lyte som medlemmet hadde på dette tidspunkt, og som det må antas at medlemmet kjente til. Tilsvarende gjelder for en risiko knyttet til en medforsikret person som ikke har avgitt helseerklæring. Første punktum får også anvendelse for særlige ytelser som tilfaller etterlatte som følge av medlemmets død, men slik at det ikke kan avtales lengre ansvarsfrihet enn ett år fra det tidspunkt da selskapets ansvar begynte å løpe.
+
+§ 19-11. (retten til forsikringssum som forfaller ved et medlems død)
+Ved kollektiv forsikring som ikke tjener forsørgelsesformål, kan det avtales at forsikringstakeren skal ha rett til forsikringssummen.
+Er det tegnet kollektiv forsikring på arbeidstakeres liv, kan det i avtale mellom arbeidsgiveren og de ansatte eller deres organisasjon fastsettes hvilke bestemmelser om retten til forsikringssummen ved et medlems død som skal tas inn i forsikringsavtalen. Tilsvarende gjelder når en forening har tegnet kollektiv forsikring på medlemmenes liv.
+Er det ikke truffet bestemmelser som nevnt i første og annet ledd, og medlemmet heller ikke har oppnevnt en begunstiget, jf § 19-12, gjelder reglene i § 15-1 annet til fjerde ledd tilsvarende i forhold til medlemmets etterlatte.
+
+§ 19-12. (oppnevnelse av begunstiget)
+I kollektiv forsikring hvor medlemmene selv melder seg til selskapet med ønske om forsikring, kan et medlem oppnevne en begunstiget.
+Tilsvarende gjelder i annen kollektiv forsikring, hvis ikke noe annet er bestemt i forsikringsavtalen.
+Ved anvendelsen av reglene i § 15-2 til § 15-6 skal bestemmelser som retter seg mot forsikringstakeren, gis tilsvarende anvendelse på medlemmet.
+
+§ 19-13. (overdragelse og pantsettelse)
+Så lenge et medlems krav mot selskapet ikke er forfalt, kan medlemmet ikke overdra sin rett. Retten etter en kollektiv livsforsikring (kapitalforsikring) kan pantsettes hvis ikke det motsatte er bestemt i avtalen.
+
+§ 19-14. (omstøtelse av premiebetaling)
+Ved anvendelse av reglene i § 16-2 første ledd skal betaling av premie for pensjonsordning ikke regnes som urimelig i den utstrekning premiene var eller kunne ha vært fradragsberettiget ved beregningen av forsikringstakerens skattbare inntekt.
+
+§ 19-15. (registrering av forsikringen)
+Ved kollektive forsikringer har selskapet ikke plikt til å registrere hvem som er medlemmer i livsforsikringsregisteret, hvis ikke noe annet er avtalt.
+Utskrift av registeret kan også kreves av den som sannsynliggjør sitt medlemskap i en kollektiv forsikring hvor medlemmene ikke er registrert.
+Kongen kan bestemme at reglene i §§ 17-2 til 17-4 skal få tilsvarende anvendelse på register over medlemmene av kollektiv forsikring som føres av forsikringstakeren.
+
+Del C Alminnelige bestemmelser
+
+Kapittel 20 Tvister m m
+
+§ 20-1. (behandling av tvister i klageorgan)
+Kongen kan godkjenne klageorgan for behandling av tvister når organet er opprettet ved avtale mellom en finansinstitusjon eller en lignende institusjon eller en organisasjon for slike institusjoner på den ene siden, og på den annen side én eller flere organisasjoner som representerer institusjonenes kunder. Kongen kan i forskrift gi bestemmelser om klageorganets virksomhet, herunder om:
+  a) hvem som kan bringe saker inn for klageorganet,
+  b) vilkår for behandling av saker hos klageorganet,
+  c) behandlingens virkning mellom partene, herunder forholdet til alminnelige domstoler, adgangen til å bringe saker direkte inn for tingretten og tvangskraft og rettskraft for klageorganets avgjørelser,
+  d) forholdet til annen lovgivning om utenrettslig tvisteløsning, og
+  e) opplysningsplikt overfor institusjonenes kunder.
+
+§ 20-2. (beregning av frister)
+Ved beregning av frister som er regnet i dager, telles ikke med den dag da fristen begynner å løpe. Derimot medregnes den dag da den handling fristen gjelder, tidligst kan foretas eller senest må være foretatt.
+Frister som er regnet i uker, måneder eller år, ender på den dag i den siste uke eller den siste måned som etter sitt navn eller tall svarer til den dag da fristen begynner å løpe. Har ikke måneden dette tallet, ender fristen på den siste dag i måneden.
+Ender en handlingsfrist på en lørdag, helgedag eller dag som etter lovgivningen er likestilt med helgedag, forlenges fristen til den nærmest følgende virkedag.
+
+§ 20-3
+§ 20-3. Bruk av elektronisk kommunikasjon
+Krav om skriftlighet i eller i medhold av loven her er ikke til hinder for at selskapet gjør bruk av elektronisk kommunikasjon dersom den som skal motta dokumentet, uttrykkelig har godtatt dette. Det samme gjelder for andre bestemmelser i eller i medhold av loven her om at det skal gis eller sendes opplysninger, melding, varsel eller liknende.
+
+Del D Ikrafttredelse- og overgangsbestemmelser. Endringer i andre lover
+
+§ 21-1. (ikrafttredelse)
+Loven trer i kraft fra den tid Kongen bestemmer. Kongen kan bestemme at de enkelte deler av loven skal tre i kraft til ulik tid.
+Fra lovens ikrafttredelse oppheves forsikringsavtaleloven av 6 juni 1930 nr 20.
+
+§ 21-2
+Loven gjelder fullt ut for forsikringsavtaler som blir inngått etter lovens ikrafttredelse. For eldre forsikringsavtaler gjelder loven med de unntak og særregler som følger av §§ 21-3 og 21-4.
+
+§ 21-3
+For avtaler om skadeforsikring som er inngått før lovens ikrafttredelse, gjelder følgende unntak og særregler:
+  a) Dersom det ikke tidligere er utstedt en polise e l som tilfredsstiller kravene i § 2-2, skal selskapet senest i forbindelse med første premievarsel gi forsikringstakeren forsikringsbevis i samsvar med lovens bestemmelser. Forsikringsbevis skal likevel være utstedt senest ett år etter lovens ikrafttredelse.
+  b) Bestemmelsene i §§ 3-2 til 3-6 får anvendelse fra første premiebetaling etter lovens ikrafttredelse, likevel senest ett år etter lovens ikrafttredelse.
+  c) Forbehold i strid med §§ 4-6 til 4-8 gjelder inntil første premiebetaling etter lovens ikrafttredelse, men likevel ikke lenger enn ett år etter lovens ikrafttredelse.
+  d) Reglene i kapittel 5 får anvendelse på premie som forfaller til betaling etter lovens ikrafttredelse.
+  e) Reglene i kapittel 7 får anvendelse fra første premiebetaling etter lovens ikrafttredelse, likevel senest ett år etter lovens ikrafttredelse.
+  f) § 8-5 første ledd og § 8-6 gjelder for krav som er oppstått før lovens ikrafttredelse og som ikke da var falt bort eller foreldet. § 8-5 annet ledd får anvendelse på avslag etter lovens ikrafttredelse.
+  g) Dersom det ikke tidligere er opprettet kollektiv forsikringsavtale som tilfredsstiller kravene i § 9-2, skal slik avtale være opprettet senest ett år etter lovens ikrafttredelse.
+Bestemmelsen i første ledd bokstav a gjelder tilsvarende for forsikringsbevis etter § 9-4 i kollektiv forsikring hvor det enkelte medlem selv betaler premien. Ellers skal forsikringsbevis være utstedt senest ett år etter lovens ikrafttredelse.
+
+§ 21-4
+For avtaler om personforsikring som er inngått før lovens ikrafttredelse, gjelder følgende unntak og særregler:
+  a) Dersom det ikke tidligere er utstedt en polise e.l som tilfredsstiller kravene i § 11-2, skal selskapet senest i forbindelse med første premievarsel gi forsikringstakeren forsikringsbevis i samsvar med lovens bestemmelser. Forsikringsbevis skal likevel være utstedt senest ett år etter lovens ikrafttredelse.
+  b) Bestemmelsene i §§ 12-3 til 12-8 får anvendelse fra første premiebetaling etter lovens ikrafttredelse, likevel senest ett år etter lovens ikrafttredelse.
+  c) Forbehold i strid med §§ 13-5 til 13-7 gjelder inntil første premiebetaling etter lovens ikrafttredelse, men likevel ikke lenger enn ett år etter lovens ikrafttredelse.
+  d) Reglene i kapittel 14 gjelder for premie som forfaller til betaling etter lovens ikrafttredelse.
+  e) Bestemmelsen i § 104 første ledd i forsikringsavtaleloven av 6. juni 1930 får anvendelse på forsikringstilfelle som inntreffer i ett år fra lovens ikrafttredelse. Deretter gjelder bestemmelsene i §§ 15-1 annet til femte ledd og 16-1 annet ledd, hvis ikke forsikringstakeren innenfor ett-årsfristens utløp har meddelt selskapet at § 104 første ledd fortsatt skal gjelde. Selskapet skal senest en måned etter lovens ikrafttredelse informere forsikringstakeren om disse bestemmelsene. Bestemmelsene i § 15-6 får ikke anvendelse dersom forsikringstakeren før lovens ikrafttredelse har gitt avkall på retten til å tilbakekalle oppnevnelse av begunstiget, jf §§ 102 annet ledd og 104 annet ledd i forsikringsavtaleloven av 6. juni 1930.
+  f) Bestemmelsene i § 15-3 får anvendelse på oppnevnelse og tilbakekall – herunder testamentarisk disposisjon som nevnt i § 15-3 annet ledd – som finner sted etter lovens ikrafttredelse.
+  g) Bestemmelsen i § 15-8 siste ledd får anvendelse når den forsikrede dør etter lovens ikrafttredelse.
+  h) Med det unntak som følger av bokstav e, gjelder bestemmelsen i kapittel 16 fra lovens ikrafttredelse, hvis ikke namsmannen eller namsretten før lovens ikrafttredelse har truffet beslutning om å ta en begjæring om utlegg, avsetning eller utpantning til følge, eller det før dette tidspunkt er åpnet konkurs eller tvangsakkordforhandling hos vedkommende skyldner, eller skyldneren er død før dette tidspunkt og etterlater seg et insolvent dødsbo.
+  i) Selskapet skal av eget tiltak registrere eldre avtaler om livsforsikring i livsforsikringsregisteret, jf § 17-1. Det samme gjelder eldre rettsstiftelser og oppnevnelser av begunstiget som er meldt til selskapet. Selskapet skal straks og senest ett år etter lovens ikrafttredelse sende forsikringstakeren og i tilfelle rettighetshaverne melding om at registrering er foretatt.
+Eldre rettsstiftelser i forsikringen som ikke registreres av selskapet etter foregående ledds annet punktum, registreres i livsforsikringsregisteret etter begjæring fra den berettigede. § 17-1 annet ledd siste punktum gjelder tilsvarende. Oppnevnelse av en begunstiget som ikke registreres av selskapet etter første ledd annet punktum, registreres etter begjæring fra forsikringstakeren.
+Rettsvernet etter tidligere gjeldende lovgivning beholder sin virkning i to år fra lovens ikrafttredelse. Rettsvirkninger som loven knytter til registreringen, regnes for eldre rettsstiftelser fra det tidspunkt rettigheten fikk rettsvern etter tidligere lovgivning, forutsatt at rettigheten blir registrert innen den frist som er nevnt i forrige punktum.
+Kongen kan i forskrift gi nærmere overgangsbestemmelser om kapittel 17.
+  j) §§ 18-5 første ledd og 18-6 gjelder for krav som er oppstått før lovens ikrafttredelse og som ikke da var falt bort eller foreldet. § 18-5 annet ledd får anvendelse på avslag etter lovens ikrafttredelse.
+  k) § 19-2 annet ledd gjelder fra første fornyelse av forsikringen etter lovens ikrafttredelse.
+
+§ 21-5. Endringer i andre lover
+Fra den tid loven tar til å gjelde, gjøres følgende endringer i andre lover:
+(1) Lov 20 mai 1927 nr 1 om ektefellers formuesforhold § 23 tredje ledd annet punktum oppheves.
+(2) Lov 3 februar 1961 om ansvar for skade som motorvogn gjer. (Bilansvarslova)
+§ 19 femte ledd skal lyde:
+Reglane i forsikringsavtalelova del A (skadeforsikringsdelen) og del C (alminnelige bestemmelser) gjeld for trafikktrygding etter denne lova, så framt ikkje anna er sagt her i lova, eller går fram av samanhengen. Mellom trygdar og trygdetingar skal ei trafikktrygding haldast for ansvarstrygding endå om trygdetingaren sjølv ikkje er ansvarleg. Reglane om foraldring i §§ 85 og 86 i forsikringsavtalelova gjeld ikkje om skadebot eller attsøkjingskrav etter denne lova.
+(3) Lov 8 februar 1980 nr 2 om pant
+§ 1-6 (3) annet punktum skal lyde:
+Annet ledd gjør ingen endring i lov 16. juni 1989 nr. 69 om forsikringsavtaler § 15-8 første ledd tredje punktum.
+§ 4-1 (2) og (3) skal lyde:
+  2) Som verdipapir regnes omsetningsgjeldsbrev og dermed likestilte dokumenter samt aksjer.
+  3) Fondsaktiver registrert i Verdipapirsentralen kan pantsettes ved registrering i Verdipapirsentralen, jf lov om verdipapirsentral § 4-4.
+En livsforsikring kan pantsettes ved registrering i livsforsikringsregisteret, jf lov 16. juni 1989 nr. 69 om forsikringsavtaler § 17-1 annet ledd.
+(4) Lov 23. desember 1988 nr. 104 om produktansvar
+§ 3-10 (2) skal lyde:
+  b) Bestemmelsene i lov 16. juni 1989 nr. 69 om forsikringsavtaler del A (skadeforsikringsdelen) og del C (alminnelige bestemmelser) gjelder for Legemiddelforsikringen, dersom ikke annet er bestemt i eller i medhold av reglene om legemiddelansvaret i loven her eller går fram av sammenhengen.
