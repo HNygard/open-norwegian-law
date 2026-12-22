@@ -46,6 +46,11 @@ What looks like an instruction but is not fully understood, or whose text does n
 - Not official texts. Not read: corrections, laws announced before the pages in norsk-lovtidend begin, and
   decisions by the King on when a law comes into force.
 
+Where to see it: `Consolidate` prints the consolidated law to standard output and writes nothing else. No
+consolidated text is committed or published yet (not in this repo, not in the app); only the code is. To keep one,
+send it to a file, for example `... Consolidate ../norsk-lovtidend/cache LOV-2001-06-15-53 > pasientskadeloven.txt`.
+`mvn compile` is enough; `mvn package` stops on four old tests (see "Kjente hull" below).
+
 # Heroku
 
 Setup:
@@ -64,9 +69,56 @@ Deploying:
 - [x] Lese ledd
 - [x] Lese punktum fra ledd
 - [ ] Lese bokstav fra ledd
-- [ ] Lese lover fra Norsk Lovtidend
-- [ ] Konsolidere lover fra Norsk Lovtidend
+- [x] Lese lover fra Norsk Lovtidend
+- [ ] Konsolidere lover fra Norsk Lovtidend (delvis, se «Kjente hull» under)
 - [ ] Lov-sammenligner. Hente konsolidert fra Lovdata (privat formål) og sjekke mot konsolidert fra kode.
+
+## Kjente hull
+
+Tall fra siste kjøring over alle lovene i norsk-lovtidend (master 14c8548, desember 2026):
+
+- 801 lover er endret eller opphevet etter at de ble kunngjort.
+- 22 550 endringer er satt inn, 7 812 er utelatt med grunn.
+- 173 lover er fullstendige: alle endringene vi fant, er satt inn. De andre 628 er merket `IKKE FULLSTENDIG`.
+
+Hull:
+
+- Sidene for 2023 mangler nesten helt i norsk-lovtidend (6 lover, mot rundt 240 andre år). Endringer fra 2023 er ikke med.
+- En endringslov som mangler i kopien, blir ikke oppdaget. «Fullstendig» betyr derfor bare at alle endringene vi
+  fant, er satt inn.
+- Ikke håndtert: rettelser, Kongens senere vedtak om ikrafttredelse (endringen står med `Kongen`, uten dato), og
+  tekst som flyttes mellom paragrafer.
+- Fire gamle tester feiler på master, fra før konsolideringen: `NorwegianLawTextName_to_LawIdTest.lawName` og
+  `.lawDate`, `NorwegianText_to_LawReferenceTest.refTest` og `LawReferenceFinderTest.lovReferanse`. Oppslag på
+  «offentleglova» gir loven fra 1970 (LOV-1970-06-19-69), ikke LOV-2006-05-19-16. Kortnavnet i
+  `laws/2006/2006-05-19-16.json` ble endret til «offentleglova, offl», og `Law` bruker navnet helt, uten å dele på komma.
+- Lovene under «Aktuelle lover for ajourføring først»:
+
+| Lov | Satt inn | Utelatt |
+|---|---:|---:|
+| LOV-2002-06-28-57 valgloven | 154 | 20 |
+| LOV-2001-06-15-53 pasientskadeloven | 60 | 1: LOV-2008-05-09-33 er oppført som endring, men ingen endring ble lest |
+| LOV-2001-06-15-59 stiftelsesloven | 30 | 21 |
+| LOV-2001-06-15-70 inndelingslova | 49 | 5 |
+| LOV-2001-06-15-75 dyrehelsepersonelloven | 15 | 4 |
+| LOV-2001-06-15-81 lov om elektronisk signatur | 11 | 5 |
+| LOV-2002-06-21-34 forbrukerkjøpsloven | 16 | 1: LOV-2024-06-14-32 endrer § 61 a, som ikke finnes i teksten vi har |
+| LOV-2007-12-14-116 lov om studentsamskipnader | 20 | 4 |
+
+Hvorfor endringer er utelatt (grunnen står i utskriften, her samlet):
+
+| Grunn | Antall |
+|---|---:|
+| Paragrafen eller kapitlet finnes ikke i teksten (`no § 5-2`, `several § 5-2`) | 1 961 |
+| Leddet, punktumet eller nummeret finnes ikke (`§ 5 has no ledd 3`) | 1 633 |
+| Instruksjonen ble lest, men ikke forstått (`not understood`) | 1 186 |
+| Loven er oppført som endret, men ingen endring ble lest (`listed as changed, but no change was read`) | 735 |
+| Tekst mellom leddene i paragrafen (`has text between its ledd`) | 621 |
+| Nummereringen stemmer ikke etter omnummerering (`ledd 3 became 2, not 1`) | 455 |
+| Antall steder og antall tekster stemmer ikke (`2 places, 3 texts`) | 425 |
+| Lister i paragrafen eller punktumet | 301 |
+| Stedet finnes allerede (`there is a § 5 already`) | 190 |
+| Annet | 305 |
 
 # TODO - Ajourføring
 
