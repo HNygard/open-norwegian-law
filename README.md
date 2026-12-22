@@ -59,7 +59,9 @@ keep the result in the repo, run:
 
 This builds the code, reads the norsk-lovtidend copy at `../norsk-lovtidend/cache` (clone it from
 https://github.com/HNygard/norsk-lovtidend; about 250 MB, not committed), and writes one file per law plus a
-`SUMMARY.md` to `konsolidert/`. Laws are partitioned by the year they were made: `konsolidert/<year>/LOV-YYYY-MM-DD-N.txt`.
+`SUMMARY.md` to `konsolidert/`. Laws are partitioned by the year they were made. Amending laws (laws whose only
+content is changes to other laws, detected by `AnnouncementReader.newLaw`) go to `konsolidert/endringslover/<year>/`;
+all other laws go to `konsolidert/<year>/`. This keeps git diffs in the year folders focused on real laws.
 The output is deterministic (same input = same bytes) and committed, so git
 diffs show how the consolidation changes as the code improves. Run it by hand when the consolidation code has
 changed; a missed run is picked up by the next. A full run takes about 4 minutes.
