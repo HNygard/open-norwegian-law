@@ -46,9 +46,27 @@ What looks like an instruction but is not fully understood, or whose text does n
 - Not official texts. Not read: corrections, laws announced before the pages in norsk-lovtidend begin, and
   decisions by the King on when a law comes into force.
 
-Where to see it: `Consolidate` prints the consolidated law to standard output and writes nothing else. No
-consolidated text is committed or published yet (not in this repo, not in the app); only the code is. To keep one,
-send it to a file, for example `... Consolidate ../norsk-lovtidend/cache LOV-2001-06-15-53 > pasientskadeloven.txt`.
+Licence: the source pages are from https://github.com/HNygard/norsk-lovtidend, which quotes Lovdata
+(2020-02-11): "Kunngjøringene i Norsk Lovtidend er offentlige dokumenter som kan benyttes fritt. Dette i
+motsetning til Lovdatas ajourførte regelverk." The consolidated texts in `konsolidert/` are our own derivative
+work from those free announcements, produced by this repo's code. We do not fetch or compare with Lovdata's
+consolidated laws.
+
+Where to see it: `Consolidate` prints one consolidated law to standard output. To consolidate every law and
+keep the result in the repo, run:
+
+    tools/consolidate-all.sh
+
+This builds the code, reads the norsk-lovtidend copy at `../norsk-lovtidend/cache` (clone it from
+https://github.com/HNygard/norsk-lovtidend; about 250 MB, not committed), and writes one file per law plus a
+`SUMMARY.md` to `konsolidert/`. Laws are partitioned by the year they were made: `konsolidert/<year>/LOV-YYYY-MM-DD-N.txt`.
+The output is deterministic (same input = same bytes) and committed, so git
+diffs show how the consolidation changes as the code improves. Run it by hand when the consolidation code has
+changed; a missed run is picked up by the next. A full run takes about 4 minutes.
+
+Each law file starts with a header: "Egen konsolidering fra Norsk Lovtidend, ikke offisiell", the law id, when
+it was announced, the latest change applied, and which amending laws were put in. Then the law text, with
+`IKKE FULLSTENDIG` and the reasons for changes left out first, and `[usikker: ...]` on the §§ they concern.
 `mvn compile` is enough; `mvn package` stops on four old tests (see "Kjente hull" below).
 
 # Heroku
@@ -75,11 +93,11 @@ Deploying:
 
 ## Kjente hull
 
-Tall fra siste kjøring over alle lovene i norsk-lovtidend (master 14c8548, desember 2026):
+Tall fra siste kjøring over alle lovene i norsk-lovtidend (se `konsolidert/SUMMARY.md`):
 
-- 801 lover er endret eller opphevet etter at de ble kunngjort.
+- 4 762 lover er konsolidert; 801 av dem er endret eller opphevet etter at de ble kunngjort.
 - 22 550 endringer er satt inn, 7 812 er utelatt med grunn.
-- 173 lover er fullstendige: alle endringene vi fant, er satt inn. De andre 628 er merket `IKKE FULLSTENDIG`.
+- Av de 801 med endringer er 173 fullstendige: alle endringene vi fant, er satt inn. De andre 628 er merket `IKKE FULLSTENDIG`.
 
 Hull:
 

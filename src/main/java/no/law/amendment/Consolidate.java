@@ -24,7 +24,7 @@ import java.util.stream.Stream;
  * <pre>Consolidate norsk-lovtidend/cache LOV-2001-01-05-1 [2008-12-31]</pre>
  */
 public class Consolidate {
-    private static final Pattern PAGE = Pattern.compile("(\\d{4}-\\d{2}-\\d{2}(?:-\\w+)?)\\.html");
+    private static final Pattern PAGE = Pattern.compile("(\\d{4}-\\d{2}-\\d{2}(?:-[\\da-z]+)?)\\.html");
 
     public static void main(String[] args) throws IOException {
         System.exit(run(args, new PrintStream(System.out, true, "UTF-8")));
@@ -47,7 +47,7 @@ public class Consolidate {
     }
 
     /** By law id. The whole page where there is also a short one. */
-    private static Map<String, Path> pages(Path folder) throws IOException {
+    static Map<String, Path> pages(Path folder) throws IOException {
         List<Path> files;
         try (Stream<Path> walk = Files.walk(folder)) {
             files = walk.filter(Files::isRegularFile)
@@ -65,7 +65,7 @@ public class Consolidate {
     }
 
     /** Those that name the law. A page has the date and number of the laws it changes in its links. */
-    private static List<Announcement> announcements(Map<String, Path> pages, String lawId) throws IOException {
+    static List<Announcement> announcements(Map<String, Path> pages, String lawId) throws IOException {
         String number = lawId.substring("LOV-".length());
         List<Announcement> out = new ArrayList<>();
         for (Map.Entry<String, Path> page : pages.entrySet()) {
@@ -79,7 +79,7 @@ public class Consolidate {
         return out;
     }
 
-    private static String content(Path file) throws IOException {
+    static String content(Path file) throws IOException {
         return new String(Files.readAllBytes(file), StandardCharsets.UTF_8);
     }
 }

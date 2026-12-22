@@ -78,4 +78,14 @@ public class ConsolidateTest {
         assertTrue(run("one").contains("Usage"));
         assertEquals(1, code);
     }
+
+    /** A page named *_old.html is an older copy, not a law of its own. */
+    @Test
+    void ignoresOldPages() throws IOException {
+        Files.createDirectories(cache.resolve("2015/LTI-lov"));
+        Files.copy(Paths.get("src/test/resources/lovtidend/LOV-2001-01-05-1.html"),
+                cache.resolve("2015/LTI-lov/2015-05-07-25_old.html"));
+        assertFalse(Consolidate.pages(cache).containsKey("LOV-2015-05-07-25_old"),
+                "_old pages must not become laws");
+    }
 }
