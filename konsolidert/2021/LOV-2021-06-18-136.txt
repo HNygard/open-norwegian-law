@@ -1,8 +1,8 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2021-06-18-136
 Kunngjort: 2021-06-18
-Siste endring: 2024-06-21
-Endringslover: LOV-2024-06-21-41
+Siste endring: 2026-12-18
+Endringslover: LOV-2024-06-21-41, LOV-2026-12-18-83
 
 ---
 
@@ -37,6 +37,15 @@ Ein røystingsrådgjevar skal kvart år offentleggjere følgjande opplysningar o
   f) om dei har dialog med selskapa som undersøkingane, rådgjevinga eller røystingstilrådingane gjeld, og med interessentar i desse selskapa, og i så fall omfanget og karakteren til dialogen
   g) retningslinene for førebygging og handtering av potensielle interessekonfliktar.
 Opplysningane som er nemnde i bokstav a til g skal vere offentleg og kostnadsfritt tilgjengelege på nettstaden til røystingsrådgjevaren i minst tre år etter datoen for offentleggjeringa. Dette gjeld ikkje opplysningar som allereie er offentleggjorde etter § 3. § 3 fjerde leddet gjeld på tilsvarande måte.
+
+§ 4 a. Tilgjengeleggjering gjennom European Single Access Point (ESAP)
+Informasjon som vert gjeven offentleg i samsvar med § 3 og § 4, skal sendast Finanstilsynet i eit datauttrekkbart eller maskinleseleg format. Finanstilsynet skal sørgje for å gjere informasjonen tilgjengeleg gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordninga som innteken i lov om EØS-finanstilsyn § 3 a første leddet.
+Informasjonen som vert send etter første leddet første punktumet, skal innehalde desse metadataa i samsvar med forskrift gjeven etter lov om EØS-finanstilsyn § 3 a andre leddet:
+  a) namnet på røystingsrådgjevaren og LEI (Legal Entity Identifier)
+  b) storleikskategorien til røystingsrådgjevaren
+  c) informasjonskategori
+  d) ein indikasjon på om informasjonen inneheld personopplysningar.
+Departementet kan gje forskrift med nærare føresegner om andre metadata innsendinga skal innehalde, datastruktur og plikt til å nytte maskinleseleg format og elektronisk segl.
 
 § 5. Plikt til å opplyse om interessekonfliktar
 Ein røystingsrådgjevar skal utan opphald identifisere og opplyse kundane sine om faktiske eller potensielle interessekonfliktar, inkludert forretningssamband, som kan påverke førebuinga av undersøkingar, råd eller røystingstilrådingar. Røystingsrådgjevaren skal samstundes opplyse om kva for tiltak som er gjorde for å fjerne, avgrense eller handtere desse interessekonfliktane.

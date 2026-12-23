@@ -1,18 +1,19 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2011-11-25-44
 Kunngjort: 2011-11-25
-Siste endring: 2025-05-27
-Endringslover: LOV-2012-06-22-35, LOV-2014-04-11-12, LOV-2014-06-20-28, LOV-2014-06-20-29, LOV-2015-06-19-65, LOV-2015-12-04-96, LOV-2016-06-17-29, LOV-2016-12-16-90, LOV-2018-06-15-38, LOV-2019-03-15-6, LOV-2019-06-21-41, LOV-2019-12-06-77, LOV-2019-12-13-79, LOV-2021-04-30-26, LOV-2021-06-18-101, LOV-2021-06-18-127, LOV-2022-05-23-31, LOV-2022-06-22-79, LOV-2024-06-21-40, LOV-2024-06-25-60, LOV-2025-05-27-18
+Siste endring: 2026-12-18
+Endringslover: LOV-2012-06-22-35, LOV-2014-04-11-12, LOV-2014-06-20-28, LOV-2014-06-20-29, LOV-2015-06-19-65, LOV-2015-12-04-96, LOV-2016-06-17-29, LOV-2016-12-16-90, LOV-2018-06-15-38, LOV-2019-03-15-6, LOV-2019-06-21-41, LOV-2019-12-06-77, LOV-2019-12-13-79, LOV-2021-04-30-26, LOV-2021-06-18-101, LOV-2021-06-18-127, LOV-2022-05-23-31, LOV-2022-06-22-79, LOV-2024-06-21-40, LOV-2024-06-25-60, LOV-2025-05-27-18, LOV-2026-06-19-40, LOV-2026-06-19-48, LOV-2026-12-18-80, LOV-2026-12-18-83
 
 ---
 
 Lov om verdipapirfond (verdipapirfondloven)
 
-IKKE FULLSTENDIG: 4 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
   LOV-2014-04-11-12: § 7-2 annet ledd nytt tredje punktum skal lyde: (§ 7-2 ledd 2 has no punktum 3)
   LOV-2014-04-11-12: § 1-2 første ledd nr. 9 underpunkt nr. 4 skal lyde: (not understood)
   LOV-2014-06-20-28: § 9-4 første ledd annet punktum nr. 6 skal lyde: (§ 9-4 ledd 1 punktum 2 has no nr 6)
   LOV-2015-12-04-96: § 1-2 første ledd nr. 9 underpunkt nr. 2 skal lyde: (not understood)
+  LOV-2026-06-19-48: Lov om endringer i konkursloven mv. (rekonstruksjonsforhandling) (listed as changed, but no change was read)
 
 Prop.149 L (2010–2011), Innst.27 L (2011–2012), Lovvedtak 4 (2011–2012). Stortingets første og andre gangs behandling hhv. 10. og 15. november 2011. Fremmet av Finansdepartementet.
 Følgende lov oppheves:
@@ -62,7 +63,7 @@ Departementet kan gi forskrift om plikt for forvaltningsselskap for verdipapirfo
 Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og autoriserer personer ansatt i et forvaltningsselskap, tilknyttet agent, eller utenlandsk forvaltningsselskap som nevnt i §§ 3-3 første ledd eller 3-4 første ledd, kan behandle slike opplysninger som nevnt i personvernforordningen artikkel 10 som ledd i vurderingen av om en ansatt skal gis autorisasjon, fratas autorisasjon eller gis advarsel.
 
 § 1-7. Gjennomføring av pengemarkedsfondsforordningen
-EØS-avtalen vedlegg IX forordning (EU) 2017/1131 (om pengemarkedsfond (pengemarkedsfondsforordningen)) gjelder som lov med de endringer og tillegg som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning (EU) 2017/1131 om pengemarkedsfond (pengemarkedsfondsforordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31m, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2023/2869.
 Når det i loven her vises til pengemarkedsfondsforordningen, menes forordningen slik den til enhver tid er gjennomført og endret etter første eller tredje ledd.
 Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.
 
@@ -234,11 +235,12 @@ Et verdipapirfond skal ha vedtekter som angir:
   9) hvorvidt fondet skal ha ulike andelsklasser og hva som kjennetegner de enkelte andelsklassene.
 Departementet kan i forskrift gi nærmere regler om hva vedtekter skal inneholde når et verdipapirfond plasserer midler i derivater.
 
-§ 4-5. Lik rett i fondet – andelsklasser
+§ 4-5. Lik rett i fondet
 Hver andel i et verdipapirfond gir lik rett i fondet.
 Bestemmelsen i første ledd er ikke til hinder for at et verdipapirfond kan ha flere andelsklasser etter nærmere regler fastsatt av departementet i forskrift.
 Dersom et verdipapirfond har andelsklasser, skal ikke andelseiere i én andelsklasse tilgodeses på bekostning av andelseiere i en annen andelsklasse. Kostnader som utelukkende kan henføres til én andelsklasse, skal ikke belastes andelseiere i en annen andelsklasse.
-Dersom et verdipapirfond har andelsklasser, skal andelseiere i samme andelsklasse likebehandles. Andeler i samme andelsklasse gir lik rett i fondet
+Dersom et verdipapirfond har andelsklasser, skal andelseiere i samme andelsklasse likebehandles. Andeler i samme andelsklasse gir lik rett i fondet.
+Bestemmelsene i første og fjerde ledd er ikke til hinder for at et forvaltningsselskap kan inngå individuelt forhandlede avtaler om inntektsdeling. Departementet kan gi nærmere regler om krav til inntektsdelingsavtaler i forskrift.
 
 § 4-6. Kostnader
 Forvaltningsgodtgjørelsen skal dekke alle kostnader ved verdipapirfondsforvaltningen. Følgende kostnader kan i tillegg dekkes av fondet:
@@ -658,6 +660,15 @@ Nøkkelinformasjon for verdipapirfond etablert her i riket, skal sendes Finansti
 Også andre som med hjemmel i denne loven eller annen lov har rett til å selge eller gi råd til investorer vedrørende investeringer i verdipapirfond, plikter å gi nøkkelinformasjon til sine kunder. Forvaltningsselskapet plikter på anmodning å gi nøkkelinformasjon til andre som selger eller gir råd vedrørende verdipapirfond, og til leverandører av produkter der verdipapirfond inngår.
 Departementet kan i forskrift gi nærmere regler om vilkårene for å gi nøkkelinformasjon på annet varig medium enn papir eller gjennom et nettsted som ikke er et varig medium.
 
+§ 8-4 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+Informasjon som gis, offentliggjøres eller utarbeides i samsvar med § 8-1 første ledd, § 8-2 første ledd og § 8-3 første ledd, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
+Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:
+  1) verdipapirfondets navn og LEI (Legal Entity Identifier)
+  2) verdipapirfondets størrelseskategori
+  3) informasjonskategori
+  4) en indikasjon på om informasjonen inneholder personopplysninger.
+Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+
 § 8-5. Språk
 Opplysninger og informasjon som skal gis til investorer eller myndigheter etter bestemmelser i eller i medhold av denne lov, skal gis på norsk med mindre departementet i forskrift eller Finanstilsynet ved enkeltvedtak bestemmer noe annet.
 
@@ -671,7 +682,13 @@ Andelseierne skal periodevis få informasjon om sin beholdning av andeler i fond
 Forvaltningsselskapet skal ha retningslinjer for aktivt eierskap i aksjer tatt opp til handel på regulert marked som ligger i eller driver virksomhet i EØS, eller gi en forklaring på hvorfor selskapet ikke har slike retningslinjer.
 Retningslinjene eller forklaringen skal være offentlig og kostnadsfritt tilgjengelig på selskapets nettside. Dersom selskapet ikke har egen nettside, skal retningslinjene eller forklaringen holdes tilgjengelig på en annen nettside.
 Forvaltningsselskapet skal årlig offentliggjøre hvordan retningslinjene er gjennomført.
-Departementet kan gi forskrift om retningslinjene for aktivt eierskap.
+Informasjonen som tilgjengeliggjøres eller offentliggjøres etter annet og tredje ledd, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
+Informasjonen som sendes etter fjerde ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:
+  1) forvaltningsselskapets navn og LEI (Legal Entity Identifier)
+  2) forvaltningsselskapets størrelseskategori
+  3) informasjonskategori
+  4) en indikasjon på om informasjonen inneholder personopplysninger.
+Departementet kan gi forskrift om retningslinjer for aktivt eierskap og om hvilke andre metadata innsendingen etter fjerde ledd skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
 
 Kapittel 9. Salg og markedsføring av verdipapirfond
 
@@ -808,7 +825,7 @@ Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av:
 Finanstilsynet kan ilegge overtredelsesgebyr også dersom foretaket har fått tillatelse etter denne loven ved hjelp av uriktige opplysninger eller andre uregelmessigheter.
 Medvirkning til overtredelse som nevnt i første og andre ledd, kan sanksjoneres på samme måte.
 Fysiske personer kan bare ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser.
-Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, har begått en overtredelse som nevnt i første eller andre ledd.
+Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, forsettlig eller uaktsomt har begått en overtredelse som nevnt i første eller annet ledd.
 For foretak kan det fastsettes overtredelsesgebyr på inntil 42 millioner kroner, eller inntil 10 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap. For et morforetak eller et datterforetak av et morforetak som skal utarbeide konsernregnskap etter direktiv 2013/34/EU, er det den totale årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver etter siste tilgjengelige konsoliderte årsregnskap godkjent av ledelsen i det overordnede morforetaket, som skal regnes som samlet årsomsetning etter første punktum.
 For fysiske personer kan det fastsettes overtredelsesgebyr på inntil 42 millioner kroner.
 Overtredelsesgebyret kan fastsettes til inntil to ganger oppnådd fortjeneste eller unngått tap som følge av overtredelsen, dersom dette gir høyere gebyr enn utmålingen etter sjette og syvende ledd.

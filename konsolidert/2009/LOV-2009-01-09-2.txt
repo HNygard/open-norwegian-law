@@ -1,14 +1,14 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2009-01-09-2
 Kunngjort: 2009-01-09
-Siste endring: 2025-06-20
-Endringslover: LOV-2009-06-19-43, LOV-2010-09-03-53, LOV-2012-05-25-27, LOV-2013-05-31-25, LOV-2013-06-21-57, LOV-2014-05-09-16, LOV-2014-06-20-27, LOV-2015-06-19-65, LOV-2016-06-17-29, LOV-2017-06-02-31, LOV-2017-06-02-32, LOV-2017-06-16-49, LOV-2019-06-21-58, LOV-2020-03-27-15, LOV-2020-05-20-42, LOV-2020-06-23-98, LOV-2021-06-11-62, LOV-2021-06-18-122, LOV-2024-06-14-32, LOV-2025-04-25-12, LOV-2025-06-20-41
+Siste endring: 2026-06-19
+Endringslover: LOV-2009-06-19-43, LOV-2010-09-03-53, LOV-2012-05-25-27, LOV-2013-05-31-25, LOV-2013-06-21-57, LOV-2014-05-09-16, LOV-2014-06-20-27, LOV-2015-06-19-65, LOV-2016-06-17-29, LOV-2017-06-02-31, LOV-2017-06-02-32, LOV-2017-06-16-49, LOV-2019-06-21-58, LOV-2020-03-27-15, LOV-2020-05-20-42, LOV-2020-06-23-98, LOV-2021-06-11-62, LOV-2021-06-18-122, LOV-2024-06-14-32, LOV-2025-04-25-12, LOV-2025-06-20-41, LOV-2026-05-07-17, LOV-2026-06-19-34
 
 ---
 
 Lov om kontroll med markedsføring og avtalevilkår mv. (markedsføringsloven)
 
-IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 15 endringer er ikke satt inn:
   LOV-2013-05-31-25: § 48 a skal lyde: (no § 48a)
   LOV-2013-05-31-25: § 412 ny nr. 270 skal lyde: (1 places, no text)
   LOV-2013-05-31-25: Kapittel 9 overskriften skal lyde: (1 places, no text)
@@ -20,6 +20,10 @@ IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
   LOV-2020-05-20-42: § 39 første ledd skal lyde: (1 places, 2 texts)
   LOV-2021-06-18-122: § 48 a tredje ledd oppheves. Nåværende fjerde ledd blir nytt tredje ledd. (no § 48a)
   LOV-2021-06-18-122: § 48 a tredje ledd oppheves. Nåværende fjerde ledd blir nytt tredje ledd. (no § 48a)
+  LOV-2026-06-19-34: § 7 andre ledd bokstav b og ny bokstav c og d skal lyde: (§ 7 ledd 2 has no bokstav b)
+  LOV-2026-06-19-34: § 7 andre ledd bokstav b og ny bokstav c og d skal lyde: (§ 7 ledd 2 has no bokstav b)
+  LOV-2026-06-19-34: § 7 andre ledd bokstav b og ny bokstav c og d skal lyde: (§ 7 ledd 2 has no bokstav b)
+  LOV-2026-06-19-34: § 8 nytt syvende ledd skal lyde: (§ 8 has text between its ledd)
 
 Ot.prp.nr.55 (2007–2008), Innst.O.nr.20 (2008–2009) og Besl.O.nr.14 (2008–2009). Odels- og lagtingsvedtak hhv. 28. november og 4. desember 2008. Fremmet av Barne- og likestillingsdepartementet. Jf. EØS-avtalen vedlegg IX nr. 30d og vedlegg XIX nr. 7g, nr. 2, nr. 3a, nr. 7d og nr. 7f (direktiv 2005/29/EF).
 Følgende lov oppheves:
@@ -56,7 +60,20 @@ I denne lov menes med
   b) næringsdrivende: en fysisk eller juridisk person som utøver næringsvirksomhet, og enhver som handler i vedkommendes navn eller på vedkommendes vegne,
   c) ytelse: vare, tjeneste, fast eiendom, rettigheter og forpliktelser,
   d) handelspraksis: enhver handling, utelatelse, atferd eller framstilling, kommersiell kommunikasjon, herunder reklame og markedsføring, fra en næringsdrivendes side, som er direkte knyttet til å fremme salget av, selge eller levere en ytelse til forbrukerne,
-  e) garanti: enhver forpliktelse som den næringsdrivende har påtatt seg overfor forbrukeren i forbindelse med omsetning av varer, tjenester eller andre ytelser som gir forbrukeren rettigheter i tillegg til rettighetene forbrukeren ellers har.
+  e) garanti: enhver forpliktelse som den næringsdrivende har påtatt seg overfor forbrukeren i forbindelse med omsetning av varer, tjenester eller andre ytelser som gir forbrukeren rettigheter i tillegg til rettighetene forbrukeren ellers har,
+  f) miljøpåstand: ethvert budskap eller enhver framstilling som ikke er obligatorisk i henhold til EØS-retten eller nasjonal rett, uansett form, herunder tekst, bilder, grafikk eller symboler, for eksempel etiketter, merkenavn, firmanavn eller produktnavn, i forbindelse med kommersiell kommunikasjon, og som uttrykker eller antyder at en ytelse, en produktkategori, et merke eller en næringsdrivende har en positiv eller ingen innvirkning på miljøet eller er mindre skadelig for miljøet enn andre ytelser, produktkategorier, merker eller næringsdrivende, eller har forbedret innvirkningen sin over tid,
+  g) generell miljøpåstand: enhver miljøpåstand framsatt i skriftlig eller muntlig form, herunder gjennom audiovisuelle medier, som ikke er inkludert på et bærekraftsmerke, og der påstanden ikke er spesifisert på en tydelig og framtredende måte på samme medium,
+  h) bærekraftsmerke: ethvert frivillig tillitsmerke, kvalitetsmerke eller tilsvarende, enten offentlig eller privat, som tar sikte på å framheve og markedsføre en ytelse, en prosess eller en virksomhet med henvisning til dens miljøegenskaper eller sosiale egenskaper eller begge deler, og som ikke omfatter obligatoriske merker som er påkrevd etter EØS-retten eller nasjonal rett,
+  i) sertifiseringsordning: en ordning med tredjepartskontroll som bekrefter at en ytelse, en prosess eller en virksomhet oppfyller visse krav og dermed kan bruke det tilsvarende bærekraftsmerket, og hvis vilkår, inkludert kravene, er offentlig tilgjengelige og oppfyller følgende kriterier:
+       1) Ordningen er på transparente, rimelige og ikke-diskriminerende vilkår, åpen for alle næringsdrivende som er villige og i stand til å oppfylle ordningens krav.
+       2) Ordningens krav er utarbeidet av eieren av ordningen i samråd med relevante eksperter og berørte parter.
+       3) Ordningen fastsetter prosedyrer for å håndtere manglende oppfyllelse av ordningens krav og inneholder bestemmelser om tilbakekalling eller suspensjon av næringsdrivendes bruk av bærekraftsmerket dersom ordningens krav ikke er oppfylt.
+       4) Tilsyn med at en næringsdrivende oppfyller ordningens krav, er underlagt en objektiv prosedyre og utføres av en tredjepart hvis kompetanse og uavhengighet i forhold til både eieren av ordningen og den næringsdrivende er basert på standarder og prosedyrer på internasjonalt og nasjonalt plan og på EØS-nivå.
+  j) anerkjente fremragende miljøprestasjoner: miljøprestasjoner som er i samsvar med europaparlaments- og rådsforordning (EF) nr. 66/2010 om EU-miljømerket som er inntatt i norsk rett etter forbrukermerkeloven § 9 første ledd, og eventuelle regler gitt i medhold av forbrukermerkeloven § 9 andre ledd, eller som er i samsvar med nasjonale eller regionale ordninger for miljømerking type I i henhold til EN ISO 14024 som er offisielt anerkjent i EØS-statene, eller de beste miljøprestasjonene i samsvar med annen gjeldende EØS-rett,
+  k) holdbarhet: evnen varen har til å opprettholde sine nødvendige funksjoner og sin nødvendige ytelse ved normal bruk,
+  l) programvareoppdatering: en oppdatering som er nødvendig for at varer med digitale elementer, digitalt innhold og digitale tjenester fortsatt skal være mangelfrie etter forbrukerkjøpslovens og digitalytelseslovens regler, herunder en sikkerhetsoppdatering eller en funksjonalitetsoppdatering,
+  m) forbruksvare: enhver komponent i en vare som brukes opp gjentatte ganger og må byttes ut eller etterfylles for at varen skal fungere etter hensikten,
+  n) funksjonalitet: evnen varen har til å utføre sine funksjoner ut fra sitt formål.
 
 Kapittel 2 Handelspraksis overfor forbrukere
 
@@ -70,7 +87,7 @@ Departementet fastsetter i forskrift de formene for handelspraksis som under enh
 § 7. Villedende handlinger
 En handelspraksis er villedende dersom den inneholder uriktige opplysninger og dermed er usannferdig eller på annen måte er egnet til å villede forbrukerne med hensyn til ett eller flere av følgende elementer:
   a) ytelsens eksistens eller art,
-  b) ytelsens hovedegenskaper, for eksempel dens tilgjengelighet, fordeler eller risiko, ytelsens utførelse, mengde, sammensetning, spesifikasjoner, tilbehør, opprinnelse, hvordan eller når ytelsen produseres eller ytes, levering, bruk eller egnethet for et formål, resultater som kan forventes ved bruk, tester eller kontroll som er utført på ytelsen, eller ettersalgsservice og klagebehandling,
+  b) ytelsens hovedegenskaper, for eksempel dens tilgjengelighet, fordeler eller risiko, ytelsens utførelse, mengde, sammensetning, miljøegenskaper eller sosiale egenskaper, spesifikasjoner, tilbehør, aspekter knyttet til sirkularitet, som holdbarhet, reparasjonsmuligheter eller mulighet for materialgjenvinning, opprinnelse, hvordan eller når ytelsen produseres eller ytes, levering, bruk eller egnethet for et formål, resultater som kan forventes ved bruk, tester eller kontroll som er utført på ytelsen, eller ettersalgsservice og klagebehandling,
   c) omfanget av den næringsdrivendes forpliktelser, motiver for handelspraksisen og salgsprosessens art, eventuell erklæring eller symbol i forbindelse med direkte eller indirekte sponsing eller godkjenning av den næringsdrivende eller ytelsen,
   d) prisen på ytelsen eller hvordan prisen beregnes, eller eksistensen av en prisfordel,
   e) behovet for service, deler, utskifting eller reparasjoner,
@@ -79,6 +96,7 @@ En handelspraksis er villedende dersom den inneholder uriktige opplysninger og d
   h) den næringsdrivendes forpliktelse til å følge bransjenormer.
 Praksisen anses likevel bare som villedende dersom den er egnet til å påvirke forbrukerne til å treffe en økonomisk beslutning som de ellers ikke ville ha truffet.
 Praksisen anses likevel bare som villedende dersom den er egnet til å påvirke forbrukerne til å treffe en økonomisk beslutning som de ellers ikke ville ha truffet.
+[usikker: LOV-2026-06-19-34]
 
 § 8. Villedende utelatelser
 En handelspraksis er villedende dersom den, i sin konkrete sammenheng og etter en helhetsvurdering, utelater eller skjuler vesentlige opplysninger som forbrukerne ut fra sammenhengen trenger for å kunne ta en informert økonomisk beslutning eller presenterer opplysningene på en uklar, uforståelig, tvetydig eller uhensiktsmessig måte. Ved vurderingen av om opplysninger er utelatt, skal tas i betraktning plass- eller tidsmessige begrensninger ved mediet som brukes til å formidle handelspraksisen, og eventuelle tiltak fra den næringsdrivende for å gjøre opplysningene tilgjengelige for forbrukerne på annen måte.
@@ -90,6 +108,7 @@ Ved oppfordring til kjøp regnes følgende opplysninger som vesentlige hvis de i
   d) for ytelser og transaksjoner som omfattes av angrerett eller avbestillingsrett, opplysninger om at det foreligger en slik rett.
 Det samme gjelder opplysninger om prisen inklusive avgifter, eller, hvis ytelsens art gjør at prisen ikke med rimelighet kan utregnes på forhånd, hvordan prisen beregnes. Der det er relevant, skal alle ytterligere omkostninger vedrørende frakt, levering eller porto oppgis. Hvis omkostningene ikke med rimelighet kan utregnes på forhånd, skal det opplyses om at det kan forekomme slike ytterligere omkostninger.
 Med oppfordring til kjøp menes en kommersiell kommunikasjon som angir ytelsens egenskaper og pris på en egnet måte for den anvendte kommersielle kommunikasjonen og dermed setter forbrukerne i stand til å foreta et kjøp.
+[usikker: LOV-2026-06-19-34]
 
 § 9. Aggressiv handelspraksis
 En handelspraksis er aggressiv dersom den, i sin konkrete sammenheng og etter en helhetsvurdering, ved trakassering, tvang, herunder bruk av fysisk makt, eller utilbørlig påvirkning er egnet til vesentlig å begrense forbrukernes valgmuligheter eller atferd i forbindelse med en ytelse. Med utilbørlig påvirkning menes utnytting av en maktposisjon i forhold til forbrukere for å utøve press, også når det ikke trues med eller brukes fysisk makt, på en måte som vesentlig reduserer forbrukernes evne til å treffe en informert beslutning.
@@ -300,7 +319,7 @@ Ved vurderingen av om pålegg skal gis, skal det blant annet tas hensyn til info
 
 § 43 a. Midlertidig forføyning ved pålegg etter § 43
 Retten treffer pålegg etter § 43 som midlertidig forføyning etter reglene i tvisteloven kapittel 32 og 34, med de tilpasninger som følger av § 43 b og § 43 c. Den som overtrer regelverket etter § 43 første ledd og den som skal gjennomføre pålegget etter § 43 første ledd bokstav a til d, får stilling som saksøkt.
-Begjæring om midlertidig forføyning settes frem skriftlig for Oslo byfogdembete. Begjæringen må angi alle partene. I begjæringen skal det redegjøres for de grunner den bygger på. Dokumenter som påberopes og som saksøkeren er i besittelse av, skal følge med begjæringen.
+Begjæring om midlertidig forføyning settes frem skriftlig for Oslo tingrett. Begjæringen må angi alle partene. I begjæringen skal det redegjøres for de grunner den bygger på. Dokumenter som påberopes og som saksøkeren er i besittelse av, skal følge med begjæringen.
 
 § 43 b. Rettens avgjørelse mv.
 Dersom den som overtrer regelverket etter § 43 første ledd er ukjent eller har ukjent adresse, kan kjennelse som beslutter midlertidig forføyning etter § 43 a første ledd, treffes uten at den som overtrer regelverket innkalles til muntlig forhandling. Meddelelser fra retten til den som overtrer regelverket etter § 43 første ledd kan i så fall unnlates. I tilfeller som nevnt i første punktum kan den som overtrer regelverket etter § 43 første ledd kreve etterfølgende muntlige forhandlinger etter tvisteloven § 32-8.

@@ -1,14 +1,14 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2010-05-28-16
 Kunngjort: 2010-05-28
-Siste endring: 2025-06-20
-Endringslover: LOV-2012-01-20-6, LOV-2013-06-21-82, LOV-2014-06-20-47, LOV-2014-06-20-49, LOV-2015-12-11-98, LOV-2016-04-22-3, LOV-2017-06-21-94, LOV-2018-06-22-81, LOV-2019-03-29-9, LOV-2019-06-21-50, LOV-2020-04-24-33, LOV-2020-12-04-135, LOV-2021-06-11-72, LOV-2021-06-18-97, LOV-2022-02-18-6, LOV-2022-04-29-26, LOV-2025-06-20-96
+Siste endring: 2026-06-19
+Endringslover: LOV-2012-01-20-6, LOV-2013-06-21-82, LOV-2014-06-20-47, LOV-2014-06-20-49, LOV-2015-12-11-98, LOV-2016-04-22-3, LOV-2017-06-21-94, LOV-2018-06-22-81, LOV-2019-03-29-9, LOV-2019-06-21-50, LOV-2020-04-24-33, LOV-2020-12-04-135, LOV-2021-06-11-72, LOV-2021-06-18-97, LOV-2022-02-18-6, LOV-2022-04-29-26, LOV-2025-06-20-96, LOV-2026-06-19-45, LOV-2026-06-19-46, LOV-2026-06-19-49
 
 ---
 
 Lov om behandling av opplysninger i politiet og påtalemyndigheten (politiregisterloven)
 
-IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 18 endringer er ikke satt inn:
   LOV-2013-06-21-82: § 5 første ledd annet punktum nr. 2 nytt annet punktum skal lyde: (§ 5 ledd 1 punktum 2 has no nr 2)
   LOV-2014-06-20-47: I § 40 nr. 2, som endret ved lov 20. januar 2012 nr. 6, erstattes i bokstav g «tvunget» med «tvungent». (not understood)
   LOV-2014-06-20-47: § 40 nr. 6, som endret ved lov 20. januar 2012 nr. 6, skal lyde: (not understood)
@@ -22,6 +22,11 @@ IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2021-06-11-72: § 40 nr. 3 bokstav e–f og ny bokstav g–i skal lyde: (not understood)
   LOV-2021-06-18-97: Lov om barnevern (barnevernsloven) (listed as changed, but no change was read)
   LOV-2025-06-20-96: Lov om dokumentasjon og arkiv (arkivlova) (listed as changed, but no change was read)
+  LOV-2026-06-19-46: § 65 a annet ledd nr. 3 og nytt nr. 4 skal lyde: (no § 65a)
+  LOV-2026-06-19-46: § 65 a annet ledd nr. 3 og nytt nr. 4 skal lyde: (no § 65a)
+  LOV-2026-06-19-46: § 69 første ledd nr. 26 og nytt nr. 27 skal lyde: (§ 69 ledd 1 has no nr 26)
+  LOV-2026-06-19-46: § 69 første ledd nr. 26 og nytt nr. 27 skal lyde: (§ 69 ledd 1 has no nr 26)
+  LOV-2026-06-19-46: Nåværende bokstav g til i blir bokstav f til h. (not understood)
 
 Prop.12 L (2009–2010) og Ot.prp.nr.108 (2008–2009), Innst.139 L (2009–2010), Lovvedtak 38 (2009–2010). Stortingets første og andre gangs behandling hhv. 4. og 11. mars 2010. Fremmet av Justis- og politidepartementet.
 Kapittel 1 Lovens formål, definisjoner og virkeområde
@@ -57,7 +62,7 @@ Loven gjelder for politiets og påtalemyndighetens behandling av opplysninger, m
   2) er del av politiets forvaltningsvirksomhet eller sivile gjøremål.
 Forvaltningsvirksomhet i Politiets sikkerhetstjeneste er likevel omfattet av loven.
 Loven gjelder for militærpolitiets behandling av opplysninger til politimessige formål.
-Loven gjelder elektronisk behandling av opplysninger, og manuell behandling av opplysninger når disse inngår eller skal inngå i et register.
+Loven gjelder elektronisk behandling av opplysninger, og manuell behandling av opplysninger når disse inngår eller skal inngå i et register. Loven gjelder også når opplysninger behandles for testing og utvikling av informasjonssystemer som skal brukes innenfor lovens virkeområde.
 For opplysninger om gjenstand gjelder kapittel 4 og reglene om taushetsplikt i den grad opplysninger omfattes av § 23.
 Loven gjelder også for Svalbard, Jan Mayen og de norske bilandene, med de endringer som Kongen fastsetter av hensyn til de stedlige forhold.
 
@@ -156,7 +161,7 @@ Opplysninger om bruk av systemet skal registreres og lagres i minst 1 år og sle
 § 18. Databehandlerens rådighet over personopplysningene
 En databehandler kan ikke behandle personopplysninger på annen måte enn den som følger av skriftlig avtale eller instruks. Opplysningene kan heller ikke uten slik avtale overlates til andre for lagring eller bearbeidelse.
 I avtalen med den behandlingsansvarlige skal det fremgå at databehandleren plikter å gjennomføre slike sikringstiltak som følger av § 15.
-Den som er ansatt hos, eller utfører tjeneste eller arbeid for databehandler, og som får tilgang til opplysninger som er underlagt taushetsplikt i henhold til denne loven, skal pålegges taushetsplikt etter § 35. En slik plikt skal fremgå av avtalen med den behandlingsansvarlige. Det kan kreves uttømmende og utvidet politiattest av enhver som er ansatt hos eller utfører tjeneste eller arbeid for databehandler. Databehandler plikter å oppgi hvem som får tilgang til de taushetsbelagte opplysningene.
+Den som er ansatt hos, eller utfører tjeneste eller arbeid for databehandler, og som får tilgang til opplysninger som er taushetsbelagt i henhold til denne loven, skal være underlagt taushetsplikt. Omfanget av taushetsplikten skal fremgå av den behandlingsansvarliges avtale med databehandler. Det kan kreves uttømmende og utvidet politiattest av enhver som er ansatt hos eller utfører tjeneste eller arbeid for databehandler. Databehandler plikter på forespørsel å oppgi hvem som får tilgang til de taushetsbelagte opplysningene.
 
 Kapittel 5 Utlevering og tilgang til opplysninger
 
@@ -233,7 +238,7 @@ Kongen gir i forskrift nærmere regler om utlevering av opplysninger til private
 Taushetsplikten er ikke til hinder for at opplysninger brukes for statistisk bearbeiding, utrednings- og planleggingsoppgaver eller i forbindelse med revisjon eller annen form for kontroll.
 
 § 33. Taushetsplikt ved forskning
-Når det finnes rimelig og ikke medfører uforholdmessig ulempe for andre interesser, kan det bestemmes at opplysninger i det enkelte tilfelle gis til bruk for forskning, uten hinder av taushetsplikten i § 23.
+Når det finnes rimelig og ikke medfører uforholdsmessig ulempe for andre interesser, kan det bestemmes at opplysninger i det enkelte tilfelle gis til bruk for forskning uten hinder av taushetsplikten i § 23.
 I straffesaker treffes beslutning etter første ledd av riksadvokaten og for øvrig av Politidirektoratet, eller av Justisdepartementet for så vidt gjelder opplysninger i saker som behandles av Politiets sikkerhetstjeneste.
 Bestemmelsene i forvaltningsloven § 13d annet og tredje ledd og § 13e kommer til anvendelse så langt de passer.
 
@@ -294,7 +299,6 @@ Politiattest som er begrunnet i formål som nevnt i § 37 første ledd nr. 5 kan
        c) bot for lovbrudd med øvre strafferamme på fengsel inntil 6 måneder,
        d) forenklet forelegg,
        e) overføring til behandling i konfliktråd, jf. straffeprosessloven § 71a, eller
-       f) overføring til barneverntjenesten.
   4) Er det i samme reaksjonsileggelse ilagt reaksjoner som er omhandlet både i nr. 2 og 3, kan den samlede reaksjonen angis i attesten.
   5) I ordinær politiattest skal det ikke oppgis reaksjoner som er ilagt ved dom avsagt eller forelegg vedtatt mer enn 3 år før utstedelsen, med mindre annet følger av nr. 6, 7 eller 8. Varig rettighetstap oppgis alltid.
   6) I ordinær politiattest skal det ikke oppgis
@@ -365,7 +369,7 @@ Innsyn etter annet og tredje ledd kan nektes dersom det er nødvendig av hensyn 
 § 50. Sletting, sperring og avlevering av opplysninger som ikke lenger er nødvendige for formålet
 Opplysninger skal ikke lagres lenger enn det som er nødvendig for formålet med behandlingen. Opplysningene skal slettes eller sperres, med mindre de skal oppbevares i henhold til lov 4. desember 1992 nr. 126 om arkiv eller annen lovgivning.
 Den behandlingsansvarlige kan uten hinder av første ledd lagre personopplysninger for historiske, statistiske eller vitenskapelige formål, dersom samfunnets interesse i at opplysninger lagres klart overstiger de ulempene den kan medføre for den enkelte. Opplysningene skal ikke oppbevares på måter som gjør det mulig å identifisere den registrerte lenger enn nødvendig.
-Opplysninger innhentet ved kommunikasjonskontroll som ikke er brukt i saken, skal sperres når saken er avgjort ved rettskraftig dom eller endelig henleggelsesbeslutning. Sperrede opplysninger kan benyttes ved begjæring om gjenåpning, ved gjenopptakelse av etterforskning, eller for å ivareta siktedes legitime interesser. Opplysninger som det etter straffeprosessloven § 216 g ikke er adgang til å beholde, skal slettes så snart som mulig. Bestemmelsen gjelder tilsvarende for opplysninger innhentet etter straffeprosessloven §§ 216 m og 216 o, og for opplysninger innhentet etter straffeprosessloven §§ 202 a og 202 c så langt den passer. Kongen gir i forskrift nærmere regler om sletting og bruk av sperrede opplysninger fra kommunikasjonskontroll.
+Opplysninger innhentet ved kommunikasjonskontroll som ikke er brukt i saken, skal sperres når saken er avgjort ved rettskraftig dom eller endelig henleggelsesbeslutning. Sperrede opplysninger kan benyttes ved begjæring om gjenåpning, ved gjenopptakelse av etterforskning, eller for å ivareta siktedes legitime interesser. Opplysninger som det etter straffeprosessloven § 216 g ikke er adgang til å beholde, skal slettes så snart som mulig. Bestemmelsen gjelder tilsvarende for opplysninger innhentet etter straffeprosessloven §§ 216 m og 216 o, og for opplysninger innhentet etter straffeprosessloven §§ 202 c, 202 e og 202 f så langt den passer. Kongen gir i forskrift nærmere regler om sletting og bruk av sperrede opplysninger fra kommunikasjonskontroll.
 
 § 51. Retting, sperring og sletting av opplysninger med feil eller mangler
 Den behandlingsansvarlige skal av eget tiltak eller på begjæring av den registrerte rette opplysninger som er mangelfulle, og om mulig eller nødvendig supplere eller oppdatere dem. Mangelfulle opplysninger som åpenbart ikke kan ha betydning som dokumentasjon, kan slettes.
@@ -504,7 +508,7 @@ Kongen kan i forskrift gi nærmere regler til gjennomføring av denne lov, herun
   23) ansvarsfordelingen av tilsynsmyndighet etter § 58 mellom Datatilsynet og andre kontrollorganer, som har tilsynsmyndighet fastsatt i lov eller i forskrift gitt i medhold av lov,
   24) saksbehandlingsregler i forbindelse med kontroll etter §§ 59 og 60.
 Kongen kan videre i forskrift gi nærmere regler om behandling av opplysninger som følger av konvensjoner mv. som nevnt i § 22 annet ledd.
-[usikker: LOV-2021-06-11-72]
+[usikker: LOV-2021-06-11-72, LOV-2026-06-19-46]
 
 Kapittel 13 Sluttbestemmelser
 

@@ -1,0 +1,82 @@
+Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
+Lov: LOV-2026-06-19-39
+Kunngjort: 2026-06-19
+Ingen endringer funnet.
+
+---
+
+Lov om endringer i bokføringsloven og enkelte andre lover på finansmarkedsområdet (pliktig digital bokføring og e-fakturering mv.)
+
+Prop. 44 L (2025–2026), Innst. 262 L (2025–2026), Lovvedtak 52 (2025–2026). Stortingets første og andre gangs behandling hhv. 1. og 8. juni 2026. Fremmet av Finansdepartementet.
+Endringer i følgende lover:
+  1) Lov 19. november 2004 nr. 73 om bokføring (bokføringsloven).
+  2) Lov 29. juni 2007 nr. 75 om verdipapirhandel (verdipapirhandelloven).
+  3) Lov 16. desember 2022 nr. 90 om regnskapsførere (regnskapsførerloven).
+  4) Lov 21. juni 2024 nr. 41 om Finanstilsynet (finanstilsynsloven).
+  5) Lov 27. mai 2025 nr. 18 om digital operasjonell motstandsdyktighet i finanssektoren (DORA-loven).
+  6) Lov 6. februar 2026 nr. 2 om folkefinansiering av næringsvirksomhet (folkefinansieringsloven).
+I
+
+I lov 19. november 2004 nr. 73 om bokføring gjøres følgende endringer:
+§ 3 skal lyde:
+§ 7 nytt fjerde ledd skal lyde:
+Bokføring skal skje i et elektronisk regnskapssystem, med mindre departementet i forskrift eller enkeltvedtak har bestemt noe annet. Departementet kan i forskrift fastsette nærmere krav til elektroniske regnskapssystemer.
+§ 10 annet ledd skal lyde:
+Dokumentasjon for salg av varer og tjenester til andre bokføringspliktige skal utstedes i elektronisk fakturaformat, jf. § 3 nr. 3. Dokumentasjon for kjøp av varer og tjenester fra andre bokføringspliktige skal tilsvarende mottas i elektronisk fakturaformat.
+§ 10 annet og tredje ledd blir tredje og nytt fjerde ledd.
+§ 10 fjerde ledd skal lyde:
+Departementet kan i forskrift fastsette ytterligere krav til dokumentasjonens format og kan i forskrift eller enkeltvedtak gjøre unntak fra kravene i annet ledd om elektronisk fakturaformat.
+§ 11 første ledd første punktum skal lyde:
+Ved utarbeidelse av årsregnskap og næringsspesifikasjon skal det foreligge dokumentasjon for alle balanseposter med mindre de er ubetydelige.
+§ 13 annet ledd skal lyde:
+Regnskapsmateriale som nevnt i første ledd nr. 1 til 4 skal oppbevares i Norge i fem år etter regnskapsårets slutt. Regnskapsmateriale som nevnt i første ledd nr. 5 til 8 skal oppbevares i Norge i tre år og seks måneder etter regnskapsårets slutt. Originalt regnskapsmateriale kan erstattes ved overføring av regnskapsinformasjon til andre media hvis muligheten til å etterprøve pliktig regnskapsrapportering i regnskapsmaterialets oppbevaringstid ikke svekkes. Elektronisk faktura, jf. § 3 nr. 3, skal likevel oppbevares i sitt opprinnelige format. Departementet kan i forskrift fastsette nærmere krav til oppbevaringsmedier.
+§ 3. Definisjoner
+I denne lov menes med
+  1) pliktig regnskapsrapportering: årsregnskap og annen rapportering av historiske regnskapsopplysninger til eksterne parter, gitt i skriftlig form til fastsatt tidspunkt og med et forhåndsdefinert innhold, og som er fastsatt i eller med hjemmel i lov. Departementet fastsetter i forskrift hva som er pliktig regnskapsrapportering etter denne loven.
+  2) elektronisk regnskapssystem: programvare eller digitale tjenester som muliggjør produksjon av pliktig regnskapsrapportering, spesifikasjoner og automatisert behandling av elektronisk faktura, og som er innrettet slik at opplysningsplikten kan ivaretas.
+  3) elektronisk faktura: et salgsdokument som kan utstedes, sendes og mottas i et strukturert, elektronisk format, som er egnet for automatisert behandling i regnskapssystemet.
+
+II
+
+I lov 29. juni 2007 nr. 75 om verdipapirhandel skal § 5-9 sjette ledd lyde:
+Dersom det er truffet beslutning om det på en generalforsamling, kan aksjeutsteder bruke elektronisk kommunikasjon når meldinger, varsler, informasjon, dokumenter, underretninger og lignende skal gis til en aksjeeier, med mindre aksjeeieren har reservert seg mot dette. Aksjeutsteder skal klart informere om retten til å reservere seg mot elektronisk kommunikasjon og angi en enkel fremgangsmåte for å reservere seg.
+III
+
+I lov 16. desember 2022 nr. 90 om regnskapsførere gjøres følgende endringer:
+§ 2-3 første ledd nytt fjerde punktum skal lyde:
+Departementet kan i forskrift fastsette at personer fra andre land enn nevnt i dette leddet kan gis godkjenning etter annet eller tredje punktum.
+§ 2-3 annet ledd skal lyde:
+Yrkeskvalifikasjonsloven § 2 tredje ledd om yrkesutøver med yrkeskvalifikasjoner fra tredjeland gjelder ikke for personer fra andre land enn de som er omfattet av regnskapsførerloven § 2-3 første ledd annet og tredje punktum.
+§ 2-3 gjeldende annet ledd blir nytt tredje ledd.
+§ 3-2 annet ledd første punktum skal lyde:
+For revisorer som er godkjent etter revisorloven, likestilles praksis fra revisjonsforetak med praksis fra et regnskapsforetak etter første ledd.
+IV
+
+I lov 21. juni 2024 nr. 41 om Finanstilsynet gjøres følgende endringer:
+§ 1-4 tredje ledd skal lyde:
+Begrensninger i instruksjons- og omgjøringsmyndighet etter første og annet ledd gjelder ikke for Finanstilsynets oppgaver og kompetanse
+  a) som krisehåndteringsmyndighet som nevnt i finansforetaksloven § 20-3
+  b) etter sikkerhetsloven.
+§ 5-1 første ledd skal lyde:
+Klage over vedtak truffet av Finanstilsynet skal behandles av Finanstilsynsklagenemnda. Dette gjelder likevel ikke klage over vedtak
+  a) som nevnt i finansforetaksloven § 20-3 om krisehåndteringsmyndighet
+  b) etter gjeldsinformasjonsloven
+  c) etter sikkerhetsloven.
+§ 5-1 nytt sjette ledd skal lyde:
+For saker der det er tvil om hvilket forvaltningsorgan som er rett klageinstans, kan departementet i forskrift fastsette hvilket forvaltningsorgan som skal behandle klagen.
+V
+
+I lov 27. mai 2025 nr. 18 om digital operasjonell motstandsdyktighet i finanssektoren gjøres følgende endringer:
+§ 2 første ledd bokstav f og ny bokstav g skal lyde:
+  f) morselskap i finanskonsern,
+  g) Norsk naturskadepool.
+§ 3 fjerde ledd skal lyde:
+Departementet kan i forskrift fastsette bestemmelser om trusselbasert penetrasjonstesting (TLPT), herunder om fordeling av oppgaver og ansvar mellom norske myndighetsorganer i henhold til DORA-forordningen artikkel 26. Departementet kan i forskrift også fastsette bestemmelser om fordeling av myndighetsorganers utgifter knyttet til TLPT mellom foretak som pålegges å gjennomføre slik testing, herunder bestemmelser om innkreving og betaling av slike bidrag til kostnadsdekning. Ilagte bidrag er tvangsgrunnlag for utlegg.
+VI
+
+I lov 6. februar 2026 nr. 2 om folkefinansiering av næringsvirksomhet skal § 1-1 første ledd første punktum lyde:
+Forordning (EU) 2020/1503 om europeiske tilbydere av folkefinansieringstjenester til næringsvirksomhet og om endring av forordning (EU) 2017/1129 og direktiv (EU) 2019/1937 (folkefinansieringsforordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31bl, gjelder som lov.
+VII
+
+  1) Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til ulik tid.
+  2) Departementet kan gi overgangsregler.

@@ -1,14 +1,14 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2021-06-18-97
 Kunngjort: 2021-06-18
-Siste endring: 2025-06-20
-Endringslover: LOV-2022-03-25-13, LOV-2022-06-10-35, LOV-2022-06-10-39, LOV-2022-06-17-44, LOV-2022-06-17-45, LOV-2024-06-25-53, LOV-2025-04-25-12, LOV-2025-06-20-39, LOV-2025-06-20-40
+Siste endring: 2026-06-19
+Endringslover: LOV-2022-03-25-13, LOV-2022-06-10-35, LOV-2022-06-10-39, LOV-2022-06-17-44, LOV-2022-06-17-45, LOV-2024-06-25-53, LOV-2025-04-25-12, LOV-2025-06-20-39, LOV-2025-06-20-40, LOV-2026-06-12-22, LOV-2026-06-19-35
 
 ---
 
 Lov om barnevern (barnevernsloven)
 
-IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 17 endringer er ikke satt inn:
   LOV-2022-06-10-35: § 3-3 nytt tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2022-06-10-39: Lov om endringer i friskolelova (nytt navn på loven og oppheving av to godkjenningsgrunnlag) (listed as changed, but no change was read)
   LOV-2022-06-17-45: § 12-11 nåværende tredje til åttende ledd blir fjerde til nytt niende ledd. (not understood)
@@ -17,6 +17,15 @@ IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-2025-06-20-39: § 3-3 tredje ledd skal lyde: (§ 3-3 has no ledd 3)
   LOV-2025-06-20-39: Kapittel 6 overskriften skal lyde: (1 places, no text)
   LOV-2025-06-20-40: § 3-4 tredje ledd skal lyde: (§ 3-4 has text between its ledd)
+  LOV-2026-06-12-22: § 12-11 sjette ledd fjerde punktum skal lyde: (§ 12-11 ledd 6 has no punktum 4)
+  LOV-2026-06-12-22: § 3-3 tredje ledd skal lyde: (1 places, 2 texts)
+  LOV-2026-06-19-35: § 3-2 nytt fjerde punktum skal lyde: (§ 3-2 has no punktum 4)
+  LOV-2026-06-19-35: Nåværende fjerde punktum blir nytt femte punktum. (§ 3-2 has no punktum 4)
+  LOV-2026-06-19-35: § 10-19 andre ledd skal lyde: (§ 10-19 has no ledd 2)
+  LOV-2026-06-19-35: § 13-4 første ledd bokstav e skal lyde: (§ 13-4 ledd 1 has no bokstav o)
+  LOV-2026-06-19-35: § 13-4 første ledd bokstav f skal lyde: (§ 13-4 ledd 1 has no bokstav o)
+  LOV-2026-06-19-35: § 13-4 første ledd bokstav n skal lyde: (§ 13-4 ledd 1 has no bokstav o)
+  LOV-2026-06-19-35: § 13-4 første ledd bokstav o skal lyde: (§ 13-4 ledd 1 has no bokstav o)
 
 Prop.133 L (2020–2021), Innst.625 L (2020–2021), Lovvedtak 173 (2020–2021). Stortingets første og andre gangs behandling hhv. 10. og 14. juni 2021. Fremmet av Barne- og familiedepartementet.
 Følgende lov oppheves:
@@ -66,7 +75,7 @@ Loven skal bidra til at barn og unge får gode og trygge oppvekstvilkår.
 Loven gjelder for barn under 18 år. Tiltak etter § 3-6 kan iverksettes overfor ungdom inntil de har fylt 25 år.
 Loven gjelder for barn som har sitt vanlige bosted i Norge og oppholder seg her. Loven gjelder også for barn som oppholder seg i Norge når barnets vanlige bosted ikke lar seg fastsette. Loven gjelder i tillegg for barn som oppholder seg i Norge og er flyktninger eller internasjonalt fordrevne.
 For barn som oppholder seg i en annen stat og har sitt vanlige bosted i Norge, kan det treffes vedtak om omsorgsovertakelse etter § 5-1 og vedtak om opphold på barnevernsinstitusjon etter § 6-2. Det kan også treffes vedtak om hjelpetiltak etter § 3-1 og pålegg om hjelpetiltak etter § 3-4 når foreldrene oppholder seg i Norge.
-For barn som oppholder seg i Norge, men har sitt vanlige bosted i en annen stat, kan det treffes vedtak om hjelpetiltak etter kapittel 3, vedtak om akuttiltak etter kapittel 4 og vedtak om frivillig opphold i barnevernsinstitusjon etter § 6-1, samt vedtak om opphold på institusjon etter § 6-6 når det er fare for menneskehandel.
+For barn som oppholder seg i Norge, men har sitt vanlige bosted i en annen stat, kan det treffes vedtak om hjelpetiltak etter kapittel 3, vedtak om akuttiltak etter kapittel 4 med unntak av akuttvedtak om utreiseforbud etter § 4-6, vedtak om frivillig opphold i barnevernsinstitusjon etter § 6-1, samt vedtak om opphold på institusjon etter § 6-6 når det er fare for menneskehandel.
 Loven gjelder med de begrensninger som følger av folkeretten.
 Kongen kan gi forskrift om lovens anvendelse på Svalbard.
 
@@ -146,6 +155,7 @@ Departementet kan i forskrift fastsette hvilke krav til kvalitet som skal stille
 
 § 3-2. Fosterhjem, kommunale botiltak med døgnbemanning og barnevernsinstitusjon som frivillig hjelpetiltak
 Barnevernstjenesten kan tilby fosterhjem, kommunale botiltak med døgnbemanning eller institusjon som hjelpetiltak når vilkårene i § 3-1 første ledd er til stede og barnets behov ikke kan ivaretas på annen måte. Barnevernstjenesten kan også tilby opphold i omsorgssenter, jf. kapittel 11. Dersom det må antas at foreldrene i lengre tid ikke vil kunne gi barnet forsvarlig omsorg, må barnevernstjenesten vurdere om det med én gang skal reises sak om omsorgsovertakelse, jf. § 5-1. Bestemmelsen i § 5-3 tredje ledd gjelder så langt den passer.
+[usikker: LOV-2026-06-19-35]
 
 § 3-3. Frivillig opphold i fosterhjem eller barnevernsinstitusjon i en annen stat enn der barnet har sitt vanlige bosted
 Barnevernstjenesten kan tilby et konkret fosterhjem eller en institusjon som hjelpetiltak i en stat som har sluttet seg til konvensjon 19. oktober 1996 om jurisdiksjon, lovvalg, anerkjennelse, fullbyrdelse og samarbeid vedrørende foreldremyndighet og tiltak for beskyttelse av barn dersom følgende vilkår er oppfylt:
@@ -205,7 +215,7 @@ Vedtak kan treffes for inntil tre måneder. Barnevernstjenesten skal i løpet av
 Dersom barnevernstjenesten vurderer det slik at barnet ikke kan flyttes, skal barnevernstjenesten i løpet av seks uker sende begjæring til barneverns- og helsenemnda om omsorgsovertakelse eller annet tiltak. Vedtaket om flytteforbud består til saken er avgjort av nemnda.
 
 § 4-4. Akuttvedtak om opphold i barnevernsinstitusjon
-Barnevernstjenestens leder, lederens stedfortreder eller påtalemyndigheten kan treffe akuttvedtak om opphold i barnevernsinstitusjon dersom barnet har utsatt sin utvikling for alvorlig fare som nevnt i § 6-2. Et slikt vedtak kan treffes bare dersom det er fare for at barnet ellers blir vesentlig skadelidende.
+Barnevernstjenestens leder, lederens stedfortreder eller påtalemyndigheten kan treffe akuttvedtak om opphold i barnevernsinstitusjon dersom barnet har utsatt sin utvikling for alvorlig fare som nevnt i § 6-2. Et slikt vedtak kan treffes bare dersom det er fare for at barnet ellers blir vesentlig skadelidende. Bestemmelsen i § 6-2 fjerde ledd tredje punktum gjelder så langt den passer.
 Dersom det er behov for videre tiltak, skal barnevernstjenesten snarest følge opp akuttvedtaket med en begjæring til barneverns- og helsenemnda om vedtak om opphold i institusjon etter § 6-2. Dersom slik begjæring ikke foreligger innen to uker fra vedtakstidspunktet, faller akuttvedtaket bort.
 Bestemmelsen i § 4-2 fjerde ledd gjelder tilsvarende.
 
@@ -222,9 +232,10 @@ Dersom mindre inngripende tiltak ikke kan skape tilfredsstillende forhold for ba
   b) foreldrene sørger ikke for at et barn som er sykt, har nedsatt funksjonsevne eller er spesielt hjelpetrengende, får dekket sitt særlige behov for behandling og opplæring
   c) barnet blir mishandlet eller utsatt for andre alvorlige overgrep i hjemmet
   d) det er overveiende sannsynlig at barnets helse eller utvikling kan bli alvorlig skadet fordi foreldrene vil være ute av stand til å ta tilstrekkelig ansvar for barnet
-  e) det er overveiende sannsynlig at et barn som ble akuttplassert som nyfødt etter § 4-2, vil komme i en situasjon som nevnt i bokstav a, b, c eller d
+  e) det er overveiende sannsynlig at et barn som var omfattet av et akuttvedtak etter § 4-2 som nyfødt, vil komme i en situasjon som nevnt i bokstav a, b, c eller d.
   f) det er overveiende sannsynlig at flytting av et barn som med foreldrenes samtykke bor utenfor hjemmet, vil føre til en situasjon som nevnt i bokstav a, b, c, eller d
   g) barnet har bodd utenfor hjemmet i mer enn to år med foreldrenes samtykke, og barnet er blitt så knyttet til mennesker og miljøet der det er, at flytting kan føre til alvorlige problemer for barnet.
+Dersom barnet utsetter sin utvikling for alvorlig fare, kan barneverns- og helsenemnda treffe vedtak om opphold i barnevernsinstitusjon etter § 6-2 i tillegg til vedtak om omsorgsovertakelse.
 
 § 5-2. Iverksetting av vedtak om omsorgsovertakelse
 Vedtak om omsorgsovertakelse skal settes i verk så snart som mulig. Vedtaket faller bort dersom det ikke er satt i verk innen seks uker fra vedtakstidspunktet. Nemndlederen kan forlenge fristen når særlige grunner tilsier det.
@@ -298,8 +309,8 @@ Barneverns- og helsenemnda kan vedta at et barn skal plasseres i institusjon ute
   b) ved vedvarende problematisk bruk av rusmidler
   c) ved annen form for utpreget normløs atferd.
 Barnet kan plasseres i inntil fire uker for observasjon, undersøkelse og korttidsbehandling. Dersom det treffes nytt vedtak, kan plasseringstiden forlenges med inntil fire nye uker.
-Dersom barnet har behov for mer langvarig behandling, kan nemnda vedta at barnet skal plasseres i institusjonen i inntil tolv måneder. Barnevernstjenesten skal vurdere vedtaket på nytt senest når barnet har oppholdt seg i institusjonen i seks måneder. Nemnda kan i særlige tilfeller vedta at oppholdet skal forlenges med inntil tolv måneder. Plasseringstiden etter akuttvedtak etter § 4-4 skal inngå i den totale plasseringstiden som gjelder for vedtak etter § 6-2 første og annet ledd.
-Nemnda kan treffe vedtak etter første og annet ledd bare dersom institusjonen er faglig og materielt i stand til å tilby barnet forsvarlig hjelp. Institusjonen skal være godkjent av barne-, ungdoms- og familieetaten til å ta imot barn på grunnlag av vedtak etter denne bestemmelsen. Bestemmelsen i § 5-3 annet ledd gjelder tilsvarende.
+Dersom barnet har behov for mer langvarig behandling, kan nemnda vedta at oppholdet skal gjelde i inntil tolv måneder. Nemnda kan vedta at oppholdet skal forlenges med inntil tolv måneder dersom vilkårene i første ledd fortsatt er til stede. Oppholdstiden etter akuttvedtak etter § 4-4 skal ikke inngå i den totale oppholdstiden som gjelder for vedtak etter denne bestemmelsen.
+Nemnda kan treffe vedtak etter første og annet ledd bare dersom institusjonen er faglig og materielt i stand til å tilby barnet forsvarlig hjelp. Institusjonen skal være godkjent av barne-, ungdoms- og familieetaten til å ta imot barn på grunnlag av vedtak etter denne bestemmelsen. Selv om kravet om slik godkjenning ikke er oppfylt, kan nemnda bestemme at et barn som allerede bor på en institusjon, kan bli boende. Bestemmelsen i § 5-3 annet ledd gjelder tilsvarende.
 Før det blir truffet vedtak etter denne bestemmelsen skal det ha vært vurdert om barnets behov kan ivaretas ved hjelpetiltak etter kapittel 3.
 Barnevernstjenesten kan la være å sette vedtaket i verk dersom forholdene tilsier det. Barnevernstjenesten skal i så fall varsle nemnda. Vedtaket faller bort dersom det ikke er satt i verk innen seks uker.
 
@@ -367,7 +378,7 @@ Barnevernstjenesten kan innvilge mer samvær enn det nemnda har fastsatt etter �
 Kapittel 8. Oppfølging av barn og foreldre
 
 § 8-1. Oppfølging av barn og foreldre etter vedtak om hjelpetiltak
-Etter at et vedtak om hjelpetiltak er iverksatt, skal barnevernstjenesten følge med på hvordan det går med barnet og foreldrene. Barnevernstjenesten skal systematisk og regelmessig vurdere om hjelpen fungerer etter hensikten, om det er behov for nye tiltak, eller om det er grunnlag for omsorgsovertakelse. Dersom foreldrene ønsker det, skal barnevernstjenesten som en del av oppfølgingen formidle kontakt med øvrige hjelpeinstanser.
+Etter at et vedtak om hjelpetiltak er iverksatt, skal barnevernstjenesten følge med på hvordan det går med barnet og foreldrene. Barnevernstjenesten skal systematisk og regelmessig vurdere om hjelpen fungerer etter hensikten, om det er behov for nye tiltak, og om det er grunnlag for omsorgsovertakelse eller vedtak om opphold i barnevernsinstitusjon etter kapittel 6. Dersom foreldrene ønsker det, skal barnevernstjenesten som en del av oppfølgingen formidle kontakt med øvrige hjelpeinstanser.
 Når barnevernstjenesten treffer vedtak om hjelpetiltak, skal den utarbeide en plan for tiltakene og for oppfølgingen av barn og foreldre. Planen skal beskrive hva som er målet med hjelpetiltakene, hva de skal inneholde, og hvor lenge de er ment å vare. Planen skal endres dersom barnets behov tilsier det.
 
 § 8-2. Oppfølging av barn og foreldre etter akuttvedtak
@@ -379,6 +390,7 @@ Når det er truffet et akuttvedtak, skal barnevernstjenesten utarbeide en plan f
 Barnevernstjenesten skal følge opp barnet etter at vedtak om omsorgsovertakelse er iverksatt. Barnevernstjenesten skal følge med på hvordan barnet utvikler seg, og om det får forsvarlig omsorg.
 Barnevernstjenesten skal også følge opp foreldrene etter at vedtak om omsorgsovertakelse er iverksatt. Barnevernstjenesten skal følge med på foreldrenes situasjon og utvikling, og den skal kort tid etter omsorgsovertakelsen kontakte foreldrene og gi dem tilbud om veiledning og oppfølging. Dersom foreldrene ønsker det, skal barnevernstjenesten som en del av oppfølgingen formidle kontakt med øvrige hjelpeinstanser.
 Dersom hensynet til barnet ikke taler mot det, skal barnevernstjenesten legge til rette for at foreldrene kan få tilbake omsorgen for barnet, jf. § 5-7. Barnevernstjenesten skal systematisk og regelmessig vurdere om det er nødvendig å endre tiltaket, eller om vedtak om omsorgsovertakelse kan oppheves.
+Dersom barnet utsetter sin utvikling for alvorlig fare, skal barnevernstjenesten vurdere om det er behov for vedtak om opphold i barnevernsinstitusjon etter kapittel 6.
 Så snart som mulig etter at barneverns- og helsenemnda har truffet vedtak om omsorgsovertakelse, skal barnevernstjenesten utarbeide en plan for barnets omsorgssituasjon og oppfølgingen av barnet og foreldrene. Planen skal blant annet beskrive barnets behov og eventuell oppfølging som kan bidra til at foreldrene kan få tilbake omsorgen for barnet. Planen skal endres dersom barnets behov tilsier det.
 
 § 8-4. Oppfølging av barn og foreldre etter vedtak etter §§ 6-1 og 6-2 om opphold i barnevernsinstitusjon
@@ -449,7 +461,7 @@ Institusjonen kan ikke føre kontroll med barnets korrespondanse. Barnet har ret
 Departementet kan gi forskrift om det nærmere innholdet i barns rettigheter og om gjennomføring av begrensninger etter tredje ledd.
 
 § 10-3. Milde former for fysisk makt ut fra omsorgsansvaret og trygghet og trivsel
-Hvis det er åpenbart nødvendig for å gi barnet forsvarlig omsorg, kan institusjonen benytte milde former for fysisk makt som å holde barnet kortvarig fast eller lede barnet. Slike tiltak kan også benyttes hvis det er åpenbart nødvendig for å ivareta trygghet og trivsel for alle på institusjonen.
+Hvis det er åpenbart nødvendig for å gi barnet forsvarlig omsorg, kan institusjonen benytte milde former for fysisk makt som å holde barnet kortvarig fast eller lede barnet. Slike tiltak kan også benyttes hvis det er åpenbart nødvendig for å ivareta trygghet og trivsel for alle på institusjonen. Dette kan omfatte å nekte barnet å forlate institusjonen, ha besøk eller bruke elektroniske kommunikasjonsmidler og internett for en avgrenset periode om gangen.
 Departementet kan gi forskrift om gjennomføring av milde former for fysisk makt etter bestemmelsen.
 
 § 10-4. Forebygging av tvangsbruk og andre inngrep i personlig integritet
@@ -492,13 +504,23 @@ Når barneverns- og helsenemnda har truffet vedtak om rusmiddeltesting av et bar
 Departementet kan gi forskrift om gjennomføring av rusmiddeltesting.
 
 § 10-11. Inndragning av farlige gjenstander m.m.
-Dersom institusjonen finner tyvegods, farlige gjenstander, rusmidler, skadelige medikamenter og tilhørende brukerutstyr, skal den inndra det. Ulovlige gjenstander, rusmidler eller medikamenter skal overleveres til politiet og tyvegods skal overleveres til politiet eller eieren. Øvrig gjenstander kan tilintetgjøres, oppbevares eller overleveres politiet.
+Barnevernsinstitusjonen kan, dersom det er strengt nødvendig, benytte fysisk makt for å avverge
+  a) akutt fare for skade på barnets eller andre personers liv eller helse
+  b) nært forestående fare for at barnet utsetter eget liv eller egen helse eller andre personers liv eller helse for alvorlig skade
+  c) akutt fare for vesentlig skade på eiendom.
 Departementet kan gi forskrift om gjennomføring av inndragning og håndtering av gjenstander, herunder om overlevering til politiet.
 
-§ 10-12. Tilbakeføring ved rømming
-Hvis barnet forlater institusjonen uten tillatelse eller unnlater å komme tilbake til institusjonen etter fravær, skal institusjonen prøve å bringe barnet frivillig tilbake til institusjonen. Tilbakeføring skal om mulig skje i samarbeid med foreldre og barnevernstjenesten.
-Dersom vedtaket for oppholdet i institusjonen gir adgang til det etter §§ 4-2, 4-4, 4-5, 5-1, 6-2 og 6-6, kan barnevernstjenestens leder dersom det er nødvendig kreve bistand fra politiet til å bringe barnet tilbake til institusjonen mot sin vilje, jf. § 12-10.
-Departementet kan gi forskrift om varsling av barnevernstjeneste og politi, og om samarbeid med andre instanser ved rømming og tilbakeføring.
+§ 10-12. Utvidet adgang til inngrep i barnets rettigheter
+Når barn er i barnevernsinstitusjon etter §§ 4-4, 6-1 eller 6-2 og det er nødvendig ut fra formålet med oppholdet, kan institusjonen treffe vedtak om inngrep
+  a) i barnets bevegelsesfrihet innenfor og utenfor institusjonsområdet, herunder nekte barnet å forlate institusjonsområdet
+  b) om å låse døren til institusjonen for barnet eller kreve at barnet har følge med institusjonsansatte utenfor institusjonen for å gjennomføre vedtak etter bokstav a
+  c) i barnets rett til besøk, herunder nekte barnet besøk
+  d) i barnets bruk av elektroniske kommunikasjonsmidler og tilgang til internett, herunder nekte bruk
+  e) om å inndra elektroniske kommunikasjonsmidler dersom barnet ikke retter seg etter institusjonens vedtak om å nekte bruk etter bokstav d.
+Vedtak om inngrep etter første ledd kan treffes for inntil 14 dager om gangen, og for inntil fire uker om gangen dersom det foreligger særlige grunner. Vedtak om inngrep i bruk av elektroniske kommunikasjonsmidler og tilgang til internett etter første ledd bokstav d og e kan treffes for inntil fire uker fra barnet ankommer institusjonen.
+Når barn er i barnevernsinstitusjon etter §§ 3-2, 4-2 eller 5-1, og det er nødvendig for å gi barnet forsvarlig omsorg og beskyttelse, kan institusjonen treffe vedtak om inngrep etter første ledd bokstav c til e ved begrunnet mistanke om at barnet utsettes for fare eller skade ved besøk eller bruk av elektroniske kommunikasjonsmidler og internett. Vedtak kan treffes for inntil 14 dager om gangen.
+Institusjonen må fortløpende vurdere om vedtaket skal opprettholdes.
+Departementet kan gi forskrift om gjennomføring av vedtak etter bestemmelsen.
 
 § 10-13. Beskyttelsestiltak for barn som er utsatt eller i fare for menneskehandel
 Når det er truffet vedtak etter § 6-6, skal institusjonen iverksette de beskyttelsestiltak som barneverns- og helsenemnda har fastsatt etter § 6-6 annet ledd for å hindre at barnet får kontakt med personer som kan utnytte barnet til menneskehandel.
@@ -524,8 +546,9 @@ Institusjonen skal sørge for at de ansatte får nødvendig faglig veiledning og
 
 § 10-17. Godkjenning av barnevernsinstitusjoner
 Barne-, ungdoms- og familieetaten regionalt skal godkjenne barnevernsinstitusjoner.
-En barnevernsinstitusjon kan godkjennes bare dersom den drives i samsvar med denne loven med forskrifter og ellers drives på en forsvarlig måte. Godkjenningen skal gjelde for bestemte målgrupper.
-Barnevernsinstitusjoner kan bestå av flere institusjonsavdelinger. Dersom en institusjonsavdeling utfører selvstendige faglige og administrative oppgaver, må den ha egen godkjenning.
+Institusjonen skal ha definerte målgrupper og mål for sin faglige virksomhet. Institusjonen skal anvende metoder som er faglig og etisk forsvarlige og tilpasset institusjonens målgrupper og målene for institusjonens virksomhet.
+Institusjonen skal ha en skriftlig plan for sin virksomhet. Planen skal blant annet gi en beskrivelse av institusjonens målgrupper, mål og faglige metoder.
+Institusjonen skal føre internkontroll for å sikre at den drives i samsvar med denne loven med forskrifter og ellers drives på en forsvarlig måte.
 Dersom institusjonen ikke lenger oppfyller vilkårene for godkjenning, skal det treffes vedtak om bortfall av godkjenning.
 Avgjørelser om godkjenning kan påklages til sentralt nivå i barne-, ungdoms- og familieetaten.
 Departementet kan gi forskrift om godkjenningsordningen, om regnskapsføring og om offentlige myndigheters innsyn i regnskapene.
@@ -535,6 +558,7 @@ Barnevernsinstitusjonen kan kartlegge barnets behov under oppholdet. Formålet m
 
 § 10-19. Barnevernstjenestens plikt til å følge opp barn på barnevernsinstitusjon
 Barnevernstjenesten i omsorgskommunen skal følge opp barnet på barnevernsinstitusjonen, jf. kapittel 8. Departementet kan gi forskrift om barnevernstjenestens plikt til å følge opp barnet.
+[usikker: LOV-2026-06-19-35]
 
 § 10-20. Rettigheter og plikter under opphold i sentre for foreldre og barn
 Sentre for foreldre og barn som tilbyr heldøgnstjenester, skal sørge for at familiene får et faglig forsvarlig tilbud. Senteret skal behandle familiene hensynsfullt og slik at den enkeltes integritet blir ivaretatt.
@@ -577,7 +601,7 @@ Når det som følge av et høyt antall ankomster til Norge av personer fordrevet
 Omsorgssenteret skal kartlegge barnets situasjon og behov. Kartleggingen skal danne grunnlag for etterfølgende bosetting i en kommune. Kartleggingen kan oversendes til aktuelle myndigheter uten barnets samtykke.
 
 § 11-5. Rettigheter for barnet og krav til omsorgssenteret
-Loven §§ 10-1 til 10-8, §§ 10-10 til 10-12 og § 10-14, gjelder tilsvarende for omsorgssentre. Det samme gjelder §§ 10-15 til § 10-17.
+Lovens §§ 10-1 til 10-11, 10-12 tredje til femte ledd, 10-14 og 10-16 gjelder tilsvarende for omsorgssentre. Det samme gjelder §§ 10-17 til 10-19.
 
 § 11-6. Ansvar for etablering, drift og oppholdsutgifter
 Barne-, ungdoms- og familieetaten har ansvar for at det etableres og drives omsorgssentre for enslige mindreårige asylsøkere.
@@ -600,7 +624,7 @@ Barnevernstjenesten skal alltid vurdere om foreldrene er part i saken, jf. forva
 Barnevernstjenesten skal informere foreldre med foreldreansvar om alle vedtak som treffes. Lovbestemt taushetsplikt er ikke til hinder for at barnevernstjenesten gir slik informasjon. Barnevernstjenesten kan unnlate å informere foreldre med foreldreansvar om vedtak dersom det kan utsette barnet eller andre personer for fare eller skade. Informasjon om vedtak kan også unnlates i saker der forelderen ikke er tilgjengelig.
 
 § 12-3. Barns partsrettigheter
-Barn som har fylt 15 år, er part i saken. I saker som gjelder tiltak for barn med atferdsvansker eller tiltak for barn som er utsatt for menneskehandel, er barnet alltid part. For å gjøre partsrettigheter gjeldende må barnet forstå hva saken gjelder.
+Barn som har fylt 15 år, er part i saken. I saker som gjelder tiltak for barn som utsetter sin utvikling for fare eller tiltak for barn som er utsatt for menneskehandel, er barnet alltid part. For å gjøre partsrettigheter gjeldende må barnet forstå hva saken gjelder.
 Barneverns- og helsenemnda kan innvilge et barn under 15 år partsrettigheter dersom hensynet til barnet tilsier det.
 
 § 12-4. Barnevernets journalplikt
@@ -643,7 +667,7 @@ Den som skal ansettes som nemndleder i barneverns- og helsenemnda, skal legge fr
 Personer med anmerkning knyttet til lov 22. mai 1902 nr. 10 Almindelig borgerlig straffelov §§ 162, 192, 193, 194, 195, 196, 197, 199, 200 annet ledd, 201 første ledd bokstav c, 201 a, 203, 204 a, 219, 224, 229 annet og tredje straffalternativ, 231, 233 og 268 jf. 267 eller straffeloven 231, 232, 257, 258, 274, 275, 282, 283, 291, 293, 294, 295, 296, 299, 301, 302, 303, 304, 305, 306, 309, 310, 311, 312, 314, 327 eller 328 skal ikke få utføre oppgaver overfor mindreårige. Personer med anmerkning knyttet til andre straffebud skal ikke godkjennes som fosterforeldre eller ta imot barn i avlastningshjem dersom anmerkningen kan skape tvil om hvorvidt de egner seg for oppgaven.
 Det kan innhentes nye eller oppdaterte opplysninger etter at politiattest er utstedt, i samsvar med politiregisterloven § 43.
 Departementet kan gi forskrift til denne bestemmelsen.
-[usikker: LOV-2024-06-25-53]
+[usikker: LOV-2024-06-25-53, LOV-2026-06-12-22]
 
 Kapittel 13. Taushetsplikt, opplysningsplikt og adgang til å gi opplysninger
 
@@ -686,6 +710,7 @@ Adgangen til å pålegge myndighetene å gi taushetsbelagte opplysninger gjelder
 Så langt det er mulig, skal opplysninger innhentes i samarbeid med den saken gjelder, eller slik at vedkommende får kjennskap til at opplysningene innhentes. Sakens parter skal få informasjon om pålegget og hva det innebærer, hvis ikke slik informasjon kan hindre eller vanskeliggjøre at barnevernstjenesten får gitt barnet tilstrekkelig hjelp.
 Også yrkesutøvere i medhold av helsepersonelloven, psykisk helsevernloven, helse- og omsorgstjenesteloven, familievernkontorloven og friskolelova plikter å gi opplysninger etter denne bestemmelsen. Det samme gjelder meklere i ekteskapssaker og private som utfører oppgaver for staten, fylkeskommuner eller kommuner, og de som utfører slike oppgaver på vegne av organisasjoner.
 Myndigheter med ansvar etter denne loven kan uten hinder av taushetsplikt innhente opplysninger fra Folkeregisteret når det er nødvendig for å utføre oppgaver etter denne loven. Sentralmyndigheten for Haagkonvensjonen 1996 kan, uten hinder av taushetsplikt, innhente opplysninger fra Folkeregisteret når det er nødvendig å innhente opplysninger for å motta og formidle henvendelser til og fra utenlandske myndigheter i barnevernssaker som ikke reguleres av Haagkonvensjonen av 1996.
+[usikker: LOV-2026-06-19-35]
 
 § 13-5. Barnevernets opplysningsplikt
 Barnevernstjenesten skal på eget initiativ gi opplysninger til helse- og omsorgstjenesten i kommunen når det er grunn til å tro at en gravid kvinne misbruker rusmidler på en slik måte at det er overveiende sannsynlig at barnet vil bli født med skade, jf. helse- og omsorgstjenesteloven § 10-3. Taushetsplikten er ikke til hinder for at slike opplysninger gis. Barnevernstjenesten plikter å gi slike opplysninger også etter pålegg fra de organene som er ansvarlige for gjennomføringen av helse- og omsorgstjenesteloven.
@@ -804,7 +829,7 @@ Saken kan behandles selv om en privat part uteblir, så lenge parten er innkalt 
 Saker for nemnda skal behandles så hurtig som hensynet til en forsvarlig saksbehandling gjør mulig.
 Nemndlederen kan treffe vedtak etter skriftlig behandling uten å ha gjennomført forhandlingsmøte dersom det er forsvarlig, og partene i saken samtykker til det.
 Nemndlederen kan treffe vedtak etter skriftlig behandling uten å ha gjennomført forhandlingsmøte dersom saken gjelder krav om endring av tidligere vedtak eller dom, pålegg om utredning i senter for foreldre og barn etter § 2-3 eller pålegg om hjelpetiltak etter § 3-4, og nemndlederen finner det ubetenkelig. Vurderingen skal omfatte blant annet sakens tema, vanskelighetsgrad og behovet for fagkyndighet.
-Når vilkårene i andre eller tredje ledd er oppylt, kan det treffes vedtak på grunnlag av en kombinasjon av forhandlingsmøte og skriftlig behandling.
+Når vilkårene i andre eller tredje ledd er oppfylt, kan det treffes vedtak på grunnlag av en kombinasjon av forhandlingsmøte og skriftlig behandling.
 Nemndlederen styrer forhandlingsmøtet og påser at det gjennomføres innenfor de rammene som er fastsatt. For øvrig gjelder tvisteloven § 9-15 tilsvarende så langt den passer.
 
 § 14-17. Møter for lukkede dører
@@ -846,7 +871,7 @@ Nemndlederen kan innhente ytterligere opplysninger når det er nødvendig for å
 Nemndlederen skal gi en kort begrunnelse for avgjørelsen.
 
 § 14-23. Klage på akuttvedtak og vedtak om midlertidig flytteforbud
-De private partene kan påklage akuttvedtak etter § 4-2 første og annet ledd, § 4-4 og § 4-5 og vedtak om midlertidig flytteforbud etter § 4-3. Klagen fremsettes direkte for nemnda.
+De private partene kan påklage akuttvedtak etter § 4-2 første og annet ledd, §§ 4-4, 4-5 og 4-6, vedtak om midlertidig flytteforbud etter § 4-3 og vedtak om midlertidig stans av eller tilsyn under samvær etter § 7-7. Klagen fremsettes direkte for nemnda.
 Klagen behandles av nemndlederen alene. I særlige tilfeller kan nemnda settes som en ordinær nemnd, jf. § 14-3.
 Det skal holdes et møte der partene får mulighet til å redegjøre for sitt syn og til å føre de bevisene som nemndlederen tillater.
 Vedtak i klagesaken skal treffes innen én uke etter at nemnda mottok saken. Dersom klagen er behandlet av en ordinær nemnd, er fristen for å treffe vedtak to uker etter at nemnda mottok saken.
@@ -860,6 +885,13 @@ Domstollovens regler om gjennomføring av forkynning gjelder tilsvarende så lan
 De private partene eller kommunen kan bringe nemndas vedtak inn for tingretten for rettslig prøving etter reglene i tvisteloven kapittel 36. For barns adgang til å kreve rettslig prøving gjelder § 12-3.
 Fristen for å reise søksmål om rettslig prøving er én måned fra den dagen da den som har rett til å reise søksmål, fikk melding om vedtaket. Retten kan gi tillatelse til å reise søksmål selv om søksmålsfristen ikke er overholdt.
 Retten kan legge sakkyndigbevis til grunn bare dersom de har vært vurdert av barnesakkyndig kommisjon, jf. § 12-8. Dette gjelder likevel ikke ved rettslig prøving av akuttvedtak.
+
+§ 14-26. Periodisk kontroll av vedtak etter § 6-2 tredje ledd
+Nemnda skal føre kontroll med et vedtak etter § 6-2 tredje ledd første punktum når det har gått seks måneder fra vedtaket er iverksatt. Nemnda skal også føre kontroll med vedtak om forlengelse etter § 6-2 tredje ledd annet punktum når det har gått seks måneder fra vedtaket ble forlenget.
+Nemnda skal kontrollere om vilkårene for vedtaket fortsatt er til stede og om vedtaket skal bestå, endres eller oppheves.
+Kommunen skal sende begjæring om periodisk kontroll senest når det har gått seks måneder siden vedtaket ble iverksatt. Nemnda skal oppnevne advokat for de private partene, jf. § 14-7.
+Saken skal som hovedregel behandles skriftlig av nemndleder alene, i samsvar med § 14-16 tredje ledd.
+Vedtak i saken skal treffes innen tre uker etter at nemnda mottok saken dersom saken behandles skriftlig av nemndleder alene, og innen fire uker dersom saken behandles på annen måte. Nemndas vedtak kan ikke bringes inn for tingretten for rettslig prøving etter § 14-25. For øvrig gjelder saksbehandlingsreglene i kapittel 14 så langt de passer.
 
 Kapittel 15. Kommunens og barnevernstjenestens ansvar og oppgaver
 

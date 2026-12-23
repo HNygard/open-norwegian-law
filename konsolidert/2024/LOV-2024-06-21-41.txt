@@ -1,8 +1,8 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2024-06-21-41
 Kunngjort: 2024-06-21
-Siste endring: 2025-05-27
-Endringslover: LOV-2025-05-27-18
+Siste endring: 2026-12-18
+Endringslover: LOV-2025-05-27-18, LOV-2026-02-06-2, LOV-2026-06-19-39, LOV-2026-06-19-40, LOV-2026-12-18-83
 
 ---
 
@@ -48,10 +48,11 @@ Finanstilsynet fører etter denne loven tilsyn med:
   p) verdipapirforetak og andre foretak som driver virksomhet i forbindelse med verdipapirhandel, samt med overholdelsen av bestemmelser om verdipapirhandel gitt i eller i medhold av lov
   q) statsautoriserte revisorer og revisjonsselskaper
   r) statsautoriserte regnskapsførere og regnskapselskaper
-  s) filial av utenlandsk kredittinstitusjon for så vidt gjelder virksomhet som drives i Norge
-  t) utenlandske finansforetaks representasjonskontorer i Norge
-  u) andre foretak, når det er fastsatt i eller i medhold av lov
-  v) andre foretak, når det besluttes ved enkeltvedtak i medhold av lov.
+  s) folkefinansieringsforetak
+  t) filial av utenlandsk kredittinstitusjon for så vidt gjelder virksomhet som drives i Norge
+  u) utenlandske finansforetaks representasjonskontorer i Norge
+  v) andre foretak, når det er fastsatt i eller i medhold av lov
+  w) andre foretak, når det besluttes ved enkeltvedtak i medhold av lov.
 Når et foretak som nevnt i første ledd er en del av et konsern, skal det føres tilsyn etter denne loven også med andre foretak i konsernet. Når tilsynsmessige hensyn tilsier det, gjelder dette også den delen av virksomheten til foretakene i konsernet som ikke ellers omfattes av denne loven.
 Tilsyn etter denne loven føres også med utenlandske foretak som tilsvarer foretak som nevnt i første ledd, eller driver virksomhet som tilsvarer virksomhet som nevnt i første ledd, i den utstrekning foretaket driver virksomhet i Norge.
 Regler om foretakene i denne loven får tilsvarende anvendelse overfor fysiske personer som nevnt i første ledd.
@@ -67,7 +68,9 @@ Departementet kan gi nærmere forskrifter om Finanstilsynets virksomhet.
 § 1-4. Begrensninger i instruksjons- og omgjøringsmyndighet
 Finanstilsynet kan ikke instrueres om behandlingen av enkeltsaker, med unntak av saker av prinsipiell eller stor samfunnsmessig betydning. Finanstilsynet skal gis anledning til å uttale seg før beslutning om instruksjon treffes.
 Kongen og departementet kan ikke av eget tiltak omgjøre Finanstilsynets vedtak, jf. forvaltningsloven § 35, med unntak av saker av prinsipiell eller stor samfunnsmessig betydning.
-Begrensninger i instruksjons- og omgjøringsmyndighet etter første og annet ledd gjelder ikke for Finanstilsynets oppgaver og kompetanse som krisehåndteringsmyndighet som nevnt i finansforetaksloven § 20-3.
+Begrensninger i instruksjons- og omgjøringsmyndighet etter første og annet ledd gjelder ikke for Finanstilsynets oppgaver og kompetanse
+  a) som krisehåndteringsmyndighet som nevnt i finansforetaksloven § 20-3
+  b) etter sikkerhetsloven.
 
 Kapittel 2 Organisering av Finanstilsynet
 
@@ -185,11 +188,15 @@ Finanstilsynet kan i forskrift eller ved enkeltvedtak fastsette krav til melding
 Kapittel 5 Klage over Finanstilsynets vedtak
 
 § 5-1. Finanstilsynsklagenemnda
-Klage over vedtak truffet av Finanstilsynet skal behandles av Finanstilsynsklagenemnda. Dette gjelder likevel ikke klage over vedtak som nevnt i finansforetaksloven § 20-3 om krisehåndteringsmyndighet eller klage over vedtak etter gjeldsinformasjonsloven.
+Klage over vedtak truffet av Finanstilsynet skal behandles av Finanstilsynsklagenemnda. Dette gjelder likevel ikke klage over vedtak
+  a) som nevnt i finansforetaksloven § 20-3 om krisehåndteringsmyndighet
+  b) etter gjeldsinformasjonsloven
+  c) etter sikkerhetsloven.
 Finanstilsynsklagenemnda kan ikke instrueres om behandlingen av den enkelte klagesak. Departementets generelle instrukser og instrukser i medhold av § 1-4 første ledd rettet mot Finanstilsynet skal legges til grunn av klagenemnda i dens behandling av klagesaker.
 Departementet behandler klager over vedtak eller avgjørelser som Finanstilsynsklagenemnda treffer i første instans.
 Finanstilsynsklagenemnda kan ikke omgjøre Finanstilsynets vedtak av eget tiltak.
 Departementet kan i forskrift gi regler om Finanstilsynsklagenemndas sammensetning og virksomhet, saksbehandling, sekretariat og finansiering, samt om rapportering om nemndas virksomhet.
+For saker der det er tvil om hvilket forvaltningsorgan som er rett klageinstans, kan departementet i forskrift fastsette hvilket forvaltningsorgan som skal behandle klagen.
 
 § 5-2. Søksmål
 En part som har fått saken sin behandlet av Finanstilsynsklagenemnda, kan ved å reise søksmål mot staten ved Finanstilsynsklagenemnda prøve gyldigheten av vedtaket. Gjelder vedtaket en sak mellom private parter fattet i medhold av verdipapirhandelloven kapittel 6, må søksmål om vedtaket reises mot den andre private parten, og retten kan prøve alle sider av saken. Departementet kan i forskrift gi nærmere regler om hvilke saker som regnes som en sak mellom private parter.
@@ -221,6 +228,16 @@ Departementet kan i forskrift gi regler om Finanstilsynets behandling av saker s
 § 6-4. Straff
 Tillitsvalgte eller ansatte i foretak under tilsyn som forsettlig eller uaktsomt overtrer § 3-1, § 3-2, § 3-3, § 3-4, § 3-5, § 4-1, § 4-2, § 4-4 eller § 4-6 eller bestemmelse eller pålegg gitt med hjemmel i disse bestemmelsene, straffes med bøter eller fengsel inntil 1 år eller begge deler, for så vidt forholdet ikke går inn under noen strengere straffebestemmelse.
 Personer, tillitsvalgte eller ansatte i foretak som forsettlig eller uaktsomt overtrer pålegg gitt med hjemmel i § 4-2 eller § 3-5, straffes som etter første ledd.
+
+§ 6-5. Offentliggjøring av vedtak om administrative sanksjoner mv.
+Finanstilsynet skal i den utstrekning dette ikke vil være i strid med lovbestemt taushetsplikt, offentliggjøre vedtak om forvaltningstiltak eller administrative sanksjoner når det følger av EØS-retten at slik offentliggjøring skal skje.
+Offentliggjøringen skal inneholde opplysninger om
+  a) hvilken bestemmelse som er overtrådt
+  b) arten av overtredelsen
+  c) type sanksjon eller tiltak som er ilagt
+  d) identiteten til den fysiske eller juridiske personen som er ilagt sanksjonen eller tiltaket.
+Offentliggjorte vedtak skal være tilgjengelige på Finanstilsynets nettsted i minst fem år. Dersom offentliggjøringen skjer anonymisert, kan informasjonen beholdes lenger dersom det er nødvendig og forholdsmessig.
+Departementet kan i forskrift gi nærmere regler om offentliggjøring etter denne paragrafen, herunder om tilgjengeliggjøring gjennom European Single Access Point (ESAP).
 
 Kapittel 7 Ikrafttreden og overgangsbestemmelser. Endringer i andre lover
 

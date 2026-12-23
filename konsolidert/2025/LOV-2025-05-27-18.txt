@@ -1,11 +1,15 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2025-05-27-18
 Kunngjort: 2025-05-27
-Ingen endringer funnet.
+Siste endring: 2026-06-19
+Endringslover: LOV-2026-06-19-39
 
 ---
 
 Lov om digital operasjonell motstandsdyktighet i finanssektoren (DORA-loven)
+
+IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
+  LOV-2026-06-19-39: § 3 fjerde ledd skal lyde: (§ 3 has text between its ledd)
 
 Prop. 54 LS (2024–2025), Innst. 265 L (2024–2025), Lovvedtak 54 (2024–2025). Stortingets første og andre gangs behandling hhv. 15. og 20. mai 2025. Fremmet av Finansdepartementet.
 Endringer i følgende lover:
@@ -30,7 +34,8 @@ Departementet kan i forskrift fastsette at bestemmelsene i § 1 helt eller delvi
   c) låneformidlingsforetak,
   d) inkassoforetak,
   e) eiendomsmeglingsforetak,
-  f) morselskap i finanskonsern.
+  f) morselskap i finanskonsern,
+  g) Norsk naturskadepool.
 Departementet kan i forskrift fastsette forenklede krav for foretak nevnt i første ledd i samsvar med relevante bestemmelser i DORA-forordningen.
 
 § 3
@@ -39,6 +44,7 @@ Finanstilsynet er nasjonal tilsynsmyndighet etter DORA-forordningen og fører ti
 Departementet kan i forskrift fastsette utfyllende krav til rapportering, register over IKT-tjenesteavtaler og annen informasjon som foretak omfattet av §§ 1 eller 2 skal gi Finanstilsynet om inngåtte og planlagte avtaler om bruk av tjenester fra IKT-leverandører.
 Departementet kan i forskrift fastsette bestemmelser om rapportering av hendelser og deling av informasjon til andre varslingsmottakere enn Finanstilsynet.
 Departementet kan i forskrift fastsette bestemmelser om trusselbasert penetrasjonstesting (TLPT), herunder om fordeling av oppgaver og ansvar mellom norske myndighetsorgan i henhold til DORA-forordningen artikkel 26.
+[usikker: LOV-2026-06-19-39]
 
 § 4. Overtredelsesgebyr
 Finanstilsynet kan ilegge fysiske personer eller foretak overtredelsesgebyr på inntil 50 millioner kroner ved overtredelse av følgende bestemmelser i DORA-forordningen:

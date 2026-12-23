@@ -1,14 +1,14 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2001-06-15-93
 Kunngjort: 2001-06-15
-Siste endring: 2025-06-20
-Endringslover: LOV-2003-02-28-14, LOV-2003-09-05-92, LOV-2003-12-19-120, LOV-2004-05-07-21, LOV-2006-05-19-16, LOV-2011-06-24-30, LOV-2012-06-22-46, LOV-2012-12-14-86, LOV-2013-06-14-41, LOV-2022-06-10-37, LOV-2025-06-20-62, LOV-2025-06-20-96
+Siste endring: 2026-06-19
+Endringslover: LOV-2003-02-28-14, LOV-2003-09-05-92, LOV-2003-12-19-120, LOV-2004-05-07-21, LOV-2006-05-19-16, LOV-2011-06-24-30, LOV-2012-06-22-46, LOV-2012-12-14-86, LOV-2013-06-14-41, LOV-2022-06-10-37, LOV-2025-06-20-62, LOV-2025-06-20-96, LOV-2026-06-19-41, LOV-2026-06-19-43, LOV-2026-06-19-48
 
 ---
 
 Lov om helseforetak m.m. (helseforetaksloven).
 
-IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 10 endringer er ikke satt inn:
   LOV-2006-05-19-16: § 5 første ledd bokstav a skal lyde: (§ 5 ledd 1 has no bokstav a)
   LOV-2006-05-19-16: § 13 første og andre ledd skal lyde: (§ 13 has no ledd 2)
   LOV-2006-05-19-16: § 13 første og andre ledd skal lyde: (§ 13 has no ledd 2)
@@ -17,6 +17,8 @@ IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-2012-12-14-86: § 19 nytt første og annet ledd skal lyde: (ledd 2 became 4, not 3)
   LOV-2012-12-14-86: § 19 nytt første og annet ledd skal lyde: (ledd 2 became 4, not 3)
   LOV-2012-12-14-86: § 19 annet ledd blir nytt tredje ledd. (ledd 2 became 4, not 3)
+  LOV-2026-06-19-41: § 52 nr. 8 oppheves. (§ 52 has 5 lists)
+  LOV-2026-06-19-48: Lov om endringer i konkursloven mv. (rekonstruksjonsforhandling) (listed as changed, but no change was read)
 
 Ot.prp.nr.66 (2000–2001), Innst.O.nr.118 (2000–2001) og Besl.O.nr.123 (2000–2001). Odels- og lagtingsvedtak hhv. 6. og 12. juni 2001. Fremmet av Sosial- og helsedepartementet.
 Følgende lov oppheves:
@@ -250,7 +252,7 @@ Nærmere regler om meldingens innhold og frist for å forelegge den for departem
 § 35. Pasienters og andre brukeres innflytelse
 Regionalt helseforetak skal sørge for at representanter for pasienter og andre brukere blir hørt i forbindelse med utarbeidelse av plan i henhold til § 34 annet ledd annet punktum.
 Regionalt helseforetak skal sørge for at virksomheter som yter spesialisthelsetjenester og andre tjenester som hører naturlig sammen med dette, etablerer systemer for innhenting av pasienters og andre brukeres erfaringer og synspunkter.
-Regionalt helseforetak skal sørge for at den enkelte pasients utvidede rett til bruk av samisk språk i spesialisthelsetjenesten blir ivaretatt, jf. sameloven § 3-1 nr. 4 og § 3-5.
+Regionalt helseforetak skal sørge for at den enkelte pasients utvidede rett til bruk av samisk språk i spesialisthelsetjenesten blir ivaretatt, jf. sameloven § 3-1 bokstav b og § 3-5.
 
 Kapittel 8 Daglig leder
 
@@ -334,7 +336,7 @@ Kapittel 14 Omdanning
 § 50. Omdanning
 Fylkeskommunal, kommunal og statlig virksomhet eller del av slik virksomhet kan overføres til regionalt helseforetak eller helseforetak ved at eiendeler, rettigheter, herunder offentlige tillatelser, og forpliktelser som er knyttet til virksomheten, overføres som en helhet til foretaket.
 Overføring til foretaket av forpliktelser knyttet til fylkeskommunen, kommunen og staten har frigjørende virkning for denne. Fordringshavere og andre rettighetshavere kan ikke motsette seg overføringen eller gjøre gjeldende at overføringen utgjør en bortfallsgrunn for rettsforholdet.
-Det skal ikke betales dokumentavgift etter § 6 i lov 12. desember 1975 nr. 59 om dokumentavgift, omregistreringsavgift etter § 1 i lov 19. juni 1959 nr. 2 om avgifter vedrørende kjøretøy og båter eller rettsgebyr etter § 21 i lov 17. desember 1982 nr. 86 om rettsgebyr i forbindelse med omdanninger i medhold av denne bestemmelsen.
+Det skal ikke betales rettsgebyr etter tinglysingsloven § 12 b i forbindelse med omdanninger i medhold av denne bestemmelsen.
 Det som er bestemt i paragrafen her, gjelder tilsvarende ved overføring av virksomhet til foretak etter loven her fra heleid fylkeskommunalt, kommunalt og statlig selskap eller foretak.
 Bestemmelsene i paragrafen her gjelder også ved overføring av virksomhet mellom foretak etter loven her. Forrige punktum medfører ingen begrensninger i ansvaret etter § 7.
 
@@ -364,6 +366,7 @@ Nemndas avgjørelse, som treffes ved kjennelse, skal være begrunnet.
 Utgiftene til nemndas virksomhet fastsettes og dekkes av departementet. Departementet kan gi nærmere regler for nemndas virksomhet.
   10) Spørsmål om rettigheter og plikter etter nr. 6 første og annet ledd, kan ikke bringes inn for de alminnelige domstoler før muligheten til å få saken avgjort av nemnd opprettet etter nr. 9 annet ledd, er nyttet.
   11) Klage over beslutninger truffet i medhold av denne loven, gir ikke oppsettende virkning for statens rettigheter og plikter etter nr. 6.
+[usikker: LOV-2026-06-19-41]
 
 § 53. Endring i andre lover
 Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover:

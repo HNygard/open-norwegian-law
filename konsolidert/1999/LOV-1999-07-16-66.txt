@@ -1,14 +1,14 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-1999-07-16-66
 Kunngjort: 1999-07-16
-Siste endring: 2024-06-21
-Endringslover: LOV-2000-04-14-31, LOV-2003-06-20-45, LOV-2006-04-28-11, LOV-2006-06-30-47, LOV-2008-06-27-66, LOV-2009-06-19-41, LOV-2010-06-18-25, LOV-2014-05-09-16, LOV-2014-06-20-47, LOV-2016-04-22-3, LOV-2017-03-31-14, LOV-2018-06-22-78, LOV-2021-06-18-127, LOV-2022-02-18-6, LOV-2024-06-21-47
+Siste endring: 2026-06-12
+Endringslover: LOV-2000-04-14-31, LOV-2003-06-20-45, LOV-2006-04-28-11, LOV-2006-06-30-47, LOV-2008-06-27-66, LOV-2009-06-19-41, LOV-2010-06-18-25, LOV-2014-05-09-16, LOV-2014-06-20-47, LOV-2016-04-22-3, LOV-2017-03-31-14, LOV-2018-06-22-78, LOV-2021-06-18-127, LOV-2022-02-18-6, LOV-2024-06-21-47, LOV-2026-06-12-31
 
 ---
 
 Lov om Schengen informasjonssystem (SIS).
 
-IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 16 endringer er ikke satt inn:
   LOV-2000-04-14-31: Lov om behandling av personopplysninger (personopplysningsloven). (listed as changed, but no change was read)
   LOV-2006-04-28-11: § 12 første ledd ny bokstav b og c skal lyde: (there is a bokstav b already)
   LOV-2006-04-28-11: § 12 første ledd ny bokstav b og c skal lyde: (there is a bokstav b already)
@@ -22,13 +22,25 @@ IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2014-05-09-16: Lov om retting av feil i lovverket m.m. (listed as changed, but no change was read)
   LOV-2018-06-22-78: Lov om endringer i utlendingsloven mv. (utvisning på grunnlag av eksklusjon fra flyktningstatus mv.) (listed as changed, but no change was read)
   LOV-2022-02-18-6: Loven skal lyde: (not understood)
+  LOV-2026-06-12-31: § 8 andre ledd skal lyde: (§ 8 has no ledd 2)
+  LOV-2026-06-12-31: § 12 første ledd nr. 6 og ny nr. 7 skal lyde: (§ 12 ledd 1 has no nr 6)
+  LOV-2026-06-12-31: § 12 første ledd nr. 6 og ny nr. 7 skal lyde: (§ 12 ledd 1 has no nr 6)
 
 Ot.prp.nr.56 (1998–1999), Innst.O.nr.89 (1998–1999), Besl.O.nr.83 (1998–1999). Odels- og lagtingsvedtak hhv. 8. og 15. juni 1999. Fremmet av Justis- og politidepartementet.
 § 1. Gjennomføring av forordninger om Schengen informasjonssystem (SIS)
 Følgende forordninger gjelder som lov:
-  1) Forordning (EU) 2018/1862 om opprettelse, drift og bruk av Schengen-informasjonssystem (SIS) innenfor politisamarbeid og strafferettslig samarbeid (politisamarbeidsforordningen), som endret ved forordning (EU) 2019/818, forordning (EU) 2021/1133 og forordning (EU) 2021/1150
-  2) Forordning (EU) 2018/1861 om opprettelse, drift og bruk av Schengen-informasjonssystem (SIS) på området inn- og utreisekontroll (grensekontrollforordningen), som endret ved forordning (EU) 2019/817, forordning (EU) 2021/1134 og forordning (EU) 2021/1152
-  3) Forordning (EU) 2018/1860 om bruk av Schengen-informasjonssystem i forbindelse med retur av tredjestatsborgere med ulovlig opphold (returforordningen), som endret ved forordning (EU) 2021/1134 og forordning (EU) 2021/1152.
+  1) Forordning (EU) 2018/1862 om opprettelse, drift og bruk av Schengen-informasjonssystem (SIS) innenfor politisamarbeid og strafferettslig samarbeid (politisamarbeidsforordningen), som endret ved
+       - forordning (EU) 2019/818
+       - forordning (EU) 2021/1133
+       - forordning (EU) 2021/1150
+       - forordning (EU) 2022/1190
+  2) Forordning (EU) 2018/1861 om opprettelse, drift og bruk av Schengen-informasjonssystem (SIS) på området inn- og utreisekontroll (grensekontrollforordningen), som endret ved
+       - forordning (EU) 2019/817
+       - forordning (EU) 2021/1134
+       - forordning (EU) 2021/1152
+  3) Forordning (EU) 2018/1860 om bruk av Schengen-informasjonssystem i forbindelse med retur av tredjestatsborgere med ulovlig opphold (returforordningen), som endret ved
+       - forordning (EU) 2021/1134
+       - forordning (EU) 2021/1152.
 
 § 2
 Den nasjonale enhet for bekjempelse av organisert og annen alvorlig kriminalitet (Kripos) skal føre et register som er den norske delen av SIS. Registeret skal kommunisere med det sentrale system og inneholde meldinger som er lagt inn av norske myndigheter. Kripos er registeransvarlig, og skal bl.a. sørge for at opplysninger som legges inn av norske myndigheter i SIS, er korrekte, oppdaterte og registrert på lovlig måte.
@@ -82,10 +94,9 @@ Det er adgang til å registrere
 
 § 8. Vilkår for å registrere opplysninger om personer og kjøretøyer med henblikk på observasjon eller målrettet kontroll
 Det er adgang til å registrere opplysninger om personer eller kjøretøyer med henblikk på observasjon eller målrettet kontroll
-  1) for å bekjempe straffbare handlinger og forebygge trusler mot den offentlige sikkerhet
-       a) når det foreligger konkrete holdepunkter for å anta at vedkommende person planlegger å begå eller begår en alvorlig straffbar handling, eller
-       b) når det ut fra en samlet vurdering av vedkommende person, særlig på grunnlag av tidligere begåtte straffbare handlinger, må antas at vedkommende også i fremtiden vil begå alvorlige straffbare handlinger.
+  1) politisamarbeidsforordningen artikkel 26, 32, 34, 36, 37 a og 40
   2) når det foreligger konkrete holdepunkter for å anta at opplysninger om tilholdssted, reiserute, bestemmelsessted, passasjerer, medbrakte gjenstander eller omstendigheter knyttet til gjenfinning av personen eller kjøretøyet er nødvendig for å forebygge en alvorlig trussel fra vedkommende persons side eller andre alvorlige trusler mot statens indre eller ytre sikkerhet.
+[usikker: LOV-2026-06-12-31]
 
 § 9. Vilkår for å registrere opplysninger om gjenstander
 Det er adgang til å registrere opplysninger om gjenstander som ettersøkes for beslag eller som bevis i en straffesak.
@@ -112,7 +123,7 @@ Følgende myndigheter har tilgang (rett til direkte søk) til SIS:
   b) utlendingsmyndighet med ansvar for behandling av visumsøknader, behandling av tillatelser til opphold, og ellers ved håndheving av utlendingsloven med hensyn til de opplysninger som er lagt inn i medhold av § 7 nr. 2 for å gjennomføre bestemmelsene om personbevegelse i konvensjonen om gjennomføring av Schengenavtalen.
   d) myndighet med ansvar for registrering av motorkjøretøyer har, for å kontrollere om motorkjøretøyer som ønskes registrert er stjålet, på annen måte forsvunnet eller er etterlyst som bevis i straffesaker, tilgang til følgende opplysninger:
 Tilgang til registeret skal kun gis til personer som har fått særskilt bemyndigelse. Brukerne kan bare søke etter de opplysninger som er nødvendige for å ivareta deres oppgaver.
-[usikker: LOV-2006-04-28-11]
+[usikker: LOV-2006-04-28-11, LOV-2026-06-12-31]
 
 § 13. Utlevering av opplysninger fra SIS
 Opplysninger om personer og gjenstander kan etter begjæring utleveres fra registeret til:

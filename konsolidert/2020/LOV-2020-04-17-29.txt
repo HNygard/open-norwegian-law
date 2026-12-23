@@ -1,12 +1,12 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2020-04-17-29
 Kunngjort: 2020-04-17
-Siste endring: 2022-03-04
-Endringslover: LOV-2022-03-04-7
+Siste endring: 2026-12-21
+Endringslover: LOV-2022-03-04-7, LOV-2026-12-21-108
 
 ---
 
-Lov om god handelsskikk i dagligvarekjeden
+Lov om god handelsskikk i dagligvarebransjen
 
 Prop.33 L (2019–2020), Innst.173 L (2019–2020), Lovvedtak 47 (2019–2020). Stortingets første og andre gangs behandling hhv. 12. og 19. mars 2020. Fremmet av Nærings- og fiskeridepartementet.
 Kapittel 1 Innledende bestemmelser
@@ -17,7 +17,7 @@ Loven skal bidra til effektiv bruk av samfunnets ressurser og ivareta forbrukern
 § 2. Virkeområde
 Loven gjelder for forhandlinger og avtaler om leveranser av dagligvarer
   a) som er ment for videresalg til forbrukere gjennom utsalgssteder som har salg av dagligvarer som en vesentlig del av sin virksomhet, eller
-  b) for salg til storhusholdning gjennom en part som også leverer dagligvarer til utsalgssteder som nevnt i bokstav a.
+  b) for salg til storhusholdning, kiosk, bensinstasjoner og servicehandel.
 Loven gjelder ikke salg til forbrukere. Loven gjelder heller ikke forhandlinger og avtaler mellom primærprodusenter og industriaktører.
 Loven gjelder for forhandlinger og avtaler som foretas, har virkning eller er egnet til å ha virkning her i riket.
 
@@ -35,6 +35,15 @@ Dersom den ene parten i god tro har foretatt investeringer eller andre tiltak i 
 § 6. Skriftlighet og klarhet
 Avtaler skal inngås skriftlig og klart beskrive hvilke ytelser partene er forpliktet til å levere. En part kan ikke ensidig endre avtalen.
 
+§ 6 a. Rimelig forhold mellom betalinger og tjenesteleveranser
+Betalinger og rabatter for tjenesteleveranser skal stå i et rimelig forhold til verdien av leveransen og i størst mulig grad følge varen og komme forbrukerne til gode. Med tjenesteleveranser menes distribusjon, felles markedsføring, hylleplass og andre lignende ytelser. Verdien skal fastsettes basert på rimelige og objektive kriterier.
+
+§ 6 b. Vilkår for å gjennomføre visse betalinger
+Med mindre det er skriftlig avtalt, er partene ikke forpliktet til å gjennomføre
+  a) betalinger for dagligvarekjedenes markedsføring av eller reklame for leverandørens produkter,
+  b) betalinger for opplagring, utstilling eller annen presentasjon av leverandørens produkter,
+  c) betalinger som ikke har en direkte sammenheng med salget av en dagligvare eller en annen ytelse.
+
 § 7. Ansvar for svinn og kundereklamasjoner
 Avtalen skal regulere ansvar for svinn og kundereklamasjoner.
 
@@ -42,7 +51,7 @@ Avtalen skal regulere ansvar for svinn og kundereklamasjoner.
 Avtalen skal inneholde frister for varsling av delisting av produkter og for oppsigelse av avtaleforholdet. Delisting skal varsles selv om avtalen ellers fastsetter tidsrom for når delisting kan finne sted. Delisting krever saklig grunn. Delisting skal begrunnes skriftlig når en avtalepart krever det.
 
 § 9. Vern mot etterligninger
-Næringsdrivende i dagligvarebransjen må ikke anvende etterlignende kjennetegn, produkter, kataloger, reklamemidler eller andre frambringelser på slik måte og under slike omstendigheter at det må anses som en urimelig utnyttelse av en annens innsats eller resultater og fører med seg fare for forveksling.
+Dagligvarekjeder som selger egne merkevarer, skal sørge for at det ikke anvendes etterlignende kjennetegn, produkter, kataloger, reklamemidler eller andre frambringelser i strid med markedsføringsloven §§ 25 eller 30.
 
 § 10. Trusler
 Næringsdrivende i dagligvarebransjen må ikke benytte ord og handlinger som er egnet til å fremkalle alvorlig frykt, for eksempel trusler om utilbørlige represalier eller spredning av usann informasjon.
@@ -70,16 +79,16 @@ Dagligvaretilsynet skal gi informasjon om loven og veiledning i enkeltsaker.
 Tilsynet skal av eget tiltak, eller etter henvendelse, søke å påvirke næringsdrivende til å innrette seg etter loven.
 Hvis Dagligvaretilsynet finner at en eller flere av bestemmelsene i §§ 3 til 10 eller tilhørende forskrifter er overtrådt, kan det kreve en skriftlig bekreftelse på at det ulovlige forholdet skal opphøre eller treffe vedtak etter § 15.
 
-§ 15. Vedtak om overtredelse av §§ 3 til 10
-Dersom tiltak etter § 14 annet ledd ikke er tilstrekkelig for å sikre at en eller flere av bestemmelsene i §§ 3 til 10 overholdes, kan Dagligvaretilsynet treffe vedtak om påbud og forbud som er nødvendige for å sikre overholdelse.
-Dagligvaretilsynet kan også treffe vedtak som stadfester at det har skjedd en overtredelse av en eller flere av bestemmelsene i §§ 3 til 10.
+§ 15. Vedtak om overtredelse
+Dersom tiltak etter § 14 andre ledd ikke er tilstrekkelig for å sikre at en eller flere av bestemmelsene i §§ 3 til 10 eller forskrift etter § 20 bokstav b overholdes, kan Konkurransetilsynet treffe vedtak om påbud og forbud som er nødvendige for å sikre overholdelse.
+Konkurransetilsynet kan også treffe vedtak som stadfester at det har skjedd en overtredelse av en eller flere av bestemmelsene i §§ 3 til 10 eller forskrift etter § 20 bokstav b.
 
 § 16. Tvangsmulkt
 For å sikre at pålegg etter § 12 eller vedtak etter § 15 første ledd overholdes, kan det fastsettes tvangsmulkt til staten inntil forholdet er rettet.
 Endelig vedtak om betaling av tvangsmulkt er tvangsgrunnlag for utlegg.
 
 § 17. Vedtak om overtredelsesgebyr
-Dagligvaretilsynet kan ilegge overtredelsesgebyr ved overtredelse av vedtak etter § 15 første ledd.
+Dagligvaretilsynet kan ilegge overtredelsesgebyr ved overtredelse av vedtak etter § 15 første ledd. Overtredelsesgebyret kan utgjøre inntil én prosent av foretakets omsetning.
 Ved avgjørelsen av om det skal ilegges overtredelsesgebyr og ved utmålingen av dette, gjelder forvaltningsloven § 46. I tillegg skal tilsynet legge vekt på mulige skadevirkninger for forbrukerne.
 Endelig vedtak om overtredelsesgebyr er tvangsgrunnlag for utlegg.
 
@@ -95,12 +104,13 @@ Kapittel 4 Avsluttende bestemmelser
 § 20. Forskrifter
 Kongen kan gi forskrifter om
   a) lovens anvendelse på Svalbard, og fastsette særlige regler av hensyn til de stedlige forholdene,
-  b) avgrensning av virkeområdet og presisering av adferdsnormene i §§ 4 til 9,
+  b) avgrensning av virkeområdet og presisering av atferdsnormene i §§ 4 til 9
   c) dagligvaremyndighetenes organisering og saksbehandling,
   d) nærmere regler om opplysningsplikt og gransking,
   e) nærmere regler om ileggelse av tvangsmulkt,
-  f) utmåling av overtredelsesgebyr, og
-  g) innføring av EØS-regelverk om forretningspraksis for dagligvarebransjen.
+  f) utmåling av overtredelsesgebyr,
+  g) innføring av EØS-regelverk om forretningspraksis for dagligvarebransjen,
+  h) etablering av en klageordning for saker etter loven, herunder om organisering og saksbehandling.
 
 § 21. Ikrafttredelse og overgangsregler
 Loven gjelder fra den tid Kongen bestemmer.
