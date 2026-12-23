@@ -1,14 +1,14 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-1993-06-11-101
 Kunngjort: 1993-06-11
-Siste endring: 2025-04-25
-Endringslover: LOV-1994-03-11-3, LOV-1994-06-24-39, LOV-1996-11-22-67, LOV-1997-04-25-24, LOV-1997-06-06-35, LOV-1997-06-13-44, LOV-1998-01-09-5, LOV-1998-10-30-66, LOV-1999-09-03-72, LOV-2000-06-23-54, LOV-2000-12-21-123, LOV-2001-05-04-18, LOV-2001-12-14-98, LOV-2002-08-30-67, LOV-2002-12-13-83, LOV-2002-12-13-85, LOV-2003-06-20-45, LOV-2003-06-20-52, LOV-2003-09-12-93, LOV-2004-01-16-4, LOV-2004-06-11-35, LOV-2005-06-03-35, LOV-2005-06-10-54, LOV-2007-01-26-3, LOV-2007-04-20-15, LOV-2007-06-29-81, LOV-2007-06-29-95, LOV-2008-06-27-71, LOV-2009-06-19-103, LOV-2009-06-19-74, LOV-2010-11-12-58, LOV-2010-12-10-75, LOV-2012-08-10-63, LOV-2013-04-05-11, LOV-2015-02-06-8, LOV-2015-06-19-65, LOV-2015-09-04-91, LOV-2016-06-17-75, LOV-2016-12-16-92, LOV-2017-06-21-103, LOV-2018-06-15-38, LOV-2020-05-20-42, LOV-2020-05-29-60, LOV-2020-12-18-149, LOV-2024-06-25-70, LOV-2025-04-25-12
+Siste endring: 2026-06-19
+Endringslover: LOV-1994-03-11-3, LOV-1994-06-24-39, LOV-1996-11-22-67, LOV-1997-04-25-24, LOV-1997-06-06-35, LOV-1997-06-13-44, LOV-1998-01-09-5, LOV-1998-10-30-66, LOV-1999-09-03-72, LOV-2000-06-23-54, LOV-2000-12-21-123, LOV-2001-05-04-18, LOV-2001-12-14-98, LOV-2002-08-30-67, LOV-2002-12-13-83, LOV-2002-12-13-85, LOV-2003-06-20-45, LOV-2003-06-20-52, LOV-2003-09-12-93, LOV-2004-01-16-4, LOV-2004-06-11-35, LOV-2005-06-03-35, LOV-2005-06-10-54, LOV-2007-01-26-3, LOV-2007-04-20-15, LOV-2007-06-29-81, LOV-2007-06-29-95, LOV-2008-06-27-71, LOV-2009-06-19-103, LOV-2009-06-19-74, LOV-2010-11-12-58, LOV-2010-12-10-75, LOV-2012-08-10-63, LOV-2013-04-05-11, LOV-2015-02-06-8, LOV-2015-06-19-65, LOV-2015-09-04-91, LOV-2016-06-17-75, LOV-2016-12-16-92, LOV-2017-06-21-103, LOV-2018-06-15-38, LOV-2020-05-20-42, LOV-2020-05-29-60, LOV-2020-12-18-149, LOV-2024-06-25-70, LOV-2025-04-25-12, LOV-2026-06-19-45, LOV-2026-06-19-48
 
 ---
 
 Lov av 11. juni 1993 nr. 101 om luftfart (luftfartsloven)
 
-IKKE FULLSTENDIG: 63 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 64 endringer er ikke satt inn:
   LOV-1994-03-11-3: I kapittel III skal nytt avsnitt F med §§ 3-50, 3-51 og 3-52 lyde: (not understood)
   LOV-1996-11-22-67: I følgende bestemmelser skal «bank som eies av staten ved Postverket» endres til «Postbanken BA»: (not understood)
   LOV-1997-06-13-44: 62. I lov 11 juni 1993 nr 101 om luftfart (luftfartsloven) skal § 3-2 første ledd nr 6 lyde: (§ 3-2 has text between its ledd)
@@ -72,6 +72,7 @@ IKKE FULLSTENDIG: 63 endringer er ikke satt inn:
   LOV-2025-04-25-12: § 13 a-4 første ledd tredje punktum oppheves. (no § 13a-4)
   LOV-2025-04-25-12: § 13 a-5 fjerde ledd skal lyde: (no § 13a-5)
   LOV-2025-04-25-12: § 13 a-8 andre ledd skal lyde: (no § 13a-8)
+  LOV-2026-06-19-45: § 3-52 første ledd skal lyde: (no § 3-52)
 
 Ot.prp.nr.84 (1992–1993), Innst.O.nr.123 (1992–1993), Besl.O.nr.135 (1992–1993). Odels- og lagtingsvedtak hhv. 2. og 9. juni 1993. Fremmet av Samferdselsdepartementet.
 Innledende bestemmelser
@@ -292,10 +293,10 @@ En helt eller delvis innfridd pantobligasjon kan etter avtale med hjemmelshavere
 Hvor en pantobligasjon slettes og det senest samtidig registreres en ny pantobligasjon (ombytting), får den nye samme prioritet som den slettede, forutsatt at utstederen har avgitt erklæring om dette og den nye obligasjonen ikke lyder på et større beløp enn den slettede.
 Skadesløsbrev er likestillet med pantobligasjoner i denne paragraf.
 
-§ 3-31. Rettsvern ved konkurs og akkord
+§ 3-31. Rettsvern ved konkurs og rekonstruksjonsforhandling
 For at en frivillig stiftet rett skal ha rettsvern i konkurs, må retten være dagbokført senest dagen før konkursåpningen. Likevel har rettserverv som nevnt i § 3-27 tredje, fjerde og femte ledd rettsvern i konkurs uten hensyn til om og når ervervet er dagbokført.
-Har det vært åpnet forhandling om tvangsakkord under en umiddelbart forutgående gjeldsforhandling, jf. lov om fordringshavernes dekningsrett § 1-4 sjette ledd, må retten være dagbokført senest dagen før åpningen av forhandling om tvangsakkord. Når retten er stiftet med samtykke av gjeldsnemnda, er dog dens rettsvern overfor konkursboet ikke avhengig av registrering.
-For at en frivillig stiftet rett skal ha rettsvern ved tvangsakkord, må retten være dagbokført senest dagen før åpningen av forhandling om tvangsakkord. Unntaket i første ledds annet punktum gjelder tilsvarende.
+Har det vært åpnet konkurs etter en umiddelbart forutgående rekonstruksjonsforhandling, jf. lov om fordringshavernes dekningsrett § 1-4 femte ledd, må retten være dagbokført senest dagen før åpningen av rekonstruksjonsforhandlingen. Når retten er stiftet med samtykke av gjeldsnemnda, er dog dens rettsvern overfor konkursboet ikke avhengig av registrering.
+For at en frivillig stiftet rett skal ha rettsvern ved en rekonstruksjonsforhandling, må retten være dagbokført senest dagen før åpningen av rekonstruksjonsforhandlingen. Unntaket i første ledds annet punktum gjelder tilsvarende.
 
 § 3-32. Prioritet i tilfelle av registreringsfeil m.v.
 Blir et dokument innført på uriktig måte i luftfartøyregisteret, kan det likevel gjøres gjeldende i samsvar med sitt innhold overfor et senere registrert rettserverv.
@@ -323,7 +324,7 @@ Virkningen av registreringen faller ikke bort dersom ny registrering skjer før 
 En heftelse skal slettes av luftfartøyregisteret når det blir registrert bevis for at den er falt bort eller for at den berettigede samtykker i slettelse.
 For at en pantobligasjon som er omsetningsgjeldsbrev, skal kunne slettes, må dokumentet sammen med kvittering eller samtykke leveres inn til registreringsmyndigheten. Er det umulig eller uforholdsmessig vanskelig å få kvittering eller samtykke, kan registreringsmyndigheten, når dokumentet innleveres og det sannsynliggjøres at heftelsen er falt bort eller ikke består, på hjemmelshaverens forlangende kunngjøre en oppfordring til mulige rettighetshavere om å melde seg innen 2 måneder. Melder ingen seg, slettes heftelsen.
 En heftelse som er falt bort ved tvangssalg eller annet salg etter tvangsfullbyrdelsesloven, eller ved salg etter konkursloven § 117a, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres skjøte som viser at heftelsen er falt bort. Tilsvarende gjelder når det godtgjøres at en heftelse er falt bort ved tvangssalg av fartøyet i utlandet, forutsatt at tvangssalget etter norske interlegale rettsregler er bindende for rettighetshaveren.
-En pantheftelse som er falt bort ved tvangsakkord, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres en stadfestelseskjennelse etter konkursloven § 52, jf. § 53, som viser at heftelsen er falt bort.
+En pantheftelse som er falt bort ved en rekonstruksjonsforhandling, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres en stadfestelseskjennelse etter konkursloven § 49, jf. § 56, som viser at heftelsen er falt bort.
 Enhver heftelse som er over 10 år gammel, kan slettes etter oppfordring som nevnt i annet ledds annet punktum når det sannsynliggjøres at den er opphørt.
 Heftelse som registreringsmyndigheten finner er åpenbart opphørt, skal den slette av eget tiltak. Det samme skal gjøres når virkningen av registreringen er bortfalt etter reglene i § 3-34.
 I tilfelle av uriktig slettelse gjelder § 3-32 tilsvarende.
@@ -1288,7 +1289,7 @@ Blir den som har førerrett ilagt straff, kan det i samme dom eller forelegg fas
 Tapet av førerrett fastsettes for minst 2 år dersom rettighetshaver blir ilagt straff for overtredelse av § 6-11 eller § 6-12 tredje ledd.
 Dersom rettighetshaveren tidligere er ilagt straff for overtredelse av § 6-11 eller § 6-12 tredje ledd, og han blir ilagt straff for ny overtredelse av § 6-11 eller § 6-12 tredje ledd som er begått senest 5 år etter at reaksjonen ble fastsatt for den tidligere overtredelsen, skal retten til å føre sertifikatpliktig luftfartøy fratas for alltid.
 Departementet kan gi forskrift med nærmere regler om fastsetting av hvor lenge tap av førerrett skal vare.
-Finner politiet at fører av luftfartøy med skjellig grunn er mistenkt for et straffbart forhold som kan medføre tap av retten til å føre sertifikatpliktig luftfartøy, kan en polititjenestemann midlertidig tilbakekalle førerretten og ta sertifikatet fra ham. Spørsmålet om å opprettholde midlertidig tilbakekall av førerretten og beslaget skal snarest mulig forelegges for en tjenestemann som hører til påtalemyndigheten. Beslutningen skal være skriftlig. Dersom den mistenkte ikke samtykker i det midlertidige tilbakekallet av førerretten og beslaget, må spørsmålet innen 3 uker oversendes tingretten til avgjørelse.
+Finner politiet at fører av luftfartøy med skjellig grunn er mistenkt for et straffbart forhold som kan medføre tap av retten til å føre sertifikatpliktig luftfartøy, kan en polititjenesteperson midlertidig tilbakekalle førerretten og ta sertifikatet fra vedkommende. Spørsmålet om å opprettholde midlertidig tilbakekall av førerretten og beslaget skal snarest mulig forelegges for en tjenestemann som hører til påtalemyndigheten. Beslutningen skal være skriftlig. Dersom den mistenkte ikke samtykker i det midlertidige tilbakekallet av førerretten og beslaget, må spørsmålet innen 3 uker oversendes tingretten til avgjørelse.
 Når tap av førerrett er rettskraftig avgjort eller det er truffet vedtak om midlertidig tilbakekall av retten til å føre luftfartøy og midlertidig beslag av sertifikat, plikter rettighetshaveren straks å levere sertifikatet til politiet.
 
 § 14-33

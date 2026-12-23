@@ -1,7 +1,8 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2025-05-27-20
 Kunngjort: 2025-05-27
-Ingen endringer funnet.
+Siste endring: 2026-12-18
+Endringslover: LOV-2026-06-19-40, LOV-2026-12-18-83
 
 ---
 
@@ -11,13 +12,14 @@ Prop. 55 LS (2024–2025), Innst. 254 L (2024–2025), Lovvedtak 56 (2024–2025
 Endringer i følgende lov:
   - Lov 17. juni 2016 nr. 30 om EØS-finanstilsyn.
 § 1. Kryptoeiendelsforordningen
-EØS-avtalen vedlegg IX nr. 31r forordning (EU) 2023/1114 (om markeder for kryptoeiendeler (krypto-eiendelsforordningen)) gjelder som lov med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning (EU) 2023/1114 om markeder for kryptoeiendeler (kryptoeiendelsforordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31r, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2023/2869.
 Når det i loven her vises til kryptoeiendelsforordningen, menes forordningen slik den er gjennomført i første ledd.
 Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og fastsette bestemmelser i forskrift om meldinger som skal sendes til tilsynsmyndigheten i forbindelse med utsatt offentliggjøring av innsideinformasjon etter kryptoeiendelsforordningen artikkel 88 nr. 3 annet punktum.
 Departementet kan i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.
 
-§ 2. Tilsynsmyndigheten
+§ 2. Tilsynsmyndighet og innsamlingsorgan
 Finanstilsynet fører tilsyn med foretak som har tillatelse til å drive virksomhet i kryptoeiendelsmarkedet etter kryptoeiendelsforordningen del III, IV og V, samt med overholdelsen av reglene som er gitt i eller i medhold av loven her.
+Finanstilsynet er innsamlingsorgan for opplysninger som nevnt i kryptoeiendelsforordningen artikkel 88 nr. 1.
 
 § 3. Kontrollvirksomhet og opplysningsplikt
 Finanstilsynet kan pålegge enhver person å gi opplysninger og utlevere dokumenter som kan være relevante for utførelsen av tilsynets oppgaver etter loven her.
@@ -62,6 +64,7 @@ Departementet kan i forskrift gi nærmere regler om overføring av kontrakter et
 
 § 10. Forbud mot å ha ledelsesfunksjon
 Dersom styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i en kryptoeiendelstjenesteyter har overtrådt eller medvirket til overtredelse av bestemmelser gitt i eller i medhold av loven her, kan Finanstilsynet fatte vedtak om at vedkommende ikke kan ha ledelsesfunksjon i en kryptoeiendelstjenesteyter dersom overtredelsen eller medvirkningen til denne medfører at vedkommende må anses uskikket til å ha slik ledelsesfunksjon.
+Et vedtak etter første ledd kan gis for et tidsrom av inntil fem år.
 Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
 § 11. Administrativ inndragning
@@ -90,7 +93,7 @@ Begjæring om tillatelse etter første ledd fremsettes av Finanstilsynet eller E
 Ved tvangsfullbyrdelse etter kryptoeiendelsforordningen artikkel 133 nr. 3 fører Finanstilsynet kontroll med tvangsgrunnlagets ekthet etter bestemmelsene om tvangsfullbyrdelse i EØS-avtalen artikkel 110.
 
 § 17. Overtredelse av kryptoeiendelsforordningen
-Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av bestemmelsene angitt i kryptoeiendelsforordningen, jf. § 1, artikkel 111 nr. 1 første ledd bokstav a) til e) og forskrifter gitt til utfylling av disse bestemmelsene. Medvirkning til overtredelse av bestemmelsene kan sanksjoneres på samme måte.
+Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av bestemmelsene angitt i kryptoeiendelsforordningen, jf. § 1, artikkel 110a nr. 1, artikkel 111 nr. 1 første ledd bokstav a) til e) og forskrifter gitt til utfylling av disse bestemmelsene. Medvirkning til overtredelse av bestemmelsene kan sanksjoneres på samme måte.
 Første ledd gjelder ikke for overtredelser av reglene om innsidehandel i kryptoeiendelsforordningen artikkel 89.
 Fysiske personer kan ilegges overtredelsesgebyr etter første ledd for forsettlige eller uaktsomme overtredelser. Forvaltningsloven § 46 første ledd gjelder for foretak.
 For foretak kan det fastsettes overtredelsesgebyr på inntil

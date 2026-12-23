@@ -1,7 +1,8 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2024-06-21-40
 Kunngjort: 2024-06-21
-Ingen endringer funnet.
+Siste endring: 2026-12-18
+Endringslover: LOV-2026-06-19-40, LOV-2026-12-18-83
 
 ---
 
@@ -16,7 +17,11 @@ Loven gjelder markedsføring rettet mot ikke-profesjonelle investorer av sammens
 Loven gjelder for virksomhet i Norge og for norske foretaks virksomhet utenfor Norge. Kongen kan i forskrift gi regler om i hvilken utstrekning loven skal gjøres gjeldende for Norges økonomiske sone og for Svalbard, Jan Mayen og bilandene. Finanstilsynet kan i forskrift gjøre unntak fra loven for norske foretaks virksomhet utenfor Norge og utenlandske foretaks virksomhet i Norge.
 
 § 2. Gjennomføring av PRIIPs-forordningen
-EØS-avtalen vedlegg IX nr. 31bg forordning (EU) nr. 1286/2014 om nøkkelinformasjonsdokumenter om sammensatte og forsikringsbaserte investeringsprodukter for ikke-profesjonelle investorer (PRIIPs-forordningen), som endret ved forordning (EU) 2016/2340, forordning (EU) 2019/1156 og forordning (EU) 2021/2259, gjelder som lov med de tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning (EU) nr. 1286/2014 om nøkkelinformasjonsdokumenter om sammensatte og forsikringsbaserte investeringsprodukter for ikke-profesjonelle investorer (PRIIPs-forordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31bg, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
+  - forordning (EU) 2016/2340
+  - forordning (EU) 2019/1156
+  - forordning (EU) 2021/2259
+  - forordning (EU) 2023/2869
 Departementet kan i forskrift gi nærmere regler til utfylling av loven, herunder om utarbeidelse av nøkkelinformasjon, om plikten til å gjøre nøkkelinformasjon tilgjengelig og om klage- og tvisteløsningsordninger.
 Departementet kan i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.
 
@@ -28,8 +33,8 @@ I denne loven forstås med:
 § 4. Språk
 Nøkkelinformasjonsdokument som distribueres i Norge, skal være på norsk. Departementet kan gjøre unntak fra kravet i første punktum ved forskrift.
 
-§ 5. Tilsyn
-Finanstilsynet fører tilsyn med overholdelse av bestemmelsene gitt i eller i medhold av denne loven. Finanstilsynsloven kommer til anvendelse.
+§ 5. Tilsynsmyndighet og innsamlingsorgan
+Finanstilsynet fører tilsyn med overholdelse av bestemmelsene gitt i eller i medhold av denne loven. Finanstilsynsloven kommer til anvendelse. Finanstilsynet er innsamlingsorgan for opplysninger som nevnt i PRIIPs-forordningen artikkel 5 nr. 1.
 
 § 6. Administrative tiltak
 Finanstilsynet kan suspendere eller forby markedsføring av et investeringsprodukt hvis bestemmelsene angitt i § 7 første ledd er overtrådt.
@@ -37,23 +42,28 @@ Finanstilsynet kan også forby at nøkkelinformasjon gjøres tilgjengelig for ik
 Finanstilsynet kan pålegge produsent, rådgiver eller selger av et investeringsprodukt å opplyse ikke-profesjonelle investorer om pålegg eller sanksjon som er ilagt av Finanstilsynet, og om hvordan investoren kan inngi klage mot foretaket, herunder til hvilken klagenemnd det kan rettes et eventuelt krav mot foretaket.
 
 § 7. Overtredelsesgebyr
-Finanstilsynet kan ilegge fysiske eller juridiske personer overtredelsesgebyr dersom vedkommende eller noen som har handlet på vegne av vedkommende juridiske person, forsettlig eller uaktsomt har overtrådt PRIIPs-forordningen artikkel 5 nr. 1, artikkel 6, artikkel 7, artikkel 8 nr. 1 til 3, artikkel 9, artikkel 10 nr. 1, artikkel 13 nr. 1, 3 og 4, artikkel 14 eller artikkel 19. Overtredelsesgebyr kan også ilegges den som ikke etterkommer Finanstilsynets pålegg. I forskrift som gis i medhold av loven, kan det fastsettes at den som forsettlig eller uaktsomt overtrer forskriften, kan ilegges overtredelsesgebyr.
+Finanstilsynet kan ilegge fysiske eller juridiske personer overtredelsesgebyr dersom vedkommende eller noen som har handlet på vegne av vedkommende juridiske person, forsettlig eller uaktsomt har overtrådt PRIIPs-forordningen artikkel 5 nr. 1, artikkel 6, artikkel 7, artikkel 8 nr. 1 til 3, artikkel 9, artikkel 10 nr. 1, artikkel 13 nr. 1, 3 og 4, artikkel 14, artikkel 19 eller artikkel 29a nr. 1. I forskrift som gis i medhold av loven, kan det fastsettes at den som forsettlig eller uaktsomt overtrer forskriften, kan ilegges overtredelsesgebyr.
 Medvirkning til overtredelse av bestemmelsene som nevnt i første ledd kan sanksjoneres på samme måte.
 Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen er opphørt. Fristen avbrytes ved at Finanstilsynet gir forhåndsvarsel eller fatter vedtak om overtredelsesgebyr.
 Departementet fastsetter de øvre grensene for overtredelsesgebyr for fysiske og juridiske personer i forskrift. Departementet kan i forskrift gi utfyllende regler til bestemmelsene i denne paragrafen, herunder regler om kvalifisert skyldkrav som vilkår for å ilegge overtredelsesgebyr, nærmere regler om foreldelse og regler om renter ved forsinket betaling av overtredelsesgebyr.
 
-§ 8. Straff
+§ 8. Forbud mot å ha ledelsesfunksjon
+Finanstilsynet kan treffe vedtak om at styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i foretak med tillatelse til å drive virksomhet som omfattes av loven, ikke kan ha ledelsesfunksjon i slike foretak dersom vedkommende må anses uskikket til dette på grunn av overtredelse eller medvirkning til overtredelse av bestemmelser gitt i eller i medhold av loven her.
+Et vedtak etter første ledd kan gis med varighet på inntil fem år.
+Departementet kan i forskrift gi regler som utfyller reglene i paragrafen her.
+
+§ 9. Straff
 Med bøter eller fengsel inntil ett år straffes den som forsettlig eller uaktsomt overtrer bestemmelser som angitt i § 7 første ledd.
 
-§ 9. Taushetsplikt
+§ 10. Taushetsplikt
 Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om identiteten til personer som har gitt meldinger, tips eller liknende opplysninger om overtredelser av loven og tilhørende forskrifter, og om andre opplysninger som kan gjøre identiteten kjent, med mindre bruk av opplysningene er nødvendig som ledd i ytterligere undersøkelser av overtredelsen eller etterfølgende rettsforfølgning av saken. Taushetsplikten etter første punktum gjelder også identiteten til den fysiske personen opplysningene gjelder. Taushetsplikten gjelder også overfor sakens parter og deres representanter.
 Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om opplysninger som omhandler sanksjoner og andre tiltak som knytter seg til overtredelse av regler i loven her, eller forskrifter i medhold av loven, dersom offentliggjøring av opplysningene kan skape alvorlig uro på finansmarkedene eller påføre de berørte parter uforholdsmessig stor skade. Forvaltningsloven § 13, §§ 13 b til 13 e og § 13 g gjelder ikke for opplysninger som nevnt i første punktum.
 Departementet kan i forskrift gi regler som utfyller reglene i første og annet ledd.
 
-§ 10. Ikrafttredelse og overgangsregler
+§ 11. Ikrafttredelse og overgangsregler
 Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelser til forskjellig tid. Departementet kan gi overgangsregler.
 
-§ 11. Endringer i andre lover
+§ 12. Endringer i andre lover
 Fra den tid Kongen bestemmer gjøres følgende endringer i andre lover:
 1. I lov 25. november 2011 nr. 44 om verdipapirfond gjøres følgende endringer:
 § 8-3 overskriften skal lyde:

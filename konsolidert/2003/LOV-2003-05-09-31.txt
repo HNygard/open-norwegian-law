@@ -1,15 +1,16 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2003-05-09-31
 Kunngjort: 2003-05-09
-Siste endring: 2006-05-19
-Endringslover: LOV-2006-05-19-16
+Siste endring: 2026-06-19
+Endringslover: LOV-2006-05-19-16, LOV-2026-06-19-36
 
 ---
 
 Lov om rett til miljøinformasjon og deltakelse i offentlige beslutningsprosesser av betydning for miljøet (miljøinformasjonsloven).
 
-IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
   LOV-2006-05-19-16: Lov om rett til innsyn i dokument i offentleg verksemd (offentleglova). (listed as changed, but no change was read)
+  LOV-2026-06-19-36: § 13 andre ledd femte punktum skal lyde: (§ 13 ledd 2 has no punktum 5)
 
 Ot.prp.nr.116 (2001–2002), Innst.O.nr.60 (2002–2003) og Besl.O.nr.65 (2002–2003). Odels- og lagtingsvedtak hhv. 13. og 27. februar 2003. Fremmet av Miljøverndepartementet.
 Endringer i følgende lover:
@@ -51,7 +52,7 @@ Bestemmelsene i kapittel 3 kommer til anvendelse på offentlige organer. Med off
 Bestemmelsene i kapittel 4 kommer til anvendelse på all annen offentlig eller privat virksomhet, herunder næringsvirksomhet og annen organisert virksomhet.
 
 § 6. Betaling
-Det er ikke adgang til å ta betaling for den miljøinformasjon som noen har rett til å få utlevert etter loven her, med mindre annet er bestemt i forskrift fastsatt i medhold av denne loven eller offentlighetsloven § 8.
+Det er ikke adgang til å ta betaling for miljøinformasjon som noen har rett til å få utlevert etter loven her, med mindre annet er bestemt i forskrift fastsatt i medhold av denne loven, offentleglova eller dataforvaltningsloven.
 
 § 7. Forskrifter til loven
 Kongen kan i forskrift gi utfyllende bestemmelser til loven, herunder regler om betaling for miljøinformasjon og om kompetansen til og saksbehandlingen for Klagenemnda for miljøinformasjon.
@@ -93,6 +94,7 @@ Informasjonen skal være dekkende og forståelig i forhold til det informasjonsb
 Den som mottar et krav om miljøinformasjon, skal avgjøre dette og utlevere informasjonen snarest mulig og senest innen femten virkedager etter at kravet er mottatt. Dersom mengden av informasjon eller informasjonens karakter gjør det uforholdsmessig byrdefullt å utlevere den innen femten virkedager, skal den senest være kommet fram til informasjonssøker innen to måneder. Det skal snarest mulig og senest innen femten virkedager etter at kravet er mottatt, informeres om årsaken til forlengelsen og om når en avgjørelse kan ventes å foreligge. Foreløpig svar kan unnlates dersom det må anses åpenbart unødvendig.
 Dersom et krav om miljøinformasjon avslås, skal forvaltningsorganet vise til den bestemmelsen som er grunnlag for avslaget, gi en kort begrunnelse for avslaget, opplyse om adgang og frist for å kreve nærmere begrunnelse, og opplyse om klageadgang og klagefrist. Avslag skal gis skriftlig.
 Informasjonssøkeren kan innen tre uker fra vedtaket ble mottatt, kreve å få en nærmere begrunnelse for de vurderingene som ligger til grunn for avslaget. Begrunnelsen skal gis snarest mulig og senest innen ti virkedager etter at kravet om nærmere begrunnelse er mottatt. Begrunnelsen skal gis skriftlig dersom informasjonssøkeren ber om det.
+[usikker: LOV-2026-06-19-36]
 
 § 14. Identifikasjon av opplysninger som det er av konkurransemessig betydning å hemmeligholde og særskilte regler om saksbehandling
 Offentlig organ kan kreve at den som gir informasjon til organet, eller som et krav om miljøinformasjon berører, skal identifisere hvilken del av informasjonen som det er av konkurransemessig betydning å hemmeligholde, og gi en begrunnelse for dette.

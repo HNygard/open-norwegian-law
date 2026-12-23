@@ -1,14 +1,14 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2005-06-10-44
 Kunngjort: 2005-06-10
-Siste endring: 2022-04-08
-Endringslover: LOV-2006-06-16-32, LOV-2006-06-30-40, LOV-2007-06-15-29, LOV-2007-06-29-75, LOV-2007-06-29-81, LOV-2007-12-21-129, LOV-2008-03-14-6, LOV-2008-06-27-62, LOV-2008-06-27-65, LOV-2008-12-19-106, LOV-2009-01-16-5, LOV-2009-06-19-46, LOV-2009-06-19-48, LOV-2009-06-19-59, LOV-2009-06-19-60, LOV-2009-06-19-74, LOV-2010-06-04-20, LOV-2010-12-17-84, LOV-2012-06-22-35, LOV-2014-06-20-28, LOV-2014-06-20-29, LOV-2014-12-19-81, LOV-2015-04-10-17, LOV-2015-06-19-65, LOV-2015-12-04-96, LOV-2019-12-13-79, LOV-2021-12-22-163, LOV-2021-12-22-164, LOV-2022-04-08-20
+Siste endring: 2026-06-19
+Endringslover: LOV-2006-06-16-32, LOV-2006-06-30-40, LOV-2007-06-15-29, LOV-2007-06-29-75, LOV-2007-06-29-81, LOV-2007-12-21-129, LOV-2008-03-14-6, LOV-2008-06-27-62, LOV-2008-06-27-65, LOV-2008-12-19-106, LOV-2009-01-16-5, LOV-2009-06-19-46, LOV-2009-06-19-48, LOV-2009-06-19-59, LOV-2009-06-19-60, LOV-2009-06-19-74, LOV-2010-06-04-20, LOV-2010-12-17-84, LOV-2012-06-22-35, LOV-2014-06-20-28, LOV-2014-06-20-29, LOV-2014-12-19-81, LOV-2015-04-10-17, LOV-2015-06-19-65, LOV-2015-12-04-96, LOV-2019-12-13-79, LOV-2021-12-22-163, LOV-2021-12-22-164, LOV-2022-04-08-20, LOV-2026-05-07-16, LOV-2026-06-19-40
 
 ---
 
 Lov om forsikringsvirksomhet (forsikringsvirksomhetsloven)
 
-IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
   LOV-2006-06-16-32: § 17-3 nr. 4 skal lyde: (1 places, 1 texts)
   LOV-2006-06-30-40: Nytt kapittel 10A skal lyde: (there is a § 10A already)
   LOV-2007-06-15-29: § 10A-1 tredje ledd nytt annet punktum skal lyde: (no § 10a-1)
@@ -33,6 +33,18 @@ IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
   LOV-2022-04-08-20: § 2-6 annet ledd skal lyde: (no § 2-6)
   LOV-2022-04-08-20: § 2-7 skal lyde: (no § 2-7)
   LOV-2022-04-08-20: § 2-11 annet ledd skal lyde: (no § 2-11)
+  LOV-2026-05-07-16: § 3-11 femte ledd nytt annet punktum skal lyde: (no § 3-11)
+  LOV-2026-05-07-16: § 3-13 annet ledd første punktum skal lyde: (no § 3-13)
+  LOV-2026-05-07-16: § 3-19 fjerde ledd skal lyde: (no § 3-19)
+  LOV-2026-05-07-16: Nåværende fjerde ledd blir nytt femte ledd. (no § 3-19)
+  LOV-2026-05-07-16: § 6-3 annet ledd nytt tredje punktum skal lyde: (§ 6-3 ledd 2 has no punktum 3)
+  LOV-2026-05-07-16: § 6-7 tredje ledd nytt tredje punktum skal lyde: (§ 6-7 has no ledd 3)
+  LOV-2026-05-07-16: § 6-7 fjerde ledd første punktum skal lyde: (§ 6-7 has no ledd 4)
+  LOV-2026-05-07-16: § 6-10 tredje ledd annet punktum skal lyde: (no § 6-10)
+  LOV-2026-05-07-16: § 6-13 tredje ledd nytt tredje punktum skal lyde: (no § 6-13)
+  LOV-2026-05-07-16: § 6-14 fjerde ledd tredje punktum skal lyde: (no § 6-14)
+  LOV-2026-05-07-16: Nåværende tredje punktum blir nytt fjerde punktum. (no § 6-14)
+  LOV-2026-06-19-40: Kapittel 9 overskriften skal lyde: (1 places, no text)
 
 Ot.prp.nr.68 (2004–2005), Innst.O.nr.92 (2004–2005) og Besl.O.nr.84 (2004–2005). Odels- og lagtingsvedtak hhv. 24. mai og 8. juni 2005. Fremmet av Finansdepartementet.
 Følgende lov oppheves:
@@ -159,6 +171,11 @@ Kongen gir nærmere regler om overdragelse i henhold til første ledd, herunder 
   d) offentliggjøring av overdragelse.
 Denne bestemmelsens første og annet ledd gjelder tilsvarende for overdragelse av forsikringsportefølje fra filial av forsikringsselskap med hovedsete i annet enn EØS-stat til forsikringsselskap etablert i Norge eller i annen EØS-stat.
 [usikker: LOV-2015-12-04-96]
+
+§ 3-19 a. Betinget egenkapitalbidrag for kontraktsfastsatte forpliktelser
+Hvis avkastningen tilordnet en kontrakt i kollektivporteføljen i et år er negativ eller ikke er stor nok til å dekke det årlige kravet til økning i premiereserven etter premieberegningsgrunnlaget, og kravet heller ikke kan oppfylles ved bruk av bufferfond tilordnet kontrakten, kan kravet oppfylles ved betinget egenkapitalbidrag fra foretaket.
+For kontrakter som har fått tilført betinget egenkapitalbidrag, skal foretaket benytte hele eller deler av tilført avkastning utover tilordning i samsvar med beregningsgrunnlaget for kontrakten til økning av premiereserven og tilsvarende reduksjon av betinget egenkapitalbidrag.
+Ved gjenkjøp eller opphør av kontrakten skal egenkapitalbidraget anses som tilført med endelig virkning.
 
 § 3-24. Pensjonsoversikt til medlemmer i kollektive pensjonsordninger
 Foretak som tilbyr kollektive pensjonsordninger, skal hvert år utarbeide et kortfattet dokument med nøkkelinformasjon for hvert medlem. Tittelen på dokumentet må inneholde ordet «pensjonsoversikt».
@@ -307,6 +324,7 @@ Kongen kan fastsette:
   b) regler om beregningsgrunnlaget,
   c) hva som skal anses som ansvarlig kapital,
   d) annen prosentsats enn nevnt i første ledd for å bringe norske bestemmelser i samsvar med internasjonale standarder.
+[usikker: LOV-2026-05-07-16]
 
 § 6-4. Krav til solvensmarginkapital
 Et forsikringsselskap skal til enhver tid ha en kapital som er tilstrekkelig til å dekke solvensmarginen for selskapets samlede virksomhet.
@@ -325,6 +343,7 @@ Finner Kredittilsynet at et forsikringsselskap har plassert sin kapital i strid 
 § 6-7. Forsikringsvilkår
 En ytelsesbasert pensjonsordnings midler omfatter premiereserve til sikring av opptjent pensjon, herunder premiereserve for uføre- og etterlatteytelser, samt tilleggsavsetninger eller bufferfond, pensjonistenes overskuddsfond og premiefondet.
 Kredittilsynet skal føre kontroll for å påse at de forsikringsvilkår som benyttes er i samsvar med første ledd. Kredittilsynet kan forby bruk av vilkår som Kredittilsynet finner å være ubetryggende eller urimelige.
+[usikker: LOV-2026-05-07-16]
 
 § 6-8. Gjenforsikring
 Et forsikringsselskap skal til enhver tid ha gjenforsikring som er betryggende sett i forhold til selskapets risikoeksponering og dets økonomiske stilling.

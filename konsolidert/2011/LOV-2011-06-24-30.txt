@@ -1,8 +1,8 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2011-06-24-30
 Kunngjort: 2011-06-24
-Siste endring: 2025-06-20
-Endringslover: LOV-2012-06-22-46, LOV-2013-04-05-12, LOV-2013-06-07-29, LOV-2013-06-21-79, LOV-2013-06-21-82, LOV-2015-06-19-65, LOV-2016-05-20-10, LOV-2016-06-17-45, LOV-2016-06-17-49, LOV-2017-06-02-34, LOV-2017-06-16-46, LOV-2017-06-16-53, LOV-2017-06-16-55, LOV-2017-06-16-63, LOV-2017-12-15-107, LOV-2018-06-22-76, LOV-2018-06-22-83, LOV-2018-12-20-113, LOV-2019-06-21-45, LOV-2020-06-19-78, LOV-2021-05-07-31, LOV-2021-05-07-34, LOV-2021-06-11-78, LOV-2021-06-18-117, LOV-2021-06-18-118, LOV-2021-06-18-120, LOV-2021-06-18-127, LOV-2021-06-18-97, LOV-2022-05-20-29, LOV-2022-06-10-35, LOV-2022-06-10-37, LOV-2022-11-25-86, LOV-2022-12-20-121, LOV-2024-05-03-20, LOV-2024-06-25-53, LOV-2025-04-25-13, LOV-2025-06-20-67, LOV-2025-06-20-72, LOV-2025-06-20-74, LOV-2025-06-20-83
+Siste endring: 2026-06-19
+Endringslover: LOV-2012-06-22-46, LOV-2013-04-05-12, LOV-2013-06-07-29, LOV-2013-06-21-79, LOV-2013-06-21-82, LOV-2015-06-19-65, LOV-2016-05-20-10, LOV-2016-06-17-45, LOV-2016-06-17-49, LOV-2017-06-02-34, LOV-2017-06-16-46, LOV-2017-06-16-53, LOV-2017-06-16-55, LOV-2017-06-16-63, LOV-2017-12-15-107, LOV-2018-06-22-76, LOV-2018-06-22-83, LOV-2018-12-20-113, LOV-2019-06-21-45, LOV-2020-06-19-78, LOV-2021-05-07-31, LOV-2021-05-07-34, LOV-2021-06-11-78, LOV-2021-06-18-117, LOV-2021-06-18-118, LOV-2021-06-18-120, LOV-2021-06-18-127, LOV-2021-06-18-97, LOV-2022-05-20-29, LOV-2022-06-10-35, LOV-2022-06-10-37, LOV-2022-11-25-86, LOV-2022-12-20-121, LOV-2024-05-03-20, LOV-2024-06-25-53, LOV-2025-04-25-13, LOV-2025-06-20-67, LOV-2025-06-20-72, LOV-2025-06-20-74, LOV-2025-06-20-83, LOV-2026-01-23-1, LOV-2026-05-12-18, LOV-2026-06-12-22, LOV-2026-06-19-42, LOV-2026-06-19-43
 
 ---
 
@@ -168,6 +168,8 @@ Kommunen skal ha tilbud om personlig assistanse etter § 3-2 første ledd nr. 6 
 
 § 3-9. Helse- og omsorgstjenester for innsatte i fengsler i kriminalomsorgen
 I de kommunene hvor det ligger fengsler i kriminalomsorgen skal kommunen ha tilbud om helse- og omsorgstjenester for de innsatte.
+Innsatte i sikkerhetscelle skal ha tilsyn av helsepersonell minst én gang per døgn.
+Innsatte i sikkerhetsseng skal ha tilsyn av helsepersonell snarest mulig etter at tiltaket er iverksatt, og videre minst én gang per døgn.
 
 § 3-10. Pasienters og brukeres innflytelse og samarbeid med frivillige organisasjoner
 Kommunen skal sørge for at representanter for pasienter og brukere blir hørt ved utformingen av kommunens helse- og omsorgstjeneste.
@@ -214,7 +216,7 @@ Kommunen skal ha en eller flere kommuneleger som skal utføre de oppgaver kommun
 Kommunelegen skal være medisinskfaglig rådgiver for kommunen.
 
 § 5-6. Brukerrom
-Brukerromsordninger etablert i medhold av brukerromsloven er å anse som en kommunal helse- og omsorgstjeneste. Kommunen avgjør om den vil etablere en brukerromsordning. Kommunen kan ikke inngå avtale med private om drift av brukerromsordning.
+Brukerromsordninger etablert i medhold av brukerromsloven er å anse som en kommunal helse- og omsorgstjeneste. Kommunen avgjør om den vil etablere en brukerromsordning. Kommunen kan ikke inngå avtale med andre private enn ideelle organisasjoner om drift av brukerromsordning.
 
 § 5-7. Registrering av meldinger
 Kommunen skal motta og registrere meldinger om helsepersonell i kommunen.
@@ -226,9 +228,6 @@ Pålegg etter denne bestemmelsen skal være saklig begrunnet og ikke omfatte fle
 
 § 5-9. Opplysningsplikt til Statens helsetilsyn og Fylkesmannen
 Bestemmelsene i helsetilsynsloven § 7 om plikt til å gi tilsynsmyndigheten opplysninger og adgang til virksomheten på anmodning, og adgang til å gi tilsynsmyndigheten opplysninger av eget tiltak uten hinder av taushetsplikt, gjelder for enhver som utfører tjeneste eller arbeid som angår helse- og omsorgstjenester som omfattes av denne loven.
-
-§ 5-10. Journal- og informasjonssystemer
-Kommunen og virksomhet som har avtale med kommunen om å yte helse- og omsorgstjenester, skal sørge for at journal- og informasjonssystemene i virksomheten er forsvarlige. De skal ta hensyn til behovet for effektiv elektronisk samhandling ved anskaffelse og videreutvikling av sine journal- og informasjonssystemer.
 
 Kapittel 6 Samarbeid mellom kommuner og regionale helseforetak mv.
 
@@ -1233,7 +1232,7 @@ I de kommunene hvor det ligger utlendingsinternat skal kommunen ha tilbud om hel
 Kommunen skal ha tilbud om nødvendige helse- og omsorgstjenester for barn som er plassert utenfor hjemmet etter barnevernsloven.
 
 § 3-9 c. Rådgivende enhet for russaker
-Kommunen skal ha en rådgivende enhet for russaker. Denne enheten skal ha ansvaret for å møte personer når oppmøte for enheten er satt som vilkår for en bestemt strafferettslig reaksjon, inkludert gjennomføre ruskontroll etter straffeloven § 37 første ledd bokstav d dersom det er satt som vilkår. Enheten skal også ha ansvar for å møte personer som er henvist til enheten etter politiloven § 9 a.
+Kommunen skal ha en rådgivende enhet for russaker. Denne enheten skal ha ansvaret for å møte personer når oppmøte for enheten er satt som vilkår for en bestemt strafferettslig reaksjon. Enheten skal også ha ansvar for å møte personer som er henvist til enheten etter politiloven § 9 a.
 Departementet kan gi nærmere forskrifter om den rådgivende enheten, blant annet om organisering og tjenestens innhold, inkludert formidling til og samhandling med andre tjenester og om kommunens behandling av opplysninger i slike saker.
 
 § 4-2 a. Om informasjon
@@ -1241,6 +1240,9 @@ Kommunen skal sørge for at det gis slik informasjon som pasient og bruker har r
 Kommunen eller andre som yter tjenester etter loven her, har plikt til å besvare henvendelser om kvalitet og pasientsikkerhet fra pasienter og brukere, eller den som opptrer på vegne av pasienten eller brukeren. Bestemmelsen gjelder også henvendelser om kvalitet og pasientsikkerhet fra nærmeste pårørende til en avdød pasient eller bruker eller fra nærmeste pårørende til en pasient eller bruker over 18 år som mangler beslutningskompetanse etter pasient- og brukerrettighetsloven § 4-3 annet ledd.
 Henvendelser om kvalitet og pasientsikkerhet skal besvares på egnet måte og oppfylle krav til informasjon etter pasient- og brukerrettighetsloven kapittel 3.
 Departementet kan gi forskrift om det nærmere innhold i informasjonsplikten etter første ledd.
+
+§ 4-2 b. Om medvirkning
+Kommunen eller andre som yter tjenester etter loven her, skal sørge for at pasienten eller brukeren får medvirke ved gjennomføring av helse- og omsorgstjenester etter pasient- og brukerrettighetsloven § 3-1.
 
 § 5-4 a. Konsekvenser av anmerkninger på en politiattest
 Den som har vedtatt forelegg eller er dømt for overtredelser av straffeloven 1902 §§ 192, 193, 194, 195, 196, 197, 199, 200 annet ledd, 201 første ledd bokstav c, 203 eller 204 a eller straffeloven 2005 §§ 291, 293, 294, 295, 296, 299, 301, 302, 303, 304, 305, 309, 310, 311, 312 og 314, er utelukket fra å yte helse- og omsorgstjenester til barn eller personer med utviklingshemming.

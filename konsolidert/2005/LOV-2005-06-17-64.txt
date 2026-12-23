@@ -1,14 +1,14 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2005-06-17-64
 Kunngjort: 2005-06-17
-Siste endring: 2025-06-20
-Endringslover: LOV-2006-06-16-20, LOV-2008-08-08-73, LOV-2008-12-19-119, LOV-2009-06-19-93, LOV-2010-06-18-26, LOV-2011-06-24-30, LOV-2012-06-22-54, LOV-2013-06-21-99, LOV-2016-06-17-65, LOV-2016-06-17-66, LOV-2017-06-16-63, LOV-2017-06-21-98, LOV-2018-03-16-1, LOV-2018-04-20-5, LOV-2018-06-08-29, LOV-2018-06-22-64, LOV-2018-06-22-83, LOV-2018-06-22-85, LOV-2020-05-26-52, LOV-2020-06-19-91, LOV-2020-12-18-155, LOV-2021-05-07-34, LOV-2021-06-11-78, LOV-2021-06-11-80, LOV-2021-06-18-127, LOV-2021-06-18-97, LOV-2022-06-10-35, LOV-2022-06-10-39, LOV-2022-06-10-40, LOV-2024-06-14-35, LOV-2024-06-25-53, LOV-2025-06-20-100, LOV-2025-06-20-39, LOV-2025-06-20-98
+Siste endring: 2026-12-21
+Endringslover: LOV-2006-06-16-20, LOV-2008-08-08-73, LOV-2008-12-19-119, LOV-2009-06-19-93, LOV-2010-06-18-26, LOV-2011-06-24-30, LOV-2012-06-22-54, LOV-2013-06-21-99, LOV-2016-06-17-65, LOV-2016-06-17-66, LOV-2017-06-16-63, LOV-2017-06-21-98, LOV-2018-03-16-1, LOV-2018-04-20-5, LOV-2018-06-08-29, LOV-2018-06-22-64, LOV-2018-06-22-83, LOV-2018-06-22-85, LOV-2020-05-26-52, LOV-2020-06-19-91, LOV-2020-12-18-155, LOV-2021-05-07-34, LOV-2021-06-11-78, LOV-2021-06-11-80, LOV-2021-06-18-127, LOV-2021-06-18-97, LOV-2022-06-10-35, LOV-2022-06-10-39, LOV-2022-06-10-40, LOV-2024-06-14-35, LOV-2024-06-25-53, LOV-2025-06-20-100, LOV-2025-06-20-39, LOV-2025-06-20-98, LOV-2026-06-12-22, LOV-2026-06-19-59, LOV-2026-12-21-97
 
 ---
 
 Lov om barnehager (barnehageloven).
 
-IKKE FULLSTENDIG: 69 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 74 endringer er ikke satt inn:
   LOV-2016-06-17-65: § 9 b skal lyde: (no § 9b)
   LOV-2016-06-17-65: Nytt kapittel V A med nye §§ 19 a til 19 h skal lyde: (the chapter's text does not start with its heading)
   LOV-2017-06-16-63: I lov 17. juni 2005 nr. 64 om barnehager skal i kapittel V A ny § 19 i lyde: (no chapter VA)
@@ -78,6 +78,11 @@ IKKE FULLSTENDIG: 69 endringer er ikke satt inn:
   LOV-2025-06-20-100: § 30 andre ledd skal lyde: (no § 30)
   LOV-2025-06-20-100: § 49 skal lyde: (no § 49)
   LOV-2025-06-20-100: § 51 første ledd skal lyde: (no § 51)
+  LOV-2026-06-12-22: § 19 fjerde ledd skal lyde: (§ 19 has no ledd 4)
+  LOV-2026-06-19-59: § 24 nytt fjerde ledd skal lyde: (§ 24 has no ledd 4)
+  LOV-2026-06-19-59: § 25 nytt tredje ledd skal lyde: (§ 25 has no ledd 3)
+  LOV-2026-12-21-97: § 25 tredje ledd skal lyde: (§ 25 has no ledd 3)
+  LOV-2026-12-21-97: Nåværende tredje ledd blir nytt fjerde ledd. (§ 25 has no ledd 3)
 
 Ot.prp.nr.72 (2004–2005), Innst.O.nr.117 (2004–2005) og Besl.O.nr.112 (2004–2005). Odels- og lagtingsvedtak hhv. 10. og 14. juni 2005. Fremmet av Barne- og familiedepartementet.
 Følgende lover oppheves:
@@ -150,7 +155,7 @@ Hver private barnehage skal være et selvstendig rettssubjekt.
 Kommunale og private barnehager skal være registrert med eget organisasjonsnummer i Enhetsregisteret.
 Første ledd gjelder ikke for åpne barnehager og ikke for eiere som alene, sammen med nærstående eller selskap i samme konsern eier
   a) ordinære barnehager med til sammen færre enn tretti barn, eller
-  b) familiebarnehager med til sammen færre enn ti barn.
+  b) familiebarnehager med til sammen inntil ti barn
 Departementet kan gi forskrift om unntak fra kravet i første ledd i særlige tilfeller.
 
 § 7 b. Krav til samlet barnehageanlegg
@@ -241,6 +246,7 @@ Dersom noen bruker klesplagg i strid med forbudet, skal barnehageeieren eller ko
 Private barnehager med etableringsgodkjenning etter § 14 har rett til tilskudd. Kommunen skal gi tilskudd til private barnehager som har rett til tilskudd etter første punktum, og som har driftsgodkjenning etter § 14 a.
 Kommunen skal gi tilskudd til private barnehager som hadde rett til tilskudd da § 14 om etableringsgodkjenning trådte i kraft. Retten til tilskudd etter første punktum faller bort dersom barnehagedriften ikke er startet opp innen 1. juni 2031 eller barnehagedriften legges ned.
 Regler om tilskudd til private barnehager skal særlig legge til rette for likebehandling av private og kommunale barnehagetilbud, forutsigbarhet for private barnehager, en mangfoldig barnehagestruktur og effektiv ressursbruk.
+[usikker: LOV-2026-06-12-22]
 
 § 19 a. Driftstilskudd til private barnehager
 Kommunen skal gi grunntilskudd til private barnehager som har rett til tilskudd etter § 19 første eller andre ledd. Grunntilskuddet skal beregnes ut fra ordinære driftsutgifter i kommunale barnehager, fratrukket administrasjonsutgifter, pensjonsutgifter, arbeidsgiveravgift på pensjonsutgifter og utgifter som dekkes av andre tilskudd enn rammetilskuddet til kommunen og pålagte kommunale egenandeler knyttet til slike tilskudd. Grunnlaget for beregningen er det siste tilgjengelige kommuneregnskapet.
@@ -315,7 +321,7 @@ Barnehagens personale har plikt til å gjennomgå tuberkulosekontroll i henhold 
 
 § 23 a. Forbud mot annen virksomhet
 Barnehagen skal ikke drive eller eie annen virksomhet i samme rettssubjekt som barnehagen.
-Barnehagen kan likevel drive eller eie tilleggsvirksomhet som er nært knyttet til barnehagevirksomheten og utgjør en mindre del av den totale virksomheten. Departementet kan gi forskrift om hvilken tilleggsvirksomhet som er tillatt og krav til regnskap, revisjon, rapportering og dokumentasjon.
+Barnehagen kan likevel drive eller eie tilleggsvirksomhet som er nært knyttet til barnehagevirksomheten og utgjør en mindre del av den totale virksomheten. Forbudet i første ledd er heller ikke til hinder for at elever som går første trinn i en skole godkjent etter privatskolelova § 2-1, mottar opplæring etter privatskolelova i en barnehage dersom dette er i tråd med skolens godkjente læreplan etter privatskolelova § 2-3 første ledd. Departementet kan gi forskrift om hvilken tilleggsvirksomhet som er tillatt etter første punktum og krav til regnskap, revisjon, rapportering og dokumentasjon for tilleggsvirksomhet etter første og andre punktum.
 Første og andre ledd gjelder ikke for barnehager som er unntatt fra kravet om å være et selvstendig rettssubjekt etter § 7 a tredje ledd eller forskrift gitt i medhold av § 7 a fjerde ledd.
 
 § 23 b. Låneopptak i private barnehager
@@ -328,11 +334,11 @@ Barnehagen skal melde fra til kommunen og Utdanningsdirektoratet ved nedleggelse
 § 24. Øvingsopplæring
 Barnehagens eier plikter å stille barnehagen til disposisjon for øvingsopplæring for studenter som tar barnehagelærerutdanning.
 Barnehagens styrer og pedagogiske ledere plikter å veilede studenter i slik øvingsopplæring.
-[usikker: LOV-2020-06-19-91]
+[usikker: LOV-2020-06-19-91, LOV-2026-06-19-59]
 
 § 25. Lovens anvendelse på Svalbard
 Kongen kan gi forskrift om lovens anvendelse på Svalbard og kan fastsette særlige regler under hensyn til de stedlige forhold.
-[usikker: LOV-2020-06-19-91, LOV-2025-06-20-100]
+[usikker: LOV-2020-06-19-91, LOV-2025-06-20-100, LOV-2026-06-19-59, LOV-2026-12-21-97]
 
 Kapittel X Tilsyn
 

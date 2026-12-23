@@ -1,15 +1,19 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2020-11-20-128
 Kunngjort: 2020-11-20
-Siste endring: 2024-06-21
-Endringslover: LOV-2024-06-21-41, LOV-2024-06-21-42
+Siste endring: 2026-12-18
+Endringslover: LOV-2024-06-21-41, LOV-2024-06-21-42, LOV-2026-06-19-40, LOV-2026-12-18-79, LOV-2026-12-18-83
 
 ---
 
 Lov om revisjon og revisorer (revisorloven)
 
-IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
   LOV-2024-06-21-42: Overskriften til kapittel 9 skal lyde: (1 places, no text)
+  LOV-2026-12-18-79: § 9-7 a tredje ledd bokstav c skal lyde: (no § 9-7a)
+  LOV-2026-12-18-79: § 9-7 a fjerde ledd skal lyde: (no § 9-7a)
+  LOV-2026-12-18-79: Nåværende § 9-7 a fjerde og femte ledd blir femte og nytt sjette ledd. (no § 9-7a)
+  LOV-2026-12-18-79: Nåværende § 9-7 a fjerde og femte ledd blir femte og nytt sjette ledd. (no § 9-7a)
 
 Prop.37 LS (2019–2020), Innst.34 L (2020–2021), Lovvedtak 14 (2020–2021). Stortingets første og andre gangs behandling hhv. 5. og 10. november 2020. Fremmet av Finansdepartementet.
 Følgende lov oppheves:
@@ -197,6 +201,14 @@ Revisor- og attestantregisteret skal inneholde følgende opplysninger om revisjo
   h) navn og adresse på medlemmer og varamedlemmer i styret og på daglig leder
   i) navn og adresse på aksjeeiere eller deltakere i revisjonsselskap.
 
+§ 6-5. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+Finanstilsynet skal sørge for at informasjon som omfattes av § 6-1 sendes til European Single Access Point (ESAP) i et datauttrekkbart format.
+Innsendingen skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:
+  a) navn og, hvis tilgjengelig, LEI (Legal Entity Identifier) på den statsautoriserte revisoren eller revisjonsselskapet som informasjonen gjelder
+  b) informasjonskategori
+  c) en indikasjon på om informasjonen inneholder personopplysninger.
+Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadatainnsendingen skal omfatte, datastruktur og plikt til å bruke elektronisk segl.
+
 Kapittel 7 Organisasjon og kvalitetsstyring
 
 § 7-1. Organisering av virksomheten og kvalitetsstyring
@@ -281,7 +293,7 @@ Revisor er allmennhetens tillitsperson ved utførelse av lovfestet revisjon. Rev
 
 § 9-2. Forberedelse og fortsettelse av revisjonsoppdraget
 Før et revisjonsforetak påtar seg et oppdrag om lovfestet revisjon skal revisjonsforetaket be den revidertes forrige revisor opplyse om det foreligger forhold som tilsier at en ny revisor ikke bør påta seg oppdraget. Den forrige revisoren skal uten hinder av taushetsplikten gi opplysninger som nevnt og opplyse om begrunnelsen for sin fratreden. Opplysningene skal gis skriftlig hvis revisjonsforetaket ber om det.
-Før et revisjonsforetak påtar seg eller fortsetter en lovfestet revisjon av et foretak som ikke er et lite foretak etter regnskapsloven § 1-6, skal det vurderes om revisjonsforetaket har nødvendig tilgang på kompetente personer, tid og ressurser til å utføre revisjonen og om den oppdragsansvarlige revisoren har nødvendig godkjenning. Ved lovfestet revisjon av foretak av allmenn interesse skal revisor i tillegg vurdere de forholdene som er angitt i revisjonsforordningen artikkel 6.
+Før et revisjonsforetak påtar seg eller fortsetter en lovfestet revisjon av et foretak som ikke er et lite foretak etter regnskapsloven § 1-5, eller påtar seg eller fortsetter attestasjon av pliktig bærekraftsrapportering etter regnskapsloven § 2-3, skal det vurderes om revisjonsforetaket har nødvendig tilgang på kompetente personer, tid og ressurser til å utføre oppdraget og om den oppdragsansvarlige revisoren har nødvendig godkjenning. Ved lovfestet revisjon av foretak av allmenn interesse skal revisor i tillegg vurdere de forholdene som er angitt i revisjonsforordningen artikkel 6.
 
 § 9-3. Oppdragsansvarlig revisor
 Et revisjonsselskap skal utpeke én statsautorisert revisor som oppdragsansvarlig revisor for hvert oppdrag om lovfestet revisjon. Sikring av revisjonskvalitet, uavhengighet og kompetanse skal være de viktigste kriteriene for utpekingen. Revisjonsselskapet skal sørge for at den oppdragsansvarlige revisoren har tilgang på tilstrekkelige ressurser og personer med nødvendig kompetanse til å utføre sine oppgaver på en forsvarlig måte, herunder kompetanse om gjeldende lovkrav for virksomheten.
@@ -372,8 +384,9 @@ Erstatningsansvar etter første ledd kan lempes når retten under hensyn til ska
 Kapittel 12 Særlige plikter ved revisjon av foretak av allmenn interesse
 
 § 12-1. Gjennomføring av revisjonsforordningen
-EØS-avtalen vedlegg XXII (forordning (EU) nr. 537/2014 om særlige plikter ved revisjon av foretak av allmenn interesse og opphevelse av kommisjonsbeslutning 2005/909/EF, med tilpasninger til EØS-avtalen) (revisjonsforordningen) gjelder som lov med de endringer og tillegg som følger av protokoll 1 til avtalen og avtalen for øvrig.
+Forordning (EU) nr. 537/2014 om særlige plikter ved revisjon av foretak av allmenn interesse og opphevelse av kommisjonsbeslutning 2005/909/EF (revisjonsforordningen), som inntatt i EØS-avtalen vedlegg XXII nr. 10j, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av direktiv (EU) 2022/246443 og forordning (EU) 2023/2869.
 Når det i loven her vises til revisjonsforordningen, menes forordningen slik den til enhver tid er gjennomført og endret etter første eller tredje ledd.
+Finanstilsynet er innsamlingsorgan etter forordningen som nevnt i første ledd.
 Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.
 
 § 12-2. Nasjonal tilsynsmyndighet
@@ -395,7 +408,7 @@ Finanstilsynet skal avregistrere revisjonsforetaket hvis vilkårene for registre
 Departementet kan i forskrift pålegge meldeplikt og fastsette krav til melding for revisjonsforetak som er hjemmehørende i et land utenfor EØS og som reviderer foretak på regulert marked i Norge, og som ikke er registreringspliktige. Revisjonsberetning avgitt av et revisjonsforetak som har registreringsplikt etter denne bestemmelsen, har ingen rettsvirkning hvis revisjonsforetaket ikke er registrert i Finanstilsynets register.
 Registrerte revisjonsforetak er underlagt kvalitetskontroll etter § 13-1. Finanstilsynet kan gjøre unntak fra dette hvis det i løpet av de siste tre årene har vært utført kvalitetskontroll av revisjonsforetaket i et annet EØS-land eller i et tredjeland med likeverdig kvalitetskontroll.
 Bestemmelsene om reaksjoner og sanksjoner i §§ 14-3 til 14-8 gjelder for revisjonsforetaket og den oppdragsansvarlige revisoren.
-Departementet kan fastsette forskrift om registrering og tilsyn med registrerte revisjonsforetak.
+Departementet kan fastsette forskrift om registrering og tilsyn med registrerte revisjonsforetak og kan i forskriften gi unntak fra første til sjette ledd.
 
 Kapittel 13 Kvalitetskontroll mv.
 
@@ -445,7 +458,7 @@ Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av
   f) artikkel 5, jf. § 12-4, om forbud mot å levere visse tjenester
   g) artikkel 8 om gjennomgang av revisjonsoppdraget av en revisor som ikke har deltatt i revisjonen
   h) vedtak fattet med hjemmel i § 14-3 eller § 14-4.
-Fysiske personer kan ilegges overtredelsesgebyr bare for forsettlige eller uaktsomme overtredelser. Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, har overtrådt bestemmelsene nevnt i første ledd.
+Fysiske personer kan ilegges overtredelsesgebyr bare for forsettlige eller uaktsomme overtredelser. Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, forsettlig eller uaktsomt har overtrådt bestemmelsene nevnt i første ledd.
 For juridiske personer kan det fastsettes overtredelsesgebyr på inntil 10 millioner kroner, eller opptil 2 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap. For et morselskap eller et datterselskap av et morselskap som skal utarbeide konsernregnskap etter direktiv 2013/34/EU, skal den relevante samlede omsetningen være den samlede årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver, etter siste godkjente konsernregnskap.
 For fysiske personer kan det fastsettes et overtredelsesgebyr på inntil 5 millioner kroner.
 Departementet kan i forskrift gi nærmere bestemmelser om kvalifisert skyldkrav for å ilegge overtredelsesgebyr.

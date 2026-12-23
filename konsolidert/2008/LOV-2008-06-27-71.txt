@@ -1,14 +1,14 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2008-06-27-71
 Kunngjort: 2008-06-27
-Siste endring: 2025-06-20
-Endringslover: LOV-2009-05-08-27, LOV-2009-06-19-100, LOV-2010-06-25-48, LOV-2011-06-24-30, LOV-2012-08-10-61, LOV-2013-06-21-100, LOV-2014-03-28-9, LOV-2014-06-20-52, LOV-2014-09-12-64, LOV-2014-12-19-91, LOV-2015-06-19-65, LOV-2015-09-04-89, LOV-2016-12-16-100, LOV-2017-04-28-20, LOV-2017-05-11-26, LOV-2017-06-16-63, LOV-2017-06-21-97, LOV-2018-04-20-12, LOV-2018-06-22-83, LOV-2019-03-08-5, LOV-2019-06-21-52, LOV-2019-06-21-68, LOV-2020-05-26-50, LOV-2020-12-18-151, LOV-2021-05-07-34, LOV-2021-05-11-37, LOV-2021-05-28-48, LOV-2021-06-04-57, LOV-2021-06-18-130, LOV-2022-06-10-35, LOV-2022-12-02-87, LOV-2024-06-21-52, LOV-2024-06-25-53, LOV-2025-05-27-21, LOV-2025-06-20-93
+Siste endring: 2026-06-19
+Endringslover: LOV-2009-05-08-27, LOV-2009-06-19-100, LOV-2010-06-25-48, LOV-2011-06-24-30, LOV-2012-08-10-61, LOV-2013-06-21-100, LOV-2014-03-28-9, LOV-2014-06-20-52, LOV-2014-09-12-64, LOV-2014-12-19-91, LOV-2015-06-19-65, LOV-2015-09-04-89, LOV-2016-12-16-100, LOV-2017-04-28-20, LOV-2017-05-11-26, LOV-2017-06-16-63, LOV-2017-06-21-97, LOV-2018-04-20-12, LOV-2018-06-22-83, LOV-2019-03-08-5, LOV-2019-06-21-52, LOV-2019-06-21-68, LOV-2020-05-26-50, LOV-2020-12-18-151, LOV-2021-05-07-34, LOV-2021-05-11-37, LOV-2021-05-28-48, LOV-2021-06-04-57, LOV-2021-06-18-130, LOV-2022-06-10-35, LOV-2022-12-02-87, LOV-2024-06-21-52, LOV-2024-06-25-53, LOV-2025-05-27-21, LOV-2025-06-20-93, LOV-2026-03-06-7, LOV-2026-06-12-22, LOV-2026-06-19-53
 
 ---
 
 Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)
 
-IKKE FULLSTENDIG: 120 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 125 endringer er ikke satt inn:
   LOV-2009-05-08-27: Kapitlene 16-18 skal lyde: (the chapter's text does not start with its heading)
   LOV-2009-05-08-27: Kapitlene 20-33 skal lyde: (the chapter's text does not start with its heading)
   LOV-2009-05-08-27: I kapitlene 34 og 35 skal følgende paragrafer lyde: (not understood)
@@ -129,6 +129,11 @@ IKKE FULLSTENDIG: 120 endringer er ikke satt inn:
   LOV-2025-06-20-93: § 26-1 første punktum skal lyde: (no § 26-1)
   LOV-2025-06-20-93: § 33-1 skal lyde: (no § 33-1)
   LOV-2025-06-20-93: I følgende bestemmelser skal «grav- og urnelunder» endres til «gravplasser»: (not understood)
+  LOV-2026-06-19-53: § 11-7 andre ledd nr. 5 ny bokstav c skal lyde: (§ 11-7 has text between its ledd)
+  LOV-2026-06-19-53: § 12-5 andre ledd nr. 5 skal lyde: (§ 12-5 has text between its ledd)
+  LOV-2026-06-19-53: § 12-7 nr. 14 og ny nr. 15 skal lyde: (there is a nr 15 already)
+  LOV-2026-06-19-53: § 12-7 nr. 14 og ny nr. 15 skal lyde: (there is a nr 15 already)
+  LOV-2026-06-19-53: § 16-2 nytt syvende ledd skal lyde: (no § 16-2)
 
 Ot.prp.nr.32 (2007–2008), Innst.O.nr.57 (2007–2008) og Besl.O.nr.84 (2007–2008). Odels- og lagtingsvedtak hhv. 29. mai og 5. juni 2008. Fremmet av Miljøverndepartementet.
 Endringer i følgende lover:
@@ -512,6 +517,7 @@ Underformål:
 Underformål:
 ferdsel, farleder, fiske, akvakultur, drikkevann, natur- og friluftsområder hver for seg eller i kombinasjon.
 I områder hvor arealplanen bare angir hovedformål for arealbruk, skal det i nødvendig utstrekning gis bestemmelser som klargjør vilkårene for bruk og vern av arealene, jf. §§ 11-9 til 11-11.
+[usikker: LOV-2026-06-19-53]
 
 § 11-8. Hensynssoner
 Kommuneplanens arealdel skal i nødvendig utstrekning vise hensyn og restriksjoner som har betydning for bruken av areal. Hensyn og forhold som inngår i andre ledd bokstav a til f, skal markeres i arealdelen som hensynssoner med tilhørende retningslinjer og bestemmelser. Det kan angis flere soner for samme areal.
@@ -549,6 +555,7 @@ Kommunen kan uavhengig av arealformål vedta bestemmelser til kommuneplanens are
   6) miljøkvalitet, estetikk, natur, landskap og grønnstruktur, herunder om midlertidige og flyttbare konstruksjoner og anlegg,
   7) hensyn som skal tas til bevaring av eksisterende bygninger og annet kulturmiljø,
   8) forhold som skal avklares og belyses i videre reguleringsarbeid, herunder bestemmelser om miljøoppfølging og -overvåking.
+  9) motorferdsel i områder angitt i motorferdselloven § 18 og § 25, når og hvordan slik ferdsel kan skje, og hvilke transport- og fremkomstmidler som kan benyttes.
 
 § 11-10. Bestemmelser til arealformål etter § 11-7 nr. 1, 2, 3 og 4
 Til arealformål nr. 1, 2, 3 og 4 i § 11-7 kan det i nødvendig utstrekning gis bestemmelser om:
@@ -556,7 +563,8 @@ Til arealformål nr. 1, 2, 3 og 4 i § 11-7 kan det i nødvendig utstrekning gis
   2) fysisk utforming av anlegg,
   3) hvilke arealer som skal være til offentlige formål eller fellesareal,
   4) lokalisering, bruk og strenghetsklasser for avkjørsler til veg,
-  5) i hvilke områder Forsvaret i medhold av § 20-7 selv kan fatte vedtak om virksomhet, bygg og anlegg.
+  5) i hvilke områder Forsvaret i medhold av § 20-7 selv kan fatte vedtak om virksomhet, bygg og anlegg,
+  6) at boliger på angitte tomter skal organiseres som borettslag.
 
 § 11-11. Bestemmelser til arealformål etter § 11-7 nr. 5 og 6
 Til arealformålene nr. 5 og 6 i § 11-7 kan det i nødvendig utstrekning gis bestemmelser om:
@@ -641,6 +649,7 @@ herunder områder for jordbruk, skogbruk, reindrift, naturvern, jordvern, særli
   6) bruk og vern av sjø og vassdrag, med tilhørende strandsone,
 herunder områder for ferdsel, farleder, fiske, akvakultur, drikkevann, natur- og friluftsområder.
 Kongen fastsetter ytterligere underdeling i forskrift.
+[usikker: LOV-2026-06-19-53]
 
 § 12-6. Hensynssoner i reguleringsplan
 De hensynene og restriksjonene som er fastsatt gjennom hensynssoner til kommuneplanens arealdel, jf. §§ 11-8, 11-8 a og 11-10, skal legges til grunn for utarbeiding av reguleringsplan. Hensynssoner kan videreføres i reguleringsplan eller innarbeides i arealformål og bestemmelser som ivaretar formålet med hensynssonen. Hensynssoner etter § 12 A-1 i kommuneplanens arealdel skal alltid videreføres i reguleringsplan.
@@ -661,7 +670,9 @@ I reguleringsplan kan det i nødvendig utstrekning gis bestemmelser til arealfor
   11) krav om detaljregulering for deler av planområdet eller bestemte typer av tiltak, og retningslinjer for slik plan,
   12) krav om nærmere undersøkelser før gjennomføring av planen, samt undersøkelser med sikte på å overvåke og klargjøre virkninger for miljø, helse, sikkerhet, tilgjengelighet for alle, og andre samfunnsinteresser, ved gjennomføring av planen og enkelttiltak i denne,
   13) krav om fordeling av planskapt netto verdiøkning ved ulike felles tiltak innenfor en nærmere bestemt del av planområdet i henhold til jordskifteloven § 3-30,
-  14) hvilke arealer som skal være til offentlige formål eller fellesareal.
+  14) hvilke arealer som skal være til offentlige formål eller fellesareal,
+  15) krav om at boliger på angitte tomter skal organiseres som borettslag.
+[usikker: LOV-2026-06-19-53]
 
 § 12-8. Oppstart av reguleringsplanarbeid
 Når planarbeidet igangsettes, skal berørte offentlige organer og andre interesserte varsles. Når forslagsstilleren er en annen enn planmyndigheten selv, skal planspørsmålet først legges fram for planmyndigheten i møte. Kommunen kan gi råd om hvordan planen bør utarbeides, og kan bistå i planarbeidet. Det skal skrives referat fra møtet. Dersom det er uenighet på vesentlige punkter i oppstartsmøtet om det videre planarbeidet, kan forslagsstilleren kreve spørsmålet forelagt kommunestyret til vurdering.

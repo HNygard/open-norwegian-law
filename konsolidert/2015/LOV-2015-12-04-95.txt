@@ -1,27 +1,33 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2015-12-04-95
 Kunngjort: 2015-12-04
-Siste endring: 2025-05-27
-Endringslover: LOV-2019-12-06-76, LOV-2025-05-27-18
+Siste endring: 2026-12-18
+Endringslover: LOV-2019-12-06-76, LOV-2025-05-27-18, LOV-2026-06-19-40, LOV-2026-12-18-81, LOV-2026-12-18-83
 
 ---
 
 Lov om fastsettelse av finansielle referanseverdier (referanseverdiloven)
 
-IKKE FULLSTENDIG: 6 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 12 endringer er ikke satt inn:
   LOV-2019-12-06-76: §§ 1 til 13 skal lyde slik: (no § 8)
   LOV-2019-12-06-76: §§ 1 til 13 skal lyde slik: (no § 9)
   LOV-2019-12-06-76: §§ 1 til 13 skal lyde slik: (no § 10)
   LOV-2019-12-06-76: §§ 1 til 13 skal lyde slik: (no § 11)
   LOV-2019-12-06-76: §§ 1 til 13 skal lyde slik: (no § 12)
   LOV-2019-12-06-76: §§ 1 til 13 skal lyde slik: (no § 13)
+  LOV-2026-06-19-40: § 10 annet ledd skal lyde: (no § 10)
+  LOV-2026-06-19-40: Nåværende annet ledd blir nytt tredje ledd. (no § 10)
+  LOV-2026-06-19-40: § 12 annet ledd annet punktum skal lyde: (no § 12)
+  LOV-2026-12-18-81: § 10 annet ledd skal lyde: (no § 10)
+  LOV-2026-12-18-81: Nåværende annet ledd blir nytt tredje ledd. (no § 10)
+  LOV-2026-12-18-83: § 12 første ledd første punktum skal lyde: (no § 12)
 
 Prop.142 L (2014–2015), Innst.30 L (2015–2016), Lovvedtak 3 (2015–2016). Stortingets første og andre gangs behandling hhv. 12. og 17. november 2015. Fremmet av Finansdepartementet.
 § 1. Referanseverdiforordningen
-EØS-avtalen vedlegg IX (forordning (EU) 2016/1011) om indekser brukt som referanseverdier i finansielle instrumenter og finansielle kontrakter eller for å måle resultatet i investeringsfond (referanseverdiforordningen), som endret ved forordning (EU) 2022/2554, jf. lov om digital operasjonell motstandsdyktighet i finanssektoren § 1, gjelder som lov med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning (EU) 2016/1011 om indekser brukt som referanseverdier i finansielle instrumenter og finansielle kontrakter eller for å måle resultatet i investeringsfond (referanseverdiforordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31l, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2022/2554 og forordning (EU) 2023/2869.
 Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen. Departementet kan også av hensyn til å etablere et helhetlig system for referanseverdier fastsette forskrifter som gir nærmere regler om referanseverdier tilknyttet klimagassutslipp og publisering av informasjon om referanseverdiers betydning for bærekraftsmål. Forskriften kan også forlenge tiden administratorer og bidragsytere kan gis pålegg som nevnt i referanseverdiforordningen artikkel 21 og artikkel 23.
 Når det i loven her vises til referanseverdiforordningen, menes forordningen slik den til enhver tid er gjennomført og endret etter første eller annet ledd.
-Departementet kan i forskrift gi regler om referanseverdier, administratorer av referanseverdier, fastsettelse av referanseverdier, bidragsytere til referanseverdier og publisering av referanseverdier dersom dette er nødvendig av hensyn til finansiell stabilitet og sikre og velfungerende markeder.
+Departementet kan i forskrift gi regler om referanseverdier, administratorer av referanseverdier, fastsettelse av referanseverdier, bidragsytere til referanseverdier og tilgjengeliggjøring av referanseverdier dersom dette er nødvendig av hensyn til finansiell stabilitet og sikre og velfungerende markeder, og om hvilke andre metadata innsending etter referanseverdiforordningen artikkel 28a skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
 
 § 2. Tillatelse til eller godkjenning av administratorer
 Finanstilsynet gir tillatelse til eller godkjenner registrering av administratorer av referanseverdier etter referanseverdiforordningen. Finanstilsynet kan trekke tilbake eller suspendere en tillatelse eller godkjenning etter artikkel 35 i referanseverdiforordningen.
@@ -57,6 +63,12 @@ Departementet kan i forskrift fastsette nærmere regler om bevissikring og behan
 § 7. Pålegg om retting
 Dersom Finanstilsynet har grunn til å anta at noen handler i strid med bestemmelser gitt i eller i medhold av denne loven, eller vedtak fattet med hjemmel i loven, kan Finanstilsynet pålegge vedkommende å rette forholdet.
 
-§ 14. Ikrafttredelse
+§ 14. Midlertidig forbud mot egenhandel i finansielle instrumenter
+Dersom ansatte i administratorer av referanseverdier og bidragsytere til en referanseverdi forsettlig eller uaktsomt overtrer bestemmelsene gitt i eller i medhold av markedsmisbruksforordningen artikkel 14 til 20, jf. verdipapirhandelloven § 3-1 første ledd, kan Finanstilsynet fatte vedtak om at vedkommende i en periode på inntil to år ikke skal kunne utføre handel for egen regning i nærmere angitte finansielle instrumenter eller på nærmere angitte markeder.
+Finanstilsynet kan etter søknad gjøre unntak fra vedtak etter første ledd for nærmere bestemte handler.
+Adgangen til å ilegge forbud etter bestemmelsen her foreldes to år etter at overtredelsen er opphørt. Fristen avbrytes ved at Finanstilsynet gir forhåndsvarsel eller fatter vedtak om forbud mot å foreta egenhandel.
+Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
+
+§ 15. Ikrafttredelse
 Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelser til forskjellig tid.
 Departementet kan fastsette overgangsregler.

@@ -1,15 +1,16 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2018-06-01-24
 Kunngjort: 2018-06-01
-Siste endring: 2019-06-21
-Endringslover: LOV-2019-06-21-52
+Siste endring: 2026-06-23
+Endringslover: LOV-2019-06-21-52, LOV-2026-04-10-12, LOV-2026-06-19-48, LOV-2026-06-23-74
 
 ---
 
 Lov om nasjonal sikkerhet (sikkerhetsloven)
 
-IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
   LOV-2019-06-21-52: Følgende lov oppheves: (not understood)
+  LOV-2026-06-19-48: Lov om endringer i konkursloven mv. (rekonstruksjonsforhandling) (listed as changed, but no change was read)
 
 Prop.153 L (2016–2017), Innst.103 L (2017–2018), Lovvedtak 27 (2017–2018). Stortingets første og andre gangs behandling hhv. 27. februar og 6. mars 2018. Fremmet av Forsvarsdepartementet.
 Følgende lov oppheves:
@@ -376,7 +377,7 @@ Dersom klareringsmyndigheten får opplysninger som gir grunn til å tvile på at
 Virksomhetens leder er autorisasjonsansvarlig og har ansvaret for sikkerhetsmessig ledelse og kontroll av autoriserte personer.
 Det skal gjennomføres en autorisasjonssamtale før det gis autorisasjon. Autorisasjon kan bare gis dersom den autorisasjonsansvarlige ikke har opplysninger som gir rimelig grunn til å tvile på om en person er sikkerhetsmessig skikket.
 Sikkerhetsmyndigheten kan kreve at virksomheten skal holde sikkerhetsmyndigheten orientert om hvilke personer som er autorisert.
-Kongen kan gi forskrift om autorisasjon, autorisasjonsansvarliges plikter og virksomhetens plikt til å holde sikkerhetsmyndigheten orientert om hvilke personer som er autorisert.
+Kongen kan gi forskrift om autorisasjon, krav til egenopplysninger ved autorisasjon, autorisasjonsansvarliges plikter og virksomhetens plikt til å holde sikkerhetsmyndigheten orientert om hvilke personer som er autorisert.
 
 § 8-10. Nedsettelse, suspensjon og tilbakekallelse av autorisasjon
 Dersom den autorisasjonsansvarlige får opplysninger som gir rimelig grunn til å tvile på at en autorisert person er sikkerhetsmessig skikket, skal den autorisasjonsansvarlige vurdere om autorisasjonen skal opprettholdes, tilbakekalles, nedsettes eller suspenderes. Den autorisasjonsansvarlige skal melde fra til klareringsmyndigheten om avgjørelsen.
@@ -385,8 +386,9 @@ En autorisasjon bortfaller dersom
   b) behovet for autorisasjonen ikke lenger er til stede
   c) personen ikke lenger har tilstrekkelig klarering.
 
-§ 8-11. Varslingsplikt om forhold som kan påvirke sikkerhetsmessig skikkethet
-En klarert og autorisert person skal umiddelbart varsle den autorisasjonsansvarlige om forhold som kan være av betydning for om personen er sikkerhetsmessig skikket.
+§ 8-11. Opplysnings- og varslingsplikt om forhold som kan påvirke sikkerhetsmessig skikkethet
+En person som skal autoriseres, skal opplyse den autorisasjonsansvarlige om forhold som kan være av betydning for om personen er sikkerhetsmessig skikket.
+En person som er klarert eller autorisert, skal umiddelbart varsle den autorisasjonsansvarlige om forhold som kan være av betydning for om personen er sikkerhetsmessig skikket.
 
 § 8-12. Utlevering av informasjon til Politiets sikkerhetstjeneste
 I klareringssaker hvor personer har tilknytning til andre stater, skal sikkerhetsmyndigheten på anmodning fra Politiets sikkerhetstjeneste gi informasjon om personers klareringsstatus, tilknytning til andre stater, tjenestested eller hvilken virksomhet som har anmodet om klarering.
@@ -418,8 +420,7 @@ Departementet oppnevner advokater som skal sikkerhetsklareres for høyeste nivå
 Kongen kan gi forskrift om retten til bistand fra advokat, oppnevningen av advokater og hvilke opplysninger advokatene kan få tilgang til.
 
 § 8-16. Klareringsmyndigheter og sentralt register for klareringsavgjørelser
-Kongen utpeker én klareringsmyndighet for forsvarssektoren og én for sivile sektorer. Etterretnings- og sikkerhetstjenestene klarerer sitt eget personell.
-Når særlige grunner taler for det, kan Kongen utpeke andre klareringsmyndigheter enn dem som er nevnt i første ledd.
+Kongen utpeker ett eller flere forvaltningsorganer med klareringsmyndighet. Kongen kan gi forskrift om klareringsmyndighetenes oppgaver.
 Kongen kan gi forskrift om opprettelsen av et sentralt register for klareringsavgjørelser.
 
 § 8-17. Klage på avgjørelse om klarering

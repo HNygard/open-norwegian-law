@@ -1,7 +1,8 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2021-05-28-49
 Kunngjort: 2021-05-28
-Ingen endringer funnet.
+Siste endring: 2026-12-18
+Endringslover: LOV-2026-12-18-91
 
 ---
 
@@ -172,6 +173,7 @@ Kapittel 7 Organisasjonens forhold til brukere
 
 § 26. Avtaleforhandlinger om lisens
 Kollektive forvaltningsorganisasjoner og brukere skal forhandle om lisensiering av rettigheter i god tro, og de skal gi hverandre opplysninger som er nødvendige for forhandlingene.
+Dersom partene er enige om det, kan Opphavsrettsnemnda, jf. åndsverkloven § 65, mekle i avtaleforhandlinger om lisensvilkår etter § 28. Dette gjelder likevel ikke ved forhandlinger om avtaler som nevnt i åndsverkloven § 65 b første ledd.
 
 § 27. Tilbud om lisens
 Kollektive forvaltningsorganisasjoner skal uten ugrunnet opphold besvare forespørsler fra brukere, herunder gi informasjon om hvilke opplysninger som er nødvendige for at organisasjonen kan tilby lisens. Når nødvendige opplysninger er mottatt, skal organisasjonen uten ugrunnet opphold tilby brukeren en lisens eller begrunne hvorfor organisasjonen ikke vil tilby lisens.
@@ -188,6 +190,9 @@ En kollektiv forvaltningsorganisasjon skal gi brukerne anledning til å kommunis
 § 31. Brukerens rapporteringsplikt
 Når rettigheter er lisensiert fra en kollektiv forvaltningsorganisasjon, plikter brukeren innen avtalt tid og i avtalt format å gi organisasjonen slik relevant informasjon som brukeren har tilgjengelig om bruken av rettighetene. Rapporteringsplikten gjelder i den utstrekning det er nødvendig for at organisasjonen kan innkreve og fordele vederlag til rettighetshavere. Når rapporteringsformat skal avgjøres, skal partene i størst mulig grad ta hensyn til frivillige bransjestandarder.
 
+§ 31 a. Tvisteløsning ved brukerens rapporteringsplikt
+Tvist om rapporteringsplikt etter § 31 kan, dersom partene er enige om det, bringes inn for Opphavsrettsnemnda, jf. åndsverkloven § 65. Opphavsrettsnemnda kan på bindende måte fastsette omfanget av plikten og pålegge utlevering av informasjon.
+
 Kapittel 8 Rapportering og innsyn
 
 § 32. Opplysninger til rettighetshavere om forvaltning av deres rettigheter
@@ -200,6 +205,13 @@ En kollektiv forvaltningsorganisasjon skal minst én gang i året gjøre følgen
   f) fradrag som er gjort for andre formål enn administrasjonskostnader
   g) rettighetsvederlag som er tilordnet rettighetshaveren for en viss periode, men ikke utbetalt.
 Dersom en medlemsorganisasjon har ansvar for å fordele og utbetale rettighetsvederlag til rettighetshaverne, skal den kollektive forvaltningsorganisasjonen sørge for at medlemsorganisasjonen har de nødvendige opplysningene til å oppfylle plikten.
+
+§ 32 a. Opplysninger til rettighetshavere om bruk av avtalelisens
+En kollektiv forvaltningsorganisasjon skal på egnet måte gjøre følgende opplysninger tilgjengelig for rettighetshavere:
+  a) organisasjonens adgang til å benytte avtalelisens etter åndsverkloven § 63
+  b) avtalelisensavtaler som organisasjonen har inngått
+  c) muligheten for rettighetshavere som ikke er representert av organisasjonen, til å nedlegge forbud mot bruk.
+Opplysningene etter første ledd bokstav b og c skal gis innen rimelig tid før verk eller andre vernede arbeider brukes etter avtalelisensavtalen, og skal være tilgjengelige så lenge bruken pågår.
 
 § 33. Opplysninger til andre kollektive forvaltningsorganisasjoner
 En kollektiv forvaltningsorganisasjon skal minst én gang i året gjøre følgende opplysninger elektronisk tilgjengelig for andre kollektive forvaltningsorganisasjoner som den gjennom en representasjonsavtale i perioden har forvaltet rettigheter for:
