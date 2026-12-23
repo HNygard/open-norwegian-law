@@ -8,7 +8,7 @@ Endringslover: LOV-2009-12-11-129, LOV-2010-03-26-7, LOV-2010-06-25-32, LOV-2010
 
 Lov om merverdiavgift (merverdiavgiftsloven)
 
-IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 64 endringer er ikke satt inn:
   LOV-2009-12-11-129: § 15-1 åttende ledd skal lyde: (§ 15-1 has text between its ledd)
   LOV-2009-12-11-129: Nåværende åttende ledd blir nytt niende ledd. (§ 15-1 has text between its ledd)
   LOV-2010-06-25-32: § 15-1 sjette ledd skal lyde: (§ 15-1 has text between its ledd)
@@ -17,7 +17,6 @@ IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
   LOV-2010-12-10-71: § 18-4 første ledd første punktum skal lyde: (no § 18-4)
   LOV-2010-12-10-71: Overskriften til kapittel 18 i loven skal lyde: (not understood)
   LOV-2011-04-15-10: § 15-12a skal lyde: (no § 15-12a)
-  LOV-2011-06-24-27: Kapittel 14 overskriften skal lyde: (1 places, no text)
   LOV-2011-12-09-53: Nåværende § 6-34 blir ny § 6-35. Deloverskriften «IV Forskriftsfullmakt» foran nåværende § 6-34 flyttes foran ny § 6-35. (not understood)
   LOV-2012-12-07-78: § 2-3 femte ledd skal lyde: (§ 2-3 has text between its ledd)
   LOV-2012-12-07-78: Nåværende femte ledd blir nytt sjette ledd. (§ 2-3 has text between its ledd)
@@ -887,7 +886,7 @@ Skatteloven § 13-2 får tilsvarende anvendelse for merverdiavgift.
 
 Kapittel 13 Generelle saksbehandlingsregler (opphevet)
 
-Kapittel 14 Registrering i Merverdiavgiftsregisteret mv.
+Kapittel 14. Registrering i Merverdiavgiftsregisteret mv. og forenklet registreringsordning
 
 § 14-1. Søknad om registrering
 Søknad om registrering sendes uten ugrunnet opphold til skattekontoret eller til Enhetsregisteret når vilkårene i kapittel 2 er oppfylt. Bestemmelsen i § 15-1 åttende ledd gjelder tilsvarende ved registrering.

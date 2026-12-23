@@ -20,6 +20,16 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class AnnouncementReaderTest {
+    @Test
+    void quotedChapterHeading() {
+        assertTexts(changes("! Kapittel 3 overskriften skal lyde:", "# Kapittel 3.1 Innledning"));
+        assertTexts(changes("! Kapittel 3 overskriften skal lyde:", "# Kapittel 3AB Innledning"));
+        assertTexts(changes("! Kapittel II overskriften skal lyde:", "# II. Ikrafttredelse"));
+        assertTexts(changes("! Kapittel 3 overskriften skal lyde:", "# Kapittel 3. Utvidet barnetrygd"),
+                "replace kapittel 3/overskrift = Kapittel 3. Utvidet barnetrygd");
+        assertTexts(changes("! Kapittel 3 overskriften skal lyde:", "# Kapittel 4. Samtykke til deltakelse i forskning"));
+    }
+
     // ---- Real announcements
 
     @Test

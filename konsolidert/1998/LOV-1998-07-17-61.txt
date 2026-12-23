@@ -8,7 +8,7 @@ Endringslover: LOV-1999-04-16-18, LOV-1999-09-17-74, LOV-1999-12-17-97, LOV-2000
 
 Lov om grunnskolen og den vidaregåande opplæringa (opplæringslova).
 
-IKKE FULLSTENDIG: 93 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 90 endringer er ikke satt inn:
   LOV-2000-06-30-63: Nytt kapittel 4A skal lyde: (text before the first § of the chapter)
   LOV-2000-06-30-63: § 3-1 Rett til vidaregåande opplæring skal lyde: (not understood)
   LOV-2000-06-30-63: § 3-4 andre leddet skal lyde: (1 places, 2 texts)
@@ -29,7 +29,6 @@ IKKE FULLSTENDIG: 93 endringer er ikke satt inn:
   LOV-2006-06-16-20: 27. I lov 17. juli 1998 nr. 61 om grunnskolen og den vidaregåande opplæringa (opplæringslova) skal § 4A-3 femte ledd annet punktum lyde: (no § 4a-3)
   LOV-2007-06-29-91: § 3-1 niande ledd skal lyde: (§ 3-1 has no ledd 9)
   LOV-2007-06-29-91: § 4A-3 fjerde ledd skal lyde: (no § 4a-3)
-  LOV-2008-06-20-48: Kapittel 1 overskrifta skal lyde: (1 places, no text)
   LOV-2008-06-27-70: § 2-3a første ledd skal lyde: (ledd 4 became 6, not 5)
   LOV-2008-06-27-70: Nåværende første til tredje ledd blir andre til fjerde ledd. Fjerde ledd blir femte ledd og skal lyde: (ledd 4 became 6, not 5)
   LOV-2008-06-27-70: Nåværende første til tredje ledd blir andre til fjerde ledd. Fjerde ledd blir femte ledd og skal lyde: (ledd 4 became 6, not 5)
@@ -46,7 +45,6 @@ IKKE FULLSTENDIG: 93 endringer er ikke satt inn:
   LOV-2009-06-19-94: § 4A-12 skal lyde: (§ 4a-12 wanted, § 4a given)
   LOV-2009-06-19-95: 2) I lov 17. juli 1998 nr. 61 om grunnskolen og den vidaregåande opplæringa skal § 4A-4 annet ledd lyde: (no § 4a-4)
   LOV-2010-06-25-49: § 13-6 andre ledd skal lyde: (§ 13-6 has no ledd 2)
-  LOV-2011-06-24-37: Kapittel 10 overskrifta skal lyde: (1 places, no text)
   LOV-2012-06-22-53: § 3-12 nytt femte ledd skal lyde: (no § 3-12)
   LOV-2012-06-22-53: § 10-2 skal lyde: (no § 10-2)
   LOV-2012-06-22-53: Ny § 4A-13 skal lyde: (§ 4a-13 wanted, § 4a given)
@@ -54,7 +52,6 @@ IKKE FULLSTENDIG: 93 endringer er ikke satt inn:
   LOV-2013-06-21-98: Nåværende §§ 9a-8 og 9a-9 blir nye §§ 9a-9 og 9a-10. (no § 9a-8)
   LOV-2013-06-21-98: Nåværende §§ 9a-8 og 9a-9 blir nye §§ 9a-9 og 9a-10. (no § 9a-9)
   LOV-2013-06-21-98: Ny § 9a-8 skal lyde: (§ 9a-8 wanted, § 9a given)
-  LOV-2013-06-21-98: Kapittel 15 overskriften skal lyde: (1 places, no text)
   LOV-2014-06-20-54: § 3-1 nytt ellevte og tolvte ledd skal lyde: (§ 3-1 has no ledd 11)
   LOV-2014-06-20-54: § 3-1 nytt ellevte og tolvte ledd skal lyde: (§ 3-1 has no ledd 11)
   LOV-2014-06-20-54: § 4A-1 nytt tredje ledd skal lyde: (no § 4a-1)
@@ -119,7 +116,7 @@ Endringar i følgjande lover:
   7) Lov av 12. juni 1987 nr. 56 om Sametinget og andre samiske rettsforhold (sameloven).
   8) Lov av 17. juli 1992 nr. 100 om barneverntjenester.
   9) Lov av 5. mai 1995 nr. 19 om barnehager (barnehageloven).
-Kapittel 1 Formål og verkeområde
+Kapittel 1 Formål, verkeområde og tilpassa opplæring m.m.
 
 § 1-1. Formålet med opplæringa
 Opplæringa i skole og lærebedrift skal, i samarbeid og forståing med heimen, opne dører mot verda og framtida og gi elevane og lærlingane historisk og kulturell innsikt og forankring.
@@ -510,7 +507,7 @@ Reglane i første og fjerde ledd gjeld ikkje for samiske læremiddel.
 Kommunen skal sørgje for tenlege grunnskolar.
 På grunnskolar og i kombinerte anlegg for skole og andre formål må det ikkje kunne serverast alkohol eller takast med alkohol til nyting under arrangement i offentleg som privat regi. I kombinerte anlegg for skole og andre formål kan det i særlege høve gjerast unntak når desse anlegga vert nytta til kulturelle og sosiale føremål utanom skoletida.
 
-Kapittel 10 Personalet i skolen
+Kapittel 10 Personalet i skolen m.m.
 
 § 10-1. Krav om kompetanse ved tilsetjing av undervisningspersonell
 Den som skal tilsetjast i undervisningsstilling i grunnskolen og i den vidaregåande skolen, skal ha relevant fagleg og pedagogisk kompetanse. Departementet gir nærmare forskrifter om krav til utdanning og praksis for den som skal tilsetjast i undervisningsstillingar på ulike årstrinn og i ulike skoleslag.
@@ -692,7 +689,7 @@ Departementet fører tilsyn med at andre plikter i eller i medhald av opplæring
 § 14-2. Kommunalt tilsyn med heimeopplæring
 Kommunen fører tilsyn med den pliktige opplæringa for barn og unge som ikkje går på skole, og kan òg kalle dei inn til særskilde prøver. Kommunen skal krevje at barnet eller den unge skal gå i skole dersom dei krava lova her med forskrifter stiller til heimeopplæringa ikkje er oppfylte.
 
-Kapittel 15 Bruk av forvaltningslova. Opplysningsplikt
+Kapittel 15 Bruk av forvaltningslova. Opplysningsplikt m.m.
 
 § 15-1. Bruk av forvaltningslova
 Forvaltningslova gjeld for verksemd som etter lova her blir driven av forvaltningsorgan, med dei særreglane som er fastsette i lova her.

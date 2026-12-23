@@ -11,14 +11,14 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 - Lover konsolidert: 5031
 - Endringslover: 4133 (i endringslover/)
 - Andre lover: 898
-- Fullstendige: 4374
-- Ikke fullstendige: 657
+- Fullstendige: 4375
+- Ikke fullstendige: 656
 - Med endringer: 849
-  - Fullstendige: 192
-  - Ikke fullstendige: 657
+  - Fullstendige: 193
+  - Ikke fullstendige: 656
 - Uten endringer funnet: 4182
-- Endringer satt inn: 24644
-- Endringer utelatt: 8554
+- Endringer satt inn: 24728
+- Endringer utelatt: 8470
 
 ## Per år
 
@@ -67,7 +67,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | 2022 | 122 | 110 | 12 |
 | 2023 | 116 | 110 | 6 |
 | 2024 | 100 | 95 | 5 |
-| 2025 | 130 | 122 | 8 |
+| 2025 | 130 | 123 | 7 |
 | 2026 | 108 | 108 | 0 |
 
 ## Utelatte endringer, gruppert etter grunn
@@ -76,8 +76,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 |---|---:|
 | not understood | 1245 |
 | listed as changed, but no change was read | 783 |
-| 1 places, no text | 233 |
 | 1 places, 2 texts | 145 |
+| 1 places, no text | 139 |
 | § 8-1 has text between its ledd | 62 |
 | ledd 4 became 6, not 5 | 56 |
 | ledd 4 became 4, not 3 | 54 |
@@ -545,6 +545,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | no chapter 12 | 3 |
 | no chapter 2 | 3 |
 | no chapter 20 | 3 |
+| no chapter 5 | 3 |
+| no chapter 5A | 3 |
 | no § 1-1a | 3 |
 | no § 10-3 | 3 |
 | no § 10-47 | 3 |
@@ -755,8 +757,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | ledd 8 became 8, not 7 | 2 |
 | ledd in § 27-2 nr 3 | 2 |
 | no chapter 3A | 2 |
-| no chapter 5 | 2 |
-| no chapter 5A | 2 |
+| no chapter 6A | 2 |
+| no chapter 8 | 2 |
 | no chapter III | 2 |
 | no chapter V | 2 |
 | no chapter VA | 2 |
@@ -1213,21 +1215,24 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | ledd in § 27-2 nr 2 | 1 |
 | no chapter 1 | 1 |
 | no chapter 10a | 1 |
+| no chapter 11A | 1 |
 | no chapter 17 | 1 |
 | no chapter 19 | 1 |
+| no chapter 1a | 1 |
 | no chapter 21 | 1 |
+| no chapter 22 | 1 |
 | no chapter 2A | 1 |
 | no chapter 3 | 1 |
 | no chapter 4A | 1 |
 | no chapter 5B | 1 |
-| no chapter 6A | 1 |
+| no chapter 6 | 1 |
 | no chapter 7 | 1 |
-| no chapter 8 | 1 |
 | no chapter 9a | 1 |
 | no chapter I | 1 |
 | no chapter II | 1 |
 | no chapter VII | 1 |
 | no chapter XIX | 1 |
+| no chapter XVI | 1 |
 | no heading in the text | 1 |
 | no § 1 | 1 |
 | no § 1-1 | 1 |
@@ -1599,6 +1604,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | no § 9a-9 | 1 |
 | punktum 3 became 3, not 5 | 1 |
 | several chapter 6 | 1 |
+| several chapter II | 1 |
 | several § 1-1 | 1 |
 | several § 12-1 | 1 |
 | several § 14-4 | 1 |

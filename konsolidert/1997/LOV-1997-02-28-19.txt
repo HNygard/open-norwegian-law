@@ -8,7 +8,7 @@ Endringslover: LOV-1997-02-28-20, LOV-1997-06-06-35, LOV-1997-06-06-36, LOV-1997
 
 Lov om folketrygd (folketrygdloven).
 
-IKKE FULLSTENDIG: 761 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 760 endringer er ikke satt inn:
   LOV-1997-02-28-20: § 3-2 fjerde og nytt femte ledd skal lyde: (2 places, 3 texts)
   LOV-1997-02-28-20: § 17-9 overskrift og første ledd skal lyde: (1 places, 2 texts)
   LOV-1997-06-06-35: Lov om Oppgaveregisteret. (listed as changed, but no change was read)
@@ -378,7 +378,6 @@ IKKE FULLSTENDIG: 761 endringer er ikke satt inn:
   LOV-2011-12-16-59: § 3-12 andre ledd og tredje ledd første punktum skal lyde: (several kinds of places)
   LOV-2011-12-16-59: Deloverskrift III til kapittel 3 skal lyde: (not understood)
   LOV-2011-12-16-59: § 3-24 første ledd oppheves. Nåværende andre til fjerde ledd blir første til tredje ledd. I bokstavene b og c i andre ledd erstattes ordet «uførepensjon» med «uføretrygd». (not understood)
-  LOV-2011-12-16-59: Overskriften til kapittel 12 skal lyde: (1 places, no text)
   LOV-2011-12-16-59: § 12-4 første og andre ledd skal lyde: (2 places, 1 texts)
   LOV-2012-05-11-24: § 19-14 sjette ledd skal lyde: (no § 19-14)
   LOV-2012-05-11-24: § 20-18 sjette ledd skal lyde: (no § 20-18)
@@ -2310,7 +2309,7 @@ Til den som er arbeidsufør på grunn av en skade eller sykdom som går inn unde
 Det fastsettes en særskilt uføregrad for uførhet som skyldes yrkesskade eller yrkessykdom.
 [usikker: LOV-2019-12-13-78, LOV-2021-06-18-97, LOV-2022-11-25-86, LOV-2023-12-20-95]
 
-Kapittel 12 Uførepensjon
+Kapittel 12 Uføretrygd
 
 Bestemmelser om
   - formål står i § 12-1
