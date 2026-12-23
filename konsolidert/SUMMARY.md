@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 211
   - Ikke fullstendige: 638
 - Uten endringer funnet: 4182
-- Endringer satt inn: 24745
-- Endringer utelatt: 8411
+- Endringer satt inn: 24760
+- Endringer utelatt: 8403
 
 ## Per år
 
@@ -74,9 +74,9 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall |
 |---|---:|
-| not understood | 1200 |
+| not understood | 1193 |
 | listed as changed, but no change was read | 767 |
-| 1 places, 2 texts | 145 |
+| 1 places, 2 texts | 144 |
 | 1 places, no text | 139 |
 | § 8-1 has text between its ledd | 62 |
 | ledd 4 became 6, not 5 | 56 |
