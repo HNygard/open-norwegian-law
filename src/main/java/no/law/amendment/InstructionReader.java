@@ -111,6 +111,12 @@ public class InstructionReader {
 
     /** The right side of "annet ledd blir tredje ledd". */
     private static List<List<Place>> readMoves(List<Target> from, List<Token> tokens, List<Place> context) {
+        if (Token.is(tokens, 0, Type.TIL) && tokens.get(0).text.equalsIgnoreCase("til")) {
+            if (from.stream().map(t -> t.place.subList(0, t.place.size() - 1)).distinct().count() > 1) {
+                throw new NotUnderstood("different parents for a move");
+            }
+            tokens = tokens.subList(1, tokens.size());
+        }
         int end = Token.is(tokens, tokens.size() - 1, Type.AND) ? tokens.size() - 1 : tokens.size();
         List<List<Place>> to = TargetReader.read(tokens.subList(0, end), context).stream()
                 .map(t -> t.place).collect(Collectors.toList());
