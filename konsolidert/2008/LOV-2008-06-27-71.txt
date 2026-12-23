@@ -8,7 +8,7 @@ Endringslover: LOV-2009-05-08-27, LOV-2009-06-19-100, LOV-2010-06-25-48, LOV-201
 
 Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)
 
-IKKE FULLSTENDIG: 124 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 123 endringer er ikke satt inn:
   LOV-2009-05-08-27: Kapitlene 16-18 skal lyde: (the chapter's text does not start with its heading)
   LOV-2009-05-08-27: Kapitlene 20-33 skal lyde: (the chapter's text does not start with its heading)
   LOV-2009-05-08-27: I kapitlene 34 og 35 skal følgende paragrafer lyde: (not understood)
@@ -16,6 +16,7 @@ IKKE FULLSTENDIG: 124 endringer er ikke satt inn:
   LOV-2009-06-19-100: § 35-1 nr. 8 skal lyde: (1 places, 1 texts)
   LOV-2010-06-25-48: § 17-6 skal lyde: (no § 17-6)
   LOV-2010-06-25-48: § 18-7 annet ledd annet punktum skal lyde: (no § 18-7)
+  LOV-2010-06-25-48: § 20-1 første ledd bokstav i skal lyde: (no § 20-1)
   LOV-2010-06-25-48: § 20-3 første ledd bokstav a skal lyde: (no § 20-3)
   LOV-2010-06-25-48: § 20-3 tredje ledd skal lyde: (no § 20-3)
   LOV-2010-06-25-48: § 21-4 sjette ledd ny bokstav c skal lyde: (no § 21-4)
@@ -27,7 +28,6 @@ IKKE FULLSTENDIG: 124 endringer er ikke satt inn:
   LOV-2010-06-25-48: § 28-6 nytt tredje ledd skal lyde: (no § 28-6)
   LOV-2010-06-25-48: § 29-4 skal lyde: (no § 29-4)
   LOV-2010-06-25-48: § 30-5 nytt fjerde punktum skal lyde: (no § 30-5)
-  LOV-2010-06-25-48: § 20-1 første ledd bokstav i skal lyde: (not understood)
   LOV-2012-08-10-61: § 31-2 fjerde ledd nytt tredje punktum skal lyde: (no § 31-2)
   LOV-2012-08-10-61: § 31-2 nytt femte ledd skal lyde: (no § 31-2)
   LOV-2014-06-20-52: § 16-6 andre ledd første punktum skal lyde: (no § 16-6)
@@ -78,7 +78,6 @@ IKKE FULLSTENDIG: 124 endringer er ikke satt inn:
   LOV-2018-04-20-12: I § 26-1 skal «lov om eigedomsregistrering» endrast til «matrikkellova». (no § 26-1)
   LOV-2018-04-20-12: § 29-4 fjerde ledd skal lyde: (no § 29-4)
   LOV-2018-04-20-12: § 33-1 første ledd skal lyde: (no § 33-1)
-  LOV-2019-03-08-5: § 3-1 første ledd ny bokstav i skal lyde: (not understood)
   LOV-2019-06-21-52: § 20-7 første ledd første punktum skal lyde: (no § 20-7)
   LOV-2019-06-21-52: § 20-8 første ledd skal lyde: (no § 20-8)
   LOV-2019-06-21-68: § 20-5 tredje ledd skal lyde: (1 places, 2 texts)
@@ -249,6 +248,7 @@ Innenfor rammen av § 1-1 skal planer etter denne lov:
   f) fremme befolkningens helse og motvirke sosiale helseforskjeller, samt bidra til å forebygge kriminalitet
   g) ta klimahensyn gjennom reduksjon av klimagassutslipp og tilpasning til forventede klimaendringer, herunder gjennom løsninger for energiforsyning, areal og transport
   h) fremme samfunnssikkerhet ved å forebygge risiko for tap av liv, skade på helse, miljø og viktig infrastruktur, materielle verdier mv.
+  i) legge til rette for helhetlig forvaltning av vannets kretsløp, med nødvendig infrastruktur.
 Planleggingen skal fremme helhet ved at sektorer, oppgaver og interesser i et område ses i sammenheng gjennom samordning og samarbeid om oppgaveløsning mellom sektormyndigheter og mellom statlige, regionale og kommunale organer, private organisasjoner og institusjoner, og allmennheten.
 Planleggingen skal bygge på økonomiske og andre ressursmessige forutsetninger for gjennomføring og ikke være mer omfattende enn nødvendig.
 Planer skal bidra til å gjennomføre internasjonale konvensjoner og avtaler innenfor lovens virkeområde.

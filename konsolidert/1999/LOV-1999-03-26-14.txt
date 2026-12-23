@@ -8,7 +8,7 @@ Endringslover: LOV-1999-12-03-81, LOV-1999-12-17-94, LOV-1999-12-22-103, LOV-200
 
 Lov om skatt av formue og inntekt (skatteloven).
 
-IKKE FULLSTENDIG: 775 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 768 endringer er ikke satt inn:
   LOV-1999-12-03-81: § 10-40 tredje ledd annet punktum skal lyde: (§ 10-40 has text between its ledd)
   LOV-1999-12-17-94: § 2-5 første ledd oppheves. Nåværende annet og tredje ledd blir nytt første og annet ledd. (§ 2-5 has text between its ledd)
   LOV-1999-12-17-94: § 2-5 første ledd oppheves. Nåværende annet og tredje ledd blir nytt første og annet ledd. (§ 2-5 has text between its ledd)
@@ -84,7 +84,6 @@ IKKE FULLSTENDIG: 775 endringer er ikke satt inn:
   LOV-2000-12-21-111: Nåværende annet og tredje ledd blir nytt fjerde og femte ledd. (ledd 2 became 5, not 4)
   LOV-2000-12-21-111: Nåværende annet og tredje ledd blir nytt fjerde og femte ledd. (ledd 2 became 5, not 4)
   LOV-2000-12-21-111: § 4-31 nytt sjette ledd skal lyde: (ledd 2 became 5, not 4)
-  LOV-2000-12-21-111: § 4-2 første ledd bokstav i skal lyde: (not understood)
   LOV-2000-12-21-112: Lov om endring i overgangsregel til lov 14. april 2000 nr. 30 om endringer i lov 26. mars 1999 nr. 14 om skatt av formue og inntekt (skatteloven). (listed as changed, but no change was read)
   LOV-2000-12-21-117: § 6-50 første ledd bokstav f skal lyde: (§ 6-50 ledd 1 has no bokstav f)
   LOV-2000-12-21-117: § 5-14 tredje ledd bokstav c skal lyde: (§ 5-14 ledd 3 has no bokstav c)
@@ -271,7 +270,6 @@ IKKE FULLSTENDIG: 775 endringer er ikke satt inn:
   LOV-2007-06-29-81: § 11-4 andre ledd skal lyde: (§ 11-4 has text between its ledd)
   LOV-2007-06-29-81: Noverande andre ledd blir tredje ledd. (§ 11-4 has text between its ledd)
   LOV-2007-06-29-81: § 14-5 fjerde ledd bokstav f skal lyde: (§ 14-5 has text between its ledd)
-  LOV-2007-06-29-81: § 2-30 første ledd bokstav i skal lyde: (not understood)
   LOV-2007-10-26-97: § 5-24 bokstav e skal lyde: (no § 5-24)
   LOV-2007-12-14-107: § 5-12 sjette ledd skal lyde: (§ 5-12 has no ledd 6)
   LOV-2007-12-14-107: § 14-3 første ledd annet punktum skal lyde: (§ 14-3 has text between its ledd)
@@ -288,7 +286,6 @@ IKKE FULLSTENDIG: 775 endringer er ikke satt inn:
   LOV-2007-12-14-107: § 8-15 med overskrift skal lyde: (not understood)
   LOV-2007-12-14-107: § 17-1 første og annet ledd skal lyde: (2 places, 3 texts)
   LOV-2008-05-09-23: § 10-47 skal lyde: (no § 10-47)
-  LOV-2008-06-27-60: § 2-38 første ledd bokstav i skal lyde: (not understood)
   LOV-2008-06-27-60: Noverande § 2-38 første ledd bokstav i blir ny bokstav k. (not understood)
   LOV-2008-06-27-62: § 6-47 første ledd ny bokstav c skal lyde: (there is a bokstav c already)
   LOV-2008-06-27-62: Nåværende bokstav c, d og e blir d, e og f. (not understood)
@@ -334,10 +331,10 @@ IKKE FULLSTENDIG: 775 endringer er ikke satt inn:
   LOV-2009-12-11-125: Lov om endring i lov 14. desember 2007 nr. 107 om endringer i lov 26. mars 1999 nr. 14 om skatt av formue og inntekt (skatteloven) (listed as changed, but no change was read)
   LOV-2010-02-19-5: I § 5-15 første ledd bokstav a nr. 1 tredje punktum og § 17-1 første ledd bokstav e første punktum skal tallet «1947» endres til «1948». (§ 17-1 has text between its ledd)
   LOV-2010-06-25-38: § 2-38 første ledd bokstav a skal lyde: (§ 2-38 ledd 1 has no bokstav k)
+  LOV-2010-06-25-38: § 2-38 første ledd bokstav i skal lyde: (§ 2-38 ledd 1 has no bokstav k)
   LOV-2010-06-25-38: § 2-38 første ledd bokstavane j og k blir oppheva. (§ 2-38 ledd 1 has no bokstav k)
   LOV-2010-06-25-38: § 2-38 første ledd bokstavane j og k blir oppheva. (§ 2-38 ledd 1 has no bokstav k)
   LOV-2010-06-25-38: § 15-4 femte ledd nytt sjuande punktum skal lyde: (§ 15-4 ledd 5 has no punktum 7)
-  LOV-2010-06-25-38: § 2-38 første ledd bokstav i skal lyde: (not understood)
   LOV-2010-12-10-67: § 6-50 første ledd skal lyde: (ledd 6 became 8, not 7)
   LOV-2010-12-10-67: § 6-50 femte ledd skal lyde: (ledd 6 became 8, not 7)
   LOV-2010-12-10-67: § 6-50 sjette ledd skal lyde: (ledd 6 became 8, not 7)
@@ -375,7 +372,6 @@ IKKE FULLSTENDIG: 775 endringer er ikke satt inn:
   LOV-2012-12-07-76: Nåværende bokstav b til d blir bokstav a til c. (§ 17-1 has text between its ledd)
   LOV-2012-12-07-76: Nåværende bokstav b til d blir bokstav a til c. (§ 17-1 has text between its ledd)
   LOV-2012-12-07-76: § 16-21 første ledd skal lyde: (1 places, 2 texts)
-  LOV-2013-04-26-16: § 5-15 første ledd bokstav i skal lyde: (not understood)
   LOV-2013-06-21-69: § 2-30 første ledd bokstav e nr. 2 blir oppheva. Noverande nr. 3 til 7 blir nr. 2 til 6. (§ 2-30 ledd 1 bokstav e has no nr 7)
   LOV-2013-06-21-69: § 2-30 første ledd bokstav e nr. 2 blir oppheva. Noverande nr. 3 til 7 blir nr. 2 til 6. (§ 2-30 ledd 1 bokstav e has no nr 7)
   LOV-2013-06-21-69: § 2-30 første ledd bokstav e nr. 2 blir oppheva. Noverande nr. 3 til 7 blir nr. 2 til 6. (§ 2-30 ledd 1 bokstav e has no nr 7)
@@ -474,7 +470,6 @@ IKKE FULLSTENDIG: 775 endringer er ikke satt inn:
   LOV-2016-05-27-14: § 17-1 tredje ledd første punktum skal lyde: (§ 17-1 has text between its ledd)
   LOV-2016-05-27-14: § 19-2 annet ledd bokstav a nr. 3 skal lyde: (§ 19-2 ledd 2 bokstav a has no nr 3)
   LOV-2016-05-27-14: § 2-14 skal lyde: (§ 2-14 wanted, § 2-14, 2-15 given)
-  LOV-2016-05-27-14: § 5-15 første ledd bokstav i skal lyde: (not understood)
   LOV-2016-05-27-14: § 11-3 skal lyde: (§ 11-3 wanted, § 11-3, 11-5 given)
   LOV-2016-05-27-14: § 11-20 første ledd skal lyde: (1 places, 2 texts)
   LOV-2016-05-27-14: Overskriften til §§ 14-80 til 14-83 skal lyde: (not understood)
@@ -493,7 +488,6 @@ IKKE FULLSTENDIG: 775 endringer er ikke satt inn:
   LOV-2016-12-20-111: § 8-2 annet ledd bokstav b annet punktum oppheves. Nåværende bokstav c blir bokstav b. (§ 8-2 ledd 2 bokstav b has no punktum 2)
   LOV-2016-12-20-111: § 8-2 annet ledd bokstav b annet punktum oppheves. Nåværende bokstav c blir bokstav b. (there is a bokstav b already)
   LOV-2016-12-20-111: § 10-48 skal lyde: (no § 10-48)
-  LOV-2016-12-20-111: § 8-11 første ledd ny bokstav i skal lyde: (not understood)
   LOV-2016-12-20-111: Deloverskrift til § 10-20 flg. skal lyde: (not understood)
   LOV-2016-12-20-117: Lov om endringer i lov 9. desember 2011 nr. 52 om endringer i skatteloven (listed as changed, but no change was read)
   LOV-2016-12-20-120: Lov om endringer i lov 27. mai 2016 nr. 14 om skatteforvaltning (skatteforvaltningsloven) (listed as changed, but no change was read)
@@ -534,7 +528,6 @@ IKKE FULLSTENDIG: 775 endringer er ikke satt inn:
   LOV-2017-12-19-121: § 10-20 fjerde ledd nytt siste punktum skal lyde: (no § 10-20)
   LOV-2017-12-19-121: § 10-20 nytt tiende ledd skal lyde: (no § 10-20)
   LOV-2017-12-19-121: I følgende bestemmelser, med tittel, skal uttrykkene «grunnfondsbevis», «grunnfondsbeviset» og «grunnfondsbevisets» endres til hhv. «egenkapitalbevis», «egenkapitalbeviset» og «egenkapitalbevisets»: (not understood)
-  LOV-2017-12-19-121: § 4-2 første ledd bokstav i skal lyde: (not understood)
   LOV-2017-12-19-129: Lov om endringer i lov 20. desember 2016 nr. 111 om endring i lov 26. mars 1999 nr. 14 om skatt på formue og inntekt (skatteloven) (listed as changed, but no change was read)
   LOV-2018-06-22-57: § 10-33 tredje ledd skal lyde: (§ 10-33 has no ledd 3)
   LOV-2018-06-22-57: Nytt kapittel 19 skal lyde: (there is a § 19-1 already)
@@ -1013,10 +1006,10 @@ Fritatt for skatteplikt er
        3) Fiskernes Gjensidige Ulykkestrygdelag
        4) Sjøtrygdgruppen Gjensidig Skadeforsikringsselskap, Assuranseforeningen Havfiske – Gjensidig samt gjensidige sjøforsikringsselskaper for så vidt og i den utstrekning virksomheten gjelder sjøforsikring med tilknytning til fiske
        5) UNI forsikring – Gjensidig skadeforsikringsselskap i den utstrekning virksomheten gjelder brann- og husdyrforsikring
-  i) selveiende finansieringsforetak og forening av låntakere, unntatt
+  i) selveiende finansieringsforetak og samvirkeforetak av låntakere, unntatt
        1) sparebanker
-       2) finansieringsforetak og forening av låntakere som driver virksomhet som har konsesjon etter lov om finansieringsvirksomhet
-       3) finansinstitusjoner og foretak som driver leasingvirksomhet
+       2) finansieringsforetak og samvirkeforetak av låntakere som driver virksomhet som har konsesjon etter lov om finansieringsvirksomhet og finansinstitusjoner
+       3) finansinstitusjoner og foretak som driver leasingvirksomhet.
   j) Verdipapirsentralen
   k) følgende sikringsfond mv.:
        1) Bankenes sikringsfond
@@ -1103,7 +1096,7 @@ Følgende skattytere er fritatt for skatteplikt av inntekt og har ikke fradragsr
   f) stiftelse,
   g) kommune og fylkeskommune,
   h) konkurs- og administrasjonsbo etter debitor som omfattes av dette ledd,
-  i) utenlandske selskaper mv. som tilsvarer selskaper mv. som omfattes av dette ledd.
+  i) europeisk selskap,
   j) europeisk samvirkeforetak,
 Inntekter og tap som omfattes av første ledd er:
   a) gevinst eller tap ved realisasjon eller uttak av eierandel i selskap mv. som nevnt i første ledd a til c eller tilsvarende selskap mv. hjemmehørende i utlandet, samt lovlig utdelt utbytte som nevnt i § 10-11 annet ledd, jf. tredje ledd på slik eierandel,
@@ -1213,7 +1206,7 @@ Ved fastsettelse av skattepliktig formue unntas følgende eiendeler:
   f) forretningsverdi,
   g) teknisk, merkantil eller annen kunnskap,
   h) avling som er nødvendig for gårdsdriften,
-  i) grunnfondsbeviskapital,
+  i) eierandelskapital, samt overkursfond og utjevningsfond i sparebanker,
   j) livsforsikringspolise som er tegnet for å oppfylle kravet til tvungent innskudd i pensjonskasse eller enkekasse.
   k) Fordring på gevinst som nevnt i § 5-50 annet ledd som ikke er forfalt til betaling.
 Uten hensyn til bestemmelsen i første ledd c, skal livrenteforsikring som nevnt i forsikringsavtaleloven § 10-2 bokstav d, medtas ved fastsettelse av skattepliktig formue, forutsatt at forsikringen er tegnet i selskap som har eller har hatt tillatelse til å drive forsikringsvirksomhet her i landet. Dette omfatter likevel ikke rettigheter etter folketrygdloven, foretakspensjonsloven, innskuddspensjonsloven og tjenestepensjonsloven, samt rettigheter etter offentlige tjenestepensjonsordninger og andre pensjonsordninger som er pålagt i lov eller i medhold av lov. Det samme gjelder kollektiv livrenteforsikring som nevnt i forsikringsavtaleloven § 10-2 bokstav f, samt uforfalt krav i tilknytning til uførepensjon under utbetaling.
@@ -1445,7 +1438,7 @@ Som inntekt regnes ikke
   h) følgende erstatninger i og utenfor tjenesteforhold:
        1) menerstatning etter lov om skadeserstatning § 3-2 og erstatning (oppreisning) for skade av ikke-økonomisk art etter samme lov §§ 3-5 og 3-6
        2) menerstatning ved yrkesskade etter folketrygdloven § 13-17,
-  i) arbeidsvederlag som ikke er virksomhetsinntekt, når beløpet er under grensen for lønnsinnberetningsplikt etter forskrift gitt med hjemmel i ligningsloven § 6-16 a, jf. § 6-2,
+  i) arbeidsvederlag som ikke er virksomhetsinntekt, når beløpet er under grensen for opplysningsplikt etter forskrift gitt med hjemmel i skatteforvaltningsloven § 7-13, jf. § 7-2,
   j) Følgende inntekter utenfor tjenesteforhold:
        1) kunstnerlønn bevilget av Stortinget,
        2) kultur- og ærespriser utdelt av stat, fylkeskommune eller kommune,

@@ -10,9 +10,9 @@ Lov om Schengen informasjonssystem (SIS).
 
 IKKE FULLSTENDIG: 16 endringer er ikke satt inn:
   LOV-2000-04-14-31: Lov om behandling av personopplysninger (personopplysningsloven). (listed as changed, but no change was read)
+  LOV-2006-04-28-11: § 6 første ledd ny bokstav i skal lyde: (there is a bokstav i already)
   LOV-2006-04-28-11: § 12 første ledd ny bokstav b og c skal lyde: (there is a bokstav b already)
   LOV-2006-04-28-11: § 12 første ledd ny bokstav b og c skal lyde: (there is a bokstav b already)
-  LOV-2006-04-28-11: § 6 første ledd ny bokstav i skal lyde: (not understood)
   LOV-2006-04-28-11: § 8 første punktum skal lyde slik frem til nr. 1: (not understood)
   LOV-2006-06-30-47: § 13 første ledd ny bokstav c, d, e og f skal lyde: (there is a bokstav c already)
   LOV-2006-06-30-47: § 13 første ledd ny bokstav c, d, e og f skal lyde: (there is a bokstav c already)
@@ -84,6 +84,7 @@ Det kan også registreres opplysninger om følgende gjenstander:
   f) stjålne eller på annen måte forsvunne eller ugyldiggjorte registreringsbevis og nummerskilter for kjøretøyer,
   g) pengesedler (med registrerte nummer),
   h) stjålne eller på annen måte forsvunne eller ugyldiggjorte verdipapirer og betalingsmidler som f.eks. sjekker, kredittkort, obligasjoner og aksjer.
+[usikker: LOV-2006-04-28-11]
 
 § 7. Vilkår for å registrere opplysninger om personer
 Det er adgang til å registrere

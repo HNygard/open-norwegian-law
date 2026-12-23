@@ -112,6 +112,13 @@ final class Token {
                 throw new NotUnderstood(line.substring(at));
             }
             if (found != Type.SPACE) {
+                if (found == Type.NOISE && matcher.group().equals("i")
+                        && is(tokens, tokens.size() - 1, Type.BOKSTAV)
+                        && line.endsWith("bokstav i skal lyde:")
+                        && matcher.end() == line.length() - " skal lyde:".length()
+                        && tokens.stream().noneMatch(t -> t.type == Type.AND || t.type == Type.TIL)) {
+                    found = Type.LETTER;
+                }
                 tokens.add(new Token(found, matcher.group()));
             }
             at = matcher.end();
