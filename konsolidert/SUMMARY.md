@@ -11,14 +11,14 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 - Lover konsolidert: 5031
 - Endringslover: 4133 (i endringslover/)
 - Andre lover: 898
-- Fullstendige: 4375
-- Ikke fullstendige: 656
+- Fullstendige: 4376
+- Ikke fullstendige: 655
 - Med endringer: 849
-  - Fullstendige: 193
-  - Ikke fullstendige: 656
+  - Fullstendige: 194
+  - Ikke fullstendige: 655
 - Uten endringer funnet: 4182
-- Endringer satt inn: 24728
-- Endringer utelatt: 8470
+- Endringer satt inn: 24743
+- Endringer utelatt: 8455
 
 ## Per år
 
@@ -38,7 +38,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | 1993 | 141 | 122 | 19 |
 | 1994 | 80 | 70 | 10 |
 | 1995 | 88 | 73 | 15 |
-| 1996 | 110 | 96 | 14 |
+| 1996 | 110 | 97 | 13 |
 | 1997 | 99 | 78 | 21 |
 | 1998 | 88 | 78 | 10 |
 | 1999 | 108 | 85 | 23 |
@@ -74,7 +74,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall |
 |---|---:|
-| not understood | 1245 |
+| not understood | 1230 |
 | listed as changed, but no change was read | 783 |
 | 1 places, 2 texts | 145 |
 | 1 places, no text | 139 |
