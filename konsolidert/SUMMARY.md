@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 211
   - Ikke fullstendige: 638
 - Uten endringer funnet: 4182
-- Endringer satt inn: 24743
-- Endringer utelatt: 8412
+- Endringer satt inn: 24745
+- Endringer utelatt: 8411
 
 ## Per år
 
@@ -74,7 +74,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall |
 |---|---:|
-| not understood | 1203 |
+| not understood | 1200 |
 | listed as changed, but no change was read | 767 |
 | 1 places, 2 texts | 145 |
 | 1 places, no text | 139 |
@@ -668,6 +668,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § 15-4 has text between its ledd | 3 |
 | § 15-9 has text between its ledd | 3 |
 | § 16-8 has text between its ledd | 3 |
+| § 18a ledd 2 has no punktum 2 | 3 |
 | § 19-8 has no ledd 9 | 3 |
 | § 2 has no ledd 4 | 3 |
 | § 2 ledd 1 has no nr 3 | 3 |
@@ -1875,7 +1876,6 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § 18-10 ledd 7 has no bokstav b | 1 |
 | § 18-5 has no ledd 5 | 1 |
 | § 18-6 ledd 1 has no punktum 2 | 1 |
-| § 18a ledd 2 has no punktum 2 | 1 |
 | § 18a wanted, § 18a, 18b, 18c given | 1 |
 | § 19 has no ledd 3 | 1 |
 | § 19 has no ledd 4 | 1 |

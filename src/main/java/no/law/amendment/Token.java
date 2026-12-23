@@ -44,7 +44,7 @@ final class Token {
                 + "|lova\\s+sin\\s+tittel|tittel(?:en)?\\s+(?:på|til)\\s+lov(?:a|en)|tittelen)" + END),
         INTRO("(?:innledning(?:en|a)?|innleiing(?:a|en)?)" + END),
         NUMBER(NUMBER_PART + "(?:[-–‑]" + NUMBER_PART + ")*"),
-        LEDD("(?:ledd(?:et|a|ene)?|lede[nt])" + END),
+        LEDD("(?:ledd(?:et|a|ene)?|lede[nt]|stykke)" + END),
         AVSNITT("avsnitt(?:et)?" + END),
         PUNKTUM("(?:punktum(?:et|a|ene)?|pkt\\.?|setning(?:en|a)?)" + END),
         BOKSTAV("(?:bokstav(?:en|ene|ane|a)?|bokst\\.|litra)" + END),
