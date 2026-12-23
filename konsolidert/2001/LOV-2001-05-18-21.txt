@@ -8,7 +8,7 @@ Endringslover: LOV-2001-06-15-64, LOV-2002-06-28-55, LOV-2002-08-30-67, LOV-2005
 
 Lov om gjennomføring av straff mv. (straffegjennomføringsloven).
 
-IKKE FULLSTENDIG: 49 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 45 endringer er ikke satt inn:
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
   LOV-2005-05-20-28: § 44 annet ledd skal lyde: (two texts for ledd 2)
   LOV-2005-05-20-28: § 54 første ledd bokstav d skal lyde: (two texts for bokstav d)
@@ -20,21 +20,18 @@ IKKE FULLSTENDIG: 49 endringer er ikke satt inn:
   LOV-2005-05-20-28: § 54 tredje ledd skal lyde: (two texts for ledd 3)
   LOV-2005-05-20-28: § 56 første ledd første punktum skal lyde: (two texts for punktum 1)
   LOV-2005-05-20-28: § 58 annet ledd skal lyde: (two texts for ledd 2)
-  LOV-2005-12-21-131: Overskrifta til kapittel 3 skal lyde: (1 places, no text)
   LOV-2007-04-13-14: Lov om endringer i straffeloven 1902 mv. (straffebud om å møte et barn med forsett om å begå seksuelt overgrep mv.). (listed as changed, but no change was read)
   LOV-2007-06-29-83: Nåværende åttende ledd blir nytt niende ledd. (ledd 8 became 8, not 9)
   LOV-2007-06-29-83: § 7 bokstav i) skal lyde: (not understood)
   LOV-2007-06-29-83: Nåværende § 8 tredje punktum blir nytt annet ledd. (not understood)
   LOV-2007-06-29-83: § 16 femte ledd tredje punktum og nytt sjette ledd skal lyde: (several kinds of places)
   LOV-2007-06-29-83: § 42 syvende ledd nytt annet punktum og nytt åttende ledd skal lyde: (several kinds of places)
-  LOV-2008-03-07-5: Overskriften i kapittel 2 skal lyde: (1 places, no text)
   LOV-2012-01-20-6: § 40 nytt tiende ledd skal lyde: (§ 40 has no ledd 10)
   LOV-2013-06-14-44: Lov om endringar i straffegjennomføringsloven mv. (listed as changed, but no change was read)
   LOV-2014-05-09-16: I § 7 b erstattes «§ 16 sjette ledd» med «§ 16 syvende ledd». (no § 7b)
   LOV-2014-05-09-16: I § 16 syvende ledd annet punktum erstattes «§ 16 tredje ledd bokstav d) og e)» med «fjerde ledd bokstav d og e». (§ 16 has no ledd 7)
   LOV-2014-05-09-16: I § 7 bokstav i erstattes «§ 26 sjette ledd» med «§ 16 syvende ledd». (not understood)
   LOV-2014-06-20-49: § 16 nytt åttende ledd skal lyde: (§ 16 has no ledd 8)
-  LOV-2015-01-23-3: Kapittel 1 A overskriften skal lyde: (1 places, no text)
   LOV-2015-06-19-65: § 7 b skal lyde: (no § 7b)
   LOV-2015-06-19-65: § 40 åttende ledd oppheves. Nåværende niende ledd blir åttende ledd. (§ 40 has no ledd 9)
   LOV-2015-06-19-65: § 40 åttende ledd oppheves. Nåværende niende ledd blir åttende ledd. (§ 40 has no ledd 9)
@@ -54,7 +51,6 @@ IKKE FULLSTENDIG: 49 endringer er ikke satt inn:
   LOV-2020-05-26-49: I lov 18. mai 2001 nr. 21 om gjennomføring av straff mv. skal nytt midlertidig kapittel 3 A lyde: (no chapter 3A)
   LOV-2021-12-17-149: Nytt kapittel 3 A skal lyde: (there is a § 45 a already)
   LOV-2023-06-02-18: Etter § 8 skal nytt kapittel 2 A lyde: (not understood)
-  LOV-2023-12-20-111: Kapittel 3 overskriften skal lyde: (1 places, no text)
   LOV-2025-06-10-32: § 9 b andre ledd nytt fjerde til sjette punktum skal lyde: (no § 9b)
   LOV-2025-06-10-32: § 9 b andre ledd nytt fjerde til sjette punktum skal lyde: (no § 9b)
   LOV-2025-06-10-32: § 9 b andre ledd nytt fjerde til sjette punktum skal lyde: (no § 9b)
@@ -98,7 +94,7 @@ Ved gjennomføringen av fengselsstraff og forvaring skal det så vidt mulig skje
 Kriminalomsorgen skal gjennom samarbeid med andre offentlige etater legge til rette for at domfelte og innsatte i varetekt får de tjenester som lovgivningen gir dem krav på. Samarbeidet skal bidra til en samordnet innsats for å dekke domfelte og innsattes behov og fremme deres tilpasning til samfunnet.
 Innsatte i fengsel har rett til helsehjelp fra den kommunale helse- og omsorgstjenesten og spesialisthelsetjenesten i samsvar med pasient- og brukerrettighetsloven kapittel 2.
 
-Kapittel 2 Administrative bestemmelser
+Kapittel 2. Administrative bestemmelser mv.
 
 § 5. Kriminalomsorgens organisatoriske inndeling
 Kriminalomsorgen er inndelt i Kriminalomsorgsdirektoratet, regionalt nivå og lokalt nivå.
@@ -136,7 +132,7 @@ For å bli tilsatt i kriminalomsorgen kan det settes spesielle krav til utdannin
 § 9. Tilsynsråd
 Tilsynsrådene skal føre tilsyn med fengsler og friomsorgskontor og med behandlingen av de domfelte og innsatte. Kriminalomsorgsdirektoratet beslutter den geografiske inndelingen av ansvarsområder for tilsynsrådene. Kongen gir i forskrift nærmere regler om tilsyn med fengsler og friomsorgskontor og med behandlingen av de domfelte og innsatte.
 
-Kapittel 3 Fengselsstraff og strafferettslige særreaksjoner
+Kapittel 3. Fengselsstraff og forvaring
 
 § 10. Gjennomføringsformer
 Fengselsstraff og forvaring kan gjennomføres
@@ -455,7 +451,7 @@ Dersom den domfelte er siktet for en straffbar handling som kan føre til fullby
 Loven trer i kraft fra det tidspunktet Kongen bestemmer.
 Fra samme tidspunkt oppheves fengselsloven av 12. desember 1958. Forskriftene gitt i medhold av fengselsloven og i medhold av straffeloven § 28 b og § 53 nr. 6 skal likevel fortsatt gjelde, for så vidt de ikke er i strid med denne loven, inntil de oppheves eller endres av Kongen.
 
-Kapittel 1a. Behandling av personopplysninger i kriminalomsorgen
+Kapittel 1 A. Behandling av personopplysninger i kriminalomsorgen
 
 § 4a. Forholdet til andre lover
 Personopplysningsloven gjelder med utfyllende regler fastsatt i dette kapitlet.

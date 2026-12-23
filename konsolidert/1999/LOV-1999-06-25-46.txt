@@ -10,7 +10,7 @@ Lov om finansavtaler og finansoppdrag (finansavtaleloven).
 
 OPPHEVET ved LOV-2020-12-18-146
 
-IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 21 endringer er ikke satt inn:
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2003-06-20-45: § 1-3 fjerde ledd skal lyde: (no § 1-3)
   LOV-2003-06-20-45: § 3-11 første ledd bokstav b skal lyde: (no § 3-11)
@@ -19,9 +19,7 @@ IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
   LOV-2003-06-20-45: § 5-8 skal lyde: (no § 5-8)
   LOV-2003-06-20-45: § 12 andre ledd andre punktum skal lyde: (§ 12 has no ledd 2)
   LOV-2003-06-20-45: Overskrifta til kapittel 12 skal lyde: (no chapter 12)
-  LOV-2009-06-19-81: Overskriften til kapittel 2 skal lyde: (1 places, no text)
   LOV-2010-01-15-2: Lov om endringar i domstolloven mv. (sidegjeremål for dommarar m.m.) (listed as changed, but no change was read)
-  LOV-2010-05-07-15: Overskriften til kapittel 3 skal lyde: (1 places, no text)
   LOV-2011-11-18-42: I lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag skal § 35 sjette ledd tredje punktum lyde: (§ 35 ledd 6 has no punktum 3)
   LOV-2014-06-20-27: 3. I lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag skal § 39 b første ledd lyde: (no § 39b)
   LOV-2015-06-19-65: § 91 første ledd skal lyde: (§ 91 has no ledd 3)
@@ -100,7 +98,7 @@ Krav i eller i medhold av denne loven om at en avtale skal inngås skriftlig, er
   a) avtalens innhold i sin helhet er tilgjengelig for kunden ved avtaleinngåelsen, og
   b) det er benyttet en betryggende metode for å autentifisere inngåelsen av en avtale med det angitte innhold.
 
-Kapittel 2 Innskudd og betalingsoppdrag
+Kapittel 2. Innskudd og betalingstjenester
 
 I Innledende bestemmelser
 
@@ -331,7 +329,7 @@ Dersom institusjonen særskilt har påtatt seg ubetinget ansvar for at betaling 
 § 43. Lemping av institusjonens ansvar
 Dersom betaleren eller mottakeren har medvirket til at betalingsoverføringen forsinkes, kan institusjonens ansvar etter §§ 40 til 42 lempes.
 
-Kapittel 3 Låneavtaler m.v.
+Kapittel 3. Kredittavtaler mv.
 
 § 44. Virkeområde
 Dette kapitlet gjelder for avtaler om lån hvor finansinstitusjoner eller lignende institusjoner som nevnt i § 1 annet ledd er långiver. Kapitlet gjelder også for avtaler om lån hvor kommuner eller fylkeskommuner er långiver.
