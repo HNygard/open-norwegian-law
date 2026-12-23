@@ -48,11 +48,24 @@ public class ConsolidateAll {
         List<String> lawIds = new ArrayList<>(pages.keySet());
         Collections.sort(lawIds);
 
+        System.err.println("Reading " + pages.size() + " pages...");
+        Map<String, String> contents = new TreeMap<>();
+        for (Map.Entry<String, Path> page : pages.entrySet()) {
+            contents.put(page.getKey(), Consolidate.content(page.getValue()));
+        }
+
+        // Determine which laws are amending laws (no §§ of their own) by reading each
+        // law's own page as an announcement. Amending laws go to endringslover/<year>/,
+        // real laws to <year>/.
+        Map<String, Boolean> isAmendingLaw = new TreeMap<>();
+        for (String lawId : lawIds) {
+            Announcement own = AnnouncementReader.read(LawPage.read(contents.get(lawId)), lawId, Collections.emptyMap());
+            isAmendingLaw.put(lawId, !own.newLaw);
+        }
+
         // Remove stale files from a previous run, so the output matches the cache exactly.
-        // Walk year folders and the top level; remove .txt files for laws no longer present,
-        // then remove year folders that became empty.
         Set<String> expectedPaths = lawIds.stream()
-                .map(id -> yearOf(id) + "/" + id + ".txt")
+                .map(id -> pathFor(id, isAmendingLaw.get(id)))
                 .collect(Collectors.toSet());
         try (Stream<Path> walk = Files.walk(out)) {
             walk.filter(Files::isRegularFile)
@@ -68,18 +81,13 @@ public class ConsolidateAll {
                     .forEach(p -> p.toFile().delete());
         }
 
-        System.err.println("Reading " + pages.size() + " pages...");
-        Map<String, String> contents = new TreeMap<>();
-        for (Map.Entry<String, Path> page : pages.entrySet()) {
-            contents.put(page.getKey(), Consolidate.content(page.getValue()));
-        }
-
         int totalApplied = 0;
         int totalNotApplied = 0;
         int complete = 0;
         int incomplete = 0;
         int withAmendments = 0;
         int completeWithAmendments = 0;
+        int amendingLawCount = 0;
         Map<String, Integer> reasons = new TreeMap<>();
         Map<String, int[]> perYear = new TreeMap<>(); // year -> [total, complete, incomplete]
 
@@ -88,10 +96,13 @@ public class ConsolidateAll {
             List<Announcement> announcements = announcements(contents, lawId);
             Consolidated consolidated = Consolidator.consolidate(law, announcements, null);
 
-            String year = yearOf(lawId);
-            Path yearDir = out.resolve(year);
-            Files.createDirectories(yearDir);
-            Files.write(yearDir.resolve(lawId + ".txt"), lawFile(consolidated).getBytes(StandardCharsets.UTF_8));
+            boolean amending = isAmendingLaw.get(lawId);
+            if (amending) {
+                amendingLawCount++;
+            }
+            Path dir = out.resolve(pathFor(lawId, amending)).getParent();
+            Files.createDirectories(dir);
+            Files.write(dir.resolve(lawId + ".txt"), lawFile(consolidated).getBytes(StandardCharsets.UTF_8));
 
             totalApplied += consolidated.applied.size();
             totalNotApplied += consolidated.notApplied.size();
@@ -109,6 +120,7 @@ public class ConsolidateAll {
             } else {
                 incomplete++;
             }
+            String year = yearOf(lawId);
             perYear.computeIfAbsent(year, y -> new int[3])[0]++;
             perYear.get(year)[isComplete ? 1 : 2]++;
             for (Consolidated.Change change : consolidated.notApplied) {
@@ -118,9 +130,15 @@ public class ConsolidateAll {
 
         Files.write(out.resolve("SUMMARY.md"),
                 summary(lawIds.size(), complete, incomplete, withAmendments, completeWithAmendments,
-                        totalApplied, totalNotApplied, reasons, perYear)
+                        totalApplied, totalNotApplied, reasons, perYear, amendingLawCount)
                         .getBytes(StandardCharsets.UTF_8));
         return 0;
+    }
+
+    /** The relative path for a law's output file: endringslover/<year>/ for amending laws, <year>/ for others. */
+    private static String pathFor(String lawId, boolean isAmendingLaw) {
+        String year = yearOf(lawId);
+        return (isAmendingLaw ? "endringslover/" : "") + year + "/" + lawId + ".txt";
     }
 
     private static boolean isEmptyDir(Path dir) {
@@ -189,7 +207,8 @@ public class ConsolidateAll {
 
     private static String summary(int total, int complete, int incomplete, int withAmendments,
                                   int completeWithAmendments, int applied, int notApplied,
-                                  Map<String, Integer> reasons, Map<String, int[]> perYear) {
+                                  Map<String, Integer> reasons, Map<String, int[]> perYear,
+                                  int amendingLawCount) {
         StringBuilder out = new StringBuilder();
         out.append("# Konsolidering fra Norsk Lovtidend\n\n");
         out.append("Egen konsolidering, ikke offisiell. Kilde: https://github.com/HNygard/norsk-lovtidend\n\n");
@@ -198,6 +217,8 @@ public class ConsolidateAll {
         out.append("(f.eks. det meste av 2023) blir ikke oppdaget.\n\n");
         out.append("## Tall\n\n");
         out.append("- Lover konsolidert: ").append(total).append("\n");
+        out.append("- Endringslover: ").append(amendingLawCount).append(" (i endringslover/)\n");
+        out.append("- Andre lover: ").append(total - amendingLawCount).append("\n");
         out.append("- Fullstendige: ").append(complete).append("\n");
         out.append("- Ikke fullstendige: ").append(incomplete).append("\n");
         out.append("- Med endringer: ").append(withAmendments).append("\n");

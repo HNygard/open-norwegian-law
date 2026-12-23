@@ -9,6 +9,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 ## Tall
 
 - Lover konsolidert: 4761
+- Endringslover: 3897 (i endringslover/)
+- Andre lover: 864
 - Fullstendige: 4133
 - Ikke fullstendige: 628
 - Med endringer: 801

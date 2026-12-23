@@ -68,10 +68,38 @@ public class ConsolidateAllTest {
     void oneFilePerLawByYearPlusSummary() throws IOException {
         assertEquals(0, ConsolidateAll.run(new String[]{cache.toString(), out.toString()}));
         assertEquals(List.of(
-                "1999/LOV-1999-12-10-83.txt",
                 "2001/LOV-2001-01-05-1.txt",
-                "2009/LOV-2009-06-19-85.txt",
-                "SUMMARY.md"), files());
+                "SUMMARY.md",
+                "endringslover/1999/LOV-1999-12-10-83.txt",
+                "endringslover/2009/LOV-2009-06-19-85.txt"), files());
+    }
+
+    @Test
+    void amendingLawsGoToEndringslover() throws IOException {
+        ConsolidateAll.run(new String[]{cache.toString(), out.toString()});
+        assertTrue(Files.exists(out.resolve("endringslover/1999/LOV-1999-12-10-83.txt")),
+                "LOV-1999-12-10-83 is an amending law");
+        assertTrue(Files.exists(out.resolve("endringslover/2009/LOV-2009-06-19-85.txt")),
+                "LOV-2009-06-19-85 is an amending law");
+        assertFalse(Files.exists(out.resolve("1999/LOV-1999-12-10-83.txt")),
+                "amending law should not be in the year folder");
+    }
+
+    @Test
+    void realLawsStayInYearFolder() throws IOException {
+        ConsolidateAll.run(new String[]{cache.toString(), out.toString()});
+        assertTrue(Files.exists(out.resolve("2001/LOV-2001-01-05-1.txt")),
+                "LOV-2001-01-05-1 (vaktvirksomhetsloven) is a real law");
+        assertFalse(Files.exists(out.resolve("endringslover/2001/LOV-2001-01-05-1.txt")),
+                "real law should not be in endringslover");
+    }
+
+    @Test
+    void summaryCountsAmendingVsRealLaws() throws IOException {
+        ConsolidateAll.run(new String[]{cache.toString(), out.toString()});
+        String summary = read("SUMMARY.md");
+        assertTrue(summary.contains("Endringslover: 2"), summary);
+        assertTrue(summary.contains("Andre lover: 1"), summary);
     }
 
     @Test
@@ -99,7 +127,7 @@ public class ConsolidateAllTest {
     @Test
     void lawWithoutAmendmentsSaysSo() throws IOException {
         ConsolidateAll.run(new String[]{cache.toString(), out.toString()});
-        String text = read("1999/LOV-1999-12-10-83.txt");
+        String text = read("endringslover/1999/LOV-1999-12-10-83.txt");
         assertTrue(text.contains("Ingen endringer funnet."), text);
     }
 
@@ -209,15 +237,20 @@ public class ConsolidateAllTest {
         assertTrue(text.contains("Siste endring: 2025-06-20"), "Siste endring must cover left-out changes:\n" + text);
     }
 
-    /** Stale files from a previous run are removed, including from year folders. */
+    /** Stale files from a previous run are removed, including from year folders and endringslover/. */
     @Test
     void removesStaleFiles() throws IOException {
         Files.createDirectories(out.resolve("1700"));
         Files.write(out.resolve("1700/LOV-1700-01-01-1.txt"), "stale".getBytes(StandardCharsets.UTF_8));
+        Files.createDirectories(out.resolve("endringslover/1700"));
+        Files.write(out.resolve("endringslover/1700/LOV-1700-01-01-2.txt"), "stale".getBytes(StandardCharsets.UTF_8));
         Files.write(out.resolve("LOV-1800-01-01-1.txt"), "stale at top level".getBytes(StandardCharsets.UTF_8));
         ConsolidateAll.run(new String[]{cache.toString(), out.toString()});
         assertFalse(Files.exists(out.resolve("1700/LOV-1700-01-01-1.txt")), "stale file in year folder should be removed");
         assertFalse(Files.exists(out.resolve("1700")), "empty year folder should be removed");
+        assertFalse(Files.exists(out.resolve("endringslover/1700/LOV-1700-01-01-2.txt")),
+                "stale file in endringslover should be removed");
+        assertFalse(Files.exists(out.resolve("endringslover/1700")), "empty endringslover year folder should be removed");
         assertFalse(Files.exists(out.resolve("LOV-1800-01-01-1.txt")), "stale file at top level should be removed");
     }
 }
