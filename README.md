@@ -97,13 +97,12 @@ Deploying:
 
 Tall fra siste kjøring over alle lovene i norsk-lovtidend (se `konsolidert/SUMMARY.md`):
 
-- 4 762 lover er konsolidert; 801 av dem er endret eller opphevet etter at de ble kunngjort.
-- 22 550 endringer er satt inn, 7 812 er utelatt med grunn.
-- Av de 801 med endringer er 173 fullstendige: alle endringene vi fant, er satt inn. De andre 628 er merket `IKKE FULLSTENDIG`.
+- 5 031 lover er konsolidert. Av disse er 4 375 fullstendige.
+- 24 728 endringer er satt inn, 8 470 er utelatt med grunn.
+- Av de 849 lovene med endringer er 193 fullstendige. De andre 656 er merket `IKKE FULLSTENDIG`.
 
 Hull:
 
-- Sidene for 2023 mangler nesten helt i norsk-lovtidend (6 lover, mot rundt 240 andre år). Endringer fra 2023 er ikke med.
 - En endringslov som mangler i kopien, blir ikke oppdaget. «Fullstendig» betyr derfor bare at alle endringene vi
   fant, er satt inn.
 - Ikke håndtert: rettelser, Kongens senere vedtak om ikrafttredelse (endringen står med `Kongen`, uten dato), og
@@ -116,29 +115,29 @@ Hull:
 
 | Lov | Satt inn | Utelatt |
 |---|---:|---:|
-| LOV-2002-06-28-57 valgloven | 154 | 20 |
-| LOV-2001-06-15-53 pasientskadeloven | 60 | 1: LOV-2008-05-09-33 er oppført som endring, men ingen endring ble lest |
-| LOV-2001-06-15-59 stiftelsesloven | 30 | 21 |
-| LOV-2001-06-15-70 inndelingslova | 49 | 5 |
+| LOV-2002-06-28-57 valgloven | 154 | 21 |
+| LOV-2001-06-15-53 pasientskadeloven | 61 | 1 (LOV-2008-05-09-33 er oppført som endring, men ingen endring ble lest) |
+| LOV-2001-06-15-59 stiftelsesloven | 35 | 21 |
+| LOV-2001-06-15-70 inndelingslova | 52 | 5 |
 | LOV-2001-06-15-75 dyrehelsepersonelloven | 15 | 4 |
 | LOV-2001-06-15-81 lov om elektronisk signatur | 11 | 5 |
-| LOV-2002-06-21-34 forbrukerkjøpsloven | 16 | 1: LOV-2024-06-14-32 endrer § 61 a, som ikke finnes i teksten vi har |
+| LOV-2002-06-21-34 forbrukerkjøpsloven | 40 | 0 |
 | LOV-2007-12-14-116 lov om studentsamskipnader | 20 | 4 |
 
 Hvorfor endringer er utelatt (grunnen står i utskriften, her samlet):
 
 | Grunn | Antall |
 |---|---:|
-| Paragrafen eller kapitlet finnes ikke i teksten (`no § 5-2`, `several § 5-2`) | 1 961 |
-| Leddet, punktumet eller nummeret finnes ikke (`§ 5 has no ledd 3`) | 1 633 |
-| Instruksjonen ble lest, men ikke forstått (`not understood`) | 1 186 |
-| Loven er oppført som endret, men ingen endring ble lest (`listed as changed, but no change was read`) | 735 |
-| Tekst mellom leddene i paragrafen (`has text between its ledd`) | 621 |
-| Nummereringen stemmer ikke etter omnummerering (`ledd 3 became 2, not 1`) | 455 |
-| Antall steder og antall tekster stemmer ikke (`2 places, 3 texts`) | 425 |
-| Lister i paragrafen eller punktumet | 301 |
-| Stedet finnes allerede (`there is a § 5 already`) | 190 |
-| Annet | 305 |
+| Paragrafen eller kapitlet mangler eller finnes flere ganger (`no § 5-2`, `several § 5-2`) | 2 135 |
+| Leddet, punktumet, nummeret, bokstaven eller strekpunktet mangler (`§ 5 has no ledd 3`) | 1 830 |
+| Instruksjonen ble lest, men ikke forstått (`not understood`) | 1 245 |
+| Loven er oppført som endret, men ingen endring ble lest (`listed as changed, but no change was read`) | 783 |
+| Tekst mellom leddene i paragrafen (`has text between its ledd`) | 694 |
+| Nummereringen stemmer ikke etter omnummerering (`ledd 3 became 2, not 1`) | 514 |
+| Antall steder og antall tekster stemmer ikke (`2 places, 3 texts`) | 363 |
+| Lister i paragrafen eller punktumet | 314 |
+| Stedet finnes allerede (`there is a § 5 already`) | 198 |
+| Annet | 394 |
 
 # TODO - Ajourføring
 
