@@ -1,8 +1,8 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2017-06-16-65
 Kunngjort: 2017-06-16
-Siste endring: 2021-05-11
-Endringslover: LOV-2018-06-22-74, LOV-2019-04-10-13, LOV-2020-06-19-90, LOV-2020-12-04-137, LOV-2021-03-26-16, LOV-2021-05-11-37
+Siste endring: 2025-12-19
+Endringslover: LOV-2018-06-22-74, LOV-2019-04-10-13, LOV-2020-06-19-90, LOV-2020-12-04-137, LOV-2021-03-26-16, LOV-2021-05-11-37, LOV-2025-12-19-114
 
 ---
 
@@ -185,6 +185,14 @@ Første ledd gjelder tilsvarende hvis et erverv av en boligseksjon eller av aksj
   c) eierne er selskaper som en fysisk person alene eller sammen med nærstående har bestemmende innflytelse over. Aksjeloven §§ 1-5 og 1-3 gjelder tilsvarende.
 Annet ledd bokstav a er ikke til hinder for at en nærstående erverver en boligseksjon som den nærstående selv eller dennes nærstående skal bruke som egen bolig.
 Begrensningen i første ledd gjelder ikke kjøp og erverv av fritidsboliger, erverv ved ekspropriasjon, arv eller forskudd på arv til livsarving eller en kreditors erverv for å redde en fordring som er sikret med pant i en seksjon. Borettslag, staten, fylkeskommuner, kommuner samt selskaper og organisasjoner som eies eller kontrolleres av staten, en fylkeskommune eller en kommune, og som har til formål å skaffe boliger, kan erverve flere seksjoner. Det samme gjelder institusjoner eller sammenslutninger med samfunnsnyttig formål som har til formål å skaffe boliger, eller en arbeidsgiver som skal leie ut seksjonene til sine ansatte.
+
+§ 23 a. Unntak fra § 23 for juridiske personer som tilbyr avtale om leie til eie eller deleie
+Med leie til eie menes i denne loven avtale mellom en juridisk person og en eller flere fysiske personer om leie av bolig, der den eller de fysiske personene innenfor en tidsbestemt periode har rett til å kjøpe boligen.
+Med deleie menes i denne loven avtale om delt eierskap av en bolig mellom en juridisk person og en eller flere fysiske personer, der den eller de fysiske personene har rett til å kjøpe hele boligen. Den eller de fysiske personene må eie minst 50 prosent av boligen og ha en eksklusiv bruksrett til hele boligen.
+Departementet kan gi forskrift om unntak fra begrensningen i adgangen til å kjøpe eller på annen måte erverve boligseksjoner etter § 23, slik at inntil 50 prosent av boligseksjonene i sameiet kan erverves av juridiske personer som tilbyr en bolig med avtale om leie til eie eller deleie. Forskriften skal stille nærmere vilkår til avtalene om leie til eie og deleie.
+
+§ 23 b. Foreldelse av kjøpsrett ved avtale om leie til eie og deleie
+Når en person har fått tilbud om kjøp av bolig som nevnt i § 23 a første eller andre ledd, foreldes ikke retten til å tre inn i kjøpsavtalen før akseptfristen som er angitt i kjøpsretten, er gått ut. For krav med grunnlag i en inngått kjøpsavtale gjelder reglene i foreldelsesloven.
 
 § 24. Seksjonseierens rettslige disposisjonsrett
 Seksjonseieren disponerer fritt over egen seksjon med de begrensningene som følger av sameieforholdet og denne loven. Seksjonseieren kan fritt selge, pantsette og leie ut sin egen seksjon. Seksjonseieren kan også påhefte seksjonen servitutter, forkjøpsretter eller andre løsningsretter og foreta andre rettslige disposisjoner over seksjonen.
@@ -372,6 +380,7 @@ Alle seksjonseiere må, enten på årsmøtet eller på et annet tidspunkt, uttry
 I sameier som bare inneholder boligseksjoner, har hver seksjon én stemme, og flertallet regnes etter antall stemmer. I andre sameier regnes flertallet etter sameiebrøken om ikke annet er fastsatt i vedtektene. En slik vedtektsbestemmelse krever at de seksjonseierne det gjelder, uttrykkelig har sagt seg enige.
 Det kan ikke avgis stemme for boligseksjoner som er ervervet i strid med § 23, og slike seksjoner skal ikke tas med i beregningsgrunnlaget for flertallsavgjørelser.
 Ved opptelling av stemmer anses blanke stemmer som ikke avgitt. Står stemmene likt, avgjøres saken ved loddtrekning.
+Departementet kan gi forskrift om stemmerett på årsmøtet ved bruk av avtale om leie til eie eller deleie i sameiet.
 
 § 53. Protokoll fra årsmøtet
 Møtelederen har ansvar for at det føres protokoll over alle saker som behandles, og alle beslutninger som tas på årsmøtet. Møtelederen og minst én seksjonseier som utpekes av årsmøtet blant dem som deltar, skal signere protokollen. Protokollen skal til enhver tid holdes tilgjengelig for seksjonseierne.

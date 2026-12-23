@@ -2,13 +2,15 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2020-12-18-146
 Kunngjort: 2020-12-18
 Siste endring: 2026-06-19
-Endringslover: LOV-2021-06-18-97, LOV-2022-02-18-5, LOV-2022-06-17-59, LOV-2022-12-16-91, LOV-2024-06-07-29, LOV-2024-06-21-41, LOV-2025-04-10-11, LOV-2026-02-06-2, LOV-2026-06-19-45, LOV-2026-06-19-48
+Endringslover: LOV-2021-06-18-97, LOV-2022-02-18-5, LOV-2022-06-17-59, LOV-2022-12-16-91, LOV-2023-06-16-38, LOV-2023-06-16-59, LOV-2024-06-07-29, LOV-2024-06-21-41, LOV-2025-04-10-11, LOV-2026-02-06-2, LOV-2026-06-19-45, LOV-2026-06-19-48
 
 ---
 
 Lov om finansavtaler (finansavtaleloven)
 
-IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 3 endringer er ikke satt inn:
+  LOV-2023-06-16-59: § 3-22 annet ledd annet punktum bokstav a skal lyde: (§ 3-22 ledd 2 punktum 2 has no bokstav a)
+  LOV-2023-06-16-59: § 8-3 nr. 9 oppheves. (§ 8-3 has 7 lists)
   LOV-2026-06-19-48: I lov 18. desember 2020 nr. 146 om finansavtaler skal § 6-3 fjerde ledd lyde: (§ 6-3 has text between its ledd)
 
 Prop.92 LS (2019–2020), Innst.104 L (2020–2021), Lovvedtak 24 (2020–2021). Stortingets første og andre gangs behandling hhv. 1. og 7. desember 2020. Fremmet av Justis- og beredskapsdepartementet.
@@ -252,7 +254,7 @@ Når en tjenesteyter skal gi opplysninger til en kunde etter bestemmelser gitt i
   a) Er kunden under 18 år, skal opplysningene gis til kundens verge eller verger, med mindre noe annet følger av § 4-52. Tjenesteyteren skal gi kunder som har fylt 12 år, innsyn i opplysninger om eget kundeforhold når den mindreårige kunden ber om det.
   b) Har kunden fylt 18 år, skal opplysningene gis til både kunden og vergen.
 Første ledd gjelder tilsvarende for opplysninger som en tjenesteyter skal gi til en kunde etter en avtale som er omfattet av denne loven.
-Kongen kan i forskrift fastsette at opplysninger som nevnt i første og annet ledd også skal gis fylkesmannen. I forskriften kan det gis nærmere regler om hvordan opplysningsplikten skal oppfylles, herunder kan det gjøres unntak fra reglene i paragrafen her.
+Kongen kan i forskrift fastsette at opplysninger som nevnt i første og annet ledd også skal gis til statsforvalteren. I forskriften kan det gis nærmere regler om hvordan opplysningsplikten skal oppfylles, herunder kan det gjøres unntak fra reglene i paragrafen her.
 
 § 3-5. Alminnelig bevisbyrde
 Med mindre noe annet er særskilt bestemt, skal bevisbyrden for en faktisk omstendighet bæres av den part som har best mulighet for og oppfordring til å sikre bevis for denne omstendigheten.
@@ -376,6 +378,7 @@ Blir avtalen inngått på forespørsel fra kunden ved bruk av fjernkommunikasjon
 Kunden kan så lenge avtaleforholdet består kreve å få avtalevilkårene og opplysningene nevnt i første ledd.
 Gjelder avtalen flere enkeltstående tjenester på like vilkår som leveres innenfor en periode på ett år, gjelder reglene i første ledd ved første gangs levering selv om det ikke er inngått en innledende avtale om levering av tjenestene. Er det gått mer enn ett år siden siste gang tjenesten ble levert, skal opplysninger gis i samsvar med første ledd.
 Kongen kan i forskrift gi nærmere regler om opplysningsplikt for visse avtaler eller finansielle tjenester som helt eller delvis fraviker opplysningsplikten i første ledd.
+[usikker: LOV-2023-06-16-59]
 
 § 3-23. Hvordan opplysningene skal gis
 Når ikke noe annet er særskilt bestemt, skal avtalevilkårene og opplysningene nevnt i § 3-22 første ledd gis i et skriftlig dokument.
@@ -490,10 +493,10 @@ Ved valutalån skal alle opplysninger om kredittbeløp og kostnader mv. gis i kr
 Ved boliglån skal kredittyteren gi opplysninger om hvorvidt det tilbys rådgivningstjenester.
 
 § 3-35. Standardisert kredittopplysningsskjema
-For avtaler etter kapittel 5 og 6 kan Kongen i forskrift gi regler om
-  a) standardisert kredittopplysningsskjema til bruk ved boliglån
-  b) standardisert kredittopplysningsskjema til bruk ved brukskontokreditt, refinansiering og kredittavtaler som samvirkeforetak tilbyr egne medlemmer på særskilte vilkår
-  c) standardisert kredittopplysningsskjema til bruk ved kredittavtaler som ikke er omfattet av bokstav a eller b.
+For avtaler etter kapittel 5 og 6 skal det benyttes følgende standardiserte kredittopplysningsskjema:
+  a) for boliglån: skjemaet som er inntatt som vedlegg II til boliglåndirektivet (direktiv 2014/17/EU)
+  b) for brukskontokreditt, refinansiering og kredittavtaler som samvirkeforetak tilbyr egne medlemmer på særskilte vilkår: skjemaet som er inntatt som vedlegg III til forbrukerkredittdirektivet (direktiv 2008/48/EF)
+  c) for kredittavtaler som ikke er omfattet av bokstav a eller b: skjemaet som er inntatt som vedlegg II til forbrukerkredittdirektivet (direktiv 2008/48/EF).
 Kredittopplysningsskjemaet skal gis kunden før kredittavtalen inngås. Ved kredittavtaler nevnt i første ledd bokstav b kan kredittyteren oppfylle sin opplysningsplikt også på annen måte som like tydelig angir alle opplysninger og avtalevilkår i samsvar med § 3-23 første ledd.
 Så langt avtalen gjelder kreditt, anses kredittyteren for å ha oppfylt opplysningsplikten etter § 3-22 første ledd når kunden har mottatt et personlig tilpasset og oppdatert kredittopplysningsskjema etter reglene i første og annet ledd.
 Opplysninger som eventuelt gis kunden i tillegg til de opplysninger som inngår i det standardiserte kredittopplysningsskjemaet etter første ledd, skal gis i et separat skriftlig dokument.
@@ -660,14 +663,14 @@ Kongen kan i forskrift gi regler om klageorganets virksomhet, herunder om
 
 § 3-55. Tilsyn
 Forbrukertilsynet og Markedsrådet skal ut fra hensyn til forbrukerne føre tilsyn med at bestemmelsene gitt i eller i medhold av denne loven følges av en næringsdrivende tjenesteyter. Tilsyn utføres i samsvar med reglene i markedsføringsloven §§ 32 til 41, § 42 første ledd annet punktum og §§ 43 til 43 c når ikke annet følger av tredje ledd eller forskrift etter fjerde ledd.
-En tjenesteyter kan ilegges et overtredelsesgebyr for forsettlig eller uaktsom overtredelse av regler nevnt i første ledd dersom overtredelsen anses som vesentlig eller har skjedd gjentatte ganger. Overtredelsesgebyret skal betales av den tjenesteyteren vedtaket retter seg mot. Markedsføringsloven § 42 annet til fjerde ledd gjelder tilsvarende.
+En tjenesteyter kan ilegges et overtredelsesgebyr for forsettlig eller uaktsom overtredelse av regler nevnt i første ledd dersom overtredelsen anses som vesentlig eller har skjedd gjentatte ganger. Overtredelsesgebyret skal betales av den tjenesteyteren vedtaket retter seg mot.
 Bestemmelsene gitt i eller i medhold av finanstilsynsloven §§ 2-4, 2-5, 2-6 og 2-7 gjelder så langt de passer tilsvarende for ansatte i Forbrukertilsynet og medlemmer av Markedsrådet, med mindre noe annet følger av forskrift etter fjerde ledd.
-Kongen kan i forskrift fastsette nærmere regler om Forbrukertilsynets og Markedsrådets tilsynskompetanse, om forholdet til andre tilsynsorgan og til utfylling av reglene nevnt i tredje ledd.
+Kongen kan i forskrift fastsette nærmere regler om Forbrukertilsynets og Markedsrådets tilsynskompetanse, om forholdet til andre tilsynsorgan og til utfylling av reglene nevnt i tredje ledd. Kongen kan i forskrift gi nærmere regler om utmåling av overtredelsesgebyr, jf. annet ledd.
 Reglene i denne paragrafen medfører ingen begrensninger for Finanstilsynets tilsyn etter ellers gjeldende regler.
 
 VIII. Finansoppdrag
 
-§ 3-56
+§ 3-56. Forholdet til andre lover. Definisjoner
 §§ 3-57 og 3-58 gjelder ikke for tjenester som er omfattet av verdipapirhandelloven, verdipapirfondloven eller folkefinansieringsloven.
 §§ 3-57 og 3-58 gjelder ikke for tjenester som er omfattet av verdipapirhandelloven.
 Med finansagent menes en tjenesteyter som formidler finansielle tjenester på oppdrag fra en eller flere tjenesteytere, og som handler fullt og helt på oppdragsgiverens ansvar for de finansielle tjenestene som formidles.
@@ -1066,7 +1069,7 @@ Reglene i § 3-9 første til tredje ledd om avtaleinngåelsen, § 3-12 første l
 § 4-52. Særskilt om kontoavtaler og betalingstjenester når kunden er under 18 år
 En mindreårig som har fylt 15 år, kan inngå avtale om betalingstjenester i tilknytning til betalingsmidler han eller hun har rett til å disponere over etter reglene i vergemålsloven. Når avtalen innebærer opprettelse av konto for slike betalingsmidler, kan den mindreårige selv disponere over kontoen.
 En verge kan inngå kontoavtale i den mindreåriges navn uten den andre vergens samtykke. Ved avtaleinngåelsen skal vergen opplyse om det finnes andre verger for den mindreårige. Finnes det flere verger, skal betalingstjenesteyteren informere den andre vergen om opprettelsen av kontoen.
-Har en kunde flere verger, disponerer de kontoen i fellesskap, med mindre de skriftlig har gitt melding om noe annet, fylkesmannen har besluttet at bare én av vergene skal disponere kontoen etter vergemålsloven § 18 fjerde ledd, eller en gaveyter eller arvelater har besluttet at gaven eller arven skal forvaltes på en bestemt måte, jf. vergemålsloven § 95.
+Har en kunde flere verger, disponerer de kontoen i fellesskap, med mindre de skriftlig har gitt melding om noe annet, statsforvalteren har besluttet at bare én av vergene skal disponere kontoen etter vergemålsloven § 18 fjerde ledd, eller en gaveyter eller arvelater har besluttet at gaven eller arven skal forvaltes på en bestemt måte, jf. vergemålsloven § 95.
 Kongen kan i forskrift gi regler om kompetanse for barnevernsmyndigheten til å opprette konto for en mindreårig som det er iverksatt tiltak for etter barnevernsloven, for midler som den mindreårige har rett til å disponere over etter reglene i vergemålsloven, herunder regler om kompetanse til å gi den mindreårige disposisjonsrett over slik konto selv om det ikke foreligger samtykke fra vergen.
 
 Kapittel 5. Kredittavtaler
@@ -1373,6 +1376,7 @@ Nåværende bokstav f og g blir ny bokstav g og h. Ny bokstav h skal lyde:
   h) avtaler om salg av varer og andre tjenester enn forsikringstjenester utenom faste forretningslokaler når den samlede kontraktssummen, inkludert frakt- og tilleggskostnader som forbrukeren skal betale, er 300 kr eller mindre.
 § 5 bokstav e oppheves. Nåværende bokstav f til i blir ny bokstav e til h.
 Kapittel 2 overskriften skal lyde:
+[usikker: LOV-2023-06-16-59]
 
 Kapittel 2. Den næringsdrivendes opplysningsplikt ved fjernsalg og salg utenom faste forretningslokaler av varer og tjenester som ikke er forsikringstjenester
 

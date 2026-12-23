@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-1994-06-03-15
 Kunngjort: 1994-06-03
 Siste endring: 2025-06-20
-Endringslover: LOV-1997-02-28-19, LOV-1998-03-27-16, LOV-2001-06-15-59, LOV-2003-09-05-91, LOV-2005-02-18-10, LOV-2006-01-27-4, LOV-2006-06-30-58, LOV-2007-06-29-81, LOV-2009-06-19-58, LOV-2010-12-10-63, LOV-2011-01-21-4, LOV-2015-06-19-77, LOV-2018-06-15-38, LOV-2019-06-21-32, LOV-2019-12-20-109, LOV-2024-04-12-17, LOV-2025-06-20-105
+Endringslover: LOV-1997-02-28-19, LOV-1998-03-27-16, LOV-2001-06-15-59, LOV-2003-09-05-91, LOV-2005-02-18-10, LOV-2006-01-27-4, LOV-2006-06-30-58, LOV-2007-06-29-81, LOV-2009-06-19-58, LOV-2010-12-10-63, LOV-2011-01-21-4, LOV-2015-06-19-77, LOV-2018-06-15-38, LOV-2019-06-21-32, LOV-2019-12-20-109, LOV-2023-06-16-67, LOV-2023-12-20-114, LOV-2024-04-12-17, LOV-2025-06-20-105
 
 ---
 
@@ -10,13 +10,16 @@ Lov om Enhetsregisteret.
 
 OPPHEVET ved LOV-2025-06-20-105
 
-IKKE FULLSTENDIG: 6 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2005-02-18-10: Noverande tredje og fjerde ledd blir til fjerde og femte ledd. (not understood)
   LOV-2005-02-18-10: § 23 Dokumentopplysninger skal lyde: (not understood)
   LOV-2005-02-18-10: § 26 Sletting av opphørte enheter skal lyde: (not understood)
   LOV-2006-01-27-4: § 26 nytt fjerde ledd skal lyde: (§ 26 has no ledd 4)
   LOV-2009-06-19-58: § 23 tredje punktum skal lyde: (§ 23 has no punktum 3)
+  LOV-2023-06-16-67: § 12 skal lyde: (§ 12 wanted, § 12, 16a, 22a given)
+  LOV-2023-12-20-114: § 6 første ledd bokstav b og c skal lyde: (§ 6 ledd 1 has no bokstav b)
+  LOV-2023-12-20-114: § 6 første ledd bokstav b og c skal lyde: (§ 6 ledd 1 has no bokstav b)
 
 Ot.prp.nr.11 (1993–1994), Innst.O.nr.28 (1993–1994), Besl.O.nr.37 (1993–1994). Odels- og lagtingsvedtak hhv. 22. mars og 14. april 1994. Fremmet av Finans- og tolldepartementet.
 Kapittel 1. Innledende bestemmelser.
@@ -50,6 +53,7 @@ Følgende enheter skal registreres i Enhetsregisteret hvis de registreres i tilk
   b) Selskaper, samvirkeforetak, foreninger, stiftelser, verdipapirfond, bo og andre juridiske personer. Dødsbo og felleseiebo som identifiseres ved fødselsnummer, og indre selskaper, er likevel ikke registreringspliktige.
   c) Enkeltpersonforetak.
   d) Tingsrettslige sameier som opptrer som sådanne utad.
+  e) Utenlandske foretak.
 Registreringsplikt i Enhetsregisteret gjelder også for enkeltpersoner som ikke er innehaver av enkeltmannsforetak, men som registreres i tilknyttet register.
 Krav om registrering i Enhetsregisteret kan også følge av særskilt bestemmelse gitt i eller i medhold av lov.
 Overenheter (konsern m.v.) og underenheter (bedrifter m.v.) tildeles organisasjonsnummer og registreres i Enhetsregisteret etter nærmere regler gitt av departementet.
@@ -79,6 +83,7 @@ I tillegg til de opplysninger som skal registreres i h.t. § 5, skal følgende o
   k) Om enheten inngår i et konsern eller for øvrig tilhører en gruppe foretak under felles ledelse eller eierskap. Det skal i så fall også gis opplysninger om eierforholdet.
   l) Om enheten har filialer eller annet fast drifts- eller forretningssted utenom det forretningsstedet som er nevnt i § 5 bokstav b. Det skal i så fall også gis opplysninger om disse.
 I tillegg til opplysninger nevnt i §§ 5 og 6 første ledd som meldes til Enhetsregisteret av enheten selv eller av tilknyttet register, skal det registreres opplysninger om enhetens status, næringskode og institusjonell sektorkode. Opplysninger om telefonnummer, telefaxnummer og andre elektroniske adresser samt opplysninger av administrativ karakter kan også registreres.
+[usikker: LOV-2023-12-20-114]
 
 § 7. Opplysninger om tillitsvalgte m.v.
 For personer som nevnt i § 5 annet ledd bokstav f og § 6 første ledd bokstavene a, b, c, d, e, f, g og h, skal registeret inneholde opplysninger om navn, bostedsadresse og fødselsnummer eller D-nummer (for utenlandske statsborgere uten norsk fødselsnummer). Er det en juridisk person som skal registreres etter de nevnte bestemmelsene, skal registeret inneholde opplysninger om firma/navn, organisasjonsnummer og adresse.
@@ -177,9 +182,9 @@ Kapittel 7. Forskjellige bestemmelser.
 En registreringsenhets hjemmesider på Internett, brev og forretningsdokumenter uavhengig av hvilket medium de forefinnes på, skal inneholde enhetens organisasjonsnummer og navn. For enheter registrert i Merverdiavgiftsmanntallet skal salgsdokumenter i tillegg inneholde bokstavene MVA plassert bak organisasjonsnummeret.
 [usikker: LOV-2009-06-19-58]
 
-§ 24. Legitimasjonsvirkninger.
-I forhold til rettsregler som lar det være avgjørende for tredjemanns rettsstilling om denne kjente til eller ikke kjente til et forhold, anses det som er registrert i Enhetsregisteret for å ha kommet til tredjemanns kunnskap.
-Meldepliktige forhold som ikke er meldt, og som er i strid med det som er registrert, kan ikke gjøres gjeldende overfor tredjemann, med mindre denne kjente eller burde kjent forholdet.
+§ 24. Legitimasjonsvirkninger
+Når det følger av rettsregler at det er avgjørende for en tredjepersons rettsstilling om denne kjente til et forhold eller ikke, skal det som er registrert i Enhetsregisteret, anses for å ha kommet til tredjepersonens kunnskap.
+Meldepliktige forhold som ikke er meldt, og som er i strid med det som er registrert, kan ikke gjøres gjeldende overfor en tredjeperson, med mindre denne kjente eller burde kjent forholdet.
 
 § 25. Retting av feil.
 Dersom en innføring i Enhetsregisteret er uriktig eller det på annen måte er gjort feil i forbindelse med registreringen, skal feilen rettes. Enheten skal underrettes om feilen og om hvordan den vil bli rettet.

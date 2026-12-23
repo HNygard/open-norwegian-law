@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2016-12-09-88
 Kunngjort: 2016-12-09
 Siste endring: 2025-06-20
-Endringslover: LOV-2018-06-22-72, LOV-2018-12-20-111, LOV-2021-06-18-110, LOV-2021-06-18-97, LOV-2021-12-22-159, LOV-2022-06-22-76, LOV-2025-04-25-12, LOV-2025-06-20-40, LOV-2025-06-20-56
+Endringslover: LOV-2018-06-22-72, LOV-2018-12-20-111, LOV-2021-06-18-110, LOV-2021-06-18-97, LOV-2021-12-22-159, LOV-2022-06-22-76, LOV-2023-03-31-5, LOV-2023-06-16-51, LOV-2024-12-20-90, LOV-2024-12-20-94, LOV-2025-04-25-12, LOV-2025-06-20-40, LOV-2025-06-20-56
 
 ---
 
@@ -45,7 +45,7 @@ Det skal være et sentralt personregister for Norge, kalt Folkeregisteret.
 Lovens formål er å legge til rette for sikker, korrekt og effektiv registrering av grunnleggende personopplysninger om den enkelte, herunder hvilke personer som er bosatt i Norge. Loven skal sikre at registreringspliktige personer tildeles et unikt identifikasjonsnummer. Loven skal bidra til at opplysningene i Folkeregisteret skal kunne brukes til myndighetsoppgaver og offentlig forvaltning, forskning, statistikk og til å ivareta grunnleggende samfunnsbehov.
 
 § 1-3. Folkeregistermyndighet
-Skattekontoret er registermyndighet i første instans. Skattedirektoratet er sentral registermyndighet og behandlingsanvarlig for registeret.
+Skattekontoret er registermyndighet i første instans. Skattedirektoratet er sentral registermyndighet og behandlingsansvarlig for registeret.
 
 Kapittel 2 Registreringspliktige personer, identifikasjonsnummer
 
@@ -58,7 +58,7 @@ I Folkeregisteret registreres alle personer som:
 § 2-2. Identifikasjonsnummer
 Ved første gangs registrering i Folkeregisteret tildeles en person som er bosatt eller født i Norge, et fødselsnummer. Fødselsnummer kan også tildeles norsk statsborger bosatt i utlandet. For andre personer kan det tildeles et d-nummer etter regler fastsatt i forskrift.
 Fødselsnummeret består av elleve siffer. De seks første sifrene er personens fødselsdato i rekkefølge to siffer for dag, to for måned og to for år. De fem siste sifrene er individsiffer og kontrollsiffer. D-nummer er bygget opp på samme måte, likevel slik at første siffer er tillagt fire.
-Fødselsnummeret skal endres når fødselsdato eller kjønn endres, eller dersom det er besluttet i medhold av reglene i politiloven kapittel II a om fiktiv identitet. Fødselsnummer kan ellers endres når adopsjonsmyndigheten har bedt om nytt fødselsnummer der det er innvilget adopsjon av spedbarn etter adopsjonsloven § 14.
+Fødselsnummeret skal endres når fødselsdato eller kjønn endres, eller dersom det er besluttet i medhold av reglene i politiloven. Fødselsnummer kan ellers endres når adopsjonsmyndigheten har bedt om nytt fødselsnummer der det er innvilget adopsjon av spedbarn etter adopsjonsloven § 14.
 Det kan registreres fødselsnummer til bruk ved etablering av dekkidentitet til politiet eller forsvarspersonell, når det er besluttet av kompetent politi- eller forsvarsmyndighet.
 Departementet kan gi forskrift om oppbygging av individ- og kontrollsiffer, hvem som kan tildeles d-nummer og krav til dokumentasjon og saksbehandling.
 
@@ -106,7 +106,7 @@ Kapittel 4 Hvem som skal regnes for å være bosatt i Norge
 
 § 4-1. Hovedregel om å være bosatt i Norge
 En person som oppholder seg lovlig i en norsk kommune i minst seks måneder, registreres som bosatt i Norge, med mindre annet følger av bestemmelsene i eller i medhold av dette kapittel.
-Personer som oppholder seg lovlig i norsk kommune på grunnlag av unntaket fra kravet om oppholdstillatelse i henhold til utlendingsloven § 5 tredje ledd, jf. utlendingsforskriften §§ 1-4 og 1-5, regnes ikke som bosatt i Norge.
+Departementet kan gi forskrift om at personer som oppholder seg lovlig i en norsk kommune på grunnlag av unntak fra kravet om oppholdstillatelse fastsatt i medhold av utlendingsloven § 5 tredje ledd, ikke skal regnes som bosatt i Norge.
 
 § 4-2. Innflytting
 En person som flytter til en norsk kommune, registreres som bosatt når han eller hun har lovlig opphold i norsk kommune og har til hensikt å bli her i minst seks måneder. Opphold av minst seks måneders varighet regnes som bosetting, selv om oppholdet er midlertidig.
@@ -196,7 +196,7 @@ Kapittel 9 Saksbehandlingsregler
 § 9-1. Taushetsplikt
 Enhver som behandler personopplysninger etter denne lov, plikter å bevare taushet om det han eller hun får kjennskap til i sitt arbeid.
 Taushetsplikten omfatter ikke opplysninger om en persons fulle navn, fødselsdato, kjønn, fødsels- og d-nummer, grunnlaget for registrert identitet etter § 3-2, adresse, kontaktopplysninger for dødsbo, fødested, statsborgerskap, sivilstand, vergemål, stadfestet fremtidsfullmakt og dødsdato, med mindre slike opplysninger røper et klientforhold eller andre forhold som gjør at opplysningene må anses personlige. Det samme gjelder historiske opplysninger om navn og adresse.
-Departementet kan i forskrift fastsette unntak fra taushetsplikten for opplysninger om registreringsstatus, jf. § 3-1 første ledd bokstav w.
+Departementet kan i forskrift fastsette unntak fra taushetsplikten for opplysninger om registreringsstatus, jf. § 3-1 første ledd bokstav w. Departementet kan i forskrift også gi regler om hvilke nærmere opplysninger om vergemål og stadfestet fremtidsfullmakt som skal omfattes av taushetsplikt.
 
 § 9-2. Retting av feil i registeret
 Registermyndigheten skal rette registreringer når det foreligger en åpenbar registreringsfeil, eller når registreringsgrunnlaget er feil.
@@ -204,8 +204,8 @@ Registrerte opplysninger skal rettes når det foreligger dokumentasjon som gir s
 En opplysning som er meldt inn fra offentlig myndighet eller virksomhet, skal rettes i samsvar med korrigert melding fra vedkommende myndighet eller virksomhet.
 Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf, og herunder gi særskilte regler om endring av registrert fødselsdato.
 
-§ 9-3. Endring etter beslutning om fiktiv identitet
-Når det er gitt tillatelse til bruk av fingerte personopplysninger, jf. politiloven kapittel II a om fiktiv identitet, skal registermyndigheten registrere de aktuelle opplysningene i samsvar med avgjørelsen.
+§ 9-3. Endring etter beslutning om fingerte personopplysninger
+Når det er gitt tillatelse etter politiloven til bruk av fingerte personopplysninger, skal registermyndigheten registrere de aktuelle opplysningene i samsvar med avgjørelsen.
 
 § 9-4. Sammenstilling, profilering og automatiserte avgjørelser
 Folkeregistermyndigheten kan sammenstille innhentede personopplysninger når det er nødvendig for deres arbeid, herunder til ID-forvaltning, kontroll-, veilednings-, analyse- og statistikkformål. Folkeregistermyndigheten kan benytte innhentede personopplysninger til profilering til samme formål, når profileringen er nødvendig for å målrette tiltak som fremmer etterlevelse av loven. Graden av personidentifikasjon skal ikke være større enn det som er nødvendig for formålet.

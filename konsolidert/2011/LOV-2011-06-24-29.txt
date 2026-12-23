@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2011-06-24-29
 Kunngjort: 2011-06-24
 Siste endring: 2025-06-20
-Endringslover: LOV-2012-06-22-46, LOV-2013-06-14-39, LOV-2014-06-20-43, LOV-2015-06-19-65, LOV-2015-12-18-121, LOV-2017-03-03-8, LOV-2017-06-16-55, LOV-2018-06-22-76, LOV-2018-06-22-83, LOV-2019-06-21-46, LOV-2020-06-19-89, LOV-2021-05-07-34, LOV-2021-06-18-122, LOV-2025-06-20-69
+Endringslover: LOV-2012-06-22-46, LOV-2013-06-14-39, LOV-2014-06-20-43, LOV-2015-06-19-65, LOV-2015-12-18-121, LOV-2017-03-03-8, LOV-2017-06-16-55, LOV-2018-06-22-76, LOV-2018-06-22-83, LOV-2019-06-21-46, LOV-2020-06-19-89, LOV-2021-05-07-34, LOV-2021-06-18-122, LOV-2023-12-20-106, LOV-2025-06-20-69
 
 ---
 
@@ -176,14 +176,13 @@ Statlige myndigheter skal i sin virksomhet vurdere konsekvenser for befolkningen
 Fylkesmannen skal bidra til å iverksette nasjonal politikk på folkehelseområdet og være pådriver for kunnskapsbasert folkehelsearbeid på lokalt og regionalt nivå, blant annet gjennom råd og veiledning til kommuner og fylkeskommuner.
 
 § 24. Helsedirektoratets ansvar
-Helsedirektoratet skal følge med på forhold som påvirker folkehelsen og bidra til å iverksette nasjonal politikk på folkehelseområdet og være en pådriver for kunnskapsbasert folkehelsearbeid, blant annet gjennom utvikling av nasjonale normer og standarder for godt folkehelsearbeid.
-Helsedirektoratet skal gi kommuner, fylkeskommuner, fylkesmenn og andre statlige institusjoner, helsepersonell og befolkningen informasjon, råd og veiledning om strategier og tiltak i folkehelsearbeidet. Direktoratet skal videre samarbeide med Nasjonalt folkehelseinstitutt om å gjøre tilgjengelig opplysninger om helsetilstand og påvirkningsfaktorer etter § 25.
-
-§ 25. Nasjonalt folkehelseinstitutts ansvar
-Nasjonalt folkehelseinstitutt skal overvåke utviklingen av folkehelsen, utarbeide oversikt over befolkningens helsetilstand og faktorer som påvirker denne, samt utføre helseanalyser og drive forskning på folkehelseområdet.
-Nasjonalt folkehelseinstitutt skal gjøre tilgjengelig opplysninger som grunnlag for kommunenes og fylkeskommunenes oversikter etter §§ 5 og 21. Opplysningene skal være basert på statistikk fra sentrale helseregistre, samt annen relevant statistikk. Nasjonalt folkehelseinstitutt skal gi bistand, råd, veiledning og informasjon i den forbindelse.
+Helsedirektoratet skal ha oversikt over folkehelsen og forhold som påvirker folkehelsen, følge med på at folkehelsearbeidet er i samsvar med utfordringer på folkehelseområdet, bidra til å iverksette nasjonal politikk på folkehelseområdet og være en pådriver for kunnskapsbasert folkehelsearbeid, blant annet gjennom utvikling av nasjonale normer og standarder for godt folkehelsearbeid.
+Helsedirektoratet skal gi kommuner, fylkeskommuner, statsforvaltere og andre statlige institusjoner, helsepersonell og befolkningen informasjon, råd og veiledning om strategier og tiltak i folkehelsearbeidet. Direktoratet skal videre gjøre tilgjengelig opplysninger som grunnlag for kommunenes og fylkeskommunenes oversikter etter §§ 5 og 21. Opplysningene skal være basert på statistikk Folkehelseinstituttet har utarbeidet på grunnlag av de sentrale helseregistrene etter helseregisterloven §§ 19 flg., samt annen relevant statistikk. Direktoratet skal gi bistand, råd, veiledning og informasjon i den forbindelse.
 Departementet kan i forskrift gi utfyllende bestemmelser om opplysninger som skal gjøres tilgjengelig for kommunen og fylkeskommunen.
-Nasjonalt folkehelseinstitutt skal i forbindelse med eksponering for helseskadelige miljøfaktorer bistå kommuner, fylkeskommuner, fylkesmenn og andre statlige institusjoner, helsepersonell og befolkningen for å sikre beskyttelse av befolkningens helse.
+
+§ 25. Folkehelseinstituttets ansvar
+Folkehelseinstituttet skal drive forskning og oppsummere kunnskap på folkehelseområdet.
+Folkehelseinstituttet skal i forbindelse med eksponering for helseskadelige miljøfaktorer bistå kommuner, fylkeskommuner, statsforvaltere og andre statlige institusjoner, helsepersonell og befolkningen for å sikre beskyttelse av befolkningens helse.
 
 Kapittel 6 Samarbeid, beredskap, internkontroll, tilsyn mv.
 
@@ -201,7 +200,7 @@ Kommunene kan samarbeide med andre kommuner om ansettelse av kommunelege.
 § 28. Beredskap
 Kommunen, fylkeskommunen, fylkesmannen, Helsedirektoratet og Nasjonalt folkehelseinstitutt har ansvar for nødvendige beredskapsforberedelser og for tiltak i beredskapssituasjoner, jf. helseberedskapsloven § 2-1.
 Kommunen plikter å utarbeide en beredskapsplan for sine oppgaver etter denne lovens kapittel 3, i samsvar med helseberedskapsloven. Helseberedskapsplanen skal samordnes med kommunens øvrige beredskapsplaner.
-Departementet kan i forskrift gi nærmere bestemmelser om kommunens beredskap innen miljørettet helsevern, og om meldeplikt for kommuner, helseforetak og helsepersonell til Nasjonalt folkehelseinstitutt om miljøhendelser eller mistanke om utbrudd av sykdom relatert til eksponering for helseskadelige miljøfaktorer. I forskrift kan videre gis nærmere bestemmelser om oppgaver for og ansvarsfordeling mellom kommuner, fylkeskommuner og statlige helsemyndigheter for å sikre beskyttelse av befolkningens helse.
+Departementet kan i forskrift gi nærmere bestemmelser om kommunens beredskap innen miljørettet helsevern, og om meldeplikt for kommuner, helseforetak og helsepersonell til statlige helsemyndigheter om miljøhendelser eller mistanke om utbrudd av sykdom relatert til eksponering for helseskadelige miljøfaktorer. I forskrift kan videre gis nærmere bestemmelser om oppgaver for og ansvarsfordeling mellom kommuner, fylkeskommuner og statlige helsemyndigheter for å sikre beskyttelse av befolkningens helse.
 
 § 29. Gjennomføring av avtaler med fremmede stater og internasjonale organisasjoner
 Kongen i statsråd kan i forskrift gi nærmere bestemmelser for gjennomføring av avtaler på folkehelseområdet med fremmede stater og internasjonale organisasjoner.

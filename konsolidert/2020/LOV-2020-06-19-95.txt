@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2020-06-19-95
 Kunngjort: 2020-06-19
 Siste endring: 2026-06-19
-Endringslover: LOV-2026-06-19-63
+Endringslover: LOV-2023-06-16-74, LOV-2026-06-19-63
 
 ---
 
@@ -13,17 +13,19 @@ IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
 
 Prop.77 LS (2019–2020), Innst.317 L (2019–2020), Lovvedtak 114 (2019–2020). Stortingets første og andre gangs behandling hhv. 3. og 8. juni 2020. Fremmet av Samferdselsdepartementet.
 § 1. Virkeområde
-Loven gjelder for offentlig tilgjengelige ladepunkter for elektriske kjøretøy og fyllestasjoner. Loven gjelder for virksomheter som etablerer eller drifter slike anlegg som er offentlig tilgjengelig.
+Loven gjelder for offentlig tilgjengelige ladepunkter for elektriske kjøretøy og energistasjoner. Loven gjelder for virksomheter som etablerer eller drifter slike anlegg som er offentlig tilgjengelig.
 Med ladepunkt menes et grensesnitt hvor ett elektrisk kjøretøy om gangen kan lades eller få byttet batteri.
 Et ladepunkt eller en fyllestasjon er offentlig tilgjengelig hvis allmennhetens tilgang ikke er begrenset. Ladepunkt som er forbeholdt definerte brukere i borettslag, sameier mv. er ikke offentlig tilgjengelig.
 
-§ 2. Betaling for lading av elektrisk drevne kjøretøy
-Betaling for å lade et elektrisk drevet kjøretøy på et ladepunkt som er tilgjengelig for allmennheten, skal være rimelig, objektiv og ikke-diskriminerende. Slike ladepunkter skal gi brukere av elektriske kjøretøy adgang til å lade uten å måtte inngå en avtale med den driftsansvarlige.
+§ 2. Avtaler om lading
+Prisen for å lade et elektrisk drevet kjøretøy på et ladepunkt som er tilgjengelig for allmennheten, skal være objektiv og ikke-diskriminerende.
+Offentlig tilgjengelige ladepunkter skal gi brukere av elektriske kjøretøy adgang til å lade uten å måtte inngå en forhåndsavtale med operatøren. Operatøren er den som er driftsansvarlig for ladepunktet.
 
-§ 3. Forskrift om tekniske krav og informasjon til brukere
-Departementet kan gi forskrift om tekniske spesifikasjoner til anlegg for overføring av alternativt drivstoff til kjøretøy og om krav til informasjon på anlegg for alternativt drivstoff, på kjøretøy og hos bilforhandlere.
-Med alternativt drivstoff menes drivstoff eller energikilder som helt eller delvis fungerer som en erstatning for fossile oljekilder i energiforsyningen til transport, og som potensielt kan bidra til avkarbonisering og forbedre transportsektorens miljøprestasjon.
-Dette omfatter bl.a. elektrisitet, hydrogen, biodrivstoff, syntetisk og parafinsk drivstoff, naturgass, herunder biometan, i gassform (komprimert naturgass (CNG) og flytende form (flytende naturgass (LNG)) og flytende petroleumsgass (LPG).
+§ 3. Forskrift om betalingsløsninger og tekniske krav mv.
+Departementet kan i forskrift gi nærmere regler om
+  a) betalingsløsninger ved lading av elektrisk drevet kjøretøy
+  b) krav til informasjon på energistasjoner, på ladepunkter, på kjøretøy og hos bilforhandlere.
+Departementet kan også gi forskrift om tekniske spesifikasjoner til anlegg for overføring av alternativt drivstoff til kjøretøy. Med alternativt drivstoff menes drivstoff eller energikilder som helt eller delvis fungerer som en erstatning for fossile oljekilder i energiforsyningen til transport, og som potensielt kan bidra til avkarbonisering og forbedre transportsektorens miljøprestasjon. Dette omfatter bl.a. elektrisitet, hydrogen, biodrivstoff, syntetisk og parafinsk drivstoff, naturgass, herunder biometan, i gassform (komprimert naturgass (CNG) og flytende form (flytende naturgass (LNG)) og flytende petroleumsgass (LPG).
 
 § 4. Tilsyn og kontroll
 Departementet kan utpeke ansvarlig myndighet for å føre tilsyn og kontroll med overholdelse av loven og forskrift gitt i medhold av loven.
@@ -31,8 +33,8 @@ Departementet kan utpeke ansvarlig myndighet for å føre tilsyn og kontroll med
 § 5. Overtredelsesgebyr
 Departementet kan gi nærmere forskrifter om overtredelsesgebyr, herunder bestemmelser om fastsettelse og beregning av gebyret. For øvrig gjelder forvaltningsloven §§ 44 og 46.
 
-§ 6. Overgangsbestemmelse
-Loven gjelder ikke for ladepunkter og fyllestasjoner som er etablert før loven trer i kraft.
+§ 6
+Loven gjelder ikke for ladepunkter og energistasjoner som er etablert før loven trer i kraft.
 
 § 7. Ikrafttreden
 Loven gjelder fra den tid Kongen bestemmer.

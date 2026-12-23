@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2001-06-15-59
 Kunngjort: 2001-06-15
 Siste endring: 2025-06-20
-Endringslover: LOV-2003-09-05-91, LOV-2003-09-05-92, LOV-2003-12-19-120, LOV-2004-05-07-21, LOV-2004-12-17-93, LOV-2005-04-29-22, LOV-2005-12-21-130, LOV-2006-12-15-88, LOV-2007-06-15-36, LOV-2009-06-19-48, LOV-2009-06-19-74, LOV-2011-08-26-40, LOV-2013-01-11-3, LOV-2013-04-05-12, LOV-2013-06-14-41, LOV-2013-12-13-119, LOV-2015-03-13-12, LOV-2015-06-19-65, LOV-2018-11-23-89, LOV-2020-05-26-54, LOV-2020-11-20-128, LOV-2020-12-18-149, LOV-2021-05-07-34, LOV-2021-05-28-51, LOV-2022-12-16-90, LOV-2022-12-16-93, LOV-2024-04-12-17, LOV-2024-06-21-41, LOV-2025-06-20-105, LOV-2025-06-20-106
+Endringslover: LOV-2003-09-05-91, LOV-2003-09-05-92, LOV-2003-12-19-120, LOV-2004-05-07-21, LOV-2004-12-17-93, LOV-2005-04-29-22, LOV-2005-12-21-130, LOV-2006-12-15-88, LOV-2007-06-15-36, LOV-2009-06-19-48, LOV-2009-06-19-74, LOV-2011-08-26-40, LOV-2013-01-11-3, LOV-2013-04-05-12, LOV-2013-06-14-41, LOV-2013-12-13-119, LOV-2015-03-13-12, LOV-2015-06-19-65, LOV-2018-11-23-89, LOV-2020-05-26-54, LOV-2020-11-20-128, LOV-2020-12-18-149, LOV-2021-05-07-34, LOV-2021-05-28-51, LOV-2022-12-16-90, LOV-2022-12-16-93, LOV-2023-06-16-67, LOV-2023-12-20-114, LOV-2024-04-12-17, LOV-2024-06-21-41, LOV-2025-06-20-105, LOV-2025-06-20-106
 
 ---
 
@@ -92,10 +92,10 @@ Stiftelsestilsynet fører tilsyn med stiftelser. Stiftelsestilsynets oppgaver er
 Stiftelsen, dens tillitsvalgte og ansatte og stiftelsens revisor har plikt til å gi Stiftelsestilsynet de opplysninger og annen bistand som er nødvendig for at Stiftelsestilsynet skal kunne gjennomføre sine oppgaver etter loven. Revisors taushetsplikt gjelder ikke i forhold til Stiftelsestilsynet.
 Kongen kan gi forskrift om Stiftelsestilsynets organisasjon og virksomhet og om registrering av stiftelser. Det kan kreves gebyr for registrering av stiftelser i Stiftelsesregisteret, og stiftelsene kan ilegges en årlig avgift. Kongen kan gi forskrift om når gebyr og avgift skal kreves, om størrelsen og om innkrevingen av disse.
 Gebyrene og avgiftene er tvangsgrunnlag for utlegg.
-Stiftelsestilsynet kan, uten hinder av taushetsplikt, innhente opplysninger fra Folkeregisteret når det er nødvendig for å løse oppgaver etter stiftelsesloven, arveloven og dekningsloven.
+Stiftelsestilsynet kan, uten hinder av taushetsplikt, innhente opplysninger fra Folkeregisteret når det er nødvendig for å løse oppgaver etter denne loven, arveloven og dekningsloven.
 
 § 7 a. Stiftelsesklagenemnda
-Stiftelsesklagenemnda avgjør klager på enkeltvedtak fattet av Stiftelsestilsynet i medhold av stiftelsesloven, dekningsloven, arveloven og samvirkelova, med mindre noe annet følger av særskilt lovbestemmelse. Departementet har ikke instruksjons- eller omgjøringsrett overfor Stiftelsesklagenemnda i enkeltsaker.
+Stiftelsesklagenemnda avgjør klager på enkeltvedtak fattet av Stiftelsestilsynet i medhold av denne loven, dekningsloven, arveloven og samvirkelova, med mindre noe annet følger av særskilt lovbestemmelse. Departementet har ikke instruksjons- eller omgjøringsrett overfor Stiftelsesklagenemnda i enkeltsaker.
 Departementet er klageinstans for Stiftelsestilsynets og Stiftelsesklagenemndas avgjørelser om partsinnsyn etter forvaltningsloven, samt avgjørelser i saker etter offentleglova.
 Stiftelsesklagenemnda skal ha en leder og to medlemmer, alle med personlig oppnevnte varamedlemmer. Medlemmene oppnevnes av Kongen for en periode på inntil fire år. Gjenoppnevning kan foretas. Stiftelsesklagenemnda skal ha et sekretariat som foretar saksforberedelse.
 Stiftelsesklagenemnda kan bare treffe vedtak når alle medlemmene er til stede. Avgjørelser treffes med alminnelig flertall.
@@ -244,8 +244,21 @@ Har styret bare to styremedlemmer, kan person som nevnt i tredje ledd, heller ik
 Stiftelsestilsynet kan ved enkeltvedtak gjøre unntak fra bestemmelsene i annet, tredje og fjerde ledd.
 Lovens regler om styremedlemmer gjelder så langt de passer, også for varamedlemmer og observatører.
 
-§ 27 a. Kjønnsrepresentasjon når staten, en fylkeskommune eller kommune oppnevner medlemmer av styret
-Lov 9. juni 1978 nr. 45 om likestilling mellom kjønnene § 21 første, annet og femte ledd gjelder tilsvarende når staten, en fylkeskommune eller kommune oppnevner hele styret i en stiftelse. Når staten, en fylkeskommune eller kommune oppnevner deler av styret i en stiftelse, gjelder første punktum her tilsvarende i forhold til de styremedlemmene dette gjelder.
+§ 27 a. Krav til kjønnssammensetning i styret
+Bestemmelsene i denne paragrafen gjelder for næringsdrivende stiftelser, stiftelser som etter vedtektene har utdeling til formål og stiftelser der staten, en fylkeskommune eller kommune skal oppnevne ett eller flere styremedlemmer.
+Har styret tre eller flere medlemmer, skal kjønnssammensetningen i styret oppfylle følgende krav:
+  1) Har styret tre eller fire medlemmer, kan maksimalt to styremedlemmer ha samme kjønn.
+  2) Har styret fem eller seks medlemmer, kan maksimalt tre styremedlemmer ha samme kjønn.
+  3) Har styret syv medlemmer, kan maksimalt fire styremedlemmer ha samme kjønn.
+  4) Har styret åtte medlemmer, kan maksimalt fem styremedlemmer ha samme kjønn.
+  5) Har styret ni eller flere medlemmer, kan maksimalt 60 prosent av styremedlemmene ha samme kjønn.
+Annet ledd gjelder tilsvarende for varamedlemmer.
+For styremedlemmer som de ansatte etter lov skal velge, gjelder kravene til kjønnssammensetning i § 27 b.
+
+§ 27 b. Krav til kjønnssammensetning for styremedlemmer valgt av og blant de ansatte
+Denne paragrafen gjelder for næringsdrivende stiftelser, stiftelser som etter vedtektene har utdeling til formål og stiftelser der staten, en fylkeskommune eller kommune skal oppnevne ett eller flere styremedlemmer.
+Dersom det etter lov skal velges styremedlemmer blant de ansatte, kan ikke alle disse styremedlemmene ha samme kjønn. Det samme gjelder for varamedlemmer. Første og annet punktum gjelder ikke dersom mer enn 80 prosent av samlet antall ansatte i stiftelsen på tidspunktet valget skjer, har samme kjønn.
+For stiftelser med flere enn 200 ansatte, skal kjønnssammensetningen blant styremedlemmer som etter lov velges av og blant de ansatte, oppfylle kravene i § 27 a annet og tredje ledd, likevel slik at dersom det skal velges to styremedlemmer av og blant de ansatte, kan ikke disse ha styremedlemmene ha samme kjønn.
 
 § 28. Styremedlemmers tjenestetid
 Styremedlemmer tjenestegjør i fire år, hvis ikke noe annet er fastsatt i stiftelsens vedtekter. Et styremedlem skal bli stående i vervet inntil et nytt medlem er valgt, selv om tjenestetiden er utløpt.

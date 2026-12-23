@@ -1,8 +1,8 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2015-06-05-39
 Kunngjort: 2015-06-05
-Siste endring: 2021-06-18
-Endringslover: LOV-2017-04-21-16, LOV-2017-06-21-93, LOV-2019-12-20-107, LOV-2020-06-12-65, LOV-2021-06-18-97
+Siste endring: 2025-12-22
+Endringslover: LOV-2017-04-21-16, LOV-2017-06-21-93, LOV-2019-12-20-107, LOV-2020-06-12-65, LOV-2021-06-18-97, LOV-2023-04-28-10, LOV-2025-12-19-113, LOV-2025-12-22-115
 
 ---
 
@@ -29,15 +29,16 @@ Søker plikter å godtgjøre sin identitet og statsborgerskap, blant annet ved �
 Tidligere nasjonalt ID-kort skal innleveres for makulering før nytt utleveres.
 Kongen gir forskrift med nærmere regler om søknaden, godtgjøring av identitet og statsborgerskap og innhenting av biometrisk personinformasjon.
 
-§ 4. Mindreårige og personer uten rettslig handleevne
-For utstedelse av nasjonalt ID-kort med reiserett til mindreårige under 18 år og personer uten rettslig handleevne kreves samtykke fra verge. Har foreldrene felles foreldreansvar for den mindreårige, må begge samtykke, med mindre barneloven gir adgang for en av foreldrene til å reise ut av landet med barnet uten den andres samtykke. I tilfeller som omfattes av barnevernsloven § 5-6 om forbud mot å ta med barnet ut av Norge, skal samtykke kun innhentes fra barnevernstjenesten.
-Samtykke fra verge kreves også for utstedelse av nasjonalt ID-kort uten reiserett til mindreårige under 13 år. Har foreldrene felles foreldreansvar, må begge samtykke.
-Nasjonalt ID-kort med reiserett kan i særlige tilfeller utstedes til person som nevnt i første ledd uten samtykke dersom det er åpenbart ubetenkelig.
+§ 4. Nasjonalt ID-kort til mindreårige og personer som er fratatt rettslig handleevne
+For utstedelse av nasjonalt ID-kort med reiserett til mindreårige under 18 år kreves samtykke fra den eller de som har foreldreansvaret. Har foreldrene felles foreldreansvar for den mindreårige, må begge samtykke, med mindre barneloven gir adgang for en av foreldrene til å reise ut av landet med barnet uten den andres samtykke. I tilfeller som omfattes av barnevernsloven § 5-6 om forbud mot å ta med barnet ut av Norge, skal samtykke kun innhentes fra barnevernstjenesten.
+Samtykke fra den eller de som har foreldreansvaret, kreves også for utstedelse av nasjonalt ID-kort uten reiserett til mindreårige under 13 år. Har foreldrene felles foreldreansvar, må begge samtykke.
+For utstedelse av nasjonalt ID-kort med reiserett til personer som er fratatt rettslig handleevne, der fratakelsen omfatter retten til å få utstedt nasjonalt ID-kort med reiserett, kreves samtykke fra vergen.
+Nasjonalt ID-kort med reiserett kan i særlige tilfeller utstedes til person som nevnt i første og tredje ledd uten samtykke dersom det er åpenbart ubetenkelig.
 
 § 5. Hindringer for å få nasjonalt ID-kort med reiserett
 Nasjonalt ID-kort med reiserett skal ikke utstedes
   a) når søkeren er etterlyst med henblikk på pågripelse, er besluttet pågrepet eller varetektsfengslet eller har samtykket i innlevering av pass etter straffeprosessloven kapittel 14
-  b) når utreiseforbud følger av tvisteloven § 33-11 eller konkursloven § 102
+  b) når utreiseforbud følger av tvisteloven § 33-11, konkursloven § 102 eller barnevernsloven §§ 4-6 eller 5-13
   c) når det foreligger lovhjemlet beslutning av offentlig myndighet som innebærer at utreise vil være ulovlig
   d) dersom søkeren ikke kan reise ut av landet fordi det følger av innskrenkninger pålagt i henhold til straffeloven §§ 45 og 46 eller straffegjennomføringsloven § 43.
 Nasjonalt ID-kort med reiserett kan nektes utstedt når søkeren ikke kan reise ut av riket fordi det følger av
@@ -84,7 +85,7 @@ Kongen gir forskrift med nærmere regler om
 ID-kortmyndigheten, passmyndigheten, Politidirektoratet, Kripos og ansatte i norsk grensekontroll kan gis tilgang til opplysningene i nasjonalt ID-kortregister, eller opplysningene kan på annen måte gjøres tilgjengelig for dem, når det er tjenestemessig behov for opplysningene for utstedelse, forvaltning, innlevering eller beslag av pass og nasjonalt ID-kort eller for utførelse av grensekontroll.
 
 § 11. Utlevering av opplysninger
-Opplysninger fra nasjonalt ID-kortregister kan utleveres når det er nødvendig for å kontrollere et nasjonalt ID-kort eller innehaverens identitet. Opplysninger om utstedte ID-kort kan utleveres til registermyndigheten for Folkeregisteret.
+Opplysninger fra nasjonalt ID-kortregister kan utleveres når det er nødvendig for å kontrollere et nasjonalt ID-kort eller innehaverens identitet. Opplysninger om utstedte ID-kort kan utleveres til registermyndigheten for Folkeregisteret. Ansiktsfoto kan utleveres til utlendingsmyndighetene når det er nødvendig i forbindelse med opptak og registrering av ansiktsfoto etter utlendingsloven § 100.
 Utlevering av opplysninger etter første ledd kan skje ved direkte søk som går ut på treff eller ikke-treff.
 
 § 12. Utlevering av opplysninger til andre formål

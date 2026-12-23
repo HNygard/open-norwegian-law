@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2007-06-29-81
 Kunngjort: 2007-06-29
 Siste endring: 2026-06-19
-Endringslover: LOV-2007-12-14-114, LOV-2011-06-24-33, LOV-2013-04-05-12, LOV-2013-06-14-41, LOV-2013-06-21-75, LOV-2014-06-20-25, LOV-2015-04-10-17, LOV-2020-05-26-54, LOV-2020-11-20-128, LOV-2020-12-18-149, LOV-2021-05-28-51, LOV-2021-06-18-122, LOV-2022-12-20-122, LOV-2024-06-21-42, LOV-2026-06-19-48
+Endringslover: LOV-2007-12-14-114, LOV-2011-06-24-33, LOV-2013-04-05-12, LOV-2013-06-14-41, LOV-2013-06-21-75, LOV-2014-06-20-25, LOV-2015-04-10-17, LOV-2020-05-26-54, LOV-2020-11-20-128, LOV-2020-12-18-149, LOV-2021-05-28-51, LOV-2021-06-18-122, LOV-2022-12-20-122, LOV-2023-06-16-67, LOV-2023-12-20-114, LOV-2024-06-21-42, LOV-2026-06-19-48
 
 ---
 
@@ -475,15 +475,25 @@ Når eit foretak tilhøyrer eit konsern, og det ikkje føreligg ei avtale etter 
 Første og andre ledd gjeld tilsvarande når eit foretak tilhøyrer ei gruppe av foretak som er knytt saman gjennom eigarinteresser eller sams leiing, medrekna føderativt samvirke.
 Kongen kan fastsetje at paragrafen her berre skal gjelde for delar av eit konsern, eit føderativt samvirke eller ei anna gruppe som nemnd i tredje ledd.
 
-§ 69. Krav om representasjon av begge kjønn i styret
-I styret i samvirkeforetak med meir enn 1 000 medlemmar på det tidspunktet valet av styremedlemmar skjer skal begge kjønn vere representert på følgjande måte:
-  1) har styret to eller tre medlemmar, skal begge kjønn vere representert,
-  2) har styret fire eller fem medlemmar, skal kvart kjønn vere representert med minst to,
-  3) har styret seks til åtte medlemmar, skal kvart kjønn vere representert med minst tre,
-  4) har styret ni medlemmar, skal kvart kjønn vere representert med minst fire, og har styret fleire medlemmar, skal kvart kjønn vere representert med minst 40 prosent.
-  5) Reglane i nr. 1 til 4 gjeld tilsvarande ved val av varamedlemmar.
-Reglane i første punktum nr. 1 til 5 gjeld ikkje dersom eit av kjønna utgjer mindre enn fem prosent av det samla talet på fysiske personar som er medlemmar i foretaket på det tidspunktet valet skjer.
-Første ledd nr. 1 til 5 omfattar ikkje styremedlemmar som skal veljast mellom dei tilsette etter § 67. Når det skal veljast to eller fleire styremedlemmar som nemnt i første punktum, skal begge kjønn vere representert. Det same gjeld for varamedlemmar. Andre og tredje punktum gjeld ikkje dersom eit av kjønna utgjer mindre enn 20 prosent av det samla talet på tilsette i foretaket på det tidspunktet valet skjer.
+§ 69. Krav til kjønnssamansetjinga i styret
+Føresegnene i denne paragrafen gjeld for samvirkeforetak som på balansedagen for årsrekneskapen anten har:
+  1) samla driftsinntekter og finansinntekter på meir enn 50 millionar kroner,
+  2) fleire enn 30 tilsette, som skal reknast likt som etter § 67, eller
+  3) meir enn 500 medlemmar.
+Har styret tre eller fleire medlemmar, skal kjønnssamansetjinga i styret oppfylle følgjande krav:
+  1) Har styret tre eller fire medlemmar, kan maksimalt to styremedlemmar ha same kjønn.
+  2) Har styret fem eller seks medlemmar, kan maksimalt tre styremedlemmar ha same kjønn.
+  3) Har styret sju medlemmar, kan maksimalt fire styremedlemmar ha same kjønn.
+  4) Har styret åtte medlemmar, kan maksimalt fem styremedlemmar ha same kjønn.
+  5) Har styret ni eller fleire medlemmar, kan maksimalt 60 prosent av styremedlemmane ha same kjønn.
+Andre ledd gjeld tilsvarande for varamedlemmar.
+Får eit foretak plikt til å oppfylle krava til kjønnssamansetjing, skal styret seinast ein månad etter første etterfølgjande ordinære årsmøte oppfylle krava til kjønnssamansetjing etter andre og tredje ledd.
+For styremedlemmar som dei tilsette skal velje etter § 67, gjeld krava til kjønnssamansetjing i § 69 a.
+Departementet kan gi forskrift med nærmare reglar om kva som skal reknast som driftsinntekter og finansinntekter etter første ledd nr. 1.
+
+§ 69 a. Krav til kjønnssamansetjing for styremedlemmar valde av og mellom dei tilsette
+Dersom det skal veljast to eller fleire styremedlemmar av og mellom dei tilsette etter § 67, kan ikkje alle desse styremedlemmane ha same kjønn. Det same gjeld for varamedlemmar. Første og andre punktum gjeld ikkje dersom meir enn 80 prosent av det samla talet på dei tilsette i laget, har same kjønn.
+I foretak med fleire enn 200 tilsette, skal kjønnssamansetjinga blant styremedlemmar som veljast av og mellom dei tilsette etter § 67, oppfylle krava i § 69 andre og tredje ledd, likevel slik at om det blir valt to styremedlemmar etter § 67, kan ikkje desse ha same kjønn. Talet på tilsette skal reknast likt som etter § 67.
 
 § 70. Tenestetid for styremedlemmane
 Styremedlemmar gjer teneste i to år. I vedtektene kan tenestetida setjast kortare eller lengre, men ikkje til meir enn fire år. Kortare tenestetid kan fastsetjast ved suppleringsval.
@@ -506,10 +516,7 @@ Føresegnene i lova om styremedlemmar gjeld tilsvarande for varamedlemmar og obs
 Eventuell godtgjersle til styremedlemmar, varamedlemmar og observatørar skal fastsetjast av årsmøtet. Ved konkurs fell retten til godtgjersle bort frå konkursopninga.
 
 § 75. Krav om tilknyting
-Dagleg leiar og minst halvdelen av styremedlemmane skal vere
-  1) busette her i riket;
-  2) statsborgarar i statar som er part i EØS-avtalen eller statsborgarar i Det sameinte kongeriket Storbritannia og Nord-Irland, når dei er busette i ein slik stat.
-Departementet kan ved enkeltvedtak gjere unntak frå første punktum.
+Dagleg leiar og minst halvdelen av styremedlemmane skal vere busette i ein EØS-stat, Det sameinte kongeriket Storbritannia og Nord-Irland eller Konføderasjonen Sveits. Departementet kan ved enkeltvedtak gjere unntak frå første punktum.
 
 II Oppgåver for leiinga. Saksbehandling o.a.
 

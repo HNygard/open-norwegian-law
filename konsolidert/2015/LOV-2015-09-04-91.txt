@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2015-09-04-91
 Kunngjort: 2015-09-04
 Siste endring: 2025-04-25
-Endringslover: LOV-2017-05-11-26, LOV-2017-06-09-41, LOV-2019-06-21-69, LOV-2025-04-25-12
+Endringslover: LOV-2017-05-11-26, LOV-2017-06-09-41, LOV-2019-06-21-69, LOV-2023-06-16-75, LOV-2023-06-16-76, LOV-2025-04-25-12
 
 ---
 
@@ -41,7 +41,7 @@ Loven gjelder for norsk landterritorium, herunder Svalbard. Loven gjelder ikke f
 I loven menes med:
   1) posttjeneste: tilbud til allmennheten om regelmessig innsamling, sortering, transport og utdeling av postsending mot vederlag
   2) postnett: den samlede organisasjon, arbeidskraft, infrastruktur og produksjonsutstyr som er nødvendig for å formidle postsending
-  3) postsending: brevpost inntil 2 kg, aviser og blad i abonnement inntil 2 kg og lettgods inntil 20 kg som er påført mottakerens navn og adresse eller annen entydig identifikasjon, herunder som er adressert i henhold til liste
+  3) postsending: brevpost inntil 2 kg, aviser og blad i abonnement inntil 2 kg og lettgods inntil 31,5 kg som er påført mottakerens navn og adresse eller annen entydig identifikasjon, herunder som er adressert i henhold til liste
   4) uregistrert postsending: postsending som det ikke gis kvittering for ved inn- og utlevering
   5) registrert postsending: postsending som det gis kvittering for ved innlevering og som utleveres mot kvittering
   6) rekommandert postsending: postsending som det gis kvittering for ved innlevering og som mottaker får utlevert mot fremvisning av gyldig legitimasjon eller annen entydig identifikasjon og signatur
@@ -52,6 +52,9 @@ I loven menes med:
 
 § 5. Myndighet etter loven
 Myndighet etter loven er Kongen, departementet og Nasjonal kommunikasjonsmyndighet. Kongen fastsetter funksjonsfordelingen innen myndigheten, og kan bestemme at andre offentlige myndigheter og private rettsubjekter skal ha myndighet på begrensede områder etter loven.
+
+§ 5 a. Forskriftsfullmakt – EØS-avtalen
+Departementet kan gi forskrift om regler etter EØS-avtalen som har til hensikt å forbedre pakkeleveringstjenester over landegrensene.
 
 Kapittel 2 Leveringsplikt
 
@@ -200,7 +203,7 @@ Brudd på taushetsplikten straffes etter straffeloven §§ 209 og 210.
 Myndigheten kan gi forskrift om taushetsplikt og om unntak fra taushetsplikt.
 
 § 31. Politiattest
-Tilbyderen skal kreve fremleggelse av ordinær politiattest, jf. politiregisterloven § 40, ved tilbud om stilling som medfører behandling av postsendinger. For ansettelse i særlig betrodde stillinger kan det kreves uttømmende og utvidet politiattest, jf. politiregisterloven § 41.
+Tilbyderen kan kreve fremleggelse av ordinær politiattest, jf. politiregisterloven § 40, ved tilbud om stilling som medfører behandling av postsendinger. For ansettelse i særlig betrodde stillinger kan det kreves uttømmende og utvidet politiattest, jf. politiregisterloven § 41.
 Politiattest etter første ledd skal vise om vedkommende er siktet, tiltalt, ilagt forelegg eller er dømt for brudd på straffelovens bestemmelser om vinningskriminalitet, narkotikakriminalitet, organisert kriminalitet, terrorhandlinger eller deltakelse i voldelige sammenslutninger med et politisk formål.
 Myndigheten kan gi forskrift om bruk av politiattest, herunder om hvilke lovbrudd attesten skal vise.
 
@@ -235,16 +238,26 @@ Leveringspliktig tilbyder skal imøtekomme enhver rimelig anmodning fra en annen
 Myndigheten kan gi forskrift og fatte enkeltvedtak om omfanget av plikten til å tilby videreformidling.
 
 § 35. Offentlig postnummersystem
-Postnummersystemet forvaltes som en offentlig fellesressurs av myndigheten. I forvaltningen skal det tas hensyn til ressursbegrensninger, legges vekt på effektiv bruk av ressursen og konsekvenser for berørte tilbydere og brukere.
-Større endringer i det offentlige postnummersystem skal høres hos registrerte tilbydere av posttjeneste, berørte kommuner, Statens kartverk og berørte offentlige myndigheter og andre særlig berørte. Endringer i postnummersystemet skal offentliggjøres på en hensiktsmessig måte.
-Endring etter annet ledd kan tidligst gjennomføres seks måneder etter at enkeltvedtak om endring er fattet, med mindre noe annet besluttes av myndigheten.
-Myndigheten er ikke erstatningsansvarlig ved tildeling, omdisponering og andre endringer av postnummer.
+Postnummersystemet forvaltes som en offentlig fellesressurs av myndigheten. Postnummersystemet er et system av sifferserier og tilhørende stedsnavn som deler landet inn i postnummerområder og sikrer effektiv postomdeling. Omlegging i postnummersystemet besluttes av myndigheten.
+Tilbyder med leveringsplikt skal drifte det offentlige postnummersystemet og sikre løpende oppdatering av matrikkelen. Tilbyder med leveringsplikt skal behandle og gjennomføre endringer og skal offentliggjøre slike på en hensiktsmessig måte.
+Ved forvaltning og drift av postnummersystemet og ved behandling av endringer etter § 35 a og tildelinger etter § 36 skal det tas hensyn til ressursbegrensninger, effektiv postomdeling og konsekvenser for registrerte tilbydere og berørte postmottakere. Behandlingen skal skje på åpne, objektive og ikke-diskriminerende vilkår.
+Myndigheten og tilbyder med leveringsplikt er ikke erstatningsansvarlige som følge av omlegginger eller endringer av postnummersystemet.
 Myndigheten kan gi forskrift og fatte enkeltvedtak om forvaltning og drift av det offentlige postnummersystemet.
 
+§ 35 a. Endringer i postnummersystemet
+Tilbyder med leveringsplikt skal behandle anmodninger fra egen virksomhet og fra postmottakere, kommuner og registrerte tilbydere om endringer i det offentlige postnummersystemet.
+Når avgjørelse foreligger, skal den som har anmodet om endring og registrerte tilbydere uten ugrunnet opphold gjøres kjent med utfallet av saken.
+Dersom endring etter første ledd anses som vesentlig, skal registrerte tilbydere, Statens kartverk, berørte kommuner og særlig berørte postmottakere varsles og gis anledning til å uttale seg før avgjørelse treffes. Fristen for uttalelser skal være minst én måned.
+Myndigheten kan gi forskrifter og fatte enkeltvedtak om behandling av endringer i postnummersystemet.
+
+§ 35 b. Klagerett
+Registrert tilbyder kan påklage en avgjørelse etter § 35 a til myndigheten, jf. § 41. Klagefristen skal være minst tre uker fra avgjørelse er gjort kjent. Avgjørelser som er påklaget kan ikke gjennomføres før klagen er behandlet.
+Myndigheten kan gi nærmere forskrifter om klageretten for tilbydere etter første ledd.
+
 § 36. Tildeling av postnummer
-Myndigheten forvalter det offentlige postnummersystemet, jf. § 35, og skal imøtekomme enhver rimelig anmodning fra en tilbyder om tildeling av postnummer. Ved vurdering av om anmodningen er rimelig, skal det legges vekt på ressursbegrensninger, effektiv bruk av ressursen, tilbyderens behov og konsekvenser for berørte postmottakere. Postnummer skal ved enkeltvedtak så langt mulig tildeles tilbydere på åpne, objektive og ikke-diskriminerende vilkår.
-En bruker kan anmode om endring av eget postnummer. Avgjørelser som avviser brukers anmodning, regnes ikke som enkeltvedtak etter forvaltningsloven § 2.
-Myndigheten kan gi forskrift om tildeling av postnummer.
+Myndigheten skal vurdere enhver anmodning fra en registrert tilbyder om tildeling av eget postnummer.
+Tilbyder med leveringsplikt skal gjennomføre endringen i det offentlige postnummersystemet uten ugrunnet opphold, jf. § 35 annet ledd.
+Myndigheten kan gi forskrift og fatte enkeltvedtak om tildeling av postnummer.
 
 § 37. Adresseregister og reservasjon mot utlevering av adresseopplysninger
 Tilbyder med leveringsplikt skal etablere og drifte et adresseregister. Leveringspliktig tilbyder skal motta melding om flytting og andre adresseopplysninger og sikre løpende oppdateringer av adresseregisteret.
@@ -252,6 +265,9 @@ Tilbyder med leveringsplikt skal tilby tilgang til adresseendringer for registre
 Det skal tilbys en gratis reservasjonsordning mot utlevering av adresseopplysninger til allmennheten. Adresseopplysninger som er omfattet av reservasjon, kan bare utleveres til registrert tilbyder etter § 20, Folkeregisteret og annen offentlig myndighet.
 Adresseopplysninger som i Folkeregisteret er gradert med hjemmel i beskyttelsesinstruksen skal underlegges særskilt tilgangsbegrensning, jf. § 30. Adresseopplysninger gradert «strengt fortrolig» skal ikke utleveres til andre enn Folkeregisteret.
 Myndigheten kan gi forskrift og fatte enkeltvedtak om forvaltning av adresseregister og oppdatering av adresseopplysninger.
+
+§ 37 a. Forholdet til folkeregisterloven
+En leveringspliktig tilbyder kan uten hinder av taushetsplikt innhente fra Folkeregisteret opplysninger som er nødvendige for utførelsen av oppgaver etter loven her eller andre oppgaver som følger av lov.
 
 Kapittel 5 Konfliktløsning og klage
 
@@ -263,23 +279,17 @@ Myndigheten kan fastsette tidsfrister og andre vilkår knyttet til meglingen. My
 Tilbyderen skal ha en klageordning for egne brukere.
 Tilbydere som deltar i sonenøkkelsystemet etter § 33, skal i fellesskap ha en ordning for behandling av klager om misbruk av sonenøkler, med klagerett for gårdeiere og postkasseeiere som omfattes av sonenøkkelsystemet.
 Klageordningen etter første og annet ledd skal være vederlagsfri, enkel å bruke og sikre at klager behandles rettferdig og raskt. Avgjørelser i klagesaker skal begrunnes.
-Brukerne skal opplyses om klageordningen og om klageadgang til brukerklagenemnda etter § 40.
+Brukere skal opplyses om klageordning og om klageadgang etter § 41.
 Myndigheten kan gi forskrift om omfang, innhold, rapportering og organisering av klageordningen.
-
-§ 40. Brukerklagenemnd for posttjenester
-Brukerklagenemda for posttjenester skal behandle klager på posttjenester i forbrukerforhold, og klager fra gårdeiere og postkasseeiere om misbruk av sonenøkler etter § 39 annet ledd. Både forbrukere og små bedrifter omfattes av klageordningen.
-Klageadgangen er subsidiær, og klageren må først rette klagen til tilbyderen etter § 39. Klageren kan likevel bringe tvisten direkte inn for Brukerklagenemnda når:
-  1) tilbyderen ikke skriftlig har orientert klageren om forventet behandlingstid innen tre uker etter at tilbyderen mottok klagen, eller
-  2) tilbyderen ikke har gitt endelig svar på klagen innen rimelig tid.
-Brukerklagenemndas avgjørelser skal ikke være rettslig bindende. Brukerklagenemnda skal sikre en rettferdig, rimelig og hurtig behandling av tvister etter første ledd. Forvaltningslovens bestemmelser kommer ikke til anvendelse for Brukerklagenemnda.
-En tilbyder som omfattes av klageordningen, plikter å la Brukerklagenemnda behandle tvister mellom tilbyderen og en klager. Brukerklagenemndas virksomhet skal finansieres av tilbyderen.
-Myndigheten kan gi forskrift eller enkeltvedtak om etableringen av Brukerklagenemnda, herunder om nemndas oppnevning, sammensetning, organisering og rapportering, og om nemndsmedlemmenes plikter. Myndigheten kan i forskrift eller enkeltvedtak avgrense Brukerklagenemndas kompetanse, fastsette regler for saksbehandling og finansiering, og kan i særlige tilfeller unnta tilbydere fra ordningen.
 
 § 41. Klage til myndigheten
 Nasjonal kommunikasjonsmyndighet skal behandle klager
-  1) fra brukere i tvister om posttjeneste som ikke faller inn under Brukerklagenemndas kompetanse etter § 40,
-  2) i tvister mellom tilbydere av posttjeneste og
-  3) i tvister mellom eier av postboksanlegg etter § 33 a og tilbyder av posttjeneste.
+  1) fra brukere i tvister om posttjeneste med unntak av klager fra forbrukere der saken har sitt grunnlag i kjøpsavtale og derfor behandles av forbrukermyndigheten, saker om postkasseplassering og klager som er åpenbart useriøse eller grunnløse,
+  2) i tvister mellom registrerte tilbydere av posttjeneste,
+  3) i tvister mellom eier av postboksanlegg etter § 33 a og tilbyder av posttjeneste,
+  4) fra registrerte tilbydere på avgjørelse etter § 35 a,
+  5) fra gårdeiere og postkasseeiere om misbruk av sonenøkler etter behandling etter § 39 annet ledd.
+Før klageadgangen etter første ledd nr. 1 og nr. 5 kan benyttes, må klageren rette klagen til tilbyderen etter § 39.
 Enkeltvedtak etter § 33 som gir en tilbyder tillatelse til å få tilgang til sonenøkkelsystemer og nøkler utenfor sonenøkkelsystemer, kan ikke påklages. Myndighetens avgjørelse om avvisning av en sak etter § 33 kan heller ikke påklages.
 Departementet er klageinstans for enkeltvedtak fattet av Nasjonal kommunikasjonsmyndighet med hjemmel i eller i medhold av denne lov. Klager fremsettes overfor Nasjonal kommunikasjonsmyndighet, jf. forvaltningsloven § 32.
 Kongen kan gi forskrift om hvem som er klageinstans i klagesaker av konkurransemessig karakter, jf. § 5.
@@ -320,7 +330,7 @@ Myndigheten kan gi forskrift og fatte enkeltvedtak om etablering av interne kont
 § 49. Overtredelsesgebyr
 Myndigheten kan ilegge en fysisk person eller et foretak overtredelsesgebyr dersom personen, foretaket eller noen som handler på vegne av foretaket, forsettlig eller uaktsomt:
   1) overtrer §§ 7, 13, 17, 18, 20, 23, 26, 30, 32, 33, 33 a, 34, 43 eller 44
-  2) overtrer forskrift gitt med hjemmel i §§ 7, 9, 10, 12, 17, 18, 20, 21, 23, 24, 25, 26, 27, 28, 32, 33, 33 a, 34, 42 eller 44
+  2) overtrer forskrift gitt med hjemmel §§ 5 a, 7, 9, 10, 12, 17, 18, 20, 21, 23, 24, 25, 26, 27, 28, 32, 33, 33 a, 34, 42 eller 44
   3) unnlater å etterkomme enkeltvedtak fastsatt med hjemmel i §§ 7, 10, 16, 17, 18, 23, 26, 32, 33, 33 a, 34, 42, 44, 46 eller 48
   4) gir uriktige eller ufullstendige opplysninger til myndigheten.
 Ved fastsettelse av overtredelsesgebyrets størrelse skal det særlig legges vekt på overtredelsens grovhet og varighet, utvist skyld og foretakets omsetning.
@@ -335,7 +345,7 @@ Myndigheten kan gi forskrift om ileggelse av, størrelse, utmåling og frafall a
 § 51. Straff
 Med bøter eller fengsel inntil seks måneder straffes den som forsettlig eller uaktsomt:
   1) overtrer §§ 18, 20, 23, 32, 37, 43, 44 eller 46
-  2) overtrer forskrift gitt med hjemmel §§ 20, 21, 33 eller 44
+  2) overtrer forskrift gitt med hjemmel i §§ 5 a, 20, 21, 33 eller 44
   3) unnlater å etterkomme enkeltvedtak fastsatt med hjemmel i §§ 33, 44 eller 46
   4) gir uriktige eller ufullstendige opplysninger til myndigheten, jf. § 44.
 
