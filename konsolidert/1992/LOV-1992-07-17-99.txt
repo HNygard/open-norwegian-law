@@ -33,7 +33,7 @@ IKKE FULLSTENDIG: 28 endringer er ikke satt inn:
   LOV-2014-05-14-17: § 4-12 første ledd fjerde punktum skal lyde: (no § 4-12)
   LOV-2014-05-14-17: § 4-12 fjerde ledd annet punktum skal lyde: (no § 4-12)
   LOV-2014-05-14-17: § 5-2 nytt femte ledd skal lyde: (§ 5-2 has no ledd 5)
-  LOV-2020-12-18-146: § 4-8 første ledd bokstav i skal lyde: (not understood)
+  LOV-2020-12-18-146: § 4-8 første ledd bokstav i skal lyde: (§ 4-8 has text between its ledd)
   LOV-2024-06-25-56: § 5-2 andre ledd bokstav a skal lyde: (§ 5-2 ledd 2 has no bokstav a)
   LOV-2025-06-20-40: § 4-3 første ledd tredje punktum skal lyde: (§ 4-3 ledd 1 has no punktum 3)
   LOV-2026-06-19-45: I følgende bestemmelser endres ordene «namsmannen» og «namsmannens» til henholdsvis ordene «namsfogden» og «namsfogdens»: (not understood)
@@ -223,7 +223,7 @@ Mindre fordringer kan innfris fullt ut når hensynet til en rimelig gjennomføri
 Renter og omkostninger kan gis dårligere dekning enn andre krav når det ikke vil virke særlig urimelig overfor enkelte fordringshavere.
   g) Kravets art
 En fordring kan gis bedre dekning enn andre krav dersom sterke grunner tilsier det.
-[usikker: LOV-2003-01-10-1, LOV-2014-05-14-17]
+[usikker: LOV-2003-01-10-1, LOV-2014-05-14-17, LOV-2020-12-18-146]
 
 § 4-9. Omstridte fordringer
 Hvis en fordring er omstridt skal det avsettes midler til dekning av den omstridte fordring. Dersom det ikke er tatt rettslige skritt for å få fastslått fordringens eksistens innen seks måneder fra vedtakelsen av gjeldsordningen, fordeles beløpet på de øvrige fordringshaverne.

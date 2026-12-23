@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 192
   - Ikke fullstendige: 657
 - Uten endringer funnet: 4182
-- Endringer satt inn: 24626
-- Endringer utelatt: 8572
+- Endringer satt inn: 24644
+- Endringer utelatt: 8554
 
 ## Per år
 
@@ -74,7 +74,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall |
 |---|---:|
-| not understood | 1268 |
+| not understood | 1245 |
 | listed as changed, but no change was read | 783 |
 | 1 places, no text | 233 |
 | 1 places, 2 texts | 145 |
@@ -243,6 +243,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § 25-2 has no ledd 4 | 7 |
 | § 3-2 has text between its ledd | 7 |
 | § 3-5 has no ledd 6 | 7 |
+| § 4-8 has text between its ledd | 7 |
 | § 5-5 nr 2 has no punktum 3 | 7 |
 | § 6-41 has no ledd 12 | 7 |
 | § 7-2 has no ledd 3 | 7 |
@@ -307,7 +308,6 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § 35 has 4 lists | 6 |
 | § 36 has no ledd 2 | 6 |
 | § 37 ledd 1 has no bokstav k | 6 |
-| § 4-8 has text between its ledd | 6 |
 | § 5 has no bokstav o | 6 |
 | § 5-42 has text between its ledd | 6 |
 | § 50 has no ledd 3 | 6 |
@@ -334,6 +334,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | no § 2-23 | 5 |
 | no § 2-3b | 5 |
 | no § 2-9 | 5 |
+| no § 20-1 | 5 |
 | no § 20-20 | 5 |
 | no § 20-25 | 5 |
 | no § 202 | 5 |
@@ -429,7 +430,6 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | no § 2-25 | 4 |
 | no § 2-33 | 4 |
 | no § 2-7 | 4 |
-| no § 20-1 | 4 |
 | no § 20-23 | 4 |
 | no § 20-7 | 4 |
 | no § 20-8 | 4 |
@@ -498,6 +498,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § 2-2 has no ledd 15 | 4 |
 | § 2-3 has text between its ledd | 4 |
 | § 2-33 has text between its ledd | 4 |
+| § 2-38 ledd 1 has no bokstav k | 4 |
 | § 21a has no ledd 3 | 4 |
 | § 23a has no ledd 2 | 4 |
 | § 24-3 has no ledd 6 | 4 |
@@ -673,7 +674,6 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § 2-1 ledd 2 punktum 4 has no nr 3 | 3 |
 | § 2-2 has no ledd 13 | 3 |
 | § 2-3 ledd 1 has no bokstav l | 3 |
-| § 2-38 ledd 1 has no bokstav k | 3 |
 | § 21-4 ledd 1 has no punktum 4 | 3 |
 | § 22-6 has text between its ledd | 3 |
 | § 23 has no ledd 5 | 3 |
@@ -1610,6 +1610,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | there is a bokstav a already | 1 |
 | there is a bokstav e already | 1 |
 | there is a bokstav g already | 1 |
+| there is a bokstav i already | 1 |
 | there is a nr 7 already | 1 |
 | there is a nr 8 already | 1 |
 | there is a § 1 a already | 1 |
@@ -1879,6 +1880,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § 19-8 ledd 4 has no punktum 3 | 1 |
 | § 1a-3 wanted, § 1a given | 1 |
 | § 1a-5 wanted, § 1a given | 1 |
+| § 2 has no bokstav i | 1 |
 | § 2 ledd 1 has no punktum 2 | 1 |
 | § 2 ledd 2 has no strekpunkt 13 | 1 |
 | § 2 ledd 2 punktum 2 has no bokstav a | 1 |
