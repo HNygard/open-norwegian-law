@@ -100,6 +100,11 @@ public class InstructionReader {
                     operations.add(Operation.of(Action.CONTEXT, targets.get(0).place));
                     break;
                 default:
+                    if (Token.is(clause.after, 0, Type.RESPECTIVELY)
+                            && (!operations.isEmpty() || targets.size() != 2
+                            || targets.stream().anyMatch(t -> last(t.place).kind != Place.Kind.LEDD))) {
+                        throw new NotUnderstood("expected a pair of ledd");
+                    }
                     moved = readMoves(targets, clause.after, context);
                     for (int i = 0; i < targets.size(); i++) {
                         operations.add(Operation.renumber(targets.get(i).place, moved.get(i)));
@@ -111,7 +116,8 @@ public class InstructionReader {
 
     /** The right side of "annet ledd blir tredje ledd". */
     private static List<List<Place>> readMoves(List<Target> from, List<Token> tokens, List<Place> context) {
-        if (Token.is(tokens, 0, Type.TIL) && tokens.get(0).text.equalsIgnoreCase("til")) {
+        if (Token.is(tokens, 0, Type.RESPECTIVELY)
+                || Token.is(tokens, 0, Type.TIL) && tokens.get(0).text.equalsIgnoreCase("til")) {
             if (from.stream().map(t -> t.place.subList(0, t.place.size() - 1)).distinct().count() > 1) {
                 throw new NotUnderstood("different parents for a move");
             }
