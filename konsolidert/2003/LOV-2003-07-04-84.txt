@@ -8,7 +8,8 @@ Endringslover: LOV-2003-07-04-85, LOV-2004-07-02-69, LOV-2004-11-26-74, LOV-2005
 
 Lov om private skolar med rett til statstilskot (privatskolelova)
 
-IKKE FULLSTENDIG: 82 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 81 endringer er ikke satt inn:
+  LOV-2003-07-04-85: Overskriften til nytt kapittel 8 skal lyde: (no chapter 8)
   LOV-2003-07-04-85: § 1-4 Verksemda til skolen skal lyde: (not understood)
   LOV-2003-07-04-85: § 2-1 Godkjenning av grunnskolar fjerde og femte ledd skal lyde: (not understood)
   LOV-2003-07-04-85: § 2-2 Godkjenning av vidaregåande skolar fjerde og femte ledd skal lyde: (not understood)
@@ -17,7 +18,6 @@ IKKE FULLSTENDIG: 82 endringer er ikke satt inn:
   LOV-2003-07-04-85: Nåværende § 6-4 Offentleg tilskot til skolar for funksjonshemma elevar, blir § 6-6. (not understood)
   LOV-2003-07-04-85: § 7-1 Budsjett, regnskap og revisjon skal lyde: (not understood)
   LOV-2003-07-04-85: § 7-2 Tilsyn m.m. skal lyde: (not understood)
-  LOV-2003-07-04-85: Overskriften til nytt kapittel 8 skal lyde: (1 places, no text)
   LOV-2004-07-02-69: § 5-2 nytt tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2004-11-26-74: § 1-4 nytt andre ledd skal lyde: (no § 1-4)
   LOV-2004-11-26-74: § 2-1 nytt sjette ledd skal lyde: (§ 2-1 has no ledd 6)
@@ -58,7 +58,6 @@ IKKE FULLSTENDIG: 82 endringer er ikke satt inn:
   LOV-2009-06-19-94: Noverande andre ledd blir tredje ledd. (§ 6-2 has no ledd 3)
   LOV-2009-06-19-94: Noverande tredje ledd blir nytt fjerde ledd. (§ 6-2 has no ledd 3)
   LOV-2009-06-19-95: § 1-2a annet ledd skal lyde: (no § 1-2a)
-  LOV-2011-06-24-37: Kapittel 4 overskrifta skal lyde: (1 places, no text)
   LOV-2015-06-19-75: Tittelen på loven skal lyde: (not understood)
   LOV-2018-06-08-27: Lov om endringar i opplæringslova, friskolelova og folkehøyskoleloven (plikt til å tilby intensiv opplæring og plikt til fleirfagleg samarbeid m.m.) (listed as changed, but no change was read)
   LOV-2019-06-21-60: Lov om endringar i opplæringslova, folkehøgskolelova, friskolelova m.m. (plikt til å tilby skoletur med overnatting, skolebyte for elevar i vidaregåande opplæring, opplæring i kvensk, samansetjing av yrkesopplæringsnemnder, politiattest i vidaregåande skole m.m.) (listed as changed, but no change was read)
@@ -272,7 +271,7 @@ Elevar skal ikkje bruke plagg som dekkjer heile ansiktet eller delar av det, nå
 Tilsette i skolen skal ikkje bruke plagg som dekkjer heile ansiktet eller delar av det, når dei er saman med elevane. Det same gjeld dei som arbeider i skolefritidsordninga og leksehjelpordninga.
 Forbodet gjeld ikkje tildekking av ansiktet av omsyn til vêr, helse eller tryggleik, eller tildekking som tener pedagogiske eller sosiale føremål.
 
-Kapittel 4. Personalet i skolen
+Kapittel 4 Personalet i skolen m.m.
 
 § 4-1. Leiing
 Kvar skole skal ha ei leiing som er fagleg, pedagogisk og administrativt forsvarleg.
