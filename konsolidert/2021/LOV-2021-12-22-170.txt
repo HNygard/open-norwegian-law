@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2021-12-22-170
 Kunngjort: 2021-12-22
 Siste endring: 2025-06-20
-Endringslover: LOV-2022-01-28-4, LOV-2022-04-29-25, LOV-2022-10-21-85, LOV-2022-12-16-95, LOV-2025-06-20-44
+Endringslover: LOV-2022-01-28-4, LOV-2022-04-29-25, LOV-2022-10-21-85, LOV-2022-12-16-95, LOV-2023-06-16-72, LOV-2023-12-15-93, LOV-2024-12-20-83, LOV-2025-06-20-44
 
 ---
 
@@ -17,7 +17,7 @@ Formålet med loven er å etablere en midlertidig ordning for økonomisk stønad
 
 § 2. Virkeområde
 Loven gjelder på norsk landterritorium.
-Loven gjelder energibruk fra og med desember 2021 til og med desember 2023.
+Loven gjelder energibruk fra og med desember 2021 til og med desember 2025.
 
 § 3. Forvaltning av ordningen
 Reguleringsmyndigheten for energi skal beregne og offentliggjøre et stønadsgrunnlag og en stønadssats, forestå utbetaling av stønad til nettselskapene og føre tilsyn med ordningen.
@@ -30,22 +30,31 @@ Nettkunde med egen strømmåler og som er rettmessig registrert som husholdnings
 Departementet kan gi forskrift med nærmere bestemmelser om hvem som har rett til stønad og om utvidelse av ordningen til nettkunder som driver landbruksvirksomhet.
 Ved uenighet mellom nettselskap og nettkunde om rett til å bli omfattet av ordningen, kan nettkunden bringe saken inn for avgjørelse hos Reguleringsmyndigheten for energi. Reguleringsmyndigheten avgjør saken ved enkeltvedtak som ikke kan påklages.
 
-§ 5. Beregning av stønad
+§ 5. Beregning av stønad basert på månedlig gjennomsnitt
 Reguleringsmyndigheten for energi skal innen siste dag i måneden beregne og offentliggjøre gjennomsnittlig månedlig elspotpris for hvert prisområde (stønadsgrunnlag). Prisen skal beregnes som et aritmetisk gjennomsnitt av alle timepriser.
 Stønad gis bare dersom stønadsgrunnlaget overstiger 70 øre per kWt eksklusive merverdiavgift i prisområdet hvor kunden er tilknyttet (terskelverdi).
 Reguleringsmyndigheten for energi skal beregne stønadssats basert på følgende formel for følgende måneder:
   a) desember 2021: 0,55 x (stønadsgrunnlag – terskelverdi)
   b) januar 2022 til og med august 2022: 0,8 x (stønadsgrunnlag – terskelverdi)
   c) september 2022 til og med mars 2023: 0,9 x (stønadsgrunnlag – terskelverdi)
-  d) april 2023 til og med september 2023: 0,8 x (stønadsgrunnlag – terskelverdi)
-  e) oktober 2023 til og med desember 2023: 0,9 x (stønadsgrunnlag – terskelverdi).
+  d) april 2023 til og med mai 2023: 0,8 x (stønadsgrunnlag – terskelverdi)
+  e) juni 2023 til og med august 2023: 0,9 x (stønadsgrunnlag – terskelverdi).
 Nettselskapet skal beregne stønadsbeløp for hver enkelt nettkunde med rett til stønad på grunnlag av stønadssats og månedlig strømforbruk. Beregningen skal ta hensyn til merverdiavgift.
 Det gis ikke stønad for forbruk over 5 000 kWt per måned per målepunkt.
+
+§ 5 a. Beregning av stønad time for time
+Reguleringsmyndigheten for energi skal beregne og offentliggjøre stønadssatser.
+Nettselskapene skal beregne stønadssatser fortløpende og automatisk. Stønadssatsene beregnes time for time basert på følgende formel: 0,9 x (elspotpris i prisområdet hvor kunden er tilknyttet – terskelverdi). Beregningen skal ta hensyn til merverdiavgift.
+Nettselskapet skal i forbindelse med fakturering beregne stønad for hver enkelt nettkunde med rett til stønad på grunnlag av stønadssats og timesforbruk.
+Stønad gis bare for timer elspotprisen overstiger 70 øre per kWt eksklusive merverdiavgift i prisområdet hvor kunden er tilknyttet (terskelverdi). For forbruk fra og med januar 2024 er terskelverdien 73 øre per kWt eksklusive merverdiavgift. For forbruk fra og med januar 2025 er terskelverdien 75 øre per kWt eksklusive merverdiavgift.
+Det gis ikke stønad for forbruk over 5 000 kWt per måned per målepunkt.
+Beregning av stønad etter annet til femte ledd gjelder for forbruk fra og med september 2023.
+Departementet kan gi nærmere forskrift om beregning av stønad, herunder om anvendelse av forbrukstaket og om beregning av stønad for kunder uten timesmåling. Departementet kan i forskrift fastsette en nedre grense for når det utbetales strømstønad.
 
 § 6. Utbetaling av stønad
 Stønaden skal komme til fradrag i fakturert nettleie fra nettselskapet. Dersom nettleien faktureres separat og stønaden overstiger nettleien, skal det overskytende beløp utbetales til kunden senest ved fakturaforfall.
 Ved gjennomfakturering skal kraftleverandør sørge for at utbetaling til sluttkunden skjer gjennom fradrag på faktura. Dersom stønadsbeløpet overstiger nettleien, skal nettselskapet overføre overskytende beløp til kraftleverandøren.
-Informasjon om stønadssats, forbruk og stønadsbeløp skal fremgå av fakturaen fra kraftleverandøren som utfører gjennomfakturering eller nettselskapet.
+Informasjon om forbruk og stønadsbeløp skal fremgå av fakturaen fra kraftleverandøren som utfører gjennomfakturering eller nettselskapet. Det skal gis informasjon til kunden om at stønadssatser time for time offentliggjøres av Reguleringsmyndigheten for energi.
 For nettselskap med leveringsplikt etter energiloven § 3-3 gjelder første og tredje ledd tilsvarende.
 
 § 7. Rapportering og kontroll
@@ -58,13 +67,14 @@ Reguleringsmyndigheten for energi kan pålegge nettselskaper, kraftleverandører
 § 9. Tilbakebetaling av uriktig utbetalt stønad
 Dersom det er utbetalt stønad til noen som ikke er rettmessige mottakere, kan Reguleringsmyndigheten for energi fatte vedtak med krav om tilbakebetaling av det uriktig utbetalte beløpet. Vedtaket kan påklages etter reglene i forvaltningsloven til departementet. Reguleringsmyndigheten for energi kan helt eller delvis frafalle krav om tilbakebetaling.
 Krav om tilbakebetaling etter første ledd forfaller til betaling tre uker etter at kravet er sendt til skyldner.
+Departementet kan gi forskrift om tilbakebetaling av uriktig utbetalt stønad, herunder om tilbakebetaling til nettselskapet uten at det er fattet vedtak etter første ledd.
 
 § 10. Prisreguleringen av fjernvarme
-Ved beregning av prisen for fjernvarme for husholdninger etter energiloven § 5-5 første ledd annet punktum, skal det gjøres fratrekk tilsvarende stønad beregnet etter § 5. Departementet kan gi nærmere forskrift om prisregulering av fjernvarme for kunder med eller uten tilknytningsplikt.
+Ved beregning av prisen for fjernvarme for husholdninger etter energiloven § 5-5 første ledd annet punktum, skal det gjøres fratrekk tilsvarende stønad beregnet etter § 5 og § 5a. Departementet kan gi nærmere forskrift om prisregulering av fjernvarme for kunder med eller uten tilknytningsplikt.
 
 § 11. Forskrifter
 Departementet kan gi forskrift til utfylling av denne loven. I særskilte tilfeller kan departementet gi forskrift som fraviker bestemmelser i loven.
 
 § 12. Ikrafttredelse og opphevelse
 Loven gjelder fra den tid Kongen bestemmer.
-Loven oppheves 1. juli 2024.
+Loven oppheves 1. juli 2026.

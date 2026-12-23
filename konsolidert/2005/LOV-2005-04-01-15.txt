@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2005-04-01-15
 Kunngjort: 2005-04-01
 Siste endring: 2024-06-21
-Endringslover: LOV-2005-12-21-121, LOV-2006-12-01-66, LOV-2007-01-26-3, LOV-2007-12-14-117, LOV-2008-12-12-105, LOV-2009-01-09-4, LOV-2009-06-19-96, LOV-2012-06-22-55, LOV-2013-06-21-82, LOV-2014-06-20-55, LOV-2015-12-18-131, LOV-2016-04-22-5, LOV-2016-06-17-69, LOV-2017-04-28-23, LOV-2017-06-09-39, LOV-2017-06-16-67, LOV-2018-06-15-43, LOV-2018-06-22-85, LOV-2019-06-21-61, LOV-2019-12-13-82, LOV-2021-06-11-81, LOV-2021-06-18-127, LOV-2022-06-17-68, LOV-2024-03-08-9, LOV-2024-06-21-42
+Endringslover: LOV-2005-12-21-121, LOV-2006-12-01-66, LOV-2007-01-26-3, LOV-2007-12-14-117, LOV-2008-12-12-105, LOV-2009-01-09-4, LOV-2009-06-19-96, LOV-2012-06-22-55, LOV-2013-06-21-82, LOV-2014-06-20-55, LOV-2015-12-18-131, LOV-2016-04-22-5, LOV-2016-06-17-69, LOV-2017-04-28-23, LOV-2017-06-09-39, LOV-2017-06-16-67, LOV-2018-06-15-43, LOV-2018-06-22-85, LOV-2019-06-21-61, LOV-2019-12-13-82, LOV-2021-06-11-81, LOV-2021-06-18-127, LOV-2022-06-17-68, LOV-2023-06-16-65, LOV-2024-03-08-9, LOV-2024-06-21-42
 
 ---
 
@@ -462,6 +462,15 @@ Kapittel 7: Diverse bestemmelser
 Statlige universiteter og høyskoler kan ikke kreve betaling fra studenter for ordinære utdanninger som fører fram til en grad eller yrkesutdanning. Departementet kan i særskilte tilfeller, etter søknad, godkjenne unntak fra denne bestemmelsen.
 Departementet kan gi forskrift om universiteter og høyskolers adgang til å ta betaling fra studenter og til å kreve inn andre utgifter i tilknytning til studiene.
 
+§ 7-1 a. Egenbetaling for statsborgere fra land utenfor EØS og Sveits
+Statlige universiteter og høyskoler skal kreve egenbetaling fra studenter som er statsborgere i land utenfor EØS eller Sveits. Egenbetalingen skal minst dekke institusjonens kostnader for utdanningen.
+Institusjonene skal ikke kreve egenbetaling fra
+  a) utenlandske borgere som etter internasjonale avtaler har rett til likebehandling med norske borgere
+  b) utenlandske borgere som kan ha rett til lån og stipend på samme vilkår som norske borgere etter utdanningsstøtteloven og forskrift fastsatt i medhold av denne
+  c) doktorgradskandidater
+  d) studenter som er omfattet av et institusjonelt utvekslingssamarbeid. Institusjonene kan likevel kreve egenbetaling dersom dette ligger til grunn for utvekslingsavtalen.
+Departementet kan gi forskrift om unntak fra første ledd for studenter som er omfattet av et nasjonalt finansiert samarbeidsprogram, og for andre grupper av studenter.
+
 § 7-2. Beskyttelse av universiteters og høyskolers egennavn
 Kongen fastsetter navn for statlige universiteter og høyskoler. Private universiteter og høyskoler fastsetter selv sitt navn. Universiteters og høyskolers egennavn skal beskrive hvilken institusjonskategori institusjonen tilhører. Institusjonens egennavn skal registreres i Enhetsregisteret.
 Bare institusjon som er akkreditert som vitenskapelig høyskole eller universitet kan benytte slik betegnelse. Betegnelsen høyskole kan bare benyttes av institusjoner som er akkreditert som høyskole eller som er akkreditert for å tilby enkeltstudier etter denne lov. Den som ikke har akkreditering etter denne lov, kan ikke benytte seg av markedsføring som gir uriktig inntrykk av å ha slik akkreditering.
@@ -529,6 +538,7 @@ Private institusjoner som er akkreditert som høyskole, vitenskapelig høyskole 
 Private høyskoler som tilfredsstiller kravene i denne lov, og som ikke har akkreditering som nevnt i første ledd, kan, etter søknad til departementet, kjennes berettiget til statstilskudd til dekning av driftskostnader for utdanninger som er akkreditert av NOKUT dersom det foreligger særlige samfunnsmessige behov.
 Alle private universiteter og høyskoler skal benytte statstilskudd og egenbetaling fra studentene til den akkrediterte utdanningen og innenfor lovens formål.
 Private universiteter og høyskoler som mottar statstilskudd, skal la tilskudd og egenbetaling komme studentene til gode. Private universiteter og høyskoler som mottar statstilskudd, kan ikke foreta utdelinger.
+Private universiteter og høyskoler som mottar statstilskudd, skal ikke bruke statstilskudd til dekning av driftskostnader for studier til studentgrupper som skal avkreves egenbetaling etter § 7-1 a.
 Private universiteter og høyskoler som ikke mottar statlig tilskudd, kan ikke foreta utdelinger som medfører at egenkapitalen blir lavere enn 20 prosent av eiendelene.
 Departementet kan gi forskrift om nærmere vilkår for statstilskudd.
 

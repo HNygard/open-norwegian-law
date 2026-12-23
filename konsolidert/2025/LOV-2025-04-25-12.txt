@@ -2,11 +2,24 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2025-04-25-12
 Kunngjort: 2025-04-25
 Siste endring: 2026-12-21
-Endringslover: LOV-2026-06-19-45, LOV-2026-06-23-68, LOV-2026-12-21-103
+Endringslover: LOV-2025-12-22-124, LOV-2026-06-19-45, LOV-2026-06-23-68, LOV-2026-12-21-103
 
 ---
 
 Lov om innkreving av statlige krav mv. (innkrevingsloven)
+
+IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
+  LOV-2025-12-22-124: § 26 fjerde ledd annet punktum skal lyde: (§ 26 has text between its ledd)
+  LOV-2025-12-22-124: § 83 b skal lyde: (no § 83b)
+  LOV-2025-12-22-124: § 2-7 annet ledd bokstav c skal lyde: (no § 2-7)
+  LOV-2025-12-22-124: § 2-9 skal lyde: (no § 2-9)
+  LOV-2025-12-22-124: § 2 femte ledd tredje punktum skal lyde: (§ 2 has no ledd 5)
+  LOV-2025-12-22-124: § 16-1 første ledd nytt tredje punktum skal lyde: (no § 16-1)
+  LOV-2025-12-22-124: I § 41 Endringer i tvangsfullbyrdelsesloven skal tvangsfullbyrdelsesloven § 2-15 tredje ledd passusen «§§ 7-23, 7-24 og 7-27» erstattes av passusen «§§ 7-23 og 7-27». (not understood)
+  LOV-2025-12-22-124: I § 42 nr. 20 om lov 8. april 1981 nr. 7 om barn og foreldre skal ny endring lyde: (not understood)
+  LOV-2025-12-22-124: I § 42 nr. 23 om endringer i dekningsloven skal nye endringer lyde: (not understood)
+  LOV-2025-12-22-124: I § 42 nr. 39 om endringer i bidragsinnkrevingsloven skal nye endringer lyde: (not understood)
+  LOV-2025-12-22-124: I § 42 nr. 44 om endringer i skattebetalingsloven skal nye endringer lyde: (not understood)
 
 Prop. 37 L (2024–2025), Innst. 177 L (2024–2025), Lovvedtak 43 (2024–2025). Stortingets første og andre gangs behandling hhv. 1. og 8. april 2025. Fremmet av Finansdepartementet.
 Følgende lover oppheves:
@@ -93,6 +106,7 @@ Innkrevingsmyndigheten utøver myndighet etter denne loven i første instans. De
 Loven gjelder i Norge, herunder Svalbard og Jan Mayen.
 Departementet kan i forskrift fastsette hvilke krav Innkrevingsmyndigheten skal kreve inn.
 Loven gjelder med de begrensninger som er anerkjent i folkeretten eller følger av overenskomst med fremmed stat.
+[usikker: LOV-2025-12-22-124]
 
 § 3. Utøvelse av kreditorposisjon
 Innkrevingsmyndigheten ivaretar rollen som kreditor for de krav den har til innkreving.
@@ -219,7 +233,7 @@ Forvaltningsloven § 17 andre og tredje ledd og § 35 andre til fjerde ledd gjel
 § 23. Utlegg
 Innkrevingsmyndigheten kan beslutte utlegg for krav som den har til innkreving, og som det foreligger tvangsgrunnlag for. Tvangsfullbyrdelsesloven § 7-2 første ledd bokstav f gjelder ikke. Innkrevingsmyndigheten kan ta med flere krav mot skyldneren i samme beslutning.
 Beslutning om utlegg kan gå ut på at det etableres utleggspant, at krav skal dekkes ved utleggstrekk, eller at innkrevingsforsøket avsluttes med en beslutning om intet til utlegg. En beslutning om at et krav skal dekkes ved utleggstrekk, skjer ved at det etableres utleggstrekk for kravet, eller, dersom det allerede foreligger utleggstrekk mot skyldneren, ved at kravet meldes inn i trekket, jf. dekningsloven § 2-8.
-Tvangsfullbyrdelsesloven §§ 1-5 til 1-10, kapittel 4, § 5-9, § 5-10, § 5-15, § 7-9 fjerde til sjette ledd, §§ 7-11 til 7-19, § 7-23, § 7-25, § 7-26 første og andre ledd, § 7-27 første punktum og § 7-28 gjelder ved Innkrevingsmyndighetens behandling av saker om utlegg. Ved klage gjelder også tvangsfullbyrdelsesloven § 2-7, § 5-15 og § 7-24. Klagen kan settes frem fra varsel er gitt etter § 25.
+Tvangsfullbyrdelsesloven §§ 1-5 til 1-10, kapittel 4, § 5-9, § 5-10, § 5-15, § 7-9 fjerde til sjette ledd, §§ 7-11 til 7-19, § 7-23, § 7-25, § 7-26 første og andre ledd, § 7-27 første punktum og § 7-28 gjelder ved Innkrevingsmyndighetens behandling av saker om utlegg. Ved klage gjelder også tvangsfullbyrdelsesloven § 2-7, § 5-16 og § 7-24. Klagen kan settes frem fra varsel er gitt etter § 25.
 Forvaltningsloven § 17 andre og tredje ledd gjelder ikke ved behandling av saker om utlegg.
 Departementet kan i forskrift fastsette gebyr som Innkrevingsmyndigheten kan kreve av skyldneren når den sender varsel om utlegg eller treffer beslutning om utlegg. Gebyret er tvangsgrunnlag for utlegg og legges til kravet ved innkrevingen. Avgjørelse om gebyr har tvangskraft. Skyldnerens plikt til å betale gebyret bortfaller dersom utlegget kjennes ugyldig eller tvangsgrunnlaget oppheves.
 
@@ -243,6 +257,7 @@ Innkrevingsmyndigheten kan treffe beslutning som nevnt i §§ 22, 23 og 24 når 
 Vesentlige opplysninger av betydning for beslutningen skal nedtegnes, og beslutningen skal grunngis. En beslutning om utleggstrekk skal inneholde en nøyaktig beregning av krav med eventuelle sakskostnader og renter frem til utleggsdagen og nøyaktige opplysninger om beregningen av renter fra utleggsdagen. Prioritet etter dekningsloven § 2-8 skal fastsettes. Dersom det ikke allerede løper utleggstrekk mot skyldneren, skal trekkets størrelse og hvem som er trekkpliktig, fastsettes. Departementet kan i forskrift gi nærmere regler om hva som skal nedtegnes, og krav til begrunnelse.
 Den som har krav på varsel etter § 25 første ledd, skal underrettes om beslutningen. I tilfeller der det blir etablert utleggstrekk, skal skyldneren gjøres oppmerksom på at det vil bli registrert i Løsøreregisteret at utleggstrekk er etablert. Ved etablering av utleggstrekk skal den trekkpliktige underrettes om plikten til å foreta og innbetale trekk og om hvordan den trekkpliktige må innhente nærmere opplysninger. § 25 tredje ledd første punktum gjelder tilsvarende.
 Den som har klageadgang etter §§ 21 til 24, kan uten hinder av taushetsplikt gis innsyn i dokumenter eller deler av dokumenter i saken som er nødvendig for å ivareta sine interesser. Begrensningen som nevnt i forvaltningsloven §§ 18 og 19 gjelder likevel.
+[usikker: LOV-2025-12-22-124]
 
 § 27. Utleggstrekk for bidragsforpliktelser
 Utleggstrekk kan besluttes for uforfalte bidragsforpliktelser når skyldneren har misligholdt sin bidragsplikt og ikke stiller sikkerhet. §§ 23, 25 og 26 gjelder tilsvarende. Hvor bidragsforpliktelser allerede deltar i et utleggstrekk, kan departementet i forskrift gi regler om at tvangsfullbyrdelsesloven §§ 4-4 og 4-18, og denne lov §§ 25 og 26, ikke skal gjelde ved innmelding av ytterligere bidragsforpliktelser i trekket.
@@ -257,44 +272,10 @@ Innkrevingsmyndigheten mottar innbetaling av utleggstrekk fra den trekkpliktige 
 Departementet kan i forskrift fastsette en nedre grense for hvor små beløp som utbetales, hvordan krav kan legges sammen ved beregningen, og hvordan slike beløp skal behandles.
 Dersom Innkrevingsmyndigheten beslutter avregning mens det løper utleggstrekk, dekkes avregningsbeløpet av trekket.
 
-§ 30. Den trekkpliktiges oppgaver
-Den trekkpliktige skal foreta trekk i samsvar med beskjed fra Innkrevingsmyndigheten om trekkpålegget. Den trekkpliktige kan pålegges å innhente opplysninger om trekket og betalingen av det. Departementet kan i forskrift gi nærmere regler om plikten til å innhente opplysninger.
-Den trekkpliktige skal betale trekkbeløpet senest første virkedag etter utbetalingen til skyldneren såfremt ikke Innkrevingsmyndigheten har fastsatt et annet forfallstidspunkt. Departementet kan i forskrift fastsette avvikende regler for når trekkpliktige skal betale trekkbeløpet.
-Trekkpliktige som har trekkplikt etter skattebetalingsloven § 5-4, skal ukrevet levere opplysninger om utleggstrekk, herunder tidspunktet trekket ble foretatt i skyldnerens lønn mv., for hver kalendermåned etter reglene i a-opplysningsloven. Departementet kan i forskrift gi nærmere regler om levering av opplysninger om utleggstrekk, herunder fastsette unntak og avvikende regler for enkelte trekkpliktige. Departementet kan i forskrift også gi regler for hvordan trekkpliktige som ikke har trekkplikt etter skattebetalingsloven § 5-4, skal levere opplysninger om utleggstrekk.
-Dersom skyldneren ikke lenger har krav på lønn eller annen utbetaling fra den trekkpliktige, skal den trekkpliktige underrette Innkrevingsmyndigheten. Den trekkpliktige trenger ikke å underrette Innkrevingsmyndigheten dersom inntektsbortfallet skyldes et forhold som er rapportert i samsvar med a-opplysningsloven.
-
-§ 31. Den trekkpliktiges ansvar
-Dersom et trekkpålegg ikke blir etterkommet eller beløp som er trukket, ikke blir betalt, er den trekkpliktige ansvarlig for beløpet. Departementet kan i forskrift fastsette at den trekkpliktige skal betale rente av trekkbeløp som ikke betales innen forfallstidspunktet etter § 30 andre ledd, og gi regler om fordeling av rentene.
-Den som ikke har overholdt sin opplysningsplikt etter a-opplysningsloven, kan pålegges av Innkrevingsmyndigheten å erstatte det beløpet som kunne vært trukket dersom opplysningsplikten var overholdt. Ved fastsetting av ansvaret skal det legges til grunn at utleggstrekk ville blitt satt i verk 14 dager etter tjenesteforholdets begynnelse med 20 prosent av trekkgrunnlaget. Ansvarskravet forfaller tre uker etter at vedtak om ansvar er sendt.
-Unnlatelse av å foreta trekk eller å gi pliktige opplysninger medfører ikke ansvar når det godtgjøres at forholdet ikke skyldes forsømmelse eller mangel på tilbørlig aktsomhet fra den trekkpliktige eller noen i dennes tjeneste.
-Ansvar etter denne paragrafen er tvangsgrunnlag for utlegg.
-Foreldelsesloven §§ 9 og 11 gjelder tilsvarende for ansvarskravet.
-
-§ 32. Kreditors opplysningsplikt
-Kreditoren plikter å informere Innkrevingsmyndigheten om endringer i kravsforholdet, herunder om forhold som nevnt i tvangsfullbyrdelsesloven § 7-25 og om overdragelse av kravet.
-Dersom det er gått mer enn ett år siden kravet ble besluttet dekket ved trekk, og kreditoren verken har informert om endringer i kravsforholdet eller mottatt utbetaling i løpet av det siste året, må kreditoren bekrefte at kravet fortsatt består før vedkommende mottar utbetaling. Dersom Innkrevingsmyndigheten mottar en innbetaling som kreditoren skal ta del i, gis kreditoren en frist for å bekrefte kravet. Hvis kravet ikke blir bekreftet innen fristen, tilfaller vedkommendes del øvrige kreditorer. Kreditoren tar ikke del i senere innbetalinger før kravet er bekreftet.
-Selv om trekket har opphørt, gjelder opplysningsplikten fortsatt så lenge Innkrevingsmyndigheten krever inn et ansvarskrav etter § 31.
-
-§ 33. Endring av trekk og skifte av trekkpliktig
-Ved endring av utleggstrekk og skifte av trekkpliktig gjelder tvangsfullbyrdelsesloven §§ 7-21 og 7-22.
-Der Innkrevingsmyndigheten treffer avgjørelse om endring av utleggstrekket, gjelder saksbehandlingsreglene i § 26.
-
-§ 34. Trekkets frigjørende virkning
-Utleggstrekk som er foretatt i en utbetaling til skyldneren, har frigjørende virkning for skyldneren. Dette gjelder selv om den trekkpliktige ikke betaler trekket videre til Innkrevingsmyndigheten.
-Departementet kan i forskrift gi nærmere regler om godskrivingen, herunder om fra hvilket tidspunkt skyldneren skal godskrives beløpet. Departementet kan i forskrift også gi regler om at Innkrevingsmyndigheten kan fastsette at trekket i særlige tilfeller ikke skal ha frigjørende virkning for skyldneren.
-
-§ 35. Registrering av utleggstrekk og opphør av utleggstrekk
-Når det etableres utleggstrekk overfor en skyldner, skal Innkrevingsmyndigheten sørge for at trekket registreres i Løsøreregisteret. Dette gjelder ikke trekk som bare dekker uforfalte bidragsforpliktelser.
-Når et utleggstrekk opphører, skal Innkrevingsmyndigheten sørge for at registreringen i Løsøreregisteret slettes. Det samme gjelder der det bare gjenstår uforfalte bidragsforpliktelser i trekket.
-Når et utleggstrekk opphører etter tvangsfullbyrdelsesloven § 7-28 andre ledd, skal Innkrevingsmyndigheten underrette kreditorene og skyldneren om opphøret.
-
 Kapittel 8. Rettergang og straff
 
-§ 36. Rettergang
-Staten er part i saker som gjelder innkreving av krav til det offentlige etter denne loven. Med mindre annet er bestemt, utøver Innkrevingsmyndigheten partsstillingen i saker for domstolene og de alminnelige namsmyndighetene.
-En privat kreditor er part i saker som gjelder innkreving av krav for denne. Med mindre annet er bestemt, utøver Innkrevingsmyndigheten partsstillingen i saker for domstolene og de alminnelige namsmyndighetene. Innkrevingsmyndigheten kan ikke gi avkall på krav uten den private kreditorens samtykke.
-Departementet kan fastsette i forskrift hvilke saker utøvelsen av partsstillingen omfatter, og at partsstillingen skal utøves av andre offentlige myndigheter.
-Endelig rettsavgjørelse og forlik i saker med flere skattekreditorer er bindende for alle skattekreditorene.
+§ 36. Forskrifter
+Departementet gir forskrifter om gjennomføringen av bestemmelsene i loven her.
 
 § 37. Frist for prøving av kravet
 Når det er fastsatt frist for å reise søksmål om fastsettingen av kravet, og fristen er utløpt, kan ikke kravet kreves prøvd i klagesak for domstolen om tvangsfullbyrdelse, midlertidig sikring, avregning og motregning. Kravet kan likevel kreves prøvd inntil tre måneder etter første beslutning av et innkrevingstiltak som nevnt i første punktum, dersom klagen på tiltaket settes frem innenfor gjeldende klagefrister.

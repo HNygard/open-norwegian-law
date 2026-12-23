@@ -2,13 +2,13 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-1999-01-29-6
 Kunngjort: 1999-01-29
 Siste endring: 2026-06-19
-Endringslover: LOV-1999-12-22-102, LOV-2000-07-07-71, LOV-2002-08-30-67, LOV-2002-12-20-108, LOV-2003-09-05-91, LOV-2003-09-05-92, LOV-2003-12-12-114, LOV-2003-12-19-120, LOV-2007-01-26-3, LOV-2013-02-08-7, LOV-2013-06-14-41, LOV-2017-06-21-101, LOV-2018-06-22-83, LOV-2020-04-17-27, LOV-2021-05-28-47, LOV-2025-06-20-81, LOV-2026-06-19-48
+Endringslover: LOV-1999-12-22-102, LOV-2000-07-07-71, LOV-2002-08-30-67, LOV-2002-12-20-108, LOV-2003-09-05-91, LOV-2003-09-05-92, LOV-2003-12-12-114, LOV-2003-12-19-120, LOV-2007-01-26-3, LOV-2013-02-08-7, LOV-2013-06-14-41, LOV-2017-06-21-101, LOV-2018-06-22-83, LOV-2020-04-17-27, LOV-2021-05-28-47, LOV-2023-06-02-22, LOV-2025-06-20-81, LOV-2026-06-19-48
 
 ---
 
 Lov 29. januar 1999 nr. 6 om interkommunale selskaper (IKS-loven)
 
-IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 17 endringer er ikke satt inn:
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-12-114: § 40 andre ledd oppheves. (ledd 4 became 4, not 3)
@@ -22,6 +22,10 @@ IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2021-05-28-47: Nåværende tredje og fjerde ledd blir fjerde og nytt femte ledd. (ledd 4 became 6, not 5)
   LOV-2021-05-28-47: § 12 nytt femte ledd skal lyde: (ledd 4 became 6, not 5)
   LOV-2021-05-28-47: Nåværende fjerde til syvende ledd blir femte til nytt åttende ledd. (not understood)
+  LOV-2023-06-02-22: § 8 andre til femte ledd skal lyde: (§ 8 has no ledd 4)
+  LOV-2023-06-02-22: § 8 andre til femte ledd skal lyde: (§ 8 has no ledd 4)
+  LOV-2023-06-02-22: § 8 andre til femte ledd skal lyde: (§ 8 has no ledd 4)
+  LOV-2023-06-02-22: § 8 andre til femte ledd skal lyde: (§ 8 has no ledd 4)
 
 Ot.prp.nr.53 (1997–1998), Innst.O.nr.14 (1998–1999), Besl.O.nr.7, Besl.L.nr.1 (1998–1999), Besl.O.nr.26 (1998–1999). Odels- og lagtingsvedtak hhv. 23. november og 3. desember og 14. og 17. desember 1998. Fremmet av Kommunal- og regionaldepartementet.
 § 1. Lovens virkeområde
@@ -39,14 +43,14 @@ En deltaker som helt eller delvis har dekket en fordring på selskapet, kan stra
 For interkommunalt selskap skal det opprettes en skriftlig selskapsavtale. For de enkelte deltakere skal kommunestyret eller fylkestinget selv vedta avtalen. For deltaker som er interkommunalt selskap, vedtas selskapsavtalen av representantskapet. Vedtaket krever tilslutning fra samtlige medlemmer av representantskapet med mindre annet er fastsatt i selskapsavtalen for det deltakende selskap.
 Endringer i selskapsavtalen som gjelder forhold som omtalt i tredje ledd, skal skje på samme måte. Andre endringer vedtas av representantskapet med tilslutning fra minst to tredeler av de avgitte stemmer med mindre det er avtalt at også slike endringer skal vedtas i samsvar med regelen i første punktum.
 Selskapsavtalen skal i det minste angi følgende:
-  1) selskapets firma;
-  2) angivelse av deltakerne;
-  3) selskapets formål;
-  4) den kommune der selskapet har sitt hovedkontor;
-  5) antall styremedlemmer;
-  6) deltakernes innskuddsplikt og plikt til å foreta andre ytelser overfor selskapet;
-  7) den enkelte deltakers eierandel i selskapet og den enkelte deltakers ansvarsandel i selskapet dersom denne avviker fra eierandelen;
-  8) antall medlemmer av representantskapet og hvor mange medlemmer den enkelte deltaker oppnevner;
+  1) selskapets foretaksnavn
+  2) angivelse av deltakerne
+  3) selskapets formål
+  4) den kommunen der selskapet har sitt hovedkontor
+  5) antallet eller laveste og høyeste antall styremedlemmer
+  6) deltakernes innskuddsplikt og plikt til å foreta andre ytelser overfor selskapet
+  7) den enkelte deltakers eierandel i selskapet og den enkelte deltakers ansvarsandel i selskapet dersom denne avviker fra eierandelen
+  8) antall medlemmer av representantskapet og hvor mange medlemmer den enkelte deltaker oppnevner
   9) annet som etter lov skal fastsettes i selskapsavtalen.
 
 § 5. Deltakernes innskuddsplikt
@@ -54,19 +58,25 @@ Den enkelte deltaker plikter ikke å gjøre innskudd i selskapet i større utstr
 Når ikke annet er avtalt, forfaller forpliktelser til å yte innskudd straks.
 
 § 6. Representantskapet og dets sammensetning
-Selskapet skal ha et representantskap hvor samtlige deltakere er representert med minst én representant. Vedkommende kommunestyre eller fylkesting oppnevner selv sine representanter. Er et interkommunalt selskap deltaker, oppnevner selskapets representantskap dets representanter. Det skal oppnevnes minst like mange varamedlemmer som faste medlemmer. Hvis ikke annet er fastsatt i selskapsavtalen, velger representantskapet selv sin leder og nestleder.
-Kommunestyret eller fylkestinget bestemmer selv om dets representanter skal velges ved forholdsvalg eller flertallsvalg.
+Selskapet skal ha et representantskap hvor samtlige deltakere er representert med minst én representant. Vedkommende kommunestyre eller fylkesting oppnevner selv sine representanter. Er et interkommunalt selskap deltaker, oppnevner selskapets representantskap dets representanter. Det skal oppnevnes minst to varamedlemmer for hvert faste medlem. Hvis ikke annet er fastsatt i selskapsavtalen, velger representantskapet selv sin leder og nestleder. Godtgjøringen til lederen og nestlederen fastsettes av representantskapet selv.
+Kommunestyret eller fylkestinget bestemmer selv om dets representanter skal velges ved forholdsvalg, avtalevalg eller flertallsvalg. Det samme gjelder når representantskapet i et interkommunalt selskap skal velge sine representanter.
 Daglig leder kan ikke velges til medlem av representantskapet.
 Representantskapets medlemmer velges for fire år om ikke annet er fastsatt i selskapsavtalen. Den enkelte deltaker kan foreta nyvalg av sine representantskapsmedlemmer i valgperioden. Nyvalg skjer for den gjenværende del av valgperioden.
 
 § 7. Representantskapets myndighet
-Deltakerne utøver sin myndighet i selskapet gjennom representantskapet. Representantskapet er selskapets øverste myndighet og behandler selskapets regnskap, budsjett og økonomiplan og andre saker som etter loven eller selskapsavtalen skal behandles i representantskapet.
+Deltakerne utøver sin myndighet i selskapet gjennom representantskapet. Representantskapet er selskapets øverste myndighet og behandler selskapets økonomiplan, årsbudsjett, årsregnskap og årsberetning og andre saker som etter loven eller selskapsavtalen skal behandles i representantskapet.
 Det kan fastsettes i selskapsavtalen at visse arter saker som ellers vil høre under styret, jf. § 13, må godkjennes av representantskapet. Slik bestemmelse kan bare gjøres gjeldende overfor en tredjeperson når bestemmelsen er registrert i Foretaksregisteret, eller når tredjepersonen kjente eller burde kjent bestemmelsen.
 
 § 8. Innkalling til møte i representantskapet
 Representantskapets leder innkaller til møte i representantskapet når det er nødvendig for behandling av en sak som etter loven her eller selskapsavtalen skal behandles av representantskapet, og når det ellers er nødvendig for behandling av en bestemt sak. Representantskapets leder plikter å innkalle representantskapet til møte når styret, revisor, minst en av deltakerne eller minst en tredel av representantskapets medlemmer krever det for behandling av en bestemt angitt sak.
 Innkalling til representantskapsmøte skal skje med minst fire ukers varsel og skal inneholde sakliste. De enkelte deltakere skal med samme frist varsles om innkallingen og saklisten.
 Representantskapets leder kan innkalle representantskapet med kortere frist i tilfeller hvor dette er påtrengende nødvendig.
+[usikker: LOV-2023-06-02-22]
+
+§ 8 a. Møte i representantskapet
+Reglene om møteoffentlighet i kommuneloven §§ 11-5 og 11-6 gjelder tilsvarende for representantskapsmøter i interkommunale selskaper som er omfattet av offentleglova. Hvis det blir vedtatt at et møte skal lukkes ved behandlingen av en sak, skal hjemmelen for lukkingen tas inn i protokollen.
+Representantskapet kan treffe vedtak om at møter kan gjennomføres som fjernmøter. Fjernmøter innebærer at deltakerne ikke sitter i samme lokale, men at de via tekniske hjelpemidler likevel kan se, høre og kommunisere med hverandre. Kravene som ellers gjelder for representantskapsmøte, gjelder også for fjernmøter.
+§ 9 fjerde og åttande ledd blir oppheva. Noverande femte til sjuande ledd blir fjerde til sjette ledd.
 
 § 9. Saksbehandlingen i representantskapet
 Hver representant har én stemme med mindre annet er fastsatt i selskapsavtalen. Representantskapet er beslutningsdyktig når minst halvdelen av medlemmene er til stede, og disse representerer minst to tredeler av stemmene.
@@ -79,8 +89,12 @@ Om ikke representantskapet for den enkelte sak bestemmer noe annet, har styrets 
 Møtelederen skal sørge for at det føres protokoll fra møtet. Protokollen underskrives av møtelederen og to av representantskapets medlemmer som velges ved møtets begynnelse. Medlemmene kan benytte elektronisk signatur for å signere protokollen. Styrets medlemmer og daglig leder har rett til å få sitt syn på en sak innført i protokollen.
 Møtelederen skal sørge for at det føres protokoll fra møtet. Protokollen underskrives av møtelederen og to av representantskapets medlemmer som velges ved møtets begynnelse. Styrets medlemmer og daglig leder har rett til å få sitt syn på en sak innført i protokollen.
 
+§ 9 a. Protokoll
+Møtelederen skal sørge for at det føres protokoll fra møtet. Protokollen skal underskrives av møtelederen og to av representantskapets medlemmer som velges ved møtets begynnelse. Medlemmene kan benytte elektronisk signatur for å signere protokollen. Styrets medlemmer og daglig leder har rett til å få sitt syn på en sak innført i protokollen.
+Med unntak av delene som er unntatt fra offentlighet, skal protokoller fra møter i representantskapet i interkommunale selskaper som er omfattet av offentleglova, være tilgjengelige for allmennheten.
+
 § 10. Styret og styrets sammensetning
-Selskapet skal ha et styre på minst tre medlemmer. Dersom de ansatte skal velge styremedlemmer etter åttende eller niende ledd i paragrafen her, skal styret ha minst fem medlemmer. Dersom de ansatte skal velge styremedlemmer etter tiende ledd i paragrafen her, skal styret ha minst syv medlemmer. Reglene i aksjeloven § 20-6 om representasjon av begge kjønn i styret gjelder tilsvarende.
+Selskapet skal ha et styre på minst tre medlemmer. Dersom de ansatte skal velge styremedlemmer etter åttende eller niende ledd i paragrafen her, skal styret ha minst fem medlemmer. Dersom de ansatte skal velge styremedlemmer etter tiende ledd i paragrafen her, skal styret ha minst syv medlemmer. Dersom selskapsavtalen angir laveste og høyeste antall styremedlemmer, bestemmer representantskapet antallet styremedlemmer innenfor intervallet, jf. § 4 nr. 5. Reglene i aksjeloven § 20-6 om representasjon av begge kjønn i styret gjelder tilsvarende. Representantskapet fastsetter selv godtgjøringen til styremedlemmene.
 Styremedlemmene velges av representantskapet med de unntak som er nevnt i denne paragrafen. Representantskapet kan når som helst fjerne et styremedlem som det selv har valgt.
 Representantskapet velger styrets leder og nestleder med mindre det er fastsatt i selskapsavtalen at valget foretas av styret selv.
 Daglig leder eller representantskapsmedlem kan ikke være medlem av styret.
@@ -100,12 +114,16 @@ Styrets leder innkaller til styremøte. Innkallingen skal skje med rimelig varse
 § 12. Saksbehandlingen i styret
 Styret er beslutningsdyktig når minst halvparten av medlemmene er tilstede.
 Styremøtet ledes av leder eller, i dennes fravær, av nestleder. Dersom ingen av disse er til stede, velges en møteleder.
-Som styrets beslutning gjelder det som flertallet av de møtende har stemt for dersom ikke annet er fastsatt i selskapsavtalen. De som stemmer for et forslag, må likevel utgjøre mer enn en tredel av samtlige styremedlemmer for at forslaget skal anses som vedtatt. Ved stemmelikhet er møtelederens stemme avgjørende.
+Styret kan treffe vedtak om at møter kan gjennomføres som fjernmøter i samsvar med reglene i § 8 a andre ledd. Kravene som ellers gjelder for styremøter, gjelder også for fjernmøter.
 Det skal føres protokoll fra møtet. Protokollen skal underskrives av samtlige tilstedeværende styremedlemmer. Styremedlem eller daglig leder som er uenig i styrets beslutning, kan kreve å få sin oppfatning innført i protokollen.
 [usikker: LOV-2021-05-28-47]
 
 § 13. Styrets myndighet
-Forvaltningen av selskapet hører under styret, som har ansvar for en tilfredsstillende organisasjon av selskapets virksomhet. Styret skal påse at virksomheten drives i samsvar med selskapets formål, selskapsavtalen, selskapets årsbudsjett og andre vedtak og retningslinjer fastsatt av representantskapet, og skal sørge for at bokføringen og formuesforvaltningen er gjenstand for betryggende kontroll.
+Forvaltningen av selskapet hører under styret. Styret skal
+  1) sørge for en forsvarlig organisering av selskapets virksomhet
+  2) se til at virksomheten drives i samsvar med selskapets formål, selskapsavtalen, selskapets økonomiplan og årsbudsjett og andre vedtak og retningslinjer fastsatt av representantskapet
+  3) holde seg orientert om selskapets økonomiske stilling
+  4) se til at selskapets virksomhet, regnskap og formuesforvaltning er gjenstand for betryggende kontroll.
 Styret skal føre tilsyn med daglig leders ledelse av virksomheten.
 
 § 14. Daglig leder
@@ -129,29 +147,47 @@ Daglig leder representerer selskapet utad i saker som faller inn under dennes my
 Bestemmelse om signaturrett som nevnt i § 16 annet ledd kan bare gjøres gjeldende overfor en tredjeperson når opplysning om beslutningen er registrert i Foretaksregisteret eller når tredjepersonen kjente eller burde kjent begrensningen.
 Har noen som representerer selskapet utad ved handling på vegne av selskapet overskredet sin myndighet, er handlingen ikke bindende for selskapet dersom medkontrahenten innså eller burde innsett at myndigheten ble overskredet, og det derfor ville stride mot redelighet og god tro å gjøre rett etter handlingen gjeldende.
 
-§ 18. Årsbudsjettet
-Representantskapet skal vedta selskapets budsjett for kommende kalenderår.
-Årsbudsjettet skal settes opp slik at det gir et realistisk bilde av virksomheten og det forventede økonomiske resultat av driften.
-Departementet kan i forskrift gi nærmere regler om årsbudsjettet for interkommunale selskaper, herunder om dekking av tidligere års underskudd, og om delegasjon av representantskapets myndighet i budsjettsaker.
+§ 18. Økonomiplan og årsbudsjett
+Representantskapet skal selv vedta selskapets økonomiplan for de fire neste årene og selskapets årsbudsjett for det kommende året. Vedtaket skal treffes før årsskiftet.
 
-§ 19. Budsjettavvik
-Er det grunn til å anta at det blir vesentlig svikt i inntektene eller en vesentlig økning i utgiftene i forhold til budsjettet, skal selskapets styre straks gi melding om forholdet til representantskapets medlemmer. Representantskapets leder skal sørge for at det avholdes møte i representantskapet til behandling av saken. På møtet skal styret redegjøre for grunnen til budsjettavviket og legge frem forslag til revidert budsjett.
+§ 19. Årsbudsjettets bindende virkning. Vesentlige budsjettavvik
+Årsbudsjettet er bindende for representantskapet og underordnete organer. Dette gjelder likevel ikke for utbetalinger som selskapet har en rettslig plikt til å foreta. Første punktum er heller ikke til hinder for at representantskapet kan gi et underordnet organ myndighet til å avgjøre at deler av en bevilgning til drift skal benyttes til å finansiere investeringer. Styret fastsetter den nærmere fordelingen av de økonomiske rammene i årsbudsjettet.
+Hvis utviklingen tilsier at inntektene eller kostnadene vil avvike vesentlig sammenholdt med årsbudsjettet, skal styret straks gi melding til representantskapet. Styret skal deretter legge frem et forslag til endringer i årsbudsjettet. Forslaget skal behandles av representantskapet.
 
-§ 20. Økonomiplan
-Representantskapet skal en gang i året vedta selskapets økonomiplan. Den skal legges til grunn ved selskapets budsjettarbeid og øvrige planleggingsarbeid. Økonomiplanen skal omfatte de fire neste budsjettår og gi en realistisk oversikt over sannsynlige inntekter, forventede utgifter og prioriterte oppgaver, herunder investeringsplaner og finansieringen av disse i denne perioden. I økonomiplanen skal det inngå en oversikt over selskapets samlede gjeldsbyrde og utgifter til renter og avdrag i planperioden.
+§ 20. Innholdet i økonomiplanen og årsbudsjettet
+Økonomiplanen skal vise hvordan selskapets formål og strategier for selskapet skal følges opp.
+Økonomiplanen og årsbudsjettet skal vise
+  1) selskapets prioriteringer og økonomiske rammer for virksomheten
+  2) målene og premissene som økonomiplanen og årsbudsjettet bygger på
+  3) utviklingen i selskapets økonomi og utviklingen i gjeld og andre vesentlige langsiktige forpliktelser.
+Vedtaket om årsbudsjett skal angi hvor mye lån som skal tas opp i budsjettåret.
+Økonomiplanen og årsbudsjettet skal
+  1) være realistiske, fullstendige og oversiktlige
+  2) settes opp i balanse slik at all bruk av midler i budsjettåret har dekning i årets tilgang på midler
+  3) dekke inn negativ egenkapital i årsregnskapet etter § 27 femte ledd tredje punktum.
+Økonomiplanen, årsbudsjettet og årsregnskapet skal stilles opp på samme måte.
+Departementet kan gi forskrift om innholdet i økonomiplanen og årsbudsjettet og om innholdet i kravet om budsjettbalanse.
 
 § 21. Realiserte verdier
 Midler som innkommer ved salg av eiendeler som nevnt i § 25, kan ikke brukes til å dekke løpende utgifter.
 
-§ 22. Lån, garantier og finansiell risiko
-Selskapet kan bare ta opp lån dersom dette er fastsatt i selskapsavtalen. Dersom selskapet skal kunne ta opp lån, skal avtalen inneholde et tak for selskapets samlede låneopptak.
-Selskapet kan ta opp lån for å finansiere investeringer i bygninger, anlegg og varige driftsmidler til eget bruk, og for å konvertere eldre lånegjeld. Det kan ikke tas opp lån etter første punktum for den delen av anskaffelseskost som tilsvarer rett til kompensasjon for merverdiavgift etter lov 12. desember 2003 nr. 108 om kompensasjon av merverdiavgift for kommuner, fylkeskommuner mv. Selskapet kan ta opp likviditetslån eller inngå avtale om likviditetstrekkrettighet.
-Dersom en av deltakerne er underlagt reglene i kommuneloven kapittel 28, skal selskapets vedtak om opptak av lån eller vedtak om langsiktig avtale om leie av bygninger, anlegg og varige driftsmidler som kan påføre selskapet utgifter utover de fire neste budsjettår, godkjennes av departementet.
-Selskapets samlede lånegjeld etter andre ledd første punktum skal avdras med like årlige avdrag. Gjenstående løpetid for selskapets samlede gjeldsbyrde kan ikke overstige den veide levetiden for selskapets anleggsmidler ved siste årsskifte.
-Selskapets likviditetslån eller benyttet trekkrettighet etter andre ledd tredje punktum skal være gjort opp senest når årsregnskapet fastsettes. Foreligger det regnskapsunderskudd som etter økonomiplanen skal dekkes over flere år, kan løpetiden for likviditetslånet forlenges tilsvarende inndekningsperioden.
-Selskapet kan ikke stille garanti eller pantsette sine eiendeler til sikkerhet for andres økonomiske forpliktelser.
-Selskapet skal forvalte sine midler slik at tilfredsstillende avkastning kan oppnås, uten at det innebærer vesentlig finansiell risiko, og under hensyn til at selskapet skal ha midler til å dekke sine betalingsforpliktelser ved forfall.
-Avtale i strid med bestemmelsene i første, tredje og sjette ledd er ugyldig.
+§ 22. Lån og avdrag på lån
+Selskapet kan bare ta opp lån dersom dette er fastsatt i selskapsavtalen. Dersom selskapet skal kunne ta opp lån, skal avtalen inneholde et tak for selskapets samlede låneopptak. En avtale som er inngått i strid med første eller andre punktum er ugyldig.
+Selskapet kan ta opp lån for å finansiere investeringer i varige driftsmidler som skal eies av selskapet selv. Det kan ikke tas opp lån for den delen av anskaffelseskost som blir kompensert etter merverdiavgiftskompensasjonsloven.
+Selskapet kan ta opp lån for å finansiere kjøp av alle aksjene i et eiendomsselskap som skal eies av selskapet selv, hvis eiendomsselskapet ikke har
+  1) annen virksomhet enn å eie fast eiendom og å drifte denne
+  2) vesentlige forpliktelser som gjelder annet enn eiendommen
+  3) andre ansatte enn daglig leder.
+Selskapet kan inngå avtale om driftskreditt eller ta opp likviditetslån.
+Eksisterende lån kan refinansieres.
+Selskapets samlede lånegjeld til formål som nevnt i andre og tredje ledd skal avdras årlig. Avdragene skal samlet være minst lik størrelsen på selskapets avskrivninger i regnskapsåret, justert for forholdet mellom størrelsen på lånegjelden og størrelsen på selskapets avskrivbare anleggsmidler. Justeringen etter andre punktum skal gjøres ut fra lånegjeldens og anleggsmidlenes bokførte verdi ved inngangen av regnskapsåret. Departementet kan gi forskrift om nedbetaling av lån og om beregning av minimumsavdraget.
+
+§ 22 a. Godkjenning av vedtak om lån og leieavtaler
+Dersom en av deltakerne er registrert i ROBEK etter kommuneloven § 28-1, er selskapets vedtak om å ta opp lån ikke gyldig før det er godkjent av departementet. Det samme gjelder for vedtak om å inngå en avtale om leie av varige driftsmidler hvor leieavtalen kan påføre selskapet utgifter ut over de fire neste budsjettårene. En avtale som er inngått i strid med første eller andre punktum er ugyldig.
+
+§ 22 b. Garantier og finans- og gjeldsforvaltning
+Selskapet kan ikke stille garanti eller pantsette sine eiendeler til sikkerhet for andres økonomiske forpliktelser. En avtale om slik garanti eller pantsettelse er ugyldig.
+Selskapet skal forvalte finansielle midler og gjeld på en måte som ikke innebærer vesentlig finansiell risiko, blant annet slik at betalingsforpliktelser kan innfris ved forfall.
 
 § 23. Utlegg, arrest, konkurs m.v.
 Selskapets eiendeler kan ikke være gjenstand for utlegg eller arrest. Konkurs og rekonstruksjonsforhandling kan ikke åpnes i selskapet.
@@ -173,9 +209,17 @@ For forpliktelser som påhvilte selskapet ved eierskiftet, hefter overdrageren o
 Overdrageren kan skriftlig anmode selskapets kreditorer om å bli fritatt for ansvar. Svarer en kreditor ikke på en slik anmodning innen 3 måneder etter at anmodningen er kommet frem, anses kreditor for å ha fritatt overdrageren for ansvar.
 
 § 27. Selskapets regnskap
-Selskapet har regnskapsplikt etter regnskapsloven. Det kan i selskapsavtalen bestemmes at selskapet i stedet skal avgi regnskap etter kommunale regnskapsprinsipper. Selskapet har bokføringsplikt etter bokføringsloven.
-Regnskapet og årsberetningen fastsettes av representantskapet. Styret fremlegger forslag til årsregnskap og årsberetning.
-Departementet kan i forskrift gi nærmere regler om årsregnskapet for interkommunale selskaper.
+Selskapet har regnskapsplikt etter regnskapsloven. Årsberetningen skal også redegjøre for
+  1) vesentlige beløpsmessige avvik mellom årsbudsjettet og årsregnskapet og vesentlige avvik fra representantskapets premisser for bruken av de økonomiske rammene
+  2) selskapets måloppnåelse og andre ikke-økonomiske forhold som er av vesentlig betydning for deltakerne eller innbyggerne.
+Det kan bestemmes i selskapsavtalen at selskapet i stedet skal utarbeide årsregnskap og årsberetning etter kommuneloven § 14-6 andre til fjerde ledd og § 14-7 andre ledd.
+Selskapet har bokføringsplikt etter bokføringsloven.
+Daglig leder skal utarbeide årsregnskapet senest 22. februar året etter regnskapsåret. Styret skal avlegge årsregnskapet og årsberetningen senest 31. mars. Årsregnskapet og årsberetningen skal revideres av regnskapsrevisor. Revisjonsberetningen skal avgis til representantskapet med kopi til styret senest 15. mai. Styret legger frem forslag til vedtak om årsregnskap og årsberetning for representantskapet.
+Årsregnskapet og årsberetningen skal fastsettes av representantskapet senest 30. juni. Vedtaket skal angi hvordan et overskudd skal disponeres eller negativ egenkapital skal dekkes inn. Negativ egenkapital skal dekkes inn senest det andre året etter at det oppsto.
+Departementet kan i forskrift gi nærmere regler om innholdet i årsregnskapet og årsberetningen. I forskrift kan det også gis nærmere regler om innholdet i plikten til å dekke inn negativ egenkapital.
+§ 30 sjuande og åttande ledd blir oppheva.
+§ 31 femte ledd blir oppheva.
+§ 32 fjerde ledd blir oppheva.
 
 § 28. Selskapets revisjon
 Selskapet skal ha revisor som velges av representantskapet. Revisorloven gjelder ikke.
@@ -208,10 +252,10 @@ Selskapet skal oppløses dersom deltakerantallet blir redusert til én på grunn
 Oppløsning av selskapet må godkjennes av departementet. Departementet kan gi nærmere bestemmelser om gjennomføringen av avviklingen.
 
 § 33. Avviklingsstyre
-Dersom departementet samtykker i oppløsning av selskapet, oppnevner representantskapet straks et avviklingsstyre. Avviklingsstyret velges av representantskapet, men den enkelte deltaker hvis representant ikke har stemt for representantskapets valg av avviklingsstyre, kan innen 14 dager etter valget kreve at valg av avviklingsstyre i stedet foretas av departementet. Selskapets styre trer ut av funksjon når avviklingsstyret er valgt.
+Når det er vedtatt at selskapet skal oppløses i tråd med § 32, skal representantskapet straks oppnevne et avviklingsstyre. Selskapets styre trer ut av funksjon når avviklingsstyret er valgt.
 Avviklingsstyret velges med ubestemt tjenestetid, men med en oppsigelsesfrist på tre måneder eller annen frist som representantskapet eller departementet fastsetter.
 Avviklingsstyret velger selv sin leder og nestleder.
-Straks avviklingsstyret er oppnevnt, plikter det å sende melding om oppløsningsvedtaket og oppnevningen av avviklingsstyre til Foretaksregisteret. Det skal fremgå av meldingen at departementet har godkjent oppløsningen. Foretaksregisteret skal samtidig med at registrering finner sted, kunngjøre beslutningen i Brønnøysundregistrenes elektroniske kunngjøringspublikasjon og varsle selskapets kreditorer om at de må melde seg til selskapet innen seks uker fra kunngjøringen.
+Straks avviklingsstyret er oppnevnt, plikter det å sende melding om oppløsningsvedtaket og oppnevningen av avviklingsstyre til Foretaksregisteret. Foretaksregisteret skal samtidig med at registreringen finner sted, kunngjøre beslutningen i Brønnøysundregistrenes elektroniske kunngjøringspublikasjon og varsle selskapets kreditorer om at de må melde seg til selskapet innen seks uker fra kunngjøringen.
 Avviklingsstyret har myndighet til å foreta de disposisjoner som trengs for å avvikle selskapet.
 Avviklingsstyret representerer selskapet utad.
 Om innkalling og saksbehandlingen i avviklingsstyret gjelder §§ 11 og 12 tilsvarende.
@@ -240,22 +284,6 @@ Erstatningsansvar etter første ledd kan lempes for såvidt dette finnes rimelig
 
 § 39. Ikraftsetting
 Denne lov trer i kraft fra det tidspunkt Kongen bestemmer.
-
-§ 40. Tilpassing av interkommunalt selskap med ubegrenset deltakeransvar til loven
-Interkommunalt selskap som er organisert etter selskapsloven, må innen fire år etter lovens ikrafttredelse være organisert som interkommunalt selskap etter loven her. Bestemmelsen i selskapsloven § 1-1 femte ledd er ikke til hinder for at kommune eller fylkeskommune som ved lovens ikrafttreden var deltaker i selskap etter selskapsloven sammen med andre enn kommuner eller fylkeskommuner, fortsetter deltakerforholdet.
-Interkommunalt selskap som før lovens ikrafttreden er stiftet med eget styre etter kommuneloven § 27 og som er eget rettssubjekt, må innen fire år etter lovens ikrafttreden være organisert som interkommunalt selskap etter loven her.
-Representantskapet eller tilsvarende organ hvor deltakerne utøver sin myndighet i selskapet, kan med flertall av de avgitte stemmer beslutte at selskapet skal organiseres som interkommunalt selskap, samt vedta slike endringer i selskapets vedtekter som er nødvendig for å bringe vedtektene i samsvar med loven.
-Ved omorganisering av interkommunalt selskap etter bestemmelsene i denne paragraf, overføres selskapets eiendeler, rettigheter, herunder offentlige tillatelser m.v., og forpliktelser til det interkommunale selskapet. Fordringshavere og øvrige rettighetshavere kan ikke motsette seg overføringen eller gjøre gjeldende at den utgjør en bortfallsgrunn for rettsforholdet.
-Omregistrering i grunnbok og andre offentlige registre i forbindelse med omorganiseringen skjer ved navneendring.
-[usikker: LOV-2003-12-12-114]
-
-§ 41. Tilpassing av interkommunalt selskap med begrenset deltakeransvar til loven
-Interkommunalt selskap med begrenset ansvar som ikke er organisert som aksjeselskap eller unntatt fra aksjeloven i medhold av § 1-1 tredje ledd nr. 2 og 3, må innen fire år etter lovens ikrafttreden være organisert som aksjeselskap eller som selskap etter loven her.
-Med mindre deltakerne er enige om å organisere selskapet som selskap etter loven her, kan selskapets representantskap eller tilsvarende organ hvor deltakerne utøver sin myndighet i selskapet, med flertall av de avgitte stemmer beslutte at selskapet skal organiseres som aksjeselskap hvor deltakerne får aksjer, samt treffe de vedtak som i denne forbindelse er nødvendig. Aksjekapitalen skal fordeles på deltakerne etter samme forhold som de eier selskapsformuen i det interkommunale selskapet.
-Omorganisering skjer ved vedtektsendring, likevel slik at kravet til revisorerklæring i aksjeloven § 2-9 annet ledd gjelder tilsvarende.
-Ved omorganisering etter bestemmelsene i denne paragraf, overføres selskapets eiendeler, rettigheter, herunder offentlige tillatelser m.v., og forpliktelser til det nye selskapet. Interkommunalt selskap som nevnt i første ledd med eiendomsrett eller bruksrett til vannfallsrettigheter som omfattes av vannfallrettighetsloven, skal ved omorganisering til aksjeselskap likevel være gjenstand for konsesjonsbehandling etter nevnte lov.
-Fordringshavere og øvrige rettighetshavere kan ikke motsette seg overføringen eller gjøre gjeldende at den utgjør en bortfallsgrunn for rettsforholdet.
-Omregistrering i grunnbok og andre offentlige registre i forbindelse med omorganiseringen skjer ved navneendring.
 
 § 42
 § 42. Informasjon om ressursbruk og tjenesteytelser

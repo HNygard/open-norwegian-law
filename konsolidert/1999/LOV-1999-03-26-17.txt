@@ -2,13 +2,13 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-1999-03-26-17
 Kunngjort: 1999-03-26
 Siste endring: 2026-06-12
-Endringslover: LOV-1999-06-25-46, LOV-2000-04-28-34, LOV-2001-05-11-19, LOV-2001-12-14-98, LOV-2003-06-06-39, LOV-2005-06-03-33, LOV-2005-06-10-40, LOV-2006-06-16-34, LOV-2007-01-26-3, LOV-2007-06-15-39, LOV-2008-06-20-42, LOV-2009-01-16-6, LOV-2013-06-21-61, LOV-2016-06-17-29, LOV-2017-06-16-51, LOV-2022-05-06-27, LOV-2024-06-25-53, LOV-2026-06-12-22
+Endringslover: LOV-1999-06-25-46, LOV-2000-04-28-34, LOV-2001-05-11-19, LOV-2001-12-14-98, LOV-2003-06-06-39, LOV-2005-06-03-33, LOV-2005-06-10-40, LOV-2006-06-16-34, LOV-2007-01-26-3, LOV-2007-06-15-39, LOV-2008-06-20-42, LOV-2009-01-16-6, LOV-2013-06-21-61, LOV-2016-06-17-29, LOV-2017-06-16-51, LOV-2022-05-06-27, LOV-2023-06-02-17, LOV-2024-06-25-53, LOV-2025-12-22-127, LOV-2026-06-12-22
 
 ---
 
 Lov om husleieavtaler (husleieloven).
 
-IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 17 endringer er ikke satt inn:
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2007-01-26-3: § 12-5 annet og tredje punktum skal lyde: (§ 12-5 has 3 ledd)
   LOV-2007-01-26-3: § 12-5 annet og tredje punktum skal lyde: (§ 12-5 has 3 ledd)
@@ -26,8 +26,6 @@ IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
   LOV-2009-01-16-6: § 5-3 annet ledd annet og tredje punktum skal lyde: (§ 5-3 ledd 2 has no punktum 3)
   LOV-2009-01-16-6: § 5-3 annet ledd annet og tredje punktum skal lyde: (§ 5-3 ledd 2 has no punktum 3)
   LOV-2009-01-16-6: § 12-5 første punktum skal lyde: (§ 12-5 has 3 ledd)
-  LOV-2024-06-25-53: I lov 26. mars 1999 nr. 17 om husleieavtaler skal § 9-3 a lyde: (no § 9-3a)
-  LOV-2026-06-12-22: I lov 26. mars 1999 nr. 17 om husleieavtaler skal § 9-3 a lyde: (no § 9-3a)
 
 Ot.prp.nr.82 (1997–1998), Innst.O.nr.43 (1998–1999), Besl.O.nr.48 (1998–1999). Odels- og lagtingsvedtak hhv. 4. og 16. mars 1999. Fremmet av Kommunal- og regionaldepartementet.
 Opphevelse av følgende lov:
@@ -368,6 +366,9 @@ Det er ikke adgang til å inngå tidsbestemt leieavtale for bolig for kortere ti
 Utleieren kan bare påberope seg unntakene i første ledd bokstav a og b dersom leieren senest ved inngåelsen av avtalen skriftlig ble gjort kjent med grunnen for tidsavgrensningen, og husrommet ved utløpet av den avtalte leietid skal brukes i samsvar med den oppgitte grunnen. Utsettes tidspunktet for når husrommet skal brukes i samsvar med den oppgitte grunnen, kan leieavtalen forlenges fram til dette tidspunktet dersom utsettelsen skyldes en uforutsett omstendighet som har inntrådt etter at avtalen ble inngått.
 Er tidsbestemt leieavtale for bolig inngått i strid med bestemmelsene i denne paragrafen, skal avtalen anses som tidsubestemt.
 
+§ 9-3 a. Midlertidig unntak ved utleie av fritidsbolig som bolig
+For bygning hvor det er gitt unntak for tidsbestemt bruksendring fra fritidsbolig til bolig etter plan- og bygningsloven §§ 20-9 og 20-10, kan det inngås tidsbestemt leieavtale med minstetid på ned til ett år.
+
 § 9-4. Leierens oppsigelse av tidsubestemt leieavtale
 Er ikke annet avtalt, kan tidsubestemt leieavtale sies opp av leieren.
 
@@ -509,8 +510,8 @@ Når søksmål om godkjenning etter reglene i kapitlene 7, 8 eller 11 er reist, 
 Når det er avsagt dom i sak som nevnt i § 9-8 og oppsigelsen ikke er satt til side, kan retten etter begjæring fra utleieren, mot eller uten sikkerhetsstillelse, i særlige tilfelle ved kjennelse gi samtykke til at fraviking gjennomføres før dommen er rettskraftig. Er dommen påanket, kan samtykke gis av ankedomstolen.
 
 § 12-5. Husleietvistutvalget
-Husleietvistutvalget er et partssammensatt tvisteløsningsorgan som behandler tvister etter loven her og etter lov 16. juni 1939 nr. 6 om husleie.
-Husleietvistutvalget er et faglig uavhengig forvaltningsorgan som ikke kan instrueres om behandlingen av enkeltsaker eller om den faglige virksomheten for øvrig.
+Husleietvistutvalget behandler tvister etter loven her og etter lov 16. juni 1939 nr. 6 om husleie.
+Husleietvistutvalget er faglig uavhengig og kan ikke instrueres om behandlingen av enkeltsaker eller om den faglige virksomheten for øvrig.
 Husleietvistutvalget kan uten hinder av taushetsplikt innhente opplysninger fra folkeregisteret som er nødvendige for utførelsen av oppgaver etter loven her og forskrifter fastsatt med hjemmel i loven her.
 Tvister om leie av bolig må behandles av Husleietvistutvalget før de kan bringes inn for tingretten hvis det følger av rettergangslovgivningen at behandling i forliksrådet ellers ville vært nødvendig. Forliksrådet kan ikke behandle tvister om leie av bolig.
 Innbringelse av en sak for Husleietvistutvalget skal likestilles med søksmål etter tvangsfullbyrdelsesloven § 5-11 første ledd annet punktum.

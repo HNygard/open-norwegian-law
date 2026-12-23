@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2020-05-26-53
 Kunngjort: 2020-05-26
 Siste endring: 2025-06-20
-Endringslover: LOV-2020-06-23-115, LOV-2020-10-30-121, LOV-2021-03-12-9, LOV-2021-05-28-50, LOV-2021-06-18-133, LOV-2021-11-30-144, LOV-2022-06-17-43, LOV-2025-06-20-35
+Endringslover: LOV-2020-06-23-115, LOV-2020-10-30-121, LOV-2021-03-12-9, LOV-2021-05-28-50, LOV-2021-06-18-133, LOV-2021-11-30-144, LOV-2022-06-17-43, LOV-2023-06-09-24, LOV-2025-06-20-35
 
 ---
 
@@ -10,7 +10,7 @@ Midlertidig lov om tilpasninger i introduksjonsloven for å avhjelpe konsekvense
 
 OPPHEVET ved LOV-2025-06-20-35
 
-IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 31 endringer er ikke satt inn:
   LOV-2020-06-23-115: Nytt kapittel 1 skal lyde: (there is a § 1 already)
   LOV-2020-06-23-115: Nåværende § 1 blir § 5 i kapittel 2 og skal lyde: (there is a § 5 already)
   LOV-2020-06-23-115: Nåværende §§ 2 til 5 blir nye §§ 6 til 9 i kapittel 2. (there is a § 6 already)
@@ -37,6 +37,11 @@ IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
   LOV-2021-06-18-133: § 5 flyttes til kapittel 1 og skal lyde: (not understood)
   LOV-2021-11-30-144: § 11 andre ledd skal lyde: (no § 11)
   LOV-2022-06-17-43: I midlertidig lov 26. mai 2020 nr. 53 om tilpasninger i introduksjonsloven for å avhjelpe konsekvenser av utbrudd av covid-19 skal § 11 andre ledd lyde: (no § 11)
+  LOV-2023-06-09-24: § 2 første og andre ledd oppheves. (§ 2 has no ledd 3)
+  LOV-2023-06-09-24: § 2 første og andre ledd oppheves. (§ 2 has no ledd 3)
+  LOV-2023-06-09-24: Nåværende § 2 tredje og fjerde ledd blir første og andre ledd. (§ 2 has no ledd 3)
+  LOV-2023-06-09-24: Nåværende § 2 tredje og fjerde ledd blir første og andre ledd. (§ 2 has no ledd 3)
+  LOV-2023-06-09-24: § 11 tredje ledd skal lyde: (no § 11)
 
 Prop.103 L (2019–2020), Innst.284 L (2019–2020), Lovvedtak 94 (2019–2020). Stortingets første og andre gangs behandling hhv. 19. og 26. mai 2020. Fremmet av Kunnskapsdepartementet.
 § 1. Formål og virkeområde
@@ -47,17 +52,12 @@ Loven gjelder kommuner og deltakere i opplæring i mottak, introduksjonsprogram 
 § 2. Opplæring i mottak
 Kommunen skal sørge for at deltakere i opplæring i norsk og opplæring i norsk kultur og norske verdier etter introduksjonsloven kapittel 4 A, får opplæring uavhengig av om undervisningsstedet er stengt eller driver med begrensninger etter enkeltvedtak eller forskrifter med hjemmel i smittevernloven som følge av utbrudd av covid-19, med mindre det ikke er mulig å tilby opplæringen via digitale hjelpemidler eller på andre måter.
 Deltakere som startet introduksjonsprogrammet mellom 1. januar 2019 og 1. januar 2020, har rett til å få utvidet programmet med inntil fire måneder, dersom den enkelte har behov for slik utvidelse for å komme i jobb eller utdanning.
-[usikker: LOV-2020-06-23-115, LOV-2021-03-12-9]
+[usikker: LOV-2020-06-23-115, LOV-2021-03-12-9, LOV-2023-06-09-24]
 
-§ 3. Introduksjonsprogram
-Kommunen avgjør om det under utbrudd av covid-19 er hensiktsmessig å starte introduksjonsprogram for personer i målgruppen etter introduksjonsloven § 2 som ennå ikke har fått vedtak om program.
-Deltakere som har rett og plikt til å delta i opplæring i norsk og samfunnskunnskap etter introduksjonsloven § 17 første ledd og som avslutter opplæringen mellom 1. januar 2021 og 31. desember 2021, har rett til utvidet opplæring i norsk i inntil fire måneder.
-Kommunen skal sørge for at deltakere i introduksjonsprogram etter introduksjonsloven kapittel 2 får et tilbud, med mindre det ikke er mulig å gi et tilbud via digitale hjelpemidler eller på andre måter. Kommunen kan tilby introduksjonsprogram på deltid i perioden med utbrudd av covid-19.
-Fravær fra introduksjonsprogrammet som følge av utbrudd av covid-19 skal legges til programmets varighet. Ved deltakelse på deltid skal differansen mellom det som tilbys, og det som tilsvarer program på fulltid legges til programmets varighet. Fravær etter dette leddet registreres i Nasjonalt introduksjonsregister under kategorien «permisjon grunnet egen sykdom».
-[usikker: LOV-2020-06-23-115]
-
-§ 4. Introduksjonsstønad
-Kommunen skal utbetale introduksjonsstønad etter introduksjonsloven kapittel 3 uavhengig av fravær som følge av utbrudd av covid-19. Kommunen kan ikke gjøre trekk i eller kreve tilbakebetalt introduksjonsstønad for perioder hvor det ikke har vært tilbudt introduksjonsprogram eller det har vært redusert tilbud som følge av utbrudd av covid-19.
+§ 4. Kommunens og fylkeskommunens ansvar
+Kommunen sørger for forsterket introduksjonsprogram etter § 2 første ledd, og for å vurdere behovet for karriereveiledning etter § 2 andre ledd. Kommunens plikt til å registrere personopplysninger om tiltakene etter dette kapitlet, jf. introduksjonsloven § 25 a annet ledd, gjelder så langt slik registrering er teknisk mulig.
+Fylkeskommunen sørger for karriereveiledning etter bestemmelsene i § 2 andre ledd.
+Som enkeltvedtak etter dette kapitlet regnes avgjørelser om forsterket introduksjonsprogram etter § 2.
 [usikker: LOV-2020-06-23-115, LOV-2021-03-12-9]
 
 § 5. Formål og virkeområde

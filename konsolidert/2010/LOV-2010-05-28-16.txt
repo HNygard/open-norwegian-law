@@ -2,13 +2,13 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2010-05-28-16
 Kunngjort: 2010-05-28
 Siste endring: 2026-06-19
-Endringslover: LOV-2012-01-20-6, LOV-2013-06-21-82, LOV-2014-06-20-47, LOV-2014-06-20-49, LOV-2015-12-11-98, LOV-2016-04-22-3, LOV-2017-06-21-94, LOV-2018-06-22-81, LOV-2019-03-29-9, LOV-2019-06-21-50, LOV-2020-04-24-33, LOV-2020-12-04-135, LOV-2021-06-11-72, LOV-2021-06-18-97, LOV-2022-02-18-6, LOV-2022-04-29-26, LOV-2025-06-20-96, LOV-2026-06-19-45, LOV-2026-06-19-46, LOV-2026-06-19-49
+Endringslover: LOV-2012-01-20-6, LOV-2013-06-21-82, LOV-2014-06-20-47, LOV-2014-06-20-49, LOV-2015-12-11-98, LOV-2016-04-22-3, LOV-2017-06-21-94, LOV-2018-06-22-81, LOV-2019-03-29-9, LOV-2019-06-21-50, LOV-2020-04-24-33, LOV-2020-12-04-135, LOV-2021-06-11-72, LOV-2021-06-18-97, LOV-2022-02-18-6, LOV-2022-04-29-26, LOV-2023-04-28-11, LOV-2023-12-20-110, LOV-2025-06-20-96, LOV-2026-06-19-45, LOV-2026-06-19-46, LOV-2026-06-19-49
 
 ---
 
 Lov om behandling av opplysninger i politiet og påtalemyndigheten (politiregisterloven)
 
-IKKE FULLSTENDIG: 18 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 16 endringer er ikke satt inn:
   LOV-2013-06-21-82: § 5 første ledd annet punktum nr. 2 nytt annet punktum skal lyde: (§ 5 ledd 1 punktum 2 has no nr 2)
   LOV-2014-06-20-47: I § 40 nr. 2, som endret ved lov 20. januar 2012 nr. 6, erstattes i bokstav g «tvunget» med «tvungent». (not understood)
   LOV-2014-06-20-47: § 40 nr. 6, som endret ved lov 20. januar 2012 nr. 6, skal lyde: (not understood)
@@ -22,8 +22,6 @@ IKKE FULLSTENDIG: 18 endringer er ikke satt inn:
   LOV-2021-06-11-72: § 40 nr. 3 bokstav e–f og ny bokstav g–i skal lyde: (not understood)
   LOV-2021-06-18-97: Lov om barnevern (barnevernsloven) (listed as changed, but no change was read)
   LOV-2025-06-20-96: Lov om dokumentasjon og arkiv (arkivlova) (listed as changed, but no change was read)
-  LOV-2026-06-19-46: § 65 a annet ledd nr. 3 og nytt nr. 4 skal lyde: (no § 65a)
-  LOV-2026-06-19-46: § 65 a annet ledd nr. 3 og nytt nr. 4 skal lyde: (no § 65a)
   LOV-2026-06-19-46: § 69 første ledd nr. 26 og nytt nr. 27 skal lyde: (§ 69 ledd 1 has no nr 26)
   LOV-2026-06-19-46: § 69 første ledd nr. 26 og nytt nr. 27 skal lyde: (§ 69 ledd 1 has no nr 26)
   LOV-2026-06-19-46: Nåværende bokstav g til i blir bokstav f til h. (not understood)
@@ -60,7 +58,7 @@ I denne lov forstås med:
 Loven gjelder for politiets og påtalemyndighetens behandling av opplysninger, med unntak av behandling av opplysninger som
   1) reguleres av lov 16. juli 1999 nr. 66 om Schengen informasjonssystem (SIS), med mindre noe annet fremgår av SIS-loven,
   2) er del av politiets forvaltningsvirksomhet eller sivile gjøremål.
-Forvaltningsvirksomhet i Politiets sikkerhetstjeneste er likevel omfattet av loven.
+Forvaltningsvirksomhet og etterretningsvirksomhet i Politiets sikkerhetstjeneste er likevel omfattet av loven.
 Loven gjelder for militærpolitiets behandling av opplysninger til politimessige formål.
 Loven gjelder elektronisk behandling av opplysninger, og manuell behandling av opplysninger når disse inngår eller skal inngå i et register. Loven gjelder også når opplysninger behandles for testing og utvikling av informasjonssystemer som skal brukes innenfor lovens virkeområde.
 For opplysninger om gjenstand gjelder kapittel 4 og reglene om taushetsplikt i den grad opplysninger omfattes av § 23.
@@ -301,9 +299,10 @@ Politiattest som er begrunnet i formål som nevnt i § 37 første ledd nr. 5 kan
        e) overføring til behandling i konfliktråd, jf. straffeprosessloven § 71a, eller
   4) Er det i samme reaksjonsileggelse ilagt reaksjoner som er omhandlet både i nr. 2 og 3, kan den samlede reaksjonen angis i attesten.
   5) I ordinær politiattest skal det ikke oppgis reaksjoner som er ilagt ved dom avsagt eller forelegg vedtatt mer enn 3 år før utstedelsen, med mindre annet følger av nr. 6, 7 eller 8. Varig rettighetstap oppgis alltid.
-  6) I ordinær politiattest skal det ikke oppgis
-       a) dom på betinget fengsel eller bot, dersom lovbruddet er begått mer enn 2 år før utstedelsen av person under 18 år, eller
-       b) dom på ungdomsstraff eller samfunnsstraff, dersom lovbruddet er begått mer enn 5 år før utstedelsen av person under 18 år.
+  6) I ordinær politiattest skal det ikke oppgis dom på
+       a) betinget fengsel eller bot, dersom lovbruddet er begått av person under 18 år mer enn 2 år før utstedelsen av attesten,
+       b) ungdomsstraff eller samfunnsstraff der den subsidiære fengselsstraffen er inntil 6 måneder, dersom lovbruddet er begått av person under 18 år mer enn 2 år før utstedelsen av attesten, eller
+       c) ungdomsstraff eller samfunnsstraff der den subsidiære fengselsstraffen er over 6 måneder, dersom lovbruddet er begått av person under 18 år mer enn 5 år før utstedelsen av attesten.
   7) På ordinær politiattest skal oppgis dom på
        a) ubetinget fengsel over 6 måneder, dersom den dømte er løslatt mindre enn 10 år før politiattesten utstedes,
        b) forvaring, eventuelt sikring, dersom den dømte er løslatt mindre enn 10 år før politiattesten utstedes,
@@ -444,7 +443,7 @@ Kongen gir forskrift om det nærmere innholdet i ordningen.
 Kapittel 11 Politiets sikkerhetstjeneste
 
 § 64. Nødvendighetskravet for Politiets sikkerhetstjeneste
-Politiets sikkerhetstjeneste kan bare behandle opplysninger når det er nødvendig ut fra politimessige formål og forvaltningsvirksomhet i tjenesten. I tillegg må vilkårene i annet og tredje ledd være oppfylt.
+Politiets sikkerhetstjeneste kan behandle opplysninger når det er nødvendig for politimessige formål, etterretningsvirksomhet og forvaltningsvirksomhet i tjenesten. I tillegg må vilkårene i annet og tredje ledd være oppfylt.
 I den enkelte straffesak følger adgangen til å behandle opplysninger reglene i straffeprosessloven.
 Utenfor den enkelte straffesak kan opplysninger bare behandles av Politiets sikkerhetstjeneste der det
   1)   a) ved opprettelse av forebyggende sak er grunn til å undersøke om noen forbereder et lovbrudd som Politiets sikkerhetstjeneste har til oppgave å forebygge,
@@ -452,12 +451,23 @@ Utenfor den enkelte straffesak kan opplysninger bare behandles av Politiets sikk
        c) er nødvendig for gjennomføring av båndlegging etter politiloven § 17 g,
   2) er nødvendig for tjenestens utarbeidelse av trusselvurderinger,
   3) er nødvendig for samarbeidet med andre lands politimyndigheter og sikkerhets- og etterretningstjenester,
-  4) er nødvendig for personkontroll eller akkreditering med de begrensninger som følger av § 67, eller
-  5) er nødvendig for å dokumentere hvilken overskuddsinformasjon som er gjort tilgjengelig for andre.
+  4) er nødvendig for personkontroll eller akkreditering med de begrensninger som følger av § 67,
+  5) er nødvendig for å dokumentere hvilken overskuddsinformasjon som er gjort tilgjengelig for andre, eller
+  6) er nødvendig for å utarbeide analyser og etterretningsvurderinger som nevnt i politiloven § 17 a.
 
 § 65. Tidsbegrenset unntak fra kravene til formålsbestemthet, nødvendighet og relevans
 Opplysninger kan uansett behandles i 4 måneder dersom det er nødvendig for å avklare om kravene i § 4, § 64 tredje ledd og § 6 første ledd nr. 1 er oppfylt.
 Bestemmelsene i § 8 annet og tredje ledd gjelder tilsvarende.
+
+§ 65 a. Behandling av åpent tilgjengelig informasjon til etterretningsformål
+Politiets sikkerhetstjeneste kan behandle åpent tilgjengelig informasjon dersom det antas å være nødvendig for utarbeidelse av analyser og etterretningsvurderinger, jf. politiloven § 17 a. Informasjon er ikke åpent tilgjengelig dersom tilgang krever aktivt fordekt opptreden eller forsering av passord eller lignende beskyttelsesmekanismer. Behandling etter første punktum kan skje ved hjelp av automatiserte analyseverktøy. Når opplysningene etter dette leddet innhentes, lagres eller behandles ved hjelp av automatiserte analyseverktøy, kommer §§ 6 og 7 om krav til opplysningenes kvalitet og behandling av særlige kategorier av personopplysninger ikke til anvendelse.
+Opplysninger som behandles etter første ledd, skal være sperret og kan bare brukes til følgende formål:
+  1) utarbeidelse av analyser og etterretningsvurderinger, jf. politiloven § 17 a
+  2) opprettelse av eller bruk i forebyggende sak, jf. § 64 tredje ledd nr. 1 bokstav a
+  3) etterforskning av lovbrudd som nevnt i politiloven § 17 b, jf. straffeprosessloven 224
+  4) testing og utvikling av informasjonssystemer som skal brukes til behandling av åpent tilgjengelig informasjon til etterretningsformål, jf. denne bestemmelsens første ledd.
+Opplysningene skal slettes senest etter 5 år. Sjefen for Politiets sikkerhetstjeneste eller den denne bemyndiger, kan beslutte at nærmere angitte opplysninger skal beholdes i ytterligere 5 år av gangen, men ikke lenger enn 15 år totalt, dersom opplysningene etter en konkret vurdering fremdeles er nødvendige for formål som nevnt i annet ledd nr. 1.
+Kongen gir i forskrift nærmere regler om behandling av opplysninger etter denne bestemmelsen, herunder om utlevering, utsatt sletting, tilgangsbegrensning og kontroll.
 
 § 66. Informasjonsplikt, innsyn og forholdet til offentleglova
 Reglene om informasjonsplikt i § 48 og innsynsrett i § 49 annet og tredje ledd gjelder ikke for Politiets sikkerhetstjeneste.

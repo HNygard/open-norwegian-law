@@ -1,8 +1,8 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2000-11-24-81
 Kunngjort: 2000-11-24
-Siste endring: 2022-12-20
-Endringslover: LOV-2001-06-15-40, LOV-2001-06-15-41, LOV-2001-12-21-117, LOV-2002-06-07-17, LOV-2002-12-13-75, LOV-2003-06-20-43, LOV-2003-09-05-91, LOV-2004-12-10-77, LOV-2005-06-10-44, LOV-2005-06-10-45, LOV-2005-12-21-124, LOV-2006-06-16-31, LOV-2007-03-16-11, LOV-2007-06-15-28, LOV-2008-03-14-6, LOV-2008-06-27-62, LOV-2009-06-19-48, LOV-2010-12-17-83, LOV-2013-12-13-106, LOV-2015-05-22-31, LOV-2016-05-27-14, LOV-2017-06-21-79, LOV-2018-12-20-104, LOV-2019-05-03-14, LOV-2019-12-13-79, LOV-2020-04-17-21, LOV-2021-12-22-164, LOV-2022-04-08-20, LOV-2022-12-20-106
+Siste endring: 2023-06-16
+Endringslover: LOV-2001-06-15-40, LOV-2001-06-15-41, LOV-2001-12-21-117, LOV-2002-06-07-17, LOV-2002-12-13-75, LOV-2003-06-20-43, LOV-2003-09-05-91, LOV-2004-12-10-77, LOV-2005-06-10-44, LOV-2005-06-10-45, LOV-2005-12-21-124, LOV-2006-06-16-31, LOV-2007-03-16-11, LOV-2007-06-15-28, LOV-2008-03-14-6, LOV-2008-06-27-62, LOV-2009-06-19-48, LOV-2010-12-17-83, LOV-2013-12-13-106, LOV-2015-05-22-31, LOV-2016-05-27-14, LOV-2017-06-21-79, LOV-2018-12-20-104, LOV-2019-05-03-14, LOV-2019-12-13-79, LOV-2020-04-17-21, LOV-2021-12-22-164, LOV-2022-04-08-20, LOV-2022-12-20-106, LOV-2023-06-16-43
 
 ---
 
@@ -58,7 +58,7 @@ I loven betyr:
   i) Lønn: skattepliktig lønnsinntekt og beregnet personinntekt.
   j) Lønn: Skattepliktig lønnsinntekt, beregnet personinntekt og godtgjørelse til deltaker for arbeidsinnsats i selskap med deltakerfastsetting.
   k) Medlemmer: arbeidsgiveren og de arbeidstakere som oppfyller opptaksvilkårene i regelverket for pensjonsordningen. Som medlem regnes også arbeidstaker som er blitt ufør mens han var i foretakets tjeneste, og som det innbetales innskudd for i henhold til forsikring av innskuddsfritak ved uførhet.
-  l) Pensjonskapital: innskudd foretatt i samsvar med innskuddsplanen med tillegg av tilført avkastning, samt tilført innskudd i henhold til forsikring av innskuddsfritak ved uførhet. Pensjonskapital i livsforsikringsselskap eller pensjonskasse omfatter i tilfelle også andel av tilleggsavsetninger.
+  l) Pensjonskapital: innskudd foretatt i samsvar med innskuddsplanen med tillegg av tilført avkastning, samt tilført innskudd i henhold til forsikring av innskuddsfritak ved uførhet. Pensjonskapital i livsforsikringsselskap eller pensjonskasse omfatter i tilfelle også andel av bufferfond.
   m) Pensjonsordning: pensjonsordning opprettet i samsvar med reglene i loven her.
   n) Regelverket: alle regler og vilkår for pensjonsordningen og medlemmenes rettigheter som er fastsatt i avtale mellom foretaket og en institusjon, eller i vedtektene for en pensjonskasse, samt tilhørende innskuddsplan.
   o) Regelverket: alle regler og vilkår for pensjonsordningen og medlemmenes rettigheter som er fastsatt i avtale mellom foretaket og en institusjon samt tilhørende innskuddsplan.
@@ -169,8 +169,8 @@ Eiendeler i den enkelte investeringsportefølje skal registreres slik at det til
 Knytter institusjonen avkastningsgaranti til en investeringsportefølje, skal institusjonen kreve særskilt godtgjørelse for dekning av garantirisikoen.
 
 § 3-5. Opptjent pensjonskapital
-Et medlem i en ordning med alminnelig forvaltning av pensjonskapitalen har til enhver tid en pensjonskapital tilsvarende summen av de innskudd som er innbetalt for medlemmet, og en forholdsmessig del av avkastning tilført pensjonsordningen i medlemskapsperioden. Hvis ordningen er opprettet i livsforsikringsselskap eller pensjonskasse omfattes i tilfelle også andel av tilleggsavsetninger.
-Et medlem i en pensjonsordning som forvalter pensjonskapitalen med investeringsvalg har til enhver tid opptjent en pensjonskapital lik summen av de innskudd som er innbetalt for medlemmet med tillegg og fradrag for medlemmets avkastning og tap. Hvis ordningen er opprettet i livsforsikringsselskap eller pensjonskasse omfattes i tilfelle også andel av tilleggsavsetninger.
+Et medlem i en ordning med alminnelig forvaltning av pensjonskapitalen har til enhver tid en pensjonskapital tilsvarende summen av de innskudd som er innbetalt for medlemmet, og en forholdsmessig del av avkastning tilført pensjonsordningen i medlemskapsperioden. Hvis ordningen er opprettet i livsforsikringsselskap eller pensjonskasse, omfattes i tilfelle også andel av bufferfond.
+Et medlem i en pensjonsordning som forvalter pensjonskapitalen med investeringsvalg har til enhver tid opptjent en pensjonskapital lik summen av de innskudd som er innbetalt for medlemmet med tillegg og fradrag for medlemmets avkastning og tap. Hvis ordningen er opprettet i livsforsikringsselskap eller pensjonskasse omfattes i tilfelle også andel av bufferfond.
 Endringer i innskuddsplanen påvirker ikke størrelsen av opptjent pensjonskapital på tidspunktet for endringen.
 
 § 3-6. Egen pensjonskonto hos arbeidsgiver
@@ -323,7 +323,7 @@ Har etterlatt ektefelle, registrert partner eller samboer som gis pensjon etter 
 Kapittel 8. Pensjonsordningens midler
 
 § 8-1. Midler knyttet til pensjonsordningen
-Pensjonsordningens midler omfatter pensjonskapitalen til enhver tid og innskuddsfond. Er pensjonsordningen opprettet i livsforsikringsselskap eller pensjonskasse, inngår også tilleggsavsetninger tilordnet pensjonsordningen.
+Pensjonsordningens midler omfatter pensjonskapitalen til enhver tid og innskuddsfond. Er pensjonsordningen opprettet i livsforsikringsselskap eller pensjonskasse, inngår også bufferfond tilordnet pensjonsordningen.
 Er pensjonsordningen opprettet med investeringsvalg for pensjonskapitalen, gjelder første ledd tilsvarende i forhold til de midler som er knyttet til samtlige medlemmer som inngår i pensjonsordningen.
 Pensjonskapital knyttet til pensjonskapitalbevis utstedt etter §§ 6-2 og 7-2 inngår ikke i pensjonsordningens midler.
 

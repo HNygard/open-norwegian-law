@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2008-06-06-37
 Kunngjort: 2008-06-06
 Siste endring: 2025-06-06
-Endringslover: LOV-2009-01-09-4, LOV-2009-06-19-100, LOV-2010-06-25-43, LOV-2012-09-21-66, LOV-2013-05-31-24, LOV-2013-06-21-75, LOV-2013-12-13-129, LOV-2014-03-07-6, LOV-2015-06-19-65, LOV-2017-06-16-73, LOV-2021-03-05-7, LOV-2025-04-25-12, LOV-2025-06-06-29
+Endringslover: LOV-2009-01-09-4, LOV-2009-06-19-100, LOV-2010-06-25-43, LOV-2012-09-21-66, LOV-2013-05-31-24, LOV-2013-06-21-75, LOV-2013-12-13-129, LOV-2014-03-07-6, LOV-2015-06-19-65, LOV-2017-06-16-73, LOV-2021-03-05-7, LOV-2023-04-21-6, LOV-2025-04-25-12, LOV-2025-06-06-29
 
 ---
 
@@ -328,6 +328,7 @@ Departementet kan fastsetje forskrift om gjennomføring av kontroll som er nemnd
 § 49. Utveksling av opplysningar mellom kontrollstyresmakter o.a.
 Personell i departementet og Fiskeridirektoratet kan utan hinder av teieplikt gje andre kontrollstyresmakter, politi eller påtalemakt opplysningar som har naturleg samanheng med oppgåvene deira etter lova her.
 Teieplikt for personell i andre kontrollstyresmakter, politi eller påtalemakt hindrar ikkje at dei gjev departementet eller Fiskeridirektoratet opplysningar som er nemnde i første ledd.
+Fiskeridirektoratet skal, utan hinder av teieplikt, ha tilgang til opplysningar i Folkeregisteret som er naudsynte for utøving av oppgåver etter denne lova. Direktoratet skal også ha tilgang til opplysningar i Folkeregisteret til utgreiing og produksjon av statistikk.
 Kongen kan fastsetje nærare forskrifter om utveksling av opplysningar etter denne paragrafen.
 
 § 49 a. Fiskerioppsyn
@@ -362,7 +363,13 @@ Det er likevel lov å ta imot eller omsetje slik fangst når det er gjort vedtak
 
 § 54. Fangst som er hausta eller levert i strid med lova
 Fangst eller verdien av fangst som er hausta eller levert i strid med føresegner som er fastsette i eller i medhald av lova her, eller deltakerloven, tilfell vedkomande salslag, eller staten dersom fangsten ikkje fell inn under omsetningsretten til salslaget. Dette gjeld utan omsyn til om tilhøvet medfører straffansvar.
-Departementet kan i forskrift fastsetje reglar om handsaming av slike saker, korleis verdien av fangsten skal fastsetjast, om det kan gjevast vederlag for kostnader ved ilandføring, og om kva salslaga kan bruke slike midlar til.
+Departementet kan gje forskrift om
+  a) handsaminga av saker etter første ledd
+  b) kva for føresegner som er omfatta av første ledd
+  c) korleis verdien av fangst etter første ledd skal fastsetjast
+  d) om det kan gjevast vederlag for kostnader ved ilandføring av fangst etter første ledd
+  e) kva salslaga kan bruke midlar som nemnt i første ledd til
+  f) at brot på enkelte føresegner etter første ledd likevel ikkje skal medføre inndraging av fangst.
 Endeleg vedtak er tvangsgrunnlag for utlegg, og verdien av fangsten kan krevjast inn ved motrekning i fangstoppgjer. Departementet kan gje forskrift om mellombels tilbakehald av fangstverdi.
 
 Kapittel 10 Avgifter, register og plikt til å gje opplysningar om drifta av fartøy

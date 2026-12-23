@@ -2,7 +2,7 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2014-06-20-42
 Kunngjort: 2014-06-20
 Siste endring: 2026-01-23
-Endringslover: LOV-2015-06-19-65, LOV-2016-12-09-88, LOV-2017-06-16-53, LOV-2017-06-16-55, LOV-2018-06-15-38, LOV-2019-04-10-11, LOV-2021-06-11-67, LOV-2021-12-22-165, LOV-2022-06-10-37, LOV-2022-06-17-51, LOV-2025-04-25-13, LOV-2025-06-20-67, LOV-2026-01-23-1
+Endringslover: LOV-2015-06-19-65, LOV-2016-12-09-88, LOV-2017-06-16-53, LOV-2017-06-16-55, LOV-2018-06-15-38, LOV-2019-04-10-11, LOV-2021-06-11-67, LOV-2021-12-22-165, LOV-2022-06-10-37, LOV-2022-06-17-51, LOV-2023-06-16-56, LOV-2025-04-25-13, LOV-2025-06-20-67, LOV-2025-12-22-126, LOV-2026-01-23-1
 
 ---
 
@@ -103,7 +103,7 @@ Kongen i statsråd kan gi forskrift om behandling av helseopplysninger i nasjona
 Nasjonal kjernejournal er et sentralt virksomhetsovergripende behandlingsrettet helseregister. Journalen skal inneholde et begrenset sett relevante helseopplysninger som er nødvendig for å yte forsvarlig helsehjelp.
 Opplysninger kan registreres og på annen måte behandles uten samtykke fra pasienten. Den registrerte har rett til å motsette seg at helseopplysninger behandles i registeret.
 Helsepersonell med tjenstlig behov ved ytelse av helsehjelp kan etter samtykke fra den registrerte gis tilgang til nødvendige og relevante helseopplysninger fra nasjonal kjernejournal. Med samtykke menes enhver frivillig, spesifikk, informert og utvetydig viljesytring fra pasienten der vedkommende ved en erklæring eller en tydelig bekreftelse gir sitt samtykke til at det gis slik tilgang, jf. personvernforordningen artikkel 4 nr. 11. Når det er nødvendig for å yte forsvarlig helsehjelp, kan Kongen i statsråd i forskrift gjøre unntak fra kravet om samtykke. Ved unntak fra samtykke gjelder helsepersonelloven § 25 første ledd og § 29 tilsvarende.
-Kongen i statsråd kan i forskrift gi nærmere bestemmelser om drift og behandling av helseopplysninger, for eksempel hvilke opplysninger som skal behandles, hvem som er dataansvarlig, regler om sletting, tilgang og tilgangskontroll, samt pasientens rettigheter.
+Kongen i statsråd kan i forskrift gi nærmere bestemmelser om innholdet i kjernejournalen, drift av kjernejournalen og behandling av helseopplysningene. Dette omfatter blant annet hvilke opplysninger som skal behandles, hvem som er dataansvarlig, regler om sletting, tilgang og tilgangskontroll, samt pasientens rettigheter.
 
 § 14. Registrering og melding av helseopplysninger
 Virksomheter og helsepersonell som tilbyr eller yter tjenester som omfattes av apotekloven, folkehelseloven, helse- og omsorgstjenesteloven, legemiddelloven, smittevernloven og spesialisthelsetjenesteloven, plikter uten hinder av taushetsplikt å registrere eller melde opplysninger som bestemt i forskrifter etter §§ 11 til 13.
@@ -148,9 +148,11 @@ Når det er nødvendig for å løse oppgaver helse- og omsorgstjenesten eller he
   b) dele opplysninger som nevnt i bokstav a med virksomheter i helse- og omsorgstjenesten og helse- og omsorgsforvaltningen.
 Departementet kan gi forskrift om dataansvar og behandling av opplysninger etter andre ledd.
 
-§ 22. Informasjonssikkerhet
-Den dataansvarlige og databehandleren skal gjennomføre tekniske og organisatoriske tiltak for å oppnå et sikkerhetsnivå som er egnet med hensyn til risikoen, jf. personvernforordningen artikkel 32. Den dataansvarlige og databehandleren skal blant annet sørge for tilgangsstyring, logging og etterfølgende kontroll.
-Departementet kan i forskrift fastsette nærmere krav til informasjonssikkerhet ved behandling av helseopplysninger.
+§ 22. Tekniske og organisatoriske sikkerhetstiltak
+Den dataansvarlige og databehandleren skal gjennomføre nødvendige tekniske og organisatoriske tiltak for å ivareta sikkerheten ved behandling av personopplysninger. Tiltakene skal være egnet med hensyn til risikoen ved behandlingen av personopplysningene, jf. personvernforordningen artikkel 32. Den dataansvarlige og databehandleren skal også gjennomføre risikovurderinger av nettverks- og informasjonssystemene som benyttes for å levere tjenester i henhold til denne loven.
+Sikkerhetstiltakene skal være proporsjonale og tilpasset risikoen. Ved vurderingen av hva som er et forsvarlig sikkerhetsnivå, skal det tas hensyn til den enkeltes personvern, kritiske samfunnsfunksjoner, helse- og omsorgstjenestens evne til å ivareta sine oppgaver og den teknologiske utviklingen.
+Den dataansvarlige og databehandleren skal iverksette tiltak for å forebygge, avdekke og redusere konsekvensene av skadelige hendelser. Dette omfatter tiltak som blant annet tilgangsstyring, logging og etterfølgende kontroll. Den dataansvarlige og databehandleren kan kreve uttømmende og utvidet politiattest, jf. politiregisterloven § 41 nr. 2, fra personer som skal ha privilegerte tilganger til nettverks- og informasjonssystemer.
+Departementet kan i forskrift fastsette nærmere krav til tekniske og organisatoriske sikkerhetstiltak.
 
 § 22 a. Dokumentasjon av tilgjengeliggjøring
 Tilgjengeliggjøring av helseopplysninger etter denne loven og helsepersonelloven skal dokumenteres i en logg eller i pasientens journal. I logg skal det minst dokumenteres informasjon om:

@@ -1,8 +1,8 @@
 Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2005-06-10-51
 Kunngjort: 2005-06-10
-Siste endring: 2021-06-18
-Endringslover: LOV-2006-06-30-36, LOV-2009-06-19-41, LOV-2009-06-19-74, LOV-2011-06-24-19, LOV-2012-04-27-22, LOV-2012-12-07-71, LOV-2013-01-11-1, LOV-2013-03-08-9, LOV-2014-04-25-13, LOV-2015-06-19-65, LOV-2016-04-29-8, LOV-2016-05-27-14, LOV-2016-06-17-58, LOV-2016-12-09-88, LOV-2017-06-16-48, LOV-2018-05-25-19, LOV-2018-06-15-34, LOV-2018-12-20-121, LOV-2019-12-20-111, LOV-2020-04-24-35, LOV-2020-10-30-123, LOV-2020-12-18-150, LOV-2021-03-12-10, LOV-2021-06-18-132
+Siste endring: 2024-12-20
+Endringslover: LOV-2006-06-30-36, LOV-2009-06-19-41, LOV-2009-06-19-74, LOV-2011-06-24-19, LOV-2012-04-27-22, LOV-2012-12-07-71, LOV-2013-01-11-1, LOV-2013-03-08-9, LOV-2014-04-25-13, LOV-2015-06-19-65, LOV-2016-04-29-8, LOV-2016-05-27-14, LOV-2016-06-17-58, LOV-2016-12-09-88, LOV-2017-06-16-48, LOV-2018-05-25-19, LOV-2018-06-15-34, LOV-2018-12-20-121, LOV-2019-12-20-111, LOV-2020-04-24-35, LOV-2020-10-30-123, LOV-2020-12-18-150, LOV-2021-03-12-10, LOV-2021-06-18-132, LOV-2024-12-20-81
 
 ---
 
@@ -33,7 +33,7 @@ Loven regulerer erverv og tap av norsk statsborgerskap.
 Loven gjelder også for Svalbard og Jan Mayen.
 
 § 2. Utøvelse av myndighet etter loven
-Loven gjennomføres av Kongen, departementet, Utlendingsnemnda, Utlendingsdirektoratet, politiet og norske utenriksstasjoner.
+Loven gjennomføres av Kongen, departementet, Utlendingsnemnda, Utlendingsdirektoratet, politiet, Sysselmesteren på Svalbard og norske utenriksstasjoner.
 Kongen kan i forskrift gi bestemmelser til utfylling av loven.
 
 § 3. Forholdet til folkeretten
@@ -68,7 +68,7 @@ Enhver har etter søknad rett til norsk statsborgerskap dersom søkeren på vedt
   f) fyller kravene om ferdigheter i norsk muntlig og bestått statsborgerprøve som fastsatt i § 8, og
   g) ikke er ilagt straff eller strafferettslig særreaksjon eller har utholdt karenstid, jf. § 9.
 Søkeren har ikke rett til norsk statsborgerskap etter første ledd dersom hensynet til grunnleggende nasjonale interesser eller utenrikspolitiske hensyn taler mot.
-Opphold med tillatelser som ville vært gitt med minst ett års varighet, men som ble gitt med kortere varighet, jf. utlendingsloven § 60 første ledd tredje punktum, skal medregnes ved beregning av oppholdstid, jf. statsborgerloven § 7 første ledd bokstav e, §§ 11, 12, 15, 16, 17 og 18. Det samme gjelder oppholdstillatelser etter utlendingsloven § 60 første ledd fjerde punktum som danner grunnlag for permanent oppholdstillatelse.
+Opphold med tillatelser som ville vært gitt med minst ett års varighet, men som ble gitt med kortere varighet, jf. utlendingsloven § 60 første ledd tredje punktum, skal medregnes ved beregning av oppholdstid, jf. § 7 første ledd bokstav e, §§ 10, 11, 12, 15, 16, 16 a, 17 og 18 i loven her.
 Uttømmende politiattest skal følge søknad om statsborgerskap. Politiattesten skal også vise forhold som søkeren er siktet eller tiltalt for.
 Kongen kan i forskrift gi utfyllende bestemmelser om kravet til klarlagt identitet og om politiattest.
 Kongen kan i forskrift gi bestemmelser om beregning av oppholdstid etter reglene i dette kapitlet.
@@ -218,7 +218,7 @@ Dersom organet som behandler en sak etter denne loven, anser det nødvendig for 
   g) fylkeskommunene
   h) universiteter og offentlige høyskoler
   i) frittstående skoler og private høyskoler
-  j) Kompetanse Norge.
+  j) Direktoratet for høyere utdanning og kompetanse.
 Kongen skal gi forskrift om hvilke organer som kan pålegge utlevering av opplysninger etter første ledd, i hvilke sakstyper det kan innhentes opplysninger, hvem det kan innhentes opplysninger om og hvilke opplysninger som kan innhentes.
 
 § 30. Adgang til å stille behandlingen av en søknad i bero

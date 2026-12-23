@@ -2,13 +2,13 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2000-03-24-16
 Kunngjort: 2000-03-24
 Siste endring: 2026-05-07
-Endringslover: LOV-2000-12-15-97, LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-2001-06-15-41, LOV-2001-12-21-117, LOV-2002-06-07-17, LOV-2002-12-13-75, LOV-2003-06-20-43, LOV-2003-09-05-91, LOV-2003-12-19-121, LOV-2004-12-10-77, LOV-2004-12-10-80, LOV-2005-06-10-44, LOV-2005-06-10-45, LOV-2005-12-21-124, LOV-2006-06-16-30, LOV-2007-06-15-28, LOV-2008-06-27-53, LOV-2008-06-27-62, LOV-2008-12-19-106, LOV-2009-06-19-48, LOV-2010-12-17-83, LOV-2012-12-14-84, LOV-2013-12-13-106, LOV-2015-05-22-31, LOV-2015-12-04-96, LOV-2016-05-27-14, LOV-2019-12-13-79, LOV-2020-04-17-20, LOV-2021-12-22-164, LOV-2026-05-07-16
+Endringslover: LOV-2000-12-15-97, LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-2001-06-15-41, LOV-2001-12-21-117, LOV-2002-06-07-17, LOV-2002-12-13-75, LOV-2003-06-20-43, LOV-2003-09-05-91, LOV-2003-12-19-121, LOV-2004-12-10-77, LOV-2004-12-10-80, LOV-2005-06-10-44, LOV-2005-06-10-45, LOV-2005-12-21-124, LOV-2006-06-16-30, LOV-2007-06-15-28, LOV-2008-06-27-53, LOV-2008-06-27-62, LOV-2008-12-19-106, LOV-2009-06-19-48, LOV-2010-12-17-83, LOV-2012-12-14-84, LOV-2013-12-13-106, LOV-2015-05-22-31, LOV-2015-12-04-96, LOV-2016-05-27-14, LOV-2019-12-13-79, LOV-2020-04-17-20, LOV-2021-12-22-164, LOV-2023-06-16-43, LOV-2026-05-07-16
 
 ---
 
 Lov om foretakspensjon.
 
-IKKE FULLSTENDIG: 47 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 48 endringer er ikke satt inn:
   LOV-2000-12-21-107: § 2-4 første ledd oppheves. (ledd 2 became 2, not 1)
   LOV-2000-12-21-107: § 2-4 nåværende annet ledd blir første ledd og skal lyde: (ledd 2 became 2, not 1)
   LOV-2000-12-21-107: § 2-4 nåværende annet ledd blir første ledd og skal lyde: (ledd 2 became 2, not 1)
@@ -56,6 +56,7 @@ IKKE FULLSTENDIG: 47 endringer er ikke satt inn:
   LOV-2016-05-27-14: § 1-2 første ledd bokstav h skal lyde: (§ 1-2 has text between its ledd)
   LOV-2016-05-27-14: § 2-6 overskriften skal lyde: (1 places, no text)
   LOV-2021-12-22-164: § 4-7 a. nytt sjette ledd skal lyde: (1 places, 2 texts)
+  LOV-2023-06-16-43: § 11-2 femte ledd skal lyde: (§ 11-2 has no ledd 5)
 
 Ot.prp.nr.47 (1998–1999), Innst.O.nr.50 (1999–2000) og Besl.O.nr.55 (1999–2000). Odels- og lagtingsvedtak hhv. 24. februar og 7. mars 2000. Fremmet av Finansdepartementet.
 Endringer i følgende lover:
@@ -269,15 +270,15 @@ II Opphør av medlemskap. Fripolise
 
 § 4-6. Opphør av medlemskap
 Et medlem som slutter i foretaket uten samtidig å ta ut alderspensjon fra ordningen, opphører ved fratredelsen å være medlem av pensjonsordningen.
-Medlemmet beholder sin rett til opptjent pensjon og tilhørende premiereserve ved fratredelsen, samt en forholdsmessig andel av pensjonsordningens tilleggsavsetninger. Dette gjelder likevel ikke dersom tjenestetiden ved fratredelsen er kortere enn 12 måneder.
+Medlemmet beholder sin rett til opptjent pensjon og tilhørende premiereserve ved fratredelsen, samt en forholdsmessig andel av pensjonsordningens bufferfond. Dette gjelder likevel ikke dersom tjenestetiden ved fratredelsen er kortere enn 12 måneder.
 Premiereserven kan ikke utbetales til medlemmet.
 
 § 4-7. Rett til fripolise
-Når et medlem slutter i foretaket med rett til opptjent pensjon, skal pensjonsinnretningen sørge for at det utstedes fripolise som sikrer medlemmet rett til opptjent pensjon og tilhørende premiereserve og en forholdsmessig andel av tilleggsavsetninger. Tilsvarende gjelder for medlem av ordning etter § 11-2 som slutter med rett til straks begynnende alderspensjon. Er opptjent premiereserve knyttet til alderspensjon mindre enn 50 prosent av folketrygdens grunnbeløp, har medlemmet likevel bare rett til at premiereserven og en forholdsmessig andel av tilleggsavsetninger blir overført til annen foretakspensjonsordning eller individuell pensjonsavtale etter lov 27. juni 2008 nr. 62 om individuell pensjonsordning. Er opptjent premiereserve knyttet til alderspensjon mellom 50 og 150 prosent av folketrygdens grunnbeløp, kan medlemmet kreve at premiereserven og en forholdsmessig andel av tilleggsavsetninger blir overført til annen foretakspensjonsordning eller individuell pensjonsavtale etter lov 27. juni 2008 nr. 62 om individuell pensjonsordning.
+Når et medlem slutter i foretaket med rett til opptjent pensjon, skal pensjonsinnretningen sørge for at det utstedes fripolise som sikrer medlemmet rett til opptjent pensjon og tilhørende premiereserve og en forholdsmessig andel av bufferfond. Tilsvarende gjelder for medlem av ordning etter § 11-2 som slutter med rett til straks begynnende alderspensjon. Er opptjent premiereserve knyttet til alderspensjon mindre enn 50 prosent av folketrygdens grunnbeløp, har medlemmet likevel bare rett til at premiereserven og en forholdsmessig andel av bufferfond blir overført til annen foretakspensjonsordning eller individuell pensjonsavtale etter lov 27. juni 2008 nr. 62 om individuell pensjonsordning. Er opptjent premiereserve knyttet til alderspensjon mellom 50 og 150 prosent av folketrygdens grunnbeløp, kan medlemmet kreve at premiereserven og en forholdsmessig andel av bufferfond blir overført til annen foretakspensjonsordning eller individuell pensjonsavtale etter lov 27. juni 2008 nr. 62 om individuell pensjonsordning.
 (2) Fripolise i henhold til foretakspensjonsforsikring skal utstedes av livsforsikringsselskapet som har tegnet forsikringen. Er pensjonsordningen i en pensjonskasse, utstedes fripolise etter reglene i § 4-8. Fripolise kan utstedes elektronisk dersom arbeidstakeren uttrykkelig godtar dette.
 
 § 4-7 a. Fripolise med investeringsvalg
-Ved utstedelse av fripolise kan fripoliseinnehaveren og pensjonsinnretningen avtale at midler som angitt i tredje punktum skal forvaltes som en egen investeringsportefølje tilordnet fripolisen. Avtalen skal angi hvordan porteføljen skal settes sammen og hvilken adgang fripoliseinnehaveren har til å endre sammensetningen. En slik avtale kan bare omfatte midler tilsvarende premiereserven knyttet til alderspensjon med tilhørende tilleggsavsetninger og administrasjonsreserve knyttet til fripolisen.
+Ved utstedelse av fripolise kan fripoliseinnehaveren og pensjonsinnretningen avtale at midler som angitt i tredje punktum skal forvaltes som en egen investeringsportefølje tilordnet fripolisen. Avtalen skal angi hvordan porteføljen skal settes sammen og hvilken adgang fripoliseinnehaveren har til å endre sammensetningen. En slik avtale kan bare omfatte midler tilsvarende premiereserven knyttet til alderspensjon med tilhørende bufferfond og administrasjonsreserve knyttet til fripolisen.
 Avtale etter første ledd kan også omfatte kompensasjon fra pensjonsinnretningen til fripoliseinnehaveren for bortfall av rentegarantien. Kompensasjonen skal reflektere verdien av rentegarantien på avtaletidspunktet, basert på realistiske forutsetninger om fremtidig renteutvikling. Kompensasjonen skal tilføres investeringsporteføljen tilknyttet fripoliseinnehaveren.
 Fripolisekontoen skal tilordnes avkastningen av investeringsporteføljen. Fripoliseinnehaveren bærer risikoen for at verdien av investeringsporteføljen blir redusert, hvis ikke noe annet er fastsatt i avtale med pensjonsinnretningen.
 Pensjonsinnretningen kan kreve vederlag for administrasjon og forvaltning av fripolisen, for fripoliseinnehaverens bruk av rett til å endre investeringsporteføljen, samt for eventuell avkastningsgaranti knyttet til fripolisen. Kongen kan gi nærmere regler i forskrift om vederlag knyttet til fripolisen og om dekning av vederlag ved belastning av fripolisekontoen.
@@ -291,7 +292,7 @@ Pensjonsinnretningen har plikt til å kartlegge fripoliseinnehaverens behov og �
 Pensjonsinnretningen har plikt til å kartlegge fripoliseinnehaverens behov og ønske om risiko og til å opplyse om eventuelle forhold som tilsier at en avtale om forvaltning av fripolisen i en egen investeringsportefølje ikke vil være i fripoliseinnehaverens interesse. Før det inngås avtale om utstedelse av fripolise tilordnet en egen investeringsportefølje, skal pensjonsinnretningen i alle tilfelle gi fripoliseinnehaveren råd om sammensetningen av investeringsporteføljen tilpasset blant annet gjenstående tid til uttak av alderspensjon og størrelsen av midlene knyttet til fripolisen. Når fripoliseinnehaveren har nådd en alder med få år igjen til uttak av pensjon, skal pensjonsinnretningen gi råd om risikoreduserende tiltak. En skriftlig sammenfatning av de opplysninger og råd som pensjonsinnretningen gir etter leddet her, skal sendes fripoliseinnehaveren. Kongen kan gi nærmere regler om pliktig informasjon og rådgivning i forskrift.
 
 § 4-7 b. Investeringsvalg knyttet til utstedte fripoliser
-Er det utstedt fripolise med kontraktsfastsatte ytelser, kan fripoliseinnehaveren og pensjonsinnretningen avtale at midler som angitt i tredje punktum skal forvaltes som en egen investeringsportefølje tilordnet fripolisen. Avtalen skal angi hvordan porteføljen skal settes sammen og hvilken adgang fripoliseinnehaveren har til å endre sammensetningen. En slik avtale kan bare omfatte midler tilsvarende premiereserven knyttet til alderspensjon med tilhørende tilleggsavsetninger og administrasjonsreserve knyttet til fripolisen.
+Er det utstedt fripolise med kontraktsfastsatte ytelser, kan fripoliseinnehaveren og pensjonsinnretningen avtale at midler som angitt i tredje punktum skal forvaltes som en egen investeringsportefølje tilordnet fripolisen. Avtalen skal angi hvordan porteføljen skal settes sammen og hvilken adgang fripoliseinnehaveren har til å endre sammensetningen. En slik avtale kan bare omfatte midler tilsvarende premiereserven knyttet til alderspensjon med tilhørende bufferfond og administrasjonsreserve knyttet til fripolisen.
 Bestemmelsene i § 4-7 a annet til syvende ledd gjelder tilsvarende for en fripolise utstedt etter paragrafen her.
 
 § 4-8. Særregler for pensjonskasser
@@ -482,7 +483,7 @@ Del 3 Pensjonsordningens midler
 Kapittel 8 Alminnelige regler
 
 § 8-1. Midler knyttet til pensjonsordningen
-(1) En pensjonsordnings midler omfatter premiereserve til sikring av opptjent pensjon til enhver tid, premiefond og pensjonistenes overskuddsfond. Tilleggsavsetning og kursreserve knyttet til pensjonsordningen inngår også i pensjonsordningens midler.
+(1) En pensjonsordnings midler omfatter premiereserve til sikring av opptjent pensjon til enhver tid, premiefond og pensjonistenes overskuddsfond. Bufferfond knyttet til pensjonsordningen inngår også i pensjonsordningens midler.
 Midler knyttet til fripolise omfattes ikke av pensjonsordningens midler.
 
 § 8-2. Rådighet over pensjonsordningens midler
@@ -602,7 +603,7 @@ Det kan i regelverket fastsettes at medlemmenes premiereserve for alderspensjon 
 (1) Midler tilført pensjonistenes overskuddsfond skal hvert år benyttes som engangspremie for tillegg til ytelsene til pensjonistene. Alle pensjoner skal gis samme prosentvise tillegg.
 (2) Omfatter pensjonsordningen uførepensjon eller etterlattepensjoner i tillegg til alderspensjon, skal slike pensjoner gis samme prosentvise tillegg som i tilfelle gis til alderspensjon under utbetaling.
 (3) Tillegg til pensjoner kan i et enkelt år prosentvis ikke overstige den prosentvise økning av folketrygdens grunnbeløp i året. Det kan likevel gis høyere tillegg for at reguleringen av pensjonene i året og de to foregående år til sammen skal svare til den prosentvise økning av grunnbeløpet i disse tre årene.
-[usikker: LOV-2012-12-14-84]
+[usikker: LOV-2012-12-14-84, LOV-2023-06-16-43]
 
 § 11-3. Tilskudd til pensjonistenes overskuddsfond
 (1) Er midlene i pensjonistenes overskuddsfond i et år ikke tilstrekkelige til å dekke engangspremien for tillegg etter § 11-2 i samsvar med den prosentvise økningen av folketrygdens grunnbeløp i året, kan foretaket bestemme at de nødvendige midler skal overføres fra premiefondet eller foretaket til overskuddsfondet.

@@ -2,21 +2,28 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2021-06-18-97
 Kunngjort: 2021-06-18
 Siste endring: 2026-06-19
-Endringslover: LOV-2022-03-25-13, LOV-2022-06-10-35, LOV-2022-06-10-39, LOV-2022-06-17-44, LOV-2022-06-17-45, LOV-2024-06-25-53, LOV-2025-04-25-12, LOV-2025-06-20-39, LOV-2025-06-20-40, LOV-2026-06-12-22, LOV-2026-06-19-35
+Endringslover: LOV-2022-03-25-13, LOV-2022-06-10-35, LOV-2022-06-10-39, LOV-2022-06-17-44, LOV-2022-06-17-45, LOV-2023-05-11-13, LOV-2023-06-02-17, LOV-2023-06-09-30, LOV-2023-06-16-41, LOV-2023-06-16-42, LOV-2024-06-25-53, LOV-2024-12-13-78, LOV-2025-04-25-12, LOV-2025-06-20-39, LOV-2025-06-20-40, LOV-2025-12-22-115, LOV-2026-06-12-22, LOV-2026-06-19-35
 
 ---
 
 Lov om barnevern (barnevernsloven)
 
-IKKE FULLSTENDIG: 17 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
   LOV-2022-06-10-35: § 3-3 nytt tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2022-06-10-39: Lov om endringer i friskolelova (nytt navn på loven og oppheving av to godkjenningsgrunnlag) (listed as changed, but no change was read)
   LOV-2022-06-17-45: § 12-11 nåværende tredje til åttende ledd blir fjerde til nytt niende ledd. (not understood)
+  LOV-2023-06-02-17: Lov om endringer i lov om midlertidige endringer i lovverket som følge av ankomst av fordrevne fra Ukraina (videreføring mv.) (listed as changed, but no change was read)
+  LOV-2023-06-16-41: § 13-1 første ledd annet punktum skal lyde: (§ 13-1 ledd 1 has no punktum 2)
+  LOV-2023-06-16-42: § 12-11 fjerde ledd skal lyde: (ledd 4 became 6, not 5)
+  LOV-2023-06-16-42: Nåværende fjerde ledd blir femte ledd og skal lyde: (ledd 4 became 6, not 5)
+  LOV-2023-06-16-42: Nåværende fjerde ledd blir femte ledd og skal lyde: (ledd 4 became 6, not 5)
+  LOV-2023-06-16-42: Nåværende femte til niende ledd blir sjette til nytt tiende ledd. (not understood)
   LOV-2024-06-25-53: § 12-11 sjette ledd fjerde punktum skal lyde: (§ 12-11 ledd 6 has no punktum 4)
   LOV-2024-06-25-53: § 3-3 tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2025-06-20-39: § 3-3 tredje ledd skal lyde: (§ 3-3 has no ledd 3)
   LOV-2025-06-20-39: Kapittel 6 overskriften skal lyde: (1 places, no text)
   LOV-2025-06-20-40: § 3-4 tredje ledd skal lyde: (§ 3-4 has text between its ledd)
+  LOV-2025-12-22-115: Overskriften til kapittel 5 skal lyde: (1 places, no text)
   LOV-2026-06-12-22: § 12-11 sjette ledd fjerde punktum skal lyde: (§ 12-11 ledd 6 has no punktum 4)
   LOV-2026-06-12-22: § 3-3 tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2026-06-19-35: § 3-2 nytt fjerde punktum skal lyde: (§ 3-2 has no punktum 4)
@@ -223,6 +230,10 @@ Bestemmelsen i § 4-2 fjerde ledd gjelder tilsvarende.
 Barnevernstjenestens leder, lederens stedfortreder eller påtalemyndigheten kan treffe akuttvedtak om opphold i institusjon dersom det er sannsynlig at barnet utnyttes til menneskehandel, eller det er en nærliggende og alvorlig fare for at barnet kan bli utnyttet til menneskehandel. Akuttvedtaket kan treffes bare når det er nødvendig for å beskytte barnet.
 Dersom det er behov for videre tiltak, skal barnevernstjenesten snarest følge opp akuttvedtaket med en begjæring til barneverns- og helsenemnda om vedtak om opphold i institusjon etter § 6-6. Dersom slik begjæring ikke foreligger innen to uker fra vedtakstidspunktet, faller akuttvedtaket bort.
 Bestemmelsen i § 6-6 annet, fjerde og sjette ledd gjelder tilsvarende.
+
+§ 4-6. Akuttvedtak om utreiseforbud
+Barnevernstjenestens leder, lederens stedfortreder eller påtalemyndigheten kan treffe akuttvedtak om utreiseforbud dersom det er en nærliggende fare for at barnet umiddelbart blir sendt eller tatt med ut av landet til forhold som nevnt i § 5-13 første ledd.
+Dersom det er behov for videre tiltak, skal barnevernstjenesten snarest følge opp akuttvedtaket med en begjæring om utreiseforbud til barneverns- og helsenemnda. Dersom slik begjæring ikke foreligger innen seks uker fra vedtakstidspunktet, faller akuttvedtaket bort.
 
 Kapittel 5. Omsorgsovertakelse, fratakelse av foreldreansvar og adopsjon
 
@@ -650,7 +661,7 @@ Kommisjonens medlemmer oppnevnes av Kongen.
 Departementet kan gi forskrift om kommisjonens oppgaver, organisasjon og saksbehandling.
 
 § 12-9. Klage til statsforvalteren over barnevernstjenestens og barne-, ungdoms- og familieetatens vedtak
-Barnevernstjenestens vedtak kan påklages til statsforvalteren. Det samme gjelder barne-, ungdoms- og familieetatens vedtak om oppfølging etter § 11-3. Også avgjørelse om individuell plan etter § 15-10 kan påklages til statsforvalteren.
+Barnevernstjenestens vedtak kan påklages til statsforvalteren. Det samme gjelder barne-, ungdoms- og familieetatens vedtak om oppfølging etter § 11-3. Også avgjørelse om individuell plan etter § 15-9 kan påklages til statsforvalteren.
 Statsforvalteren kan prøve alle sider av vedtaket. Når klager på barnevernstjenestens vedtak behandles, skal statsforvalteren legge vekt på hensynet til det kommunale selvstyret ved prøving av det frie skjønnet. Dersom et vedtak som gir klageren medhold, ikke kan settes i verk straks, kan statsforvalteren bestemme at det skal settes i verk midlertidige tiltak som kan dekke det øyeblikkelige behovet.
 Første ledd gjelder ikke saker som kan påklages til barneverns- og helsenemnda etter kapittel 14.
 
@@ -659,7 +670,7 @@ Når det er nødvendig, kan barnevernstjenestens leder kreve at politiet bistår
 
 § 12-11. Krav om politiattest
 Personer som skal ansettes i barnevernstjenesten eller utføre oppgaver på vegne av den, jf. § 15-3, skal legge frem politiattest som nevnt i politiregisterloven § 39 første ledd. Tilsvarende gjelder for støttekontakter og andre som utfører oppgaver for barnevernstjenesten som ledd i hjelpetiltak etter kapittel 3. Også tillitspersoner etter § 1-4 og personer som skal føre tilsyn med barn i fosterhjem etter § 9-10, skal legge frem politiattest.
-Personer som skal ansettes i eller utføre oppgaver på vegne av en barnevernsinstitusjon etter kapittel 10, et senter for foreldre og barn etter kapittel 10 eller et omsorgssenter etter kapittel 11, skal legge frem politiattest som nevnt i politiregisterloven § 39 første ledd. Tilsvarende gjelder for personer som utfører andre oppgaver for institusjonen, senteret for foreldre og barn eller omsorgssenteret, og som har direkte kontakt med barn og unge eller foreldre som oppholder seg der.
+Personer som skal ansettes i eller utføre oppgaver på vegne av en barnevernsinstitusjon etter kapittel 10, et senter for foreldre og barn etter kapittel 10 eller et omsorgssenter etter kapittel 11, skal legge frem politiattest som nevnt i politiregisterloven § 39 første ledd. Tilsvarende gjelder for personer som utfører andre oppgaver for en slik institusjon eller et slikt senter og har direkte kontakt med barn og unge eller foreldre som oppholder seg der, og for den som eier eller representerer eieren av en slik institusjon eller et slikt senter dersom vedkommende skal oppholde seg på institusjonen eller senteret.
 Den som skal ansettes i eller utføre oppgaver på vegne av barne-, ungdoms- og familieetaten, og som ikke omfattes av annet ledd, skal legge frem politiattest etter politiregisterloven § 39 første ledd. Dette gjelder kun personer som skal utføre oppgaver som innebærer at de kan ha direkte kontakt med barn.
 Personer som skal oppnevnes som talsperson etter § 14-13, skal legge frem politiattest som nevnt i politiregisterloven § 39 første ledd. Tilsvarende gjelder for personer som skal føre tilsyn med barn i barnevernsinstitusjoner, sentre for foreldre og barn eller omsorgssentre etter § 17-3 annet ledd.
 Personer som skal godkjennes som fosterforeldre, jf. § 9-5, skal legge frem uttømmende og utvidet politiattest i samsvar med politiregisterloven § 41. Tilsvarende gjelder for personer som tar imot barn i avlastningshjem. Det kan kreves avgrenset politiattest etter politiregisterloven § 39 første ledd også fra andre som bor i fosterhjemmet eller avlastningshjemmet. Plikten til å legge fram politiattest i samsvar med første punktum gjelder også den eller de som skal ta imot enslige mindreårige i et familiebasert botilbud som nevnt i § 11-1 femte ledd.
@@ -667,7 +678,7 @@ Den som skal ansettes som nemndleder i barneverns- og helsenemnda, skal legge fr
 Personer med anmerkning knyttet til lov 22. mai 1902 nr. 10 Almindelig borgerlig straffelov §§ 162, 192, 193, 194, 195, 196, 197, 199, 200 annet ledd, 201 første ledd bokstav c, 201 a, 203, 204 a, 219, 224, 229 annet og tredje straffalternativ, 231, 233 og 268 jf. 267 eller straffeloven 231, 232, 257, 258, 274, 275, 282, 283, 291, 293, 294, 295, 296, 299, 301, 302, 303, 304, 305, 306, 309, 310, 311, 312, 314, 327 eller 328 skal ikke få utføre oppgaver overfor mindreårige. Personer med anmerkning knyttet til andre straffebud skal ikke godkjennes som fosterforeldre eller ta imot barn i avlastningshjem dersom anmerkningen kan skape tvil om hvorvidt de egner seg for oppgaven.
 Det kan innhentes nye eller oppdaterte opplysninger etter at politiattest er utstedt, i samsvar med politiregisterloven § 43.
 Departementet kan gi forskrift til denne bestemmelsen.
-[usikker: LOV-2024-06-25-53, LOV-2026-06-12-22]
+[usikker: LOV-2023-06-16-42, LOV-2024-06-25-53, LOV-2026-06-12-22]
 
 Kapittel 13. Taushetsplikt, opplysningsplikt og adgang til å gi opplysninger
 
@@ -675,6 +686,7 @@ Kapittel 13. Taushetsplikt, opplysningsplikt og adgang til å gi opplysninger
 Enhver som utfører tjeneste eller arbeid etter denne loven, har taushetsplikt etter forvaltningsloven §§ 13 til 13 e.
 Taushetsplikten omfatter også opplysninger om fødested, fødselsdato, personnummer, statsborgerforhold, sivilstand, yrke, bopel og arbeidssted. Opplysning om oppholdssted kan likevel gis når det er klart at det ikke vil skade tilliten til barnevernet å gi slik opplysning.
 Opplysninger kan gis til andre forvaltningsorganer når det er nødvendig for å ivareta oppgaver etter denne loven. Også yrkesutøvere etter helsepersonelloven kan gis opplysninger etter denne bestemmelsen. Bestemmelsen i forvaltningsloven § 13 b nr. 6 gjelder ikke.
+[usikker: LOV-2023-06-16-41]
 
 § 13-2. Plikt til å melde fra til barnevernstjenesten
 Enhver som utfører tjeneste eller arbeid for et forvaltningsorgan, skal uten hinder av taushetsplikt melde fra til barnevernstjenesten uten ugrunnet opphold i følgende tilfeller:
@@ -713,6 +725,7 @@ Myndigheter med ansvar etter denne loven kan uten hinder av taushetsplikt innhen
 [usikker: LOV-2026-06-19-35]
 
 § 13-5. Barnevernets opplysningsplikt
+Barnevernstjenesten i barnets tidligere oppholdskommune skal sende melding til barnevernstjenesten i barnets nye oppholdskommune dersom barnevernstjenesten antar at det er behov for videre undersøkelser etter § 2-2 eller oppfølging utover frivillige hjelpetiltak etter § 3-1.
 Barnevernstjenesten skal på eget initiativ gi opplysninger til helse- og omsorgstjenesten i kommunen når det er grunn til å tro at en gravid kvinne misbruker rusmidler på en slik måte at det er overveiende sannsynlig at barnet vil bli født med skade, jf. helse- og omsorgstjenesteloven § 10-3. Taushetsplikten er ikke til hinder for at slike opplysninger gis. Barnevernstjenesten plikter å gi slike opplysninger også etter pålegg fra de organene som er ansvarlige for gjennomføringen av helse- og omsorgstjenesteloven.
 Barnevernstjenesten skal uten hinder av taushetsplikt gi informasjon til politiet om at det er truffet vedtak om skjult adresse i samsvar med denne loven. Barnevernstjenesten skal gi informasjon til politiet så snart som mulig.
 Dersom påtalemyndigheten har besluttet overføring av en sak til barnevernstjenesten etter straffeprosessloven § 71 b, skal barnevernstjenesten underrette påtalemyndigheten om hvorvidt den treffer vedtak i saken eller ikke.
@@ -720,7 +733,7 @@ Dersom et barn er bortført fra barnevernet og til en annen stat, skal barnevern
 Barnevernet skal gi opplysninger til andre offentlige myndigheter når dette følger av annen lov eller forskrift.
 
 § 13-6. Behandling av personopplysninger
-Organer som utfører oppgaver etter denne loven, kan behandle personopplysninger, blant annet opplysninger som nevnt i personvernforordningen artikkel 9 og 10, når det er nødvendig for å utøve myndighet eller utføre andre oppgaver etter loven.
+Organer som utfører oppgaver etter denne loven, kan behandle personopplysninger, blant annet opplysninger som nevnt i personvernforordningen artikkel 9 og 10, når det er nødvendig for å utøve myndighet eller utføre andre oppgaver etter loven. Disse organene kan også behandle slike opplysninger i saker som gjelder ufødte barn.
 Bestemmelsen omfatter også private som utfører oppgaver etter denne loven.
 Departementet kan gi forskrift om behandlingen av personopplysninger, blant annet om formålet med behandlingen, behandlingsansvar, hvilke personopplysninger som kan behandles, adgangen til viderebehandling, utlevering, registerføring og tilgang til registre.
 
@@ -979,7 +992,7 @@ Departementet kan gi forskrift om bidrag etter denne bestemmelsen.
 
 § 15-13. Forsøk for å utvikle samarbeidsformer
 Kongen kan samtykke til at kommuner setter i gang forsøk for å utvikle samarbeidsformer mellom barnevernstjenesten og aktuelle samarbeidspartnere i statlig, fylkeskommunal og kommunal forvaltning.
-Kongen kan samtykke til at forsøket kan gjennomføres uten hinder av lovbestemt taushetsplikt etter denne loven og etter spesialisthelsetjenesteloven § 6-1, helsepersonelloven kapittel 5, forvaltningsloven §§ 13 til 13 f, barnehageloven § 44, helse- og omsorgstjenesteloven § 12-1 og opplæringslova § 15-1.
+Kongen kan samtykke til at forsøket kan gjennomføres uten hinder av lovbestemt taushetsplikt etter denne loven og etter spesialisthelsetjenesteloven § 6-1, helsepersonelloven kapittel 5, forvaltningsloven §§ 13 til 13 f, barnehageloven § 44, helse- og omsorgstjenesteloven § 12-1 og opplæringslova § 22-4.
 Kongen kan også samtykke til at det opprettes et felles register på forsøksstedet. Registeret skal angi hvorvidt de enkelte forvaltningsorganene har personopplysninger, og hvor opplysningene eventuelt finnes.
 Kommunestyret skal fastsette vedtekter for det enkelte forsøk. Forvaltningsloven § 37 gjelder tilsvarende for utarbeidelse av slike vedtekter.
 Vedtektene skal godkjennes av Kongen. I forbindelse med godkjenningen kan Kongen gjøre mindre endringer i vedtektene. Kongen kan gjøre mindre endringer i allerede godkjente vedtekter.

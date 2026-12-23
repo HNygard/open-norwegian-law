@@ -2,13 +2,19 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2017-02-10-5
 Kunngjort: 2017-02-10
 Siste endring: 2026-12-11
-Endringslover: LOV-2025-06-20-70, LOV-2026-12-11-78
+Endringslover: LOV-2023-12-20-106, LOV-2023-12-20-107, LOV-2024-12-20-95, LOV-2025-06-20-70, LOV-2026-12-11-78
 
 ---
 
 Lov om endringer i tobakksskadeloven (gjennomføring av direktiv 2014/40/EU og standardiserte tobakkspakninger)
 
-IKKE FULLSTENDIG: 4 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 10 endringer er ikke satt inn:
+  LOV-2023-12-20-106: Lov om endringar i helselovgivinga (organisatoriske endringar i sentral helseforvaltning) (listed as changed, but no change was read)
+  LOV-2023-12-20-107: § 30 a tredje ledd skal lyde: (§ 30a has no ledd 3)
+  LOV-2023-12-20-107: § 32 første ledd skal lyde: (§ 32 has no ledd 1)
+  LOV-2023-12-20-107: § 35 annet ledd skal lyde: (§ 35 has no ledd 2)
+  LOV-2024-12-20-95: § 34 a første ledd skal lyde: (§ 34a has no ledd 1)
+  LOV-2024-12-20-95: § 35 annet ledd oppheves. (§ 35 has no ledd 2)
   LOV-2025-06-20-70: § 21 a første ledd skal lyde: (§ 21a has no ledd 3)
   LOV-2025-06-20-70: Tredje og femte ledd oppheves. Fjerde ledd blir tredje ledd. (§ 21a has no ledd 3)
   LOV-2025-06-20-70: Tredje og femte ledd oppheves. Fjerde ledd blir tredje ledd. (§ 21a has no ledd 3)
@@ -131,8 +137,10 @@ Nytt kapittel 6A skal lyde:
 § 30. Standardisert utforming av pakninger og varer
 
 § 30 a. Helseadvarsel og produktpresentasjon
+[usikker: LOV-2023-12-20-107]
 
 § 32. Tobakksvarers innhold og utslipp
+[usikker: LOV-2023-12-20-107]
 
 § 33. Minstestørrelse på forpakninger av tobakksvarer
 
@@ -152,6 +160,7 @@ Med nye tobakks- og nikotinprodukter forstås produkter som er plassert på mark
 Departementet kan i forskrift fastsette nærmere bestemmelser om vilkår for godkjenning, nødvendig dokumentasjon, krav om undersøkelser, rapporteringsplikter og gebyrer for godkjenning.
 Kapittel 7 overskriften skal lyde:
 § 34 a. Registrering, kvalitet og sikkerhet ved elektroniske sigaretter mv.
+[usikker: LOV-2024-12-20-95]
 
 § 34 b. Skadelige og uønskede virkninger av elektroniske sigaretter mv.
 
@@ -178,6 +187,7 @@ Tilsynsmyndighetene kan fastsette omsetningsforbud for enkelte produkter eller p
 Departementet kan i forskrift gi nærmere bestemmelser til gjennomføring og utfylling av første og annet ledd.
 Kapittel 8 overskriften skal lyde:
 § 35. Tilsynsansvar
+[usikker: LOV-2023-12-20-107, LOV-2024-12-20-95]
 
 Kapittel 8. Opplysnings- og rapporteringsplikter
 

@@ -2,15 +2,16 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2019-06-14-21
 Kunngjort: 2019-06-14
 Siste endring: 2026-06-19
-Endringslover: LOV-2020-12-18-149, LOV-2021-05-07-34, LOV-2022-06-22-81, LOV-2026-06-19-48
+Endringslover: LOV-2020-12-18-149, LOV-2021-05-07-34, LOV-2022-06-22-81, LOV-2023-03-31-5, LOV-2023-06-16-59, LOV-2026-06-19-48
 
 ---
 
 Lov om arv og dødsboskifte (arveloven)
 
-IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 3 endringer er ikke satt inn:
   LOV-2020-12-18-149: § 181 skal lyde: (1 places, no text)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
+  LOV-2023-03-31-5: I lov 14. juni 2019 nr. 21 om arv og dødsboskifte skal § 96 fjerde ledd nytt tredje punktum lyde: (several § 96)
 
 Prop.107 L (2017–2018), Innst.252 L (2018–2019), Lovvedtak 55 (2018–2019). Stortingets første og andre gangs behandling hhv. 9. og 14. mai 2019. Fremmet av Justis- og beredskapsdepartementet.
 Følgende lover oppheves:
@@ -123,7 +124,7 @@ Den lengstlevende ektefellen har ikke rett til uskifte hvis det sannsynliggjøre
 En ektefelle som vil gjøre bruk av retten til uskifte, skal innen 60 dager etter dødsfallet sende melding til tingretten etter reglene i § 96.
 
 § 20. Ektefellens ansvar for arvelaterens forpliktelser
-Ved å overta boet uskiftet blir den lengstlevende ektefellen ansvarlig for arvelaterens forpliktelser. Ektefellen kan utstede proklama etter §§ 100 til 103.
+Ved å overta boet uskiftet blir den lengstlevende ektefellen ansvarlig for arvelaterens forpliktelser. Ektefellen kan utstede proklama etter §§ 100 til 103. § 116 femte ledd gjelder tilsvarende.
 
 § 21. Hvilke eiendeler som går inn i uskifteformuen etter at boet er overtatt uskiftet
 Alt som den lengstlevende ektefellen blir eier av, går inn i uskifteformuen. Dette gjelder likevel ikke eiendeler som skal være særeie for den lengstlevende etter ektepakt mellom ektefellene, eller som en giver eller testator har bestemt at skal være særeie, jf. ekteskapsloven § 48. Hvis den lengstlevende har overtatt arvelaterens særeie uskiftet etter § 14 annet ledd, gjelder reglene der tilsvarende.
@@ -193,7 +194,7 @@ En samboers rett til uskifte etter dette kapitlet kan begrenses ved testament ba
 En samboer som vil gjøre bruk av retten til uskifte, skal innen 60 dager etter dødsfallet sende melding til tingretten etter reglene i § 96.
 
 § 35. Samboerens ansvar for arvelaterens forpliktelser mv.
-Ved å overta boet uskiftet blir samboeren ansvarlig for arvelaterens forpliktelser. Samboeren kan utstede proklama etter §§ 100 til 103.
+Ved å overta boet uskiftet blir samboeren ansvarlig for arvelaterens forpliktelser. Samboeren kan utstede proklama etter §§ 100 til 103. § 116 femte ledd gjelder tilsvarende.
 
 § 36. Hvilke eiendeler som inngår i uskifteformuen
 Alt samboeren er eller blir eier av som hører naturlig sammen med de eiendelene han eller hun har overtatt uskiftet, går inn i uskifteformuen. § 21 annet ledd gjelder tilsvarende.
@@ -501,8 +502,10 @@ Departementet kan i forskrift gi nærmere regler om registrering og sikring av b
 
 § 92. Formuesfullmakter og bankboksfullmakter mv.
 Retten kan gi arvingene fullmakt til innsyn i arvelaterens formues- og gjeldsforhold, herunder opplysninger om fastsetting av skatt, jf. skatteforvaltningsloven § 3-10. Slik fullmakt kan ikke gis til arvinger som etter testament bare skal motta et bestemt, avgrenset gode av liten verdi. Fullmakt etter første punktum gir rett til innsyn i saldoen på arvelaterens bankkonti på dødsfallstidspunktet, samt transaksjonsdata de tre siste månedene før dødsfallet. Finansinstitusjonen skal, når særlige grunner tilsier det, gi innsyn også i transaksjonsdataene for de siste tolv månedene før dødsfallet. For innsyn i eldre transaksjonsdata må det foreligge ekstraordinære omstendigheter.
+I de første 60 dagene etter arvelaterens død kan arvelaterens ektefelle eller en samboer som har, har hatt eller venter barn med arvelateren, også uten formuesfullmakt kreve innsyn i arvelaterens formues- og gjeldsforhold etter reglene i første ledd.
 Retten kan gi et begravelsesbyrå fullmakt til innsyn i arvelaterens siste års skattemelding og fastsetting av skatt for siste år hvis begravelsesbyrået har behov for dette som følge av at det er gitt i oppdrag å søke om gravferdsstønad.
 Retten kan gi fullmakt til å gjennomgå arvelaterens bankboks. En av finansinstitusjonens ansatte skal være til stede når bankboksen gås gjennom.
+Departementet kan i forskrift gi nærmere regler om fullmakter og innsynsrett som nevnt i første til fjerde ledd og kan herunder gi regler som presiserer omfanget av innsynsretten og hos hvem det kan kreves innsyn. I forskriften kan det gjøres unntak fra reglene i denne paragrafen.
 
 § 93. Kunngjøring av frist for å melde krav (proklama) før skifteform er valgt
 Før det er avgjort om boet skal skiftes privat eller offentlig, skal retten, hvis noen av arvingene krever det, kunngjøre en frist for kreditorene til å melde sine krav etter reglene om proklama i §§ 100 til 103.
@@ -523,6 +526,7 @@ Hvis uskifteboet omfatter særeiemidler og ikke skal deles likt ved et senere sk
 Er det en samboer som vil gjøre bruk av retten til uskifte etter kapittel 6, gjelder reglene i annet ledd tilsvarende for å fastslå forholdet mellom samboernes eiendeler og forpliktelser.
 Er den lengstlevende ektefellen eller samboeren eller noen av arvingene under vergemål, skal retten sende fylkesmannen der personen bor, opplysninger om melding, erklæring, registrering og verdsettelse som nevnt i første til tredje ledd. For arving under vergemål skal fylkesmannen vurdere om det skal oppnevnes setteverge etter vergemålsloven § 34.
 Fristen etter første ledd er ikke til hinder for at et bo under offentlig skifte tilbakeleveres til arvelaterens ektefelle eller samboer til uskifte etter reglene i § 158 annet ledd. Fristen etter første ledd er heller ikke til hinder for at arvelaterens ektefelle eller samboer overtar boet i uskifte etter at privat skifte er påbegynt, så lenge skiftet ikke er avsluttet.
+[usikker: LOV-2023-03-31-5]
 
 § 97. Uskifteattest
 Retten skal så snart det er avklart at vilkårene for uskifte er oppfylt, og fylkesmannen eventuelt er varslet etter § 96 fjerde ledd, utstede en uskifteattest. Ved privat skifte mellom den lengstlevende og de av arvelaterens arvinger som har krav på arven straks, skal uskifteattesten utstedes når arvingene gir samtykke til det eller bekrefter at det er inngått bindende avtale om oppgjøret. Ved uskifteattesten blir den lengstlevende ektefellen eller samboeren legitimert til å rå over arvelaterens eiendeler.
@@ -643,6 +647,8 @@ Kapittel 16. Privat skifte
 Skal boet skiftes privat, må minst én av de myndige arvingene overfor retten påta seg ansvaret for arvelaterens forpliktelser. Påtar flere arvinger seg dette ansvaret, er de fullt og solidarisk ansvarlige overfor kreditorene. De øvrige arvingene er ansvarlige for arvelaterens forpliktelser bare inntil verdien av sin arv.
 Hvis boets eiendeler antas å være verdt mindre enn tre ganger grunnbeløpet i folketrygden, er ansvaret etter første ledd første og annet punktum begrenset til boets eiendeler etter at begravelsesomkostningene er dekket.
 Er ingen av arvingene myndige, kan boet skiftes privat uten at noen påtar seg ansvaret for arvelaterens forpliktelser etter første ledd. Arvingene er da ansvarlige for arvelaterens forpliktelser bare inntil verdien av sin arv.
+En arving som etter testament bare skal motta et bestemt, avgrenset gode av liten verdi, regnes ikke som arving etter første ledd første og annet punktum og tredje ledd første punktum.
+Hvis eiendelene i boet ikke er tilstrekkelige til å oppfylle alle forpliktelsene etter arvelateren, kan en arvings ansvar etter første ledd første punktum i ekstraordinære tilfeller lempes overfor enkeltstående kreditorer når retten under hensyn til kravets størrelse, arvingens økonomiske bæreevne og forholdene ellers finner at ansvaret for dette kravet virker urimelig tyngende for arvingen. Første punktum gjelder ikke for krav arvingen hadde eller må ha hatt kunnskap om før han eller hun påtok seg ansvaret. Kravet kan ikke reduseres til et beløp som er lavere enn det kreditoren kunne ha regnet med å få dekket dersom boet hadde vært skiftet offentlig. Sak om lemping av ansvaret etter første punktum må reises av arvingen etter tvistelovens regler med kreditor som motpart innen ett år etter at arvingen fikk kunnskap om kravet.
 
 § 117. Frist for å kreve privat skifte
 Innen 60 dager etter dødsfallet eller innen en annen frist som retten setter, må en arving ha påtatt seg ansvaret for arvelaterens forpliktelser etter § 116 første ledd hvis boet skal skiftes privat.
@@ -655,6 +661,7 @@ I skifteattesten skal det opplyses om hvem som er arvinger i boet. Har en arving
 Boet er overtatt til privat skifte når det er utstedt skifteattest. Den som skifteattesten er utstedt til, er legitimert til å rå over arvelaterens eiendeler og til å forplikte boet.
 Foreligger det vesentlige feil ved skifteattesten, kan attesten kreves rettet. Avslag på skifteattest kan ankes.
 Retten skal underrette samtlige kjente arvinger om innholdet i skifteattesten. Er noen av arvingene mindreårige eller fratatt rettslig handleevne, skal retten sende kopi av skifteattesten til fylkesmannen. Går et testament ut på at det skal opprettes en stiftelse, skal retten sende kopi av skifteattesten til Stiftelsestilsynet.
+Skifteattesten gir rett til innsyn i arvelaterens formues- og gjeldsforhold, herunder opplysninger om fastsetting av skatt, jf. skatteforvaltningsloven § 3-10. § 92 første ledd tredje til femte punktum gjelder tilsvarende.
 Departementet kan i forskrift gi nærmere regler om skifteattester, herunder om hvem skifteattester skal utstedes til, og innholdet i skifteattester. Det kan i en slik forskrift gjøres unntak fra reglene i denne paragrafen.
 
 § 119. Oppgaver ved gjennomføringen av et privat skifte
@@ -772,7 +779,7 @@ Retten og bostyreren er ikke bundet av arvingenes standpunkt hvis det ikke er ti
 
 § 139. Stedfortreder for person under vergemål og for upersonlig rettssubjekt
 Er en arving mindreårig, er det vergen som representerer arvingen under skiftet og ivaretar arvingens rettigheter og plikter. Er foreldrene verger i fellesskap, gjelder vergemålsloven § 18.
-Første ledd første punktum gjelder tilsvarende for en arving som er fratatt rettslig handleevne, når fratakelsen omfatter slike disposisjoner som er nødvendige for å ivareta en arvings rettigheter og plikter under et skifte. Første ledd første punktum gjelder tilsvarende også for en arving som på grunn av sin psykiske helsetilstand ikke er i stand til å ivareta sine egne interesser under skiftet. Har arvingen ikke verge, skal retten eller bostyreren sørge for at det oppnevnes verge.
+Første ledd første punktum gjelder tilsvarende for en arving som er fratatt rettslig handleevne, når fratakelsen omfatter slike disposisjoner som er nødvendige for å ivareta en arvings rettigheter og plikter under et skifte. Første ledd første punktum gjelder tilsvarende også for en arving som på grunn av sin psykiske helsetilstand ikke er i stand til å ivareta sine egne interesser under skiftet. Har arvingen ikke verge, skal retten eller bostyreren gi melding til statsforvalteren om at det skal oppnevnes verge, med mindre arvingen har en fremtidsfullmektig som kan ivareta arvingens interesser under skiftet.
 En mindreårig arving over 15 år og en arving som nevnt i annet ledd skal innkalles til skiftesamlinger og bomøter. Arvingen skal opplyses om at han eller hun har rett, men ikke plikt, til å være til stede. Arvingen skal samtidig med vergen gjøres kjent med avgjørelser som treffes under skiftet, hvis ikke arvingen selv har erklært at det er unødvendig. For arvingens rett til innsyn i dokumenter gjelder tvisteloven § 14-1 første ledd annet og tredje punktum tilsvarende.
 Er arvingen et upersonlig rettssubjekt, gjelder reglene i tvisteloven kapittel 2 tilsvarende under skiftet.
 
@@ -1098,6 +1105,7 @@ Arvelova § 70 første ledd gjeld tilsvarande.
 § 95. Fremgangsmåten ved privat skifte
 
 § 96. Åpning av offentlig skifte
+[usikker: LOV-2023-03-31-5]
 
 § 97. Stedlig og internasjonal kompetanse
 
