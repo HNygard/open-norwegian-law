@@ -2,6 +2,7 @@
     "lawId": "LOV-2006-05-19-16",
     "lawName": "Lov 19 mai 2006 nr. 16 om rett til innsyn i dokument i offentleg verksemd (offentleglova)",
     "shortName": "offentleglova, offl",
+    "allPossibleNamesForLaw": ["offentleglova", "offl", "rett til innsyn i dokument i offentleg verksemd"],
     "authorityDescription": ".JD (Justis- og beredskapsdepartementet)",
     "chapters": [
         {
@@ -11,7 +12,7 @@
                     "name": "§ 1",
                     "title": "Formål",
                     "sections": [
-                        "Formålet med lova er å leggje til rette for at offentleg verksemd er open og gjennomsiktig, for slik å styrkje informasjons- og ytringsfridommen, den demokratiske deltakinga, rettstrygglelken for den enkelte, tilliten til det offentlege og kontrollen frå ålmenta_ Lova skal og leggje til rette for vidarebruk av offentleg informasjon."
+                        "Formålet med lova er å leggje til rette for at offentleg verksemd er open og gjennomsiktig, for slik å styrkje informasjons- og ytringsfridommen, den demokratiske deltakinga, rettstryggleiken for den enkelte, tilliten til det offentlege og kontrollen frå ålmenta. Lova skal òg leggje til rette for vidarebruk av offentleg informasjon."
                     ]
                 },
                 {
