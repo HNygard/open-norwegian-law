@@ -82,6 +82,11 @@ final class TargetReader {
                 at++;
             } else if (token.text.equals(".") && (next(-1, Type.NUMBER) || next(-1, Type.LETTER) || next(-1, Type.ROMAN))) {
                 at++; // "§ 4. annet ledd"
+            } else if (token.type == Type.LETTER && !joined && next(-1, Type.LEDD)
+                    && next(1, Type.AND) && tokens.get(at + 1).text.equals("og")
+                    && next(2, Type.LETTER) && at + 3 == tokens.size()
+                    && !token.value().equals(tokens.get(at + 2).value())) {
+                enter(Kind.BOKSTAV, readValues(Kind.BOKSTAV, isNew));
             } else if (token.type == Type.LETTER && !joined) { // "første ledd g nr. 7"
                 enter(Kind.BOKSTAV, Collections.singletonList(new Value(token.value(), isNew)));
                 isNew = false;

@@ -12,6 +12,12 @@ import java.util.stream.Collectors;
 /** One line of an amending law gives what it does, and where. The lines are from real announcements. */
 public class InstructionReaderTest {
     @Test
+    void bareLetterPair() {
+        assertUnknown("§ 6-40 femte ledd b og B) oppheves.");
+        assertReads("§ 6-40 femte ledd b og c skal lyde:", "replace § 6-40/ledd 5/bokstav b", "replace § 6-40/ledd 5/bokstav c");
+    }
+
+    @Test
     void pairedMoves() {
         Assertions.assertFalse(InstructionReader.read("Nåværende fjerde, femte og sjette ledd blir henholdsvis femte, sjette og sjuende ledd.",
                 Collections.singletonList(new Place(Place.Kind.PARAGRAF, "3-2"))).isPresent());

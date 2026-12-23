@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 211
   - Ikke fullstendige: 638
 - Uten endringer funnet: 4182
-- Endringer satt inn: 24794
-- Endringer utelatt: 8387
+- Endringer satt inn: 24800
+- Endringer utelatt: 8384
 
 ## Per år
 
@@ -74,7 +74,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall |
 |---|---:|
-| not understood | 1183 |
+| not understood | 1180 |
 | listed as changed, but no change was read | 767 |
 | 1 places, 2 texts | 144 |
 | 1 places, no text | 139 |
