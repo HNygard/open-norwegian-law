@@ -8,12 +8,10 @@ Endringslover: LOV-2015-06-19-61, LOV-2015-06-19-65, LOV-2016-06-17-47, LOV-2016
 
 Lov om helseregistre og behandling av helseopplysninger (helseregisterloven)
 
-IKKE FULLSTENDIG: 10 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-2016-06-17-47: Lov om endringer i helseregisterloven m.m. (kommunalt pasient- og brukerregister m.m.) (listed as changed, but no change was read)
   LOV-2016-12-09-88: § 19 første ledd tredje punktum skal lyde: (§ 19 ledd 1 has no punktum 3)
   LOV-2018-06-15-38: Någjeldende § 3 tredje og fjerde ledd blir nytt fjerde og femte ledd. (not understood)
-  LOV-2018-06-15-38: Någjeldende § 6 femte ledd blir nytt tredje ledd. (not understood)
-  LOV-2018-06-15-38: § 30 annet og fjerde ledd oppheves. Någjeldende tredje ledd blir nytt annet ledd. (not understood)
   LOV-2020-12-04-133: § 11 andre ledd bokstav j og ny bokstav k skal lyde: (§ 11 ledd 2 has no bokstav j)
   LOV-2020-12-04-133: § 11 andre ledd bokstav j og ny bokstav k skal lyde: (§ 11 ledd 2 has no bokstav j)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
@@ -242,15 +240,7 @@ Ved behandling av helseopplysninger i strid med loven eller forskrifter gitt i m
 
 § 30. Straff
 Overtredelse av § 17 om taushetsplikt straffes etter straffeloven § 209, likevel slik at medvirkning straffes.
-Med bøter eller fengsel inntil ett år eller begge deler straffes den som forsettlig eller grovt uaktsomt
-  a) behandler helseopplysninger uten nødvendig konsesjon eller i strid med konsesjonsvilkår etter § 7
-  b) behandler helseopplysninger i strid med § 21
-  c) unnlater å informere den registrerte etter § 24, jf. personopplysningsloven §§ 19 eller 20
-  d) unnlater å gi opplysninger til tilsynsmyndighetene etter § 26
-  e) unnlater å etterkomme pålegg eller overtrer vilkår fra tilsynsmyndighetene etter § 27
-  f) overtrer forbudet mot urettmessig tilegnelse av helseopplysninger i § 18.
 Ved særdeles skjerpende omstendigheter kan fengsel inntil tre år idømmes. Ved avgjørelsen av om det foreligger særdeles skjerpende omstendigheter skal det blant annet legges vekt på faren for stor skade eller ulempe for den registrerte, den tilsiktede vinningen ved overtredelsen, overtredelsens varighet og omfang, utvist skyld, og om den databehandlingsansvarlige tidligere er straffet for å ha overtrådt tilsvarende bestemmelser.
-I forskrift som gis i medhold av loven, kan det fastsettes at den som forsettlig eller grovt uaktsomt overtrer forskriften skal straffes med bøter eller fengsel inntil ett år eller begge deler.
 
 § 31. Erstatning
 Den dataansvarlige og databehandleren skal erstatte skader som er oppstått som følge av at helseopplysninger er behandlet i strid med personvernforordningen, etter forordningen artikkel 82 og personopplysningsloven § 30. Ansvaret gjelder tilsvarende ved brudd på denne loven eller forskrifter gitt i medhold av loven.
