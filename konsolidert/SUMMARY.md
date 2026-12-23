@@ -9,16 +9,16 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 ## Tall
 
 - Lover konsolidert: 5031
-- Endringslover: 4133 (i endringslover/)
-- Andre lover: 898
-- Fullstendige: 4376
-- Ikke fullstendige: 655
+- Endringslover: 4132 (i endringslover/)
+- Andre lover: 899
+- Fullstendige: 4393
+- Ikke fullstendige: 638
 - Med endringer: 849
-  - Fullstendige: 194
-  - Ikke fullstendige: 655
+  - Fullstendige: 211
+  - Ikke fullstendige: 638
 - Uten endringer funnet: 4182
 - Endringer satt inn: 24743
-- Endringer utelatt: 8455
+- Endringer utelatt: 8412
 
 ## Per år
 
@@ -26,43 +26,43 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 |---|---:|---:|---:|
 | 1982 | 96 | 86 | 10 |
 | 1983 | 54 | 52 | 2 |
-| 1984 | 101 | 91 | 10 |
+| 1984 | 101 | 92 | 9 |
 | 1985 | 103 | 80 | 23 |
 | 1986 | 79 | 71 | 8 |
 | 1987 | 103 | 94 | 9 |
-| 1988 | 110 | 91 | 19 |
-| 1989 | 108 | 95 | 13 |
+| 1988 | 110 | 92 | 18 |
+| 1989 | 108 | 96 | 12 |
 | 1990 | 81 | 74 | 7 |
 | 1991 | 91 | 78 | 13 |
 | 1992 | 144 | 115 | 29 |
-| 1993 | 141 | 122 | 19 |
+| 1993 | 141 | 124 | 17 |
 | 1994 | 80 | 70 | 10 |
 | 1995 | 88 | 73 | 15 |
-| 1996 | 110 | 97 | 13 |
+| 1996 | 110 | 98 | 12 |
 | 1997 | 99 | 78 | 21 |
-| 1998 | 88 | 78 | 10 |
+| 1998 | 88 | 79 | 9 |
 | 1999 | 108 | 85 | 23 |
-| 2000 | 127 | 106 | 21 |
+| 2000 | 127 | 108 | 19 |
 | 2001 | 119 | 98 | 21 |
-| 2002 | 112 | 93 | 19 |
+| 2002 | 112 | 94 | 18 |
 | 2003 | 135 | 112 | 23 |
 | 2004 | 101 | 84 | 17 |
-| 2005 | 136 | 104 | 32 |
+| 2005 | 136 | 105 | 31 |
 | 2006 | 105 | 91 | 14 |
 | 2007 | 133 | 112 | 21 |
-| 2008 | 123 | 112 | 11 |
+| 2008 | 123 | 114 | 9 |
 | 2009 | 139 | 120 | 19 |
 | 2010 | 91 | 76 | 15 |
 | 2011 | 65 | 55 | 10 |
 | 2012 | 94 | 76 | 18 |
-| 2013 | 133 | 119 | 14 |
+| 2013 | 133 | 120 | 13 |
 | 2014 | 94 | 82 | 12 |
 | 2015 | 133 | 117 | 16 |
 | 2016 | 124 | 113 | 11 |
-| 2017 | 129 | 110 | 19 |
+| 2017 | 129 | 111 | 18 |
 | 2018 | 121 | 108 | 13 |
 | 2019 | 111 | 102 | 9 |
-| 2020 | 175 | 155 | 20 |
+| 2020 | 175 | 157 | 18 |
 | 2021 | 171 | 155 | 16 |
 | 2022 | 122 | 110 | 12 |
 | 2023 | 116 | 110 | 6 |
@@ -74,8 +74,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall |
 |---|---:|
-| not understood | 1230 |
-| listed as changed, but no change was read | 783 |
+| not understood | 1203 |
+| listed as changed, but no change was read | 767 |
 | 1 places, 2 texts | 145 |
 | 1 places, no text | 139 |
 | § 8-1 has text between its ledd | 62 |
