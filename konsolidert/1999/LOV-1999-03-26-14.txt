@@ -8,7 +8,7 @@ Endringslover: LOV-1999-12-03-81, LOV-1999-12-17-94, LOV-1999-12-22-103, LOV-200
 
 Lov om skatt av formue og inntekt (skatteloven).
 
-IKKE FULLSTENDIG: 767 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 762 endringer er ikke satt inn:
   LOV-1999-12-03-81: § 10-40 tredje ledd annet punktum skal lyde: (§ 10-40 has text between its ledd)
   LOV-1999-12-17-94: § 2-5 første ledd oppheves. Nåværende annet og tredje ledd blir nytt første og annet ledd. (§ 2-5 has text between its ledd)
   LOV-1999-12-17-94: § 2-5 første ledd oppheves. Nåværende annet og tredje ledd blir nytt første og annet ledd. (§ 2-5 has text between its ledd)
@@ -677,7 +677,6 @@ IKKE FULLSTENDIG: 767 endringer er ikke satt inn:
   LOV-2023-12-20-98: § 11-2 tredje ledd nytt tredje punktum skal lyde: (§ 11-2 has text between its ledd)
   LOV-2023-12-20-98: § 11-4 tredje ledd nytt tredje punktum skal lyde: (§ 11-4 has text between its ledd)
   LOV-2023-12-20-98: § 17-1 første ledd skal lyde: (§ 17-1 has text between its ledd)
-  LOV-2023-12-20-98: § 2-3 første ledd nye bokstaver k, l og m skal lyde: (not understood)
   LOV-2023-12-20-98: § 19-6 første ledd nåværende bokstav h, i og j blir bokstav i, j og ny k. (not understood)
   LOV-2023-12-20-98: Del V, § 5-42 bokstav a skal lyde: (not understood)
   LOV-2023-12-20-102: § 10-11 første ledd nytt tredje punktum skal lyde: (§ 10-11 ledd 1 has no punktum 3)
@@ -701,10 +700,6 @@ IKKE FULLSTENDIG: 767 endringer er ikke satt inn:
   LOV-2024-12-20-86: § 10-70 niende ledd femte punktum, nytt sjette og nytt syvende punktum skal lyde: (§ 10-70 ledd 9 has no punktum 5)
   LOV-2024-12-20-86: § 10-70 niende ledd nåværende femte punktum blir nytt åttende punktum. (§ 10-70 ledd 9 has no punktum 5)
   LOV-2024-12-20-86: § 2-1 tiende ledd bokstav e skal lyde: (§ 2-1 has no ledd 10)
-  LOV-2024-12-20-86: § 2-3 første ledd bokstav k første punktum skal lyde: (§ 2-3 ledd 1 has no bokstav k)
-  LOV-2024-12-20-86: § 2-3 første ledd bokstav l skal lyde: (§ 2-3 ledd 1 has no bokstav l)
-  LOV-2024-12-20-86: § 2-3 første ledd bokstav m skal lyde: (§ 2-3 ledd 1 has no bokstav l)
-  LOV-2024-12-20-86: § 2-3 første ledd ny bokstav n skal lyde: (§ 2-3 ledd 1 has no bokstav l)
   LOV-2024-12-20-86: § 6-13 første ledd annet og tredje punktum skal lyde: (two texts for punktum 3)
   LOV-2024-12-20-86: § 6-13 første ledd annet og tredje punktum skal lyde: (two texts for punktum 3)
   LOV-2024-12-20-86: § 6-13 første ledd nåværende tredje punktum blir nytt fjerde punktum. (two texts for punktum 3)
@@ -911,6 +906,10 @@ Person, selskap eller innretning, som ikke har skatteplikt etter §§ 2-1 eller 
        1) Skatteplikten omfatter inntekt vunnet ved arbeid om bord i tjeneste hos rederi eller hos arbeidsgiver som driver virksomhet på norsk registrert fartøy, begrenset etter § 2-36 fjerde ledd. Dette gjelder ikke når det godtgjøres at vedkommende er skattepliktig til bostedsstaten av hele sin hyreinntekt og dobbeltbeskatning ikke er forebygget gjennom skatteavtale med vedkommende stat.
        2) For person bosatt i Norden gjelder skatteplikten etter nr. 1 også ved tjenestegjøring på utenlandsregistrert fartøy som eies eller drives av norsk rederi, eller ved tjeneste hos norsk rederi eller hos norsk arbeidsgiver som driver virksomhet ombord på slikt fartøy.
        3) Skatteplikten etter nr. 1 og 2 gjelder likevel ikke for person som er bosatt utenfor Norden og ansatt på skip registrert i Det Norske Internasjonale Skipsregister (NIS) eller er ansatt i tjeneste hos utenlandsk arbeidsgiver som driver virksomhet om bord. Skatteplikten gjelder heller ikke for person som er skattepliktig etter første ledd k,l, m, n eller o.
+  k) formue knyttet til og inntekt av undersøkelse og utvinning av mineralforekomster, og dertil knyttet virksomhet og arbeid, på norsk kontinentalsokkel som fastsatt i kontinentalsokkelloven. Departementet kan i forskrift unnta visse typer skipstransport fra skatteplikten etter denne bokstav,
+  l) formue knyttet til og inntekt av undersøkelse og utnyttelse av fornybare energiressurser, og dertil knyttet virksomhet og arbeid, i sonene opprettet i medhold av økonomiske soneloven. Skatteplikten gjelder også omforming og overføring av elektrisk energi utenfor sonene, og virksomhet og arbeid i tilknytning til dette. Forrige punktum gjelder bare i den utstrekning Norges rett til å skattlegge virksomhet og arbeid som nevnt, følger av folkeretten eller av særskilt avtale med fremmed stat. Kongen kan bestemme at skatteplikten etter denne bokstav skal gjelde på norsk kontinentalsokkel som fastsatt i kontinentalsokkelloven,
+  m) formue knyttet til og inntekt av undersøkelse og utøvelse av karbonhåndtering, og dertil knyttet virksomhet og arbeid, i sonene opprettet i medhold av økonomiske soneloven og på norsk kontinentalsokkel som fastsatt i kontinentalsokkelloven. Skatteplikten gjelder også transport av CO₂ og utnyttelse av undersjøiske reservoarer til lagring av CO₂ utenfor norsk kontinentalsokkel, og virksomhet og arbeid i tilknytning til dette. Forrige punktum gjelder bare i den utstrekning Norges rett til å skattlegge virksomhet og arbeid som nevnt, følger av folkeretten eller av særskilt avtale med fremmed stat. Departementet kan i forskrift unnta visse typer skipstransport fra skatteplikten etter denne bokstav,
+  n) formue knyttet til og inntekt av undersøkelse og produksjon av akvatiske organismer (akvakultur) i sonene opprettet i medhold av økonomiske soneloven og sedentære arter på norsk kontinentalsokkel som fastsatt i kontinentalsokkelloven, og dertil knyttet virksomhet og arbeid. Departementet kan i forskrift unnta visse typer skipstransport fra skatteplikten etter denne bokstav.
   o) formue knyttet til og inntekt av undersøkelse etter og utvinning av undersjøiske petroleumsforekomster og dertil knyttet virksomhet og arbeid, herunder rørledningstransport av utvunnet petroleum
        1) i indre norsk farvann, på norsk sjøterritorium og på norsk kontinentalsokkel som fastsatt i kontinentalsokkelloven,
        2) i tilstøtende havområder for petroleumsforekomster som strekker seg utover midtlinjen i forhold til annen stat, i den utstrekning utvinningen er forbeholdt Norge etter avtale med vedkommende annen stat,
@@ -918,7 +917,7 @@ Person, selskap eller innretning, som ikke har skatteplikt etter §§ 2-1 eller 
        4) i riket for så vidt gjelder transport av petroleum ved rørledning fra områder som nevnt i nr. 1, 2 eller 3, samt annen virksomhet ved mottaks- og utskipningsanlegg som ledd i utvinning og rørledningstransport av slik petroleum.
      Departementet kan bestemme at visse arter virksomhet eller arbeid ikke skal omfattes av denne bokstav.
 Arbeidstaker som er bosatt i utlandet og stilles til rådighet for andre for å utføre arbeid her i riket, plikter å svare skatt av inntekt av dette arbeidet.
-[usikker: LOV-2008-12-12-99, LOV-2009-03-06-14, LOV-2012-12-07-76, LOV-2015-06-19-52, LOV-2017-06-21-78, LOV-2020-12-21-164, LOV-2024-12-20-86]
+[usikker: LOV-2008-12-12-99, LOV-2009-03-06-14, LOV-2012-12-07-76, LOV-2015-06-19-52, LOV-2017-06-21-78, LOV-2020-12-21-164]
 
 § 2-4. Eier av norsk-kontrollert selskap m.v. i lavskattland
 Eier av norsk-kontrollert aksjeselskap og likestilt selskap og sammenslutning i lavskattland er skattepliktig for andel av selskapets resultat etter bestemmelsene i §§ 10-60 til 10-68. Det samme gjelder for skattyter som kontrollerer annen selvstendig innretning og formuesmasse i lavskattland, og som skattyteren har fordeler av.
