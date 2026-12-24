@@ -426,4 +426,9 @@ public class InstructionReaderTest {
     private static void assertUnknown(String line) {
         Assertions.assertEquals(Optional.empty(), InstructionReader.read(line, Collections.emptyList()), line);
     }
+
+    @Test
+    void chapterHeadingIsNotTheActTitle() {
+        assertReads("I kapittel 2a skal kapitteloverskriften lyde:", "replace kapittel 2a/overskrift");
+    }
 }
