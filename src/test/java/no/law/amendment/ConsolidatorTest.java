@@ -603,6 +603,18 @@ public class ConsolidatorTest {
         assertNotApplied(result, "there is a § 1 already", "an earlier change of § 9 was left out", "an earlier change of § 1 was left out");
     }
 
+    /** LOV-2010-02-19-5 gave §§ 19-18 and 19-20 other words in LOV-2009-06-05-32, before that took effect. */
+    @Test
+    void amendingLawThatWasChangedItself() {
+        Announcement first = read("LOV-2010-12-10-72", Pages.TEST_LAW, "! § 5 første ledd skal lyde:", "Ny.");
+        Announcement second = AnnouncementReader.read(Pages.page("Lov om endringer", "I lov 10. desember 2010 nr. 72 om endringer i testloven gjøres følgende endringer:",
+                "! § 5 første ledd skal lyde:", "Nyere."), "LOV-2011-01-01-1", Collections.emptyMap());
+        Consolidated result = Consolidator.consolidate(threeLedd(), Arrays.asList(first, second), null);
+        assertNotApplied(result, "it changes LOV-2010-12-10-72, which changed the same §");
+        assertEquals(Collections.singletonList("LOV-2011-01-01-1"), result.law.provision("5").uncertain);
+        assertEquals(Collections.emptyList(), result.law.provision("6").uncertain);
+    }
+
     // ---- A real law
 
     /**

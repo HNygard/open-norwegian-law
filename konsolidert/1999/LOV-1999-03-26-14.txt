@@ -8,7 +8,7 @@ Endringslover: LOV-1999-12-03-81, LOV-1999-12-17-94, LOV-1999-12-22-103, LOV-200
 
 Lov om skatt av formue og inntekt (skatteloven).
 
-IKKE FULLSTENDIG: 1136 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 1151 endringer er ikke satt inn:
   LOV-1999-12-17-94: § 6-32 første ledd første punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
@@ -703,6 +703,7 @@ IKKE FULLSTENDIG: 1136 endringer er ikke satt inn:
   LOV-2017-12-19-121: § 10-20 nytt tiende ledd skal lyde: (no § 10-20)
   LOV-2017-12-19-121: I følgende bestemmelser, med tittel, skal uttrykkene «grunnfondsbevis», «grunnfondsbeviset» og «grunnfondsbevisets» endres til hhv. «egenkapitalbevis», «egenkapitalbeviset» og «egenkapitalbevisets»: (not understood)
   LOV-2017-12-19-129: Lov om endringer i lov 20. desember 2016 nr. 111 om endring i lov 26. mars 1999 nr. 14 om skatt på formue og inntekt (skatteloven) (listed as changed, but no change was read)
+  LOV-2017-12-19-129: § 14-43 nytt fjerde ledd skal lyde: (it changes LOV-2016-12-20-111, which changed the same §)
   LOV-2018-06-22-57: § 10-33 tredje ledd skal lyde: (an earlier change of § 10-33 was left out)
   LOV-2018-06-22-57: § 6-70 fyrste ledd skal lyde: (an earlier change of § 6-70 was left out)
   LOV-2018-06-22-57: Nytt kapittel 19 skal lyde: (a move of chapter 19 was left out)
@@ -777,6 +778,9 @@ IKKE FULLSTENDIG: 1136 endringer er ikke satt inn:
   LOV-2019-12-20-94: § 8-1 åttende ledd skal lyde: (an earlier change of § 8-1 was left out)
   LOV-2019-12-20-94: § 14-5 fjerde ledd bokstav h skal lyde: (an earlier change of § 14-5 was left out)
   LOV-2019-12-20-94: § 14-41 første ledd bokstav h nytt tredje punktum skal lyde: (an earlier change of § 14-41 was left out)
+  LOV-2019-12-20-94: § 14-43 tredje ledd nytt femte, sjette og syvende punktum skal lyde: (an earlier change of § 14-43 was left out)
+  LOV-2019-12-20-94: § 14-43 tredje ledd nytt femte, sjette og syvende punktum skal lyde: (an earlier change of § 14-43 was left out)
+  LOV-2019-12-20-94: § 14-43 tredje ledd nytt femte, sjette og syvende punktum skal lyde: (an earlier change of § 14-43 was left out)
   LOV-2019-12-20-94: § 16-1 tredje ledd tredje punktum skal lyde: (an earlier change of § 16-1 was left out)
   LOV-2019-12-20-94: § 16-40 første og annet ledd skal lyde: (an earlier change of § 16-40 was left out)
   LOV-2019-12-20-94: § 16-40 første og annet ledd skal lyde: (an earlier change of § 16-40 was left out)
@@ -806,6 +810,8 @@ IKKE FULLSTENDIG: 1136 endringer er ikke satt inn:
   LOV-2020-06-23-103: § 10-65 andre ledd skal lyde: (an earlier change of § 10-65 was left out)
   LOV-2020-06-23-103: § 17-10 andre ledd siste punktum skal lyde: (an earlier change of § 17-10 was left out)
   LOV-2020-06-23-103: § 16-1 første ledd bokstav c skal lyde: (an earlier change of § 16-1 was left out)
+  LOV-2020-06-23-103: § 14-43 nytt femte ledd skal lyde: (an earlier change of § 14-43 was left out)
+  LOV-2020-06-23-103: § 14-43 nytt sjette ledd skal lyde: (an earlier change of § 14-43 was left out)
   LOV-2020-06-23-109: Lov om endring i lov 20. desember 2019 nr. 94 om endringer i skatteloven (listed as changed, but no change was read)
   LOV-2020-12-18-149: § 9-13 første ledd første punktum skal lyde: (no § 9-13)
   LOV-2020-12-18-149: § 15-4 annet ledd sjette punktum skal lyde: (an earlier change of § 15-4 was left out)
@@ -847,6 +853,14 @@ IKKE FULLSTENDIG: 1136 endringer er ikke satt inn:
   LOV-2021-06-18-105: § 6-32 fyrste ledd bokstav b skal lyde: (an earlier change of § 6-32 was left out)
   LOV-2021-06-18-105: Ny deloverskrift til ny §§ 16-70 og 16-71 skal lyde: (not understood)
   LOV-2021-06-18-113: Lov om endringar i lov 21. desember 2020 nr. 164 om endringer i skatteloven (listed as changed, but no change was read)
+  LOV-2021-06-18-113: § 10-80 andre ledd bokstav b skal lyde: (it changes LOV-2020-12-21-164, which changed the same §)
+  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (it changes LOV-2020-12-21-164, which changed the same §)
+  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (it changes LOV-2020-12-21-164, which changed the same §)
+  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (it changes LOV-2020-12-21-164, which changed the same §)
+  LOV-2021-06-18-113: § 10-81 andre ledd bokstav b skal lyde: (it changes LOV-2020-12-21-164, which changed the same §)
+  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (it changes LOV-2020-12-21-164, which changed the same §)
+  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (it changes LOV-2020-12-21-164, which changed the same §)
+  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (it changes LOV-2020-12-21-164, which changed the same §)
   LOV-2021-12-22-152: § 4-12 første til tredje og femte til sjette ledd skal lyde: (an earlier change of § 4-12 was left out)
   LOV-2021-12-22-152: § 4-12 første til tredje og femte til sjette ledd skal lyde: (an earlier change of § 4-12 was left out)
   LOV-2021-12-22-152: § 4-12 første til tredje og femte til sjette ledd skal lyde: (an earlier change of § 4-12 was left out)
@@ -936,6 +950,7 @@ IKKE FULLSTENDIG: 1136 endringer er ikke satt inn:
   LOV-2023-12-20-98: § 6-41 niende ledd skal lyde: (an earlier change of § 6-41 was left out)
   LOV-2023-12-20-98: § 6-41 trettende ledd første og annet punktum skal lyde: (an earlier change of § 6-41 was left out)
   LOV-2023-12-20-98: § 6-41 trettende ledd første og annet punktum skal lyde: (an earlier change of § 6-41 was left out)
+  LOV-2023-12-20-98: § 14-43 fjerde ledd oppheves. (an earlier change of § 14-43 was left out)
   LOV-2023-12-20-98: § 18-3 annet ledd bokstav a nr. 2 nytt tredje punktum skal lyde: (an earlier change of § 18-3 was left out)
   LOV-2023-12-20-98: § 19-5 første ledd ny bokstav d skal lyde: (no § 19-5)
   LOV-2023-12-20-98: § 19-5 tredje ledd første og annet punktum skal lyde: (no § 19-5)
@@ -2928,7 +2943,7 @@ Skatteplikt etter første ledd gjelder ikke for
   b) renter som skattlegges etter § 2-3 første ledd bokstav b, eller petroleumsskatteloven § 1, jf. § 2,
   c) rentebetalinger ved leasing av fysiske eiendeler for selskaper som skattlegges etter §§ 8-10 til 8-20, eller
   d) andel av rentebetaling når deltaker i selskap med deltakerfastsetting, jf. første ledd bokstav b, ikke kan skattlegges i Norge for sin del av selskapets inntekt. Skatteplikten reduseres forholdsmessig.
-[usikker: LOV-2020-12-21-164, LOV-2024-12-20-86, LOV-2026-12-18-87]
+[usikker: LOV-2020-12-21-164, LOV-2021-06-18-113, LOV-2024-12-20-86, LOV-2026-12-18-87]
 
 § 10-81. Kildeskatt på vederlag for bruk eller rett til å bruke immaterielle rettigheter og visse fysiske eiendeler
 Selskap eller innretning hjemmehørende i et lavskatteland, jf. § 10-63, skal svare skatt til staten av vederlag for bruk av eller retten til å bruke immaterielle rettigheter, jf. § 5-20 første ledd, eller for bruk av eller retten til å bruke skip, fartøy, rigger mv., fly og helikopter, mottatt fra nærstående selskap eller innretning
@@ -2942,7 +2957,7 @@ Skatteplikt etter første ledd gjelder ikke for
   b) vederlag som skattlegges etter § 2-3 første ledd bokstav a eller b, eller petroleumsskatteloven § 1, jf. § 2,
   c) vederlag for bruk eller retten til å bruke skip og fartøyer mottatt fra selskap som skattlegges etter bestemmelsene i §§ 8-10 til 8-20, eller
   d) andel av vederlag når deltaker i selskap med deltakerfastsetting, jf. første ledd bokstav b, ikke kan skattlegges i Norge her for sin del av selskapets inntekt. Skatteplikten reduseres forholdsmessig.
-[usikker: LOV-2020-12-21-164, LOV-2024-12-20-86, LOV-2026-12-18-87]
+[usikker: LOV-2020-12-21-164, LOV-2021-06-18-113, LOV-2024-12-20-86, LOV-2026-12-18-87]
 
 § 10-82. Nærstående selskap eller innretning
 Som nærstående etter §§ 10-80 og 10-81 regnes:
@@ -3331,11 +3346,11 @@ Saldo for driftsmidler m.v. som nevnt i § 14-41 første ledd kan avskrives med 
   i) forretningsbygg – 2 prosent
   j) fast teknisk installasjon i bygninger – 10 prosent.
 Forhøyet avskrivningssats gjelder for bygg med en så enkel konstruksjon at det må anses å ha en brukstid på ikke over 20 år fra oppføringen. Saldo for slikt bygg kan avskrives med inntil 10 prosent. Det samme gjelder for anlegg med en brukstid på ikke over 20 år fra det er nytt.
-Forhøyet avskrivningssats gjelder for saldo for husdyrbygg i jord- og skogbruk. Saldo for slikt bygg kan avskrives med inntil 6 prosent. Når de enkelte delene av et bygg kan henføres til forskjellige avskrivningsgrupper eller avskrivningssatser, eller ikke er avskrivbare, kan bygget avskrives med forhøyet sats for husdyrbygg dersom 50 prosent eller mer av bygningens areal benyttes til dette formål. Departementet kan gi forskrift om avgrensning av husdyrbygg i jord- og skogbruk. Forhøyet avskrivningssats gjelder også for frukt- og bærfelt. Fruktfelt kan avskrives med 10 prosent. Bærfelt kan avskrives med 20 prosent.
-Driftsmiddel som nevnt i saldogruppe d, som er ervervet fra og med det tidspunktet Kongen bestemmer og ut inntektsåret 2020, kan i tillegg til avskrivning etter første ledd, avskrives med inntil 10 prosent av kostpris i inntektsåret 2020. Tilsvarende gjelder påkostning på driftsmiddel i saldogruppe d, jf. § 14-40 tredje ledd. Avskrivning etter første punktum gjelder ikke ved erverv av driftsmidler fra nærstående part. Som nærstående part anses part definert som nærstående etter skatteloven § 6-41 femte ledd. Departementet kan i forskrift gi regler om utfylling og gjennomføring av dette ledd.
-Departementet kan i forskrift gi nærmere regler, herunder regler om utfylling, gjennomføring og ikraftsetting, om hvilke skip som kan føres på ny midlertidig skattemessig saldo for skip i nærskipsfart med virkning for inntektsåret 2020. Ny midlertidig skattemessig saldo for skip i nærskipsfart kan ikke gjelde for skip ervervet fra nærstående part. Som nærstående part anses part definert som nærstående etter skatteloven § 6-41 femte ledd.
+Forhøyet avskrivningssats gjelder for saldo for husdyrbygg i jord- og skogbruk. Saldo for slikt bygg kan avskrives med inntil 6 prosent. Når de enkelte delene av et bygg kan henføres til forskjellige avskrivningsgrupper eller avskrivningssatser, eller ikke er avskrivbare, kan bygget avskrives med forhøyet sats for husdyrbygg dersom 50 prosent eller mer av bygningens areal benyttes til dette formål. Departementet kan gi forskrift om avgrensning av husdyrbygg i jord- og skogbruk.
+Forhøyet avskrivningssats gjelder for varebiler som bare bruker elektrisitet til framdrift, herunder varebil hvor elektrisiteten er produsert i brenselsceller. Dette gjelder likevel ikke varebil hvor batteri under kjøring kan tilføres strøm ved bruk av en ekstern forbrenningsmotor. Saldo for slike kjøretøy kan avskrives med inntil 30 prosent. Departementet kan gi nærmere regler til utfylling og gjennomføring av dette leddet, herunder om hvordan varebiler skal avgrenses og overgangsregler for utskilling fra eksisterende saldo.
 Forhøyet avskrivningssats gjelder for vogntog, lastebiler og busser. Saldo for slike kjøretøy kan avskrives med inntil 22 prosent.
 Driftsmiddel som nevnt i saldogruppe d, kan i ervervsåret, i tillegg til avskrivning etter første ledd, avskrives med inntil 10 prosent av kostpris. Tilsvarende gjelder påkostning på driftsmiddel i saldogruppe d, jf. § 14-40 tredje ledd.
+[usikker: LOV-2017-12-19-129, LOV-2019-12-20-94, LOV-2020-06-23-103, LOV-2023-12-20-98]
 
 § 14-44. Gevinst og tap ved realisasjon m.v. av driftsmiddel som saldoavskrives
 Ved realisasjon av driftsmiddel som saldoavskrives, kan skattyteren ta hele eller deler av vederlaget til inntekt i realisasjonsåret. Følgende tilskudd innenfor det geografiske området for distriktsrettet investeringsstøtte regnes som en del av vederlaget ved realisasjon av driftsmidlet innen fem år etter at det ble ervervet:

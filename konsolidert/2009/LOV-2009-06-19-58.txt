@@ -8,11 +8,12 @@ Endringslover: LOV-2009-12-11-129, LOV-2010-03-26-7, LOV-2010-06-25-32, LOV-2010
 
 Lov om merverdiavgift (merverdiavgiftsloven)
 
-IKKE FULLSTENDIG: 54 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 56 endringer er ikke satt inn:
   LOV-2010-12-10-71: § 18-4 første ledd første punktum skal lyde: (no § 18-4)
   LOV-2010-12-10-71: Overskriften til kapittel 18 i loven skal lyde: (not understood)
   LOV-2011-04-15-10: § 15-12a skal lyde: (no § 15-12a)
   LOV-2011-06-24-27: I kapittel 14 skal ny deloverskrift foran § 14-1 lyde: (not understood)
+  LOV-2011-06-24-27: I lov 10. desember 2010 nr. 71 om endringer i lov 19. juni 2009 nr. 58 om merverdiavgift skal § 3-30 fjerde ledd første punktum lyde: (it changes LOV-2010-12-10-71, which changed the same §)
   LOV-2011-12-09-53: Nåværende § 6-34 blir ny § 6-35. Deloverskriften «IV Forskriftsfullmakt» foran nåværende § 6-34 flyttes foran ny § 6-35. (not understood)
   LOV-2013-04-26-16: Kapittel 15 avsnitt II overskriften skal lyde: (1 places, no text)
   LOV-2013-06-21-73: Lov om endringar i lov 26. april 2013 nr. 16 om endringer i ligningsloven og merverdiavgiftsloven mv. (kontrollbestemmelser og personalliste) (listed as changed, but no change was read)
@@ -61,6 +62,7 @@ IKKE FULLSTENDIG: 54 endringer er ikke satt inn:
   LOV-2025-12-22-121: § 6-8 første og annet ledd skal lyde: (no § 6-8)
   LOV-2026-06-19-48: Lov om endringer i konkursloven mv. (rekonstruksjonsforhandling) (listed as changed, but no change was read)
   LOV-2026-06-23-70: Lov om endringar i lov om endringer i merverdiavgiftsloven (listed as changed, but no change was read)
+  LOV-2026-06-23-70: I del II skal § 3-30 tredje ledd andre punktum lyde: (it changes LOV-2025-12-22-121, which changed the same §)
   LOV-2026-12-21-99: § 6-8 første og andre ledd skal lyde: (no § 6-8)
   LOV-2026-12-21-99: § 6-8 første og andre ledd skal lyde: (no § 6-8)
 
@@ -325,6 +327,7 @@ Det skal beregnes merverdiavgift av fjernleverbare tjenester som er kjøpt utenf
 Dersom mottakeren av tjenesten er hjemmehørende utenfor merverdiavgiftsområdet, skal det beregnes merverdiavgift når tjenesten er til bruk i merverdiavgiftsområdet av det samme rettssubjektet som mottar tjenesten. Plikten til å beregne merverdiavgift forutsetter at tjenesten er til bruk av næringsdrivende eller offentlig virksomhet hjemmehørende i merverdiavgiftsområdet.
 Plikten til å beregne merverdiavgift etter annet ledd gjelder ikke dersom tjenesten fullt ut er til bruk som ville gitt fradragsrett for inngående merverdiavgift. Det samme gjelder dersom virksomheten kan dokumentere at det er beregnet merverdiavgift av tjenesten utenfor merverdiavgiftsområdet, og sannsynliggjøre at denne merverdiavgiften ikke kan fradragsføres.
 Skjer leveringen av elektroniske kommunikasjonstjenester gjennom en fast terminal i merverdiavgiftsområdet, skal det beregnes merverdiavgift selv om mottakeren ikke er hjemmehørende i merverdiavgiftsområdet. Skjer leveringen gjennom fast terminal utenfor merverdiavgiftsområdet, skal det ikke beregnes merverdiavgift selv om mottakeren er hjemmehørende i merverdiavgiftsområdet.
+[usikker: LOV-2011-06-24-27, LOV-2026-06-23-70]
 
 § 3-33. Leveranser til militære enheter fra USA
 Departementet kan treffe enkeltvedtak om unntak fra loven ved omsetning av varer og tjenester fra næringsdrivende som ikke har forretningssted eller hjemsted i merverdiavgiftsområdet til militære enheter fra USA.

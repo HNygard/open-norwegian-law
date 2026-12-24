@@ -8,12 +8,14 @@ Endringslover: LOV-2006-06-30-36, LOV-2009-06-19-41, LOV-2009-06-19-74, LOV-2011
 
 Lov om norsk statsborgerskap (statsborgerloven).
 
-IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 16 endringer er ikke satt inn:
   LOV-2006-06-30-36: § 29 annet ledd skal lyde: (§ 29 has no ledd 2)
   LOV-2012-04-27-22: § 29 første ledd skal lyde: (an earlier change of § 29 was left out)
   LOV-2012-04-27-22: § 29 nåværende første og annet ledd blir annet og tredje ledd. (an earlier change of § 29 was left out)
   LOV-2012-04-27-22: § 29 nåværende første og annet ledd blir annet og tredje ledd. (an earlier change of § 29 was left out)
-  LOV-2016-05-27-14: § 29 tredje ledd bokstav b skal lyde: (§ 29 ledd 3 has no bokstav b)
+  LOV-2012-12-07-71: § 29 skal lyde: (it changes LOV-2012-04-27-22, which changed the same §)
+  LOV-2013-01-11-1: § 29 skal lyde: (it changes LOV-2012-04-27-22, which changed the same §)
+  LOV-2016-05-27-14: § 29 tredje ledd bokstav b skal lyde: (an earlier change of § 29 was left out)
   LOV-2016-12-09-88: § 29 tredje ledd bokstav d, e og ny f skal lyde: (an earlier change of § 29 was left out)
   LOV-2016-12-09-88: § 29 tredje ledd bokstav d, e og ny f skal lyde: (an earlier change of § 29 was left out)
   LOV-2016-12-09-88: § 29 tredje ledd bokstav d, e og ny f skal lyde: (an earlier change of § 29 was left out)
@@ -203,7 +205,7 @@ Dersom det organet som behandler en sak etter loven her, anser det som nødvendi
   d) Statens lånekasse for utdanning og
   e) kommunene.
 Kongen skal i forskrift gi nærmere regler om hvilke organer som kan pålegge utlevering av opplysninger etter annet ledd, i hvilke sakstyper det kan innhentes opplysninger, hvem det kan innhentes opplysninger om og hvilke opplysninger som kan innhentes.
-[usikker: LOV-2006-06-30-36, LOV-2012-04-27-22, LOV-2016-05-27-14, LOV-2016-12-09-88, LOV-2020-04-24-35]
+[usikker: LOV-2006-06-30-36, LOV-2012-04-27-22, LOV-2012-12-07-71, LOV-2013-01-11-1, LOV-2016-05-27-14, LOV-2016-12-09-88, LOV-2020-04-24-35]
 
 § 29 a. Behandling av personopplysninger
 Organene nevnt i § 2 kan behandle personopplysninger, herunder personopplysninger som nevnt i personvernforordningen artikkel 9 og 10, når dette er nødvendig for å utøve myndighet eller utføre andre oppgaver etter loven her.

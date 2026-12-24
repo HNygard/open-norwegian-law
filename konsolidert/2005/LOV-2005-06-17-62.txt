@@ -8,7 +8,7 @@ Endringslover: LOV-2005-12-21-121, LOV-2006-04-21-10, LOV-2006-06-16-20, LOV-200
 
 Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven).
 
-IKKE FULLSTENDIG: 54 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 57 endringer er ikke satt inn:
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
@@ -56,8 +56,11 @@ IKKE FULLSTENDIG: 54 endringer er ikke satt inn:
   LOV-2017-06-16-42: § 10-11 niende ledd første punktum skal lyde: (§ 10-11 has no ledd 9)
   LOV-2019-06-21-24: § 1-6 første ledd skal lyde: (1 places, 2 texts)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
+  LOV-2022-06-17-42: I lov 18. mars 2022 nr. 10 om endringer i arbeidsmiljøloven skal del I om endringer i lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. § 14-9 syvende ledd første og andre punktum lyde: (it changes LOV-2022-03-18-10, which changed the same §)
+  LOV-2022-06-17-42: I lov 18. mars 2022 nr. 10 om endringer i arbeidsmiljøloven skal del I om endringer i lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. § 14-9 syvende ledd første og andre punktum lyde: (it changes LOV-2022-03-18-10, which changed the same §)
   LOV-2023-03-17-3: § 7-1 første ledd skal lyde: (an earlier change of § 7-1 was left out)
-  LOV-2023-03-17-3: § 14-9 andre ledd andre punktum oppheves. (§ 14-9 ledd 2 goes on after its list)
+  LOV-2023-03-17-3: § 14-9 andre ledd andre punktum oppheves. (an earlier change of § 14-9 was left out)
+  LOV-2023-03-17-3: § 14-9 sjuende ledd skal lyde: (an earlier change of § 14-9 was left out)
   LOV-2023-03-17-3: § 15-4 andre ledd fjerde og nytt femte punktum skal lyde: (an earlier change of § 15-4 was left out)
   LOV-2023-03-17-3: § 15-4 andre ledd fjerde og nytt femte punktum skal lyde: (an earlier change of § 15-4 was left out)
   LOV-2023-12-01-86: I lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. skal § 1-2 andre ledd lyde: (1 places, 2 texts)
@@ -890,8 +893,8 @@ Departementet kan i forskrift gi nærmere bestemmelser om midlertidig ansettelse
 Landsomfattende arbeidstakerorganisasjon kan inngå tariffavtale med en arbeidsgiver eller en arbeidsgiverforening om adgang til midlertidig ansettelse innenfor en nærmere angitt arbeidstakergruppe som skal utføre kunstnerisk arbeid, forskningsarbeid eller arbeid i forbindelse med idrett. Dersom tariffavtalen er bindende for et flertall av arbeidstakerne innenfor en nærmere angitt arbeidstakergruppe i virksomheten, kan arbeidsgiver på samme vilkår inngå midlertidig arbeidsavtale med andre arbeidstakere som skal utføre tilsvarende arbeid.
 Arbeidstaker som har vært ansatt i mer enn ett år, har krav på skriftlig varsel om tidspunktet for fratreden senest en måned før fratredelsestidspunktet. Dette gjelder likevel ikke deltaker i arbeidsmarkedstiltak som omfattes av tredje ledd, jf. andre ledd bokstav d. Varselet skal anses for å være gitt når det er kommet fram til arbeidstakeren. Dersom fristen ikke overholdes, kan arbeidsgiver ikke kreve at arbeidstakeren fratrer før en måned etter at varsel er gitt.
 Midlertidige arbeidsavtaler opphører ved det avtalte tidsrommets utløp, eller når det bestemte arbeidet er avsluttet, med mindre noe annet er skriftlig avtalt eller fastsatt i tariffavtale. I avtaleperioden gjelder lovens regler om opphør av arbeidsforhold.
-Arbeidstaker som har vært sammenhengende midlertidig ansatt i mer enn tre år etter andre ledd bokstav a, b, tidligere f eller noen av disse i kombinasjon, skal anses som fast ansatt slik at reglene om oppsigelse av arbeidsforhold kommer til anvendelse. Ved beregning av ansettelsestid skal det ikke gjøres fradrag for arbeidstakers fravær.
-[usikker: LOV-2010-06-25-31, LOV-2015-04-24-20, LOV-2023-03-17-3]
+Arbeidstaker som har vært sammenhengende midlertidig ansatt i mer enn fire år etter andre ledd bokstav a, eller i mer enn tre år etter andre ledd bokstav b, skal anses som fast ansatt, slik at reglene om oppsigelse av arbeidsforhold kommer til anvendelse. Det samme gjelder for arbeidstaker som har vært sammenhengende midlertidig ansatt i mer enn tre år etter andre ledd bokstav a og b i kombinasjon. Ved beregning av ansettelsestid skal det ikke gjøres fradrag for arbeidstakers fravær.
+[usikker: LOV-2010-06-25-31, LOV-2015-04-24-20, LOV-2022-06-17-42, LOV-2023-03-17-3]
 
 § 14-10. Åremål
 Øverste leder i en virksomhet kan ansettes på åremål.

@@ -8,7 +8,7 @@ Endringslover: LOV-2007-06-15-40, LOV-2007-06-29-94, LOV-2008-06-27-71, LOV-2009
 
 Lov om eigedomsregistrering (matrikkellova)
 
-IKKE FULLSTENDIG: 35 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
   LOV-2007-06-15-40: 7. I lov 17. juni 2005 nr. 101 om eigedomsregistrering § 52 nr. 9 skal endringen i lov 21. desember 1979 nr. 77 om jordskifte o.a. § 88 a lyde: (no § 88a)
   LOV-2007-06-29-94: § 22 noverande sjuande ledd blir oppheva. Noverande åttande til tiande ledd blir femte til sjuande ledd. (a move in § 22 was not understood)
   LOV-2007-06-29-94: § 22 noverande sjuande ledd blir oppheva. Noverande åttande til tiande ledd blir femte til sjuande ledd. (a move in § 22 was not understood)
@@ -43,6 +43,7 @@ IKKE FULLSTENDIG: 35 endringer er ikke satt inn:
   LOV-2019-06-21-52: 6. I lov 17. juni 2005 nr. 101 om eigedomsregistrering skal § 22 sjette ledd lyde: (an earlier change of § 22 was left out)
   LOV-2019-06-21-68: § 22 sjuende ledd skal lyde: (an earlier change of § 22 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
+  LOV-2021-05-11-37: I lov 20. januar 2012 nr. 7 om endringer i matrikkellova og tinglysingsloven mv. oppheves endringen i matrikkellova § 27 første ledd i del I. (it changes LOV-2012-01-20-7, which changed the same §)
   LOV-2025-06-20-93: § 41 første ledd tredje punktum skal lyde: (an earlier change of § 41 was left out)
 
 Ot.prp.nr.70 (2004–2005), Innst.O.nr.118 (2004–2005) og Besl.O.nr.104 (2004–2005). Odels- og lagtingsvedtak hhv. 9. og 14. juni 2005. Fremmet av Miljøverndepartementet.
@@ -292,7 +293,7 @@ Departementet kan gi forskrift om rettingar, endringar og tilføyingar til matri
 Departementet kan gi forskrift om at ein eigar, rettshavar eller leigar til eigedom, bygning eller bygningsdel kan leggje inn opplysningar om eigedomen, bygningen eller bygningsdelen i matrikkelen, under dette om krav til elektronisk registrering og legitimasjon for den som skal kunne gjere slik komplettering.
 Sentral matrikkelstyresmakt eller kommunen kan påleggje ein eigar, rettshavar eller leigar til eigedom, bygning eller bygningsdel å skaffe opplysningar om eksisterande matrikkeleiningar, bygningar, bustader og adresser som det går fram av lov eller forskrift at matrikkelen skal innehalde. Departementet kan gi forskrift om slik komplettering, under dette bestemme kva for organ som skal føre opplysningane i matrikkelen, og offentlege organ si plikt til å rapportere slike opplysningar.
 Departementet kan gi forskrift om at dersom ein eigar eller rettshavar til fast eigedom har plikt til å gi opplysningar som nemnt i andre ledd til skattestyresmakta, kan skattestyresmakta rapportere opplysningane vidare til sentral matrikkelstyresmakt. Skattestyresmakta kan utføre slik rapportering utan hinder av teieplikta etter skatteforvaltningsloven.
-[usikker: LOV-2018-04-20-12]
+[usikker: LOV-2018-04-20-12, LOV-2021-05-11-37]
 
 § 28. Tilsyn med matrikkelføringa
 Sentral matrikkelstyresmakt skal føre tilsyn med at matrikkelen blir ført i samsvar med lov og forskrift, og kan gi pålegg om retting av opplysningar eller andre tiltak for å rette opp manglar ved måten føringa skjer på. Reglane i kommunelova kapittel 30 gjeld for tilsyn med kommunane.

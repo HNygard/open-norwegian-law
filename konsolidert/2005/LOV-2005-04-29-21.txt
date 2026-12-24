@@ -8,10 +8,14 @@ Endringslover: LOV-2005-12-16-118, LOV-2006-06-16-20, LOV-2006-12-22-94, LOV-200
 
 Lov om supplerande stønad til personar med kort butid i Noreg.
 
-IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
   LOV-2005-12-16-118: I § 4 skal uttrykket «tre månader» erstattes med «90 dagar» og uttrykket «eit kalenderår» med «ein stønadsperiode». (not understood)
   LOV-2006-06-16-20: I følgende bestemmelser skal betegnelsen «trygdeetaten» endres til «Arbeids- og velferdsetaten»: (not understood)
   LOV-2006-06-16-20: I følgende bestemmelser skal betegnelsen «Rikstrygdeverket» endres til «Arbeids- og velferdsdirektoratet»: (not understood)
+  LOV-2014-12-19-74: Endringa av § 5 andre og tredje leddet vert oppheva. (it changes LOV-2014-06-20-24, which changed the same §)
+  LOV-2014-12-19-74: Endringa av § 6 første leddet skal lyde: (it changes LOV-2014-06-20-24, which changed the same §)
+  LOV-2015-12-18-103: § 5 bokstav b skal lyde: (an earlier change of § 5 was left out)
+  LOV-2016-06-17-25: § 6 første ledd andre punktum skal lyde: (an earlier change of § 6 was left out)
   LOV-2019-12-20-84: § 10 andre ledd skal lyde: (a move in § 10 was not understood)
   LOV-2019-12-20-84: § 10 nåværende andre ledd andre punktum blir nytt tredje ledd og skal lyde: (not understood)
   LOV-2020-12-18-138: I § 5 første ledd bokstav a og b og § 10 andre ledd skal ordene «minste pensjonsnivå» endres til «garantipensjonsnivå». (an earlier change of § 10 was left out)
@@ -52,6 +56,7 @@ Full supplerande stønad til personar som har fylt 67 år, skal svare til
 Full supplerande stønad til uføre flyktningar skal svare til
   a) minste årlege yting for uføretrygd med høg sats for einslege stønadstakarar og for stønadstakarar med ektemake som ikkje har fylt 67 år, og som ikkje er ufør flyktning,
   b) minste årlege yting for uføretrygd med ordinær sats for stønadstakarar med ektemake som har fylt 67 år eller som er ufør flyktning. Det same gjeld for stønadstakarar som deler bustad med sine vaksne barn eller andre vaksne, utan at forholdet mellom dei vert definert som ekteskapsliknande (bufellesskap).
+[usikker: LOV-2014-12-19-74, LOV-2015-12-18-103]
 
 § 6. Inntekt som går til frådrag i supplerande stønad
 Full supplerande stønad skal setjast ned med inntekt hos stønadstakaren sjølv så vel som hos ektemaken.
@@ -64,6 +69,7 @@ Som inntekt vert rekna
   e) kapitalinntekter
   f) tilsvarande inntekter eller ytingar som nemnde i bokstavane a til e frå utlandet.
 For uføre flyktningar skal arbeidsinntekt ikkje setjast lågare enn forventa inntekt etter uførheit, sjå folketrygdlova § 12-9 tredje leddet.
+[usikker: LOV-2014-12-19-74, LOV-2016-06-17-25]
 
 § 7. Utmåling av supplerande stønad
 Supplerande stønad vert gitt dersom full supplerande stønad etter § 5 er høgare enn inntektsgrunnlaget etter § 6. Stønaden skal utgjere differansen mellom desse beløpa.

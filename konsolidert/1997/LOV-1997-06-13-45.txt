@@ -8,7 +8,7 @@ Endringslover: LOV-1998-06-26-46, LOV-1999-01-15-2, LOV-1999-03-26-14, LOV-1999-
 
 Lov om allmennaksjeselskaper (allmennaksjeloven).
 
-IKKE FULLSTENDIG: 119 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 120 endringer er ikke satt inn:
   LOV-1999-01-15-2: Nåværende § 7-4 blir ny § 7-3. (there is a § 7-3 already)
   LOV-1999-01-15-2: Nåværende § 7-8 blir ny § 7-4. (there is a § 7-4 already)
   LOV-1999-01-15-2: Nåværende første og tredje ledd blir nye første og annet ledd i § 7-2. Paragrafoverskriften til ny § 7-2 skal lyde: (not understood)
@@ -93,6 +93,7 @@ IKKE FULLSTENDIG: 119 endringer er ikke satt inn:
   LOV-2021-05-28-51: I avsnitt II i kapittel 1 skal ny § 1-5 a lyde: (not understood)
   LOV-2021-05-28-51: § 6-11 første ledd skal lyde: (1 places, 2 texts)
   LOV-2021-05-28-51: § 6-36 andre ledd skal lyde: (1 places, 2 texts)
+  LOV-2021-05-28-51: I lov 14. desember 2018 nr. 95 om endringer i aksjelovgivningen mv. (oppløsning og avvikling, mellombalanser m.m.) oppheves i del I endringene i aksjeloven § 8-10 og i del II endringene i allmennaksjeloven § 8-10. (it changes LOV-2018-12-14-95, which changed the same §)
   LOV-2021-06-11-84: Overskriften til avsnitt III i kapittel 1 skal lyde: (not understood)
   LOV-2021-06-18-137: § 3-11 tredje ledd første punktum skal lyde: (no § 3-11)
   LOV-2021-06-18-137: § 3-13 andre punktum skal lyde: (no § 3-13)
@@ -1042,7 +1043,7 @@ Styret skal sørge for at det utarbeides en redegjørelse som minst skal opplyse
   5) prisen som tredjepersonen skal betale for aksjene eller retten til aksjene.
 Redegjørelsen etter tredje ledd skal vedlegges innkallingen til generalforsamlingen. Den skal uten opphold og før bistanden ytes meldes til Foretaksregisteret, som skal kunngjøre redegjørelsen gjennom Brønnøysundregistrenes elektroniske kunngjøringspublikasjon.
 Kongen kan ved forskrift eller enkeltvedtak gjøre unntak fra reglene i første til femte ledd for erverv av aksjer av eller for ansatte i selskapet eller i selskap i samme konsern.
-[usikker: LOV-2018-12-14-95, LOV-2021-06-18-137, LOV-2025-06-20-106]
+[usikker: LOV-2018-12-14-95, LOV-2021-05-28-51, LOV-2021-06-18-137, LOV-2025-06-20-106]
 
 § 8-11. Ulovlig kreditt og sikkerhetsstillelse mv
 (1) Har selskapet gitt kreditt eller for øvrig handlet i strid med reglene i §§ 8-7 til 8-10, er disposisjonen ugyldig. Er det stilt sikkerhet, kan ugyldighet likevel ikke gjøres gjeldende overfor en medkontrahent som var i aktsom god tro da sikkerheten ble stilt.

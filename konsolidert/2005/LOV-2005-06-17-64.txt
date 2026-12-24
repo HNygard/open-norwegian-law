@@ -8,7 +8,7 @@ Endringslover: LOV-2006-06-16-20, LOV-2008-08-08-73, LOV-2008-12-19-119, LOV-200
 
 Lov om barnehager (barnehageloven).
 
-IKKE FULLSTENDIG: 80 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 81 endringer er ikke satt inn:
   LOV-2016-06-17-65: § 9 b skal lyde: (no § 9b)
   LOV-2016-06-17-65: Nytt kapittel V A med nye §§ 19 a til 19 h skal lyde: (the chapter's text does not start with its heading)
   LOV-2017-06-16-63: I lov 17. juni 2005 nr. 64 om barnehager skal i kapittel V A ny § 19 i lyde: (no chapter VA)
@@ -87,6 +87,7 @@ IKKE FULLSTENDIG: 80 endringer er ikke satt inn:
   LOV-2026-06-12-22: § 19 fjerde ledd skal lyde: (§ 19 has no ledd 4)
   LOV-2026-06-19-59: § 24 nytt fjerde ledd skal lyde: (an earlier change of § 24 was left out)
   LOV-2026-06-19-59: § 25 nytt tredje ledd skal lyde: (an earlier change of § 25 was left out)
+  LOV-2026-06-19-59: I del I om endringer i lov 17. juni 2005 nr. 64 om barnehager oppheves endringen i § 14 b. (it changes LOV-2025-06-20-100, which changed the same §)
   LOV-2026-12-21-97: § 25 tredje ledd skal lyde: (an earlier change of § 25 was left out)
   LOV-2026-12-21-97: Nåværende tredje ledd blir nytt fjerde ledd. (an earlier change of § 25 was left out)
 
@@ -201,6 +202,7 @@ Kommunen kan ved godkjenningen av barnehagedriften sette krav om antall barn, ba
 § 14 b. Midlertidig godkjenning i en situasjon med svært mange fordrevne
 Departementet kan gi forskrift om midlertidig godkjenning ved etablering av barnehager og barnehageplasser som opprettes for å dekke et midlertidig behov som følge av at det kommer svært mange fordrevne barn under opplæringspliktig alder fra Ukraina.
 Departementet kan gi forskrift om unntak fra kravene til organisering i § 7 a for ordinære barnehager som har fått midlertidig godkjenning etter forskrift med hjemmel i første ledd.
+[usikker: LOV-2026-06-19-59]
 
 § 14 c. Private barnehager uten kommunalt tilskudd
 Private barnehager som har fått vedtak om godkjenning av barnehagedriften etter § 14, kan drive privat barnehage uten kommunalt tilskudd etter § 19. For disse barnehagene får §§ 7 a, 7 b, 17, kapittel V og § 56 ikke anvendelse.

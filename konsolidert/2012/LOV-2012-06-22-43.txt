@@ -8,7 +8,7 @@ Endringslover: LOV-2014-06-20-23, LOV-2014-06-20-37, LOV-2014-12-19-86, LOV-2016
 
 Lov om arbeidsgivers innrapportering av ansettelses- og inntektsforhold m.m. (a-opplysningsloven)
 
-IKKE FULLSTENDIG: 12 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2014-06-20-23: § 13 nr. 1 om endringer i lov 13. juni 1980 nr. 24 om ligningsforvaltning oppheves. (not understood)
   LOV-2014-06-20-23: I § 13 nr. 3 skal endringen av folketrygdloven § 24-3 første ledd lyde: (not understood)
   LOV-2014-06-20-23: I § 13 nr. 3 skal folketrygdloven § 25-10 andre ledd lyde: (not understood)
@@ -20,6 +20,7 @@ IKKE FULLSTENDIG: 12 endringer er ikke satt inn:
   LOV-2014-12-19-86: § 13 nr. 3 endringen av folketrygdloven § 24-4 endres til endring av folketrygdloven § 24-3 og skal lyde: (not understood)
   LOV-2014-12-19-86: § 13-3 nr. 3 endring av folketrygdloven § 24-6 annet ledd endres til endring av folketrygdloven § 24-5. (not understood)
   LOV-2019-06-21-40: Lov om endring i lov 20. desember 2018 nr. 108 om endringer i a-opplysningsloven (listed as changed, but no change was read)
+  LOV-2019-06-21-40: § 6 a skal lyde: (it changes LOV-2018-12-20-108, which changed the same §)
   LOV-2021-06-18-97: Lov om barnevern (barnevernsloven) (listed as changed, but no change was read)
 
 Prop.112 L (2011–2012), Innst.370 L (2011–2012), Lovvedtak 91 (2011–2012). Stortingets første og andre gangs behandling hhv. 12. og 15. juni 2012. Fremmet av Finansdepartementet.
@@ -65,6 +66,7 @@ Skattemyndighetene skal, uten hinder av taushetsplikt hos folkeregistermyndighet
 § 6 a. Bruk av personopplysninger ved utvikling og testing av IT-systemer
 Skattemyndighetene kan bruke nødvendige personopplysninger som det har hjemmel for å innhente, for å utvikle og teste IT-systemer, men bare dersom det er umulig eller uforholdsmessig vanskelig å oppnå formålet ved å bruke anonyme eller fiktive opplysninger.
 Departementet kan i forskrift gi nærmere regler om behandling etter første ledd.
+[usikker: LOV-2019-06-21-40]
 
 § 7. Taushetsplikt ved drift og forvaltning
 Enhver som har eller har hatt verv, stilling eller oppdrag knyttet til drift og forvaltning etter § 6, skal hindre at uvedkommende får adgang eller kjennskap til opplysninger innsamlet etter § 3.
