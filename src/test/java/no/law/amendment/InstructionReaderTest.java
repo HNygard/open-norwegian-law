@@ -59,7 +59,7 @@ public class InstructionReaderTest {
 
     @Test
     void explicitLawTitle() {
-        assertUnknown("Lovas tittel skal lyde:");
+        assertReads("Lovas tittel skal lyde:", "replace tittel");
         assertReads("Ny tittel på lova skal lyde:", "replace tittel");
         assertReads("Tittelen på lova skal lyde:", "replace tittel");
     }
