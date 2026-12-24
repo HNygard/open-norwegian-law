@@ -201,9 +201,11 @@ final class Siblings {
         });
         Set<String> repealed = new HashSet<>(gone);
         boolean isCounted = kind == Kind.LEDD || kind == Kind.PUNKTUM || kind == Kind.STREKPUNKT;
-        boolean onlyTexts = canBeNext && kind == Kind.LEDD && amendments.stream().allMatch(a -> a.operation.action == Action.REPLACE);
+        boolean onlyTexts = canBeNext && (kind == Kind.LEDD || kind == Kind.BOKSTAV || kind == Kind.NR)
+                && amendments.stream().allMatch(a -> a.operation.action == Action.REPLACE);
         Map<String, Unit> texts = new LinkedHashMap<>();
         Set<String> replaced = new HashSet<>();
+        Set<String> added = new LinkedHashSet<>();
         for (Amendment amendment : amendments) {
             if (!amendment.hasNewText()) {
                 continue;
@@ -219,7 +221,8 @@ final class Siblings {
                     if (!onlyTexts || old.isEmpty() || isLikeOneThatStays(amendment.unit, old, amendments) || rewritesAnother(old, amendments)) {
                         throw missing(at);
                     }
-                    continue; // "annet ledd skal lyde" in a § with one: byPosition checks that it is the next
+                    added.add(at); // "annet ledd skal lyde" in a § with one
+                    continue;
                 }
                 replaced.add(at);
                 if (old.containsKey(at) && !moved.containsKey(at)) {
@@ -227,6 +230,7 @@ final class Siblings {
                 }
             }
         }
+        checkNext(old.keySet(), added);
         if (kind == Kind.LEDD) {
             for (Amendment move : amendments) {
                 if (move.operation.action != Action.RENUMBER) continue;
@@ -246,6 +250,19 @@ final class Siblings {
             checkPlaces(old.keySet(), moved, repealed, texts.keySet(), replaced);
         }
         store.accept(isCounted ? byPosition(old, moved, gone, texts, replaced) : byNumber(old, moved, gone, texts));
+    }
+
+    /** What is added without the word "ny" must come right after what is there: 1, 2 and then 3, or a, b and then c. */
+    private void checkNext(Set<String> old, Set<String> added) {
+        List<String> all = new ArrayList<>(old);
+        added.stream().sorted(NumberOrder.PLAIN).forEach(all::add);
+        String numbers = "abcdefghijklmnopqrstuvwxyzæøå";
+        for (int i = 0; !added.isEmpty() && i < all.size(); i++) {
+            String expected = kind != Kind.BOKSTAV ? String.valueOf(i + 1) : i < numbers.length() ? numbers.substring(i, i + 1) : null;
+            if (!all.get(i).equals(expected)) {
+                throw missing(added.iterator().next());
+            }
+        }
     }
 
     /** Then the act may count otherwise than we do, and mean that one. */

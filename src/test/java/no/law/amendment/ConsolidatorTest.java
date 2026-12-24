@@ -773,6 +773,18 @@ public class ConsolidatorTest {
         assertNotApplied(change(law(new Chapter(null, 0), provision("§ 5", null)), "! § 5 første ledd skal lyde:", "Ny."), "§ 5 has no ledd 1");
     }
 
+    /** LOV-2016-06-17-58: "bokstav d til f skal lyde:" in a list that ends with d. */
+    @Test
+    void nextLetterWithoutTheWordNew() {
+        List<String> more = change(withList(), "! § 5 første ledd bokstav b til d skal lyde:", "b) B", "c) C", "d) D")
+                .law.provision("5").ledd.get(0).items.stream().map(i -> i.marker + " " + i.text).collect(Collectors.toList());
+        assertEquals(Arrays.asList("a ah", "b B", "c C", "d D"), more);
+        assertNotApplied(change(withList(), "! § 5 første ledd bokstav e skal lyde:", "e) E"), "§ 5 ledd 1 has no bokstav e");
+        assertNotApplied(change(threeLedd(), "! § 5 første ledd bokstav a skal lyde:", "a) A"), "§ 5 ledd 1 has no bokstav a");
+        assertNotApplied(change(withList(), "! § 5 første ledd bokstav b oppheves.", "! § 5 første ledd bokstav d skal lyde:", "d) D"),
+                "§ 5 ledd 1 has no bokstav d", "§ 5 ledd 1 has no bokstav d");
+    }
+
     /** The act counts otherwise than we do: its fourth ledd is the third one here. */
     @Test
     void nextLeddThatIsLikeOneThatIsThere() {
