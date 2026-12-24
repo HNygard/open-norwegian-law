@@ -8,7 +8,7 @@ Endringslover: LOV-1991-07-20-66, LOV-1992-06-26-86, LOV-1992-11-27-119, LOV-199
 
 Om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven)
 
-IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 58 endringer er ikke satt inn:
   LOV-1993-06-11-98: § 6-2 første ledd første og annet punktum skal lyde: (a move in § 6-2 was not understood)
   LOV-1993-06-11-98: § 6-2 første ledd første og annet punktum skal lyde: (a move in § 6-2 was not understood)
   LOV-1993-06-11-98: Nåværende første ledd annet og tredje punktum blir nytt annet ledd. Nåværende annet og tredje ledd blir nytt tredje og fjerde ledd. (not understood)
@@ -58,6 +58,8 @@ IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
   LOV-2020-12-18-149: 16. I lov 29. juni 1990 nr. 50 om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. skal § 10-3 femte ledd annet punktum lyde: (an earlier change of § 10-3 was left out)
   LOV-2020-12-18-157: § 10-7 nytt sjette ledd skal lyde: (an earlier change of § 10-7 was left out)
   LOV-2021-06-18-138: § 10-7 annet ledd skal lyde: (an earlier change of § 10-7 was left out)
+  LOV-2023-06-16-69: Kapittel 7 overskriften skal lyde: (no chapter 7)
+  LOV-2023-06-16-69: § 10-7 første ledd nr. 1 skal lyde: (an earlier change of § 10-7 was left out)
   LOV-2024-03-22-12: § 6-1 tredje ledd første punktum skal lyde: (no § 6-1)
   LOV-2024-03-22-12: § 6-2 fjerde ledd skal lyde: (no § 6-2)
   LOV-2024-06-14-32: Nåværende § 10-2 annet ledd blir nytt fjerde ledd. (ledd 2 became 2, not 4)
@@ -65,15 +67,6 @@ IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
   LOV-2025-06-20-46: § 10-2 første ledd skal lyde: (an earlier change of § 10-2 was left out)
   LOV-2025-06-20-46: § 10-7 første og annet ledd skal lyde: (an earlier change of § 10-7 was left out)
   LOV-2025-06-20-46: § 10-7 første og annet ledd skal lyde: (an earlier change of § 10-7 was left out)
-  LOV-2026-06-19-38: § 7-2 overskriften skal lyde: (no § 7-2)
-  LOV-2026-06-19-38: § 7-2 første og annet ledd skal lyde: (no § 7-2)
-  LOV-2026-06-19-38: § 7-2 første og annet ledd skal lyde: (no § 7-2)
-  LOV-2026-06-19-38: § 7-3 første ledd bokstav c til ny bokstav f skal lyde: (no § 7-3)
-  LOV-2026-06-19-38: § 7-3 første ledd bokstav c til ny bokstav f skal lyde: (no § 7-3)
-  LOV-2026-06-19-38: § 7-3 første ledd bokstav c til ny bokstav f skal lyde: (no § 7-3)
-  LOV-2026-06-19-38: § 7-3 første ledd bokstav c til ny bokstav f skal lyde: (no § 7-3)
-  LOV-2026-06-19-38: § 7-4 annet ledd skal lyde: (no § 7-4)
-  LOV-2026-06-19-38: § 7-4 nytt tredje ledd skal lyde: (no § 7-4)
 
 Ot.prp.nr.43 (1989–1990), Innst.O.nr.67 (1989–1990), Besl.O.nr.72 (1989–1990). Odels- og lagtingsvedtak hhv. 11. og 14. juni 1990. Fremmet av Olje- og energidepartementet.
 Oppheving av følgende lover:
@@ -124,6 +117,8 @@ Transmisjonsnettet omfatter også anlegg for omforming av elektrisk energi, når
 Transmisjonsnettet omfatter ikke anlegg som nevnt i første og andre ledd som kun betjener en enkelt eller et fåtall brukere.
 Departementet kan i enkeltvedtak fastsette hvilke anlegg som skal inngå i transmisjonsnettet i henhold til denne bestemmelse. Anlegg som inngår i sentralnettet ved denne bestemmelsens ikrafttredelse, inngår i transmisjonsnettet med mindre departementet fatter annet vedtak.
 
+Kap. 2. Saksbehandling
+
 § 2-1. (Melding med forslag til utredningsprogram)
 Dersom et tiltak omfattes av kravet til melding med forslag til utredningsprogram etter plan- og bygningsloven kapittel 14, skal konsesjonsmyndigheten ha mottatt slik melding og fastsatt utredningsprogrammet før det kan søkes om konsesjon etter loven her.
 Konsesjonsmyndigheten kan ved enkeltvedtak avslutte behandlingen av en melding med forslag til utredningsprogram dersom det er klart at søknaden om konsesjon til tiltaket vil bli avslått fordi
@@ -158,8 +153,6 @@ Departementet utpeker en reguleringsmyndighet og klagenemnd etter denne loven og
 Reguleringsmyndigheten og klagenemnda er uavhengige og kan ikke instrueres om utøvelsen av tillagt myndighet. Enkeltvedtak fattet av reguleringsmyndigheten kan bare påklages til klagenemnda.
 Reguleringsmyndigheten og klagenemnda kan ikke instrueres i disponeringen av tildelte budsjettmidler.
 Reguleringsmyndigheten skal samarbeide med andre lands reguleringsmyndigheter og internasjonale institusjoner i samsvar med Norges EØS-rettslige forpliktelser.
-
-Kap. 2. Saksbehandling
 
 Kap. 3. Elektriske anlegg
 
@@ -392,9 +385,34 @@ Ved nedleggelse av anlegget er eieren forpliktet til å iverksette tiltak som de
 
 § 5-8. (Måling og fakturering)
 Departementet kan gi forskrift om måling og fakturering av fjernvarme og fjernkjøling og om måling og fakturering av energibruk i hver enkelt bruksenhet i bygninger som har felles varmeanlegg for romoppvarming eller tappevann eller felles kjøleanlegg for romavkjøling eller tappevann.
-Kapittel 7 overskriften skal lyde:
 
-Kap. 8. Energitilstand i bygninger
+§ 7-2. (Plikt til å gjennomføre en kost-nytteanalyse av mulighetene for å utnytte overskuddsvarme)
+En tiltakshaver skal gjennomføre en kost-nytteanalyse av mulighetene for å utnytte overskuddsvarme ved planlegging av og omfattende oppgradering av følgende anlegg:
+  a) termiske kraftverk
+  b) industrianlegg
+  c) fjernvarmenett og fjernkjølenett
+  d) energiproduksjonsanlegg som planlegges tilkoblet i et eksisterende fjernvarme- eller fjernkjølenett
+  e) datasentre
+  f) andre anlegg som vil ha et høyt behov for tilført energi.
+Departementet kan gi forskrift om hvilke tiltakshavere og anlegg som omfattes av første ledd, herunder hvilke terskelverdier som skal føre til at anlegg omfattes av første ledd.
+Departementet kan gi forskrift om hvilke tiltakshavere og anlegg som omfattes av første ledd.
+
+§ 7-3. (Innholdet i kost-nytteanalyser)
+En kost-nytteanalyse for anlegg som nevnt i § 7-2 skal inneholde en vurdering av kostnader og fordeler som kan oppstå ved å gjennomføre følgende tiltak:
+  a) å drive et termisk kraftverk som et høyeffektivt kraftvarmeverk
+  b) å oppgradere et termisk kraftverk til å kunne drive høyeffektiv kraftvarmeproduksjon
+  c) å drive et industrianlegg slik at overskuddsvarmen brukes til å dekke en økonomisk begrunnet etterspørsel, inkludert eget varmebehov
+  d) å utnytte overskuddsvarme fra nærliggende anlegg og datasentre når fjernvarme- eller fjernkjølenett planlegges oppført, eller anlegg for energiproduksjon i eksisterende fjernvarme- eller fjernkjølenett planlegges oppført eller omfattende oppgradert
+  e) å drive datasentre som nevnt i § 7-2 første ledd bokstav e og anlegg som nevnt i § 7-2 første ledd bokstav f slik at overskuddsvarmen brukes til å dekke en økonomisk begrunnet etterspørsel, inkludert eget varmebehov
+  f) å utnytte overskuddsvarme fra nærliggende anlegg og datasentre når industrianlegg og andre anlegg med varmebehov planlegges oppført eller omfattende oppgradert.
+Departementet kan gi forskrift om nærmere definisjon av tiltakene i første ledd og innholdet i og gjennomføringen av en kost-nytteanalyse.
+
+§ 7-4. (Godkjenning og oppfølging av kost-nytteanalyser)
+En kost-nytteanalyse etter § 7-2 og § 7-3 skal godkjennes av departementet før byggingen eller oppgraderingen settes i gang. Departementet kan gi forskrift om innsending, godkjenning og bruk av kost-nytteanalysene.
+Anlegg som nevnt i § 7-2 første ledd kan ikke bygges eller omfattende oppgraderes uten at overskuddsvarmen utnyttes, dersom kost-nytteanalysen viser at fordelene ved dette er større enn kostnadene.
+Departementet kan etter søknad fatte enkeltvedtak om unntak fra kravet i annet ledd.
+
+Kap. 8. Energitilstand i bygninger og energikartlegging i store foretak
 
 § 8-1. (Energiattest)
 En energiattest for en bygning skal bestå av dokumentasjon av de faktiske opplysninger utregningen bygger på, et energimerke og en tiltaksliste for energitiltak.
@@ -419,10 +437,9 @@ Eieren av varme- eller klimaanlegg i en bygning skal sørge for dokumenterbare s
 Departementet kan gi forskrift om energivurdering av varme- og klimaanlegg, kvalifikasjonskrav for den som utfører energivurdering, dokumentasjonskrav og liknende, og hvilke bygninger og anlegg som omfattes av kravene i første ledd.
 Eier av bygning med høyt varme- eller kjølebehov skal installere et automatisk styringssystem for varme- og klimaanlegg, der dette er teknisk og økonomisk gjennomførbart. Departementet kan gi forskrift om hvilke bygninger som er omfattet av plikten til å installere et slikt styringssystem, og om kravets innhold.
 
-§ 8-5. (Energivurdering av tekniske anlegg i yrkesbygninger og offentlige bygninger)
-Eier skal sørge for at det foretas regelmessig energivurdering av kjeler som oppvarmes med fossilt brensel og av klimaanlegg.
-Eier skal sørge for at det gjennomføres energivurdering i form av en engangskontroll av varmeanlegg med kjel som er eldre enn 15 år.
-Departementet kan gi forskrifter om energivurdering av tekniske anlegg, kvalifikasjonskrav og måleutstyr, samt om hvilke klimaanlegg som skal omfattes.
+§ 8-5. (Energikartlegging i store foretak)
+Store foretak skal regelmessig gjennomføre en energikartlegging. Departementet gir forskrift om hva som regnes som store foretak.
+Departementet gir forskrift om kvalifikasjonskrav for den som utfører energikartlegging, kartleggingens utarbeidelse og innhold og rapportering, lagring og bruk av resultatene fra energikartlegging.
 
 Kap. 9. Beredskap
 
@@ -498,7 +515,7 @@ I særlige tilfeller kan tillatelser endres av hensyn til allmenne eller private
 Endringer i tillatelser kan også foretas etter søknad fra konsesjonæren. Bestemmelsene i § 2-2 gjelder tilsvarende.
 
 § 10-5. (Straff)
-Med bøter eller fengsel inntil 1 år eller begge deler straffes den som forsettlig eller uaktsomt overtrer bestemmelser eller enkeltvedtak nevnt i § 10-7 første ledd nr. 1 til 3 og annet ledd nr. 1 til 3. Overtredelse av kapittel 8 medfører likevel ikke straff. Departementet kan gi forskrift om at forsettlig eller uaktsom overtredelse av forskriften straffes på samme måte.
+Med bøter eller fengsel inntil 1 år eller begge deler straffes den som forsettlig eller uaktsomt overtrer bestemmelser eller enkeltvedtak nevnt i § 10-7 første ledd nr. 1 til 3 og annet ledd nr. 1 til 3. Overtredelse av §§ 7-2 til 7-4 eller bestemmelser i kapittel 8 medfører likevel ikke straff. Departementet kan gi forskrift om at forsettlig eller uaktsom overtredelse av forskriften straffes på samme måte.
 Er det voldt fare for betydelig skade på mennesker, miljø eller eiendom, eller det forøvrig foreligger skjerpende omstendigheter, kan overtredelser etter første ledd straffes med fengsel inntil 2 år, om ikke strengere straffebud får anvendelse.
 [usikker: LOV-2009-04-24-22, LOV-2015-06-19-65]
 
@@ -521,7 +538,7 @@ Reguleringsmyndigheten kan ilegge overtredelsesgebyr etter reglene i forvaltning
 Ved avgjørelsen av om overtredelsesgebyr skal ilegges og ved individuell utmåling av gebyret, skal det særlig legges vekt på momentene i forvaltningsloven § 44 tredje ledd og om det foreligger gjentagelse. Det skal også tas hensyn til om det er truffet vedtak om inndragning av utbytte fra samme forhold.
 Dersom bestemmelser eller vedtak som nevnt i første eller annet ledd er overtrådt av noen som har handlet på vegne av et foretak, kan overtredelsesgebyr ilegges foretaket etter reglene i forvaltningsloven § 44, jf. § 46.
 EFTAs overvåkningsorgan kan ilegge et foretak overtredelsesgebyr for overtredelse av plikt til å utlevere informasjon som følger av pålegg etter EØS-avtalen vedlegg IV nr. 20 (forordning 714/2009).
-[usikker: LOV-2009-04-24-22, LOV-2013-01-11-3, LOV-2013-06-14-53, LOV-2014-06-20-56, LOV-2018-05-25-21, LOV-2020-12-18-157, LOV-2021-06-18-138, LOV-2025-06-20-46]
+[usikker: LOV-2009-04-24-22, LOV-2013-01-11-3, LOV-2013-06-14-53, LOV-2014-06-20-56, LOV-2018-05-25-21, LOV-2020-12-18-157, LOV-2021-06-18-138, LOV-2023-06-16-69, LOV-2025-06-20-46]
 
 § 10-8. (Administrativ inndragning av utbytte)
 Departementet kan helt eller delvis inndra utbytte fra overtredelse av bestemmelser eller enkeltvedtak nevnt i § 10-7 første ledd, uten hensyn til om overtrederen har utvist skyld. Det samme gjelder ved overtredelse av forskrift, når det er særskilt bestemt i forskriften. Reguleringsmyndigheten kan helt eller delvis inndra utbytte som er oppnådd ved overtredelse av bestemmelser eller enkeltvedtak nevnt i § 10-7 annet ledd, uten hensyn til om overtrederen har utvist skyld. Det samme gjelder ved overtredelse av forskrift, når det er særskilt bestemt i forskriften. Inndragning skjer overfor overtrederen, med mindre denne sannsynliggjør at utbyttet er tilfalt en annen. Inndragning kan bare skje så langt dette ikke vil være klart urimelig.

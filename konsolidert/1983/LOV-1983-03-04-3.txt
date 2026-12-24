@@ -21,7 +21,7 @@ IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2005-12-21-136: § 19 nr. 7 skal lyde: (an earlier change of § 19 was left out)
   LOV-2007-01-26-3: § 19 nr. 4 første punktum skal lyde: (an earlier change of § 19 was left out)
   LOV-2007-01-26-3: § 19 nr. 5 annet ledd annet punktum skal lyde: (an earlier change of § 19 was left out)
-  LOV-2009-06-19-74: Ny § 15 a skal lyde: (1 places, no text)
+  LOV-2015-06-19-65: Ny § 15A skal lyde: (there is a § 15A already)
   LOV-2016-01-22-1: § 13 nr. 6 blir oppheva. (§ 13 has 3 lists)
   LOV-2016-01-22-1: § 13 nr. 7 blir § 13 nr. 6. (§ 13 has 3 lists)
 
@@ -205,10 +205,11 @@ En embets- eller tjenestemann kan avskjediges når vedkommende:
   b) ved utilbørlig atferd i eller utenfor tjenesten viser seg uverdig til sin stilling eller bryter ned den aktelse eller tillit som er nødvendig for stillingen.
 Bestemmelsen i denne paragraf begrenser ikke adgangen til å fradømme en embets- eller tjenestemann stillingen som straff i medhold av straffelovgivningens regler.
 
-§ 15 A. Avskjed av embetsmann.
+§ 15 a. Avskjed av embetsmann.
 En embetsmann kan avskjediges ved dom når vedkommende viser seg å være varig uskikket til forsvarlig å utføre sin tjeneste eller når vedkommende ikke har de nødvendige eller gyldig foreskrevne betingelser for å inneha embetet.
 Krav om avskjed etter denne paragraf gjøres gjeldende ved søksmål, jf. likevel regelen i straffeprosessloven § 3 annet ledd.
 Påstand om avskjed etter denne bestemmelsen og om tjenestens tap som straff, kan avgjøres i samme sak.
+[usikker: LOV-2015-06-19-65]
 
 § 16. Suspensjon.
   1) Dersom tjenestens tarv krever det, kan en embets- eller tjenestemann med øyeblikkelig virkning fjernes midlertidig fra sin stilling (suspenderes) når det er grunn til å anta at vedkommende har gjort seg skyldig i atferd som kan føre til avskjed etter § 15. Foreligger ikke lenger slik grunn, skal suspensjonen straks oppheves. En suspensjon skal også oppheves om innledet strafforfølgning innstilles eller avskjedssak for domstolene trekkes tilbake.

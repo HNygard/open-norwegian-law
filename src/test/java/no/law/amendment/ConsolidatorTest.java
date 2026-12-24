@@ -236,6 +236,45 @@ public class ConsolidatorTest {
         assertOutline(change(law, "! § 2 blir § 3 i kapittel 2."), "Kapittel 1. En: § 1", "Kapittel 2. To: § 3, § 4");
     }
 
+    /** LOV-2015-04-10-17 repeals chapters 2 to 6 of LOV-2005-06-10-44, and gives their numbers to other §§. */
+    @Test
+    void repealedChapterGetsNewProvisions() {
+        StructuredLaw law = chapters(law(new Chapter("Kapittel 2. Gammelt", 1), provision("§ 2-1", null, new Unit("Gammel.")), provision("§ 2-2", null, new Unit("Gammel."))),
+                law(new Chapter("Kapittel 7. Pensjon", 1), provision("§ 7-2", null, new Unit("Flyttes."))));
+        Consolidated result = change(law, "! Kapittel 2 oppheves.", "! Kapittel 2 overskriften skal lyde:", "Kapittel 2. Nytt",
+                "! Ny § 2-1 skal lyde:", "§ 2-1 En", "Ny.", "! Nåværende § 7-2 blir ny § 2-2.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 2. Nytt: § 2-1, § 2-2", "Kapittel 7. Pensjon: ");
+        assertLedd(result, "§ 2-2", "Flyttes.");
+        assertFalse(result.toString().contains("opphevet"), result.toString());
+    }
+
+    @Test
+    void provisionMovedOutOfARepealedChapter() {
+        StructuredLaw law = chapters(law(new Chapter("Kapittel 2. Gammelt", 1), provision("§ 2-1", null, new Unit("Gammel.")), provision("§ 2-2", null, new Unit("Flyttes."))),
+                law(new Chapter("Kapittel 7. Pensjon", 1), provision("§ 7-1", null, new Unit("En."))));
+        Consolidated result = change(law, "! Kapittel 2 oppheves.", "! Nåværende § 2-2 blir ny § 7-2.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 2. Gammelt: ", "Kapittel 7. Pensjon: § 7-1, § 7-2");
+    }
+
+    /** § 14 of LOV-1985-12-20-108 became § 9, and there was one. */
+    @Test
+    void movedProvisionStaysOnlyWhenItsNumberIsFree() {
+        StructuredLaw law = chapters(law(new Chapter("Kapittel 1. En", 1), provision("§ 9", null, new Unit("Ni."))),
+                law(new Chapter("Kapittel 2. To", 1), provision("§ 7", null, new Unit("Sju.")), provision("§ 14", null, new Unit("Fjorten."))));
+        assertNotApplied(change(law, "! § 14 blir § 9."), "there is a § 9 already");
+    }
+
+    /** LOV-1992-04-10-41: §§ 7-1 and 7-2 did not get new numbers with their chapter. */
+    @Test
+    void chapterThatMovesWithoutItsProvisions() {
+        StructuredLaw law = law(new Chapter("Kapittel 7. Slutt", 1), provision("§ 7-1", null, new Unit("En.")));
+        Consolidated result = change(law, "! Kapittel 7 blir nytt kapittel 8.", "! Kapittel 7 skal lyde:", "! Kapittel 7. Nytt", "§ 7-1 Ny", "Ny.");
+        assertNotApplied(result, "the §§ of chapter 7 keep their numbers", "a move of chapter 7 was left out");
+        assertLedd(result, "§ 7-1", "En.");
+    }
+
     /** LOV-2020-05-26-53: § 6 should have become § 10, so a later "§ 6 blir § 7" is about another §. */
     @Test
     void moveOfAProvisionThatShouldHaveMovedBefore() {

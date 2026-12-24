@@ -8,7 +8,7 @@ Endringslover: LOV-2003-09-05-91, LOV-2003-09-05-92, LOV-2003-12-19-120, LOV-200
 
 Lov om stiftelser (stiftelsesloven).
 
-IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 21 endringer er ikke satt inn:
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2005-04-29-22: Nr. 1 oppheves. (§ 62 has 6 lists)
   LOV-2005-04-29-22: Nr. 3 oppheves. (§ 62 has 6 lists)
@@ -22,11 +22,9 @@ IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
   LOV-2015-06-19-65: § 58 første ledd annet punktum og tredje ledd første punktum oppheves. (§ 58 ledd 1 has no punktum 2)
   LOV-2015-06-19-65: § 58 første ledd annet punktum og tredje ledd første punktum oppheves. (§ 58 ledd 3 would be empty)
   LOV-2020-05-26-54: Midlertidig lov om unntak fra krav til fysisk møte mv. i foretakslovgivningen for å avhjelpe konsekvenser av utbrudd av covid-19 (listed as changed, but no change was read)
-  LOV-2020-11-20-128: 8. I lov 15. juni 2001 nr. 59 om stiftelser skal ny § 44 a i kapittel 5 lyde: (1 places, no text)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-05-28-51: § 36 nytt femte ledd skal lyde: (§ 36 has text between its ledd)
   LOV-2024-04-12-17: § 45 tredje ledd første punktum skal lyde: (§ 45 has text between its ledd)
-  LOV-2025-06-20-105: Ny § 27 c skal lyde: (1 places, no text)
   LOV-2025-06-20-106: § 8 første ledd andre punktum bokstav g og ny bokstav h skal lyde: (§ 8 has text between its ledd)
   LOV-2025-06-20-106: § 8 første ledd andre punktum bokstav g og ny bokstav h skal lyde: (§ 8 has text between its ledd)
   LOV-2025-06-20-106: § 8 femte ledd første og andre punktum skal lyde: (§ 8 has text between its ledd)
@@ -263,6 +261,9 @@ Denne paragrafen gjelder for næringsdrivende stiftelser, stiftelser som etter v
 Dersom det etter lov skal velges styremedlemmer blant de ansatte, kan ikke alle disse styremedlemmene ha samme kjønn. Det samme gjelder for varamedlemmer. Første og annet punktum gjelder ikke dersom mer enn 80 prosent av samlet antall ansatte i stiftelsen på tidspunktet valget skjer, har samme kjønn.
 For stiftelser med flere enn 200 ansatte, skal kjønnssammensetningen blant styremedlemmer som etter lov velges av og blant de ansatte, oppfylle kravene i § 27 a annet og tredje ledd, likevel slik at dersom det skal velges to styremedlemmer av og blant de ansatte, kan ikke disse ha styremedlemmene ha samme kjønn.
 
+§ 27 c. Krav til registrering av opplysninger om kjønnssammensetning i styret
+For stiftelser som ikke er registrert i Foretaksregisteret, skal det registreres i Enhetsregisteret om stiftelsen er underlagt krav til kjønnssammensetning i styret etter § 27 a og § 27 b. Enhetsregisteret skal i så fall også inneholde opplysninger om styremedlemmenes og varamedlemmenes kjønn og opplysninger om medlemmet er valgt av og blant de ansatte. For stiftelser som er registrert i Foretaksregisteret, gjelder foretaksregisterloven § 3-2 tredje ledd.
+
 § 28. Styremedlemmers tjenestetid
 Styremedlemmer tjenestegjør i fire år, hvis ikke noe annet er fastsatt i stiftelsens vedtekter. Et styremedlem skal bli stående i vervet inntil et nytt medlem er valgt, selv om tjenestetiden er utløpt.
 Hvis det foreligger særlig grunn, har et styremedlem rett til å tre tilbake før tjenestetiden er ute. Styret og den som har valgt styremedlemmet, skal gis rimelig forhåndsvarsel.
@@ -360,6 +361,9 @@ Dersom en eller flere kommuner eller fylkeskommuner har rett til å velge eller 
 Stiftelsestilsynet kan kreve at revisor gjør nærmere rede for bestemte angitte forhold i stiftelsen. Kopi av revisors skriftlige dokumentasjon med påpekninger som nevnt i revisorloven § 9-5 skal fortløpende sendes til Stiftelsestilsynet.
 I revisjonsberetningen skal revisor uttale seg om stiftelsen er forvaltet og om utdelinger er foretatt i samsvar med lov, stiftelsens formål og vedtektene for øvrig.
 Dersom styremedlemmer eller ansatte i stiftelsen, oppretter, eller nærstående til noen av disse, har mottatt lån eller annen ytelse fra stiftelsen, skal revisor attestere at ytelsen er i samsvar med lov, forskrifter og stiftelsens formål.
+
+§ 44 a. Møte med revisor
+Styret skal hvert år ha et møte med revisor uten at daglig leder eller andre fra den daglige ledelsen er til stede. Aksjeloven § 7-5 a gjelder tilsvarende.
 
 Kapittel 6 Omdanning
 

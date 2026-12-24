@@ -40,6 +40,8 @@ final class LawEditor {
     private final StructuredLaw law;
     private final Map<Amendment, String> failed = new IdentityHashMap<>();
     private final Map<String, String> chapterMoves = new HashMap<>();
+    /** The §§ that got a new text or number. */
+    private final Set<String> written = new HashSet<>();
 
     private static final Pattern MOVE_INSIDE = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+)\\b.*\\b(?:ledd|punktum|bokstav\\w*|nr|strekpunkt)\\b");
     private final List<Unknown> unreadMoves;
@@ -84,12 +86,22 @@ final class LawEditor {
         List<Amendment> amendments = only(all, a -> !dependsOnLeftOutChange(a));
         each(only(amendments, a -> is(a, Action.REPLACE_WORDS)), this::replaceWords);
         List<Amendment> others = only(amendments, a -> !is(a, Action.REPLACE_WORDS));
+        List<Amendment> repealsFirst = only(others, a -> is(a, Action.REPEAL) && kind(a) == Kind.KAPITTEL && !losesProvisionsBefore(a, others));
+        each(repealsFirst, this::repealChapter);
+        others.removeAll(repealsFirst);
         each(only(others, a -> kind(a).isWithoutValue()), this::replaceHeading);
         only(others, a -> is(a, Action.RENUMBER) && kind(a) == Kind.KAPITTEL)
                 .forEach(a -> chapterMoves.put(Provision.number(value(a)), newNumber(a)));
         applyInside(only(others, a -> !kind(a).isWithoutValue() && !kind(a).isOuter() && kind(a) != Kind.AVSNITT));
         applyProvisions(only(others, a -> kind(a) == Kind.PARAGRAF));
         applyChapters(only(others, a -> kind(a) == Kind.KAPITTEL || kind(a) == Kind.AVSNITT));
+    }
+
+    /** Its §§ are moved out of it, or repealed one by one. */
+    private boolean losesProvisionsBefore(Amendment repeal, List<Amendment> all) {
+        Set<String> inside = numbers(law.chapters.stream().filter(c -> value(repeal).equals(NewTexts.chapterNumber(c.name))).flatMap(c -> withParts(c).stream())
+                .collect(Collectors.toList()));
+        return all.stream().anyMatch(a -> kind(a) == Kind.PARAGRAF && !a.hasNewText() && inside.contains(Provision.number(value(a))));
     }
 
     /** "§ 5 annet ledd" is not the same place when an earlier change of § 5 is missing. */
@@ -272,6 +284,7 @@ final class LawEditor {
                 throw new CannotApply("the heading is for a new chapter " + outer.value);
             }
             Chapter chapter = chapter(outer.value);
+            chapter.repealed = false;
             if (text.matches("«Kapittel [^«»]+»")) {
                 text = text.substring(1, text.length() - 1);
                 if (!outer.value.equals(NewTexts.chapterNumber(text))) {
@@ -352,14 +365,17 @@ final class LawEditor {
             throw new CannotApply("an earlier move of § " + value(amendment) + " was left out");
         }
         String to = last(amendment.operation.to).value;
-        if (staysInPlace(provision, amendment.operation.to)) {
+        boolean stays = staysInPlace(provision, amendment.operation.to);
+        provision.name = "";
+        if (numbers(law.chapters).contains(Provision.number(to))) {
+            throw new CannotApply("there is a § " + to + " already");
+        }
+        written.add(Provision.number(to));
+        if (stays) {
             provision.name = name(to);
             return;
         }
         remove(provision);
-        if (numbers(law.chapters).contains(Provision.number(to))) {
-            throw new CannotApply("there is a § " + to + " already");
-        }
         provision.name = name(to);
         place(provision, amendment.operation.to);
     }
@@ -398,6 +414,7 @@ final class LawEditor {
 
     private void putProvision(Amendment amendment, Set<String> before, Set<String> arrived) {
         String number = Provision.number(value(amendment));
+        written.add(number);
         Provision text = amendment.provision.copy();
         text.name = name(value(amendment));
         for (Chapter chapter : law.chapters) {
@@ -509,7 +526,11 @@ final class LawEditor {
 
     private void repealChapter(Amendment amendment) {
         mustBeChapter(amendment);
-        for (Chapter chapter : withParts(chapter(value(amendment)))) {
+        List<Chapter> chapters = withParts(chapter(value(amendment)));
+        if (numbers(chapters).stream().anyMatch(written::contains)) {
+            throw new CannotApply("chapter " + value(amendment) + " is repealed, and gets new §§");
+        }
+        for (Chapter chapter : chapters) {
             chapter.provisions.clear();
             chapter.repealed = true;
         }
@@ -532,7 +553,12 @@ final class LawEditor {
 
     private Chapter chapterToMove(Amendment amendment) {
         mustBeChapter(amendment);
-        return chapter(value(amendment));
+        Chapter chapter = chapter(value(amendment));
+        String old = Provision.number(value(amendment)) + "-";
+        if (numbers(withParts(chapter)).stream().anyMatch(n -> n.startsWith(old))) {
+            throw new CannotApply("the §§ of chapter " + value(amendment) + " keep their numbers");
+        }
+        return chapter;
     }
 
     private String nameAfterMove(Amendment amendment) {

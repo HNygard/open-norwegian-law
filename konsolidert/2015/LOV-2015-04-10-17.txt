@@ -15,16 +15,16 @@ IKKE FULLSTENDIG: 94 endringer er ikke satt inn:
   LOV-2015-12-04-96: § 21-9 første ledd skal lyde: (1 places, 2 texts)
   LOV-2016-06-17-29: § 2-10 fjerde ledd første punktum skal lyde: (several § 2-10)
   LOV-2016-06-17-29: § 2-11 tredje ledd skal lyde: (several § 2-11)
+  LOV-2018-03-23-2: Kapittel 19 skal lyde: (the text of chapter 19 has no §§)
   LOV-2018-03-23-2: § 14-6 tredje ledd første punktum og annet punktum innledningen skal lyde: (several kinds of places)
   LOV-2018-06-15-35: § 2-8 første ledd bokstav b skal lyde: (an earlier change of § 2-8 was left out)
   LOV-2018-11-23-87: § 3-1 nytt femte ledd skal lyde: (several § 3-1)
   LOV-2019-03-15-6: § 7-8 første ledd bokstav i og ny bokstav j skal lyde: (not understood)
   LOV-2019-05-03-14: I lov 10. april 2015 nr. 17 om finansforetak og finanskonsern skal § 20-4 annet ledd nytt tredje punktum lyde: (§ 20-4 ledd 2 has no punktum 3)
   LOV-2019-12-06-77: I kapittel 13 skal nytt avsnitt IV lyde: (1 places, no text)
-  LOV-2019-12-13-79: § 19-11 nytt sjette ledd skal lyde: (no § 19-11)
+  LOV-2019-12-13-79: § 19-11 nytt sjette ledd skal lyde: (an earlier change of § 19-11 was left out)
   LOV-2019-12-13-79: § 20-1 første ledd bokstav a skal lyde: (§ 20-1 ledd 1 has no bokstav a)
   LOV-2020-05-26-54: Midlertidig lov om unntak fra krav til fysisk møte mv. i foretakslovgivningen for å avhjelpe konsekvenser av utbrudd av covid-19 (listed as changed, but no change was read)
-  LOV-2020-11-20-128: Nye §§ 22-4 til 22-6 skal lyde: (§ 22-4, 22-5, 22-6 wanted, § 22-4, 22-5 given)
   LOV-2020-12-18-146: § 2-4 annet ledd skal lyde: (an earlier change of § 2-4 was left out)
   LOV-2020-12-18-146: § 2-4 tredje ledd oppheves. (an earlier change of § 2-4 was left out)
   LOV-2020-12-18-146: § 2-4 nåværende fjerde ledd blir tredje ledd og skal lyde: (an earlier change of § 2-4 was left out)
@@ -56,14 +56,14 @@ IKKE FULLSTENDIG: 94 endringer er ikke satt inn:
   LOV-2021-06-18-101: § 2-1 første ledd skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2021-12-22-163: Foran § 16-1 skal nytt avsnitt I i kapittel 16 lyde: (not understood)
   LOV-2022-04-08-20: § 4-2 første ledd første punktum skal lyde: (§ 4-2 ledd 1 goes on after its list)
-  LOV-2022-04-08-20: § 13-16 skal lyde: (§ 13-16 wanted, § 13-16, 14-17 given)
+  LOV-2022-04-08-20: I kapittel 14 avsnitt III skal ny § 14-17 lyde: (several chapters in one instruction)
   LOV-2022-05-23-31: § 11-10 skal lyde: (§ 11-10 wanted, § 11-10, 11-11 given)
   LOV-2022-12-16-91: § 2-1 første ledd første punktum skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2022-12-16-91: § 16-1 femte ledd skal lyde: (an earlier change of § 16-1 was left out)
   LOV-2024-03-22-13: § 20-32 skal lyde: (no § 20-32)
   LOV-2024-06-21-41: § 20A-5 annet ledd skal lyde: (no § 20a-5)
   LOV-2025-04-10-11: § 2-11 første ledd annet punktum skal lyde: (an earlier change of § 2-11 was left out)
-  LOV-2025-04-10-11: § 19-7 annet ledd bokstav d skal lyde: (no § 19-7)
+  LOV-2025-04-10-11: § 19-7 annet ledd bokstav d skal lyde: (an earlier change of § 19-7 was left out)
   LOV-2025-04-10-11: § 20-6 tredje ledd annet punktum oppheves. (an earlier change of § 20-6 was left out)
   LOV-2025-04-10-11: § 20-9 tredje ledd skal lyde: (no § 20-9)
   LOV-2025-04-10-11: § 20-18 første ledd innledningen skal lyde: (no § 20-18)
@@ -495,6 +495,9 @@ Utenlandske finansforetak skal registrere representasjonskontor i Norge hos Fina
 
 § 5-9. Megling til utenlandsk forsikringsforetak
 Bestemmelsene i forsikringsformidlingsloven § 8-6 om megling av forsikring til utenlandsk forsikringsforetak gjelder tilsvarende for forsikringsforetak.
+
+§ 5-10. Nasjonalt kontaktpunkt for agenter av utenlandske betalingsforetak og e-pengeforetak
+Departementet kan i forskrift gi nærmere regler om nasjonalt kontaktpunkt for agenter av utenlandske betalingsforetak og e-pengeforetak, herunder plikter for kontaktpunktet.
 
 Kapittel 6. Kontroll med eiere av kvalifiserte eierandeler i finansforetak
 
@@ -1057,6 +1060,16 @@ Kredittforetaket skal i sikkerhetsmassen til enhver tid ha en likviditetsbuffer 
 Kredittforetaket skal føre register over obligasjonene med fortrinnsrett det utsteder, og sikkerhetsmassen som er tilordnet disse, herunder derivatavtaler som nevnt i § 11-8 fjerde ledd. Registeret skal til enhver tid inneholde oppdaterte opplysninger om alle transaksjoner i OMF-programmet, samt verdien av obligasjonene og sikkerhetsmassen for hvert OMF-program. Departementet kan i forskrift fastsette nærmere krav til registerets innhold, utforming og tilgjengelighet, samt regler om føring av registeret.
 Kredittforetaket skal offentliggjøre informasjon som setter investorer i stand til å vurdere OMF-programmets profil og risiko. Dersom løpetiden kan forlenges etter § 11-12 annet ledd, skal foretaket offentliggjøre informasjon om løpetidsstruktur, herunder om hvilke hendelser som gir grunnlag for forlengelse av løpetiden. Departementet kan i forskrift fastsette nærmere krav til hvilke opplysninger som skal offentliggjøres, og til hvordan og hvor ofte informasjonen skal offentliggjøres.
 
+§ 11-13 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+Informasjon som offentliggjøres i samsvar med § 11-13 annet ledd, skal sendes regulert marked eller Finanstilsynet. Informasjonen skal sendes i et datauttrekkbart eller maskinlesbart format. Det regulerte markedet eller Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom ESAP i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
+Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:
+  a) kredittinstitusjonens navn og LEI (Legal Entity Identifier)
+  b) kredittinstitusjonens størrelseskategori
+  c) informasjonskategori
+  d) en indikasjon på om informasjonen inneholder personopplysninger.
+Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+Det regulerte markedet kan kreve gebyr av kredittforetaket for å gjøre informasjon nevnt i § 11-13 annet ledd tilgjengelig gjennom ESAP.
+
 § 11-14. Overvåking av sikkerhetsmassen
 Før et kredittforetak utsteder obligasjoner med fortrinnsrett skal foretaket oppnevne en overvåker av sikkerhetsmassen. Kredittforetaket skal gi melding til Finanstilsynet om hvem som er overvåker.
 Overvåkeren skal overvåke etterlevelsen av kravene til sikkerhetsmassen etter §§ 11-8 til 11-12 og kravene til registrering og investorinformasjon etter § 11-13. Overvåkeren skal regelmessig underrette Finanstilsynet om sine funn og vurderinger.
@@ -1071,10 +1084,16 @@ Utbringer sikkerhetsmassen mer enn det som er nødvendig for å dekke obligasjon
 Betalingsforpliktelser knyttet til obligasjoner med fortrinnsrett skal ikke være gjenstand for automatisk fremskynding av forfall ved krisehåndtering eller avvikling under offentlig administrasjon av kredittforetaket.
 Departementet kan gi forskrift om Finanstilsynets eller administrasjonsstyrets mulighet til å disponere over utlån og andre eiendeler som inngår i sikkerhetsmassen, når dette kan gjøres uten å svekke de øvrige kreditorers dekningsmulighet. Slike forskrifter kan fravike reglene i kapittel 20 og reglene i konkursloven og tvangsfullbyrdelsesloven.
 
-Kapittel 12. Foretaksendringer, avvikling og omdanning
+§ 11-15 a. Overgangsregler
+Betegnelsen «obligasjoner med fortrinnsrett» kan brukes om obligasjoner utstedt før 8. juli 2022 etter reglene i finansforetaksloven som gjaldt på utstedelsestidspunktet. Betegnelsen kan brukes frem til obligasjonens forfallsdato.
+Første ledd gjelder tilsvarende for tilleggsutstedelser før 8. juli 2024 under åpne obligasjonslån som har fått ISIN-nummer før 8. juli 2022, dersom:
+  a) forfallsdatoen er før 8. juli 2027,
+  b) det samlede volumet av tilleggsutstedelser etter 8. juli 2022 ikke overstiger det dobbelte av volumet per 8. juli 2022,
+  c) det samlede utestående volumet ved forfall ikke overstiger et beløp tilsvarende 6 mrd. euro, og
+  d) fordringene i sikkerhetsmassen befinner seg i Norge.
+Bestemmelser om obligasjoner med fortrinnsrett i kapittel 20 omfatter obligasjoner som nevnt i første ledd.
 
-§ 12-28. Overdragelse av pensjonsordninger
-Departementet kan i forskrift gi regler om overdragelse av pensjonsordninger og porteføljer av individuelle kontrakter utgått fra kollektive pensjonsordninger mellom pensjonsforetak.
+Kapittel 12. Foretaksendringer, avvikling og omdanning
 
 I. Sammenslåing og deling av finansforetak
 
@@ -1249,6 +1268,9 @@ Departementet kan i forskrift gi nærmere regler om overdragelser, herunder regl
   d) nødvendige bekreftelser og samtykke mv. fra tilsynsmyndigheter i andre EØS-stater.
 Departementet kan gi forskrift om overdragelse av forsikringsportefølje som er tegnet etter reglene om etableringsadgang eller adgang til å yte tjenester som følger av EØS-avtalen. Departementet kan også gi forskrift om overdragelse av forsikringsportefølje fra filial her i riket av forsikringsforetak med hovedsete i stat utenfor EØS til forsikringsforetak etablert i Norge eller annen EØS-stat. Forskrift gitt i medhold av første og annet punktum kan også inneholde regler om forhold som nevnt i annet ledd.
 
+§ 12-28. Overdragelse av pensjonsordninger
+Departementet kan i forskrift gi regler om overdragelse av pensjonsordninger og porteføljer av individuelle kontrakter utgått fra kollektive pensjonsordninger mellom pensjonsforetak.
+
 Kapittel 13. Krav til virksomheten i finansforetak
 
 I. Virksomhetsbegrensninger og tilknyttet virksomhet
@@ -1335,8 +1357,8 @@ Et finansforetak kan uten samtykke fra Finanstilsynet stille egne eiendeler til 
 Finanstilsynet kan gi forskrift om finansforetaks plikt til å gi Finanstilsynet melding om sikkerhetsstillelse, om beregning av grensen i første ledd for forsikringsforetak, og om unntak fra krav til samtykke etter første ledd.
 
 § 13-16. Låneopptak i forsikringsforetak og pensjonsforetak
-Forsikringsforetak og pensjonsforetak kan bare ta opp lån for å sikre foretakets likviditet og lån sikret med pant i fast eiendom som foretaket benytter i sin virksomhet. Finanstilsynet kan samtykke til at foretaket tar opp ansvarlige lån og kan i særlige tilfelle også samtykke til at foretaket tar opp andre lån.
-[usikker: LOV-2022-04-08-20]
+Forsikringsforetak kan bare ta opp lån for å sikre foretakets likviditet og lån sikret med pant i fast eiendom som foretaket benytter i sin virksomhet. Finanstilsynet kan samtykke til at foretaket tar opp ansvarlige lån og kan i særlige tilfelle også samtykke til at foretaket tar opp andre lån.
+Pensjonsforetak kan ikke ta opp lån, med mindre lånet skal dekke kortsiktige likviditetsbehov eller gjelder opptak av ansvarlig lånekapital etter samtykke fra Finanstilsynet.
 
 § 13-17. Provisjon og annet vederlag for forsikringsformidling
 Et forsikringsforetak har ikke adgang til å yte provisjon eller annet vederlag til forsikringsmeglingsforetak i anledning formidling av forsikringsavtale til foretaket dersom forsikringsmeglingsforetaket ved å motta slik provisjon ville handle i strid med reglene i forsikringsformidlingsloven § 8-4.
@@ -1363,6 +1385,15 @@ Utenfor forbrukerforhold kan det avtales vilkår som avviker fra bestemmelsene i
 § 13-21. Adgang til behandling og utveksling av betalingsinformasjon
 Foretak som yter betalingstjenester, kan samle inn, bearbeide og utveksle seg imellom transaksjonsopplysninger og annen betalingsinformasjon når dette er nødvendig for å sikre forebygging, etterforskning eller avsløring av betalingsbedragerier.
 Departementet kan gi forskrift om behandling av betalingsinformasjon. Departementet kan i forskrift gi nærmere regler om betalingstjenestetilbyderes behandling av personopplysninger. Forskriften kan gi hjemmel til behandling av sensitive betalingsopplysninger.
+
+§ 13-24. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+Informasjon som tilgjengeliggjøres eller offentliggjøres i samsvar med § 13-22 første og tredje ledd og § 13-23 første og annet ledd, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
+Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:
+  a) pensjonsforetaket eller livsforsikringsselskapets navn og LEI (Legal Entity Identifier)
+  b) pensjonsforetakets eller livsforsikringsselskapets størrelseskategori
+  c) informasjonskategori
+  d) en indikasjon på om informasjonen inneholder personopplysninger.
+Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
 
 Kapittel 14. Kapital- og soliditetskrav
 
@@ -1391,10 +1422,6 @@ Finansforetak som er systemviktige i Norge, skal ha en systemviktighetsbuffer av
 Hvis et finansforetak ikke samtidig kan oppfylle bufferkravene i paragrafen her, minstekrav til ansvarlig kapital etter § 14-1 og fastsatt kapitalbehov etter § 13-6, fratrukket kapitalbehov etter § 13-6 som begrunnes i overdreven gjeldsoppbygging, skal foretaket utarbeide en plan for økning av sin rene kjernekapitaldekning, og foretaket kan ikke uten samtykke fra Finanstilsynet utbetale utbytte til aksjeeierne eller egenkapitalbeviseiere, bonus til ansatte eller rente på annen godkjent kjernekapital.
 Departementet kan fastsette forskrift og treffe enkeltvedtak om bufferkrav for foretak som skal ha en global systemviktighetsbuffer og buffer for uvektet kjernekapitalandel.
 Departementet kan gi forskrift med nærmere regler om bufferkravene etter paragrafen her, herunder om beregningen av bufferkravene og konsekvenser dersom bufferkravene ikke er oppfylt.
-§ 14-4 oppheves.
-
-§ 14-4. Krav til uvektet kjernekapitalandel
-Departementet kan i forskrift fastsette at banker, kredittforetak og finansieringsforetak samt holdingforetak i finanskonsern hvor slikt foretak inngår, skal ha ren kjernekapital eller kjernekapital som minst utgjør en bestemt prosent av verdien av foretakets eiendeler og ikke balanseførte forpliktelser beregnet uten risikovekting, og regler for slike beregninger.
 
 § 14-5. Informasjonsplikt
 Banker, kredittforetak og finansieringsforetak samt holdingforetak i finanskonsern hvor slikt foretak inngår, skal offentliggjøre informasjon om virksomheten, risikoen knyttet til foretaket og ansvarlig kapital etter bestemmelser fastsatt i forskrift. Slike foretak skal også offentliggjøre informasjon om størrelsen på kjernekapital som andel av verdien av foretakets eiendeler og ikke balanseførte forpliktelser beregnet uten risikovekting. Morselskap i finanskonsern skal i tillegg offentliggjøre informasjon om uvektet kjernekapitalandel på konsolidert grunnlag.
@@ -1454,6 +1481,15 @@ Departementet kan gi forskrift om beregning av minstekapitalkravet.
 Et forsikringsforetak skal minst én gang i året offentliggjøre en rapport om sin solvens og finansielle stilling. Ved endringer som vesentlig påvirker informasjonen som er offentliggjort, skal foretaket offentliggjøre oppdatert informasjon.
 Departementet kan gi forskrift om foretakets offentliggjøring av informasjon og krav til dokumentasjon, herunder bestemmelser som gjør unntak fra personopplysningsloven.
 
+§ 14-12 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+Informasjon som offentliggjøres i samsvar med § 14-12 eller tilhørende forskrift, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
+Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:
+  a) forsikrings- eller gjenforsikringsforetakets navn og LEI (Legal Entity Identifier)
+  b) forsikrings- eller gjenforsikringsforetakets størrelseskategori
+  c) informasjonskategori
+  d) en indikasjon på om informasjonen inneholder personopplysninger.
+Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+
 § 14-13. Tilsynsmessig oppfølging, retting og pålegg
 Finanstilsynet skal se til at forsikringsforetak det har tilsyn med, har et hensiktsmessig system for risikostyring og internkontroll, forsvarlige forsikringstekniske avsetninger til sikring av sine forsikringsforpliktelser og ansvarlig kapital som er forsvarlig ut fra risikoen ved og omfanget av virksomheten.
 Finanstilsynet kan pålegge forsikringsforetak som ikke oppfyller krav fastsatt i eller i medhold av bestemmelsene i kapitlene 13 og 14, å iverksette nødvendige tiltak for å rette på dette. Finanstilsynet kan herunder pålegge forsikringsforetaket:
@@ -1482,13 +1518,11 @@ III. Kapitalkrav for pensjonsforetak
 Pensjonskasser som driver livsforsikringsvirksomhet, skal til enhver tid ha kapital som er tilstrekkelig til å dekke solvensmarginkravet for pensjonskassens samlede virksomhet. Departementet kan fastsette regler om beregningsmåten for solvensmarginkravet, den kapital som kan dekke kravet, og andre forhold vedrørende gjennomføringen av solvensmarginkravet.
 Departementet kan i forskrift fastsette at bestemmelsene i §§ 14-7 til 14-14 med tilhørende forskrifter helt eller delvis skal legges til grunn ved beregningen av kravene til ansvarlig kapital i pensjonskasser som driver livsforsikringsvirksomhet.
 Pensjonskasser som ikke driver livsforsikringsvirksomhet samt innskuddspensjonsforetak, skal til enhver tid ha en ansvarlig kapital som utgjør minst to prosent av pensjonskassens eller innskuddspensjonsforetakets forvaltningskapital. Departementet kan i forskrift fastsette regler om hva som skal anses som ansvarlig kapital og hva som kan inngå i forvaltningskapitalen.
-Bestemmelsene i § 14-6 fjerde ledd gjelder tilsvarende for pensjonsforetak.
 
 IV. Kapitalkrav for betalingsforetak og e-pengeforetak
 
-§ 14-17. Kapitalkrav for betalingsforetak og e-pengeforetak
+§ 14-18. Kapitalkrav for betalingsforetak og e-pengeforetak
 Departementet kan gi forskrift om minstekrav til ansvarlig kapital for betalingsforetak og e-pengeforetak.
-[usikker: LOV-2022-04-08-20]
 
 Kapittel 15. Godtgjørelsesordninger i finansforetak
 
@@ -1578,6 +1612,9 @@ Finanstilsynet kan i forskrift fastsette nærmere regler om gjennomføringen av 
 Forsikringsforetak og pensjonskasser skal benytte forsikringsvilkår som er rimelige og betryggende.
 Finanstilsynet skal føre kontroll for å påse at de forsikringsvilkår som benyttes, er i samsvar med første ledd. Finanstilsynet kan forby bruk av vilkår som Finanstilsynet finner ikke er i samsvar med første ledd.
 
+§ 16-10. Lenke til nettbasert prisportal
+Departementet kan gi forskrift om plikt for finansforetak om å lenke til prisopplysninger i nettbaserte prisportaler.
+
 Kapittel 17. Finanskonsern og samarbeidsavtaler
 
 I. Etablering av finanskonsern mv.
@@ -1649,6 +1686,11 @@ Departementet kan i forskrift eller enkeltvedtak tillate at andre foretak enn ne
 Et finanskonsern skal organiseres slik at det etableres en oversiktlig selskapsstruktur med klare skiller mellom de ulike virksomhetsområder i konsernet. Foretak som formidler finansielle tjenester, skal organiseres slik at stillingen som uavhengig mellommann best mulig sikres.
 Organiseringen av finanskonsernet skal godkjennes av departementet. I særlige tilfelle kan det tillates at lik virksomhet drives i forskjellige foretak. I godkjenningen kan det fastsettes vilkår om at virksomheten i konsernet eller foretak som inngår i dette, er organisert på en bestemt måte eller drives innenfor visse rammer eller at visse typer virksomhet ikke kan drives. Det kan også stilles vilkår om at morselskapet skal ha en eierandel av en fastsatt størrelse, og at foretak som inngår i finanskonsernet, skal være direkte eiet av et morselskap som er holdingforetak.
 I finanskonsern som omfatter både bank og forsikringsforetak (blandet konsern), skal morselskapet være et holdingforetak. Departementet kan i særlige tilfelle gjøre unntak fra kravet i første punktum. Det skal i så fall settes egne krav til uavhengighet mellom foretakene.
+
+§ 17-8 a. Krav til mellomliggende morforetak for datterforetak i tredjelandskonsern
+Når et tredjelandskonsern har to eller flere finansforetak som datterforetak etablert innenfor EØS, og tredjelandskonsernets forvaltningskapital innenfor EØS er mer enn 40 milliarder euro, skal det etableres et mellomliggende morforetak innenfor EØS. Det mellomliggende morforetaket skal være en kredittinstitusjon eller et holdingforetak. Finanstilsynet kan i visse tilfeller tillate at verdipapirforetak omfattet av finansforetaksloven kapittel 20 i stedet er mellomliggende morforetak.
+Finanstilsynet kan tillate at det etableres to mellomliggende morforetak ut fra hensynet til klare skiller mellom virksomhetsområder i konsernet eller effektiv krisehåndtering.
+Departementet kan i forskrift fastsette nærmere regler om mellomliggende morforetak for datterforetak i tredjelandskonsern.
 
 § 17-9. Organisatoriske endringer
 Endring i organiseringen av et finanskonsern som gjelder finansforetak i konsernet, kan bare foretas etter samtykke fra departementet. Morselskapet i finanskonsernet skal gi Finanstilsynet de opplysninger som antas å være av betydning ved vurderingen av om samtykke skal gis.
@@ -1730,7 +1772,109 @@ Departementet kan gi forskrift om godkjenning og meldeplikt for samarbeidsavtale
 § 18-7. Forskrifter
 Departementet kan i forskrift fastsette nærmere krav til virksomheten i finanskonsern.
 
-Kapittel 19. Innskuddsgarantiordning for banker
+Kapittel 19. Bankenes sikringsfond
+
+§ 19-1. Medlemskap mv.
+Banker med hovedsete her i riket skal være medlem av Bankenes sikringsfond.
+Departementet kan i forskrift bestemme at annet finansforetak med hovedsete her i riket skal være medlem av Bankenes sikringsfond, og kan fastsette nærmere regler for slike medlemmer.
+Bestemmelsene i dette kapittel gjelder ikke bank som er opprettet av staten for å yte lån eller stille garanti for kreditt mv. til særlige formål, og som bare låner ut midler bevilget av Stortinget, innlånt fra statskassen, eller innlånt på annen måte godkjent av Kongen.
+[usikker: LOV-2018-03-23-2]
+
+§ 19-2. Medlemskap for utenlandske filialer
+Kredittinstitusjon med hovedsete i annen EØS-stat som mottar innskudd fra allmennheten gjennom filial her i riket, har rett til å bli medlem av innskuddsgarantiordningen dersom innskuddsgarantiordningen i filialens hjemstat ikke kan anses å gi filialens innskytere like god dekning som det som følger av denne loven. Departementet kan fastsette nærmere vilkår for slikt medlemskap.
+Departementet kan bestemme at filial av kredittinstitusjon med hovedsete i stat utenfor EØS, skal være medlem av innskuddsgarantiordningen.
+Departementet kan gi forskrift om filialers medlemskap i sikringsfondet, herunder regler om at fondet kan granske filialenes regnskaper og revisjonsforhold og vurdere deres forvaltning.
+[usikker: LOV-2018-03-23-2]
+
+§ 19-3. Sikringsfondets formål, vedtekter mv.
+Sikringsfondet skal gjennom innskuddsgarantiordningen sikre innskuddsforpliktelsene til medlemmene. Fondet kan også yte støtte etter § 19-11 til medlemmer nevnt i § 19-1 første og annet ledd.
+Fondet er et eget rettssubjekt. Ingen av medlemmene har eiendomsrett til noen del av fondet. Konkurs eller akkordforhandlinger kan ikke åpnes i fondet.
+Fondets øverste myndighet er generalforsamlingen. Fondet ledes av et styre. Fondet skal ha vedtekter godkjent av departementet.
+Fondet kan granske medlemmenes regnskaper og revisjonsforhold og vurdere deres forvaltning. I den sammenheng kan fondet kreve at et medlem skal legge frem dokumenter mv. og opplysninger som fondet anser nødvendig.
+Departementet kan gi forskrift om fondet og dets virksomhet.
+[usikker: LOV-2018-03-23-2]
+
+§ 19-4. Innskudd
+I dette kapittel menes med innskudd enhver kredittsaldo i kredittinstitusjon i henhold til konto som lyder på navn, samt forpliktelser etter innskuddsbevis til navngitt person, unntatt innskudd fra andre finansforetak.
+Med garantert innskudd menes samlet innskudd inntil 2 millioner kroner fra en innskyter i et medlemsforetak.
+Departementet kan gi forskrift om hva som skal regnes som innskudd i filial.
+[usikker: LOV-2018-03-23-2]
+
+§ 19-5. Sikringsfondets ansvarlige kapital
+Sikringsfondets samlede ansvarlige kapital skal til enhver tid minst være lik summen av 1,5 prosent av samlede garanterte innskudd hos medlemmene og 0,5 prosent av summen av beregningsgrunnlagene for kapitaldekningskravene for de foretak som er medlemmer etter § 19-1 første og annet ledd.
+[usikker: LOV-2018-03-23-2]
+
+§ 19-6. Avgift fra medlemmene
+Medlemmene skal hvert år betale en avgift til sikringsfondet.
+Et medlems årsavgift skal settes til summen av 1 promille av samlet garantert innskudd og 0,5 promille av beregningsgrunnlaget for kapitaldekningskravet, likevel slik at:
+  a) for et medlem som har en kjernekapitaldekning på mindre enn 8 prosent, skal avgiftsbeløpet forhøyes med et prosentvis tillegg på 4 ganger det antall prosentpoeng som kjernekapitaldekningen er mindre enn 8 prosent,
+  b) for et medlem som har en kjernekapitaldekning som overstiger 8 prosent, skal avgiftsbeløpet reduseres med et prosentvis fradrag på 4 ganger det antall prosentpoeng som kjernekapitaldekningen overstiger 8 prosent, men ikke i noe tilfelle på mer enn 35 prosent.
+For filial som nevnt i § 19-2 første og annet ledd skal det hvert år betales en avgift til fondet tilsvarende 1 promille av samlet garantert innskudd i filialen. Det skal gjøres et forholdsmessig fradrag for den delen av garantibeløpet etter § 19-10 annet ledd som anses dekket under innskuddsgarantiordningen i hjemstaten. For øvrig gjelder bestemmelsene i denne paragrafen annet ledd bokstavene a og b tilsvarende.
+Departementet kan gi forskrift om beregningen av medlemmenes avgiftsplikt etter paragrafen her og kan samtykke i at avgiften settes lavere enn nevnt i annet og tredje ledd. Dersom det samlede avgiftsbeløpet fra medlemmene ett år utgjør mindre enn en tidel av kravet til sikringsfondets ansvarlige kapital, kan departementet fastsette at årsavgiften skal beregnes på grunnlag av høyere satser enn fastsatt i første til tredje ledd.
+[usikker: LOV-2018-03-23-2]
+
+§ 19-7. Garanti fra medlemmene
+Dersom fondet ikke oppfyller kravet til ansvarlig kapital, skal det beløpet som mangler, dekkes ved garanti fra medlemmene. Garantibeløpet for hvert medlem beregnes forholdsmessig på samme måte som avgiftsplikten.
+Fondets styre foretar fordelingen av garantibeløpene og fastsetter hvordan garantiansvaret skal sikres. Fordelingen av garantibeløpene skal omberegnes dersom styret bestemmer det, og når departementet krever det.
+Krav på innbetalinger etter garantiansvaret kan for et enkelt år ikke overstige en tidel av kravet til sikringsfondets ansvarlige kapital.
+[usikker: LOV-2018-03-23-2, LOV-2025-04-10-11]
+
+§ 19-8. Endringer i medlemskap
+Et nytt medlem skal svare avgift for første driftsår fra og med tidspunktet for inntreden. Innbetaling skjer sammen med avgiften for neste driftsår og kan ikke overstige avgiften for dette år.
+Har et medlem drevet virksomhet før inntreden, kan departementet fastsette en særlig inntredelsesavgift ut over det som følger av første ledd. Avgiften kan ikke overstige det avgiftsbeløpet medlemmet ville ha betalt i avgift dersom det hadde vært medlem i det foregående året. Departementet kan i forskrift fastsette nærmere regler om innbetalingen.
+Departementet kan ved enkeltvedtak eller i forskrift fastsette nærmere bestemmelser om plikt til å svare avgift i tilfelle av avvikling, fusjon og vesentlige endringer i omfanget av virksomheten.
+[usikker: LOV-2018-03-23-2]
+
+§ 19-9. Innskuddsgaranti
+Sikringsfondet plikter å dekke tap som en innskyter har på innskudd i et medlemsforetak, med mindre noe annet følger av reglene i paragrafen her. Som innskudd regnes i denne paragrafen også tilgodehavende etter oppdrag om betalingsoverføring eller andre vanlige banktjenester, samt ikke forfalte renter.
+Dersom en innskyter har innskudd som samlet overstiger 2 millioner kroner, plikter ikke fondet å dekke tap på den delen av samlede innskudd som overstiger dette beløp. Samlede innskudd skal reduseres med den enkelte innskyters forfalte forpliktelser etter andre avtaleforhold dersom medlemmet har adgang til å motregne innskudd og forpliktelser. Departementet kan gi forskrift om at grensen for pliktig dekning kan settes høyere enn det som følger av første punktum for enkelte spesielle typer innskudd eller for innskudd fra særskilte innskytere.
+Fondet plikter ikke å dekke tap på innskudd fra verdipapirfond og andre foretak for kollektiv investering og innskudd som har uvanlig høy rente eller andre økonomiske fordeler, når slike fordeler har bidratt til å forverre medlemmets økonomiske situasjon.
+Fondet har ikke adgang til å dekke tap på innskudd fra foretak i samme konsern som medlemmet og innskudd som består av utbytte av en straffbar handling det foreligger rettskraftig dom for i forbindelse med en straffbar handling.
+Vedtak om å dekke tap ut over det sikringsfondet plikter å dekke etter annet og tredje ledd, krever tilslutning fra minst fem styremedlemmer.
+[usikker: LOV-2018-03-23-2]
+
+§ 19-10. Oppgjør
+Fondet skal dekke tap på innskudd så snart som mulig og senest én uke etter at:
+  a) Finanstilsynet har kommet til at et medlem etter tilsynets oppfatning verken er eller vil bli i stand til å tilbakebetale innskudd, og dette har sammenheng med medlemmets økonomiske stilling. Finanstilsynet skal ta standpunkt til spørsmålet senest 21 dager etter at Finanstilsynet har fått kjennskap til at medlemmet ikke har tilbakebetalt innskudd som har forfalt til betaling, og at dette har sammenheng med medlemmets økonomiske stilling, eller
+  b) det er truffet vedtak om å sette et medlem under offentlig administrasjon eller lignende insolvensbehandling.
+     I særlige tilfeller kan departementet forlenge fristen.
+Bestemmelsen i første ledd er ikke til hinder for at fondet foretar tidligere utbetaling til dekning av deler av tapet.
+Utbetaling fra fondet til innskyter i filial som nevnt i § 19-2 første og annet ledd skal finne sted i den utstrekning innskyterens tap ikke er omfattet av innskuddsgarantiordningen i filialens hjemstat.
+Utbetalinger fra fondet for å dekke tap på innskudd i et medlems filial i en annen EØS-stat må ikke overstige den utbetaling som ville blitt foretatt av den nærmest sammenlignbare innskuddsgarantiordningen i filialens vertsstat eller omfatte andre innskytere enn de som er omfattet av denne.
+Tvist om fondets avgjørelser etter innskuddsgarantien kan påklages til Finanstilsynet etter forvaltningsloven kapittel VI. Tvist om et krav omfattes av innskuddsgarantien og om retten til dekning under denne, kan prøves av domstolene.
+[usikker: LOV-2018-03-23-2]
+
+§ 19-11. Støttetiltak
+For å sikre at et medlem av fondet som nevnt i § 19-1 første eller annet ledd, kan oppfylle sine forpliktelser eller videreføre virksomheten, eventuelt få overført virksomheten til annet finansforetak, kan fondet yte støtte ved:
+  a) å stille garanti eller gi annen støtte for å sikre innskudd eller dekke tap på innskudd som ikke blir dekket,
+  b) å gi støtteinnskudd, lån eller garanti for lån eller oppfyllelse av andre forpliktelser,
+  c) å tilføre egenkapital eller stille egenkapitalgaranti for at virksomheten kan fortsette eller avvikles,
+  d) å dekke tap som likviditets- og soliditetssvikt har påført kreditorer eller bestemte grupper av disse,
+  e) andre tiltak i samsvar med vedtektene.
+Styret avgjør etter nærmere bestemmelser i vedtektene om og i hvilken utstrekning et medlem skal gis støtte som nevnt i første ledd. Det kan settes vilkår for støtten. I støtteperioden kan Finanstilsynet treffe vedtak og fastsette retningslinjer som nevnt i § 21-2.
+Styret kan ikke treffe vedtak etter annet ledd med mindre fondets gjenværende kapital etter støttetiltaket sammen med fremtidig innbetaling av årsavgift og garantikapital samt annen kapitaltilgang antas å være tilstrekkelig til å sikre fondets forpliktelser etter innskuddsgarantiordningen. Vedtak om støtte krever tilslutning fra minst fem styremedlemmer og begrunnelsen skal fremgå av fondets styreprotokoll.
+Støtte etter paragrafen her kan i stedet gis til morselskapet i et finanskonsern. Morselskapet skal i så fall gi støtten direkte til medlemmet.
+En medlemsbank som har mottatt støtte eller garanti fra fondet, skal gjennomføre de bestemmelser som fondets styre fastsetter for å sikre mot tap. Banken skal gi regelmessige innberetninger til fondets styre om medlemmets stilling og virksomhet etter fondsstyrets nærmere bestemmelser. Styret har også ellers til enhver tid adgang til å innhente opplysninger om bankens forhold.
+Fondet kan ikke uten samtykke fra departementet stille garanti eller påta seg andre forpliktelser i anledning innskuddsgaranti eller støttetiltak etter paragrafen her som til sammen utgjør mer enn to ganger fondets minstekapital etter § 19-5.
+Kravet om særskilt samtykke fra låntakeren etter finansavtaleloven § 45 gjelder ikke ved overdragelse eller pantsettelse av lånefordringer til fondet ved støttetiltak ellet yting av kreditt etter paragrafen her.
+[usikker: LOV-2018-03-23-2, LOV-2019-12-13-79]
+
+§ 19-12. Regress
+Når fondet har dekket et tap under innskuddsgarantien, trer fondet inn i innskyterens rett for et beløp som svarer til utbetalingen. Tilsvarende gjelder ved tap som innskyteren får dekket av fondet i form av støttetiltak.
+[usikker: LOV-2018-03-23-2]
+
+§ 19-13. Generalforsamling
+På generalforsamlingen har hvert medlem av fondet én representant og én stemme, med mindre departementet bestemmer noe annet.
+Generalforsamlingen vedtar vedtekter for fondet, velger medlemmer og varamedlemmer til styret og fastsetter instruks for styret.
+Årsmelding og regnskap skal behandles av generalforsamlingen.
+[usikker: LOV-2018-03-23-2]
+
+§ 19-14. Styre
+Fondet skal ha et styre på syv medlemmer. Fem medlemmer og fem varamedlemmer velges av generalforsamlingen. Ved sammensetningen skal det legges vekt på hensynet til en balansert representasjon fra banker av forskjellig størrelse og karakter. Norges Bank og Finanstilsynet oppnevner hver ett medlem med varamedlem.
+De valgte medlemmer og varamedlemmer velges for to år. Styret velger leder og nestleder for ett år om gangen.
+For gyldig vedtak i styret kreves at minst fire medlemmer stemmer for forslaget, med mindre annet følger av bestemmelser i kapittelet her.
+Det skal føres styreprotokoll. Finanstilsynet kan kreve fondets styreprotokoller fremlagt.
+[usikker: LOV-2018-03-23-2]
 
 Kapittel 20. Garantiordninger for forsikringsvirksomhet
 
@@ -1760,6 +1904,15 @@ Et medlems maksimale ansvar overfor garantiordningen skal hvert år være 1,5 pr
 Til dekning av ansvaret skal hvert medlem foreta årlige avsetninger etter regler fastsatt av Finanstilsynet.
 [usikker: LOV-2019-05-03-14]
 
+§ 20-4 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+Informasjon som skal tilgjengeliggjøres gjennom ESAP etter reglene i kapitlet her, skal sendes mottakeren eller gis i et datauttrekkbart eller maskinlesbart format.
+Informasjonen etter første ledd skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:
+  a) foretakets navn og LEI (Legal Entity Identifier)
+  b) foretakets størrelseskategori
+  c) informasjonskategori
+  d) en indikasjon på om informasjonen inneholder personopplysninger.
+Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+
 § 20-5. Innkalling av kapital
 Styret treffer vedtak om innkalling av kapital fra medlemmene for å dekke utbetalinger fra, og omkostninger knyttet til, garantiordningen. Det beløp som innkalles, fordeles forholdsmessig på medlemmene i samsvar med § 20-4 første ledd.
 Finanstilsynet kan i de tilfeller det ikke skal foretas utbetaling fra ordningen, bestemme at kostnadene knyttet til driften av garantiordningen skal dekkes av Finanstilsynet og utlignes på skadeforsikringsforetakene i samsvar med finanstilsynsloven § 9.
@@ -1770,6 +1923,26 @@ Departementet kan gi forskrift om utbetaling under garantiordningen, herunder om
 Garantiordningen trer inn i de sikredes krav mot forsikringsforetaket med samme prioritet i den utstrekning kravene dekkes gjennom garantiordningen. Styret bestemmer om midler som kommer inn ved at krav blir innfridd, skal betales tilbake til medlemmene eller tillegges den innbetalte kapitalen.
 [usikker: LOV-2021-06-18-100, LOV-2025-04-10-11]
 
+§ 20-6 a. Vesentlige hindringer for krisehåndtering
+Dersom Finanstilsynet ved utarbeidelsen av krisetiltaksplanen etter § 20-6 finner vesentlige hindringer for krisehåndtering, skal foretaket gis melding om dette. Har foretaket filial med vesentlig virksomhet i annen EØS-stat, skal Finanstilsynet underrette krisehåndteringsmyndigheten i vedkommende stat.
+Foretaket skal innen fire måneder etter at det har mottatt melding som nevnt i første ledd, oversende til Finanstilsynet forslag om avhjelpende tiltak. Foretaket skal likevel innen to uker foreslå en tidsplan for gjennomføring av tiltak som skal sikre at foretaket oppfyller minstekravet etter § 20-9 og det samlede kapitalbufferkravet etter § 14-3, når det fremgår av meldingen at en vesentlig hindring for krisehåndtering skyldes at foretaket ikke oppfyller disse kravene.
+Dersom Finanstilsynet finner at de foreslåtte tiltakene ikke er tilstrekkelige til å redusere eller fjerne hindringene, kan Finanstilsynet gi foretaket pålegg om:
+  a) å gjennomgå behovet for etablering eller endring av avtaler om konsernintern støtte etter § 20-8, eller utarbeide tjenesteavtaler innad i konsernet eller med tredjeparter til dekning av foretakets kritiske funksjoner,
+  b) å begrense maksimalgrenser for risikoeksponering eller enkelte typer av engasjementer,
+  c) å oppfylle spesifikke eller faste informasjonskrav som er relevante for krisehåndtering,
+  d) å avhende spesifikke eiendeler,
+  e) å begrense eller avslutte eksisterende eller planlagt virksomhet,
+  f) å begrense eller unnlate å utvikle nye eller eksisterende forretningsområder, eller salg av nye eller eksisterende produkter,
+  g) å forenkle strukturen i foretaket eller konsernet for å sikre at kritiske funksjoner kan skilles ut juridisk og operasjonelt fra øvrig virksomhet for å sikre kontinuitet og digital operasjonell motstandsdyktighet,
+  h) å etablere et holdingforetak,
+  i) å utarbeide en plan for å oppfylle minstekravet etter § 20-9 og det samlede kapitalbufferkravet etter § 14-3,
+  j) å utstede konvertibel gjeld for å oppfylle minstekravet etter § 20-9,
+  k) å treffe andre tiltak for å oppfylle minstekravet etter § 20-9, herunder reforhandling av avtalevilkår for eksisterende gjeld og kapitalinstrumenter med sikte på at de kan skrives ned eller konverteres etter §§ 20-14 og 20-24, og
+  l) dersom foretaket er del av et blandet konsern, etablere et eget holdingforetak for foretaket hvis dette er nødvendig for å kunne krisehåndtere foretaket uten negative virkninger for konsernets øvrige virksomhet.
+Foretak som har mottatt pålegg etter tredje ledd, skal innen én måned sende Finanstilsynet en plan for retting i henhold til pålegget.
+Når melding etter første ledd er sendt foretaket, suspenderes plikten til å utarbeide krisetiltaksplan etter § 20-6 frem til Finanstilsynet har godkjent foretakets forslag til avhjelpende tiltak etter annet ledd eller gitt pålegg etter tredje ledd.
+Departementet kan i forskrift fastsette nærmere regler om vesentlige hindringer for krisehåndtering, herunder særlige regler for globalt systemviktige foretak.
+
 § 20-7. Rapportering, regnskap og revisjon
 Departementet kan gi forskrift om styrets plikt til å legge frem rapport om virksomheten, regnskap og revisjon.
 
@@ -1778,6 +1951,31 @@ II. Andre garantiordninger
 § 20-8. Andre garantiordninger
 Departementet kan bestemme at det skal etableres garantiordninger for kredittforsikringsforetak, livsforsikringsforetak og pensjonsforetak, og fastsette regler for ordningene.
 [usikker: LOV-2026-12-18-83]
+
+§ 20-9 a. Disponeringsrestriksjoner ved brudd på minstekrav til konvertibel gjeld
+Hvis et foretak ikke samtidig oppfyller bufferkravene etter § 14-3 og minstekrav etter § 20-9, skal foretaket straks sende melding til Finanstilsynet.
+Finanstilsynet kan bestemme at foretaket ikke kan benytte mer enn et maksimalt disponeringsbeløp til å utbetale utbytte til aksjeeierne eller egenkapitalbeviseiere, bonus til ansatte eller rente på annen godkjent kjernekapital.
+Etter at melding som nevnt i første ledd er mottatt, skal Finanstilsynet uten unødig opphold vurdere om det skal treffes vedtak om disponeringsbegrensning etter annet ledd. I vurderingen skal Finanstilsynet legge vekt på
+  a) bakgrunnen for, varigheten av og graden av manglende oppfyllelse av kravene som nevnt i første ledd, og betydningen for krisehåndtering,
+  b) foretakets økonomiske utvikling og sannsynligheten for at foretaket innen kort tid er eller ventes å bli kriserammet,
+  c) om foretaket innen rimelig tid igjen vil kunne oppfylle kravene som nevnt i første ledd,
+  d) om det er forhold ved foretaket spesielt som er grunnen til at foretaket eventuelt ikke kan erstatte konvertible gjeldsinstrumenter som ikke lenger oppfyller kravene etter § 20-25, eller om det skyldes generelle markedsforhold, og
+  e) om vedtak om maksimalt disponeringsbeløp etter annet ledd er hensiktsmessig og forholdsmessig, herunder vedtakets konsekvenser for foretakets finansieringssituasjon og muligheten for å krisehåndtere foretaket.
+Finanstilsynet skal foreta vurdering som nevnt i tredje ledd hver måned så lenge foretaket oppfyller vilkårene i første ledd. Når det har gått ni måneder siden foretaket sendte melding til Finanstilsynet, og Finanstilsynet finner at foretaket fremdeles oppfyller vilkåret i første ledd, skal Finanstilsynet treffe vedtak etter annet ledd. Dette gjelder likevel ikke dersom Finanstilsynet finner at minst to av følgende kriterier er til stede:
+  a) foretaket oppfyller vilkårene i første ledd på grunn av en alvorlig markedsforstyrrelse,
+  b) den alvorlige markedsforstyrrelsen som nevnt i bokstav a, medfører ikke bare prissvingninger for foretakets kapitalinstrumenter og konvertible gjeldsinstrumenter eller økte kostnader for foretaket, men også helt eller delvis en markedssvikt som hindrer foretaket i å utstede kapitalinstrumenter eller konvertible gjeldsinstrumenter,
+  c) markedsforstyrrelsen som nevnt i bokstav b forekommer for flere foretak enn det aktuelle foretaket,
+  d) markedsforstyrrelsen som nevnt i bokstav a er til hinder for at foretaket kan utstede tilstrekkelige kapitalinstrumenter eller konvertible gjeldsinstrumenter til at det kan oppfylle kravene nevnt i første ledd, eller
+  e) beslutning etter annet ledd vil negativt påvirke andre deler av banksektoren og utgjøre en fare for finansiell stabilitet.
+Finanstilsynet skal vurdere om det skal treffes vedtak som nevnt i fjerde ledd annet og tredje punktum hver påfølgende måned.
+Departementet kan i forskrift fastsette regler om beregning av maksimalt disponeringsbeløp, herunder særlige regler for globalt systemviktige foretak.
+
+§ 20-25 a. Ansvarlig kapital og konvertibel gjeld for datterforetak
+Minstekrav for datterforetak etter § 20-9 annet ledd, kan dekkes av ren kjernekapital. Slike minstekrav kan også dekkes av annen godkjent kjernekapital og tilleggskapital som er utstedt til og ervervet av
+  a) foretak som er en del av samme krisehåndteringskonsern eller
+  b) foretak som ikke er en del av samme krisehåndteringskonsern, forutsatt at intern oppkapitalisering ikke vil påvirke krisehåndteringsenhetens kontroll over datterforetaket.
+Minstekrav for datterforetak etter § 20-9 annet ledd, kan også dekkes av gjeld som tilfredsstiller nærmere vilkår fastsatt av departementet i forskrift.
+Finanstilsynet kan i enkeltvedtak tillate at datterforetaket dekker minstekrav etter § 20-9 annet ledd helt eller delvis med garanti som tilfredsstiller nærmere angitte vilkår.
 
 Kapittel 21. Soliditetssvikt og offentlig administrasjon
 
@@ -1918,6 +2116,27 @@ Eierandel ervervet i strid med regler om eierkontroll skal umiddelbart tvangssel
 
 § 22-3. Opplysningsplikt
 Enhver som har eierandel i et finansforetak eller morselskap i finanskonsern plikter på Finanstilsynets forespørsel å gi opplysninger som er nødvendige for gjennomføring av tilsynet med og overholdelsen av denne loven.
+
+§ 22-4. Overtredelsesgebyr ved overtredelse av regler om revisjonsutvalg og valg av revisor
+Finanstilsynet kan ilegge et finansforetak overtredelsesgebyr ved brudd på følgende bestemmelser:
+  a) §§ 8-18 og 8-19 og bestemmelsene i revisjonsforordningen, jf. revisorloven § 12-1, om revisjonsutvalgets oppgaver
+  b) revisjonsforordningen, jf. revisorloven § 12-1, artikkel 16 om valg av revisor
+  c) revisjonsforordningen, jf. revisorloven § 12-1, artikkel 17 om revisjonsoppdragets varighet.
+Det kan fastsettes et overtredelsesgebyr på inntil 10 millioner kroner, eller opptil 2 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap. For et morselskap eller et datterselskap av et morselskap som skal utarbeide konsernregnskap etter direktiv 2013/34/EU, skal den relevante samlede omsetningen være den samlede årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver, etter siste godkjente konsernregnskap.
+Departementet kan fastsette utfyllende forskrift til bestemmelsen her.
+
+§ 22-5. Momenter ved vedtak om overtredelsesgebyr
+Ved avgjørelsen av om overtredelsesgebyr skal ilegges og ved utmåling av overtredelsesgebyr kan det blant annet tas hensyn til
+  a) overtredelsens grovhet og varighet
+  b) overtrederens finansielle styrke, særlig samlet omsetning eller årsinntekt og eiendeler
+  c) hvor stor vinning som er oppnådd eller tap som er unngått ved overtredelsen
+  d) tap påført tredjemann som følge av overtredelsen
+  e) i hvilken grad overtrederen har samarbeidet med Finanstilsynet
+  f) tidligere overtredelser.
+
+§ 22-6. Foreldelse mv.
+Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen har opphørt. Fristen avbrytes ved at Finanstilsynet sender forhåndsvarsel eller treffer vedtak.
+Departementet kan fastsette forskrifter om renter ved forsinket betaling av overtredelsesgebyr og nærmere bestemmelser om foreldelse.
 
 Kapittel 23. Ikrafttreden, overgangsbestemmelser, oppheving og endring av andre lover
 
@@ -2202,9 +2421,6 @@ Ved flytting av pensjonsordningen som omfatter den oppsatte rettighet i medhold 
 Pensjonsordningen og dens midler kan flyttes til annen pensjonsinnretning etter reglene i kapittel 6.
 Kapittel 5 kapitteloverskriften skal lyde:
 
-§ 5-10. Nasjonalt kontaktpunkt for agenter av utenlandske betalingsforetak og e-pengeforetak
-Departementet kan i forskrift gi nærmere regler om nasjonalt kontaktpunkt for agenter av utenlandske betalingsforetak og e-pengeforetak, herunder plikter for kontaktpunktet.
-
 Kapittel 5. Fellesordning for premieberegning for pensjonsordninger med ytelsesbasert foretakspensjon
 
 Nåværende §§ 10A-1 til 10A-7 blir ny §§ 5-1 til 5-7.
@@ -2304,105 +2520,6 @@ Kapittel 9 kapitteloverskriften skal lyde:
 
 § 8-17 a. Særlige plikter ved revisjon av foretak av allmenn interesse – revisjonsforordningen
 For finansforetak som er foretak av allmenn interesse etter revisorloven § 1-2 sjette ledd, gjelder reglene i forordning (EU) nr. 537/2014 om særlige plikter ved revisjon av foretak av allmenn interesse som gjennomført ved revisorloven § 12-1 første ledd (revisjonsforordningen).
-
-§ 11-13 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
-Informasjon som offentliggjøres i samsvar med § 11-13 annet ledd, skal sendes regulert marked eller Finanstilsynet. Informasjonen skal sendes i et datauttrekkbart eller maskinlesbart format. Det regulerte markedet eller Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom ESAP i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
-Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:
-  a) kredittinstitusjonens navn og LEI (Legal Entity Identifier)
-  b) kredittinstitusjonens størrelseskategori
-  c) informasjonskategori
-  d) en indikasjon på om informasjonen inneholder personopplysninger.
-Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
-Det regulerte markedet kan kreve gebyr av kredittforetaket for å gjøre informasjon nevnt i § 11-13 annet ledd tilgjengelig gjennom ESAP.
-
-§ 11-15 a. Overgangsregler
-Betegnelsen «obligasjoner med fortrinnsrett» kan brukes om obligasjoner utstedt før 8. juli 2022 etter reglene i finansforetaksloven som gjaldt på utstedelsestidspunktet. Betegnelsen kan brukes frem til obligasjonens forfallsdato.
-Første ledd gjelder tilsvarende for tilleggsutstedelser før 8. juli 2024 under åpne obligasjonslån som har fått ISIN-nummer før 8. juli 2022, dersom:
-  a) forfallsdatoen er før 8. juli 2027,
-  b) det samlede volumet av tilleggsutstedelser etter 8. juli 2022 ikke overstiger det dobbelte av volumet per 8. juli 2022,
-  c) det samlede utestående volumet ved forfall ikke overstiger et beløp tilsvarende 6 mrd. euro, og
-  d) fordringene i sikkerhetsmassen befinner seg i Norge.
-Bestemmelser om obligasjoner med fortrinnsrett i kapittel 20 omfatter obligasjoner som nevnt i første ledd.
-
-§ 13-24. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
-Informasjon som tilgjengeliggjøres eller offentliggjøres i samsvar med § 13-22 første og tredje ledd og § 13-23 første og annet ledd, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
-Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:
-  a) pensjonsforetaket eller livsforsikringsselskapets navn og LEI (Legal Entity Identifier)
-  b) pensjonsforetakets eller livsforsikringsselskapets størrelseskategori
-  c) informasjonskategori
-  d) en indikasjon på om informasjonen inneholder personopplysninger.
-Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
-
-§ 14-12 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
-Informasjon som offentliggjøres i samsvar med § 14-12 eller tilhørende forskrift, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
-Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:
-  a) forsikrings- eller gjenforsikringsforetakets navn og LEI (Legal Entity Identifier)
-  b) forsikrings- eller gjenforsikringsforetakets størrelseskategori
-  c) informasjonskategori
-  d) en indikasjon på om informasjonen inneholder personopplysninger.
-Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
-
-§ 16-10. Lenke til nettbasert prisportal
-Departementet kan gi forskrift om plikt for finansforetak om å lenke til prisopplysninger i nettbaserte prisportaler.
-
-§ 17-8 a. Krav til mellomliggende morforetak for datterforetak i tredjelandskonsern
-Når et tredjelandskonsern har to eller flere finansforetak som datterforetak etablert innenfor EØS, og tredjelandskonsernets forvaltningskapital innenfor EØS er mer enn 40 milliarder euro, skal det etableres et mellomliggende morforetak innenfor EØS. Det mellomliggende morforetaket skal være en kredittinstitusjon eller et holdingforetak. Finanstilsynet kan i visse tilfeller tillate at verdipapirforetak omfattet av finansforetaksloven kapittel 20 i stedet er mellomliggende morforetak.
-Finanstilsynet kan tillate at det etableres to mellomliggende morforetak ut fra hensynet til klare skiller mellom virksomhetsområder i konsernet eller effektiv krisehåndtering.
-Departementet kan i forskrift fastsette nærmere regler om mellomliggende morforetak for datterforetak i tredjelandskonsern.
-
-§ 20-4 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
-Informasjon som skal tilgjengeliggjøres gjennom ESAP etter reglene i kapitlet her, skal sendes mottakeren eller gis i et datauttrekkbart eller maskinlesbart format.
-Informasjonen etter første ledd skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:
-  a) foretakets navn og LEI (Legal Entity Identifier)
-  b) foretakets størrelseskategori
-  c) informasjonskategori
-  d) en indikasjon på om informasjonen inneholder personopplysninger.
-Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
-
-§ 20-6 a. Vesentlige hindringer for krisehåndtering
-Dersom Finanstilsynet ved utarbeidelsen av krisetiltaksplanen etter § 20-6 finner vesentlige hindringer for krisehåndtering, skal foretaket gis melding om dette. Har foretaket filial med vesentlig virksomhet i annen EØS-stat, skal Finanstilsynet underrette krisehåndteringsmyndigheten i vedkommende stat.
-Foretaket skal innen fire måneder etter at det har mottatt melding som nevnt i første ledd, oversende til Finanstilsynet forslag om avhjelpende tiltak. Foretaket skal likevel innen to uker foreslå en tidsplan for gjennomføring av tiltak som skal sikre at foretaket oppfyller minstekravet etter § 20-9 og det samlede kapitalbufferkravet etter § 14-3, når det fremgår av meldingen at en vesentlig hindring for krisehåndtering skyldes at foretaket ikke oppfyller disse kravene.
-Dersom Finanstilsynet finner at de foreslåtte tiltakene ikke er tilstrekkelige til å redusere eller fjerne hindringene, kan Finanstilsynet gi foretaket pålegg om:
-  a) å gjennomgå behovet for etablering eller endring av avtaler om konsernintern støtte etter § 20-8, eller utarbeide tjenesteavtaler innad i konsernet eller med tredjeparter til dekning av foretakets kritiske funksjoner,
-  b) å begrense maksimalgrenser for risikoeksponering eller enkelte typer av engasjementer,
-  c) å oppfylle spesifikke eller faste informasjonskrav som er relevante for krisehåndtering,
-  d) å avhende spesifikke eiendeler,
-  e) å begrense eller avslutte eksisterende eller planlagt virksomhet,
-  f) å begrense eller unnlate å utvikle nye eller eksisterende forretningsområder, eller salg av nye eller eksisterende produkter,
-  g) å forenkle strukturen i foretaket eller konsernet for å sikre at kritiske funksjoner kan skilles ut juridisk og operasjonelt fra øvrig virksomhet for å sikre kontinuitet og digital operasjonell motstandsdyktighet,
-  h) å etablere et holdingforetak,
-  i) å utarbeide en plan for å oppfylle minstekravet etter § 20-9 og det samlede kapitalbufferkravet etter § 14-3,
-  j) å utstede konvertibel gjeld for å oppfylle minstekravet etter § 20-9,
-  k) å treffe andre tiltak for å oppfylle minstekravet etter § 20-9, herunder reforhandling av avtalevilkår for eksisterende gjeld og kapitalinstrumenter med sikte på at de kan skrives ned eller konverteres etter §§ 20-14 og 20-24, og
-  l) dersom foretaket er del av et blandet konsern, etablere et eget holdingforetak for foretaket hvis dette er nødvendig for å kunne krisehåndtere foretaket uten negative virkninger for konsernets øvrige virksomhet.
-Foretak som har mottatt pålegg etter tredje ledd, skal innen én måned sende Finanstilsynet en plan for retting i henhold til pålegget.
-Når melding etter første ledd er sendt foretaket, suspenderes plikten til å utarbeide krisetiltaksplan etter § 20-6 frem til Finanstilsynet har godkjent foretakets forslag til avhjelpende tiltak etter annet ledd eller gitt pålegg etter tredje ledd.
-Departementet kan i forskrift fastsette nærmere regler om vesentlige hindringer for krisehåndtering, herunder særlige regler for globalt systemviktige foretak.
-
-§ 20-9 a. Disponeringsrestriksjoner ved brudd på minstekrav til konvertibel gjeld
-Hvis et foretak ikke samtidig oppfyller bufferkravene etter § 14-3 og minstekrav etter § 20-9, skal foretaket straks sende melding til Finanstilsynet.
-Finanstilsynet kan bestemme at foretaket ikke kan benytte mer enn et maksimalt disponeringsbeløp til å utbetale utbytte til aksjeeierne eller egenkapitalbeviseiere, bonus til ansatte eller rente på annen godkjent kjernekapital.
-Etter at melding som nevnt i første ledd er mottatt, skal Finanstilsynet uten unødig opphold vurdere om det skal treffes vedtak om disponeringsbegrensning etter annet ledd. I vurderingen skal Finanstilsynet legge vekt på
-  a) bakgrunnen for, varigheten av og graden av manglende oppfyllelse av kravene som nevnt i første ledd, og betydningen for krisehåndtering,
-  b) foretakets økonomiske utvikling og sannsynligheten for at foretaket innen kort tid er eller ventes å bli kriserammet,
-  c) om foretaket innen rimelig tid igjen vil kunne oppfylle kravene som nevnt i første ledd,
-  d) om det er forhold ved foretaket spesielt som er grunnen til at foretaket eventuelt ikke kan erstatte konvertible gjeldsinstrumenter som ikke lenger oppfyller kravene etter § 20-25, eller om det skyldes generelle markedsforhold, og
-  e) om vedtak om maksimalt disponeringsbeløp etter annet ledd er hensiktsmessig og forholdsmessig, herunder vedtakets konsekvenser for foretakets finansieringssituasjon og muligheten for å krisehåndtere foretaket.
-Finanstilsynet skal foreta vurdering som nevnt i tredje ledd hver måned så lenge foretaket oppfyller vilkårene i første ledd. Når det har gått ni måneder siden foretaket sendte melding til Finanstilsynet, og Finanstilsynet finner at foretaket fremdeles oppfyller vilkåret i første ledd, skal Finanstilsynet treffe vedtak etter annet ledd. Dette gjelder likevel ikke dersom Finanstilsynet finner at minst to av følgende kriterier er til stede:
-  a) foretaket oppfyller vilkårene i første ledd på grunn av en alvorlig markedsforstyrrelse,
-  b) den alvorlige markedsforstyrrelsen som nevnt i bokstav a, medfører ikke bare prissvingninger for foretakets kapitalinstrumenter og konvertible gjeldsinstrumenter eller økte kostnader for foretaket, men også helt eller delvis en markedssvikt som hindrer foretaket i å utstede kapitalinstrumenter eller konvertible gjeldsinstrumenter,
-  c) markedsforstyrrelsen som nevnt i bokstav b forekommer for flere foretak enn det aktuelle foretaket,
-  d) markedsforstyrrelsen som nevnt i bokstav a er til hinder for at foretaket kan utstede tilstrekkelige kapitalinstrumenter eller konvertible gjeldsinstrumenter til at det kan oppfylle kravene nevnt i første ledd, eller
-  e) beslutning etter annet ledd vil negativt påvirke andre deler av banksektoren og utgjøre en fare for finansiell stabilitet.
-Finanstilsynet skal vurdere om det skal treffes vedtak som nevnt i fjerde ledd annet og tredje punktum hver påfølgende måned.
-Departementet kan i forskrift fastsette regler om beregning av maksimalt disponeringsbeløp, herunder særlige regler for globalt systemviktige foretak.
-
-§ 20-25 a. Ansvarlig kapital og konvertibel gjeld for datterforetak
-Minstekrav for datterforetak etter § 20-9 annet ledd, kan dekkes av ren kjernekapital. Slike minstekrav kan også dekkes av annen godkjent kjernekapital og tilleggskapital som er utstedt til og ervervet av
-  a) foretak som er en del av samme krisehåndteringskonsern eller
-  b) foretak som ikke er en del av samme krisehåndteringskonsern, forutsatt at intern oppkapitalisering ikke vil påvirke krisehåndteringsenhetens kontroll over datterforetaket.
-Minstekrav for datterforetak etter § 20-9 annet ledd, kan også dekkes av gjeld som tilfredsstiller nærmere vilkår fastsatt av departementet i forskrift.
-Finanstilsynet kan i enkeltvedtak tillate at datterforetaket dekker minstekrav etter § 20-9 annet ledd helt eller delvis med garanti som tilfredsstiller nærmere angitte vilkår.
 
 Kapittel 9. Straffebestemmelser
 

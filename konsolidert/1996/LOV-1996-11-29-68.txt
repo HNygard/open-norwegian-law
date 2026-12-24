@@ -8,7 +8,7 @@ Endringslover: LOV-1997-06-13-44, LOV-1997-06-19-76, LOV-1998-03-27-17, LOV-1998
 
 Lov om skatt til Svalbard (Svalbardskatteloven)
 
-IKKE FULLSTENDIG: 31 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 30 endringer er ikke satt inn:
   LOV-2004-06-25-42: § 4-3 andre punktum skal lyde: (§ 4-3 has 2 ledd)
   LOV-2005-06-17-72: § 4-3 første ledd første punktum skal lyde: (an earlier change of § 4-3 was left out)
   LOV-2007-12-14-104: § 5-2 første ledd skal lyde: (§ 5-2 has no ledd 7)
@@ -33,7 +33,6 @@ IKKE FULLSTENDIG: 31 endringer er ikke satt inn:
   LOV-2016-05-27-14: § 5-2 femte ledd første punktum skal lyde: (an earlier change of § 5-2 was left out)
   LOV-2016-05-27-14: § 5-2 nytt niende ledd skal lyde: (an earlier change of § 5-2 was left out)
   LOV-2016-05-27-14: Nåværende § 3-1 blir § 3-2 og overskriften skal lyde: (not understood)
-  LOV-2016-05-27-14: § 5-1 skal lyde: (1 places, no text)
   LOV-2021-06-18-104: § 3-2 andre ledd tredje punktum skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2024-06-25-63: § 5-2 sjette ledd skal lyde: (an earlier change of § 5-2 was left out)
   LOV-2024-06-25-63: § 3-1 fyrste ledd fyrste punktum skal lyde: (an earlier change of § 3-1 was left out)
@@ -123,7 +122,6 @@ Kapittel 5 – Betaling og innkreving av skatt
 
 § 5-1. Skattebetalingslovens og innkrevingslovens anvendelse på Svalbard
 Skattebetalingsloven og innkrevingsloven gjelder ved betaling og innkreving av skatt og trygdeavgift til Svalbard.
-[usikker: LOV-2016-05-27-14]
 
 § 5-2. Skatt fastsatt ved lønnstrekk
 Ved utbetaling av lønn og annen godtgjørelse for arbeid skal arbeidsgiver gjøre fradrag i ytelsens verdi for skatt fastsatt etter § 3-2.

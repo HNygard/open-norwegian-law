@@ -385,7 +385,7 @@ IKKE FULLSTENDIG: 446 endringer er ikke satt inn:
   LOV-2021-06-18-128: I kapittel 20 skal ny § 199 lyde: (no chapter 20)
   LOV-2022-04-08-22: § 74 første ledd første punktum skal lyde: (an earlier change of § 74 was left out)
   LOV-2022-04-08-22: § 74 annet ledd første punktum skal lyde: (an earlier change of § 74 was left out)
-  LOV-2022-05-12-28: 5. I lov 20. mai 2005 nr. 28 om straff skal § 211 lyde: (1 places, no text)
+  LOV-2022-05-12-28: 5. I lov 20. mai 2005 nr. 28 om straff skal § 211 lyde: (no § 211)
   LOV-2022-06-22-83: § 236 tredje ledd skal lyde: (no § 236)
   LOV-2022-06-22-83: § 311 femte ledd andre punktum oppheves. (no § 311)
   LOV-2022-06-22-83: § 317 fjerde ledd oppheves. (no § 317)
@@ -726,6 +726,10 @@ Når den domfelte alvorlig eller gjentatt bryter fastsatte særvilkår, kan ting
 Begår den domfelte en straffbar handling i prøvetiden, og tiltale blir reist eller saken begjært pådømt ved tilståelsesdom innen 6 måneder etter utløpet av prøvetiden, kan retten avsi en samlet dom for begge handlingene eller særskilt dom for den nye handlingen. Blir det avsagt særskilt dom for den nye handlingen, kan retten i dommen også endre den tidligere betingede dommen som bestemt i første ledd.
 [usikker: LOV-2015-06-19-65]
 
+§ 62 a
+Den offentlige påtalemyndighet skal påtale straffbare handlinger når ikke annet er bestemt ved lov.
+For overtredelse av straffebud med en strafferamme på 2 år eller lavere kan påtale unnlates hvis ikke allmenne hensyn tilsier påtale. Ved vurderingen av om allmenne hensyn foreligger, legges det blant annet vekt på overtredelsens grovhet, hensynet til den alminnelige lovlydighet og om den fornærmede, en annen som har lidt skade ved overtredelsen, eller vedkommende berørte myndighet ønsker påtale.
+
 Kapittel 7. Forvaring
 
 § 41
@@ -777,6 +781,11 @@ Dersom institusjonen eller kommunen trekker tilbake sitt samtykke etter § 45 f�
 
 § 47
 Den, som søger at ophidse Krigsmand til Uvilje mod Tjenesten eller til Had mod foresatte eller overordnede, straffes med Arrest eller med Fængsel indtil 3 Aar. Dersom Lovbruddet er forøvet ved trykt Skrift, skal dette utgjøre et skjerpende Moment ved utmålingen av Straff.
+
+§ 81 a
+Retten til å begjære påtale på statens vegne utøves av departementet, som kan gi fullmakt til annet offentlig organ eller tjenestemann for så vidt gjelder verdier eller interesser som vedkommende forvalter eller fører tilsyn med. Rammes verdier som varetas av en statlig forretningsdrivende enhet eller offentlig innretning, kan påtale begjæres av styret. Styret kan gi et styremedlem, den daglige leder eller den som er meddelt prokura, fullmakt til å begjære offentlig påtale av straffbare handlinger som er begått, eller av fremtidige straffbare handlinger av nærmere angitt slag. Dersom virksomhet som nevnt i annet punktum drives utenfor hovedsetet, kan fullmakt for så vidt gjelder denne del av virksomheten gis også til den stedlige leder for vedkommende avdeling eller del av virksomheten eller til medlem av avdelingsstyret. Departementet kan gi bestemmelser om delegasjonsadgangen og om utøving av rett til å begjære påtale etter dette ledd og kan i tvilstilfelle avgjøre hvem som har slik rett.
+Retten til å begjære påtale på vegne av en fylkeskommune, en kommune eller en samkommune utøves av henholdsvis fylkesting, kommunestyre eller samkommunestyre. Fylkestinget kan gi fullmakt til fylkesutvalget, fylkesordføreren, fylkesrådet, faste utvalg og administrasjonssjefen. Kommunestyret kan gi fullmakt til formannskapet, ordføreren, kommunerådet, faste utvalg, kommunedelsutvalg og administrasjonssjefen. Samkommunestyret kan gi fullmakt til samkommunestyrets leder, faste utvalg og administrativ leder. Fullmakt kan bare gis for så vidt gjelder verdier eller interesser som vedkommende organ eller person forvalter eller fører tilsyn med. Første ledd annet og tredje punktum gjelder tilsvarende. Første ledd fjerde punktum gjelder tilsvarende i tilfelle en kommune utøver virksomhet utenfor kommunen, en fylkeskommune utøver virksomhet utenfor fylkeskommunen eller en samkommune utøver virksomhet utenfor samkommunen.
+[usikker: LOV-2015-06-19-65]
 
 Kapittel 8. Samfunnsstraff
 
@@ -1432,20 +1441,11 @@ Sammen med ungdomsstraff kan det idømmes
   a) ubetinget fengselsstraff, jf. § 52 a fjerde ledd, jf. § 32 bokstav d, eller
   b) rettighetstap, jf. § 59 bokstav e.
 
-§ 62 a
-Den offentlige påtalemyndighet skal påtale straffbare handlinger når ikke annet er bestemt ved lov.
-For overtredelse av straffebud med en strafferamme på 2 år eller lavere kan påtale unnlates hvis ikke allmenne hensyn tilsier påtale. Ved vurderingen av om allmenne hensyn foreligger, legges det blant annet vekt på overtredelsens grovhet, hensynet til den alminnelige lovlydighet og om den fornærmede, en annen som har lidt skade ved overtredelsen, eller vedkommende berørte myndighet ønsker påtale.
-
 § 68 a. Selvstendig inndragning
 Formuesgode som mest sannsynlig stammer fra lovbrudd, kan inndras uten at det er påvist et bestemt lovbrudd (selvstendig inndragning). Selvstendig inndragning skal ikke foretas i den utstrekning det vil være uforholdsmessig ut fra konsekvensene for eieren av formuesgodet og eventuelle andre berørte og omstendighetene for øvrig.
 Hvis inndragning av formuesgodet vil være uforholdsmessig eller andre særlige grunner taler for det, kan i stedet hele eller deler av formuesgodets verdi inndras. Ved slik verdiinndragning kan det bestemmes at formuesgodet hefter til sikkerhet for inndragningsbeløpet.
 Selvstendig inndragning kan foretas av formuesgode som befinner seg i Norge. Inndragning kan også foretas av formuesgode som befinner seg utenfor Norge, dersom saken har tilstrekkelig tilknytning til Norge.
 Reglene i denne paragrafen kommer til anvendelse uavhengig av når formuesgodet er ervervet.
-
-§ 81 a
-Retten til å begjære påtale på statens vegne utøves av departementet, som kan gi fullmakt til annet offentlig organ eller tjenestemann for så vidt gjelder verdier eller interesser som vedkommende forvalter eller fører tilsyn med. Rammes verdier som varetas av en statlig forretningsdrivende enhet eller offentlig innretning, kan påtale begjæres av styret. Styret kan gi et styremedlem, den daglige leder eller den som er meddelt prokura, fullmakt til å begjære offentlig påtale av straffbare handlinger som er begått, eller av fremtidige straffbare handlinger av nærmere angitt slag. Dersom virksomhet som nevnt i annet punktum drives utenfor hovedsetet, kan fullmakt for så vidt gjelder denne del av virksomheten gis også til den stedlige leder for vedkommende avdeling eller del av virksomheten eller til medlem av avdelingsstyret. Departementet kan gi bestemmelser om delegasjonsadgangen og om utøving av rett til å begjære påtale etter dette ledd og kan i tvilstilfelle avgjøre hvem som har slik rett.
-Retten til å begjære påtale på vegne av en fylkeskommune, en kommune eller en samkommune utøves av henholdsvis fylkesting, kommunestyre eller samkommunestyre. Fylkestinget kan gi fullmakt til fylkesutvalget, fylkesordføreren, fylkesrådet, faste utvalg og administrasjonssjefen. Kommunestyret kan gi fullmakt til formannskapet, ordføreren, kommunerådet, faste utvalg, kommunedelsutvalg og administrasjonssjefen. Samkommunestyret kan gi fullmakt til samkommunestyrets leder, faste utvalg og administrativ leder. Fullmakt kan bare gis for så vidt gjelder verdier eller interesser som vedkommende organ eller person forvalter eller fører tilsyn med. Første ledd annet og tredje punktum gjelder tilsvarende. Første ledd fjerde punktum gjelder tilsvarende i tilfelle en kommune utøver virksomhet utenfor kommunen, en fylkeskommune utøver virksomhet utenfor fylkeskommunen eller en samkommune utøver virksomhet utenfor samkommunen.
-[usikker: LOV-2015-06-19-65]
 
 § 100 c
 Med mindre retten på grunnlag av sakens art og forholdene ellers finner det ubetenkelig at den domfelte er uten forsvarer, skal den oppnevne offentlig forsvarer når det er spørsmål om å fastsette eller fullbyrde ubetinget frihetsstraff i mer enn 6 måneder etter brudd på vilkårene for

@@ -8,8 +8,9 @@ Endringslover: LOV-1997-02-28-20, LOV-1997-06-06-35, LOV-1997-06-06-36, LOV-1997
 
 Lov om folketrygd (folketrygdloven).
 
-IKKE FULLSTENDIG: 996 endringer er ikke satt inn:
-  LOV-1997-02-28-20: § 17-9 overskrift og første ledd skal lyde: (1 places, 2 texts)
+IKKE FULLSTENDIG: 1004 endringer er ikke satt inn:
+  LOV-1997-02-28-20: § 15-8 Refusjon i underholdsbidrag blir ny § 15-10 Refusjon i underholdsbidrag. (not understood)
+  LOV-1997-02-28-20: § 15-10 Fødselsstønad til enslig mor oppheves. (not understood)
   LOV-1997-06-06-35: Lov om Oppgaveregisteret. (listed as changed, but no change was read)
   LOV-1997-06-06-36: Innholdsoversikten innledningsvis i kapittel 13 siste strekpunkt skal lyde: (not understood)
   LOV-1997-06-13-60: § 15-14 andre punktum skal lyde: (§ 15-14 has 2 ledd)
@@ -19,7 +20,6 @@ IKKE FULLSTENDIG: 996 endringer er ikke satt inn:
   LOV-1997-12-19-99: Nytt kapittel 9 skal lyde: (text before the first § of the chapter)
   LOV-1997-12-19-99: I § 3-26 femte ledd bokstavene b og c erstattes tallet 25 med tallet 30. (not understood)
   LOV-1997-12-19-99: § 8-12 første ledd og andre ledd første punktum skal lyde: (several kinds of places)
-  LOV-1998-03-27-21: Ny § 20-7 skal lyde: (there is a § 20-7 already)
   LOV-1998-03-27-21: Innholdsfortegnelsen til kapittel 20 skal lyde: (not understood)
   LOV-1998-06-18-38: I lov av 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) skal kap. 4 lyde: (text before the first § of the chapter)
   LOV-1998-11-27-69: § 2-5 første ledd ny bokstav d skal lyde: (a move in § 2-5 was not understood)
@@ -31,6 +31,8 @@ IKKE FULLSTENDIG: 996 endringer er ikke satt inn:
   LOV-1998-12-18-86: § 9-11 første ledd første punktum og andre ledd skal lyde: (several kinds of places)
   LOV-1999-06-25-44: Innledningen til kapittel 14 skal lyde: (1 places, 2 texts)
   LOV-1999-12-10-84: § 3-26 tredje ledd bokstav c skal lyde: (an earlier change of § 3-26 was left out)
+  LOV-1999-12-10-84: § 15-8 første ledd skal lyde: (an earlier change of § 15-8 was left out)
+  LOV-1999-12-10-84: § 15-8 fjerde ledd nytt andre punktum skal lyde: (an earlier change of § 15-8 was left out)
   LOV-1999-12-10-84: Innholdsfortegnelsen til kapittel 16 fjerde strekpunkt skal lyde: (not understood)
   LOV-1999-12-10-84: Innholdsfortegnelsen til kapittel 17 femte strekpunkt skal lyde: (not understood)
   LOV-1999-12-10-84: § 21-12 fjerde skal lyde: (not understood)
@@ -557,7 +559,6 @@ IKKE FULLSTENDIG: 996 endringer er ikke satt inn:
   LOV-2016-05-27-14: § 23-2 tiende ledd skal lyde: (an earlier change of § 23-2 was left out)
   LOV-2016-05-27-14: § 23-3 annet ledd nr. 2 bokstav f skal lyde: (an earlier change of § 23-3 was left out)
   LOV-2016-05-27-14: § 24-4 annet ledd fjerde punktum skal lyde: (§ 24-4 ledd 2 has no punktum 4)
-  LOV-2016-05-27-14: § 21-16 skal lyde: (1 places, no text)
   LOV-2016-06-17-25: § 3-5 åttende ledd skal lyde: (an earlier change of § 3-5 was left out)
   LOV-2016-06-17-25: § 4-6 tredje ledd første punktum skal lyde: (no § 4-6)
   LOV-2016-06-17-25: § 12-16 tredje ledd andre punktum skal lyde: (no § 12-16)
@@ -785,18 +786,24 @@ IKKE FULLSTENDIG: 996 endringer er ikke satt inn:
   LOV-2020-12-18-138: § 6-3 andre ledd oppheves. Nåværende tredje, fjerde og femte ledd blir andre, tredje og fjerde ledd. (an earlier change of § 6-3 was left out)
   LOV-2020-12-18-138: § 6-3 andre ledd oppheves. Nåværende tredje, fjerde og femte ledd blir andre, tredje og fjerde ledd. (an earlier change of § 6-3 was left out)
   LOV-2020-12-18-138: I innholdsfortegnelsen i kapittel 25 skal første, tredje og tiende strekpunkt lyde: (not understood)
+  LOV-2020-12-18-139: Kapittel 17 skal lyde: (text before the first § of the chapter)
+  LOV-2020-12-18-139: Nytt kapittel 17 A skal lyde: (text before the first § of the chapter)
   LOV-2020-12-18-139: § 19-16 skal lyde: (no § 19-16)
   LOV-2020-12-18-139: Nåværende § 18-11 blir ny § 18-10. Paragrafens bokstav d og e oppheves. (not understood)
   LOV-2020-12-18-140: Referansefeltet første punktum skal lyde: (not understood)
   LOV-2020-12-21-163: § 23-3 fjerde ledd skal lyde: (an earlier change of § 23-3 was left out)
   LOV-2021-05-07-30: § 11-2 andre ledd skal lyde: (an earlier change of § 11-2 was left out)
   LOV-2021-05-07-30: § 12-15 tredje ledd andre punktum oppheves. (an earlier change of § 12-15 was left out)
+  LOV-2021-05-07-30: § 17-3 første ledd skal lyde: (an earlier change of § 17-3 was left out)
+  LOV-2021-05-07-30: § 17-3 fjerde ledd skal lyde: (an earlier change of § 17-3 was left out)
   LOV-2021-05-07-30: § 17-4 fjerde ledd bokstav a skal lyde: (an earlier change of § 17-4 was left out)
+  LOV-2021-05-07-30: § 17-7 femte ledd første punktum skal lyde: (an earlier change of § 17-7 was left out)
   LOV-2021-05-07-30: § 19-8 sjette ledd bokstav b skal lyde: (an earlier change of § 19-8 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-05-21-38: § 8-8 andre og nytt tredje ledd skal lyde: (an earlier change of § 8-8 was left out)
   LOV-2021-05-21-38: § 8-8 andre og nytt tredje ledd skal lyde: (an earlier change of § 8-8 was left out)
   LOV-2021-05-21-38: § 8-12 første ledd tredje punktum skal lyde: (an earlier change of § 8-12 was left out)
+  LOV-2021-05-21-38: § 9-11 andre ledd tredje punktum oppheves. (an earlier change of § 9-11 was left out)
   LOV-2021-05-21-38: § 9-11 tredje ledd skal lyde: (an earlier change of § 9-11 was left out)
   LOV-2021-05-21-38: § 9-16 første ledd skal lyde: (no § 9-16)
   LOV-2021-05-21-38: § 9-16 tredje ledd oppheves. Nåværende fjerde til sjette ledd blir tredje til femte ledd. (no § 9-16)
@@ -815,8 +822,8 @@ IKKE FULLSTENDIG: 996 endringer er ikke satt inn:
   LOV-2021-06-18-92: § 4-6 fjerde ledd skal lyde: (no § 4-6)
   LOV-2021-06-18-97: § 11-20 fjerde ledd første punktum skal lyde: (an earlier change of § 11-20 was left out)
   LOV-2021-06-18-97: § 12-15 sjette ledd første punktum skal lyde: (an earlier change of § 12-15 was left out)
+  LOV-2021-06-18-97: § 17-9 tredje ledd skal lyde: (an earlier change of § 17-9 was left out)
   LOV-2021-06-18-97: § 18-5 femte ledd skal lyde: (§ 18-5 has no ledd 5)
-  LOV-2021-06-18-97: § 25-11 skal lyde: (1 places, no text)
   LOV-2021-06-18-127: § 21-11 a tredje ledd første punktum skal lyde: (an earlier change of § 21-11a was left out)
   LOV-2021-06-18-127: § 21-11 a tredje ledd andre punktum oppheves. (an earlier change of § 21-11a was left out)
   LOV-2021-12-17-146: § 4-11 tredje og fjerde ledd skal lyde: (no § 4-11)
@@ -868,7 +875,6 @@ IKKE FULLSTENDIG: 996 endringer er ikke satt inn:
   LOV-2022-11-25-86: I innholdsfortegnelsen i kapittel 1 skal tredje og nytt fjerde og femte strekpunkt lyde: (not understood)
   LOV-2022-11-25-86: I innholdsfortegnelsen i kapittel 3 skal nytt første strekpunkt lyde: (not understood)
   LOV-2022-11-25-86: I innholdsfortegnelsen i kapittel 11 A skal nytt andre strekpunkt lyde: (not understood)
-  LOV-2022-11-25-86: Ny § 11 A-1 a skal lyde: (§ 11a-1a wanted, § 11a given)
   LOV-2022-12-20-98: § 8-49 første ledd første punktum skal lyde: (an earlier change of § 8-49 was left out)
   LOV-2022-12-20-98: § 9-8 fjerde ledd skal lyde: (an earlier change of § 9-8 was left out)
   LOV-2022-12-20-98: § 9-8 nytt femte ledd skal lyde: (an earlier change of § 9-8 was left out)
@@ -930,6 +936,8 @@ IKKE FULLSTENDIG: 996 endringer er ikke satt inn:
   LOV-2023-12-20-97: § 23-3 annet ledd nr. 2 bokstav g og ny bokstav h skal lyde: (an earlier change of § 23-3 was left out)
   LOV-2023-12-20-97: § 23-3 annet ledd nr. 2 bokstav g og ny bokstav h skal lyde: (an earlier change of § 23-3 was left out)
   LOV-2024-04-12-14: § 4-24 fjerde ledd skal lyde: (no § 4-24)
+  LOV-2024-04-12-14: § 17-9 tredje ledd skal lyde: (an earlier change of § 17-9 was left out)
+  LOV-2024-04-12-14: § 17-11 første ledd bokstav c skal lyde: (an earlier change of § 17-11 was left out)
   LOV-2024-04-12-14: § 17 A-5 første ledd bokstav c skal lyde: (no § 17a-5)
   LOV-2024-04-12-14: § 17 A-6 fjerde ledd skal lyde: (no § 17a-6)
   LOV-2024-04-12-14: § 20-15 tredje ledd skal lyde: (no § 20-15)
@@ -970,7 +978,7 @@ IKKE FULLSTENDIG: 996 endringer er ikke satt inn:
   LOV-2024-12-20-85: § 23-3 fjerde ledd skal lyde: (an earlier change of § 23-3 was left out)
   LOV-2024-12-20-85: § 23-3 annet ledd nr. 2 bokstav h og ny bokstav i skal lyde: (not understood)
   LOV-2025-04-25-12: § 12-14 fjerde ledd sjette punktum skal lyde: (an earlier change of § 12-14 was left out)
-  LOV-2025-04-25-12: § 17-9 fjerde ledd andre punktum skal lyde: (§ 17-9 has no ledd 4)
+  LOV-2025-04-25-12: § 17-9 fjerde ledd andre punktum skal lyde: (an earlier change of § 17-9 was left out)
   LOV-2025-04-25-12: § 21-11 a niende ledd skal lyde: (an earlier change of § 21-11a was left out)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
   LOV-2025-06-20-40: § 14-5 andre ledd skal lyde: (an earlier change of § 14-5 was left out)
@@ -991,8 +999,8 @@ IKKE FULLSTENDIG: 996 endringer er ikke satt inn:
   LOV-2025-12-22-117: § 12-14 første ledd første punktum skal lyde: (an earlier change of § 12-14 was left out)
   LOV-2025-12-22-117: § 12-14 første ledd andre punktum blir oppheva. (an earlier change of § 12-14 was left out)
   LOV-2025-12-22-117: § 12-14 andre ledd skal lyde: (an earlier change of § 12-14 was left out)
-  LOV-2025-12-22-117: § 17-5 tredje ledd andre og tredje punktum skal lyde: (§ 17-5 has no ledd 3)
-  LOV-2025-12-22-117: § 17-5 tredje ledd andre og tredje punktum skal lyde: (§ 17-5 has no ledd 3)
+  LOV-2025-12-22-117: § 17-5 tredje ledd andre og tredje punktum skal lyde: (an earlier change of § 17-5 was left out)
+  LOV-2025-12-22-117: § 17-5 tredje ledd andre og tredje punktum skal lyde: (an earlier change of § 17-5 was left out)
   LOV-2025-12-22-117: § 17 A-3 andre ledd andre og tredje punktum skal lyde: (no § 17a-3)
   LOV-2025-12-22-117: § 17 A-3 andre ledd andre og tredje punktum skal lyde: (no § 17a-3)
   LOV-2025-12-22-117: § 17 A-6 skal lyde: (no § 17A-6)
@@ -1498,13 +1506,6 @@ Departementet gir forskrifter om beregning av ytelser etter denne paragrafen.
 Til en person som mottar uførepensjon eller ytelser til livsopphold etter kapittel 16, 17 eller 19, og som sitter i varetekt, soner straff eller utholder særreaksjon i en av kriminalomsorgens anstalter, gis reduserte ytelser etter bestemmelsene i §§ 3-27 og 3-28.
 Fra og med den kalendermåned vedkommende blir løslatt, gis det ytelser etter lovens vanlige bestemmelser.
 
-§ 4-1 a. Forholdet til bestemmelser om internasjonal trygdekoordinering
-Dagpenger er en ytelse ved arbeidsløshet etter trygdeforordningen. Bestemmelsene i dette kapitlet skal fravikes i den utstrekning det er nødvendig av hensyn til relevante bestemmelser i EØS-avtalens hoveddel, trygdeforordningen, gjennomføringsforordningen og bi- og multilaterale trygdeavtaler, se §§ 1-3 a og 1-3 b.
-Departementet kan i forskrift gi bestemmelser som supplerer eller legger til rette for etterlevelse av bestemmelser om ytelser ved arbeidsløshet i trygdeforordningen og gjennomføringsforordningen.
-I innholdsfortegnelsen i kapittel 5 skal nytt andre strekpunkt lyde:
-  - forholdet til bestemmelser om internasjonal trygdekoordinering står i § 5-1 a
-Innholdsfortegnelsens nåværende andre til fjortende strekpunkt blir tredje til femtende strekpunkt.
-
 VII Yrkesskade
 
 Del III Stønad under arbeidsløshet
@@ -1512,6 +1513,13 @@ Del III Stønad under arbeidsløshet
 Kapittel 4 Dagpenger under arbeidsløshet
 
 (Dette kapitlet inkorporeres før loven trer i kraft.)
+§ 4-1 a. Forholdet til bestemmelser om internasjonal trygdekoordinering
+Dagpenger er en ytelse ved arbeidsløshet etter trygdeforordningen. Bestemmelsene i dette kapitlet skal fravikes i den utstrekning det er nødvendig av hensyn til relevante bestemmelser i EØS-avtalens hoveddel, trygdeforordningen, gjennomføringsforordningen og bi- og multilaterale trygdeavtaler, se §§ 1-3 a og 1-3 b.
+Departementet kan i forskrift gi bestemmelser som supplerer eller legger til rette for etterlevelse av bestemmelser om ytelser ved arbeidsløshet i trygdeforordningen og gjennomføringsforordningen.
+I innholdsfortegnelsen i kapittel 5 skal nytt andre strekpunkt lyde:
+  - forholdet til bestemmelser om internasjonal trygdekoordinering står i § 5-1 a
+Innholdsfortegnelsens nåværende andre til fjortende strekpunkt blir tredje til femtende strekpunkt.
+
 Del IV Ytelser ved sykdom m.m.
 
 Kapittel 5 Stønad ved helsetjenester
@@ -2517,6 +2525,12 @@ Til den som er arbeidsufør på grunn av en skade eller sykdom som går inn unde
 Det fastsettes en særskilt uføregrad for uførhet som skyldes yrkesskade eller yrkessykdom.
 [usikker: LOV-2008-12-19-106, LOV-2017-06-16-43, LOV-2019-12-13-78, LOV-2019-12-20-84, LOV-2021-06-18-97, LOV-2022-11-25-86, LOV-2023-12-20-95]
 
+§ 11A-1 a. Forholdet til bestemmelser om internasjonal trygdekoordinering
+Tilleggsstønader etter dette kapitlet er ytelser ved sykdom etter trygdeforordningen. Bestemmelsene i dette kapitlet skal fravikes i den utstrekning det er nødvendig av hensyn til relevante bestemmelser i EØS-avtalens hoveddel, trygdeforordningen, gjennomføringsforordningen og bi- og multilaterale trygdeavtaler, se §§ 1-3 a og 1-3 b.
+I innholdsfortegnelsen i kapittel 12 skal nytt andre strekpunkt lyde:
+  - forholdet til bestemmelser om internasjonal trygdekoordinering står i § 12-1 a
+Innholdsfortegnelsens nåværende andre til femtende strekpunkt blir tredje til sekstende strekpunkt.
+
 Kapittel 12 Uføretrygd
 
 Bestemmelser om
@@ -2676,11 +2690,10 @@ Godtgjørelse av midlertidig eller tilfeldig art regnes ikke med ved fastsetting
 Departementet kan gi forskrifter om beregning av uføretrygd når uførheten skyldes yrkesskade.
 [usikker: LOV-2011-12-16-59]
 
-§ 12-18. Avkall på uføretrygd
-En mottaker av uføretrygd kan gi avkall på retten til uføretrygd dersom
-  a) ektefellen mottar alderspensjon eller avtalefestet pensjon som det godskrives pensjonspoeng for, og
-  b) vedkommende enten har kortere trygdetid enn ektefellen eller får uføretrygd etter en uføregrad lavere enn 100 prosent.
-Ektefellens ytelser fastsettes da etter reglene for pensjonister som forsørger den andre ektefellen.
+§ 12-18. Tillegg til uføretrygd for gjenlevende ektefelle (gjenlevendetillegg)
+Gjenlevendetillegg som er innvilget før 1. januar 2023, videreføres med den nominelle verdien. Tillegget skal ikke reguleres årlig i samsvar med senere endringer i grunnbeløpet.
+Tillegget skal justeres for uføregrad. Dersom den gjenlevende har inntekt som vil gi reduksjon av uføretrygd etter § 12-14, skal gjenlevendetillegget multipliseres med forholdet mellom den reduserte uføretrygden og uføretrygden uten inntektsreduksjon. Bestemmelsene om etteroppgjør i § 12-14 fjerde ledd gjelder tilsvarende.
+Tillegget faller bort når den gjenlevende gifter seg igjen, se § 1-5.
 [usikker: LOV-2011-12-16-59, LOV-2016-12-20-105]
 
 Kapittel 13 Yrkesskadedekning
@@ -2845,8 +2858,6 @@ Bestemmelser om
   - utdanningsstønad står i § 15-12
   - tilskott til flytting for å komme i arbeid står i § 15-13
   - forholdet til andre folketrygdytelser m.m. står i § 15-14.
-§ 19-6 femte ledd oppheves.
-Sjette ledd blir nytt femte ledd.
 
 Del V Ytelser knyttet til livsløp og familiesituasjon
 
@@ -3169,7 +3180,13 @@ Tilskott gis bare når den enslige moren eller faren har flyttet i et tidsrom hu
 Overgangsstønad etter dette kapitlet faller bort i den utstrekning vedkommende mottar ytelser til livsopphold fra folketrygden i form av pensjon eller overgangsstønad som gjenlevende ektefelle, uførepensjon eller tilsvarende ytelser fra utlandet. Det samme gjelder når vedkommende mottar avtalefestet pensjon som det godskrives pensjonspoeng for, se § 3-19 sjette ledd.
 [usikker: LOV-1997-06-13-60, LOV-1997-06-19-86, LOV-2000-06-23-55, LOV-2001-06-15-90, LOV-2001-12-21-118, LOV-2011-12-16-58, LOV-2015-06-19-42]
 
-Kapittel 16 Ytelser til tidligere familiepleier
+§ 16-1 a. Forholdet til bestemmelser om internasjonal trygdekoordinering
+Ytelser til tidligere familiepleier er ytelser til etterlatte etter trygdeforordningen. Bestemmelsene i dette kapitlet skal fravikes i den utstrekning det er nødvendig av hensyn til relevante bestemmelser i EØS-avtalens hoveddel, trygdeforordningen, gjennomføringsforordningen og bi- og multilaterale trygdeavtaler, se §§ 1-3 a og 1-3 b.
+I innholdsfortegnelsen i kapittel 17 skal nytt andre strekpunkt lyde:
+  - forholdet til bestemmelser om internasjonal trygdekoordinering står i § 17-1 a
+Innholdsfortegnelsens nåværende andre til niende strekpunkt blir tredje til tiende strekpunkt.
+
+Kapittel 16 Ytelser til tidligere familiepleier (opphevet)
 
 Bestemmelser om
   - formål står i § 16-1
@@ -3177,60 +3194,6 @@ Bestemmelser om
   - pensjon og overgangsstønad står i §§ 16-7 og 16-8
   - utdanningsstønad og tilskott og lån står i § 16-9
   - bortfall av ytelser står i § 16-10
-§ 16-1. Formål
-Formålet med ytelser etter dette kapitlet er å sikre inntekt for enslige medlemmer som har vært familiepleiere, se § 16-5, og som ikke kan forsørge seg selv etter at pleieforholdet er opphørt.
-
-§ 16-1 a. Forholdet til bestemmelser om internasjonal trygdekoordinering
-Ytelser til tidligere familiepleier er ytelser til etterlatte etter trygdeforordningen. Bestemmelsene i dette kapitlet skal fravikes i den utstrekning det er nødvendig av hensyn til relevante bestemmelser i EØS-avtalens hoveddel, trygdeforordningen, gjennomføringsforordningen og bi- og multilaterale trygdeavtaler, se §§ 1-3 a og 1-3 b.
-I innholdsfortegnelsen i kapittel 17 skal nytt andre strekpunkt lyde:
-  - forholdet til bestemmelser om internasjonal trygdekoordinering står i § 17-1 a
-Innholdsfortegnelsens nåværende andre til niende strekpunkt blir tredje til tiende strekpunkt.
-
-§ 16-2. Forutgående medlemskap
-Det er et vilkår for rett til pensjon eller overgangsstønad etter dette kapitlet at vedkommende var medlem i trygden i minst tre år fram til pleieforholdet opphørte.
-Vilkåret i første ledd gjelder ikke en tidligere familiepleier som etter fylte 16 år har vært medlem i trygden med unntak av maksimum 5 år. Det er et vilkår at familiepleieren har vært medlem i minst ett år fram til han eller hun setter fram krav om ytelser.
-
-§ 16-3. Fortsatt medlemskap
-Det er et vilkår for rett til ytelser etter dette kapitlet at vedkommende er medlem i trygden.
-
-§ 16-4. Enslig person
-Det er et vilkår for rett til ytelser etter dette kapitlet at familiepleieren var ugift (§ 1-5) i minst fem år under pleieforholdet, og er ugift når hun eller han setter fram krav om stønad.
-
-§ 16-5. Krav til pleieforholdet
-Det er et vilkår for rett til ytelser at familiepleieren i minst fem år har hatt nødvendig tilsyn med og pleie av en nærstående. Det er også et vilkår at den som ble pleid, mottok pensjon fra folketrygden eller var medlem i trygden med et medlemskap som omfattet pensjonskapitlene. Pleieforholdet må i det vesentlige ha forhindret familiepleieren fra å forsørge seg selv ved annet arbeid.
-Som nærstående regnes foreldre, besteforeldre, fosterforeldre, søsken, onkler og tanter. I særlige tilfeller kan også andre personer anses som nærstående.
-Ved vurderingen av om tilsynet og pleien var nødvendig, legges det blant annet vekt på alderen, helsetilstanden og bosituasjonen til den som ble pleid.
-Det er et vilkår for rett til ytelser at pleieforholdet er opphørt.
-
-§ 16-6. Nedsatt inntektsevne m.m.
-Det er et vilkår for rett til ytelser etter dette kapitlet at pleieforholdet har ført til at vedkommende ikke kan forsørge seg selv ved eget arbeid, og for øvrig ikke har tilstrekkelige midler til livsopphold.
-
-§ 16-7. Pensjon eller overgangsstønad
-Til en tidligere familiepleier som fyller vilkårene i §§ 16-2 til 16-6, ytes det pensjon eller overgangsstønad.
-Det ytes overgangsstønad dersom vedkommende bare i en overgangsperiode ikke kan forsørge seg selv.
-Den årlige ytelsen utgjør summen av grunnpensjonen og særtillegget, se §§ 3-2 og 3-3.
-Ytelser til personer som er innlagt i institusjon eller sitter i fengsel, fastsettes etter bestemmelsene i §§ 3-27 til 3-29.
-
-§ 16-8. Arbeidsinntekt m.m.
-Pensjonen eller overgangsstønaden reduseres på grunnlag av arbeidsinntekt som den tidligere familiepleieren har eller kan forventes å få. Ved fastsetting av forventet inntekt legges det blant annet vekt på alder, evner, utdanning, yrkesbakgrunn, arbeidsmuligheter på hjemstedet, og arbeidsmuligheter på andre steder der det er rimelig at vedkommende tar arbeid.
-Pensjonen eller overgangsstønaden skal ikke reduseres hvis den faktiske eller forventede arbeidsinntekten på årsbasis er mindre enn halvparten av grunnbeløpet. Ytelsen reduseres med 40 pst. av inntekt over halvparten av grunnbeløpet.
-Likestilt med arbeidsinntekt er dagpenger etter kapittel 4, sykepenger etter kapittel 8, stønad ved barns og andre nærståendes sykdom etter kapittel 9, arbeidsavklaringspenger etter kapittel 11, svangerskapspenger og foreldrepenger etter kapittel 14 og pensjonsytelser etter AFP-tilskottsloven kapitlene 2 og 3.
-Departementet gir forskrifter om fastsetting og endring av forventet arbeidsinntekt. Det kan herunder gjøres unntak fra bestemmelsene i § 22-12.
-
-§ 16-9. Tilleggsstønader og stønad til skolepenger mv.
-Til en tidligere familiepleier kan det ytes tilleggsstønader og stønad til skolepenger mv. etter § 15-11 for at vedkommende kan komme i arbeid.
-
-§ 16-10. Bortfall av ytelser
-Ytelser etter dette kapitlet faller bort når familiepleieren
-  a) fyller 67 år eller mottar alderspensjon,
-  b) får rett til uførepensjon, eller
-  c) mottar avtalefestet pensjon (AFP) fra en offentlig pensjonsordning eller avtalefestet pensjon etter AFP-tilskottsloven kapittel 4.
-Ytelsene faller også bort når medlemmet gifter seg, se også § 1-5.
-Blir ekteskapet oppløst ved skilsmisse før det er gått to år, kan vedkommende igjen få ytelser etter dette kapitlet.
-Dør ektefellen, får den gjenlevende rett til pensjon etter kapittel 17 uten hensyn til varigheten av ekteskapet. Det kan da også gis stønad til barnetilsyn etter § 15-10 og tilleggsstønader og stønad til skolepenger mv. etter § 15-11.
-En tidligere familiepleier kan få ytelser etter tredje og fjerde ledd bare dersom vilkårene for rett til ytelser etter dette kapitlet var oppfylt da pleieforholdet opphørte.
-Dersom den tidligere familiepleieren har rett til pensjon eller overgangsstønad etter dette kapitlet og samtidig fyller vilkårene for tilsvarende ytelser etter kapittel 17, får han eller hun den største av ytelsene.
-
 Kapittel 17 Ytelser til gjenlevende ektefelle
 
 Bestemmelser om
@@ -3244,6 +3207,7 @@ Bestemmelser om
   - pensjon etter dødsfall som skyldes yrkesskade, står i § 17-12.
 § 17-1. Formål
 Formålet med ytelser etter dette kapitlet er å sikre inntekt for gjenlevende ektefelle.
+[usikker: LOV-2020-12-18-139]
 
 § 17-1 a. Forholdet til bestemmelser om internasjonal trygdekoordinering
 Ytelser til gjenlevende ektefelle er ytelser til etterlatte etter trygdeforordningen. Bestemmelsene i dette kapitlet skal fravikes i den utstrekning det er nødvendig av hensyn til relevante bestemmelser i EØS-avtalens hoveddel, trygdeforordningen, gjennomføringsforordningen og bi- og multilaterale trygdeavtaler, se §§ 1-3 a og 1-3 b.
@@ -3256,17 +3220,22 @@ Innholdsfortegnelsens nåværende andre til sjuende strekpunkt blir tredje til �
 Bestemmelsene i dette kapitlet gjelder for ytelser til gjenlevende ektefelle, se også § 17-10 og § 17-12 andre ledd.
 En person har rett til ytelser etter dette kapitlet i samme utstrekning som en gjenlevende ektefelle dersom vedkommendes ektefelle er forsvunnet og det er avsagt kjennelse eller dom for at han eller hun formodes å være død.
 Samboere og partnere som nevnt i § 1-5 har rett til ytelser etter dette kapitlet i samme utstrekning som ektefeller.
+[usikker: LOV-2020-12-18-139]
 
 § 17-3. Forutgående medlemskap
 Det er et vilkår for rett til pensjon eller overgangsstønad at den avdøde
-  a) i de siste fem årene fram til dødsfallet var medlem i trygden, eller
-  b) i de siste fem årene fram til dødsfallet mottok pensjon eller uføretrygd etter denne loven.
+  a) i de siste tre årene fram til dødsfallet var medlem i trygden,
+  b) i de siste tre årene fram til dødsfallet mottok pensjon eller uføretrygd etter denne loven, eller
+  c) hadde oppholdstillatelse etter utlendingsloven § 28 og var medlem i trygden.
 Ved vurderingen av om vilkåret i første ledd bokstav a er oppfylt, ses det bort fra perioder med tjeneste i internasjonale organisasjoner eller organer som staten Norge er medlem av, yter økonomisk bidrag til eller har ansvar for å bidra til bemanningen av. Vilkåret er ikke oppfylt dersom den avdøde var arbeidsufør, men ikke hadde rett til uførepensjon fordi vilkåret om forutgående medlemskap i § 12-2 første ledd ikke var oppfylt.
 Vilkåret i første ledd gjelder ikke når den gjenlevende har oppholdstillatelse etter utlendingsloven § 28 og er medlem i trygden.
-Den gjenlevende har rett til ytelser etter tredje ledd tidligst fra det tidspunktet den avdøde ville ha vært medlem i ett år dersom dødsfallet ikke hadde skjedd.
+Vilkåret i første ledd gjelder ikke dersom den avdøde var medlem i trygden på dødsfallstidspunktet og da
+  a) ikke hadde fylt 26 år, eller
+  b) hadde vært medlem etter fylte 16 år med unntak av maksimum 5 år.
 Den gjenlevende har rett til ytelser etter fjerde ledd tidligst fra det tidspunktet den avdøde ville ha vært medlem i ett år dersom dødsfallet ikke hadde skjedd.
 Tidsrom da avdøde hadde avtalefestet pensjon med statstilskott skal være likestilt med tidsrom med pensjon fra folketrygden ved anvendelsen av bestemmelsen i første ledd bokstav b. Det samme gjelder tidsrom med pensjon fra en lovfestet pensjonsordning som er tilpasset folketrygden ved at det ikke gis ordinær pensjon til gjenlevende ektefelle.
 Vilkåret i første ledd gjelder ikke når avdøde var medlem i folketrygden ved dødsfallet og kunne tilstås en ytelse på grunnlag av tidligere opptjening minst svarende til halvparten av full minstepensjon. Med «ytelse på grunnlag av tidligere opptjening» menes en ytelse beregnet etter reglene for alderspensjon i kapittel 3 på grunnlag av poengår og perioder som medlem av folketrygden fram til uførheten inntrådte.
+[usikker: LOV-2020-12-18-139, LOV-2021-05-07-30]
 
 § 17-4. Fortsatt medlemskap
 Det er et vilkår for rett til ytelser etter dette kapitlet at vedkommende er medlem i trygden.
@@ -3275,14 +3244,14 @@ Den som ikke fyller vilkåret i første ledd, får likevel pensjon eller overgan
   b) grunnpensjon etter en trygdetid som svarer til det antall poengår tilleggspensjonen er beregnet etter.
 Det ytes særtillegg på grunnlag av samme trygdetid som grunnpensjonen ytes etter.
 Pensjon eller overgangsstønad etter unntaksbestemmelsene i § 17-3 fjerde, femte og sjuende ledd, tilleggspensjon etter bestemmelsene i § 3-21 om medregning av framtidige pensjonspoeng for unge uføre, og garantert tilleggspensjon etter bestemmelsene i § 3-22 beholdes bare så lenge den gjenlevende er medlem i trygden. Det samme gjelder pensjon eller overgangsstønad til en flyktning som får pensjonen beregnet på grunnlag av bestemmelsene i § 3-2 sjette ledd og § 3-9 tredje ledd.
-[usikker: LOV-2019-12-20-84, LOV-2021-05-07-30, LOV-2023-06-16-36]
+[usikker: LOV-2019-12-20-84, LOV-2020-12-18-139, LOV-2021-05-07-30, LOV-2023-06-16-36]
 
 § 17-5. Vilkår for pensjon
 Det er et vilkår for rett til pensjon at den gjenlevende
   a) var gift med den avdøde i minst fem år,
   b) har eller har hatt barn med sin avdøde ektefelle, eller
   c) hadde omsorgen for den avdødes barn (§ 1-6) på dødsfallstidspunktet. Ekteskapet og omsorgen for barnet etter dødsfallet må til sammen ha vart minst fem år.
-[usikker: LOV-2025-12-22-117]
+[usikker: LOV-2020-12-18-139, LOV-2025-12-22-117]
 
 § 17-6. Vilkår for overgangsstønad
 Til en gjenlevende ektefelle som ikke fyller vilkårene i § 17-5, ytes det overgangsstønad dersom medlemmet
@@ -3290,13 +3259,15 @@ Til en gjenlevende ektefelle som ikke fyller vilkårene i § 17-5, ytes det over
   b) tar nødvendig utdanning som nevnt i § 15-6 første ledd bokstav c, og utdanningen er påbegynt innen to år etter dødsfallet, eller
   c) er i en omstillingsperiode etter dødsfallet.
 En gjenlevende ektefelle som på dødsfallstidspunktet hadde omsorgen for den avdødes barn (§ 1-6), har rett til overgangsstønad så lenge omsorgen varer, eller til vedkommende fyller vilkårene for rett til pensjon, se § 17-5 bokstav c.
+[usikker: LOV-2020-12-18-139]
 
 § 17-7. Sammensetning og beregning av pensjon og overgangsstønad
 Pensjon og overgangsstønad til gjenlevende ektefelle består av grunnpensjon, tilleggspensjon og/eller særtillegg.
 Grunnpensjonen fastsettes på grunnlag av den avdødes trygdetid etter bestemmelsene i §§ 3-2 og 3-7. En person som har oppholdstillatelse etter utlendingsloven § 28 og er medlem i trygden, får full grunnpensjon uten hensyn til bestemmelsene om trygdetid.
 Tilleggspensjonen fastsettes etter bestemmelsene i § 3-23.
 Særtillegget fastsettes etter bestemmelsene i § 3-3. En person som har oppholdstillatelse etter utlendingsloven § 28 og er medlem i trygden, får fullt særtillegg uten hensyn til bestemmelsene om trygdetid.
-Pensjon eller overgangsstønad til gjenlevende ektefelle tilstått i medhold av § 17-3 sjette ledd beregnes på grunnlag av trygdetid til og med kalendermåneden før dødsfallet og poengår til og med kalenderåret før dødsfallet. For øvrig gjelder reglene i første til fjerde ledd. Ytelser til personer som er innlagt i institusjon eller sitter i fengsel, fastsettes etter bestemmelsene i §§ 3-27 til 3-29.
+Pensjon eller overgangsstønad til gjenlevende ektefelle tilstått i medhold av § 17-3 sjuende ledd beregnes på grunnlag av trygdetid til og med kalendermåneden før dødsfallet og poengår til og med kalenderåret før dødsfallet. For øvrig gjelder reglene i første til fjerde ledd. Ytelser til personer som er innlagt i institusjon eller sitter i fengsel, fastsettes etter bestemmelsene i §§ 3-27 til 3-29.
+[usikker: LOV-2020-12-18-139, LOV-2021-05-07-30]
 
 § 17-8. Arbeidsinntekt m.m.
 Pensjonen eller overgangsstønaden til den gjenlevende ektefellen reduseres på grunnlag av arbeidsinntekt som den gjenlevende har eller kan forventes å få. Ved fastsetting av forventet inntekt legges det blant annet vekt på alder, evner, utdanning, yrkesbakgrunn, arbeidsmuligheter på hjemstedet, og arbeidsmuligheter på andre steder der det er rimelig at vedkommende tar arbeid. Det legges også vekt på eventuelle barns tilsynsbehov.
@@ -3304,6 +3275,7 @@ En gjenlevende ektefelle som ikke har fylt 55 år, forventes å få en arbeidsin
 Pensjonen eller overgangsstønaden skal ikke reduseres hvis den faktiske eller forventede arbeidsinntekten på årsbasis er mindre enn halvparten av grunnbeløpet. Ytelsen reduseres med 40 pst. av inntekt over halvparten av grunnbeløpet.
 Likestilt med arbeidsinntekt er dagpenger etter kapittel 4, sykepenger etter kapittel 8, stønad ved barns og andre nærståendes sykdom etter kapittel 9, arbeidsavklaringspenger etter kapittel 11, svangerskapspenger og foreldrepenger etter kapittel 14 og pensjonsytelser etter AFP-tilskottsloven kapitlene 2 og 3.
 Departementet gir forskrifter om fastsetting og endring av forventet arbeidsinntekt. Det kan herunder gjøres unntak fra bestemmelsene i § 22-12.
+[usikker: LOV-2020-12-18-139]
 
 § 17-9. Reduksjon av ytelse på grunn av inntekt
 Stønaden til den gjenlevende skal reduseres på grunnlag av pensjonsgivende inntekt.
@@ -3311,7 +3283,7 @@ Stønaden skal ikke reduseres hvis den pensjonsgivende inntekten på årsbasis e
 Likestilt med pensjonsgivende inntekt er tilsvarende inntekt fra utlandet og pensjonsytelser som det gis statstilskott til etter AFP-tilskottsloven og avtalefestet pensjon etter lov om avtalefestet pensjon for medlemmer av Statens pensjonskasse kapittel 2 eller tilsvarende ordning.
 Krav om tilbakebetaling av for mye utbetalt omstillingsstønad er tvangsgrunnlag for utlegg. Kravet kan inndrives av Innkrevingssentralen for bidrag og tilbakebetalingskrav etter reglene i bidragsinnkrevingsloven.
 Departementet kan gi forskrifter om detaljer om reduksjon av stønad etter denne paragrafen, herunder innhenting og dokumentasjon av pensjonsgivende inntekt og hvordan reduksjonen skal gjennomføres når det gis omstillingsstønad samtidig med andre ytelser etter loven her.
-[usikker: LOV-1997-02-28-20, LOV-2025-04-25-12]
+[usikker: LOV-2020-12-18-139, LOV-2021-06-18-97, LOV-2024-04-12-14, LOV-2025-04-25-12]
 
 § 17-10. Stønad til barnetilsyn til gjenlevende i arbeid
 Til en gjenlevende som er i arbeid, og som fyller vilkårene i § 17-2 til § 17-4, kan det gis stønad til barnetilsyn. Stønaden er uavhengig av retten til og perioden for omstillingsstønad.
@@ -3320,6 +3292,7 @@ Stønad til barnetilsyn kan gis til barnet har fullført fjerde skoleår. For ba
 Stønaden er 64 prosent av dokumenterte utgifter til barnetilsyn opptil de beløpene som Stortinget fastsetter. Det gis ikke stønad når den pensjonsgivende inntekten er større enn seks ganger grunnbeløpet.
 Stønad gis for barn som blir forsørget av den gjenlevende. For barn som bor i fosterhjem, jf. barnevernsloven § 9-1, kan det gis stønad når den gjenlevende har forsørget barnet de siste to årene eller oppfostringen tok til før dødsfallet.
 Departementet kan i forskrift fastsette nærmere regler om vilkårene for og beregning av stønad til barnetilsyn etter denne bestemmelsen.
+[usikker: LOV-2020-12-18-139]
 
 § 17-10 a. Tilleggsstønader og stønader til skolepenger m.m.
 Til en gjenlevende som fyller vilkårene i § 17-2 til § 17-4, og som gjennomfører utdanning eller opplæring etter § 17-7 første ledd bokstav c, kan det gis tilleggsstønader og stønad til skolepenger m.m. som helt eller delvis dekker
@@ -3340,11 +3313,12 @@ Departementet kan i forskrift fastsette nærmere regler om vilkårene for og ber
 En gjenlevende ektefelles rett til ytelser faller bort
   a) når vedkommende fyller 67 år eller mottar alderspensjon,
   b) når vedkommende får rett til uførepensjon, eller
-  c) mottar tidsbegrenset avtalefestet pensjon i perioden mellom fylte 62 og 67 år fra en offentlig tjenestepensjonsordning eller
+  c) mottar avtalefestet pensjon (AFP) fra en offentlig pensjonsordning eller avtalefestet pensjon etter AFP-tilskottsloven kapittel 4.
 Ytelsene til en gjenlevende ektefelle faller også bort når han eller hun gifter seg igjen, se også § 1-5.
 Blir det nye ekteskapet oppløst ved skilsmisse før det er gått to år, får den gjenlevende igjen rett til ytelser på grunnlag av det forrige ekteskapet.
 Dør den nye ektefellen, får den gjenlevende rett til pensjon etter ham eller henne uten hensyn til varigheten av ekteskapet.
 En gjenlevende ektefelle har rett til ytelser etter tredje og fjerde ledd bare dersom vilkårene for rett til pensjon var oppfylt ved den forrige ektefellens død.
+[usikker: LOV-2020-12-18-139, LOV-2024-04-12-14]
 
 § 17-12. Pensjon etter dødsfall som skyldes yrkesskade
 Ved dødsfall som skyldes en skade eller sykdom som går inn under kapittel 13, ytes det pensjon til gjenlevende ektefelle etter følgende særbestemmelser:
@@ -3353,6 +3327,7 @@ Ved dødsfall som skyldes en skade eller sykdom som går inn under kapittel 13, 
   c) Vilkårene i § 17-5 om ekteskapets varighet eller om barn gjelder ikke.
 Til en person som var underholdt av den avdøde og som har omsorgen for den avdødes barn (§ 1-6), kan det gis ytelser etter dette kapitlet selv om vedkommende ikke har vært gift med den avdøde.
 Pensjon etter denne paragrafen beregnes på grunnlag av den uførepensjon eller alderspensjon beregnet etter kapittel 3 som den avdøde ville ha hatt som yrkesskadd, se §§ 3-30, 12-18 og 19-20.
+[usikker: LOV-2020-12-18-139]
 
 Kapittel 18 Barnepensjon
 
@@ -3739,8 +3714,7 @@ Dagpenger under arbeidsløshet for fiskere og fangstmenn etter § 4-18 behandles
 Lovhjemlet taushetsplikt er ikke til hinder for nødvendig utveksling av opplysninger i ytelsessaker mellom Arbeids- og velferdsetaten og de organer som er fastsatt med hjemmel i første ledd.
 
 § 21-16. Saksbehandling i avgiftssaker m.m.
-For saker som behandles av ligningsmyndighetene etter kapittel 24, gjelder ikke bestemmelsene i kapitlet her, og heller ikke bestemmelsene i forvaltningsloven.
-[usikker: LOV-2016-05-27-14]
+For saker som behandles av skattemyndighetene etter kapittel 24, gjelder ikke bestemmelsene i kapitlet her, og heller ikke bestemmelsene i forvaltningsloven.
 
 § 21-17. Forskrifter
 Departementet gir utfyllende forskrifter om behandling av saker etter denne loven.
@@ -3812,11 +3786,10 @@ Er det grunn til å anta at en arbeidsgiver, en pensjonsordning eller en offentl
 Når en forsørger har fått utbetalt ektefelletillegg eller barnetillegg, og den forsørgede får etterbetalt pensjon, overgangsstønad eller arbeidsavklaringspenger, skal etterbetalingen reduseres med et beløp som svarer til det tillegget forsørgeren har fått utbetalt for samme tidsrom. Det skal også gjøres fradrag for bidragsforskott som forsørgeren har fått utbetalt for samme tidsrom etter lov av 17. februar 1989 nr. 2 om bidragsforskott. Har forsørgeren fått utbetalt forhøyet særtillegg for ektefelle over 60 år (§ 3-3 sjette ledd), gjøres det fradrag for differansen mellom forhøyet særtillegg og ordinært særtillegg. Tilsvarende gjøres det fradrag for differansen dersom forsørgeren på grunn av forsørgelsen har fått utbetalt et høyere pensjonstillegg etter § 19-9 eller et høyere tillegg etter § 19-14 femte ledd enn vedkommende ellers ville hatt rett til.
 Når det blir etterbetalt barnetillegg, gjøres det fradrag for barnetillegg som er utbetalt for barnet for samme tidsrom. Det skal likevel ikke gjøres fradrag dersom det tidligere utbetalte barnetillegget er gitt til en person som er pålagt å betale bidrag til barnet etter barneloven.
 Det skal ikke gjøres fradrag for tillegg eller bidragsforskott som ikke er kommet den forsørgede til gode.
-Når det er utbetalt forhøyet hjelpestønad, og det blir etterbetalt rehabiliteringspenger, attføringspenger eller uførepensjon for samme tidsrom, skal etterbetalingen reduseres med et beløp som svarer til differansen mellom forhøyet hjelpestønad og ordinær hjelpestønad, se §§ 6-4 og 6-5.
+Når det etterbetales uførepensjon for en måned vedkommende har mottatt sykepenger fra trygden uten avkorting etter § 22-12 andre ledd, reduseres etterbetalingen for samme tidsrom.
 Ved etterbetaling av en ytelse som etter loven kan medføre at overgangsstønad, pensjon eller omstillingsstønad etter kapittel 15, 17 eller 17 A settes ned, gjøres det fradrag i etterbetalingen når det er utbetalt overgangsstønad, pensjon eller omstillingsstønad som nevnt for samme tidsrom. Fradraget skal svare til det beløp som overgangsstønaden, pensjonen eller omstillingsstønaden skulle ha vært redusert med.
 Når en ytelse er utbetalt etter arbeidsmarkedsloven, og det etterbetales en ytelse fra folketrygden som dekker samme formål, skal etterbetalingen reduseres med det beløp som svarer til utbetalt ytelse etter arbeidsmarkedsloven for samme tidsrom.
 Når det er utbetalt stønad etter lov 29. april 2005 nr. 21 om supplerande stønad til personar med kort butid i Noreg, og det etterbetales alderspensjon eller uføretrygd fra folketrygden, skal etterbetalingen reduseres med det beløp som svarer til utbetalt supplerende stønad for samme tidsrom.
-Når det etterbetales uførepensjon for en måned vedkommende har mottatt sykepenger fra trygden uten avkorting etter § 22-12 andre ledd, reduseres etterbetalingen for samme tidsrom.
 
 § 22-10. Utbetalingsterminer
 Følgende ytelser utbetales som engangsbeløp:
@@ -4159,11 +4132,11 @@ Departementet kan gi forskrift om at arbeidsgiver eller oppdragsgiver skal opply
 Enhver som gjør tjeneste i trygdens organer, skal i sitt arbeid være oppmerksom på forhold som kan føre til tiltak fra barnevernstjenesten.
 Enhver som gjør tjeneste i trygdens organer, skal uten hinder av taushetsplikt melde fra til barnevernstjenesten uten ugrunnet opphold
   a) når det er grunn til å tro at et barn blir eller vil bli mishandlet, utsatt for alvorlige mangler ved den daglige omsorgen eller annen alvorlig omsorgssvikt,
-  b) når det er grunn til å tro at et barn har en livstruende eller annen alvorlig sykdom eller skade og ikke kommer til undersøkelse eller behandling, eller at et barn med nedsatt funksjonsevne eller et spesielt hjelpetrengende barn ikke får dekket sitt særlige behov for behandling eller opplæring,
-  c) når et barn viser alvorlige atferdsvansker i form av alvorlig eller gjentatt kriminalitet, misbruk av rusmidler eller en annen form for utpreget normløs atferd,
-  d) når det er grunn til å tro at et barn blir eller vil bli utnyttet til menneskehandel.
-Enhver som gjør tjeneste i trygdens organer, plikter også å gi opplysninger etter pålegg i samsvar med barnevernloven § 6-4.
-[usikker: LOV-2021-06-18-97]
+  b) når det er grunn til å tro at et barn har en livstruende eller annen alvorlig sykdom eller skade og ikke kommer til undersøkelse eller behandling,
+  c) når det er grunn til å tro at et barn med nedsatt funksjonsevne eller et spesielt hjelpetrengende barn ikke får dekket sitt særlige behov for behandling eller opplæring,
+  d) når et barn har vist alvorlige atferdsvansker ved å begå alvorlige eller gjentatte lovbrudd, ved problematisk bruk av rusmidler, eller ved å ha vist annen form for utpreget normløs atferd,
+  e) når det er grunn til å tro at et barn blir eller vil bli utnyttet til menneskehandel.
+Enhver som gjør tjeneste i trygdens organer, plikter også å gi opplysninger etter pålegg i samsvar med barnevernsloven § 13-4.
 
 § 25-12. Straff for å gi uriktige opplysninger og for ikke å gi nødvendige opplysninger
 Den som mot bedre vitende gir uriktige opplysninger, eller holder tilbake opplysninger som er viktige for rettigheter eller plikter etter denne loven, straffes med bøter hvis forholdet ikke går inn under strengere straffebud.

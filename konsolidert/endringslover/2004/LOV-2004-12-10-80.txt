@@ -39,9 +39,9 @@ Kongen kan gi nærmere regler til utfylling og avgrensning av bestemmelsene i ka
 Dersom et selskap som driver kollektiv livsforsikringsvirksomhet, også driver individuell livsforsikringsvirksomhet, gjelder reglene i dette kapittel med tilhørende forskrifter for den samlede virksomhet i selskapet, med mindre annet følger av annet ledd.
 Virksomhetsreglene i kapittel 7 og 8 med tilhørende forskrifter gjelder likevel for selskapets virksomhet knyttet til individuelle livsforsikringskontrakter med kontraktfastsatte forpliktelser som er inngått før det tidspunkt bestemmelsene i kapitlet her trer i kraft, og som selskapet har skilt ut som egen portefølje. Selskapet skal i så fall føre eget regnskap for denne porteføljen.
 Første og annet ledd gjelder tilsvarende for et selskap som bare driver individuell livsforsikringsvirksomhet.
-§ 8a. -1. (virkeområde og definisjoner)
+§ 8a-1. (virkeområde og definisjoner)
 
-§ 8a. -2. (skille mellom virksomhetsregler)
+§ 8a-2. (skille mellom virksomhetsregler)
 
 B. Pristariffer og premieberegning
 
@@ -66,13 +66,13 @@ Kongen kan fastsette særlige regler for beregning og betaling av premie for eng
 Selskapet skal gi melding til Kredittilsynet om fastsatte pristariffer og prinsippene for utformingen av tariffene. Det samme gjelder ved endring av pristariffer. Kongen kan gi nærmere regler om meldeplikten.
 Kredittilsynet skal føre kontroll for å påse at de pristariffer som benyttes er i samsvar med reglene gitt i eller i medhold av §§ 8a-3 og 8a-4, og at premieberegningen skjer i samsvar med reglene i § 8a-5.
 Kredittilsynet kan forby bruk av pristariffer som Kredittilsynet finner er ubetryggende eller urimelige.
-§ 8a. -3. (pristariffer)
+§ 8a-3. (pristariffer)
 
-§ 8a. -4. (endring av pristariffer)
+§ 8a-4. (endring av pristariffer)
 
-§ 8a. -5. (beregning av premier mv.)
+§ 8a-5. (beregning av premier mv.)
 
-§ 8a. -6. (meldeplikt og tilsyn med pristariffer)
+§ 8a-6. (meldeplikt og tilsyn med pristariffer)
 
 C. Kapitalforvaltning og tilordning av avkastning
 
@@ -92,11 +92,11 @@ Midlene i selskapsporteføljen skal forvaltes forsvarlig. Selskapet bestemmer ut
 Avkastning ved forvaltning av midler plassert i kollektivporteføljen skal årlig fordeles mellom de kontrakter som omfattes. Fordelingen foretas etter forholdet mellom de forsikringsmessige avsetninger som er knyttet til hver av kontraktene. Avkastning tilordnet en kontrakt skal etter fradrag av avsetning etter beregningsgrunnlaget for kontrakten og i tilfelle tilleggsavsetning etter § 8a-17, tilordnes kontrakten som overskudd på avkastningsresultatet. Tilsvarende gjelder tilordning av avkastning av midler som svarer til premiefond, innskuddsfond eller pensjonsreguleringsfond. Avkastning av midler som svarer til erstatningsavsetning, risikoutjevningsfond og supplerende avsetning etter § 8a-18 tredje og fjerde ledd forvaltet i kollektivporteføljen skal tilordnes disse avsetningene og fond.
 Avkastning ved forvaltning av midler plassert i særskilt investeringsportefølje skal årlig tilordnes den kontrakt porteføljen er knyttet til. Er det knyttet avkastningsgaranti til en investeringsportefølje, skal garantert avkastning som ikke dekkes av oppnådd avkastning, dekkes av supplerende avsetning eller av selskapet. Tilsvarende gjelder tilordning av avkastning av midler i premiefond, innskuddsfond eller pensjonsreguleringsfond forvaltet i særskilt investeringsportefølje.
 Avkastning ved forvaltning av midler plassert i selskapsporteføljen skal årlig tilordnes selskapet.
-§ 8a. -7. (inndeling av forvaltningskapitalen)
+§ 8a-7. (inndeling av forvaltningskapitalen)
 
-§ 8a. -8. (forvaltning av porteføljene)
+§ 8a-8. (forvaltning av porteføljene)
 
-§ 8a. -9. (tilordning av avkastning, overskudd)
+§ 8a-9. (tilordning av avkastning, overskudd)
 
 D. Beregning av risikoresultat
 
@@ -104,7 +104,7 @@ Selskapet skal hvert år beregne risikoresultatet særskilt for hver gruppe av p
 Som overskudd regnes de på forhånd beregnede risikopremier for en gruppe med fradrag for de faktiske risikokostnader for gruppen. Det skal ved beregningen ses bort fra den fortjeneste for selskapet som er bygget inn i pristariffene for risiko knyttet til person.
 Overskudd på risikoresultatet skal årlig fordeles mellom de enkelte kontrakter i hver gruppe etter forholdet mellom de risikopremier som er betalt for den enkelte kontrakt. Selskapet kan likevel bestemme at inntil halvparten av årets samlede overskudd på risikoresultatet skal avsettes til risikoutjevningsfondet.
 Kongen kan gi nærmere regler om at visse typer kontrakter kan unntas fra bestemmelsene i første til tredje ledd.
-§ 8a. -10. (overskudd på risikoresultat)
+§ 8a-10. (overskudd på risikoresultat)
 
 E. Anvendelse av årlig overskudd
 
@@ -120,11 +120,11 @@ Når annet ikke følger av §§ 8a-11, 8a-12 eller 8a-13, gjelder følgende:
   b) Overskudd tilordnet andre kontrakter skal anvendes i samsvar med det som er bestemt i kontrakten mellom selskapet og forsikringstakeren.
 8a-11. (styrking av premiereserve)
 
-§ 8a. -12. (overskudd tilordnet fripoliser og pensjonskapitalbevis med kontraktfastsatte forpliktelser)
+§ 8a-12. (overskudd tilordnet fripoliser og pensjonskapitalbevis med kontraktfastsatte forpliktelser)
 
-§ 8a. -13. (negativt risikoresultat for fripoliser og pensjonskapitalbevis med investeringsvalg)
+§ 8a-13. (negativt risikoresultat for fripoliser og pensjonskapitalbevis med investeringsvalg)
 
-§ 8a. -14. (anvendelse av overskudd tilordnet kontrakten)
+§ 8a-14. (anvendelse av overskudd tilordnet kontrakten)
 
 F. Forsikringsmessige avsetninger
 
@@ -152,15 +152,15 @@ Supplerende avsetning til dekning av selskapets forpliktelse etter foretakspensj
 De forsikringsmessige avsetninger for forpliktelser knyttet til premiefond, innskuddsfond og pensjonsreguleringsfond skal tilsvare fondets verdi til enhver tid.
 § 8a-17 gjelder tilsvarende for slike fond i den grad de skal tilføres avkastning i samsvar med regelen i § 8a-9 første ledd.
 Er midler som motsvarer slike fond plassert i særskilt investeringsportefølje med avkastningsgaranti, gjelder § 8a-18 tredje ledd tilsvarende.
-§ 8a. -15. (minstekrav til forsikringsmessige avsetninger)
+§ 8a-15. (minstekrav til forsikringsmessige avsetninger)
 
-§ 8a. -16. (premiereserve for kontraktfastsatte forpliktelser)
+§ 8a-16. (premiereserve for kontraktfastsatte forpliktelser)
 
-§ 8a. -17. (tilleggsavsetninger)
+§ 8a-17. (tilleggsavsetninger)
 
-§ 8a. -18. (avsetninger for forpliktelser knyttet til særskilt investeringsportefølje)
+§ 8a-18. (avsetninger for forpliktelser knyttet til særskilt investeringsportefølje)
 
-§ 8a. -19. (premie-, innskudds- og pensjonsreguleringsfond)
+§ 8a-19. (premie-, innskudds- og pensjonsreguleringsfond)
 
 G. Kursreguleringsfond, erstatningsavsetning og risikoutjevningsfond
 
@@ -177,11 +177,11 @@ Kongen kan gi nærmere regler om risikoutjevningsfondet.
 En ytelsesbasert pensjonsordnings midler omfatter premiereserve til sikring av opptjent pensjon, herunder premiereserve for uføre- og etterlatteytelser, samt tilleggsavsetninger, pensjonistenes overskuddsfond og premiefondet.
 § 8c-10 annet ledd skal lyde:
 Tilleggsavsetninger, pensjonistenes overskuddsfond og premiefond skal etter overføringen fortsatt være en del av pensjonsordningens midler og anvendes etter ellers gjeldende regler.
-§ 8a. -20. (kursreguleringsfond)
+§ 8a-20. (kursreguleringsfond)
 
-§ 8a. -21. (erstatningsavsetning)
+§ 8a-21. (erstatningsavsetning)
 
-§ 8a. -22. (risikoutjevningsfond)
+§ 8a-22. (risikoutjevningsfond)
 
 II
 

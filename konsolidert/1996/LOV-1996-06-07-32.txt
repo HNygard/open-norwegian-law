@@ -8,11 +8,10 @@ Endringslover: LOV-2001-06-15-68, LOV-2011-08-26-40, LOV-2012-06-08-30, LOV-2015
 
 Lov om gravplasser, kremasjon og gravferd (gravferdsloven).
 
-IKKE FULLSTENDIG: 4 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 3 endringer er ikke satt inn:
   LOV-2011-08-26-40: Uttrykket «kirkegård» endres til «gravplass» i: (not understood)
   LOV-2020-04-24-31: Lovens tittel skal lyde: (more text than the heading)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2023-06-16-40: Noverande § 23 a blir § 27. (there is a § 27 already)
 
 Ot.prp.nr.64 (1994–1995), Innst.O.nr.46 (1995–1996), Besl.O.nr.49 (1995–1996) Odels- og lagtingsvedtak hhv. 21. og 26. mars 1996. Fremmet av Kirke-, utdannings- og forskningsdepartementet.
 Følgende lov oppheves:
@@ -138,18 +137,12 @@ Gravplassmyndigheten, kommunen, statsforvalteren og eiere av godkjente krematori
 Lokal gravplassmyndighet, krematorium eller i særlige tilfeller annen virksomhet med oppgaver etter loven, skal skaffe til veie opplysninger og gi slik uttalelse som departementet ber om.
 Arkivlova gjelder for gravplassmyndighetens og krematoriets oppgaver etter loven her.
 
-§ 23 a. Krigsgraver
-Graver for utenlandske soldater og krigsfanger (krigsgraver) fra første og andre verdenskrig skal være fredet uten tidsbegrensning, holdes i hevd og forvaltes med den verdighet som deres egenart tilsier.
-Departementet kan gi nærmere regler om forvaltning og vedlikehold av krigsgraver, krigsgravplasser og krigsminnesmerker.
-[usikker: LOV-2023-06-16-40]
-
 § 24. Klageadgang
 Enkeltvedtak som er truffet av gravplassmyndigheten eller kommunen etter loven eller etter regler i medhold av loven, kan påklages til fylkesmannen.
 Enkeltvedtak som er truffet av fylkesmannen etter loven eller etter regler i medhold av loven, kan påklages til departementet.
 
 § 25. Digital gravferdsmelding
 Statsforvalteren kan legge til rette for at etterlattes oppgaver og valg etter loven her, samt valg om gjennomføring av gravferdsseremoni, kan løses digitalt. Departementet kan gi forskrift om digital gravferdsmelding, bruk av infrastruktur og innhenting av opplysninger på vegne av brukeren.
-Noverande § 25 blir § 28.
 
 § 26. Behandling av personopplysninger mv.
 Gravplassmyndigheten, godkjente krematorier, statsforvalteren og kommunen kan behandle personopplysninger, også personopplysninger som nevnt i personvernforordningen artikkel 9, når dette er nødvendig for å utøve myndighet eller utføre andre oppgaver etter loven her eller for å ivareta etterlattes valg av tros- eller livssynssamfunn til å gjennomføre gravferdsseremonien. Departementet kan gi forskrift om behandlingen, blant annet om formålet med behandlingen, behandlingsansvar, hvilke personopplysninger som kan behandles, hvem det kan behandles personopplysninger om, bruk av automatiserte avgjørelser, og om adgangen til viderebehandling, retting og sletting.
@@ -158,17 +151,26 @@ Så langt det er nødvendig for å utøve myndighet eller utføre andre oppgaver
   b) hvilke private virksomheter som er omfattet av delingsadgangen etter første punktum
   c) at enkelte opplysninger ikke skal kunne deles etter første punktum
   d) vilkår for deling av opplysninger etter første punktum.
-Noverande § 26 a blir ny § 29.
-Noverande §§ 26, 27 og 28 blir nye §§ 30 til 32.
 
-§ 26 a. Forsøk
+§ 27. Krigsgraver
+Graver for utenlandske soldater og krigsfanger (krigsgraver) fra første og andre verdenskrig skal være fredet uten tidsbegrensning, holdes i hevd og forvaltes med den verdighet som deres egenart tilsier.
+Departementet kan gi nærmere regler om forvaltning og vedlikehold av krigsgraver, krigsgravplasser og krigsminnesmerker.
+
+§ 28. Registerføring.
+Det skal for hvert krematorium føres register over avdøde som blir kremert.
+For kirkegårdene skal det føres register over gravlagte med nødvendige opplysninger om ansvarlige eller fester til den enkelte grav.
+Nærmere regler om registerføringen gis av departementet.
+
+§ 29. Forsøk
 Departementet kan etter søknad fra en gravplassmyndighet gi forskrift som tillater tidsbegrensede avvik fra regler gitt i eller i medhold av loven her. Forsøket kan ikke stride mot § 1 første ledd eller mot hensynet til gravplassenes orden og verdighet.
 
-§ 27. Svalbard.
-Loven gjelder ikke for Svalbard.
-[usikker: LOV-2023-06-16-40]
+§ 30. Utfyllende forskrifter.
+Departementet kan gi forskrifter til gjennomføring og utfylling av bestemmelsene i loven.
 
-§ 28. Ikrafttredelse og opphevelse av andre lover m.v.
+§ 31. Svalbard.
+Loven gjelder ikke for Svalbard.
+
+§ 32. Ikrafttredelse og opphevelse av andre lover m.v.
 Loven trer i kraft fra den tid Kongen bestemmer.
 Fra den tid loven trer i kraft, oppheves:
   1) Lov 3. august 1897 nr 1 om Kirker og Kirkegaarde §§ 33-43 og

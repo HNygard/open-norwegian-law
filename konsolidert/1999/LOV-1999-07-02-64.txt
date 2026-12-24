@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-21-127, LOV-2001-05-18-24, LOV-2001-06-15-93, LOV-200
 
 Lov om helsepersonell m.v. (helsepersonelloven).
 
-IKKE FULLSTENDIG: 44 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
   LOV-2000-12-21-127: § 48 andre ledd bokstav c) oppheves. (a move in § 48 was not understood)
   LOV-2000-12-21-127: § 48 andre ledd skal lyde: (a move in § 48 was not understood)
   LOV-2000-12-21-127: § 77 andre ledd nr. 5 oppheves. (§ 77 has text between its ledd)
@@ -40,7 +40,6 @@ IKKE FULLSTENDIG: 44 endringer er ikke satt inn:
   LOV-2016-06-17-49: I lov 2. juli 1999 nr. 64 om helsepersonell m.v. skal § 20 a lyde: (no § 20a)
   LOV-2017-06-21-90: I lov 2. juli 1999 nr. 64 om helsepersonell m.v. skal § 12 andre ledd første punktum lyde: (an earlier change of § 12 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2021-06-18-97: 13. I lov 2. juli 1999 nr. 64 om helsepersonell m.v. skal § 33 lyde: (1 places, no text)
   LOV-2021-06-18-122: § 67 a første ledd annet punktum skal lyde: (no § 67a)
   LOV-2022-03-25-14: § 48 første ledd skal lyde: (an earlier change of § 48 was left out)
   LOV-2022-05-20-29: § 59 andre ledd skal lyde: (an earlier change of § 59 was left out)
@@ -50,8 +49,7 @@ IKKE FULLSTENDIG: 44 endringer er ikke satt inn:
   LOV-2023-03-03-2: § 20 a første ledd skal lyde: (no § 20a)
   LOV-2023-12-20-110: I lov 2. juli 1999 nr. 64 om helsepersonell mv. skal § 12 tredje ledd første punktum lyde: (an earlier change of § 12 was left out)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
-  LOV-2026-01-23-1: Ny § 29 b skal lyde: (there is a § 29b already)
-  LOV-2026-01-23-1: § 33 andre ledd skal lyde: (an earlier change of § 33 was left out)
+  LOV-2025-06-20-71: § 29 b skal lyde: (no § 29b)
   LOV-2026-01-23-1: § 32 første ledd og andre ledd første punktum skal lyde: (several kinds of places)
 
 Ot.prp.nr.13 (1998–1999), Innst.O.nr.58 (1998–1999), Besl.O.nr.64 (1998–1999). Odels- og lagtingsvedtak hhv. 22. og 27. april 1999. Fremmet av Sosial- og helsedepartementet.
@@ -280,10 +278,9 @@ Taushetsplikt er heller ikke til hinder for at ledelsen i en annen virksomhet f�
 Opplysninger som tilgjengeliggjøres etter første og andre ledd, skal være relevante og nødvendige for det aktuelle formålet. Personidentifikasjon skal ikke skje i større utstrekning enn det som er nødvendig for å ivareta formålet. Opplysningene skal så langt det er mulig, tilgjengeliggjøres uten at pasientens navn eller fødselsnummer fremgår.
 [usikker: LOV-2015-04-24-22, LOV-2015-06-19-65]
 
-§ 29 b. Deltakende observasjon
-Departementet kan etter søknad bestemme at lovbestemt taushetsplikt ikke skal være til hinder for deltakende observasjon av helsepersonells yrkesutøvelse. Vilkårene i § 29 gjelder tilsvarende.
-Myndigheten etter første ledd kan delegeres til underordnet forvaltningsorgan eller legges til den regionale komiteen for medisinsk og helsefaglig forskningsetikk.
-[usikker: LOV-2026-01-23-1]
+§ 29 b. Opplysninger som sakkyndig
+Taushetsplikt er ikke til hinder for at helsepersonell som opptrer som sakkyndig gir opplysninger til oppdragsgiveren, dersom opplysningene er mottatt under utførelse av oppdraget og har betydning for dette.
+Den som opptrer som sakkyndig, skal gjøre pasienten oppmerksom på oppdraget og hva dette innebærer.
 
 § 29 c. Opplysninger til arbeidsgiver
 Departementet kan gi forskrift om adgangen til å gi opplysninger om en arbeidstakers helseforhold videre til arbeidsgiveren, i den grad opplysningene gjelder arbeidstakerens skikkethet til et bestemt arbeid eller oppdrag.
@@ -327,15 +324,15 @@ I helseinstitusjoner skal det utpekes en person som skal ha ansvaret for utlever
 [usikker: LOV-2026-01-23-1]
 
 § 33. Opplysningsplikt til barnevernet
-Den som yter helsehjelp, skal i sitt arbeid være oppmerksom på forhold som kan føre til tiltak fra barneverntjenesten.
-Helsepersonell skal uten hinder av taushetsplikt etter § 21 melde fra til barneverntjenesten uten ugrunnet opphold
+Den som yter helsehjelp, skal i sitt arbeid være oppmerksom på forhold som kan føre til tiltak fra barnevernstjenesten.
+Helsepersonell skal uten hinder av taushetsplikt melde fra til barnevernstjenesten uten ugrunnet opphold
   a) når det er grunn til å tro at et barn blir eller vil bli mishandlet, utsatt for alvorlige mangler ved den daglige omsorgen eller annen alvorlig omsorgssvikt,
-  b) når det er grunn til å tro at et barn har en livstruende eller annen alvorlig sykdom eller skade og ikke kommer til undersøkelse eller behandling, eller at et barn med nedsatt funksjonsevne eller et spesielt hjelpetrengende barn ikke får dekket sitt særlige behov for behandling eller opplæring,
-  c) når et barn viser alvorlige atferdsvansker i form av alvorlig eller gjentatt kriminalitet, misbruk av rusmidler eller en annen form for utpreget normløs atferd,
-  d) når det er grunn til å tro at et barn blir eller vil bli utnyttet til menneskehandel.
-Helsepersonell plikter også å gi opplysninger etter pålegg i samsvar med barnevernloven § 6-4.
-I helseinstitusjoner skal det utpekes en person som skal ha ansvaret for videreformidling av opplysninger etter annet og tredje ledd. Denne personen skal uten ugrunnet opphold gi melder tilbakemelding på om melding etter annet ledd er videreformidlet. Dersom meldingen ikke er videreformidlet, skal det begrunnes. Melder har fortsatt et ansvar for å melde, dersom melder mener at vilkårene etter annet ledd er oppfylt. Personen som har ansvaret for videreformidling av opplysningene skal også påse at barneverntjenestens tilbakemeldinger etter barnevernloven § 6-7 a, uten ugrunnet opphold videreformidles til melder.
-[usikker: LOV-2021-06-18-97, LOV-2026-01-23-1]
+  b) når det er grunn til å tro at et barn har en livstruende eller annen alvorlig sykdom eller skade og ikke kommer til undersøkelse eller behandling,
+  c) når det er grunn til å tro at et barn med nedsatt funksjonsevne eller et spesielt hjelpetrengende barn ikke får dekket sitt særlige behov for behandling eller opplæring,
+  d) når et barn har vist alvorlige atferdsvansker ved å begå alvorlige eller gjentatte lovbrudd, ved problematisk bruk av rusmidler, eller ved å ha vist annen form for utpreget normløs atferd,
+  e) når det er grunn til å tro at et barn blir eller vil bli utnyttet til menneskehandel.
+Helsepersonell plikter også å gi opplysninger etter pålegg i samsvar med barnevernsloven § 13-4.
+I helseinstitusjoner skal det utpekes en person som skal ha ansvaret for videreformidling av opplysninger etter annet og tredje ledd. Denne personen skal uten ugrunnet opphold gi melder tilbakemelding på om melding etter annet ledd er videreformidlet. Dersom meldingen ikke er videreformidlet, skal det begrunnes. Melder har fortsatt et ansvar for å melde, dersom melder mener at vilkårene etter annet ledd er oppfylt. Personen som har ansvaret for videreformidling av opplysningene skal også påse at barnevernstjenestens tilbakemeldinger etter barnevernsloven § 13-3, uten ugrunnet opphold videreformidles til melder.
 
 § 34. Plikt til å gi opplysninger i forbindelse med førerkort og sertifikat
 Lege, psykolog eller optiker som finner at en pasient med førerkort for motorvogn eller sertifikat for luftfartøy eller som arbeider som flygeleder, ikke oppfyller de helsemessige kravene som stilles, skal gjøre pasienten oppmerksom på at det er forbudt å føre motorvogn eller luftfartøy eller være i tjeneste som flygeleder så lenge disse kravene ikke er oppfylt. Dersom pasientens helsetilstand antas ikke å være kortvarig, skal helsepersonell som nevnt gi melding til offentlige myndigheter.

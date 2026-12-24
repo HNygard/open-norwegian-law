@@ -217,4 +217,7 @@ Statens innkrevingssentral kan sammenstille innhentede personopplysninger når d
 Statens innkrevingssentral kan treffe avgjørelser som utelukkende er basert på automatisert behandling. Behandlingen må sikre partens krav til forsvarlig saksbehandling og være forenlig med retten til vern av personopplysninger. Avgjørelsen kan ikke bygge på skjønnsmessige vilkår i lov eller forskrift, med mindre avgjørelsen er utvilsom. Den registrerte har rett til manuell overprøving av avgjørelsen.
 Statens innkrevingssentral kan benytte særlige kategorier av personopplysninger som nevnt i personvernforordningen artikkel 9 og 10, ved sammenstilling, profilering og automatiserte avgjørelser.
 Departementet kan gi forskrift om sammenstilling, profilering og automatiserte avgjørelser, blant annet om formålet med behandlingen, hvilke personopplysninger som kan behandles og hvem det kan behandles personopplysninger om.
-Nåværende § 6 a blir ny § 6 b.
+
+§ 6 b. Bruk av personopplysninger ved utvikling og testing av IT-systemer
+Statens innkrevingssentral kan behandle innhentede personopplysninger for å utvikle og teste IT-systemer dersom det vil være umulig eller uforholdsmessig vanskelig å oppnå formålet ved å bruke anonyme eller fiktive opplysninger.
+Departementet kan i forskrift gi nærmere regler om behandling etter første ledd.

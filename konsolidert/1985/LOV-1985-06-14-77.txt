@@ -8,7 +8,7 @@ Endringslover: LOV-1986-06-20-37, LOV-1987-06-05-25, LOV-1987-06-12-70, LOV-1989
 
 Lov om plan- og bygningslov.
 
-IKKE FULLSTENDIG: 211 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 212 endringer er ikke satt inn:
   LOV-1986-06-20-37: § 11-1 nr. 3 skal lyde: (§ 11-1 has 2 lists)
   LOV-1986-06-20-37: § 25 første ledd nr. 1 skal lyde: (§ 25 has text between its ledd)
   LOV-1986-06-20-37: § 27-2 nr. 3 første ledd, nytt sjette og sjuende punktum skal lyde: (ledd in § 27-2 nr 3)
@@ -41,7 +41,7 @@ IKKE FULLSTENDIG: 211 endringer er ikke satt inn:
   LOV-1986-06-20-37: § 25 tredje (siste) ledd oppheves. (not understood)
   LOV-1986-06-20-37: § 38 Overskriften skal lyde: (no heading in the text)
   LOV-1986-06-20-37: § 89 a nytt femte (siste) ledd skal lyde: (not understood)
-  LOV-1986-06-20-37: § 113. Overskriften skal lyde: (1 places, no text)
+  LOV-1986-06-20-37: § 113. Overskriften skal lyde: (more text than the heading)
   LOV-1986-06-20-37: I § 123 nr. 20 skal § 18 første ledd lyde: (several kinds of places)
   LOV-1987-06-05-25: § 10-4 nr. 5 oppheves. (§ 10-4 has 3 lists)
   LOV-1987-06-05-25: §§ 10-2, 10-3 og 10-4, nr. 1, 2 og 3 oppheves. (not understood)
@@ -122,6 +122,7 @@ IKKE FULLSTENDIG: 211 endringer er ikke satt inn:
   LOV-1995-05-05-20: § 81 annet, tredje og fjerde ledd skal lyde: (an earlier change of § 81 was left out)
   LOV-1995-05-05-20: § 81 annet, tredje og fjerde ledd skal lyde: (an earlier change of § 81 was left out)
   LOV-1995-05-05-20: § 81 annet, tredje og fjerde ledd skal lyde: (an earlier change of § 81 was left out)
+  LOV-1995-05-05-20: § 86 siste punktum oppheves. (an earlier change of § 86 was left out)
   LOV-1995-05-05-20: § 88 første punktum skal lyde: (an earlier change of § 88 was left out)
   LOV-1995-05-05-20: § 89 første ledd skal lyde: (an earlier change of § 89 was left out)
   LOV-1995-05-05-20: § 89 a tredje ledd nr. 3 og 4 skal lyde: (an earlier change of § 89a was left out)
@@ -945,12 +946,11 @@ Midlertidige eller transportable bygninger, konstruksjoner eller anlegg må ikke
 Plassering av bygninger, konstruksjoner eller anlegg skal på forhånd meldes til kommunen. Midlertidige eller transportable bygninger, konstruksjoner eller anlegg må ikke plasseres for et lengre tidsrom enn 4 måneder uten at kommunen på forhånd har gitt samtykke, og skal straks fjernes når tiden er utløpt, eller, hvis samtykke er gitt på ubestemt tid, når kommunen krever det.
 Ved vedtekt kan bestemmes at midlertidige eller transportable bygninger, konstruksjoner eller anlegg ikke kan plasseres innenfor bestemte deler av kommunens område, eller at de bare skal kunne plasseres på nærmere fastsatte vilkår.
 Departementet kan ved forskrift bestemme at annet og tredje ledd ikke skal gjelde for nærmere angitte midlertidige eller transportable bygninger, konstruksjoner eller anlegg.
-§ 86 siste punktum oppheves.
 [usikker: LOV-1993-06-11-85]
 
 § 86. Hemmelige militære anlegg
 Når område, anlegg eller byggverk er erklært hemmelig i medhold av lovgivning om forsvarshemmeligheter, påhviler det vedkommende militære myndighet å se til at de bestemmelser som er gitt i denne lov, vedtekt eller forskrift blir holdt. Tillatelse etter § 93 kreves ikke, og kontroll ved bygningsrådet finner ikke sted, unntatt for avløp og atkomst.
-[usikker: LOV-1993-06-11-85]
+[usikker: LOV-1993-06-11-85, LOV-1995-05-05-20]
 
 § 86 a. Mindre tiltak på bebygd eiendom
 Mindre tiltak på bebygd eiendom kan utføres uten tillatelse etter § 93 dersom
@@ -1036,10 +1036,8 @@ Tiltak etter § 93 annet ledd skal utføres i samsvar med krav som følger av be
 Plan- og bygningsmyndighetene kan kontrollere byggverk som ikke er underlagt kontroll etter § 97 og arealer, for å påse at det ikke foreligger ulovlig bruk eller andre ulovlige forhold etter denne lov, som kan medføre fare eller vesentlig ulempe for person eller eiendom. Kontroll kan likevel bare foretas der det er grunn til å anta at det foreligger forhold som nevnt, eller det skal vurderes tiltak etter § 89.
 Enhver som disponerer byggverk, areal eller aktuell del av det plikter å gi vedkommende myndighet nødvendige opplysninger og adgang til å foreta nødvendige undersøkelser.
 Eier skal gjøres oppmerksom på ulovlige forhold som nevnt i første ledd. Plan- og bygningsmyndighetene kan gi eier skriftlig pålegg om rettelse innen en fastsatt frist, og kan i særlige tilfelle helt eller delvis forby bruk av byggverk eller areal inntil de ulovlige forhold er rettet.
-Overskriften til kapittel XVI skal lyde:
-Kap. XVI. Saksbehandling, ansvar og kontroll.
 
-Kap. XVI Byggetillatelse og kontroll med byggearbeid
+Kap. XVI. Saksbehandling, ansvar og kontroll.
 
 § 93. Tiltak som krever søknad og tillatelse
 Følgende tiltak, på eller i grunnen, i vassdrag eller i sjøområder, må ikke utføres uten at søknad, og eventuelt søknad om dispensasjon, på forhånd er sendt kommunen, og den deretter har gitt tillatelse:
