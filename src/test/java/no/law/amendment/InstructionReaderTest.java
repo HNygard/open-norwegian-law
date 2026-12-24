@@ -304,6 +304,8 @@ public class InstructionReaderTest {
 
     @Test
     void words() {
+        assertReads("I § 37 bokstav i erstattes «samtykket til» med «samtykket i».",
+                "replace_words § 37/bokstav i: «samtykket til» -> «samtykket i»");
         assertReads("§ 4-1 tredje ledd, «handelsregisteret» erstattes med «Foretaksregisteret»",
                 "replace_words § 4-1/ledd 3: «handelsregisteret» -> «Foretaksregisteret»");
         assertReads("I § 5 endres ordet «helserådet» til «styret».",

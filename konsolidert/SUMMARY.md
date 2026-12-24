@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 221
   - Ikke fullstendige: 628
 - Uten endringer funnet: 4182
-- Endringer satt inn: 24740
-- Endringer utelatt: 9742
+- Endringer satt inn: 24745
+- Endringer utelatt: 9737
 
 ## Per år
 
@@ -74,9 +74,9 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall | Eksempler |
 |---|---:|---|
-| an earlier change of § X was left out | 3507 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
+| an earlier change of § X was left out | 3504 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | no § X | 1727 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1984-06-08-58 |
-| not understood | 1246 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
+| not understood | 1244 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | listed as changed, but no change was read | 709 | LOV-1982-03-26-3, LOV-1982-05-21-25, LOV-1982-05-21-29 |
 | § X has no ledd N | 478 | LOV-1984-06-08-58, LOV-1984-06-08-59, LOV-1985-05-24-28 |
 | ledd N became M, not K | 396 | LOV-1982-11-19-66, LOV-1984-06-08-58, LOV-1985-05-24-28 |
@@ -171,7 +171,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | Endringsinnledning | 130 | LOV-1982-12-17-86, LOV-1984-06-08-58, LOV-1985-06-14-77 |
 | Ledd | 109 | LOV-1982-11-19-66, LOV-1984-06-08-55, LOV-1984-06-08-58 |
 | Overskrift eller tittel | 109 | LOV-1982-05-21-25, LOV-1984-06-08-51, LOV-1988-06-10-40 |
-| Sitat eller ordbytte | 108 | LOV-1984-06-08-51, LOV-1984-06-08-58, LOV-1984-06-08-59 |
+| Sitat eller ordbytte | 106 | LOV-1984-06-08-51, LOV-1984-06-08-58, LOV-1984-06-08-59 |
 | Kapittel | 90 | LOV-1985-06-14-77, LOV-1985-06-21-82, LOV-1988-06-10-40 |
 | Bokstav | 62 | LOV-1985-06-14-61, LOV-1985-06-14-73, LOV-1985-06-21-82 |
 | Punktum | 56 | LOV-1985-04-26-21, LOV-1985-06-14-73, LOV-1985-06-21-78 |
