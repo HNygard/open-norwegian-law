@@ -3,6 +3,7 @@ package no.law.text;
 import org.junit.jupiter.api.Test;
 
 import java.util.Arrays;
+import java.util.List;
 import java.util.stream.Collectors;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -39,6 +40,27 @@ public class LawPageTest {
         assertEquals(Arrays.asList("Kapittel 1. Først 0 null", "I. Del 1 Kapittel 1. Først", "Kapittel 2. Sist 0 null"), law.chapters.stream()
                 .map(c -> c.name + " " + c.provisions.size() + " " + (c.parent == null ? null : c.parent.name)).collect(Collectors.toList()));
         assertEquals("Tekst.", law.chapters.get(2).texts.get(0).text);
+    }
+
+    /** § 16-2 of LOV-2015-04-10-17: "(3) ... a) ... b) ..." and then a closing sentence of (3). It is not ledd 4. */
+    @Test
+    void paragraphWithoutNumberAfterTheListOfANumberedLedd() {
+        String list = "<table class='listeItem' data-level='1'><tr><td class='listeitemNummer'>a)</td><td>formålet er kontroll</td></tr></table>";
+        String closing = "<p class='morTag_a avsnitt'>Det kan bare skje etter vedtak.</p>";
+        assertEquals(Arrays.asList("1", "2 +"), ledd(numbered(1) + numbered(2) + list + closing));
+        assertEquals(Arrays.asList("1 +", "2"), ledd(numbered(1) + list + closing + numbered(2)));
+        assertEquals(Arrays.asList("1", "null", "3"), ledd(numbered(1) + list + closing + numbered(3)));
+        assertEquals(Arrays.asList("1", "2", "null"), ledd(numbered(1) + numbered(2) + closing));
+        assertEquals(Arrays.asList("1", "null", "null", "2"), ledd(numbered(1) + list + closing + closing + numbered(2)));
+    }
+
+    private static String numbered(int number) {
+        return "<table class='numeral'><tr><td><span class='avsnittNummer'>(" + number + ")</span> Ledd " + number + "</td></tr></table>";
+    }
+
+    /** The number of each ledd, and + when it goes on after its list. */
+    private static List<String> ledd(String content) {
+        return law(provision(content)).provision("5").ledd.stream().map(l -> l.marker + (l.after == null ? "" : " +")).collect(Collectors.toList());
     }
 
     @Test
