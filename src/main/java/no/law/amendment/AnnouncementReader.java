@@ -41,8 +41,9 @@ public class AnnouncementReader {
     private static final String INSTRUCTION = "\\b(?:skal lyde|skal lyda|skal heite|skal ha følgende|oppheves|vert oppheva|blir oppheva"
             + "|(?:blir|vert) .{0,60}sletta|slettast|opphevast|utgår|går ut|endres|endrast|vert endra|blir endra|tilføyes|tilføyast|blir ny|vert ny|erstattes|føyes)\\b";
     private static final Pattern LIKE_INSTRUCTION = pattern(INSTRUCTION + "|\\blyd[ea]\\b.{0,20}:$");
-    private static final Pattern STARTS_LIKE_INSTRUCTION = Pattern.compile("^(?:I\\s|§|Ny|Nå|Gjeld|No|Kap|Overskr|Endring)");
-    private static final Pattern MOVE = pattern("^(?:§[^.]{1,60})?(?:nåværende|noverande|nåverende|någjeldende|någjeldande|gjeldende)"
+    private static final Pattern STARTS_LIKE_INSTRUCTION = Pattern.compile("^(?:I\\s|§|Ny|Nå|Gjeld|No|Tidl|Kap|Overskr|Endring)");
+    private static final Pattern MOVE = pattern("^(?:§[^.]{1,60})?(?:nåværende|noverande|nåverende|noværande|någjeldende|någjeldande|gjeldende"
+            + "|(?:tidligere|tidlegare)(?=\\s+(?:§|nr|bokstav|kap|" + Token.ANY_ORDINAL + ")))"
             + "\\s.{2,200}\\s(?:blir|vert|flytt\\w+)\\s"
             + "|^I\\s+(?:ny\\w*\\s+)?(?:del|avsnitt)\\s+\\w+\\s+(?:blir|vert)\\s");
     /** "I ny del 8 blir nåværende kapittel 15 til 17 nytt kapittel 19 til 21." */

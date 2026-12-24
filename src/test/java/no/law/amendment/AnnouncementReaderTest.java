@@ -509,6 +509,17 @@ public class AnnouncementReaderTest {
         assertEquals(1, a.inForce.size());
     }
 
+    @Test
+    void earlierIsThePresentOne() {
+        assertAmendments(changes("! § 5 nytt andre ledd skal lyde:", "Ny.", "Tidlegare andre og tredje ledd blir nytt tredje og fjerde ledd."),
+                "LOV-1990-02-01-7: insert § 5/ledd 2", "LOV-1990-02-01-7: renumber § 5/ledd 2 -> § 5/ledd 3", "LOV-1990-02-01-7: renumber § 5/ledd 3 -> § 5/ledd 4");
+        assertAmendments(changes("! § 5 nytt andre ledd skal lyde:", "Ny.", "Tidligere annet ledd blir nytt tredje ledd."),
+                "LOV-1990-02-01-7: insert § 5/ledd 2", "LOV-1990-02-01-7: renumber § 5/ledd 2 -> § 5/ledd 3");
+        assertAmendments(changes("! § 5 nytt andre ledd skal lyde:", "Ny.", "Noværande § 5 andre ledd blir nytt tredje ledd."),
+                "LOV-1990-02-01-7: insert § 5/ledd 2", "LOV-1990-02-01-7: renumber § 5/ledd 2 -> § 5/ledd 3");
+        assertAmendments(changes("! § 5 nytt andre ledd skal lyde:", "Tidligere bestemmelser blir gjeldende i andre ledd."), "LOV-1990-02-01-7: insert § 5/ledd 2");
+    }
+
     /** The places stand on the line, on the next one, one on each line, or in a list. */
     @Test
     void wordsReplacedInTheFollowingPlaces() {
