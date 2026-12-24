@@ -10,7 +10,7 @@ Lov om valg til Stortinget, fylkesting og kommunestyrer (valgloven)
 
 OPPHEVET ved LOV-2023-06-16-62
 
-IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
   LOV-2003-01-10-4: § 7-2 andre og tredje ledd skal lyde: (§ 7-2 has no ledd 3)
   LOV-2003-01-10-4: § 7-2 andre og tredje ledd skal lyde: (§ 7-2 has no ledd 3)
   LOV-2003-06-20-46: § 7-2 nytt første ledd skal lyde: (an earlier change of § 7-2 was left out)
@@ -21,19 +21,13 @@ IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
   LOV-2003-12-12-113: § 3-3 (3) ny bokstav c skal lyde: (not understood)
   LOV-2005-04-15-18: § 7-2 første ledd tredje punktum skal lyde: (an earlier change of § 7-2 was left out)
   LOV-2005-04-15-18: § 7-2 tredje ledd femte punktum skal lyde: (an earlier change of § 7-2 was left out)
-  LOV-2005-04-15-18: § 9-5 femte ledd blir oppheva. (ledd 6 became 6, not 5)
-  LOV-2005-04-15-18: § 9-5 sjette ledd blir nytt femte ledd og skal lyde: (ledd 6 became 6, not 5)
-  LOV-2005-04-15-18: § 9-5 sjette ledd blir nytt femte ledd og skal lyde: (ledd 6 became 6, not 5)
   LOV-2005-06-17-102: Loven gjelder fra den tid Kongen bestemmer. Fra samme tid oppheves kapittel 5 i lov 28. juni 2002 nr. 57 om valg til Stortinget, fylkesting og kommunestyrer (valgloven). (which part is repealed?)
-  LOV-2007-05-11-16: § 9-5 andre ledd andre punktum skal lyde: (an earlier change of § 9-5 was left out)
-  LOV-2011-05-13-14: § 9-5 nytt sjette ledd skal lyde: (an earlier change of § 9-5 was left out)
   LOV-2011-05-13-14: § 2-7 (2) skal lyde: (not understood)
   LOV-2015-06-19-71: § 3-3 tredje ledd skal lyde: (an earlier change of § 3-3 was left out)
   LOV-2015-06-19-71: § 9-3 første ledd andre punktum skal lyde: (§ 9-3 ledd 1 has no punktum 2)
   LOV-2018-06-15-39: § 9-3 fjerde ledd andre punktum skal lyde: (an earlier change of § 9-3 was left out)
   LOV-2018-06-15-39: § 6-6 fjerde ledd skal lyde: (1 places, 2 texts)
   LOV-2018-06-22-83: § 3-3 tredje ledd skal lyde: (an earlier change of § 3-3 was left out)
-  LOV-2021-03-12-8: § 9-5 femte ledd skal lyde: (an earlier change of § 9-5 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2022-06-17-66: Ny § 6-3 a skal lyde: (there is a § 6-3a already)
   LOV-2022-06-17-66: § 9-3 andre ledd skal lyde: (an earlier change of § 9-3 was left out)
@@ -389,12 +383,11 @@ Stemmestyrets leder eller nestleder kan om nødvendig bortvise den som opptrer i
 
 § 9-5. Stemmegivning i valglokalet
 Når valgtinget åpner skal velgere som er innført i manntallet i kommunen gis adgang til å avgi stemme etter hvert som de møter frem.
-Stemmestyret setter et kryss i manntallet ved velgerens navn. Stemmestyret kan kreve at en ukjent velger legitimerer seg.
+Stemmestyret setter et kryss i manntallet ved velgerens navn. Velger som er ukjent for stemmemottaker, skal legitimere seg.
 Velgeren skal i enerom og usett brette sammen stemmeseddelen slik at det ikke er synlig hvilken valgliste velgeren stemmer på. Velgeren leverer stemmeseddelen til stemmestyret, som stempler den med et offisielt stempel. Velgeren legger selv stemmeseddelen ned i en urne.
 Velgere som ikke er innført i vedkommende del av manntallet, skal ikke legge stemmeseddelen i urnen. Etter at stemmeseddelen er blitt stemplet, skal velgeren selv legge den i en stemmeseddelkonvolutt og gi denne til stemmestyret. Stemmestyret legger stemmeseddelkonvolutten i en omslagskonvolutt, kleber den igjen og påfører den velgerens navn, bostedsadresse og fødselsdato.
-Finner stemmestyret grunn til å anta at velgeren lider av alvorlig sjelelig svekkelse eller nedsatt bevissthet, skal en forholde seg som beskrevet i fjerde ledd. I tillegg skal stemmestyret påføre omslagskonvolutten en begrunnelse for hvorfor stemmegivningen er lagt til side, og om avgjørelsen er enstemmig. Valgstyret avgjør om stemmegivningen skal godkjennes.
-Velger som har behov for det, kan selv be stemmestyret om å få nødvendig hjelp ved stemmegivningen. Velgeren peker selv ut en hjelper blant de personer som er tilstede i valglokalet. Stemmestyret skal gjøre hjelperen oppmerksom på at vedkommende har taushetsplikt.
-[usikker: LOV-2005-04-15-18, LOV-2007-05-11-16, LOV-2011-05-13-14, LOV-2021-03-12-8]
+En velger som på grunn av psykisk eller fysisk funksjonsnedsettelse ikke kan stemme alene, kan etter eget ønske få hjelp av en stemmemottaker eller en annen person som velgeren selv peker ut. En stemmemottaker skal gjøre hjelperen oppmerksom på at vedkommende har taushetsplikt. Hvis et stemmestyremedlem eller en valgfunksjonær på valgtinget mener at velgeren ikke oppfyller kravene til å motta hjelp, avgjør stemmestyret om velgeren oppfyller kravene.
+Valgurner som brukes ved stemmegivningen på valgdagen skal være forseglet.
 
 § 9-5 a. Elektronisk avkryssing i manntallet på valgdagen
 Kommunene kan selv vedta å ta i bruk en ordning med elektronisk avkryssing i manntallet. § 9-5 fjerde ledd gjelder da ikke.

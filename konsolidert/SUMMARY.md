@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 222
   - Ikke fullstendige: 627
 - Uten endringer funnet: 4182
-- Endringer satt inn: 24755
-- Endringer utelatt: 9736
+- Endringer satt inn: 24827
+- Endringer utelatt: 9664
 
 ## Per år
 
@@ -74,12 +74,12 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall | Eksempler |
 |---|---:|---|
-| an earlier change of § X was left out | 3509 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
+| an earlier change of § X was left out | 3490 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | no § X | 1727 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1984-06-08-58 |
 | not understood | 1236 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | listed as changed, but no change was read | 709 | LOV-1982-03-26-3, LOV-1982-05-21-25, LOV-1982-05-21-29 |
-| § X has no ledd N | 480 | LOV-1984-06-08-58, LOV-1984-06-08-59, LOV-1985-05-24-28 |
-| ledd N became M, not K | 396 | LOV-1982-11-19-66, LOV-1984-06-08-58, LOV-1985-05-24-28 |
+| § X has no ledd N | 490 | LOV-1984-06-08-58, LOV-1984-06-08-59, LOV-1985-05-24-28 |
+| ledd N became M, not K | 331 | LOV-1982-11-19-66, LOV-1984-06-08-58, LOV-1985-05-24-28 |
 | N places, M texts | 192 | LOV-1982-11-19-66, LOV-1982-11-19-68, LOV-1982-12-17-86 |
 | a move in § X was not understood | 164 | LOV-1982-12-17-86, LOV-1984-06-08-51, LOV-1984-06-08-55 |
 | § X ledd N has no punktum N | 151 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
@@ -133,6 +133,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | a list in the middle of § X bokstav X | 2 | LOV-1985-06-14-77, LOV-2020-05-26-52 |
 | a wanted, N given | 2 | LOV-1994-08-05-55, LOV-1997-02-28-19 |
 | h wanted, h, i given | 2 | LOV-2016-05-27-14, LOV-2018-06-01-23 |
+| ledd N became N: old or new number? | 2 | LOV-1997-06-13-55 |
 | ledd in § X nr N | 2 | LOV-1985-06-14-77 |
 | the §§ change places | 2 | LOV-2000-03-24-16 |
 | words in innledning | 2 | LOV-1997-02-28-19, LOV-2002-03-08-4 |

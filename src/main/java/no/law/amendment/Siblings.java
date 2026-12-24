@@ -155,7 +155,12 @@ final class Siblings {
         for (Amendment amendment : amendments) {
             String at = resolve(LawEditor.last(amendment.operation.place).value);
             if (amendment.operation.action == Action.RENUMBER) {
-                moved.put(at, Provision.number(LawEditor.last(amendment.operation.to).value));
+                String destination = Provision.number(LawEditor.last(amendment.operation.to).value);
+                if (kind == Kind.LEDD && !destination.equals(moved.get(at))
+                        && (moved.containsKey(at) || moved.containsValue(destination))) {
+                    throw new CannotApply("conflicting ledd moves");
+                }
+                moved.put(at, destination);
             } else if (amendment.operation.action == Action.REPEAL) {
                 if (!old.containsKey(at)) {
                     throw missing(at);
@@ -166,6 +171,7 @@ final class Siblings {
         moved.keySet().stream().filter(at -> !old.containsKey(at)).findFirst().ifPresent(at -> {
             throw missing(at);
         });
+        Set<String> repealed = new HashSet<>(gone);
         boolean isCounted = kind == Kind.LEDD || kind == Kind.PUNKTUM || kind == Kind.STREKPUNKT;
         Map<String, Unit> texts = new LinkedHashMap<>();
         Set<String> replaced = new HashSet<>();
@@ -189,7 +195,43 @@ final class Siblings {
                 }
             }
         }
+        if (kind == Kind.LEDD) {
+            for (Amendment move : amendments) {
+                if (move.operation.action != Action.RENUMBER) continue;
+                String from = resolve(LawEditor.last(move.operation.place).value);
+                String to = moved.get(from);
+                if (!repealed.contains(to) || gone.contains(from) || !replaced.contains(to)) continue;
+                boolean rewritten = amendments.stream().anyMatch(a -> a.operation.action == Action.REPLACE
+                        && a.instruction.equals(move.instruction) && a.operation.place.equals(move.operation.to));
+                if (rewritten && texts.containsKey(to)) {
+                    old.put(from, texts.remove(to));
+                }
+            }
+        }
+        if (kind == Kind.LEDD) {
+            replaced.retainAll(texts.keySet());
+            checkPlaces(old.keySet(), moved, repealed, texts.keySet(), replaced);
+        }
         store.accept(isCounted ? byPosition(old, moved, gone, texts, replaced) : byNumber(old, moved, gone, texts));
+    }
+
+    /** A ledd with a new text, and no word about a move, must keep its number: else it may be the old or the new one. */
+    private void checkPlaces(Set<String> old, Map<String, String> moved, Set<String> repealed, Set<String> texts, Set<String> replaced) {
+        Set<String> inserted = new HashSet<>(texts);
+        inserted.removeAll(replaced);
+        int position = 1;
+        for (String at : old) {
+            if (repealed.contains(at)) {
+                continue;
+            }
+            while (inserted.contains(String.valueOf(position))) {
+                position++;
+            }
+            if (replaced.contains(at) && !moved.containsKey(at) && !moved.containsValue(at) && !at.equals(String.valueOf(position))) {
+                throw new CannotApply(kind.text + " " + at + " became " + position + ": old or new number?");
+            }
+            position++;
+        }
     }
 
     /** Bokstav and nr carry their own number. */

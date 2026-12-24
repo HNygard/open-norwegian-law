@@ -8,7 +8,7 @@ Endringslover: LOV-1986-06-20-37, LOV-1987-06-05-25, LOV-1987-06-12-70, LOV-1989
 
 Lov om plan- og bygningslov.
 
-IKKE FULLSTENDIG: 212 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 206 endringer er ikke satt inn:
   LOV-1986-06-20-37: § 11-1 nr. 3 skal lyde: (§ 11-1 has 2 lists)
   LOV-1986-06-20-37: § 25 første ledd nr. 1 skal lyde: (§ 25 has text between its ledd)
   LOV-1986-06-20-37: § 27-2 nr. 3 første ledd, nytt sjette og sjuende punktum skal lyde: (ledd in § 27-2 nr 3)
@@ -68,12 +68,6 @@ IKKE FULLSTENDIG: 212 endringer er ikke satt inn:
   LOV-1990-06-15-32: § 33-6 første ledd første punktum skal lyde: (no § 33-6)
   LOV-1990-06-29-50: Lov om produksjon, omforming, overføring, omsetning og fordeling av energi m.m. (energiloven). (listed as changed, but no change was read)
   LOV-1992-06-26-86: Lov om tvangsfullbyrdelse og midlertidig sikring (tvangsfullbyrdelsesloven). (listed as changed, but no change was read)
-  LOV-1993-06-11-85: § 10-1 første ledd skal lyde: (ledd 3 became 3, not 2)
-  LOV-1993-06-11-85: § 10-1 annet ledd oppheves. (ledd 3 became 3, not 2)
-  LOV-1993-06-11-85: § 10-1 tredje ledd blir nytt annet ledd, og skal lyde: (ledd 3 became 3, not 2)
-  LOV-1993-06-11-85: § 10-1 tredje ledd blir nytt annet ledd, og skal lyde: (ledd 3 became 3, not 2)
-  LOV-1993-06-11-85: § 10-1 fjerde og femte ledd oppheves. (ledd 3 became 3, not 2)
-  LOV-1993-06-11-85: § 10-1 fjerde og femte ledd oppheves. (ledd 3 became 3, not 2)
   LOV-1993-06-11-85: § 18 siste ledd siste punktum skal lyde: (an earlier change of § 18 was left out)
   LOV-1993-06-11-85: I § 27-2 nr. 1 erstattes «bygningsrådet» med «det faste utvalget for plansaker selv». (an earlier change of § 27-2 was left out)
   LOV-1993-06-11-85: § 27-2 nr. 2 siste punktum oppheves. (an earlier change of § 27-2 was left out)
@@ -288,12 +282,8 @@ Slike organer skal etter anmodning fra kommunen delta i rådgivende utvalg som k
 Etter at kommunen og vedkommende organ har uttalt seg, kan departementet frita fylkeskommunalt eller statlig organ fra å delta i slike samarbeidsutvalg.
 
 § 10-1. Bygningsråd
-I hver kommune skal det være et bygningsråd. Bygningsrådet skal utføre de gjøremål som er lagt til rådet i denne lov, forskrift og vedtekt, og føre tilsyn med at plan- og bygningslovgivningen holdes i kommunen. Kommunestyret kan legge andre gjøremål til bygningsrådet.
-Kommunestyret kan gi generelle retningslinjer for virksomheten.
-Bygningsrådet skal søke samarbeid med andre offentlige myndigheter som har interesser innenfor rådets arbeidsområde og innhente uttalelse i spørsmål som hører under vedkommende myndighets, saksområde.
-Ved vedtekt kan det også bestemmes at flere kommuner skal ha felles bygningsråd.
-Ved vedtekt, som er gyldig uten departementets stadfesting, kan kommunestyret, bestemme at et annet kommunalt utvalg skal tre i bygningsrådets sted ved behandling av saker angående fornyelse av tettbebyggelse. I tilfelle skal bestemmelsene i §§ 10-2 og 10-3 gjelde tilsvarende.
-[usikker: LOV-1993-06-11-85]
+Kommunen skal utføre de gjøremål som er lagt til den i denne lov, forskrift og vedtekt, og føre tilsyn med at plan- og bygningslovgivningen holdes i kommunen.
+Plan- og bygningsmyndighetene skal søke samarbeid med andre offentlige myndigheter som har interesse i saker etter plan- og bygningsloven og innhente uttalelse i spørsmål som hører under vedkommende myndighets saksområde.
 
 § 10-3. Valg av medlemmer til bygningsrådet
 Medlemmer med varamedlemmer velges for kommunevalgperioden. Valget foregår som forholdsvalg når noe medlem av kommunestyret krever det. I så. fall skal bestemmelsen i § 7 annet ledd i lov nr. 1 av 12. november 1954 om styret i herreds- og bykomunnene gjælde tilsvarende.

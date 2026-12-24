@@ -8,11 +8,7 @@ Endringslover: LOV-2000-12-15-97, LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-200
 
 Lov om foretakspensjon.
 
-IKKE FULLSTENDIG: 81 endringer er ikke satt inn:
-  LOV-2000-12-21-107: § 2-4 første ledd oppheves. (ledd 2 became 2, not 1)
-  LOV-2000-12-21-107: § 2-4 nåværende annet ledd blir første ledd og skal lyde: (ledd 2 became 2, not 1)
-  LOV-2000-12-21-107: § 2-4 nåværende annet ledd blir første ledd og skal lyde: (ledd 2 became 2, not 1)
-  LOV-2000-12-21-107: Nåværende tredje ledd blir annet ledd. (ledd 2 became 2, not 1)
+IKKE FULLSTENDIG: 76 endringer er ikke satt inn:
   LOV-2000-12-21-107: Nåværende § 4-3 blir § 4-2 og skal lyde: (the §§ change places)
   LOV-2000-12-21-107: Nåværende § 4-2 blir § 4-3. (the §§ change places)
   LOV-2000-12-21-107: Nåværende tredje ledd blir annet ledd og skal lyde: (ledd 3 became 4, not 2)
@@ -28,7 +24,6 @@ IKKE FULLSTENDIG: 81 endringer er ikke satt inn:
   LOV-2000-12-21-107: Kapittel 5 nytt nr. V skal omfatte § 5-13 og skal lyde: (not understood)
   LOV-2000-12-21-107: Kapittel 9 nytt nr. I skal omfatte §§ 9-2 til 9-5 og skal lyde: (not understood)
   LOV-2000-12-21-107: Kapittel 9 nytt nr. II skal omfatte §§ 9-6 til 9-8 og skal lyde: (not understood)
-  LOV-2001-06-15-40: § 2-4 første ledd første punktum skal lyde: (an earlier change of § 2-4 was left out)
   LOV-2001-06-15-40: § 4-2 annet ledd tredje punktum skal lyde: (an earlier change of § 4-2 was left out)
   LOV-2001-06-15-40: § 11-1 første og annet ledd skal lyde: (an earlier change of § 11-1 was left out)
   LOV-2001-06-15-40: § 11-1 første og annet ledd skal lyde: (an earlier change of § 11-1 was left out)
@@ -160,10 +155,9 @@ Ytelser opptjent etter pensjonsplanen skal være garantert av forsikringsselskap
 [usikker: LOV-2001-06-15-41, LOV-2010-12-17-83, LOV-2012-12-14-84]
 
 § 2-4. Styringsgruppe
-(1) Styret i en pensjonskasse forestår forvaltningen og praktiseringen av pensjonsordningen.
-(2) Foretak som har pensjonsforsikring som omfatter 15 eller flere medlemmer skal opprette en styringsgruppe for pensjonsordningen på minst tre personer. Minst en av personene skal velges av og blant medlemmene.
+Foretak som har pensjonsordning som omfatter 15 eller flere medlemmer eller har pensjonsordning med kollektivt investeringsvalg etter § 11-1 a, skal opprette en styringsgruppe for pensjonsordningen på minst tre personer. Minst en av personene skal velges av og blant medlemmene.
 (3) Styringsgruppen skal uttale seg om saker som gjelder forvaltningen og praktiseringen av pensjonsordningen. Regelverket skal behandles av styringsgruppen før det vedtas eller endres.
-[usikker: LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-2001-06-15-41]
+[usikker: LOV-2001-06-15-41]
 
 § 2-5. Livsforsikringsselskapets plikter
 (1) Et livsforsikringsselskap kan bare tegne «Foretakspensjonsordning med skattefordel» når forsikringsavtalen og pensjonsordningen er i samsvar med loven her med tilhørende forskrifter.
