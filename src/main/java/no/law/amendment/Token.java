@@ -41,7 +41,7 @@ final class Token {
         PARAGRAF("§{1,3}|paragraf(?:en|ene)?" + END),
         KAPITTEL("kap(?:ittel|itlet|ittelet|itla|itlene|\\.)?" + END),
         HEADING("(?:(?:paragraf|kapittel|kapitel)?overskrift(?:en|a|ene)?|lovens\\s+(?:tittel|navn)"
-                + "|lova\\s+sin\\s+tittel|tittel(?:en)?\\s+(?:på|til)\\s+lov(?:a|en)|tittelen)" + END),
+                + "|lovas\\s+tittel|lova\\s+sin\\s+tittel|tittel(?:en)?\\s+(?:på|til)\\s+lov(?:a|en)|tittelen)" + END),
         INTRO("(?:innledning(?:en|a)?|innleiing(?:a|en)?)" + END),
         NUMBER(NUMBER_PART + "(?:[-–‑]" + NUMBER_PART + ")*"),
         LEDD("(?:ledd(?:et|a|ene)?|lede[nt]|stykke)" + END),

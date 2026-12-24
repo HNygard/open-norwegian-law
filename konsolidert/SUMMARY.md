@@ -11,14 +11,14 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 - Lover konsolidert: 5031
 - Endringslover: 4132 (i endringslover/)
 - Andre lover: 899
-- Fullstendige: 4397
-- Ikke fullstendige: 634
+- Fullstendige: 4398
+- Ikke fullstendige: 633
 - Med endringer: 849
-  - Fullstendige: 215
-  - Ikke fullstendige: 634
+  - Fullstendige: 216
+  - Ikke fullstendige: 633
 - Uten endringer funnet: 4182
-- Endringer satt inn: 23033
-- Endringer utelatt: 10140
+- Endringer satt inn: 23037
+- Endringer utelatt: 10136
 
 ## Per år
 
@@ -36,7 +36,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | 1991 | 91 | 78 | 13 |
 | 1992 | 144 | 115 | 29 |
 | 1993 | 141 | 124 | 17 |
-| 1994 | 80 | 70 | 10 |
+| 1994 | 80 | 71 | 9 |
 | 1995 | 88 | 73 | 15 |
 | 1996 | 110 | 98 | 12 |
 | 1997 | 99 | 78 | 21 |
@@ -76,7 +76,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 |---|---:|---|
 | an earlier change of § X was left out | 3549 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | no § X | 1970 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1984-06-08-58 |
-| not understood | 1182 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
+| not understood | 1178 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | listed as changed, but no change was read | 740 | LOV-1982-03-26-3, LOV-1982-05-21-25, LOV-1982-05-21-29 |
 | § X has no ledd N | 504 | LOV-1982-12-17-86, LOV-1984-06-08-58, LOV-1984-06-08-59 |
 | ledd N became M, not K | 395 | LOV-1982-11-19-66, LOV-1984-06-08-58, LOV-1985-05-24-28 |
@@ -163,7 +163,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | Oppheving | 139 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-55 |
 | Endringsinnledning | 114 | LOV-1982-12-17-86, LOV-1984-06-08-58, LOV-1985-06-14-77 |
 | Ledd | 108 | LOV-1982-11-19-66, LOV-1984-06-08-55, LOV-1984-06-08-58 |
-| Overskrift eller tittel | 106 | LOV-1982-05-21-25, LOV-1984-06-08-51, LOV-1988-06-10-40 |
+| Overskrift eller tittel | 102 | LOV-1982-05-21-25, LOV-1984-06-08-51, LOV-1988-06-10-40 |
 | Sitat eller ordbytte | 101 | LOV-1984-06-08-51, LOV-1984-06-08-58, LOV-1984-06-08-59 |
 | Kapittel | 89 | LOV-1985-06-14-77, LOV-1985-06-21-82, LOV-1988-06-10-40 |
 | Bokstav | 58 | LOV-1985-06-14-61, LOV-1985-06-14-73, LOV-1985-06-21-82 |
