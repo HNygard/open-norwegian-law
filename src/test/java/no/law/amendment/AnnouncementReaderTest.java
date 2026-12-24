@@ -436,4 +436,22 @@ public class AnnouncementReaderTest {
         assertEquals(2, a.amendments.get(0).provision.ledd.size());
         assertUnknown(a, "LOV-1992-06-26-86: " + next + " (not understood)");
     }
+
+    @Test
+    void chapterIntroducedByItsOwnHeading() {
+        String start = "<div id='documentMeta'><h1>Lov om endringer</h1></div><div id='documentBody'>"
+                + "<p class='morTag_am'>I lov av 10. juni 1988 nr. 40 om finansieringsvirksomhet gjøres følgende endringer:</p>"
+                + "<p class='morTag_am'>Nytt kapittel 2a. Finanskonsern</p>";
+        String section = "<div class='display-only paragraf'><h3 class='paragrafHeader'>"
+                + "<span class='paragrafValue'>§ 2a-1.</span><span class='paragrafTittel'>Anvendelsesområde m.v.</span>"
+                + "</h3><p class='morTag_a'>Bestemmelsene i dette kapittel gjelder finanskonsern.</p></div>";
+        String end = "<div class='kapittel'><h2>II.</h2></div></div>";
+        String subheading = "<div class='kapittel'><h3>I. Konsesjon</h3></div>";
+        Announcement a = AnnouncementReader.read(LawPage.read(start + section + subheading
+                + section.replace("2a-1", "2a-2") + end), "LOV-1991-12-06-79", Collections.emptyMap());
+        assertAmendments(a, "LOV-1988-06-10-40: insert kapittel 2a");
+        assertEquals(4, a.amendments.get(0).blocks.size());
+        assertAmendments(AnnouncementReader.read(LawPage.read(start + section + section.replace("2a-1", "3-1")
+                + end), "LOV-1991-12-06-79", Collections.emptyMap()));
+    }
 }

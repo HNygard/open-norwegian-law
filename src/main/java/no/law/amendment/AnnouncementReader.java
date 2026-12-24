@@ -153,7 +153,12 @@ public class AnnouncementReader {
      */
     public static Announcement read(LawPage page, String lawId, Map<String, String> lawNames) {
         AnnouncementReader reader = new AnnouncementReader(new Announcement(lawId, page.getTitle(), page.getChangedLaws()), lawNames);
-        page.blocks(AnnouncementReader::changesLaw).forEach(reader::readBlock);
+        List<Block> blocks = page.blocks(AnnouncementReader::changesLaw);
+        for (int i = 0; i < blocks.size(); i++) {
+            int end = reader.inlineChapter(blocks, i);
+            if (end == i) reader.readBlock(blocks.get(i));
+            i = end;
+        }
         reader.close();
         return reader.out;
     }
@@ -279,6 +284,42 @@ public class AnnouncementReader {
     }
 
     // ---- The blocks of the page
+
+    private static final Pattern NEW_CHAPTER = Pattern.compile("^Nytt kapittel (\\d+[a-z])\\. [^:]+$");
+
+    /** An inline heading followed by a complete sequence of quoted sections up to the next part. */
+    private int inlineChapter(List<Block> blocks, int at) {
+        Block first = blocks.get(at);
+        if (lawId == null || first.lawText || first.type != Block.Type.TEXT) return at;
+        Matcher heading = NEW_CHAPTER.matcher(first.text());
+        if (!heading.matches()) return at;
+        String number = heading.group(1);
+        List<Block> chapter = new ArrayList<>();
+        chapter.add(Block.heading(new Unit(first.text().substring("Nytt ".length()))));
+        int next = 1;
+        for (int i = at + 1; i < blocks.size(); i++) {
+            Block block = blocks.get(i);
+            if (block.type == Block.Type.PROVISION && !block.provision.ledd.isEmpty()
+                    && block.provision.number().equals(number + "-" + next)) {
+                chapter.add(block);
+                next++;
+            } else if (block.type == Block.Type.PART && next > 1
+                    && chapter.get(chapter.size() - 1).type == Block.Type.PROVISION) {
+                if (block.name.matches("[IVXL]+\\.?")) {
+                    Operation insert = Operation.of(Action.INSERT, Collections.singletonList(new Place(Kind.KAPITTEL, number)));
+                    start(first.text(), Collections.singletonList(insert), false, null);
+                    open.blocks.addAll(chapter);
+                    close();
+                    return i - 1;
+                }
+                if (!block.name.matches("[IVXL]+\\. .+")) return at;
+                chapter.add(Block.heading(new Unit(block.name)));
+            } else {
+                return at;
+            }
+        }
+        return at;
+    }
 
     private void readBlock(Block block) {
         switch (block.type) {
