@@ -117,12 +117,7 @@ final class Token {
                 if (found == Type.NOW && matcher.group().equalsIgnoreCase("någjeldende") && !line.contains("§")) {
                     throw new NotUnderstood(line);
                 }
-                if (found == Type.NOISE && matcher.group().equals("i")
-                        && is(tokens, tokens.size() - 1, Type.BOKSTAV)
-                        && (matcher.end() == line.length() && line.endsWith("bokstav i")
-                            || line.endsWith("bokstav i skal lyde:") && matcher.end() == line.length() - " skal lyde:".length())
-                        && (line.endsWith("bokstav h og ny bokstav i skal lyde:")
-                            || tokens.stream().noneMatch(t -> t.type == Type.AND || t.type == Type.TIL))) {
+                if (found == Type.NOISE && matcher.group().equals("i") && isLetterI(tokens, line.substring(matcher.end()))) {
                     found = Type.LETTER;
                 }
                 tokens.add(new Token(found, matcher.group()));
@@ -134,6 +129,20 @@ final class Token {
             throw new NotUnderstood(line);
         }
         return tokens;
+    }
+
+    private static final Pattern LETTER_BEFORE = Pattern.compile("bokstav(?:er)?|bokst\\.|litra", Pattern.CASE_INSENSITIVE);
+    private static final Pattern GOES_ON_AFTER_LETTER = Pattern.compile(
+            "\\s*(?:$|[,.:]|(?:og|til|samt|skal|lyde|blir|vert|oppheves|opphevast|utgår|sløyfes)\\b)", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS);
+
+    /** The i in "bokstav i nr. 2" and "bokstav h, i og j", not the one in "bokstav a i § 5" or "bokstav a og i § 6". */
+    private static boolean isLetterI(List<Token> before, String rest) {
+        int last = before.size() - 1;
+        if (is(before, last, Type.BOKSTAV)) {
+            return LETTER_BEFORE.matcher(before.get(last).text).matches();
+        }
+        return (is(before, last, Type.AND) || is(before, last, Type.TIL)) && is(before, last - 1, Type.LETTER)
+                && GOES_ON_AFTER_LETTER.matcher(rest).lookingAt();
     }
 
     /** "kapittel II", "kapittel II og III" */

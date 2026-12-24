@@ -8,14 +8,12 @@ Endringslover: LOV-2007-06-15-40, LOV-2007-06-29-94, LOV-2008-06-27-71, LOV-2009
 
 Lov om eigedomsregistrering (matrikkellova)
 
-IKKE FULLSTENDIG: 38 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 35 endringer er ikke satt inn:
   LOV-2007-06-15-40: 7. I lov 17. juni 2005 nr. 101 om eigedomsregistrering § 52 nr. 9 skal endringen i lov 21. desember 1979 nr. 77 om jordskifte o.a. § 88 a lyde: (no § 88a)
-  LOV-2007-06-29-94: § 3 bokstav h skal lyde: (a move in § 3 was not understood)
   LOV-2007-06-29-94: § 22 noverande sjuande ledd blir oppheva. Noverande åttande til tiande ledd blir femte til sjuande ledd. (a move in § 22 was not understood)
   LOV-2007-06-29-94: § 22 noverande sjuande ledd blir oppheva. Noverande åttande til tiande ledd blir femte til sjuande ledd. (a move in § 22 was not understood)
   LOV-2007-06-29-94: § 22 noverande sjuande ledd blir oppheva. Noverande åttande til tiande ledd blir femte til sjuande ledd. (a move in § 22 was not understood)
   LOV-2007-06-29-94: § 22 noverande sjuande ledd blir oppheva. Noverande åttande til tiande ledd blir femte til sjuande ledd. (a move in § 22 was not understood)
-  LOV-2007-06-29-94: Noverande bokstav k til n blir bokstav i til l. (not understood)
   LOV-2007-06-29-94: Overskrifta til kapittel 4, som ført opp før § 8, blir oppheva. (not understood)
   LOV-2007-06-29-94: I § 15 andre ledd skal tilvisingane til «§ 9» endrast til «§ 9 første ledd». (not understood)
   LOV-2007-06-29-94: Overskrifta til kapittel 4 blir sett inn før § 21 og skal lyde: (not understood)
@@ -23,7 +21,6 @@ IKKE FULLSTENDIG: 38 endringer er ikke satt inn:
   LOV-2010-09-03-56: Lov om infrastruktur for geografisk informasjon (geodataloven) (listed as changed, but no change was read)
   LOV-2016-12-09-88: § 22 tredje ledd tredje punktum skal lyde: (an earlier change of § 22 was left out)
   LOV-2016-12-16-101: § 9 fyrste ledd bokstav f skal lyde: (an earlier change of § 9 was left out)
-  LOV-2018-04-20-12: § 3 bokstav f skal lyde: (an earlier change of § 3 was left out)
   LOV-2018-04-20-12: § 4 tredje og fjerde ledd skal lyde: (§ 4 has no ledd 4)
   LOV-2018-04-20-12: § 4 tredje og fjerde ledd skal lyde: (§ 4 has no ledd 4)
   LOV-2018-04-20-12: § 8 andre ledd skal lyde: (an earlier change of § 8 was left out)
@@ -84,16 +81,13 @@ I denne lova tyder:
   c) matrikkelnummer: den offisielle nemninga for kvar enkelt matrikkeleining,
   d) matrikkelbrev: attestert utskrift av matrikkelen som viser alle registrerte opplysningar om ei matrikkeleining ved oppgitt dato,
   e) matrikkelføring: føre opplysningar i matrikkelen,
-  f) matrikulering: føre ei ny matrikkeleining inn i matrikkelen, jf. § 10,
+  f) matrikulering: føre ei ny matrikkeleining inn i matrikkelen,
   g) sentral matrikkelstyresmakt: det statsorganet som forvaltar matrikkelen,
-  h) oppmålingsforretning: den tenesta som går ut på å klarleggje og beskrive grenser og rettar til fast eigedom, og gi nødvendig dokumentasjon for krav om matrikkelføring, jf. § 33,
-  i) landmålarføretak: føretak eller offentleg eining som i medhald av § 38 er godkjent for å gjennomføre oppmålingsforretning,
-  j) ansvarleg landmålar: fagleg leiar i landmålarføretak,
-  k) geodetisk grunnlag: referanseramme som gjer det mogleg å bestemme eintydige geodetisk relaterte koordinatar,
-  l) grunnlagsmåling: etablering, kontroll og vedlikehald av geodetisk grunnlag,
-  m) fastmerke: varig merkt punkt til bruk i grunnlagsmålingar eller for å gjere geodetisk grunnlag tilgjengeleg for kart- og oppmålingsarbeid,
-  n) signal: merke, instrument eller konstruksjon som blir brukt for å vise eller kontrollere plasseringa til eit fastmerke.
-[usikker: LOV-2007-06-29-94, LOV-2018-04-20-12]
+  h) oppmålingsforretning: den oppgåva som går ut på å klarleggje og beskrive grenser og rettar til fast eigedom, og gi nødvendig dokumentasjon for matrikkelføring, jf. § 33,
+  i) geodetisk grunnlag: referanseramme som gjer det mogleg å bestemme eintydige geodetisk relaterte koordinatar,
+  j) grunnlagsmåling: etablering, kontroll og vedlikehald av geodetisk grunnlag,
+  k) fastmerke: varig merkt punkt til bruk i grunnlagsmålingar eller for å gjere geodetisk grunnlag tilgjengeleg for kart- og oppmålingsarbeid,
+  l) signal: merke, instrument eller konstruksjon som blir brukt for å vise eller kontrollere plasseringa til eit fastmerke.
 
 Kapittel 2 Matrikkelen og innhaldet i den o.a.
 
