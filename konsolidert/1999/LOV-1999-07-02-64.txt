@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-21-127, LOV-2001-05-18-24, LOV-2001-06-15-93, LOV-200
 
 Lov om helsepersonell m.v. (helsepersonelloven).
 
-IKKE FULLSTENDIG: 41 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 44 endringer er ikke satt inn:
   LOV-2000-12-21-127: § 48 andre ledd bokstav c) oppheves. (a move in § 48 was not understood)
   LOV-2000-12-21-127: § 48 andre ledd skal lyde: (a move in § 48 was not understood)
   LOV-2000-12-21-127: § 77 andre ledd nr. 5 oppheves. (§ 77 has text between its ledd)
@@ -50,6 +50,9 @@ IKKE FULLSTENDIG: 41 endringer er ikke satt inn:
   LOV-2023-03-03-2: § 20 a første ledd skal lyde: (no § 20a)
   LOV-2023-12-20-110: I lov 2. juli 1999 nr. 64 om helsepersonell mv. skal § 12 tredje ledd første punktum lyde: (an earlier change of § 12 was left out)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
+  LOV-2026-01-23-1: Ny § 29 b skal lyde: (there is a § 29b already)
+  LOV-2026-01-23-1: § 33 andre ledd skal lyde: (an earlier change of § 33 was left out)
+  LOV-2026-01-23-1: § 32 første ledd og andre ledd første punktum skal lyde: (several kinds of places)
 
 Ot.prp.nr.13 (1998–1999), Innst.O.nr.58 (1998–1999), Besl.O.nr.64 (1998–1999). Odels- og lagtingsvedtak hhv. 22. og 27. april 1999. Fremmet av Sosial- og helsedepartementet.
 Opphevelse av følgende lover:
@@ -210,104 +213,100 @@ Den som utenfor den offentlige helse- og omsorgstjenesten yter helsehjelp som ne
 
 Kapittel 5. Taushetsplikt og tilgjengeliggjøring av opplysninger
 
-§ 21. Hovedregel om taushetsplikt
-Helsepersonell skal hindre at andre får adgang eller kjennskap til opplysninger om folks legems- eller sykdomsforhold eller andre personlige forhold som de får vite om i egenskap av å være helsepersonell.
+§ 21. Helsepersonells taushetsplikt
+Opplysninger om folks legems- eller sykdomsforhold eller andre personlige forhold helsepersonell får vite om i egenskap av å være helsepersonell, er underlagt taushetsplikt.
+Taushetsplikten innebærer at helsepersonell
+  a) ikke skal tilgjengeliggjøre opplysningene for andre
+  b) skal hindre at andre får adgang eller kjennskap til opplysningene
+  c) ikke skal lese, søke etter eller på annen måte tilegne seg, bruke eller besitte taushetsbelagte opplysninger uten at det er begrunnet i helsehjelp eller administrasjon av slik hjelp eller har hjemmel i eller i medhold av lov.
+Første og andre ledd gjelder også opplysninger som kan røpe identiteten til personer som tar kontakt med medisinsk nødmeldetjeneste. Dette gjelder likevel ikke når tilgjengeliggjøring av opplysninger om identiteten er nødvendig for å unngå fare for liv eller helse.
+Første til tredje ledd gjelder tilsvarende for andre som mottar opplysninger etter §§ 25, 28, 29 a, 29 e og 29 f.
 
-§ 21 a. Forbud mot urettmessig tilegnelse av taushetsbelagte opplysninger
-Det er forbudt å lese, søke etter eller på annen måte tilegne seg, bruke eller besitte opplysninger som nevnt i § 21 uten at det er begrunnet i helsehjelp til pasienten, administrasjon av slik hjelp eller har særskilt hjemmel i lov eller forskrift.
-
-§ 22. Samtykke til å gi informasjon
-Taushetsplikt etter § 21 er ikke til hinder for at opplysninger gjøres kjent for den opplysningene direkte gjelder, eller for andre i den utstrekning den som har krav på taushet samtykker. Et forsikringsselskap kan likevel ikke få adgang eller kjennskap til opplysninger som den opplysningene direkte gjelder, kan nektes innsyn i etter pasient- og brukerrettighetsloven § 5-1 annet ledd.
-For personer under 16 år gjelder reglene i pasient- og brukerrettighetsloven § 4-4 tilsvarende for samtykke etter første ledd.
-For personer over 16 år som mangler beslutningskompetanse, jf. pasient- og brukerrettighetsloven § 4-3 annet ledd, kan nærmeste pårørende gi samtykke etter første ledd.
+§ 22. Bortfall av taushetsplikt ved samtykke m.m.
+Taushetsplikt er ikke til hinder for at opplysninger gjøres tilgjengelige for den som opplysningene direkte gjelder, eller for andre i den utstrekning den som har krav på taushet samtykker.
+For personer under 16 år gjelder reglene i pasient- og brukerrettighetsloven § 4-4 tilsvarende for samtykke etter første ledd. For personer over 16 år som mangler beslutningskompetanse, jf. pasient- og brukerrettighetsloven § 4-3 andre ledd, kan nærmeste pårørende gi samtykke etter første ledd.
+Et forsikringsselskap skal ikke få opplysninger som den opplysningene direkte gjelder, kan nektes innsyn i etter pasient- og brukerrettighetsloven § 5-1 andre ledd.
 
 § 23. Begrensninger i taushetsplikten
-Taushetsplikt etter § 21 er ikke til hinder for:
-  1) at opplysninger gis den som fra før er kjent med opplysningene,
-  2) at opplysninger gis når ingen berettiget interesse tilsier hemmelighold,
-  3) at opplysninger gis videre når behovet for beskyttelse må anses ivaretatt ved at individualiserende kjennetegn er utelatt,
-  4) at opplysninger gis videre når tungtveiende private eller offentlige interesser gjør det rettmessig å gi opplysningene videre,
-  5) at opplysninger gis videre når helsepersonell gjennom sin yrkesutøvelse har grunn til å tro at dyr blir utsatt for slik mishandling eller alvorlig svikt vedrørende miljø, tilsyn og stell at det anses rettmessig å gi opplysningene videre til Mattilsynet eller politiet eller
-  6) at opplysningene gis videre etter regler fastsatt i lov eller i medhold av lov når det er uttrykkelig fastsatt eller klart forutsatt at taushetsplikt ikke skal gjelde.
+Taushetsplikt er ikke til hinder for:
+  a) at opplysninger gis den som fra før er kjent med opplysningene
+  b) at opplysninger gis videre når ingen berettiget interesse tilsier hemmelighold
+  c) at opplysninger gis videre når behovet for beskyttelse må anses ivaretatt ved at individualiserende kjennetegn er utelatt
+  d) at opplysninger gis videre når tungtveiende private eller offentlige interesser gjør det rettmessig
+  e) at opplysningene gis videre etter regler fastsatt i lov eller i forskrift når det er uttrykkelig fastsatt eller klart forutsatt at taushetsplikten ikke skal gjelde.
 
 § 24. Opplysninger etter en persons død
-Taushetsplikt etter § 21 er ikke til hinder for at opplysninger om en avdød person gis videre dersom vektige grunner taler for dette. I vurderingen av om opplysninger skal gis, skal det tas hensyn til avdødes antatte vilje, opplysningenes art og de pårørende og samfunnets interesser.
+Taushetsplikt er ikke til hinder for at opplysninger om en avdød person gis videre dersom vektige grunner taler for dette. I vurderingen av om opplysninger skal gis, skal det tas hensyn til avdødes antatte vilje, opplysningenes art og de pårørende og samfunnets interesser.
 Nærmeste pårørende har rett til innsyn i journal etter en persons død hvis ikke særlige grunner taler mot det.
 
-§ 25. Opplysninger til samarbeidende personell
-Med mindre pasienten motsetter seg det, kan taushetsbelagte opplysninger gis til samarbeidende personell når dette er nødvendig for å kunne gi forsvarlig helsehjelp. Taushetsbelagte opplysninger kan, uavhengig av om pasienten motsetter seg det, gis til samarbeidende personell dersom pasienten utgjør en nærliggende og alvorlig fare for eget liv eller andres liv eller helse, jf. psykisk helsevernloven § 3-3 nr. 3 bokstav b.
-Taushetsplikt etter § 21 er heller ikke til hinder for at personell som bistår med elektronisk bearbeiding av opplysningene, eller som bistår med service og vedlikehold av utstyr, får tilgang til opplysninger når slik bistand er nødvendig for å oppfylle lovbestemte krav til dokumentasjon.
-Med mindre pasienten motsetter seg det, kan taushetsbelagte opplysninger gis til samarbeidende personell når dette er nødvendig for å ivareta behovene til pasientens mindreårige barn eller mindreårige søsken, jf. § 10 a.
-Personell som nevnt i første, andre og tredje ledd har samme taushetsplikt som helsepersonell.
+§ 25. Tilgjengeliggjøring av opplysninger til helsehjelp
+Taushetsplikt er ikke til hinder for at opplysninger om en pasient gjøres tilgjengelige for helsepersonell eller annet samarbeidende personell når opplysningene er relevante og nødvendige for å yte helsehjelp til pasienten.
+Opplysningene kan gjøres tilgjengelige av virksomheten med ansvar for opplysningene eller av det helsepersonellet som har dokumentert opplysningene etter § 39. Dette kan blant annet skje ved direkte tilgang mellom virksomheter.
+Personellet som skal bruke opplysningene, har ansvar for å vurdere om opplysningene er relevante og nødvendige.
+Departementet kan gi forskrift om tilgjengeliggjøring av opplysninger til helsehjelp og adgangen til å motsette seg slik tilgjengeliggjøring.
 
-§ 25 a. Opplysninger i helsefaglige arbeidsfellesskap
-Helsepersonell kan dele taushetsbelagte opplysninger i helsefaglige arbeidsfellesskap. Formålet skal være å støtte helsepersonell i å treffe beslutninger om helsehjelp til en pasient, å sikre forsvarlig opplæring av helsepersonell eller å gjennomføre helsehjelp i virksomheten. Pasienten kan motsette seg slik deling av opplysninger.
-Det kan ikke gjøres oppslag i journaler på grunnlag av først ledd.
+§ 26. Oversendelse av epikrise
+Ved utskrivning fra helseinstitusjon, etter poliklinisk behandling eller etter behandling hos spesialist skal en epikrise sendes til innleggende eller henvisende helsepersonell, til det helsepersonellet som trenger opplysningene for å kunne gi pasienten forsvarlig oppfølging, og til pasientens faste lege. Med epikrise menes et sammendrag av tilgjengelige journalopplysninger som gjelder en undersøkelse eller behandling av en pasient, og som er nødvendige for at videre behandling eller oppfølging av pasienten innenfor helse- og omsorgstjenesten kan skje på en forsvarlig måte.
+Dersom det ikke er mulig å sende epikrisen samtidig med utskrivning eller avslutning av behandlingen, skal den sendes innen forsvarlig tid etter dette.
+Departementet kan gi forskrift om plikten etter første og andre ledd, herunder hvem epikrisen skal sendes til, hvilke opplysninger epikrisen skal inneholde, og når epikrisen skal være sendt.
 
-§ 25 b. Opplysninger for å yte helsehjelp til en annen pasient
-Lege og tannlege virksomheten utpeker kan etter anmodning og uten hinder av taushetsplikt, tilgjengeliggjøre opplysninger om en pasient til lege eller tannlege for ytelse av helsehjelp til en annen pasient, i en konkret behandlingssituasjon. Det kan bare deles opplysninger som er relevante og nødvendige for ytelse av helsehjelp til den andre pasienten.
-Virksomheten skal til enhver tid ha en oppdatert liste over utpekt personell etter første ledd.
-Det skal dokumenteres i pasientens journal hvem opplysninger etter første ledd har blitt utlevert til, og hvilke opplysninger som har blitt utlevert.
-Pasienten kan motsette seg deling av opplysninger etter første ledd.
-Overskriften til § 29 skal lyde:
-Dispensasjon fra taushetsplikt
+§ 27. Tilgjengeliggjøring av opplysninger til helsepersonell uten behandlerrelasjon
+Taushetsplikt er ikke til hinder for at opplysninger gjøres tilgjengelige for
+  a) helsepersonell i helsefaglige arbeidsfellesskap, når formålet er å støtte helsepersonellet i å treffe beslutninger om helsehjelp, å sikre forsvarlig opplæring av helsepersonell eller å gjennomføre helsehjelp
+  b) helsepersonell som har autorisasjon eller lisens etter §§ 48 eller 49, når formålet er ytelse av helsehjelp til en annen pasient enn den som opplysningene gjelder.
+Opplysninger som tilgjengeliggjøres etter første ledd, skal være relevante og nødvendige for formålet. Opplysningene skal så langt det er mulig, gjøres tilgjengelige uten at pasientens navn eller fødselsnummer fremgår.
+Departementet kan gi forskrift om at enkelte personellgrupper med særskilte oppgaver i et behandlingsforløp kan få tilgjengeliggjort opplysninger etter første ledd bokstav b på samme vilkår som helsepersonell med autorisasjon eller lisens.
 
-§ 26. Opplysninger til virksomhetens ledelse og til administrative systemer
-Den som yter helsehjelp, kan gi opplysninger til virksomhetens ledelse når dette er nødvendig for å kunne gi helsehjelp, eller for internkontroll og kvalitetssikring av tjenesten. Opplysningene skal så langt det er mulig, gis uten individualiserende kjennetegn.
-Ved samarbeid om behandlingsrettede helseregistre etter pasientjournalloven § 9 kan slike opplysninger også gis til ledelsen i samarbeidende virksomhet.
-Den som yter helsehjelp, skal uten hinder av taushetsplikten i § 21 gi vedkommende virksomhets pasientadministrasjon pasientens personnummer og opplysninger om diagnose, eventuelle hjelpebehov, tjenestetilbud, innskrivnings- og utskrivningsdato samt relevante administrative data.
-Reglene om taushetsplikt gjelder tilsvarende for personell i pasientadministrasjonen.
+§ 28. Tilgjengeliggjøring av opplysninger til undervisning, ekstern veiledning mv.
+Taushetsplikt er ikke til hinder for at opplysninger gjøres tilgjengelige for
+  a) helsepersonell som har autorisasjon eller lisens etter §§ 48 eller 49, som tidligere har ytt helsehjelp til pasienten i et konkret behandlingsforløp, og som skal bruke opplysningene til egen læring eller for kvalitetsforbedring av helsehjelpen
+  b) helsepersonell med undervisningsansvar som arbeider i virksomheten der pasientene har mottatt helsehjelp, når formålet er å finne opplysninger om pasienter som egner seg i undervisning for å sikre forsvarlig utdanning av helsepersonell eller helsefaglige studenter
+  c) helsepersonell som er eksterne veiledere, når opplysningene er nødvendige for gjennomføring av vedtak truffet av tilsynsmyndigheten etter §§ 56 og 59
+  d) personell som bistår med elektronisk bearbeiding av opplysningene, eller som bistår med service og vedlikehold av utstyr, når slik bistand er nødvendig for å oppfylle lovbestemte krav til dokumentasjon
+  e) virksomhetens pasientadministrasjon når det gjelder pasientens fødselsnummer eller annen unik identifikator og opplysninger om diagnose, eventuelle hjelpebehov, tjenestetilbud, innskrivnings- og utskrivningsdato og relevante administrative data
+  f) samarbeidende personell når dette er nødvendig for å ivareta behovene til pasientens mindreårige barn eller mindreårige søsken, jf. § 10 a
+  g) virksomhetens ledelse for å identifisere pasientgrunnlag eller kontaktinformasjon til pasienter for inklusjon i konkrete forsknings- eller kvalitetsforbedringsprosjekter
+  h) en klinisk etikkomité når opplysningene er nødvendige for at komiteen skal kunne bistå helsepersonellet med råd eller drøftelse av etiske utfordringer i et konkret tilfelle, det ikke er praktisk mulig eller det er klart uhensiktsmessig å innhente samtykke fra pasienten, det er registrert i pasientjournalen hvorfor samtykke ikke er innhentet, og hensynet til pasientens integritet og velferd er ivaretatt.
+Opplysninger som tilgjengeliggjøres etter første ledd, skal være relevante og nødvendige for det aktuelle formålet. Personidentifikasjon skal ikke skje i større utstrekning enn det som er nødvendig for å ivareta formålet. Opplysningene skal så langt det er mulig, tilgjengeliggjøres uten at pasientens navn eller fødselsnummer fremgår. Ved tilgjengeliggjøring etter første ledd bokstav h skal navn eller fødselsnummer ikke fremgå.
 
-§ 27. Opplysninger som sakkyndig
-Taushetsplikt etter § 21 er ikke til hinder for at helsepersonell som opptrer som sakkyndig gir opplysninger til oppdragsgiver, dersom opplysningene er mottatt under utførelse av oppdraget og har betydning for dette.
-Den som opptrer som sakkyndig, skal gjøre pasienten oppmerksom på oppdraget og hva dette innebærer.
+§ 29. Rett til å motsette seg tilgjengeliggjøring
+Pasienten kan motsette seg at opplysninger gjøres tilgjengelige etter §§ 25 til 27 og 28 første ledd bokstavene a, b, c og h.
+Opplysningene kan heller ikke tilgjengeliggjøres dersom det er grunn til å tro at pasienten ville motsette seg det ved forespørsel.
+Tilgjengeliggjøring kan likevel skje dersom tungtveiende grunner taler for det.
 
-§ 28. Opplysninger til arbeidsgiver
-Departementet kan gi forskrift om adgangen til å gi opplysninger om en arbeidstakers helseforhold videre til arbeidsgiveren, i den grad opplysningene gjelder arbeidstakerens skikkethet til et bestemt arbeid eller oppdrag.
-
-§ 29. Opplysninger til statistikk, helseanalyser, forskning, kvalitetsforbedring, planlegging, styring eller beredskap (dispensasjon fra taushetsplikten)
-Departementet kan etter søknad bestemme at opplysninger fra pasientjournaler og andre behandlingsrettede helseregistre skal tilgjengeliggjøres uten hinder av taushetsplikt etter § 21, når
-  a) opplysningene skal brukes til et uttrykkelig angitt formål knyttet til statistikk, helseanalyser, forskning, utvikling og bruk av beslutningsstøtteverktøy, kvalitetsforbedring, planlegging, styring eller beredskap for å fremme helse, forebygge sykdom og skade eller gi bedre helse- og omsorgstjenester,
-  b) det er umulig eller vanskelig å innhente samtykke fra et tilstrekkelig utvalg av de registrerte,
-  c) mottakeren har gjort rede for hvilke egnede tekniske og organisatoriske tiltak som skal settes i verk for å ivareta informasjonssikkerheten, og
-  d) behandlingen av opplysningene er av vesentlig interesse for samfunnet.
-Det skal ikke tilgjengeliggjøres flere opplysninger enn det som er nødvendig for formålet. Opplysningene skal tilgjengeliggjøres uten navn, fødselsnummer eller andre direkte personentydige kjennetegn med mindre slike opplysninger av særlige grunner er nødvendige.
-Departementet kan sette som vilkår for tilgjengeliggjøring at mottakeren setter i verk særlige tiltak for å verne den registrertes grunnleggende rettigheter og interesser.
-Opplysningene kan bare tilgjengeliggjøres dersom det er ubetenkelig ut fra etiske, medisinske og helsefaglige hensyn. For tilgjengeliggjøring til medisinsk og helsefaglig forskning skal mottakeren ha fått forhåndsgodkjenning fra den regionale komiteen for medisinsk og helsefaglig forskningsetikk, jf. helseforskningsloven § 33. Dersom tilgjengeliggjøring av opplysninger kan true samfunnets evne til å verne grunnleggende verdier og funksjoner og sette liv og helse i fare, skal opplysningene ikke gjøres tilgjengelig.
-Når noen mottar taushetsbelagte opplysninger etter denne paragrafen, gjelder taushetsplikten etter § 21 tilsvarende for mottakeren.
-Myndigheten etter første ledd kan delegeres til underordnet forvaltningsorgan eller legges til den regionale komiteen for medisinsk og helsefaglig forskningsetikk.
-Departementet kan gi forskrift om bruk av taushetsbelagte opplysninger i forskning og om helsepersonells adgang til tilgjengeliggjøring og bruk av taushetsbelagte opplysninger til formål som ikke gjelder helsehjelp, og som pasienten samtykker til.
-§ 29 b oppheves.
-
-§ 29 a. Opplysninger til etterkontroll av særreaksjonene
-Departementet kan bestemme at helseopplysninger kan eller skal gis til bruk ved etterkontroll av reglene om særreaksjonene overføring til tvungent psykisk helsevern og overføring til tvungen omsorg, og at det kan skje uten hinder av taushetsplikt etter § 21. Til slikt vedtak kan knyttes vilkår. Reglene om taushetsplikt etter denne lov gjelder tilsvarende for den som mottar opplysningene.
-Denne bestemmelsen gjelder i tre år fra den er satt i kraft.
+§ 29 a. Opplysninger til virksomhetens ledelse
+Taushetsplikt er ikke til hinder for at opplysninger gjøres tilgjengelige for virksomhetens ledelse når formålet er helsehjelp, internkontroll, intern kvalitetsforbedring av tjenesten eller utarbeidelse av statistikk. Ved samarbeid om behandlingsrettede helseregistre etter pasientjournalloven § 9 kan slike opplysninger også gjøres tilgjengelige for ledelsen i samarbeidende virksomhet.
+Taushetsplikt er heller ikke til hinder for at ledelsen i en annen virksomhet får tilgjengeliggjort opplysninger som gjelder denne virksomhetens pasienter, når formålet er kvalitetsforbedring av behandlingsforløp.
+Opplysninger som tilgjengeliggjøres etter første og andre ledd, skal være relevante og nødvendige for det aktuelle formålet. Personidentifikasjon skal ikke skje i større utstrekning enn det som er nødvendig for å ivareta formålet. Opplysningene skal så langt det er mulig, tilgjengeliggjøres uten at pasientens navn eller fødselsnummer fremgår.
 [usikker: LOV-2015-04-24-22, LOV-2015-06-19-65]
 
 § 29 b. Deltakende observasjon
 Departementet kan etter søknad bestemme at lovbestemt taushetsplikt ikke skal være til hinder for deltakende observasjon av helsepersonells yrkesutøvelse. Vilkårene i § 29 gjelder tilsvarende.
 Myndigheten etter første ledd kan delegeres til underordnet forvaltningsorgan eller legges til den regionale komiteen for medisinsk og helsefaglig forskningsetikk.
+[usikker: LOV-2026-01-23-1]
 
-§ 29 c. Opplysninger til bruk i læringsarbeid og kvalitetssikring
-Med mindre pasienten motsetter seg det, kan taushetsbelagte opplysninger gjøres tilgjengelige for helsepersonell som tidligere har ytt helsehjelp til pasienten i et konkret behandlingsforløp. Opplysningene må være nødvendige og relevante for helsepersonellets egen læring eller for kvalitetssikring av helsehjelpen. Helsepersonellet må ha autorisasjon eller lisens etter §§ 48 og 49.
-Tilgjengeliggjøring etter første ledd skal dokumenteres. Den dataansvarlige skal minst dokumentere informasjon om:
-  a) identitet og organisatorisk tilhørighet til den som helseopplysninger har blitt gjort tilgjengelige for
-  b) at grunnlaget for tilgjengeliggjøringen er læring og kvalitetssikring knyttet til tidligere pasient
-  c) tidsperioden for tilgjengeliggjøringen
-  d) hvilke opplysninger som blir tilgjengeliggjort.
+§ 29 c. Opplysninger til arbeidsgiver
+Departementet kan gi forskrift om adgangen til å gi opplysninger om en arbeidstakers helseforhold videre til arbeidsgiveren, i den grad opplysningene gjelder arbeidstakerens skikkethet til et bestemt arbeid eller oppdrag.
 
-§ 29 d. Opplysninger til klinisk etikkomité
-Helsepersonell kan uten hinder av taushetsplikten etter § 21 gjøre opplysninger tilgjengelige for en klinisk etikkomité når opplysningene er nødvendige for at komiteen skal kunne bistå helsepersonellet med råd eller drøftelse av etiske utfordringer i et konkret tilfelle, og det ikke er praktisk mulig eller klart uhensiktsmessig å innhente samtykke fra pasienten. Tilgjengeliggjøring etter første punktum kan bare skje dersom pasienten ikke har motsatt seg slik tilgjengeliggjøring, og hensynet til pasientens integritet og velferd er ivaretatt. Det skal ikke gjøres tilgjengelig direkte personidentifiserbare opplysninger som for eksempel navn eller fødselsnummer. Det skal registreres i pasientjournalen hvorfor samtykke ikke er innhentet.
-Personidentifikasjon skal ikke skje i større utstrekning enn det som er nødvendig for å ivareta det aktuelle formålet. Reglene om taushetsplikt etter denne loven gjelder tilsvarende for den som mottar opplysningene etter første ledd.
+§ 29 d. Opplysninger om særreaksjonsdømte utlendinger
+Taushetsplikt er ikke til hinder for at det gis nødvendige opplysninger om særreaksjonsdømte utlendinger til utlendingsmyndighetene til bruk i en utvisningssak.
+Ved utvisning av en utlending som utholder en strafferettslig særreaksjon, er taushetsplikt ikke til hinder for at det til helse- og omsorgstjenesten i mottakerstaten gis opplysninger som er nødvendige for at mottakerstaten skal kunne vurdere vedkommendes behov for helsemessig oppfølging eller behov for å underlegges en behandling som kan beskytte samfunnet der mot gjentakelsesfare som nevnt i straffeloven § 62.
 
-§ 29 e. Oppslag i journal for undervisningsformål
-For å finne opplysninger som egner seg i undervisning som kan sikre forsvarlig opplæring av helsepersonell eller helsefaglige studenter, kan taushetsbelagte opplysninger om en pasient gjøres tilgjengelige for en lege eller tannlege som arbeider ved en sykehusavdeling eller tannklinikk der pasienten er eller har vært for å få helsehjelp.
-Pasienten kan motsette seg tilgjengeliggjøring av opplysninger etter første ledd. Det kan bare tilgjengeliggjøres opplysninger som er relevante og nødvendige for å oppnå formålet.
-Tilgjengeliggjøring etter første ledd skal dokumenteres. Den dataansvarlige skal alltid dokumentere informasjon om:
-  a) identiteten og den organisatoriske tilhørigheten til den som får helseopplysningene
-  b) grunnlaget for tilgjengeliggjøringen
-  c) tidsperioden for tilgjengeliggjøringen
-  d) hvilke opplysninger som blir tilgjengeliggjort.
+§ 29 e. Dispensasjon fra taushetsplikt
+Departementet kan etter søknad bestemme at opplysninger fra pasientjournaler og andre behandlingsrettede helseregistre skal tilgjengeliggjøres uten hinder av taushetsplikt, når:
+  a) opplysningene skal brukes til et uttrykkelig angitt formål knyttet til statistikk, helseanalyser, forskning, utvikling og bruk av beslutningsstøtteverktøy, kvalitetsforbedring, planlegging, styring eller beredskap for å fremme helse, forebygge sykdom og skade eller gi bedre helse- og omsorgstjenester
+  b) det er umulig eller vanskelig å innhente samtykke fra et tilstrekkelig utvalg av de registrerte
+  c) mottakeren har gjort rede for hvilke egnede tekniske og organisatoriske tiltak som skal settes i verk for å ivareta informasjonssikkerheten
+  d) behandlingen av opplysningene er av vesentlig interesse for samfunnet.
+Det skal ikke tilgjengeliggjøres flere opplysninger enn det som er nødvendig for formålet. Opplysningene skal tilgjengeliggjøres uten navn, fødselsnummer eller andre direkte personentydige kjennetegn med mindre slike opplysninger av særlige grunner er nødvendige.
+Departementet kan sette som vilkår for tilgjengeliggjøring at mottakeren setter i verk særlige tiltak for å verne den registrertes grunnleggende rettigheter og interesser.
+Opplysningene kan bare tilgjengeliggjøres dersom det er ubetenkelig ut fra etiske, medisinske og helsefaglige hensyn. For tilgjengeliggjøring til medisinsk og helsefaglig forskning skal mottakeren ha fått forhåndsgodkjenning fra den regionale komiteen for medisinsk og helsefaglig forskningsetikk, jf. helseforskningsloven § 9. Dersom tilgjengeliggjøring av opplysninger kan true samfunnets evne til å verne grunnleggende verdier og funksjoner og sette liv og helse i fare, skal opplysningene ikke gjøres tilgjengelige.
+Myndigheten etter første ledd kan delegeres til underordnet forvaltningsorgan eller legges til den regionale komiteen for medisinsk og helsefaglig forskningsetikk.
+Departementet kan gi forskrift om bruk av taushetsbelagte opplysninger i forskning og om helsepersonells adgang til tilgjengeliggjøring og bruk av taushetsbelagte opplysninger til formål som ikke gjelder helsehjelp, og som pasienten samtykker til.
+
+§ 29 f. Deltakende observasjon av helsepersonells yrkesutøvelse
+Departementet kan etter søknad bestemme at taushetsplikt ikke skal være til hinder for deltakende observasjon av helsepersonells yrkesutøvelse. Vilkårene i § 29 e gjelder tilsvarende.
+Myndigheten etter første ledd kan delegeres til underordnet forvaltningsorgan eller legges til den regionale komiteen for medisinsk og helsefaglig forskningsetikk.
 
 Kapittel 6. Opplysningsplikt m.v.
 
@@ -325,6 +324,7 @@ Helsepersonell skal varsle politi og brannvesen dersom dette er nødvendig for �
 Den som yter helsehjelp, skal i sitt arbeid være oppmerksom på forhold som bør føre til tiltak fra den kommunale helse- og omsorgstjenesten, og skal av eget tiltak gi den kommunale helse- og omsorgstjenesten opplysninger om slike forhold etter å ha innhentet samtykke fra pasienten, eller så langt opplysningene ellers kan gis uten hinder av taushetsplikt etter § 21.
 Uten hinder av taushetsplikt etter § 21 skal helsepersonell av eget tiltak gi opplysninger til den kommunale helse- og omsorgstjenesten, når det er grunn til å tro at en gravid kvinne misbruker rusmidler på en slik måte at det er overveiende sannsynlig at barnet vil bli født med skade, jf. helse- og omsorgstjenesteloven § 10-3. Også etter pålegg fra de organer som er ansvarlige for gjennomføringen av den kommunale helse- og omsorgstjenesteloven, skal helsepersonell gi slike opplysninger.
 I helseinstitusjoner skal det utpekes en person som skal ha ansvaret for utleveringen av slike opplysninger.
+[usikker: LOV-2026-01-23-1]
 
 § 33. Opplysningsplikt til barnevernet
 Den som yter helsehjelp, skal i sitt arbeid være oppmerksom på forhold som kan føre til tiltak fra barneverntjenesten.
@@ -335,7 +335,7 @@ Helsepersonell skal uten hinder av taushetsplikt etter § 21 melde fra til barne
   d) når det er grunn til å tro at et barn blir eller vil bli utnyttet til menneskehandel.
 Helsepersonell plikter også å gi opplysninger etter pålegg i samsvar med barnevernloven § 6-4.
 I helseinstitusjoner skal det utpekes en person som skal ha ansvaret for videreformidling av opplysninger etter annet og tredje ledd. Denne personen skal uten ugrunnet opphold gi melder tilbakemelding på om melding etter annet ledd er videreformidlet. Dersom meldingen ikke er videreformidlet, skal det begrunnes. Melder har fortsatt et ansvar for å melde, dersom melder mener at vilkårene etter annet ledd er oppfylt. Personen som har ansvaret for videreformidling av opplysningene skal også påse at barneverntjenestens tilbakemeldinger etter barnevernloven § 6-7 a, uten ugrunnet opphold videreformidles til melder.
-[usikker: LOV-2021-06-18-97]
+[usikker: LOV-2021-06-18-97, LOV-2026-01-23-1]
 
 § 34. Plikt til å gi opplysninger i forbindelse med førerkort og sertifikat
 Lege, psykolog eller optiker som finner at en pasient med førerkort for motorvogn eller sertifikat for luftfartøy eller som arbeider som flygeleder, ikke oppfyller de helsemessige kravene som stilles, skal gjøre pasienten oppmerksom på at det er forbudt å føre motorvogn eller luftfartøy eller være i tjeneste som flygeleder så lenge disse kravene ikke er oppfylt. Dersom pasientens helsetilstand antas ikke å være kortvarig, skal helsepersonell som nevnt gi melding til offentlige myndigheter.
@@ -344,6 +344,9 @@ Departementet kan i forskrift gi nærmere bestemmelser til gjennomføring og utf
 § 34 a. Adgang til å gi opplysninger i forbindelse med helsesvekkelse av betydning for øvrig trafikksikkerhet
 Lege, psykolog eller optiker kan uten hinder av taushetsplikt gi melding til offentlige myndigheter når det er grunn til å tro at en pasient som fører skinnegående kjøretøy eller fartøy på sjøen eller utfører tjeneste som los, har en helsesvekkelse som kan føre til skade på person. Første punktum gjelder kun dersom føreretten forutsetter helseerklæring. Pasienten skal få beskjed om at melding er gitt.
 Departementet kan gi forskrift om hvordan meldinger etter første ledd skal gis og behandles av mottakeren. Departementet kan også gi forskrift om at første ledd skal gjelde tilsvarende for andre som utfører tjeneste av betydning for sikkerheten på sjøen eller på skinnegående kjøretøy.
+
+§ 34 b. Adgang til å gi opplysninger i forbindelse med sviktende dyrehold
+Helsepersonell kan uten hinder av taushetsplikt gi melding til Mattilsynet eller politiet når det er grunn til å tro at dyr blir utsatt for slik mishandling eller alvorlig svikt vedrørende miljø, tilsyn og stell at det anses rettmessig.
 
 Kapittel 7. Meldeplikt
 
@@ -397,16 +400,6 @@ Departementet kan i forskrift gi nærmere bestemmelser om sletting etter denne b
 
 § 44. Journal på feil person
 Etter krav fra den opplysningene gjelder, eller av eget tiltak, skal helsepersonell som nevnt i § 39 slette journal, eller opplysninger eller utsagn i en journal, som er ført på feil person, med mindre allmenne hensyn tilsier at sletting ikke bør foretas. Reglene i § 43 annet til fjerde ledd gjelder tilsvarende.
-
-§ 45. Utlevering av og tilgang til journal og journalopplysninger
-Med mindre pasienten motsetter seg det, skal helsepersonell som skal yte eller yter helsehjelp til pasient etter denne lov, gis nødvendige og relevante helseopplysninger i den grad dette er nødvendig for å kunne gi helsehjelp til pasienten på forsvarlig måte. Helseopplysninger kan, uavhengig av om pasienten motsetter seg det, gis til helsepersonell som skal yte eller yter helsehjelp til pasienten etter denne loven, dersom pasienten utgjør en nærliggende og alvorlig fare for eget liv eller andres liv eller helse, jf. psykisk helsevernloven § 3-3 nr. 3 bokstav b. Det skal fremgå av journalen at annet helsepersonell er gitt helseopplysninger.
-Helseopplysninger som nevnt i første ledd kan gis av den dataansvarlige for opplysningene eller det helsepersonellet som har dokumentert opplysningene, jf. § 39.
-Departementet kan i forskrift gi nærmere bestemmelser til utfylling av første ledd, og kan herunder bestemme at annet helsepersonell kan gis tilgang til journalen også i de tilfeller som faller utenfor første ledd.
-
-§ 45 a. Epikrise
-Pasienten bør gis anledning til å opplyse hvem epikrise skal sendes til. Med mindre pasienten motsetter seg det, skal det ved utskrivning fra helseinstitusjon oversendes epikrise til innleggende eller henvisende helsepersonell, til det helsepersonellet som trenger opplysningene for å kunne gi pasienten forsvarlig oppfølging, og til pasientens faste lege. Det skal også sendes epikrise ved poliklinisk behandling eller behandling hos spesialist.
-Dersom det ikke er mulig å sende epikrise samtidig med utskrivning, skal epikrise uansett sendes innen forsvarlig tid etter at helsehjelpen er avsluttet.
-Med epikrise menes sammendrag av tilgjengelige journalopplysninger i tilknytning til undersøkelse eller behandling av en pasient som er nødvendige for at videre behandling eller oppfølging av pasienten innenfor helse- og omsorgstjenesten kan skje på en forsvarlig måte. Departementet kan i forskrift gi nærmere bestemmelser om plikten etter første og andre ledd, herunder hvem epikrise skal sendes til, hvilke opplysninger epikrisen skal inneholde, og når epikrisen skal være sendt.
 
 § 47. Opptegnelser og journal som bevis
 I rettssak eller forvaltningssak om helsepersonells yrkesutøvelse, kan opptegnelser, journal og journalmateriale kreves lagt fram som bevis i original eller bekreftet fotokopi eller utskrift.
@@ -557,8 +550,8 @@ Hvis autorisasjon, lisens eller spesialistgodkjenning er tilbakekalt etter § 57
 Avslag på søknad om ny autorisasjon, lisens eller spesialistgodkjenning er enkeltvedtak etter forvaltningsloven.
 
 § 62 a. Pålegg om innlevering av pasientjournalarkiv
-Statens helsetilsyn kan ved tilbakekall og suspensjon av autorisasjon, lisens eller spesialistgodkjenning pålegge helsepersonell å levere inn sitt pasientjournalarkiv til Helsedirektoratet.
-Hvis det ved vedtak om tilbakekall av autorisasjon, lisens eller spesialistgodkjenning for alltid etter § 57 andre ledd ikke er aktuelt å overføre pasientjournalarkivet til et bestemt helsepersonell eller til en bestemt virksomhet, skal helsepersonellet straks levere inn sitt pasientjournalarkiv til Helsedirektoratet.
+Statens helsetilsyn kan ved tilbakekall og suspensjon av autorisasjon, lisens eller spesialistgodkjenning pålegge helsepersonell å levere inn sitt pasientjournalarkiv til Nasjonalarkivet.
+Hvis det ved vedtak om tilbakekall av autorisasjon, lisens eller spesialistgodkjenning for alltid etter § 57 andre ledd ikke er aktuelt å overføre pasientjournalarkivet til et bestemt helsepersonell eller til en bestemt virksomhet, skal helsepersonellet straks levere inn sitt pasientjournalarkiv til Nasjonalarkivet.
 Departementet kan i forskrift gi nærmere bestemmelser om vilkår for å gi pålegg om innlevering, innsyn i og bruk av arkivene og arkivenes depotstatus.
 
 § 63. Tap av retten til å rekvirere legemidler i gruppe A og B
@@ -593,7 +586,15 @@ Hvis helsepersonellet driver selvstendig praksis med driftsavtale, skal Statens 
 Ved tilbakekall, frivillig avkall eller suspensjon av autorisasjon, lisens, spesialistgodkjenning eller rekvireringsrett, ved begrensning av autorisasjon, ved gitt faglig pålegg til helsepersonell og forbud mot å yte helsehjelp, skal Statens helsetilsyn uten hinder av taushetsplikten underrette de landene Norge er folkerettslig forpliktet til å informere.
 
 § 67. Straff
-Brudd på taushetsplikt etter kapittel 5 straffes etter straffeloven § 209, likevel slik at medvirkning straffes. Påtale skal finne sted dersom Statens helsetilsyn begjærer det. For øvrig gjelder straffeprosessloven § 62 a.
+Den som forsettlig eller grovt uaktsomt overtrer bestemmelser i loven eller i medhold av den, straffes med bøter eller fengsel i inntil tre måneder.
+Overtredelse av § 21 om taushetsplikt straffes etter straffeloven § 209, likevel slik at også medvirkning straffes.
+Den som forsettlig eller grovt uaktsomt overtrer forbudet i § 21 andre ledd bokstav c mot urettmessig tilegnelse av taushetsbelagte opplysninger, straffes med bøter eller fengsel i inntil ett år.
+Grov urettmessig tilegnelse av taushetsbelagte opplysninger straffes med fengsel i inntil tre år. Ved avgjørelsen av om den urettmessige tilegnelsen er grov, skal det særlig legges vekt på
+  a) faren for stor skade eller ulempe for pasienten eller brukeren
+  b) om det foreligger en tilsiktet vinning med overtredelsen
+  c) overtredelsens varighet og omfang
+  d) den utviste skyld
+  e) om handlingen er begått av noen som tidligere er ilagt en strafferettslig reaksjon for liknende handlinger.
 
 Kapittel 12 Statens helsepersonellnemnd og Apotekklagenemnda
 

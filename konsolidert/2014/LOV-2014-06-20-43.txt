@@ -203,6 +203,9 @@ Forskriften skal fastsette hvilke datakilder og opplysninger som skal omfattes a
   d) krav til mottaker av opplysningene om dekning av utgifter knyttet til tilgjengeliggjøring etter § 19 g og utgifter til forvaltning, drift og videreutvikling av løsningen
   e) krav til mottaker av opplysningene om publisering eller retur av analyseresultater.
 
+§ 20 a. Forskrift om tilgjengeliggjøring av opplysninger fra Dødsårsaksregisteret for kommuneleger
+Departementet kan gi forskrift om at kommuneleger kan få tilgjengeliggjort opplysninger fra Dødsårsaksregisteret uten hinder av taushetsplikt.
+
 § 21. Tekniske og organisatoriske sikkerhetstiltak
 Den dataansvarlige og databehandleren skal gjennomføre nødvendige tekniske og organisatoriske tiltak for å ivareta sikkerheten ved behandlingen av personopplysninger. Tiltakene skal være egnet med hensyn til risikoen ved behandlingen av personopplysningene, jf. personvernforordningen artikkel 32. I registre som er etablert med hjemmel i §§ 10 eller 11, skal navn, fødselsnummer og andre personidentifiserende kjennetegn lagres kryptert. Den dataansvarlige og databehandleren skal også gjennomføre risikovurderinger av nettverks- og informasjonssystemene som benyttes for å levere tjenester i henhold til denne loven.
 Sikkerhetstiltakene skal være proporsjonale og tilpasset risikoen. Ved vurderingen av hva som er et forsvarlig sikkerhetsnivå, skal det tas hensyn til den enkeltes personvern, kritiske samfunnsfunksjoner, helse- og omsorgstjenestens evne til å ivareta sine oppgaver og den teknologiske utviklingen.
@@ -237,9 +240,18 @@ Datatilsynet fører tilsyn med overholdelsen av loven og forskrifter gitt i medh
 § 29. Overtredelsesgebyr
 Ved behandling av helseopplysninger i strid med loven eller forskrifter gitt i medhold av loven, kan Datatilsynet ilegge overtredelsesgebyr etter personvernforordningen artikkel 83 og personopplysningsloven §§ 26 og 27.
 
-§ 30. Straff
+§ 30. Straff for brudd på taushetsplikt
 Overtredelse av § 17 om taushetsplikt straffes etter straffeloven § 209, likevel slik at medvirkning straffes.
-Ved særdeles skjerpende omstendigheter kan fengsel inntil tre år idømmes. Ved avgjørelsen av om det foreligger særdeles skjerpende omstendigheter skal det blant annet legges vekt på faren for stor skade eller ulempe for den registrerte, den tilsiktede vinningen ved overtredelsen, overtredelsens varighet og omfang, utvist skyld, og om den databehandlingsansvarlige tidligere er straffet for å ha overtrådt tilsvarende bestemmelser.
+
+§ 30 a. Straff for urettmessig tilegnelse av helseopplysninger
+Den som forsettlig eller grovt uaktsomt overtrer forbudet mot urettmessig tilegnelse av helseopplysninger i § 18, straffes med bøter eller fengsel i inntil 1 år.
+Grov urettmessig tilegnelse av helseopplysninger straffes med fengsel i inntil 3 år.
+Ved avgjørelsen av om den urettmessige tilegnelsen av helseopplysninger er grov skal det særlig legges vekt på
+  a) faren for stor skade eller ulempe for den registrerte,
+  b) den tilsiktede vinningen med overtredelsen,
+  c) overtredelsens varighet og omfang,
+  d) den utviste skyld, og
+  e) om handlingen er begått av noen som tidligere er ilagt en strafferettslig reaksjon for liknende handlinger.
 
 § 31. Erstatning
 Den dataansvarlige og databehandleren skal erstatte skader som er oppstått som følge av at helseopplysninger er behandlet i strid med personvernforordningen, etter forordningen artikkel 82 og personopplysningsloven § 30. Ansvaret gjelder tilsvarende ved brudd på denne loven eller forskrifter gitt i medhold av loven.

@@ -8,7 +8,7 @@ Endringslover: LOV-2005-12-09-115, LOV-2006-06-16-20, LOV-2006-12-15-85, LOV-200
 
 Lov om betaling og innkreving av skatte- og avgiftskrav (skattebetalingsloven).
 
-IKKE FULLSTENDIG: 134 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 141 endringer er ikke satt inn:
   LOV-2006-12-15-85: § 11-5 første ledd første punktum skal lyde: (a move in § 11-5 was not understood)
   LOV-2006-12-15-85: § 11-5 annet ledd oppheves. (a move in § 11-5 was not understood)
   LOV-2006-12-15-85: § 24-1 femte ledd skal lyde: (no § 24-1)
@@ -68,7 +68,13 @@ IKKE FULLSTENDIG: 134 endringer er ikke satt inn:
   LOV-2016-05-27-14: § 1-1 annet ledd ny bokstav k skal lyde: (a move in § 1-1 was not understood)
   LOV-2016-05-27-14: § 1-1 tredje ledd skal lyde: (a move in § 1-1 was not understood)
   LOV-2016-05-27-14: § 4-3 annet punktum skal lyde: (§ 4-3 has no punktum 2)
+  LOV-2016-05-27-14: § 5-9 første ledd bokstav a og b skal lyde: (§ 5-9 ledd 1 has no bokstav b)
+  LOV-2016-05-27-14: § 5-9 første ledd bokstav a og b skal lyde: (§ 5-9 ledd 1 has no bokstav b)
+  LOV-2016-05-27-14: Nåværende § 5-9 første ledd bokstav d blir bokstav c. (§ 5-9 ledd 1 has no bokstav b)
   LOV-2016-05-27-14: Nåværende § 1-1 annet ledd bokstav b til i blir bokstav c til ny bokstav j. (not understood)
+  LOV-2016-05-27-14: Ny § 5-10a skal lyde: (§ 5-10a wanted, § 5-10a, 5-13 given)
+  LOV-2016-05-27-14: Kapittel 10 annen deloverskrift skal lyde: (not understood)
+  LOV-2016-06-17-42: § 5-9 første ledd bokstav a skal lyde: (an earlier change of § 5-9 was left out)
   LOV-2016-12-20-114: § 5-1 tredje ledd tredje punktum skal lyde: (§ 5-1 ledd 3 has no punktum 3)
   LOV-2016-12-20-114: § 10-60 annet ledd skal lyde: (an earlier change of § 10-60 was left out)
   LOV-2016-12-20-114: § 11-4 annet ledd annet punktum oppheves. (an earlier change of § 11-4 was left out)
@@ -84,8 +90,8 @@ IKKE FULLSTENDIG: 134 endringer er ikke satt inn:
   LOV-2018-06-22-65: § 5-4 fyrste ledd skal lyde: (two texts for ledd 1)
   LOV-2018-06-22-65: § 5-4 fyrste ledd skal lyde: (two texts for ledd 1)
   LOV-2019-06-21-36: § 11-4 nytt sjette ledd skal lyde: (an earlier change of § 11-4 was left out)
-  LOV-2019-12-20-97: § 5-4a første ledd nåværende annet punktum blir nytt tredje punktum. (no § 5-4a)
-  LOV-2019-12-20-97: § 5-4a første ledd annet punktum skal lyde: (no § 5-4a)
+  LOV-2019-12-20-97: § 5-13 første og annet ledd skal lyde: (an earlier change of § 5-13 was left out)
+  LOV-2019-12-20-97: § 5-13 første og annet ledd skal lyde: (an earlier change of § 5-13 was left out)
   LOV-2020-06-23-105: § 1-1 tredje ledd bokstav d vert oppheva. (an earlier change of § 1-1 was left out)
   LOV-2020-06-23-105: § 2-2 andre ledd skal lyde: (no § 2-2)
   LOV-2020-12-18-149: § 10-3 skal lyde: (1 places, no text)
@@ -116,6 +122,7 @@ IKKE FULLSTENDIG: 134 endringer er ikke satt inn:
   LOV-2024-01-12-5: § 10-60 femte ledd skal lyde: (an earlier change of § 10-60 was left out)
   LOV-2024-01-12-5: Kapittel 10 annen deloverskrift skal lyde: (not understood)
   LOV-2025-04-25-12: § 3-6 første ledd skal lyde: (no § 3-6)
+  LOV-2025-04-25-12: § 5-13 første ledd første punktum skal lyde: (an earlier change of § 5-13 was left out)
   LOV-2025-04-25-12: §§ 14-1 til 14-6 samt overskriften Utlegg oppheves. (not understood)
   LOV-2025-04-25-12: § 18-2 skal lyde: (1 places, no text)
   LOV-2025-06-20-63: § 18-1 første ledd første punktum skal lyde: (an earlier change of § 18-1 was left out)
@@ -298,17 +305,24 @@ Departementet kan i forskrift gi nærmere regler til utfylling av denne paragraf
 [usikker: LOV-2008-12-12-100, LOV-2023-12-20-99]
 
 § 5-3. Fritak for forskuddstrekk og tilbakebetaling av innbetalt forskuddstrekk
-Skattyter som åpenbart ikke vil få utlignet skatt, kan fritas for forskuddstrekk.
-Skattyteren skal fritas for trekk resten av året når skattekontoret finner det overveiende sannsynlig at det som allerede er innbetalt, er tilstrekkelig til dekning av den skatt og trygdeavgift som vil bli utlignet for inntektsåret. Er inntekten falt bort eller foreligger det andre særlige forhold som gjør det overveiende sannsynlig at det som er innbetalt som forskuddstrekk er vesentlig mer enn den skatt og trygdeavgift som vil bli utlignet for inntektsåret, kan skattekontoret bestemme at det overskytende skal betales tilbake til skattyteren. Slik bestemmelse skal bare treffes når det vil virke urimelig å utsette tilbakebetalingen til avregning er foretatt.
+Skattyter som åpenbart ikke vil få fastsatt skatt, kan fritas for forskuddstrekk.
+Skattyteren skal fritas for trekk resten av året når skattekontoret finner det overveiende sannsynlig at det som allerede er innbetalt, er tilstrekkelig til dekning av den skatt og trygdeavgift som vil bli fastsatt for inntektsåret. Er inntekten falt bort eller foreligger det andre særlige forhold som gjør det overveiende sannsynlig at det som er innbetalt som forskuddstrekk er vesentlig mer enn den skatt og trygdeavgift som vil bli fastsatt for inntektsåret, kan skattekontoret bestemme at det overskytende skal betales tilbake til skattyteren. Slik bestemmelse skal bare treffes når det vil virke urimelig å utsette tilbakebetalingen til avregning er foretatt.
 Forskuddstrekk og innbetalt skatt knyttet til tidligere inntektsår, kan i særlige tilfeller, for eksempel ved feilutbetalinger, tilbakebetales til skattyter eller til arbeidsgiver.
 Departementet kan i forskrift gi nærmere regler til utfylling av denne paragrafen.
 
 § 5-4. Plikt til å foreta forskuddstrekk og plikt til å foreta skattetrekk i inntekt etter reglene i skatteloven kapittel 21
 Arbeidsgiver plikter av eget tiltak å foreta forskuddstrekk i henhold til det til enhver tid gjeldende skattekortet og reglene i dette kapitlet
-Aksjeselskap, allmennaksjeselskap samt likestilt selskap og sammenslutning som utbetaler utbytte som er skattepliktig etter skatteloven § 10-13, plikter å foreta forskuddstrekk til dekning av inntektsskatt av slikt utbytte. Det tas ved forskuddstrekket ikke hensyn til fradrag for skjerming etter skatteloven § 10-12. Innlåner som etter avtale om verdipapirlån, jf. skatteloven § 9-11, utbetaler utbyttekompensasjon som nevnt i skatteloven § 10-11 tredje ledd til kontraktsmotpart hjemmehørende i utlandet, plikter å foreta forskuddstrekk til dekning av inntektsskatt av slik kompensasjon.
 Forsikringsselskap plikter å foreta forskuddstrekk til dekning av forsikringstakerens inntektsskatt av skattepliktig årsavkastning av sparedelen av en livsforsikring, jf. skatteloven § 5-20 annet ledd, når forsikringstager som er personlig skattyter ber om det.
 Departementet kan i forskrift gi nærmere regler til utfylling av denne paragrafen.
 [usikker: LOV-2018-06-22-65, LOV-2023-12-20-99, LOV-2026-12-18-84]
+
+§ 5-4 a. Plikt til å foreta skattetrekk i aksjeutbytte til utenlandsk aksjonær og i utbyttekompensasjon
+Aksjeselskap, allmennaksjeselskap samt likestilt selskap og sammenslutning som utbetaler utbytte som er skattepliktig etter skatteloven § 10-13, plikter å foreta skattetrekk til dekning av inntektsskatt av slikt utbytte. Det samme gjelder for tilbyder av aksjesparekonto ved uttak fra aksjesparekonto som er skattepliktig etter skatteloven § 10-13. Det tas ved skattetrekket ikke hensyn til fradrag for skjerming etter skatteloven § 10-12.
+Innlåner som etter avtale om verdipapirlån, jf. skatteloven § 9-11, utbetaler utbyttekompensasjon som nevnt i skatteloven § 10-11 tredje ledd til kontraktsmotpart hjemmehørende i utlandet, plikter å foreta skattetrekk til dekning av inntektsskatt av slik kompensasjon.
+Skattetrekket beregnes av selskapet eller innlåner til det beløp skatten vil utgjøre etter Stortingets vedtak om skatt for det aktuelle året.
+Departementet kan i forskrift gi nærmere regler til utfylling av denne paragrafen.
+§ 5-5 tredje ledd oppheves. Nåværende fjerde til åttende ledd blir nytt tredje til syvende ledd.
+§ 5-6 første ledd bokstav d og e oppheves. Nåværende bokstav f og g blir bokstav d og e.
 
 § 5-4 b. Plikt til å foreta skattetrekk i renter og betaling for immaterielle rettigheter og visse fysiske eiendeler
 Den som betaler rente eller vederlag for bruk av eller retten til å bruke immaterielle rettigheter eller skip, fartøy, rigger mv., fly og helikopter som er skattepliktig etter skatteloven §§ 10-80 eller 10-81, skal foreta skattetrekk til dekning av inntektsskatt av slik rente eller vederlag.
@@ -352,10 +366,11 @@ Departementet kan i forskrift gi regler om beregning av den lott eller part som 
 
 § 5-9. Fradrag i beregningsgrunnlaget for forskuddstrekk
 Det skal gjøres fradrag i beregningsgrunnlaget for:
-  a) pensjonsinnskudd som arbeidsgiver avkorter i lønnen, og som skattyter vil ha krav på fradrag for ved ligningen etter skatteloven § 6-47 første ledd bokstav a og b og § 6-72,
+  a) pensjonsinnskudd som arbeidsgiver avkorter i lønnen, og som skattyter vil ha krav på fradrag for ved ligningen etter skatteloven § 6-47 første ledd bokstav a og b.
   c) fagforeningskontingent som arbeidsgiver avkorter i lønnen, og som skattyter vil ha krav på fradrag for ved ligningen etter skatteloven § 6-20,
   d) fradrag etter skatteloven § 6-61 for sjøfolk bosatt i Norge. Fradraget skal være 29 prosent begrenset oppad til det beløp departementet fastsetter.
 Departementet kan i forskrift bestemme at det ved trekkberegningen skal gjøres andre fradrag i beregningsgrunnlaget for forskuddstrekk enn nevnt ovenfor.
+[usikker: LOV-2016-05-27-14, LOV-2016-06-17-42]
 
 § 5-10. Gjennomføring av forskuddstrekk og skattetrekk etter § 5-4 (kildeskatteordning)
 Forskuddstrekket eller skattetrekket etter § 5-4 første ledd (kildeskatteordning) gjennomføres ved at arbeidsgiveren, eller selskapet som nevnt i § 5-4 annet ledd, beregner trekkbeløpet og holder dette tilbake i oppgjøret med skattyteren. Forskuddstrekket eller skattetrekket gjennomføres når det oppstår adgang for skattyteren til å få godtgjørelsen utbetalt, selv om oppgjør for denne først finner sted på et senere tidspunkt.
@@ -369,9 +384,10 @@ Departementet kan i forskrift gi regler om arbeidsgivers plikt til å føre løn
 Departementet kan i forskrift gi regler som fraviker reglene i denne paragrafen.
 
 § 5-13. Kontroll av arbeidsgivere
-Skattekontoret skal føre kontroll med at arbeidsgivere og andre som etter denne loven, innkrevingsloven eller tvangsfullbyrdelsesloven har plikt til å foreta trekk, leverer opplysninger og foretar forskuddstrekk, skattetrekk og utleggstrekk i samsvar med reglene og de pålegg som er gitt. Skattekontoret eller den offentlige myndighet som har fullmakt fra skattekontoret, kan foreta bokettersyn hos den som plikter å foreta trekk, og kan herunder kreve fremlagt skattekort, trekkpålegg og andre dokumenter og regnskapsmateriale som har betydning for kontrollen. Med dokumenter menes også elektronisk lagrede dokumenter. Pliktene foran gjelder også elektroniske programmer og programsystemer. Også Riksrevisjonen kan foreta slike ettersyn og kreve fremlagt dokumenter som nevnt.
-Ved gjennomsyn av virksomhetens arkiver kan skattekontoret foreta kopiering til datalagringsmedium for senere gjennomgang hos arbeidsgiver eller skattekontor. Departementet kan i forskrift fastsette bestemmelser til utfylling og gjennomføring av kontrollen med arbeidsgivere og andre trekkpliktige, herunder begrensninger for hvilke metoder for kopiering skattekontoret kan benytte.
+Skatteoppkreveren skal føre kontroll med at arbeidsgivere og andre som etter denne loven har plikt til å foreta trekk, leverer opplysninger og foretar forskuddstrekk, skattetrekk og utleggstrekk i samsvar med reglene og de pålegg som er gitt. Skatteoppkreveren eller den offentlige myndighet som har fullmakt fra skatteoppkreveren, kan foreta bokettersyn hos den som plikter å foreta trekk, og kan herunder kreve fremlagt skattekort, trekkpålegg og andre dokumenter og regnskapsmateriale som har betydning for kontrollen. Med dokumenter menes også elektronisk lagrede dokumenter. Pliktene foran gjelder også elektroniske programmer og programsystemer. Også skattekontoret eller Riksrevisjonen kan foreta slike ettersyn og kreve fremlagt dokumenter som nevnt.
+Ved gjennomsyn av virksomhetens arkiver kan skatteoppkreveren eller skattekontoret foreta kopiering til datalagringsmedium for senere gjennomgang hos arbeidsgiver, skatteoppkrever eller skattekontor. Departementet kan i forskrift fastsette bestemmelser til utfylling og gjennomføring av kontrollen med arbeidsgivere og andre trekkpliktige, herunder begrensninger for hvilke metoder for kopiering skatteoppkreveren kan benytte.
 Departementet kan gi forskrift om bokettersyn og gjennomsyn av virksomhetens arkiver (gjennomføringen av kontroll av arbeidsgivere).
+[usikker: LOV-2016-05-27-14, LOV-2019-12-20-97, LOV-2025-04-25-12]
 
 § 5-13 a. Pålegg om bokføring
 Skattekontoret kan pålegge arbeidsgivere og andre som etter loven har plikt til å foreta forskuddstrekk eller skattetrekk, eller utleggstrekk etter innkrevingsloven eller tvangsfullbyrdelsesloven, å oppfylle sin plikt til å innrette bokføringen, spesifikasjonen, dokumentasjonen og oppbevaringen av regnskapsopplysninger i samsvar med regler gitt i, eller i medhold av lov 19. november 2004 nr. 73 om bokføring. Pålegg om bokføring rettes til styret i selskap, samvirkeforetak, forening, innretning eller organisasjon og sendes hvert medlem. Det skal fastsettes en frist for oppfyllelse. Fristen skal være minimum fire uker og ikke lengre enn ett år.
@@ -426,7 +442,7 @@ Upersonlige skattytere skal betale skatten i løpet av året etter inntektsåret
 
 § 6-3. Fastsetting av forskuddsskatt for personlige skattytere
 Forskuddsskatten fastsettes til det beløp som skatten og trygdeavgiften ventes å ville utgjøre etter de satser og regler som gjelder for vedkommende år.
-Forskuddsskatt utstedes på grunnlag av formue og inntekt ved siste ligning. Ved fastsetting av forskuddsskatten skal det gjøres fradrag for beløp som må ventes dekket gjennom forskuddstrekk etter reglene i kapittel 5. Slikt fradrag skal likevel ikke gjøres når lønnsinntekten ikke ventes å ville overstige 10 prosent av den samlede inntekt ved ligningen.
+Forskuddsskatt utstedes på grunnlag av formue og inntekt ved siste skattefastsetting. Ved fastsetting av forskuddsskatten skal det gjøres fradrag for beløp som må ventes dekket gjennom forskuddstrekk etter reglene i kapittel 5. Slikt fradrag skal likevel ikke gjøres når lønnsinntekten ikke ventes å ville overstige 10 prosent av den samlede inntekt ved skattefastsettingen.
 Når en skattyter ber om å få fastsatt forskuddsskatten etter et høyere grunnlag enn det som følger av reglene i dette kapitlet, skal anmodningen i alminnelighet tas til følge.
 Skattekontoret kan til enhver tid forhøye eller sette ned forskuddsskatten når det er begått feil ved den opprinnelige utskrivingen.
 Utstedt forskuddsskatt kan endres når det er overveiende sannsynlig at skattyteren, med den opprinnelige fastsatte forskuddsskatt, vil få en restskatt eller en tilgodesum ved avregningen for vedkommende år som tilsvarer minst en femtedel av det utstedte forskuddsbeløpet.
@@ -435,7 +451,7 @@ Skattekontoret kan frita skattyter fra plikten til å innbetale gjenstående ter
 § 6-4. Fastsetting av forskuddsskatt ved skjønn for personlige skattytere
 For personlige skattytere fastsettes forskuddsskatten i alminnelighet ved skjønn:
   a) når skattyter ikke tidligere har vært tatt opp til skattlegging ved skattekontoret, eller
-  b) når skattyters samlede årsinntekt ved siste ligning er gått opp eller ned med minst en fjerdedel i forhold til nest siste ligning.
+  b) når skattyters samlede årsinntekt ved siste skattefastsetting er gått opp eller ned med minst en fjerdedel i forhold til nest siste skattefastsetting.
 Utenom de tilfeller som er nevnt i første ledd, kan forskuddsskatten fastsettes ved skjønn:
   a) når skattyters inntekts- eller formuesforhold har endret seg vesentlig siden det inntektsåret som ligger til grunn for utskrivingen,
   b) når grunnlaget for utskrivingen i vesentlig grad er påvirket av ekstraordinære tap eller tilfeldige inntekter, eller
@@ -443,15 +459,15 @@ Utenom de tilfeller som er nevnt i første ledd, kan forskuddsskatten fastsettes
 Forskuddsskatt av inntekt av fiske kan alltid fastsettes ved skjønn på grunnlag av den inntekt som skattyter under vanlige forhold kan påregnes å innvinne i løpet av året.
 
 § 6-5. Fastsetting av forskuddsskatt for upersonlige skattytere
-For upersonlige skattytere fastsettes forskuddsskatten lik den utlignede skatt ved siste ligning.
-Det skrives ikke ut forskuddsskatt når den utlignede skatt for vedkommende inntektsår ventes å bli mindre enn 2 000 kroner.
+For upersonlige skattytere fastsettes forskuddsskatten lik den fastsatte skatt ved siste skattefastsetting.
+Det skrives ikke ut forskuddsskatt når den fastsatte skatt for vedkommende inntektsår ventes å bli mindre enn 2 000 kroner.
 Skattekontoret kan forhøye eller sette ned den utskrevne forskuddsskatten når det er gjort feil ved utskrivingen.
-Ligningskontoret kan etter krav fra skattyteren frafalle forskuddsskatten, når det er overveiende sannsynlig at det ikke vil bli utlignet skatt for vedkommende inntektsår. Dersom det er overveiende sannsynlig at det vil oppstå et større avvik mellom utskrevet forskuddsskatt og utlignet skatt, kan skattekontoret etter krav fra skattyter endre utskrivningen. Departementet kan i forskrift gi nærmere bestemmelser om hva som i denne sammenheng vil utgjøre et større avvik.
+Skattekontoret kan etter krav fra skattyteren frafalle forskuddsskatten, når det er overveiende sannsynlig at det ikke vil bli fastsatt skatt for vedkommende inntektsår. Dersom det er overveiende sannsynlig at det vil oppstå et større avvik mellom utskrevet forskuddsskatt og fastsatt skatt, kan skattekontoret etter krav fra skattyter endre utskrivningen. Departementet kan i forskrift gi nærmere bestemmelser om hva som i denne sammenheng vil utgjøre et større avvik.
 Departementet kan i forskrift gi regler om utskriving av forskuddsskatt for bestemte grupper skattytere som avviker fra bestemmelsen i denne paragraf, herunder at det ikke skal utskrives forskuddsskatt.
 
 § 6-6. Nærmere om beregningsgrunnlaget for forskuddsskatt
 Departementet kan treffe vedtak om at beregningsgrunnlaget for forskuddsskatten skal forhøyes eller reduseres med en prosentsats som fastsettes for det enkelte år.
-Skattekontoret kan beslutte at beregningsgrunnlaget for forskuddskatten skal forhøyes eller reduseres med et prosentvis tillegg eller fradag for bestemte grupper skattytere, når det som følge av konjunkturutviklingen eller av andre grunner må ventes en alminnelig stigning eller nedgang i inntekten for denne gruppen i forhold til inntekten ved siste ligning.
+Skattekontoret kan beslutte at beregningsgrunnlaget for forskuddsskatten skal forhøyes eller reduseres med et prosentvis tillegg eller fradrag for bestemte grupper skattytere, når det som følge av konjunkturutviklingen eller av andre grunner må ventes en alminnelig stigning eller nedgang i inntekten for denne gruppen i forhold til inntekten ved siste skattefastsetting.
 
 § 6-7. Tidspunktet for utskriving av forskuddsskatt
 For personlige skattytere utskrives forskuddsskatten før inntektsårets begynnelse. For nye skattepliktige skal forskuddsskatten utskrives snarest mulig etter det tidspunktet da plikten til å svare forskuddsskatt er inntrådt, jf. § 6-1 annet ledd.
@@ -462,14 +478,14 @@ Kapittel 7 Avregning
 
 § 7-1. Gjennomføring av avregningen
 Når skattefastsettingen er gjennomført, skal forskuddstrekk, utskrevet forskuddsskatt og tilleggsforskudd innbetalt innen fristen i § 4-7 gå til fradrag i fastsatt skatt. Det samme gjelder for terminskatt. Avregningen foretas av skattekontoret.
-Når utlignet skatt utgjør et større beløp enn det forskuddet som godskrives skattyteren, blir det manglende beløpet å innbetale som restskatt.
-Når utlignet skatt utgjør et mindre beløp enn det forskuddet som skal godskrives skattyteren, skal den overskytende del av forskuddsbeløpet frafalles. Den del av det frafalte beløpet som er innbetalt, skal betales tilbake til skattyteren.
+Når fastsatt skatt utgjør et større beløp enn det forskuddet som godskrives skattyteren, blir det manglende beløpet å innbetale som restskatt.
+Når fastsatt skatt utgjør et mindre beløp enn det forskuddet som skal godskrives skattyteren, skal den overskytende del av forskuddsbeløpet frafalles. Den del av det frafalte beløpet som er innbetalt, skal betales tilbake til skattyteren.
 Departementet kan i forskrift gi regler om at
   a) også andre forskuddsbeløp skal inngå i avregningen, og om godskriving av forskuddstrekk som ikke er innbetalt av arbeidsgiver.
   b) tilskudd fra Enova til energieffektiviseringstiltak på egen bolig skal inngå i avregningen.
 
 § 7-2. Ny avregning
-Blir utlignet skatt endret etter ligningsloven kapittel 9, skal det foretas ny avregning.
+Blir fastsatt skatt endret etter skatteforvaltningsloven § 9-4, kapittel 12 eller kapittel 13, skal det foretas ny avregning.
 Departementet kan i forskrift gi regler om ny avregning i andre tilfeller enn etter første ledd.
 
 § 7-3. Tilbakebetaling av forskuddstrekk mv.
@@ -479,17 +495,17 @@ Skattyter som har fått utbetalt lønn eller annen godtgjørelse som det er fore
   b) når skatt ikke er fastsatt fordi inntekten ikke har nådd opp i skattepliktig størrelse.
 
 § 7-4. Avsluttende bestemmelser
-Bestemmelsene i dette kapitlet er uten betydning for plikten til å svare renter av utskrevet forskuddsskatt som ikke frafalles etter § 7-1 tredje ledd. Rettslige forføyninger til inndriving av forskuddsskatt beholder sin virkning også etter at ligning og avregning er foretatt.
+Bestemmelsene i dette kapitlet er uten betydning for plikten til å svare renter av utskrevet forskuddsskatt som ikke frafalles etter § 7-1 tredje ledd. Rettslige forføyninger til inndriving av forskuddsskatt beholder sin virkning også etter at skattefastsetting og avregning er foretatt.
 Departementet kan i forskrift gi nærmere regler til utfylling og gjennomføring av dette kapitlet.
 
 Kapittel 8 Fordeling av skatt mellom skattekreditorene
 
 § 8-1. Grunnlaget for fordeling
-Innbetalt formues- og inntektsskatt (skatt) og trygdeavgift fra personlige skattytere for et inntektsår skal fordeles mellom staten, fylkeskommunen, kommunen og folketrygden på grunnlag av den samlede utligning av skatt til staten, skatt til fylkeskommunen, skatt til kommunen og trygdeavgift til folketrygden for vedkommende inntektsår.
+Innbetalt formues- og inntektsskatt (skatt) og trygdeavgift fra personlige skattytere for et inntektsår skal fordeles mellom staten, fylkeskommunen, kommunen og folketrygden på grunnlag av den samlede fastsatte skatt til staten, skatt til fylkeskommunen, skatt til kommunen og trygdeavgift til folketrygden for vedkommende inntektsår.
 Innbetalt skatt fra upersonlige skattytere for et inntektsår blir å fordele mellom staten, fylkeskommunen og kommunen på grunnlag av den samlede fastsatte skatt til staten, skatt til fylkeskommunen og skatt til kommunen for vedkommende år.
 Fradrag for utenlandsk skatt etter intern norsk rett eller skatteavtale skal for personlige skattytere fordeles forholdsmessig mellom skatt til staten, fylkeskommunen og kommunen. For upersonlige skattytere skal tilsvarende fradrag overføres til staten.
 Fradrag i inntektsskatt for kildeskatt på renter og royalty mv. etter skatteloven §§ 16-70 og 16-71 skal for personlige skattytere fordeles forholdsmessig mellom staten, fylkeskommunen og kommunen på grunnlag av samlet fastsatt trinnskatt og fellesskatt til staten, inntektsskatt til fylkeskommunen, og inntektsskatt til kommunen. For upersonlige skattytere skal tilsvarende fradrag overføres til staten.
-Skattedirektoratet kan i forskrift gi nærmere regler om gjennomføringen av denne paragrafen, herunder om hvordan endringer i ligningen skal inngå i fordelingen.
+Skattedirektoratet kan i forskrift gi nærmere regler om gjennomføringen av denne paragrafen, herunder om hvordan endringer i skattefastsettingen skal inngå i fordelingen.
 Departementet kan gi forskrift om fordeling mellom skattekreditorene av renter, innkrevingsutgifter og gebyr, herunder utgifter ved tvister som nevnt i kapittel 17, skatteforvaltningsloven kapittel 15 og innkrevingsloven § 36.
 
 § 8-2. Særskilte fordelingsregler for personlige skattytere

@@ -41,7 +41,7 @@ public class AnnouncementReader {
     private static final String INSTRUCTION = "\\b(?:skal lyde|skal lyda|skal heite|skal ha følgende|oppheves|vert oppheva|blir oppheva"
             + "|opphevast|utgår|går ut|endres|endrast|vert endra|blir endra|tilføyes|tilføyast|blir ny|vert ny|erstattes|føyes)\\b";
     private static final Pattern LIKE_INSTRUCTION = pattern(INSTRUCTION + "|\\blyd[ea]\\b.{0,20}:$");
-    private static final Pattern STARTS_LIKE_INSTRUCTION = Pattern.compile("^(?:I\\s|§|Ny|Nå|No|Kap|Overskr|Endring)");
+    private static final Pattern STARTS_LIKE_INSTRUCTION = Pattern.compile("^(?:I\\s|§|Ny|Nå|Gjeld|No|Kap|Overskr|Endring)");
     private static final Pattern MOVE = pattern("^(?:§[^.]{1,60})?(?:nåværende|noverande|nåverende|någjeldende|någjeldande|gjeldende)"
             + "\\s.{2,200}\\s(?:blir|vert|flytt\\w+)\\s");
     /** "1. ", "a) " in front of a line. */
@@ -302,10 +302,12 @@ public class AnnouncementReader {
         if (awaitsText() && open.operations.size() == 1 && CHAPTER_HEADING.matcher(name).matches()) {
             Operation operation = open.operations.get(0);
             List<Place> place = operation.place;
-            if (operation.action == Action.REPLACE && place.size() == 2
+            if (open.wantsText() && place.size() == 2
                     && place.get(0).kind == Kind.KAPITTEL && last(place).kind == Kind.OVERSKRIFT
                     && Provision.number(place.get(0).value).equals(NewTexts.chapterNumber(name))) {
                 open.blocks.add(Block.heading(new Unit(name)));
+                close();
+                return;
             }
         }
         if (takesText() && !PART_NUMBER.matcher(name).find() && open.isAbout(Kind.KAPITTEL, Kind.AVSNITT)) {

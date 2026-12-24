@@ -229,6 +229,18 @@ public class AnnouncementReaderTest {
 
     // ---- Which law
 
+    /** LOV-2024-06-21-42 for LOV-1998-07-17-56: the heading in the text is no new part of the announcement. */
+    @Test
+    void lawStaysTheSameAfterAChapterHeading() {
+        Announcement a = AnnouncementReader.read(page("Lov om endringer i flere lover", "# II",
+                "I lov 17. juli 1998 nr. 56 om årsregnskap gjøres følgende endringer:", "! Kapittel 3 overskriften skal lyde:",
+                "# Kapittel 3. Årsregnskap", "! § 3-1 første ledd skal lyde:", "Nytt.", "# III", "! § 4 oppheves."),
+                "LOV-2000-01-01-1", Collections.emptyMap());
+        assertAmendments(a, "LOV-1998-07-17-56: replace kapittel 3/overskrift", "LOV-1998-07-17-56: replace § 3-1/ledd 1");
+        assertEquals("II", a.amendments.get(1).part);
+        assertUnknown(a, "null: § 4 oppheves. (which law?)");
+    }
+
     @Test
     void lawAndInstructionInOneLine() {
         assertTexts(read("LOV-2000-01-01-1", "I lov 1. februar 1990 nr. 7 om testing skal § 5 første ledd lyde:", "Nytt."),
@@ -272,6 +284,15 @@ public class AnnouncementReaderTest {
         assertAmendments(read("LOV-2000-01-01-1", "3. I lov av 23. oktober 1959 nr. 3 om oreigning av fast eigedom oppheves § 30 nr. 8.",
                 "4. Lov av 20. desember 1974 nr. 68 om veifraktavtaler endres slik:", "! § 2 oppheves."),
                 "LOV-1959-10-23-3: repeal § 30/nr 8", "LOV-1974-12-20-68: repeal § 2");
+    }
+
+    /** § 10-4 in LOV-2009-06-19-60: the move was printed as the end of the new § 10-4. */
+    @Test
+    void currentProvisionThatMovesIsNoLawText() {
+        Announcement a = changes("! § 5 skal lyde:", "§ 5 Ny", "Ett.", "! Gjeldende § 5 om sletting av opplysninger blir § 6.");
+        assertAmendments(a, "LOV-1990-02-01-7: replace § 5");
+        assertEquals(1, a.amendments.get(0).provision.ledd.size());
+        assertUnknown(a, "LOV-1990-02-01-7: Gjeldende § 5 om sletting av opplysninger blir § 6. (not understood)");
     }
 
     /** From LOV-2003-06-20-45, no. 109: not the law of the line before, and not its §. */

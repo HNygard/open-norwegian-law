@@ -8,7 +8,7 @@ Endringslover: LOV-2001-06-15-64, LOV-2002-06-28-55, LOV-2002-08-30-67, LOV-2005
 
 Lov om gjennomføring av straff mv. (straffegjennomføringsloven).
 
-IKKE FULLSTENDIG: 90 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 88 endringer er ikke satt inn:
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
   LOV-2005-05-20-28: § 44 annet ledd skal lyde: (two texts for ledd 2)
   LOV-2005-05-20-28: § 54 første ledd bokstav d skal lyde: (two texts for bokstav d)
@@ -58,11 +58,9 @@ IKKE FULLSTENDIG: 90 endringer er ikke satt inn:
   LOV-2014-02-28-3: § 7 bokstav g skal lyde: (an earlier change of § 7 was left out)
   LOV-2014-02-28-3: § 16 annet ledd tredje punktum skal lyde: (an earlier change of § 16 was left out)
   LOV-2014-02-28-3: § 16 annet ledd femte punktum skal lyde: (an earlier change of § 16 was left out)
-  LOV-2014-05-09-16: I § 7 b erstattes «§ 16 sjette ledd» med «§ 16 syvende ledd». (no § 7b)
   LOV-2014-05-09-16: I § 16 syvende ledd annet punktum erstattes «§ 16 tredje ledd bokstav d) og e)» med «fjerde ledd bokstav d og e». (an earlier change of § 16 was left out)
   LOV-2014-05-09-16: I § 7 bokstav i erstattes «§ 26 sjette ledd» med «§ 16 syvende ledd». (not understood)
   LOV-2014-06-20-49: § 16 nytt åttende ledd skal lyde: (an earlier change of § 16 was left out)
-  LOV-2015-06-19-65: § 7 b skal lyde: (no § 7b)
   LOV-2015-06-19-65: § 26 tredje ledd annet punktum skal lyde: (an earlier change of § 26 was left out)
   LOV-2015-06-19-65: § 40 syvende ledd første punktum skal lyde: (an earlier change of § 40 was left out)
   LOV-2015-06-19-65: § 40 åttende ledd oppheves. Nåværende niende ledd blir åttende ledd. (an earlier change of § 40 was left out)
@@ -77,7 +75,6 @@ IKKE FULLSTENDIG: 90 endringer er ikke satt inn:
   LOV-2016-04-22-3: § 52 annet punktum skal lyde: (§ 52 has no punktum 2)
   LOV-2016-12-16-98: § 42 første ledd tredje punktum skal lyde: (an earlier change of § 42 was left out)
   LOV-2019-12-20-105: § 7 bokstav i skal lyde: (an earlier change of § 7 was left out)
-  LOV-2019-12-20-105: § 7 b første ledd skal lyde: (no § 7b)
   LOV-2019-12-20-105: § 16 annet ledd oppheves. Nåværende tredje til åttende ledd blir annet til syvende ledd. (an earlier change of § 16 was left out)
   LOV-2019-12-20-105: § 16 annet ledd oppheves. Nåværende tredje til åttende ledd blir annet til syvende ledd. (an earlier change of § 16 was left out)
   LOV-2019-12-20-105: § 16 annet ledd oppheves. Nåværende tredje til åttende ledd blir annet til syvende ledd. (an earlier change of § 16 was left out)
@@ -91,6 +88,7 @@ IKKE FULLSTENDIG: 90 endringer er ikke satt inn:
   LOV-2020-05-26-49: I lov 18. mai 2001 nr. 21 om gjennomføring av straff mv. skal nytt midlertidig kapittel 3 A lyde: (no chapter 3A)
   LOV-2021-12-17-149: Nytt kapittel 3 A skal lyde: (there is a § 45 a already)
   LOV-2023-06-02-18: Etter § 8 skal nytt kapittel 2 A lyde: (not understood)
+  LOV-2023-12-20-111: § 40 åttende ledd skal lyde: (an earlier change of § 40 was left out)
   LOV-2024-11-29-73: § 42 femte ledd nytt tredje punktum skal lyde: (an earlier change of § 42 was left out)
   LOV-2025-06-10-32: § 9 b andre ledd nytt fjerde til sjette punktum skal lyde: (no § 9b)
   LOV-2025-06-10-32: § 9 b andre ledd nytt fjerde til sjette punktum skal lyde: (no § 9b)
@@ -172,6 +170,9 @@ Uten hinder av taushetsplikten har kriminalomsorgen rett til å innhente fra:
   c) Helsepersonell i helse- og omsorgstjenesten; opplysninger som nevnt i bokstav b, samt opplysninger som er strengt nødvendige for å avverge fare for liv og helse for den innsatte selv, andre innsatte og tilsatte.
 Opplysningene skal gis uten ugrunnet opphold. Regiondirektøren avgjør hvem som har myndighet til å innhente og motta opplysninger som er nevnt ovenfor.
 
+§ 7 b. Varsel til fornærmede eller dennes etterlatte
+For regler om varsling til fornærmede eller dennes etterlatte om kriminalomsorgens avgjørelser, se § 16 sjette ledd, § 16 a tredje ledd jf. § 16 sjette ledd, § 20 annet ledd, § 36 tredje ledd, § 40 siste ledd, § 42 sjette og syvende ledd og straffeloven § 45 sjette ledd.
+
 § 8. Krav til tilsatte mv.
 For å bli tilsatt i kriminalomsorgen kan det settes spesielle krav til utdanningen. Det må ikke være noe å utsette på vandelen til tilsatte i kriminalomsorgen. En tilsatt kan midlertidig eller varig forflyttes til en annen driftsenhet i kriminalomsorgen dersom hensynet til tjenesten tilsier det.
 [usikker: LOV-2007-06-29-83, LOV-2023-06-02-18]
@@ -217,7 +218,7 @@ Kriminalomsorgen kan overføre innsatte til et annet fengsel dersom
 Innsatte som gjennomfører straff i avdeling med særlig høyt sikkerhetsnivå, kan overføres til annet fengsel for å forebygge brudd på ro, orden og sikkerhet i avdelingen selv om vilkårene etter første ledd bokstavene a til e ikke er oppfylt.
 Domfelte som selv ønsker det, kan overføres til annet fengsel dersom dette er hensiktsmessig for den videre straffegjennomføring.
 Domfelte som gjennomfører forvaring eller strafferettslig særreaksjon i fengsel, kan overføres til avdeling tilrettelagt for innsatte med særlige behov, jf. § 10 annet ledd, selv om vilkårene i første ledd bokstavene a) til e) ikke er oppfylt. Overføringen må være nødvendig for å forebygge brudd på ro, orden og sikkerhet eller for å ivareta domfeltes særlige behov.
-Domfelte kan midlertidig overføres til annet fengsel i forbindelse med rettsmøte. I særlige unntakstilfeller kan overføring i forbindelse med rettsmøte også skje fra fengsel til politiarrest. Oppholdet i politiarrest skal være så kort som mulig.
+Domfelte som gjennomfører forvaring i fengsel, kan overføres til avdeling tilrettelagt for innsatte med særlige behov, jf. § 10 annet ledd, selv om vilkårene i første ledd bokstavene a til g eller annet ledd ikke er oppfylt. I særlige unntakstilfeller kan overføring i forbindelse med rettsmøte også skje fra fengsel til politiarrest. Oppholdet i politiarrest skal være så kort som mulig.
 Domfelte kan midlertidig overføres til annet fengsel i forbindelse med rettsmøte. Kortvarig overføring kan også skje i påvente av transport ut av landet. Overføring kan i begge tilfeller skje til fengsel med høyere sikkerhetsnivå. I særlige unntakstilfeller kan overføring i forbindelse med rettsmøte også skje fra fengsel til politiarrest. Oppholdet i politiarrest eller i fengsel nær utreisested, skal være så kort som mulig.
 Domfelte som gjennomfører straff utenfor fengsel etter §§ 16 eller 16 a, kan tilbakeføres til fengsel dersom det er sannsynlig at domfelte har begått eller vil begå en straffbar handling, unndra seg gjennomføringen eller bryte forutsetninger og vilkår for gjennomføring av straff utenfor fengsel.
 
@@ -282,7 +283,7 @@ Kriminalomsorgen kan midlertidig holde tilbake penger eller gjenstander som er f
 
 § 27. Undersøkelse av personer og gjenstander
 Kriminalomsorgen kan på fengselsområdet undersøke personer og gjenstander ved bruk av teknisk utstyr eller hund for å forhindre at det tas med gjenstander som ikke er tillatt. Ved positivt utslag, eller når personen ikke medvirker til undersøkelsen, kan fengslet avvise personen. Ved funn av gjenstander som ikke er tillatt, gjelder reglene i § 26 tredje ledd.
-Dersom undersøkelsen etter første ledd gir positivt utslag, eller kriminalomsorgen ellers beslutter det, kan en person visiteres dersom han eller hun samtykker. Dersom undersøkelsen etter første ledd gir positivt utslag, eller det ellers er grunn til å anta at en person forsøker å ta med seg gjenstander som ikke er tillatt inn i fengslet, kan en person holdes tilbake av tilsatte inntil politiet ankommer selv om personen ikke samtykker til visitasjon. Ved funn av gjenstand som ikke er tillatt, gjelder bestemmelsen i første ledd annet og tredje punktum tilsvarende.
+Dersom undersøkelsen etter første ledd gir positivt utslag, eller kriminalomsorgen ellers beslutter det, kan en person visiteres dersom vedkommende samtykker. Dersom undersøkelsen etter første ledd gir positivt utslag, eller det ellers er grunn til å anta at en person forsøker å ta med seg gjenstander som ikke er tillatt inn i fengslet, kan en person holdes tilbake av tilsatte inntil politiet ankommer selv om personen ikke samtykker til visitasjon. Ved funn av gjenstand som ikke er tillatt, gjelder bestemmelsen i første ledd annet og tredje punktum tilsvarende.
 Undersøkelse etter første ledd ved bruk av teknisk utstyr eller hund overfor advokat og offentlig myndighetsrepresentant, herunder diplomatisk eller konsulær representant, kan bare finne sted i avdeling med høyt eller særlig høyt sikkerhetsnivå. Disse personer kan bare avvises etter første ledd dersom de ikke medvirker til undersøkelsen. Ved positivt utslag kan kontrolltiltak som nevnt i § 31 tredje ledd, jf. sjette ledd iverksettes.
 Enhver kan avkreves gyldig legitimasjon for å sikre rett identitet.
 Før kriminalomsorgen gir tillatelse til besøk til innsatte, kan det på forhånd kreves utlevert opplysninger fra politiet om den besøkende. Slike opplysninger kan utleveres for å avverge og forebygge kriminalitet og for å ivareta sikkerheten i fengselet, jf. politiregisterloven §§ 27 og 30.
@@ -363,7 +364,7 @@ Et tvangsmiddel kan bare brukes når mindre inngripende tiltak forgjeves har væ
 Et tvangsmiddel skal ikke brukes lenger enn det som er strengt nødvendig for å oppnå formålet. Kriminalomsorgen skal fortløpende vurdere om det fortsatt er grunnlag for tvangsbruken. Tvangsmidler skal brukes med varsomhet, slik at ingen blir påført unødig skade eller lidelse. Det skal ikke brukes mer fysisk makt enn det som er strengt nødvendig for å gjennomføre tiltaket.
 Beslutning om bruk av tvangsmiddel skal treffes av enhetsleder eller den som enhetsleder gir slik myndighet. Beslutningen skal nedtegnes skriftlig og begrunnes.
 
-§ 40. Reaksjon på brudd ved gjennomføring av fengselsstraff og strafferettslige særreaksjoner
+§ 40. Reaksjon på brudd ved gjennomføring av fengselsstraff og forvaring
 Kriminalomsorgen kan ilegge reaksjon etter denne bestemmelse dersom innsatte forsettlig eller uaktsomt har brutt reglene for ro, orden og disiplin eller forutsetninger og vilkår fastsatt i eller i medhold av denne loven. Dette omfatter brudd som er begått under midlertidig fravær fra fengsel eller under transport til og fra fengsel. Reaksjon kan også besluttes overfor den som har medvirket til brudd.
 Følgende reaksjoner kan anvendes
   a) skriftlig irettesettelse,
@@ -377,7 +378,7 @@ Reaksjonen kan gjøres betinget med en prøvetid på inntil tre måneder. Dersom
 Dersom helsemessige eller andre særlige grunner taler for det, kan en reaksjon avbrytes eller helt eller delvis ettergis. Hvis gjennomføringen av en avbrutt reaksjon ikke er iverksatt på nytt innen tre måneder, er reaksjonen ettergitt.
 Den som forsettlig eller grovt uaktsomt unnlater å etterkomme pålegg som nevnt i straffeprosessloven § 461 første ledd, straffes med bøter eller fengsel inntil 3 måneder. Fengselsstraff under 14 dager kan idømmes.
 Dersom det er av betydning for fornærmede i straffesaken eller dennes etterlatte å få kjennskap til at domfelte unndrar seg gjennomføringen av fengselsstraff, forvaring eller strafferettslige særreaksjoner, skal kriminalomsorgen så snart som mulig varsle fornærmede eller dennes etterlatte om unndragelsen.
-[usikker: LOV-2012-01-20-6, LOV-2015-06-19-65, LOV-2019-12-20-105, LOV-2026-05-12-18]
+[usikker: LOV-2012-01-20-6, LOV-2015-06-19-65, LOV-2019-12-20-105, LOV-2023-12-20-111, LOV-2026-05-12-18]
 
 § 41. Forberedelse til løslatelse
 Kriminalomsorgen skal i god tid forberede og bidra til at forholdene legges til rette for prøveløslatelse. Dette gjelder så langt mulig også overfor innsatte som gjennomfører kortere fengselsstraff. Det skal i nødvendig utstrekning tas kontakt med offentlige myndigheter, organisasjoner eller privatpersoner som kan yte bistand for å oppnå ordnede boligforhold, arbeid, opplæring eller andre tiltak som kan bidra til en lovlydig livsførsel etter løslatelse. Dersom innsatte er under 25 år og samtykker til det, skal kriminalomsorgen alltid etablere slik kontakt, og i tillegg koordinere planlegging og tilrettelegging av tiltak ved løslatelse.
@@ -533,16 +534,72 @@ Kongen gir forskrift om blant annet
   g) informasjonsplikt, innsyn, retting, sperring og sletting av opplysninger,
   h) informasjonssikkerhet og internkontroll.
 
+§ 10 a. Særregler for unge innsatte
+Når noen under 18 år innsettes i fengsel, skal oppholdet tilrettelegges etter deres behov. Enheter som opprettes spesielt for innsatte under 18 år skal ha et tverretatlig team som skal ivareta de unges behov under straffegjennomføringen og forberede tiden etter løslatelse.
+Kriminalomsorgen gir utfyllende bestemmelser om krav til fengsel som benyttes til innsatte under 18 år, krav til ansattes utdanning, samt til det tverretatlige teamets sammensetning, funksjon og arbeidsoppgaver.
+
+Kapittel 1 B. Særlig om behandling av personopplysninger i Infoflyt-systemet
+
+§ 4f. Formålet med behandlingen av personopplysninger i Infoflyt-systemet
+Kriminalomsorgen kan behandle personopplysninger om domfelte og innsatte i Infoflyt-systemet dersom det er nødvendig for å
+  a) forebygge og forhindre rømning når det foreligger rømningsfare
+  b) forebygge og forhindre anslag utenfra for å bistå til rømning
+  c) forebygge og forhindre gisseltaking
+  d) forebygge, forhindre og bekjempe organisert kriminalitet, terror, voldelig ekstremisme eller annen alvorlig kriminalitet under gjennomføringen av varetekt, straff og andre strafferettslige reaksjoner eller
+  e) ivareta sikkerheten til innsatte eller domfelte eller andre personer med spesielt beskyttelsesbehov.
+I vurderingen av om det er nødvendig å behandle personopplysninger i Infoflyt-systemet, skal kriminalomsorgen særlig legge vekt på det straffbare forholdets art og hvor alvorlig det er, straffens lengde, strafferettslig historikk, adferd under tidligere straffegjennomføring, andre straffbare forhold som er under etterforskning eller domstolsbehandling, tilknytning til kriminelle nettverk, samarbeidspartneres kjennskap til den innsatte eller domfelte og andre forhold som gir grunn til å anta at vedkommende vil begå eller medvirke til handlinger som nevnt i første ledd bokstav a til d.
+Er den innsatte eller domfelte registrert i Infoflyt-systemet, kan kriminalomsorgen behandle personopplysninger om vedkommendes besøkende, telefon- eller brevkontakter, familiemedlemmer, venner, bekjente og andre som har eller søker kontakt med den innsatte eller domfelte eller som den innsatte eller domfelte søker kontakt med, når kontakten antas opprettet eller ønskes opprettet for å begå eller medvirke til handlinger som nevnt i første ledd bokstav a til d.
+Kriminalomsorgen kan også behandle personopplysninger om andre personer, dersom det er nødvendig for å ivareta sikkerheten til personene selv eller til innsatte eller domfelte i tilfeller hvor det foreligger spesielt beskyttelsesbehov etter første ledd bokstav e.
+
+§ 4g. Kriminalomsorgens informasjonsplikt
+Den behandlingsansvarlige i kriminalomsorgen skal informere den registrerte om at det behandles personopplysninger om vedkommende i Infoflyt-systemet og at opplysningene kan utleveres til politiet og påtalemyndigheten etter § 4i.
+Den behandlingsansvarlige kan unnlate å informere den registrerte dersom
+  a) det er nødvendig for å ivareta formålene i § 4f første ledd bokstav a til e
+  b) det er nødvendig av hensyn til nasjonal eller offentlig sikkerhet
+  c) opplysningene er mottatt fra Politiets sikkerhetstjeneste eller
+  d) den registrerte ikke er innsatt eller domfelt, og det ikke opprettes en egen sak på vedkommende i Infoflyt-systemet.
+
+§ 4h. Den registrertes rett til innsyn
+Den registrerte som ber om det, skal gis innsyn i de opplysningene som er registrert om vedkommende i Infoflyt-systemet og de opplysningene som er utlevert til politiet og påtalemyndigheten.
+Innsynet kan nektes helt eller delvis dersom
+  a) det er nødvendig for å ivareta formålene i § 4f første ledd bokstav a til e
+  b) det er nødvendig av hensyn til nasjonal eller offentlig sikkerhet eller
+  c) opplysningene er mottatt fra Politiets sikkerhetstjeneste.
+Dersom begjæringen om innsyn ikke tas til følge og det er grunnlag for kriminalomsorgen å unnlate å informere den registrerte etter § 4g annet ledd, skal det gis et svar som ikke tilkjennegir at det foreligger en registrering i Infoflyt-systemet.
+
+§ 4i. Utlevering av personopplysninger til politiet og påtalemyndigheten
+Er det nødvendig for å ivareta formålene i § 4f første ledd bokstavene a til e eller for at politiet skal kunne foreta en risikovurdering i tilknytning til den registrerte innsatte eller domfelte, kan kriminalomsorgen uten hinder av taushetsplikt utlevere opplysninger til politiet og påtalemyndigheten.
+
+§ 4j. Datatilsynets kontroll og virkemidler
+Datatilsynet skal etter begjæring fra den registrerte eller den som antar å være registrert, kontrollere at opplysningene om vedkommende er behandlet i samsvar med loven og at reglene om informasjonsplikt og innsyn er fulgt. Dette gjelder ikke opplysninger som kriminalomsorgen har mottatt fra Politiets sikkerhetstjeneste.
+Har kriminalomsorgen eller politiet besluttet unntak fra informasjonsplikten etter § 4 g annet ledd eller politiregisterloven § 48, skal ikke svaret tilkjennegi at det foreligger en registrering i Infoflyt-systemet.
+Datatilsynet kan ikke gi pålegg om innsyn i opplysninger som kriminalomsorgen eller politiet har unntatt fra innsynsretten etter § 4h annet ledd eller politiregisterloven § 49 fjerde ledd.
+
+§ 4k. Forskrifter
+Kongen kan gi forskrifter om
+  a) behandlingsansvar
+  b) type opplysninger som kan behandles
+  c) opplysningskvalitet
+  d) tilgang
+  e) samarbeid med politiet
+  f) framgangsmåte ved opprettelse og avslutning av sak
+  g) informasjonsplikt
+  h) innsyn
+  i) retting, sperring og sletting
+  j) handleplikt ved feil eller mangler
+  k) oppbevaring og bruk av sperret informasjon
+  l) utlevering av informasjon til politiet
+  m) saksbehandlingsregler
+  n) klage og klagefrist
+  o) tilsyn og
+  p) informasjonssikkerhet og internkontroll.
+
 § 8 a. Erstatning for skader ved trening og øvelse i fysisk maktanvendelse og håndtering av kritiske situasjoner i kriminalomsorgen
 Ansatte i kriminalomsorgen har krav på erstatning av staten for skader som skyldes pålagt organisert trening og øvelse i fysisk maktanvendelse og håndtering av kritiske situasjoner i kriminalomsorgen, og som ikke dekkes etter yrkesskadeforsikringsloven § 11. Lidelser som nevnt i folketrygdloven § 13-3 tredje ledd dekkes ikke.
 Erstatningen skal utmåles som om skaden var en yrkesskade etter yrkesskadeforsikringsloven. Yrkesskadeforsikringsloven §§ 14 og 15 gjelder tilsvarende.
 Reglene om enkeltvedtak i forvaltningsloven kapittel IV, V og VI gjelder ikke for krav som behandles etter denne bestemmelsen.
 Som ansatt i kriminalomsorgen etter første ledd regnes enhver som gjør arbeid eller utfører verv i kriminalomsorgens tjeneste. Dette omfatter også ansatte og aspiranter ved Kriminalomsorgens høgskole og utdanningssenter KRUS.
 Departementet kan i forskrift gi nærmere regler om retten til erstatning, herunder vilkårene for erstatning og saksbehandlingsregler.
-
-§ 10 a. Særregler for unge innsatte
-Når noen under 18 år innsettes i fengsel, skal oppholdet tilrettelegges etter deres behov. Enheter som opprettes spesielt for innsatte under 18 år skal ha et tverretatlig team som skal ivareta de unges behov under straffegjennomføringen og forberede tiden etter løslatelse.
-Kriminalomsorgen gir utfyllende bestemmelser om krav til fengsel som benyttes til innsatte under 18 år, krav til ansattes utdanning, samt til det tverretatlige teamets sammensetning, funksjon og arbeidsoppgaver.
 
 § 16 a. Straffegjennomføring utenfor fengsel med elektronisk kontroll
 Dersom den idømte ubetingede fengselsstraffen eller resterende tid frem til forventet løslatelse er inntil 6 måneder, og det er hensiktsmessig for å sikre en positiv utvikling og motvirke ny kriminalitet, kan straffen gjennomføres utenfor fengsel når det settes vilkår om at domfelte skal være undergitt elektronisk kontroll. Straffegjennomføring med elektronisk kontroll skal ikke besluttes dersom formålet med straffen eller hensynet til en sikkerhetsmessig forsvarlig gjennomføring taler imot det.

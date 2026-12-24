@@ -8,11 +8,9 @@ Endringslover: LOV-2005-05-27-31, LOV-2006-05-19-16, LOV-2008-06-27-71, LOV-2009
 
 Lov om vassdrag og grunnvann (vannressursloven).
 
-IKKE FULLSTENDIG: 4 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
   LOV-2014-03-28-9: Lov om endringer i viltloven, naturmangfoldloven mv. (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2024-12-06-74: § 64 første ledd skal lyde: (§ 64 has no ledd 4)
-  LOV-2024-12-06-74: § 64 fjerde ledd skal lyde: (§ 64 has no ledd 4)
 
 Ot.prp.nr.39 (1998–1999), Innst.O.nr.101 (1999–2000) og Besl.O.nr.1 (2000–2001). Odels- og lagtingsvedtak hhv. 12. og 31. oktober 2000. Fremmet av Olje- og energidepartementet.
 Følgende lover oppheves:
@@ -263,6 +261,9 @@ I vernede vassdrag der vernet ivaretas gjennom denne lov, kan eksisterende anleg
   8) Når vassdragsmyndigheten treffer avgjørelser som gjelder et vernet vassdrag etter denne lov, skal det legges vesentlig vekt på hensynet til verneverdiene. Vassdragsmyndigheten kan avslå en søknad om konsesjon uten ytterligere saksbehandling. Blir det gitt konsesjon, skal begrunnelsen for vedtaket vise hvordan verneverdiene antas å bli berørt og hvorfor dette ikke har vært avgjørende for vedtaket.
   9) Langs vernede vassdrag kan vassdragsmyndigheten treffe vedtak om å reetablere vegetasjon som er naturlig på stedet i en sone langs bredden som fastsettes i bindende plan etter plan- og bygningsloven. For tap som følge av vedtaket betales erstatning etter reglene i lov 6. april 1984 nr. 17 om vederlag ved oreigning av fast eigedom. Med mindre annet er avtalt, fastsettes erstatningen ved skjønn som begjæres av vassdragsmyndigheten.
 
+§ 35 a. (vassdragstiltak i nasjonale laksevassdrag)
+Når det treffes vedtak eller gjennomføres tiltak som kan påvirke laksens levevilkår, skal de særskilte hensyn som følger av Stortingets vedtak om nasjonale laksevassdrag og nasjonale laksefjorder, legges til grunn. I disse områdene skal laksen sikres en særlig beskyttelse mot skadelige inngrep.
+
 Kapittel 6 Sikring mot skade
 
 § 36. (forskrifter om krav til sikkerhet)
@@ -300,6 +301,11 @@ Vassdragsmyndigheten kan overføre et vassdragsanlegg som ønskes nedlagt til no
 § 43. (oppløsning av fløtingsforeninger)
 Før en fløtingsforening blir oppløst, skal foreningens fløtingsanlegg overdras eller nedlegges i samsvar med reglene i dette kapittel og annen nødvendig opprydding foretas, eller det skal stilles slik sikkerhet for fortsatt drift og vedlikehold samt mulig ansvar som vassdragsmyndigheten fastsetter. Vassdragsmyndigheten kan pålegge en fløtingsforening å stille sikkerhet for utgiftene til nedlegging av fløtingsanlegg.
 
+§ 43 a. (forvalteransvar og aktsomhetsplikt)
+Enhver skal opptre aktsomt for å unngå at grunnvann påvirkes til skade eller ulempe for allmenne eller private interesser.
+Grunnvannstiltak skal planlegges og gjennomføres slik at de er til minst mulig skade og ulempe for allmenne og private interesser. Denne plikten gjelder så langt den kan oppfylles uten uforholdsmessig utgift eller ulempe. Vassdragsmyndigheten kan ved forskrift fastsette nærmere regler om planlegging, gjennomføring og drift av bestemte typer grunnvannstiltak.
+Grunnvannstiltak skal fylle alle krav som med rimelighet kan stilles til sikring mot fare for mennesker, miljø eller eiendom.
+
 Kapittel 8 Grunnvann
 
 § 44. (rådigheten over grunnvann)
@@ -307,12 +313,11 @@ Grunnvannet tilhører eieren av den grunn som grunnvannet befinner seg i eller u
 Rådigheten over grunnvann må utøves i samsvar med kravene i §§ 10 og 15 annet og tredje ledd. Uttak av grunnvann skal begrenses til det grunnvannsmagasinet tåler.
 For skade eller ulempe som følge av utøvelse av rådighet over grunnvann, gjelder reglene i kapittel 9 om erstatning for skade tilsvarende så langt de passer.
 
-§ 45. (konsesjonsplikt for rådighet over grunnvann)
-Grunneier kan uten konsesjon ta ut vann til husholdning og husdyr på eiendommen.
-Rådighet over grunnvann er konsesjonspliktig etter § 8, jf kapittel 3, ved
-  a) vannuttak som overstiger en grense som vassdragsmyndigheten har fastsatt i forskrift;
-  b) vannuttak som overstiger det omfang som er naturlig for virksomhet som det er vanlig å drive på slike eiendommer;
-  c) annen rådighet over eller påvirkning av grunnvann dersom vassdragsmyndigheten har bestemt det i forskrift eller i det enkelte tilfelle.
+§ 45. (konsesjonsplikt for grunnvannstiltak)
+Ingen må iverksette grunnvannstiltak som kan være til nevneverdig skade eller ulempe for noen allmenne interesser uten konsesjon fra vassdragsmyndigheten. §§ 23 til 29 gjelder tilsvarende.
+Vassdragsmyndigheten kan i forskrift eller i det enkelte tilfelle fastsette om et grunnvannstiltak trenger konsesjon etter første ledd. Vassdragsmyndigheten skal treffe enkeltvedtak etter første punktum dersom tiltakshaveren, berørt fagmyndighet eller andre med rettslig interesse begjærer det. Vassdragsmyndigheten kan forby iverksetting før avgjørelsen er truffet. Klage over vedtak om at tiltaket må ha konsesjon, kan ikke gis oppsettende virkning. Regelen i § 27 gjelder tilsvarende.
+Grunnvannsuttak over 100 kubikkmeter per døgn skal meldes til vassdragsmyndigheten, som skal vurdere om uttaket krever konsesjon etter første ledd. Det samme gjelder hvor flere grunnvannsuttak som naturlig må sees under ett, overstiger 100 kubikkmeter per døgn.
+En grunneier kan uten konsesjon ta ut grunnvann til husholdning og husdyr på eiendommen.
 
 § 46. (grunnvannsboring)
 Den som utfører boring etter vann, skal opptre aktsomt for å unngå skader og ulemper som følge av boringen. Bestemmelsen i § 39 gjelder tilsvarende for grunnvannsboring.
@@ -323,25 +328,25 @@ Den som utfører grunnvannsundersøkelse og utarbeider en rapport om undersøkel
 Kapittel 9 Erstatning for skade
 
 § 47. (erstatningsansvar)
-Tiltakshaveren kan bli ansvarlig etter alminnelige erstatningsregler ved overtredelse av §§ 5 første ledd og 46 første ledd.
+Tiltakshaveren kan bli ansvarlig etter alminnelige erstatningsregler ved overtredelse av § 5 første ledd, § 43 a første ledd og § 46 første ledd.
 Tiltakshaveren er ansvarlig uten hensyn til skyld
-  a) for skade eller ulempe fra vassdragstiltak som skyldes feil eller mangler ved tiltakets utførelse etter § 5 annet og tredje ledd eller tiltakets vedlikehold etter § 37 første ledd eller i forbindelse med brudd på konsesjonsplikten etter § 8 eller vilkår i konsesjon etter § 26;
-  b) for skade eller ulempe på eiendom eller rettigheter fra et konsesjonsgitt vassdragstiltak;
+  a) for skade eller ulempe fra vassdragstiltak og grunnvannstiltak som skyldes feil eller mangler ved tiltakets utførelse etter § 5 annet og tredje ledd og § 43 a annet og tredje ledd eller tiltakets vedlikehold etter § 37 første ledd eller i forbindelse med brudd på konsesjonsplikten etter § 8 eller § 45 eller vilkår i konsesjon etter § 26;
+  b) for skade eller ulempe på eiendom eller rettigheter fra et konsesjonsgitt vassdragstiltak eller grunnvannstiltak;
   c) for skade eller ulempe på eiendom eller rettighet ved nedlegging av et vassdragsanlegg, jf. § 41;
   d) for skade fra vannledninger eller vanntunneler;
   e) for skade som skyldes motorisert ferdsel eller fløting i vassdraget;
   f) når det ellers følger av alminnelige erstatningsregler.
 
 § 48. (bevisbyrde)
-Hvis et vassdragstiltak er i strid med denne lov eller vedtak i medhold av loven, og tiltaket volder skade, har tiltakshaveren bevisbyrden for tilstanden før skaden dersom den ikke lenger kan iakttas.
+Hvis et vassdragstiltak eller grunnvannstiltak er i strid med denne lov eller vedtak i medhold av loven, og tiltaket volder skade, har tiltakshaveren bevisbyrden for tilstanden før skaden dersom den ikke lenger kan iakttas.
 
 § 49. (omfang og utmåling av erstatning)
-Erstatning for skade og ulempe på eiendom fra et lovlig vassdragstiltak kan bare kreves i den utstrekning skaden eller ulempen er urimelig eller unødig etter reglene i granneloven § 2 annet til fjerde ledd.
+Erstatning for skade og ulempe på eiendom fra et lovlig vassdragstiltak eller grunnvannstiltak kan bare kreves i den utstrekning skaden eller ulempen er urimelig eller unødig etter reglene i granneloven § 2 annet til fjerde ledd.
 For erstatning for skade og ulempe som rammer utøving av allemannsretter gjelder reglene i forurensningsloven § 57 bokstav d, jf. § 58 tilsvarende, og slik at vassdragsmyndigheten trer i forurensningsmyndighetens sted.
 For lemping av erstatningsansvaret gjelder lov 13. juni 1969 nr. 26 om skadeserstatning § 5-2. Ved skade på fast eiendom eller ting skal det ved vurderingen også tas hensyn til om eiendommen eller tingen tåler særlig lite.
 
 § 50. (forsikringsplikt)
-Vassdragsmyndigheten kan gi pålegg om at vassdragstiltak som kan volde betydelig skade skal ha forsikring for mulig erstatningsansvar.
+Vassdragsmyndigheten kan gi pålegg om at vassdragstiltak eller grunnvannstiltak som kan volde betydelig skade, skal ha forsikring for mulig erstatningsansvar.
 
 Kapittel 10 Ekspropriasjon og ekspropriasjonserstatning
 
@@ -353,7 +358,7 @@ Tilkjente erstatninger fastsettes til årlige beløp dersom ikke erstatningen er
 Tidligere fastsatte årlige erstatninger under det minstebeløp Kongen bestemmer, kan omgjøres til engangserstatning og innløses med en sum en gang for alle dersom en av partene krever det.
 
 § 52. (erstatning for senskader)
-Volder et vassdragstiltak skade av betydning som ikke ble forutsett ved tidligere oppgjør, kan skadelidte kreve erstatning for skaden ved søksmål. Bestemmelsen i § 51 annet ledd gjelder tilsvarende.
+Volder et vassdragstiltak eller grunnvannstiltak skade av betydning som ikke ble forutsett ved tidligere oppgjør, kan skadelidte kreve erstatning for skaden ved søksmål. Bestemmelsen i § 51 annet ledd gjelder tilsvarende.
 
 Kapittel 11 Tilsyn med vassdrag og grunnvann
 
@@ -381,7 +386,7 @@ Vassdragsmyndigheten kan gi forskrift om gebyr eller sektoravgift til dekning av
 Kapittel 12 Gjennomføring av loven og vedtak i medhold av loven
 
 § 59. (pålegg om retting)
-Den som har rettslig interesse i det, kan kreve at forhold som er i strid med loven eller vedtak i medhold av loven, blir rettet. Når vassdragsmyndigheten konstaterer et rettsstridig forhold ved et konsesjonspliktig vassdragstiltak eller tiltak for utnyttelse av grunnvann, skal den gi pålegg om retting dersom det ikke gis konsesjon etter § 8 eller det tidligere vedtak blir omgjort etter § 28. Om nødvendig kan det pålegges stans i pågående virksomhet.
+Den som har rettslig interesse i det, kan kreve at forhold som er i strid med loven eller vedtak i medhold av loven, blir rettet. Vassdragsmyndigheten kan gi pålegg om retting dersom det konstateres forhold som er i strid med loven eller vedtak i medhold av loven. Om nødvendig kan det pålegges stans i pågående virksomhet.
 Finner vassdragsmyndigheten andre forhold som kan volde fare eller ulempe for mennesker, miljø eller eiendom, kan den gi pålegg om retting i samsvar med reglene i §§ 28 eller 40.
 Vassdragsmyndigheten har plikt til å vurdere en anmodning om iverksettelse av tiltak ved betydelig miljøskade i vann som omfattes av EØS-avtalen vedlegg XX punkt 1 i (Europaparlaments- og rådsdirektiv 2004/35/EF), når anmodningen er fremsatt av en fysisk eller juridisk person som berøres eller ventes å bli berørt av skaden, eller som har tilstrekkelig interesse i saken. Anmodningen må underbygges med opplysninger som sannsynliggjør at det foreligger betydelig miljøskade.
 Vassdragsmyndighetens avgjørelse på grunnlag av anmodning som nevnt i tredje ledd er enkeltvedtak også dersom pålegg ikke gis.
@@ -428,10 +433,10 @@ Er det voldt fare for betydelig skade på mennesker, miljø eller eiendom, eller
 Kapittel 14 Administrative bestemmelser
 
 § 64. (vassdragsmyndigheten)
-Kongen fastsetter hvem som er vassdragsmyndighet og hvilken vassdragsmyndighet som kan treffe vedtak etter loven, og herunder legge oppgaver etter loven til kommuner. Departementet kan også legge oppgaver etter loven til andre enn vassdragsmyndigheten, herunder til private rettssubjekter.
-Fylkesmannen er klageinstans over vedtak truffet av kommunen.
-Kongen kan gi enhver med myndighet etter loven instruks om hvordan myndigheten skal utøves og om delegasjon av den.
-[usikker: LOV-2024-12-06-74]
+Kongen fastsetter hvem som er vassdragsmyndighet, og hvilken vassdragsmyndighet som kan treffe vedtak etter loven her. Departementet kan gi forskrift om at oppgaver etter loven også legges til andre enn vassdragsmyndigheten, herunder til kommuner og private rettssubjekter.
+Kommunen treffer vedtak om konsesjon til vannkraftverk på inntil 1 MW installert effekt etter § 8 første ledd. Kongen kan gi forskrift om unntak fra første punktum. Kommunen fører tilsyn med at utbyggingen skjer i samsvar med konsesjonen og kan kreve retting etter § 59 og pålegge tvangsmulkt etter § 60. Kommunen er myndighet etter §§ 27 og 28 for vedtak etter dette leddet.
+Departementet er klageinstans for kommunens vedtak etter annet ledd. For øvrig er Fylkesmannen klageinstans over vedtak truffet av kommunen.
+Kongen kan instruere enhver med myndighet etter loven om hvordan myndigheten skal utøves og om delegering av den. Dette gjelder ikke der myndigheten er lagt til kommunen.
 
 § 65. (gjennomføringsbestemmelser)
 Departementet kan gi forskrifter til utfylling og gjennomføring av loven, herunder om

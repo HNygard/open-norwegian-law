@@ -312,6 +312,18 @@ public class ConsolidatorTest {
         assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Slutt: § 8, § 9");
     }
 
+    /** Seen in LOV-2013-06-21-55: the heading of a new chapter 3 is not for the old one, which becomes chapter 4. */
+    @Test
+    void headingOfANewChapterIsNotForTheOldOneWithItsNumber() {
+        for (String line : new String[]{"! I nytt kapittel 2 skal kapitteloverskriften lyde:", "! Overskriften til nytt kapittel 2 skal lyde:"}) {
+            Consolidated result = change(twoChapters(), line, "Kapittel 2. Nytt", "! Nåværende kapittel 2 blir nytt kapittel 3.");
+            assertNotApplied(result, "the heading is for a new chapter 2");
+            assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 3. Slutt: § 8, § 9");
+        }
+        assertOutline(change(twoChapters(), "! I kapittel 2 skal kapitteloverskriften lyde:", "Kapittel 2. Nytt"),
+                "Kapittel 1. Formål: § 1", "Kapittel 2. Nytt: § 8, § 9");
+    }
+
     // ---- Several announcements
 
     private static Announcement newSix(String lawId, String text, String law) {

@@ -8,7 +8,7 @@ Endringslover: LOV-2006-06-16-32, LOV-2006-06-30-40, LOV-2007-06-15-29, LOV-2007
 
 Lov om forsikringsvirksomhet (forsikringsvirksomhetsloven)
 
-IKKE FULLSTENDIG: 48 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 52 endringer er ikke satt inn:
   LOV-2006-06-16-32: § 17-3 nr. 4 skal lyde: (1 places, 1 texts)
   LOV-2006-06-30-40: Nytt kapittel 10A skal lyde: (there is a § 10A already)
   LOV-2007-06-15-29: § 10A-1 tredje ledd nytt annet punktum skal lyde: (no § 10a-1)
@@ -57,6 +57,10 @@ IKKE FULLSTENDIG: 48 endringer er ikke satt inn:
   LOV-2026-05-07-16: § 6-13 tredje ledd nytt tredje punktum skal lyde: (no § 6-13)
   LOV-2026-05-07-16: § 6-14 fjerde ledd tredje punktum skal lyde: (no § 6-14)
   LOV-2026-05-07-16: Nåværende tredje punktum blir nytt fjerde punktum. (no § 6-14)
+  LOV-2026-06-19-40: Nye §§ 9-1 til 9-3 skal lyde: (there is a § 9-1 already)
+  LOV-2026-06-19-40: Nye §§ 9-1 til 9-3 skal lyde: (there is a § 9-2 already)
+  LOV-2026-06-19-40: Nye §§ 9-1 til 9-3 skal lyde: (there is a § 9-3 already)
+  LOV-2026-06-19-40: Nåværende § 9-1 blir ny § 9-4. (there is a § 9-4 already)
 
 Ot.prp.nr.68 (2004–2005), Innst.O.nr.92 (2004–2005) og Besl.O.nr.84 (2004–2005). Odels- og lagtingsvedtak hhv. 24. mai og 8. juni 2005. Fremmet av Finansdepartementet.
 Følgende lov oppheves:
@@ -484,11 +488,13 @@ Bestemmelsene i dette kapittel gjelder for selskaper som yter kollektiv livsfors
 Som kollektiv livsforsikring regnes kollektive pensjonsordninger etablert i samsvar med foretakspensjonsloven eller innskuddspensjonsloven, kommunale pensjonsordninger, samt kollektive livrenteforsikringer, gruppelivsforsikringer og andre kollektive livsforsikringer.
 Som individuell livsforsikring regnes livsforsikring som ikke er kollektiv livsforsikring.
 Kongen kan gi nærmere regler til utfylling og avgrensning av bestemmelsene i kapitlet her, herunder nærmere regler for hva som skal regnes som henholdsvis kollektiv livsforsikring, kommunale pensjonsordninger, individuell livsforsikring, fripoliser, pensjonskapitalbevis, fortsettelsesforsikringer, engangsbetalte forsikringer, kontraktfastsatte forpliktelser og forpliktelser knyttet til verdien av særskilt investeringsportefølje.
+[usikker: LOV-2026-06-19-40]
 
 § 9-2. Skille mellom virksomhetsregler
 Dersom et selskap som driver kollektiv livsforsikringsvirksomhet, også driver individuell livsforsikringsvirksomhet, gjelder reglene i dette kapittel med tilhørende forskrifter for den samlede virksomhet i selskapet, med mindre annet følger av annet ledd.
 Kongen kan fastsette nærmere regler som skal gjelde for selskapets virksomhet knyttet til individuelle livsforsikringskontrakter med kontraktfastsatte forpliktelser som er inngått før det tidspunkt bestemmelsene i kapitlet her trer i kraft, og som selskapet har skilt ut som egen portefølje. Selskapet skal i så fall føre eget regnskap for denne porteføljen.
 Første og annet ledd gjelder tilsvarende for et selskap som bare driver individuell livsforsikringsvirksomhet.
+[usikker: LOV-2026-06-19-40]
 
 § 9-3. Pristariffer
 Selskapet skal til enhver tid ha pristariffer for beregning av premie for samtlige av de produkter eller produktkombinasjoner som selskapet tilbyr. Pristariffene skal angi hvilket samlet vederlag selskapet beregner seg for å overta de ulike typer av risiko som er knyttet til, og for å yte de ulike typer av tjenester som inngår i, de forskjellige produktene og produktkombinasjonene.
@@ -504,6 +510,7 @@ Ved utformingen av pristariffene skal selskapet sørge for at:
   b) selskapets premier vil være tilstrekkelige til å gi sikkerhet for at forpliktelsene etter inngåtte kontrakter blir oppfylt, og vil være betryggende ut fra selskapets økonomi, og
   c) det ikke vil skje urimelig forskjellsbehandling mellom produkter, produktkombinasjoner eller kundegrupper.
 Kongen kan gi nærmere regler om pristariffer. Kongen kan også gi nærmere regler om rentesatser og andre beregningselementer som selskapet kan benytte ved utformingen av pristariffene.
+[usikker: LOV-2026-06-19-40]
 
 § 9-3 a. Kjønn som faktor ved beregning av risiko
 Selskapet kan anvende kjønn som faktor ved beregning av pris for dekning av risiko knyttet til person og ved beregning av premier og ytelser dersom kjønn er en bestemmende faktor ved beregningen av risiko, og dette er basert på relevante og nøyaktige aktuarmessige og statistiske data. Ved avtaler om private og frivillige forsikringer utenfor arbeidsforhold skal anvendelse av kjønn som faktor ved beregningen ikke føre til forskjeller i forsikringstakeres premier og ytelser.
@@ -511,6 +518,7 @@ Selskapet kan anvende kjønn som faktor ved beregning av pris for dekning av ris
 § 9-4. Endring av pristariffer
 Selskapet kan endre sine pristariffer, og skal i så fall fastsette fra hvilket tidspunkt de nye tariffene skal gjelde.
 I forhold til inngåtte kontrakter kan selskapet ikke gjøre endringen gjeldende før første ordinære premieforfall minst fire måneder etter at forsikringstakeren har mottatt underretning om den fastsatte endringen.
+[usikker: LOV-2026-06-19-40]
 
 § 9-5. Beregning av premier mv.
 Ved beregning av premier skal selskapet benytte de til enhver tid gjeldende pristariffer, med mindre annet følger av § 9-4 annet ledd. Krav om betaling av premie skal angi hvilke poster som inngår i beregningen, og forhold av betydning for premieberegningen.

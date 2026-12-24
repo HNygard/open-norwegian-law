@@ -8,7 +8,8 @@ Endringslover: LOV-2014-03-07-5, LOV-2014-12-19-73, LOV-2018-06-15-30, LOV-2018-
 
 Lov om pensjonsordning for stortingsrepresentanter og regjeringsmedlemmer (stortings- og regjeringspensjonsloven)
 
-IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
+  LOV-2014-03-07-5: Någjeldende § 5-8 blir § 5-7 og skal lyde: (not understood)
   LOV-2014-12-19-73: I følgende bestemmelser skal ordet «uførepensjon» erstattes med «midlertidig uførepensjon eller uførepensjon»: (not understood)
 
 Prop.9 L (2011–2012), Innst.97 L (2011–2012), Lovvedtak 26 (2011–2012). Stortingets første og andre gangs behandling hhv. 8. og 15. desember 2011. Fremmet av Arbeidsdepartementet.
@@ -155,20 +156,20 @@ Alderspensjonen opphører ved utgangen av måneden etter pensjonistens død. Der
 Kapittel 5. Midlertidig uførepensjon og uførepensjon.
 
 § 5-1. Virkeområde
-Kapitlet gjelder uførepensjon for den som er eller har vært stortingsrepresentant eller regjeringsmedlem.
+Kapitlet gjelder midlertidig uførepensjon og uførepensjon for den som er eller har vært stortingsrepresentant eller regjeringsmedlem.
 
 § 5-2. Forholdet til lov om Statens pensjonskasse
-Reglene om uførepensjon i lov 28. juli 1949 nr. 26 om Statens pensjonskasse kapittel 6 gjelder så langt ikke annet følger av loven her.
+Reglene om midlertidig uførepensjon og uførepensjon i lov 28. juli 1949 nr. 26 om Statens pensjonskasse kapittel 6 gjelder så langt ikke annet følger av loven her.
 
-§ 5-3. Rett til uførepensjon
-Uførepensjon gis når et medlem må fratre vervet som stortingsrepresentant eller stilling som regjeringsmedlem på grunn av sykdom eller skade, og vedkommende er under 65 år.
+§ 5-3. Rett til midlertidig uførepensjon og uførepensjon
+Midlertidig uførepensjon og uførepensjon gis når et medlem må fratre vervet som stortingsrepresentant eller stilling som regjeringsmedlem på grunn av sykdom, skade eller lyte, og vedkommende er under 65 år.
 Den som blir ufør etter at vervet som stortingsrepresentant eller stilling som regjeringsmedlem er fratrådt, har rett til uførepensjon etter samme uføregrad som i folketrygden når vedkommende
-  a) har rett til uførepensjon etter folketrygdloven,
+  a) har rett til uføretrygd etter folketrygdloven,
   b) har en samlet medlemstid i ordningen på minst tre år, der opptjeningstid etter de tidligere lovene om pensjonsordninger for stortingsrepresentanter og statsråder også regnes med, og
   c) er under 65 år.
 
 § 5-4. Pensjonsgrunnlag
-Pensjonsgrunnlaget for den som omfattes av § 5-3 første ledd, er det opptjeningsgrunnlaget som stortingsrepresentanten eller regjeringsmedlemmet har på tidspunktet uførepensjonen gis virkning fra, se § 2-2 andre ledd.
+Pensjonsgrunnlaget for den som omfattes av § 5-3 første ledd, er det opptjeningsgrunnlaget som stortingsrepresentanten eller regjeringsmedlemmet har på tidspunktet den midlertidige uførepensjonen eller uførepensjonen gis virkning fra, se § 2-2 andre ledd.
 Pensjonsgrunnlaget for den som omfattes av § 5-3 andre ledd, er opptjeningsgrunnlaget på fratredelsestidspunktet. Har vedkommende fratrådt ved lovens ikrafttredelse, fastsettes pensjonsgrunnlaget etter § 3-5 andre ledd eller § 4-5 andre ledd. Pensjonsgrunnlaget reguleres fram til virkningstidspunktet for pensjonen i samsvar med lønnsveksten, se § 7-4 om reguleringsfaktorer.
 Pensjonsgrunnlaget begrenses til tolv ganger folketrygdens grunnbeløp.
 
@@ -179,16 +180,15 @@ Opptjeningstid etter de tidligere lovene om pensjonsordninger for stortingsrepre
   b) opptjeningstid inntil 6 år fra pensjonsordningen for statsråder skal multipliseres med 5.
 Lov 28. juli 1949 nr. 26 om Statens pensjonskasse § 19 første ledd om avrunding av opptjeningstid gjelder tilsvarende.
 
-§ 5-6. Pensjonsberegning
-Uførepensjonen for den som omfattes av § 5-3 første ledd, utgjør 66 prosent av pensjonsgrunnlaget ved 30 års opptjeningstid og full uføregrad. Det samme gjelder for den som omfattes av § 5-3 andre ledd og som har opptjeningstid etter de tidligere lovene om pensjonsordninger for stortingsrepresentanter og statsråder. Ved kortere opptjeningstid reduseres pensjonen forholdsmessig. Det samme gjelder ved lavere uføregrad enn 100 prosent.
-Uførepensjonen for den som omfattes av § 5-3 andre ledd og som ikke har opptjeningstid etter de tidligere lovene om pensjonsordninger for stortingsrepresentanter og statsråder, utgjør 66 prosent av pensjonsgrunnlaget ved full opptjeningstid og full uføregrad. Som full opptjeningstid regnes perioden fra vedkommende ble medlem og fram til 65 år, likevel ikke mer enn 40 år og ikke mindre enn 30 år. Ved kortere opptjeningstid reduseres pensjonen forholdsmessig. Det samme gjelder ved lavere uføregrad enn 100 prosent.
-
-§ 5-7. Barnetillegg
-Forsørger pensjonisten barn under 18 år, skal det for hvert barn ytes et barnetillegg på ti prosent av uførepensjonen. Uførepensjonen med barnetillegg må likevel ikke overstige 90 prosent av pensjonsgrunnlaget når pensjonen er beregnet etter full opptjeningstid og full uføregrad. Ved kortere opptjeningstid reduseres begrensningen tilsvarende. Det samme gjelder ved lavere uføregrad enn 100 prosent. Barnetillegg betales ut den måned barnet fyller 18 år. Dersom barnet dør før fylte 18 år, utbetales tillegget til og med måneden etter at barnet døde.
+§ 5-6. Full opptjeningstid
+Når midlertidig uførepensjon og uførepensjon gis etter § 5-3 første ledd, er full opptjeningstid 30 år. Det samme gjelder for den som omfattes av § 5-3 andre ledd og som har opptjeningstid etter de tidligere lovene om pensjonsordninger for stortingsrepresentanter og statsråder.
+Når uførepensjonen gis etter § 5-3 andre ledd og pensjonisten ikke hadde opptjeningstid etter de tidligere lovene om pensjonsordninger for stortingsrepresentanter og statsråder, regnes full opptjeningstid som perioden fra vedkommende ble medlem og fram til 65 år, likevel ikke mer enn 40 år og ikke mindre enn 30 år.
+Beregningen av midlertidig uførepensjon og uførepensjon skjer for øvrig i samsvar med lov 28. juli 1949 nr. 26 om Statens pensjonskasse, men med de særskilte beregningsfaktorene som framgår av kapitlet her.
 
 § 5-8. Opphør av uførepensjon
 Uførepensjon opphører ved utgangen av måneden pensjonisten fyller 65 år.
 Dersom pensjonisten dør før fylte 65 år, opphører uførepensjonen ved utgangen av måneden etter dødsfallet. Dersom avdøde etterlater seg ektefelle, utbetales pensjonen i ytterligere en måned.
+[usikker: LOV-2014-03-07-5]
 
 Kapittel 6 Etterlattepensjon
 

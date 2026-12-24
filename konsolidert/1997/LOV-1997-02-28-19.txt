@@ -8,7 +8,7 @@ Endringslover: LOV-1997-02-28-20, LOV-1997-06-06-35, LOV-1997-06-06-36, LOV-1997
 
 Lov om folketrygd (folketrygdloven).
 
-IKKE FULLSTENDIG: 986 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 996 endringer er ikke satt inn:
   LOV-1997-02-28-20: § 17-9 overskrift og første ledd skal lyde: (1 places, 2 texts)
   LOV-1997-06-06-35: Lov om Oppgaveregisteret. (listed as changed, but no change was read)
   LOV-1997-06-06-36: Innholdsoversikten innledningsvis i kapittel 13 siste strekpunkt skal lyde: (not understood)
@@ -245,12 +245,22 @@ IKKE FULLSTENDIG: 986 endringer er ikke satt inn:
   LOV-2008-12-19-106: § 4-24 annet ledd skal lyde: (no § 4-24)
   LOV-2008-12-19-106: § 4-25 første ledd skal lyde: (no § 4-25)
   LOV-2008-12-19-106: Kapittel 11 skal lyde: (text before the first § of the chapter)
+  LOV-2008-12-19-106: § 12-12 fjerde ledd oppheves. Nåværende femte ledd blir nytt fjerde ledd. (§ 12-12 has no ledd 5)
+  LOV-2008-12-19-106: § 12-12 fjerde ledd oppheves. Nåværende femte ledd blir nytt fjerde ledd. (§ 12-12 has no ledd 5)
+  LOV-2008-12-19-106: § 14-6 tredje ledd skal lyde: (an earlier change of § 14-6 was left out)
+  LOV-2008-12-19-106: § 22-10 annet ledd skal lyde: (an earlier change of § 22-10 was left out)
+  LOV-2008-12-19-106: § 22-10 fjerde ledd bokstav b skal lyde: (an earlier change of § 22-10 was left out)
+  LOV-2008-12-19-106: § 22-10 sjuende ledd skal lyde: (an earlier change of § 22-10 was left out)
+  LOV-2008-12-19-106: § 23-3 annet ledd nr. 1 bokstav e oppheves. (an earlier change of § 23-3 was left out)
   LOV-2008-12-19-106: Etter kapitteloverskriften i kapittel 10 skal ny innholdsfortegnelse lyde: (not understood)
-  LOV-2008-12-19-106: I kapittel 12 skal kapitteloverskriften lyde: (1 places, no text)
+  LOV-2008-12-19-106: Etter kapitteloverskriften i kapittel 12 skal ny innholdsfortegnelse lyde: (not understood)
+  LOV-2008-12-19-106: I innholdsfortegnelsen til kapittel 21 oppheves 14. strekpunkt. (not understood)
+  LOV-2008-12-19-106: § 23-3 annet ledd nr. 1 bokstavene b-d og 2 skal lyde: (not understood)
   LOV-2008-12-19-107: § 8-12 fjerde ledd skal lyde: (an earlier change of § 8-12 was left out)
   LOV-2008-12-19-107: § 9-16 første ledd andre punktum skal lyde: (no § 9-16)
-  LOV-2008-12-19-107: § 12-12 femte ledd nytt andre punktum skal lyde: (§ 12-12 has no ledd 5)
-  LOV-2008-12-19-107: § 12-13 nr. 2 sjette ledd skal lyde: (an earlier change of § 12-13 was left out)
+  LOV-2008-12-19-107: § 12-12 tredje ledd bokstav b skal lyde: (an earlier change of § 12-12 was left out)
+  LOV-2008-12-19-107: § 12-12 femte ledd nytt andre punktum skal lyde: (an earlier change of § 12-12 was left out)
+  LOV-2008-12-19-107: § 12-13 nr. 2 sjette ledd skal lyde: (§ 12-13 has 0 lists)
   LOV-2008-12-19-109: § 21-2 annet ledd skal lyde: (§ 21-2 has no ledd 2)
   LOV-2008-12-19-109: I listen over innholdet i kapittel 21 skal nytt tolvte strekpunkt lyde: (not understood)
   LOV-2009-01-16-5: § 21-4 første, andre og tredje leddet skal lyde: (ledd 4 became 6, not 5)
@@ -277,6 +287,7 @@ IKKE FULLSTENDIG: 986 endringer er ikke satt inn:
   LOV-2009-06-05-32: Etter kapitteloverskriften i kapittel 19 skal ny innholdsfortegnelse lyde: (not understood)
   LOV-2009-06-05-32: Någjeldende §§ 19-7 til 19-11 blir nye §§ 19-16 til 19-20. (not understood)
   LOV-2009-06-05-32: Ved en inkurie ble to strekpunkter i innholdsfortegnelsen til kapittel 20 slått sammen. Kapittel 20 innholdsfortegnelsen skal lyde: (not understood)
+  LOV-2009-06-05-33: § 12-9 første ledd skal lyde: (no § 12-9)
   LOV-2009-06-12-36: § 14-9 første og annet ledd skal lyde: (an earlier change of § 14-9 was left out)
   LOV-2009-06-12-36: § 14-9 første og annet ledd skal lyde: (an earlier change of § 14-9 was left out)
   LOV-2009-06-12-36: § 14-9 femte ledd siste punktum skal lyde: (an earlier change of § 14-9 was left out)
@@ -427,8 +438,6 @@ IKKE FULLSTENDIG: 986 endringer er ikke satt inn:
   LOV-2011-12-16-59: I § 12-5 første og tredje ledd og § 12-6 første og andre ledd skal «ytelser etter dette kapitlet» endres til «uføretrygd». («ytelser etter dette kapitlet» is not there)
   LOV-2011-12-16-59: I § 12-5 første og tredje ledd og § 12-6 første og andre ledd skal «ytelser etter dette kapitlet» endres til «uføretrygd». («ytelser etter dette kapitlet» is not there)
   LOV-2011-12-16-59: I § 12-5 første og tredje ledd og § 12-6 første og andre ledd skal «ytelser etter dette kapitlet» endres til «uføretrygd». («ytelser etter dette kapitlet» is not there)
-  LOV-2011-12-16-59: I § 12-5 første og tredje ledd og § 12-6 første og andre ledd skal «ytelser etter dette kapitlet» endres til «uføretrygd». («ytelser etter dette kapitlet» is not there)
-  LOV-2011-12-16-59: Ny § 12-9 skal lyde: (there is a § 12-9 already)
   LOV-2011-12-16-59: Nåværende § 12-8 blir § 12-10 og skal lyde: (there is a § 12-10 already)
   LOV-2011-12-16-59: § 12-16 skal lyde: (no § 12-16)
   LOV-2011-12-16-59: Nåværende § 12-18 blir § 12-17 og skal lyde: (there is a § 12-17 already)
@@ -525,7 +534,7 @@ IKKE FULLSTENDIG: 986 endringer er ikke satt inn:
   LOV-2015-12-18-103: § 4-20 femte ledd skal lyde: (no § 4-20)
   LOV-2015-12-18-103: § 12-5 første ledd første punktum skal lyde: (an earlier change of § 12-5 was left out)
   LOV-2015-12-18-103: § 12-6 tredje ledd skal lyde: (an earlier change of § 12-6 was left out)
-  LOV-2015-12-18-103: § 12-9 andre ledd bokstav a skal lyde: (an earlier change of § 12-9 was left out)
+  LOV-2015-12-18-103: § 12-9 andre ledd bokstav a skal lyde: (§ 12-9 ledd 2 has no bokstav a)
   LOV-2015-12-18-103: § 12-14 andre ledd andre punktum skal lyde: (an earlier change of § 12-14 was left out)
   LOV-2015-12-18-103: § 12-16 andre ledd skal lyde: (a move in § 12-16 was not understood)
   LOV-2015-12-18-103: § 12-16 nytt femte ledd skal lyde: (a move in § 12-16 was not understood)
@@ -758,6 +767,7 @@ IKKE FULLSTENDIG: 986 endringer er ikke satt inn:
   LOV-2019-12-20-105: I § 12-20 tredje ledd første punktum, § 16-12 tredje ledd første punktum, § 17-14 tredje ledd første punktum, § 18-9 tredje ledd første punktum, § 19-22 tredje ledd første punktum og § 20-23 tredje ledd første punktum skal henvisningen til «straffegjennomføringsloven § 16» endres til «straffegjennomføringsloven § 16 eller 16 a». (no § 19-22)
   LOV-2019-12-20-105: I § 12-20 tredje ledd første punktum, § 16-12 tredje ledd første punktum, § 17-14 tredje ledd første punktum, § 18-9 tredje ledd første punktum, § 19-22 tredje ledd første punktum og § 20-23 tredje ledd første punktum skal henvisningen til «straffegjennomføringsloven § 16» endres til «straffegjennomføringsloven § 16 eller 16 a». (no § 20-23)
   LOV-2020-03-20-7: I innholdsfortegnelsen i kapittel 25 skal sekstende strekpunkt lyde: (not understood)
+  LOV-2020-03-20-7: Gjeldende sekstende strekpunkt blir nytt syttende strekpunkt. (not understood)
   LOV-2020-06-12-62: § 14-6 tredje ledd bokstav e) og ny bokstav f) skal lyde: (an earlier change of § 14-6 was left out)
   LOV-2020-06-12-62: § 14-6 tredje ledd bokstav e) og ny bokstav f) skal lyde: (an earlier change of § 14-6 was left out)
   LOV-2020-06-23-102: § 23-3 andre ledd nr. 1 bokstav a skal lyde: (an earlier change of § 23-3 was left out)
@@ -2565,7 +2575,7 @@ Bestemmelser om
 [usikker: LOV-2011-12-16-59, LOV-2017-12-19-113, LOV-2023-06-16-36]
 
 § 12-5. Hensiktsmessig behandling og arbeidsrettede tiltak
-Det er et vilkår for rett til uførepensjon at vedkommende har gjennomgått hensiktsmessig behandling og attføring for å bedre inntektsevnen eller arbeidsevnen.
+Det er et vilkår for rett til uføretrygd at vedkommende har gjennomgått hensiktsmessig behandling for å bedre arbeidsevnen. Med mindre åpenbare grunner tilsier at arbeidsrettede tiltak ikke er hensiktsmessige, kan uføretrygd bare gis dersom vedkommende har gjennomført eller har forsøkt å gjennomføre individuelle og hensiktsmessige arbeidsrettede tiltak uten at inntektsevnen er bedret.
 Når det skal avgjøres om et behandlingstiltak eller et arbeidsrettet tiltak er hensiktsmessig, legges det vekt på alder, evner, utdanning, yrkesbakgrunn og arbeidsmuligheter. Det skal også legges vekt på om vedkommende kan få arbeid dersom han eller hun pendler eller flytter.
 En person som er under 35 år og som har rusmiddelproblemer eller psykososiale problemer, kan gis uførepensjon bare dersom vedkommende har gjennomført eller har forsøkt å gjennomføre et individuelt og hensiktsmessig attføringsopplegg uten at inntektsevnen er bedret. Dette gjelder likevel ikke når en basisgruppe eller en annen tverrfaglig arbeidsgruppe finner at attføring åpenbart er hensiktsløst, se § 20-9.
 [usikker: LOV-2011-12-16-59, LOV-2015-12-18-103]
@@ -2594,11 +2604,12 @@ Som inntekt etter paragrafen her regnes all pensjonsgivende inntekt, se § 3-15.
 Departementet kan i forskrift gi nærmere regler om fastsetting av inntekt før og etter uførhet, blant annet om stillingsandelens betydning og om at visse inntekter ikke skal medregnes.
 [usikker: LOV-2011-12-16-59]
 
-§ 12-9. Uførepensjon til hjemmearbeidende ektefelle som er delvis yrkesaktiv
-Dersom det etter en helhetsvurdering er sannsynlig at inntektsevnen kan bedres, skal det gis en tidsbegrenset uførestønad. Ved vurderingen skal det legges vekt på bl.a. sykdommens art, medisinske opplysninger, funksjonsvurderinger, restarbeidsevne, alder og tidligere tilknytning til arbeidslivet. Stønaden gis for en angitt periode på inntil fire år og skal revurderes før periodens utløp. Stønadsmottaker som har framsatt nytt krav om tidsbegrenset uførestønad eller uførepensjon, kan gis fortsatt stønad på samme vilkår fram til kravet er avgjort og har rett til slik stønad dersom kravet er framsatt innen tre måneder før vedtak om tidsbegrenset uførestønad utløper.
-Det skal utarbeides en individuell oppfølgingsplan i samarbeid med medlemmet. Retten til tidsbegrenset uførestønad faller bort dersom medlemmet uten rimelig grunn unnlater å ta imot tilbud om behandling, rehabilitering, yrkesrettet attføring eller å medvirke til utarbeidelse og oppfølging av individuell oppfølgingsplan.
-Dersom vurderingen etter første ledd medfører gradert uførepensjon, skal uføregraden forhøyes med 20 prosentenheter. Det er et vilkår for slik oppjustering at deltidsarbeidet utgjør minst 10 prosent av hel stilling eller virksomhet, og at årsinntekten for full arbeidstid svarer til minst 2,5 ganger grunnbeløpet.
-[usikker: LOV-2011-12-16-59, LOV-2015-12-18-103, LOV-2025-12-22-117]
+§ 12-9. Fastsetting og endring av uføregrad
+Det skal fastsettes en uføregrad ved å sammenligne inntektsevne før og etter uførhet, se § 12-7. Dersom personen har tapt hele inntektsevnen, skal uføregraden settes til 100 prosent. Dersom personen har tapt en del av inntektsevnen, skal uføregraden svare til den delen av inntektsevnen som er tapt. Uførheten graderes i trinn på fem prosentpoeng. Det skal alltid vurderes om uføregraden skal settes lavere enn 100 prosent.
+Den fastsatte uføregraden endres ikke selv om uføretrygden reduseres på grunn av inntekt, se § 12-14.
+Dersom uføretrygden faller bort etter § 12-14 tredje ledd, kan vedkommende beholde retten til uføretrygd med opprinnelig uføregrad i inntil fem år (hvilende rett) ved å melde fra til Arbeids- og velferdsetaten. Retten til ytelsen kan etter søknad beholdes i ytterligere fem år.
+Uføregraden kan økes dersom inntektsevnen blir ytterligere nedsatt og det settes fram krav om økt uføregrad. Det skal da fastsettes et nytt uføretidspunkt dersom dette er til fordel for vedkommende.
+[usikker: LOV-2015-12-18-103, LOV-2025-12-22-117]
 
 § 12-10. Uføretrygd til hjemmearbeidende ektefelle
 Det er et vilkår for at en hjemmearbeidende ektefelle skal få rett til uføretrygd, at evnen til å utføre arbeid i hjemmet (arbeidsevnen) er varig nedsatt med minst halvparten.
@@ -2624,7 +2635,7 @@ Når vilkåret om forutgående medlemskap oppfylles etter § 12-2 andre ledd, re
 Framtidig trygdetid medregnes ikke når uføretrygd gis etter § 12-2 tredje ledd.
 Dersom trygdetiden er fastsatt etter tredje ledd andre punktum, skal den fastsettes på nytt når uføregraden økes dersom dette vil gi en lengre trygdetid. Opptjeningstiden regnes da fram til det tidspunktet da inntektsevnen ble ytterligere nedsatt.
 Når den samlede trygdetiden utgjør minst tre år, avrundes den til nærmeste hele år.
-[usikker: LOV-2008-12-19-107, LOV-2010-12-17-80]
+[usikker: LOV-2008-12-19-106, LOV-2008-12-19-107, LOV-2010-12-17-80]
 
 § 12-13. Uføretrygdens størrelse
 Uføretrygd ytes med 66 prosent av grunnlaget etter § 12-11.
@@ -2701,10 +2712,9 @@ Bestemmelser om
   - grunnstønad og hjelpestønad står i § 6-9
   - stønad ved gravferd står i § 7-5
   - sykepenger står i § 8-55
-  - rehabiliteringspenger står i § 10-16
-  - attføringspenger står i § 11-17
+  - arbeidsavklaringspenger står i § 11-26
   - uførepensjon står i § 12-18
-  - menerstatning ved yrkesskade står i § 13-17.
+  - menerstatning ved yrkesskade står i § 13-17
   - pensjon til gjenlevende ektefelle står i § 17-12
   - barnepensjon står i § 18-11
   - alderspensjon står i § 19-11.
@@ -2783,7 +2793,7 @@ Medlemmer som nevnt i første ledd bokstavene a til d er yrkesskadedekket for yr
 Medlemmer som nevnt i første ledd bokstav e er yrkesskadedekket mens de er om bord, og mens de deltar i undervisning eller arrangementer som skjer i kursets regi i land.
 Departementet gir forskrifter om frivillig yrkesskadetrygd for elever ved skoler og kurs som nevnt i første ledd bokstav d, se også § 23-6.
 
-§ 13-11. Deltakere i arbeidsmarkeds- og attføringstiltak e.l.
+§ 13-11. Deltakere i arbeidsrettede tiltak
 Medlemmer som deltar i arbeidsrettede tiltak, kurs eller lignende i regi av Arbeids- og velferdsetaten, i kvalifiseringsprogram i kommunal regi, eller i program i henhold til integreringsloven, er yrkesskadedekket. Det er et vilkår at tiltaket har yrkesopplæring, sysselsetting eller arbeidstrening som overordnet mål.
 Medlemmer som er pålagt å utføre arbeidsoppgaver etter lov 18. desember 2009 nr. 131 om sosiale tjenester i arbeids- og velferdsforvaltningen §§ 20 eller 20 a, er yrkesskadedekket under slikt arbeid.
 Yrkesskadedekningen gjelder for yrkesskader som oppstår på arbeidsstedet i arbeidstiden eller på undervisningsstedet i undervisningstiden.
@@ -2898,7 +2908,7 @@ Trygden yter feriepenger til arbeidstakere med 10,2 pst. av utbetalte fødselspe
 
 § 14-6. Dekningsgrad for fødselspenger
 Fødselspenger blir utbetalt enten med full dagsats eller med 80 pst. av full dagsats med tilsvarende forlengelse av stønadsperioden. Stønadsmottaker velger dekningsgrad ved stønadsperiodens begynnelse, og valget gjelder for hele stønadsperioden. Dersom begge foreldrene mottar fødselspenger, må de velge samme dekningsgrad.
-[usikker: LOV-2006-04-21-10, LOV-2008-06-27-52, LOV-2016-08-12-77, LOV-2017-12-19-116, LOV-2020-06-12-62]
+[usikker: LOV-2006-04-21-10, LOV-2008-06-27-52, LOV-2008-12-19-106, LOV-2016-08-12-77, LOV-2017-12-19-116, LOV-2020-06-12-62]
 
 § 14-7. Stønadsperioden for fødselspenger
 Fødselspenger kan ytes i en stønadsperiode på opptil 265 stønadsdager (53 uker) med redusert dagsats, eller 215 stønadsdager (43 uker) med full dagsats, se § 14-6.
@@ -3685,7 +3695,7 @@ Et krav om en ytelse kan avslås og en innvilget ytelse kan holdes tilbake eller
   c) uten rimelig grunn unnlater å etterkomme pålegg som er gitt med hjemmel i denne loven.
 
 § 21-8. Bortfall av rett til ytelser når mottakeren er skjødesløs med sin helse m.m.
-Et krav om en ytelse som gis på grunnlag av sykdom, skade eller lyte, kan avslås, og en innvilget ytelse kan holdes tilbake eller stanses dersom medlemmet uten rimelig grunn nekter å ta imot tilbud om behandling, rehabilitering eller yrkesrettet attføring.
+Et krav om en ytelse som gis på grunnlag av sykdom, skade eller lyte, kan avslås, og en innvilget ytelse kan holdes tilbake eller stanses dersom medlemmet uten rimelig grunn nekter å ta imot tilbud om behandling, rehabilitering eller arbeidsrettede tiltak.
 En innvilget ytelse som nevnt i første ledd kan helt eller delvis holdes tilbake eller stanses dersom medlemmet uten rimelig grunn unnlater å rette seg etter legens råd. Det samme gjelder dersom medlemmet opptrer på en måte som han eller hun bør forstå kan forverre helsetilstanden eller forlenge arbeidsuførheten.
 
 § 21-10. Saksbehandlingstid og underretning om vedtak
@@ -3799,7 +3809,7 @@ Departementet gir forskrifter om utbetaling og forvaltning av ytelser etter denn
 Er det grunn til å anta at en arbeidsgiver, en pensjonsordning eller en offentlig myndighet har krav på refusjon i en persons ytelser etter denne loven, kan trygdens organer gjøre den som har krav på refusjon, kjent med vedkommendes rettigheter uten hinder av taushetsplikten. Utbetaling av ytelsen kan i tilfelle utsettes i opptil tre uker, med mindre annet følger av lov om samordning av pensjons- og trygdeytelser § 28 og forskrift gitt i medhold av denne bestemmelsen. Bestemmelsene i denne paragraf gjelder ikke for dagpenger under arbeidsløshet.
 
 § 22-8. Fradrag ved etterbetaling av pensjon o.l.
-Når en forsørger har fått utbetalt ektefelletillegg eller barnetillegg, og den forsørgede får etterbetalt pensjon, overgangsstønad, attføringspenger eller rehabiliteringspenger, skal etterbetalingen reduseres med et beløp som svarer til det tillegget forsørgeren har fått utbetalt for samme tidsrom. Det skal også gjøres fradrag for bidragsforskott som forsørgeren har fått utbetalt for samme tidsrom etter lov av 17. februar 1989 nr. 2 om bidragsforskott. Har forsørgeren fått utbetalt forhøyet særtillegg for ektefelle over 60 år (§ 3-3 sjette ledd), gjøres det fradrag for differansen mellom forhøyet særtillegg og ordinært særtillegg. Tilsvarende gjøres det fradrag for differansen dersom forsørgeren på grunn av forsørgelsen har fått utbetalt et høyere pensjonstillegg etter § 19-9 eller et høyere tillegg etter § 19-14 femte ledd enn vedkommende ellers ville hatt rett til.
+Når en forsørger har fått utbetalt ektefelletillegg eller barnetillegg, og den forsørgede får etterbetalt pensjon, overgangsstønad eller arbeidsavklaringspenger, skal etterbetalingen reduseres med et beløp som svarer til det tillegget forsørgeren har fått utbetalt for samme tidsrom. Det skal også gjøres fradrag for bidragsforskott som forsørgeren har fått utbetalt for samme tidsrom etter lov av 17. februar 1989 nr. 2 om bidragsforskott. Har forsørgeren fått utbetalt forhøyet særtillegg for ektefelle over 60 år (§ 3-3 sjette ledd), gjøres det fradrag for differansen mellom forhøyet særtillegg og ordinært særtillegg. Tilsvarende gjøres det fradrag for differansen dersom forsørgeren på grunn av forsørgelsen har fått utbetalt et høyere pensjonstillegg etter § 19-9 eller et høyere tillegg etter § 19-14 femte ledd enn vedkommende ellers ville hatt rett til.
 Når det blir etterbetalt barnetillegg, gjøres det fradrag for barnetillegg som er utbetalt for barnet for samme tidsrom. Det skal likevel ikke gjøres fradrag dersom det tidligere utbetalte barnetillegget er gitt til en person som er pålagt å betale bidrag til barnet etter barneloven.
 Det skal ikke gjøres fradrag for tillegg eller bidragsforskott som ikke er kommet den forsørgede til gode.
 Når det er utbetalt forhøyet hjelpestønad, og det blir etterbetalt rehabiliteringspenger, attføringspenger eller uførepensjon for samme tidsrom, skal etterbetalingen reduseres med et beløp som svarer til differansen mellom forhøyet hjelpestønad og ordinær hjelpestønad, se §§ 6-4 og 6-5.
@@ -3843,7 +3853,7 @@ Følgende ytelser kan utbetales enten som engangsbeløp eller som løpende ytels
 Feriepenger av ytelser etter kapitlene 8, 9 og 14 utbetales i andre halvdel av mai måned året etter opptjeningsåret.
 Dersom pensjonisten eller stønadsmottakeren er bosatt i utlandet, kan ytelsen utbetales i andre terminer enn det som følger av denne paragrafen.
 Dagpenger under arbeidsløshet (kapittel 4) og attføringsytelser (kapittel 11) gis pr. dag og utbetales vanligvis etterskottsvis hver fjortende dag. Departementet gir forskrifter om utbetaling og kontroll av dagpenger under arbeidsløshet og attføringsytelser.
-[usikker: LOV-2000-06-30-57, LOV-2001-12-21-118, LOV-2006-12-22-95, LOV-2011-12-16-58, LOV-2012-10-19-68, LOV-2015-06-19-42, LOV-2018-12-20-98, LOV-2023-06-16-36, LOV-2026-06-12-27]
+[usikker: LOV-2000-06-30-57, LOV-2001-12-21-118, LOV-2006-12-22-95, LOV-2008-12-19-106, LOV-2011-12-16-58, LOV-2012-10-19-68, LOV-2015-06-19-42, LOV-2018-12-20-98, LOV-2023-06-16-36, LOV-2026-06-12-27]
 
 § 22-11. Avrunding av ytelser
 Terminbeløp og dagsatser avrundes til nærmeste hele krone.
@@ -3851,7 +3861,7 @@ Terminbeløp og dagsatser avrundes til nærmeste hele krone.
 § 22-12. Tidspunkt for utbetaling når rett til en ytelse oppstår eller opphører
 En ytelse som gis pr. måned, se § 22-10 tredje ledd, utbetales vanligvis fra og med måneden etter den måneden vedkommende fyller vilkårene for rett til ytelsen. Stønad til barnetilsyn utbetales likevel fra og med den måneden vedkommende fyller vilkårene.
 Uførepensjon til en person som har rett til sykepenger, utbetales fra og med den måneden retten til sykepenger utløper. Det samme gjelder når en person som har rett til sykepenger og mottar gradert uførepensjon, får hel uførepensjon. I den måneden sykepengeperioden utløper, utbetales sykepengene med det beløp som overstiger uførepensjonen. Uføretrygd til en person som i en periode ikke har hatt utbetalingsrett etter § 12-10 tredje ledd, utbetales fra og med den måneden den pensjonsgivende inntekten blir redusert.
-Uførepensjon utbetales ikke for perioder hvor medlemmet har mottatt rehabiliteringspenger, attføringspenger eller tidsbegrenset uførestønad. Til et medlem som har fått innvilget arbeidsavklaringspenger for samme måned som kravet om uføretrygd blir innvilget, utbetales uføretrygden fra og med måneden etter. Det samme gjelder ved utbetaling av tidsbegrenset uførestønad for perioder hvor medlemmet har mottatt rehabiliteringspenger eller attføringspenger.
+Uførepensjon utbetales ikke for perioder hvor medlemmet har mottatt arbeidsavklaringspenger. Til et medlem som har fått innvilget arbeidsavklaringspenger for samme måned som kravet om uføretrygd blir innvilget, utbetales uføretrygden fra og med måneden etter.
 En ytelse blir satt opp fra og med den måneden vilkårene for dette er oppfylt. Pensjonen til en gjenlevende ektefelle skal likevel omregnes fra måneden etter at ektefellen døde, dersom begge ektefellene før dødsfallet mottok pensjon fra folketrygden.
 En ytelse blir satt ned fra og med måneden etter den måneden vilkårene for dette er oppfylt.
 Utbetalingen av en ytelse som gis pr. måned, stanses ved utgangen av den måneden retten til ytelsen faller bort. Hvis en pensjon skal avløses av en annen pensjon, stanses utbetalingen likevel først når den nye pensjonen tar til å løpe. Overgangsstønad etter kapittel 15 stanses fra utgangen av den tredje måneden etter den måneden da omsorgen for barn opphører uventet.
@@ -3990,7 +4000,7 @@ Det skal ikke betales avgift når inntekten er mindre enn 21.400 kroner. Avgifte
 Avgiften må ikke utgjøre mer enn 25 pst. av den del av inntekten som overstiger 17.000 kroner.
 For ektefeller som har felles skatteoppgjør, skal avgiften fastsettes samlet.
 Stortinget fastsetter årlig satsene for trygdeavgift.
-[usikker: LOV-1997-06-19-75, LOV-1998-12-18-81, LOV-2000-06-30-57, LOV-2000-12-15-94, LOV-2001-12-21-109, LOV-2003-07-04-80, LOV-2004-12-10-77, LOV-2006-06-16-28, LOV-2006-12-15-80, LOV-2007-06-15-25, LOV-2007-10-26-97, LOV-2007-12-14-106, LOV-2008-05-09-22, LOV-2008-12-12-97, LOV-2009-12-11-121, LOV-2009-12-18-131, LOV-2011-06-24-30, LOV-2011-12-09-55, LOV-2012-06-22-39, LOV-2012-12-07-75, LOV-2013-12-13-115, LOV-2014-12-19-79, LOV-2016-05-27-14, LOV-2016-12-20-110, LOV-2017-12-19-113, LOV-2020-06-23-102, LOV-2020-12-21-163, LOV-2021-12-22-151, LOV-2022-06-22-72, LOV-2022-12-20-104, LOV-2023-12-20-97, LOV-2024-06-25-62, LOV-2024-12-20-85, LOV-2025-06-20-61, LOV-2026-06-23-65]
+[usikker: LOV-1997-06-19-75, LOV-1998-12-18-81, LOV-2000-06-30-57, LOV-2000-12-15-94, LOV-2001-12-21-109, LOV-2003-07-04-80, LOV-2004-12-10-77, LOV-2006-06-16-28, LOV-2006-12-15-80, LOV-2007-06-15-25, LOV-2007-10-26-97, LOV-2007-12-14-106, LOV-2008-05-09-22, LOV-2008-12-12-97, LOV-2008-12-19-106, LOV-2009-12-11-121, LOV-2009-12-18-131, LOV-2011-06-24-30, LOV-2011-12-09-55, LOV-2012-06-22-39, LOV-2012-12-07-75, LOV-2013-12-13-115, LOV-2014-12-19-79, LOV-2016-05-27-14, LOV-2016-12-20-110, LOV-2017-12-19-113, LOV-2020-06-23-102, LOV-2020-12-21-163, LOV-2021-12-22-151, LOV-2022-06-22-72, LOV-2022-12-20-104, LOV-2023-12-20-97, LOV-2024-06-25-62, LOV-2024-12-20-85, LOV-2025-06-20-61, LOV-2026-06-23-65]
 
 § 23-4
 Stortinget kan gi, eller overlate til departementet å gi, særlige bestemmelser om avgifter og tilskott for visse grupper, herunder frivillige medlemmer i utlandet og utenlandske arbeidstakere som er ansatt på norske skip i utenriksfart.

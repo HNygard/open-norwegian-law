@@ -263,6 +263,9 @@ final class LawEditor {
         } else if (outer.kind == Kind.PARAGRAF) {
             provision(outer.value).title = text;
         } else if (outer.kind == Kind.KAPITTEL) {
+            if (is(amendment, Action.INSERT)) {
+                throw new CannotApply("the heading is for a new chapter " + outer.value);
+            }
             Chapter chapter = chapter(outer.value);
             Matcher prefix = Pattern.compile("(?iu)^kapittel\\s+\\d+\\.?\\s+").matcher(chapter.name);
             if (prefix.find() && NewTexts.chapterNumber(text) == null

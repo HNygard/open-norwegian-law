@@ -8,7 +8,7 @@ Endringslover: LOV-1999-06-18-41, LOV-1999-12-17-93, LOV-2000-03-10-15, LOV-2000
 
 Lov om årsregnskap m.v. (regnskapsloven).
 
-IKKE FULLSTENDIG: 87 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 89 endringer er ikke satt inn:
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-19-122: § 3-3 nytt åttende ledd skal lyde: (a move in § 3-3 was not understood)
   LOV-2003-12-19-122: Nåværende åttende og niende ledd blir nye niende og tiende ledd, der tiende ledd skal lyde: (not understood)
@@ -73,7 +73,9 @@ IKKE FULLSTENDIG: 87 endringer er ikke satt inn:
   LOV-2021-12-22-161: Nåværende tiende ledd blir nytt ellevte ledd. (an earlier change of § 3-3c was left out)
   LOV-2023-06-16-67: § 8-2 femte ledd skal lyde: (§ 8-2 has no ledd 5)
   LOV-2024-06-21-41: 2. I lov 17. juli 1998 nr. 56 om årsregnskap m.v. skal § 1-2 første ledd nr. 5 lyde: (an earlier change of § 1-2 was left out)
-  LOV-2024-06-21-42: I kapittel 3 skal kapitteloverskriften lyde: (1 places, no text)
+  LOV-2024-06-21-42: § 3-1 annet ledd oppheves. Tredje og fjerde ledd blir annet og tredje, hvor nytt § 3-1 tredje ledd skal lyde: (not understood)
+  LOV-2024-06-21-42: I følgende bestemmelser skal «store foretak» endres til «foretak av allmenn interesse»: (not understood)
+  LOV-2025-04-10-11: § 3-1 tredje ledd skal lyde: (an earlier change of § 3-1 was left out)
   LOV-2025-04-10-11: § 3-2 første ledd skal lyde: (ledd 3 became 4, not 2)
   LOV-2025-04-10-11: § 3-2 annet ledd oppheves. (ledd 3 became 4, not 2)
   LOV-2025-04-10-11: Nåværende tredje og fjerde ledd blir annet og tredje ledd og skal lyde: (ledd 3 became 4, not 2)
@@ -82,13 +84,13 @@ IKKE FULLSTENDIG: 87 endringer er ikke satt inn:
   LOV-2025-04-10-11: Nåværende tredje og fjerde ledd blir annet og tredje ledd og skal lyde: (ledd 3 became 4, not 2)
   LOV-2025-04-10-11: Nåværende femte ledd blir fjerde ledd. (ledd 3 became 4, not 2)
   LOV-2025-04-25-12: § 8-4 skal lyde: (1 places, no text)
-  LOV-2025-06-20-106: § 8-2 syvende ledd skal lyde: (an earlier change of § 8-2 was left out)
   LOV-2026-12-18-79: § 2-4 tredje ledd skal lyde: (a move in § 2-4 was not understood)
   LOV-2026-12-18-79: § 2-4 fjerde ledd skal lyde: (a move in § 2-4 was not understood)
   LOV-2026-12-18-79: Nåværende sjette til åttende ledd oppheves. (a move in § 2-4 was not understood)
   LOV-2026-12-18-79: Nåværende sjette til åttende ledd oppheves. (a move in § 2-4 was not understood)
   LOV-2026-12-18-79: Nåværende sjette til åttende ledd oppheves. (a move in § 2-4 was not understood)
   LOV-2026-12-18-79: § 2-5 første ledd første punktum skal lyde: (a move in § 2-5 was not understood)
+  LOV-2026-12-18-79: § 3-1 annet ledd skal lyde: (an earlier change of § 3-1 was left out)
   LOV-2026-12-18-79: § 3-2 første og annet ledd skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2026-12-18-79: § 3-2 første og annet ledd skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2026-12-18-79: § 3-2 fjerde ledd skal lyde: (an earlier change of § 3-2 was left out)
@@ -420,13 +422,14 @@ Første ledd gjelder også for redegjørelsen om foretaksstyring som nevnt i § 
 Bestemmelsene i § 3-5 om signering av årsregnskapet og påtegnet forbehold gjelder også for årsberetningen.
 Signering av årsberetningen og påtegnet forbehold skal anses å omfatte redegjørelsen om foretaksstyring som nevnt i § 2-9 og rapport om betaling til myndigheter mv. som nevnt i § 2-10, når det er henvist til slike redegjørelser eller slik rapport i årsberetningen.
 
-Kapittel 3 Årsregnskap og årsberetning
+Kapittel 3 Årsregnskap
 
-§ 3-1. Plikt til å utarbeide årsregnskap og årsberetning
+§ 3-1. Plikt til å utarbeide årsregnskap
 Regnskapspliktige skal for hvert regnskapsår utarbeide årsregnskap i samsvar med bestemmelsene i denne loven. Små foretak kan ved utarbeidelse av årsregnskap følge de unntaksbestemmelser som fremgår av loven.
-Årsregnskapet skal fastsettes senest seks måneder etter regnskapsårets slutt.
-For konsernregnskap eller selskapsregnskap utarbeidet i samsvar med § 3-9, gjelder ikke bestemmelsene i denne lov § 1-4, § 1-9, § 3-2 første og tredje ledd samt annet ledd annet og tredje punktum, § 3-2a, § 3-4 første og annet ledd, § 3-6, § 3-8, kapittel 4, kapittel 5, kapittel 6, §§ 7-1 til 7-14, § 7-15 fjerde og femte ledd, § 7-16, § 7-17, §§ 7-19 til 7-25, § 7-28, § 7-29, § 7-30b, § 7-33, § 7-34, § 7-35, § 7-36 fjerde til niende ledd og §§ 7-37 til 7-41.
+Regnskapspliktige skal for hvert regnskapsår utarbeide årsberetning i samsvar med bestemmelsene i denne loven. Plikten til å utarbeide årsberetning gjelder ikke for små foretak.
+Årsregnskapet og årsberetningen skal fastsettes senest seks måneder etter regnskapsårets slutt.
 For konsernregnskap eller selskapsregnskap utarbeidet i samsvar med § 3-9, gjelder ikke bestemmelsene i denne lov § 1-4, § 1-9, § 3-2 første, annet og fjerde ledd samt tredje ledd annet og tredje punktum, § 3-2a, § 3-4 første og annet ledd, § 3-6, § 3-8, kapittel 4, kapittel 5, kapittel 6, §§ 7-1 til 7-14, § 7-15 fjerde og femte ledd, § 7-16, § 7-17, §§ 7-19 til 7-25, § 7-28, § 7-29, § 7-30b, § 7-33, § 7-34, § 7-35, § 7-36 fjerde til niende ledd og §§ 7-37 til 7-41.
+[usikker: LOV-2024-06-21-42, LOV-2025-04-10-11, LOV-2026-12-18-79]
 
 § 3-2. Årsregnskapets innhold
 Årsregnskapet skal inneholde resultatregnskap, balanse, kontantstrømoppstilling og noteopplysninger. Årsregnskapet kan i tillegg inneholde en oppstilling av endringer i egenkapitalen.
@@ -441,69 +444,18 @@ Et morselskap kan unnlate å utarbeide konsernregnskap hvis samtlige av selskape
 Hvis anvendelsen av en bestemmelse i kapittel 4 til 7 i særlige unntakstilfeller er uforenlig med plikten etter første ledd, skal bestemmelsen fravikes for å gi et rettvisende bilde som fastsatt i første ledd.
 
 § 3-2 b. Utarbeidelse av årsregnskap etter regel om begrenset regnskapsplikt
-Regnskapspliktige enkeltpersonforetak og ansvarlige selskaper som oppfyller vilkårene for små foretak i § 1-6, kan utarbeide årsregnskap basert på skatterapporteringen av årsresultat og balanse samt tilpassede tilleggsopplysninger når dette kan anses som god regnskapsskikk for slike regnskapspliktige. Første punktum gjelder ikke for ansvarlige selskaper der en eller flere av deltagerne er en juridisk person med begrenset ansvar.
+Regnskapspliktige enkeltpersonforetak og ansvarlige selskaper som oppfyller vilkårene for små foretak i § 1-5, kan utarbeide årsregnskap basert på skatterapporteringen av årsresultat og balanse samt tilpassede tilleggsopplysninger når dette kan anses som god regnskapsskikk for slike regnskapspliktige. Første punktum gjelder ikke for ansvarlige selskaper der en eller flere av deltagerne er en juridisk person med begrenset ansvar.
 For årsregnskap som utarbeides etter første ledd, skal regnskapsvalutaen være i norske kroner.
 Vedtak om å utarbeide årsregnskap etter første ledd krever i et ansvarlig selskap tilslutning fra samtlige medlemmer av selskapsmøtet og dessuten fra samtlige styremedlemmer hvis selskapet har styre. Vedtaket skal gjøres kjent for deltagere som ikke er medlemmer av selskapsmøtet, før regnskapsåret begynner eller ved stiftelsen. Samtlige deltagere og styremedlemmer kan kreve at årsregnskapet ikke skal utarbeides etter reglene i første ledd. Et slikt krav må fremsettes skriftlig senest to måneder før regnskapsårets utgang.
-
-§ 3-3 a. Årsberetningens innhold for regnskapspliktige som ikke er små foretak
-I årsberetningen skal det gis opplysninger om arten av virksomheten og hvor virksomheten drives, inkludert opplysning om eventuelle filialer.
-Årsberetningen skal minst omfatte en rettvisende oversikt over utviklingen og resultatet av den regnskapspliktiges virksomhet og av dens stilling, sammen med en beskrivelse av de mest sentrale risikoer og usikkerhetsfaktorer den regnskapspliktige står overfor. Oversikten skal være en balansert og fyllestgjørende analyse av utviklingen og resultatet av den regnskapspliktiges virksomhet og av dens stilling, hensyntatt virksomhetens størrelse og kompleksitet. Det skal gis opplysninger om forsknings- og utviklingsaktiviteter.
-I den grad det er nødvendig for å forstå den regnskapspliktiges utvikling, resultat eller stilling, skal analysen nevnt i annet ledd inneholde både finansielle og, der det passer, ikke-finansielle sentrale resultatindikatorer relevante for den aktuelle virksomheten, inkludert opplysninger om miljø- og personalsaker.
-I sin analyse skal årsberetningen, der det passer, inneholde henvisninger og tilleggsforklaringer til beløp oppført i årsregnskapet.
-Det skal gis en redegjørelse i årsberetningen som gir grunnlag for å vurdere den regnskapspliktiges framtidige utvikling. Regnskapspliktig som i foregående årsberetning eller årsregnskap har angitt resultatmål eller gitt andre opplysninger om forventet utvikling, skal opplyse om forventningene er i samsvar med årets resultat og begrunne eventuelle avvik.
-Det skal gis opplysninger om finansiell risiko som er av betydning for å bedømme foretakets eiendeler, gjeld, finansiell stilling og resultat. Opplysningene skal omfatte mål og strategier som er fastsatt for styring av finansiell risiko, herunder strategien for sikring av hver hovedtype av planlagte transaksjoner der sikringsvurdering er benyttet. Det skal gjøres rede for foretakets eksponering mot markedsrisiko, kredittrisiko og likviditetsrisiko.
-I årsberetningen skal det gis følgende opplysninger om forutsetningen om fortsatt drift, jf. § 4-5:
-  1) Dersom forutsetning om fortsatt drift legges til grunn for årsregnskapet, skal det bekreftes at forutsetningen er til stede.
-  2) Dersom det er tvil om den regnskapspliktige kan fortsette virksomheten, skal det redegjøres for usikkerheten.
-  3) Dersom styrets handleplikt ved tap av egenkapital har inntrådt i henhold til aksjeloven eller allmennaksjeloven § 3-5, skal det opplyses om det er besluttet eller satt i verk tiltak for å sikre selskapets drift, eventuelt å oppløse selskapet.
-  4) Dersom det er sannsynlig at virksomheten vil bli avviklet, skal det redegjøres for hvordan virkelig verdi ved avvikling er beregnet dersom dette ikke framgår i note til årsregnskapet.
-Årsberetningen skal inneholde forslag til anvendelse av overskudd eller dekning av tap dersom dette ikke framgår av årsregnskapet.
-Det skal gis opplysninger om arbeidsmiljøet og en oversikt over iverksatte tiltak som har betydning for arbeidsmiljøet. Det skal opplyses særskilt om skader og ulykker. Regnskapspliktig som i regnskapsåret har sysselsatt minst 5 årsverk, skal i tillegg opplyse særskilt om sykefravær.
-Det skal gis opplysninger om forhold ved virksomheten, herunder dens innsatsfaktorer og produkter, som kan medføre en ikke ubetydelig påvirkning av det ytre miljø. Det skal opplyses hvilke miljøvirkninger de enkelte forhold ved virksomheten gir eller kan gi, samt hvilke tiltak som er eller planlegges iverksatt for å forhindre eller redusere negative miljøvirkninger.
-Det skal gis opplysninger om det er tegnet forsikring for styrets medlemmer og daglig leder for deres mulige ansvar overfor foretaket og tredjepersoner og i tilfelle om forsikringsdekningen.
-For regnskapspliktig som utarbeider konsernregnskap, skal årsberetningen også dekke virksomheten i konsernet.
-Regnskapspliktige som er utstedere med verdipapirer notert på regulert marked skal gi opplysninger som nevnt i verdipapirhandelloven § 5-8 a.
-[usikker: LOV-2003-12-19-122]
-
-§ 3-3 b. Redegjørelse om foretaksstyring
-Regnskapspliktige som er utstedere med Norge som hjemstat etter verdipapirhandelloven § 5-4 og med verdipapirer notert på regulert marked, skal i årsberetningen eller i dokument det er henvist til i årsberetningen, redegjøre for sine prinsipper og praksis vedrørende foretaksstyring. Plikten til å redegjøre for foretaksstyring gjelder tilsvarende for allmennaksjeselskaper hvis aksjer bare er notert på en autorisert markedsplass utenfor EØS-området.
-Redegjørelsen for prinsipper og praksis vedrørende foretaksstyring etter første ledd skal minst inneholde følgende opplysninger:
-  1) en angivelse av anbefalinger og regelverk om foretaksstyring som foretaket er omfattet av eller for øvrig velger å følge,
-  2) opplysninger om hvor anbefalinger og regelverk som nevnt i nr. 1 er offentlig tilgjengelige,
-  3) en begrunnelse for eventuelle avvik fra anbefalinger og regelverk som nevnt i nr. 1,
-  4) en beskrivelse av hovedelementene i foretakets, og for regnskapspliktige som utarbeider konsernregnskap eventuelt også konsernets, systemer for internkontroll og risikostyring knyttet til regnskapsrapporteringsprosessen,
-  5) vedtektsbestemmelser som helt eller delvis utvider eller fraviker bestemmelser i allmennaksjeloven kapittel 5,
-  6) sammensetningen til styre, bedriftsforsamling, representantskap og kontrollkomité; eventuelle arbeidsutvalg for disse organene, samt en beskrivelse av hovedelementene i gjeldende instrukser og retningslinjer for organenes og eventuelle utvalgs arbeid,
-  7) vedtektsbestemmelser som regulerer oppnevning og utskifting av styremedlemmer,
-  8) vedtektsbestemmelser og fullmakter som gir styret adgang til å beslutte at foretaket skal kjøpe tilbake eller utstede egne aksjer eller egenkapitalbevis,
-  9) en beskrivelse av foretakets retningslinjer for likestilling og mangfold med hensyn til for eksempel alder, kjønn og utdannings- og yrkesbakgrunn for sammensetning av styre, ledelses- og kontrollorganer og deres eventuelle underutvalg. Mål for retningslinjene, hvordan de har blitt gjennomført og virkningen av dem i rapporteringsperioden skal opplyses. Hvis foretaket ikke har slike retningslinjer, skal dette begrunnes.
-Annet ledd nr. 1, 2, 3, 5 og 6 gjelder ikke for regnskapspliktige som ikke har utstedt aksjer eller egenkapitalbevis som er notert på et regulert marked eller på en multilateral handelsfasilitet, jf. verdipapirhandelloven § 2-7 femte ledd.
-Departementet kan i forskrift gi nærmere bestemmelser om avleggelse og oppdatering av opplysninger i redegjørelsen om foretaksstyring, når redegjørelsen er gitt som dokument det er henvist til i årsberetningen etter første ledd, samt om revisors plikter i forbindelse med opplysningene i dokumentet.
-
-§ 3-3 c
-Store foretak skal redegjøre for hva foretaket gjør for å integrere hensynet til menneskerettigheter, arbeidstakerrettigheter, likestilling og ikke-diskriminering, sosiale forhold, det ytre miljø og bekjempelse av korrupsjon i sine forretningsstrategier, i sin daglige drift og i forholdet til sine interessenter. Redegjørelsen skal minst inneholde opplysninger om retningslinjer, prinsipper, prosedyrer og standarder foretaket benytter for å integrere de nevnte hensynene i sine forretningsstrategier, i sin daglige drift og i forholdet til sine interessenter. Foretak som har retningslinjer, prinsipper, prosedyrer og standarder som nevnt, skal i tillegg opplyse om hvordan foretaket arbeider for å omsette disse til handling, gi en vurdering av resultatene som er oppnådd som følge av arbeidet med å integrere hensynene som er nevnt i første punktum i sine forretningsstrategier, i sin daglige drift og i forholdet til sine interessenter, og opplyse om forventninger til dette arbeidet framover.
-Hvis foretaket ikke har retningslinjer, prinsipper, prosedyrer og standarder som nevnt, skal det opplyses om dette.
-Departementet kan i forskrift fastsette at en offentlig framskrittsrapport i henhold til FNs initiativ for samarbeid med næringslivet om en bærekraftig utvikling eller en offentlig rapport foretaket har avlagt innenfor rammeverket til Det globale rapporteringsinitiativet, kan erstatte redegjørelsen etter første ledd. Departementet kan i forskrift også fastsette nærmere krav til slik rapportering, herunder krav om at det skal gis tilleggsopplysninger i foretakets årsberetning.
-Kravet om redegjørelse i første ledd gjelder ikke for datterselskap, dersom morselskapet har gitt en redegjørelse som angitt i årsberetning for konsernet som også omfatter datterselskapet. Datterselskapet skal i så fall opplyse om dette i sin årsberetning og angi hvor redegjørelsen finnes offentlig tilgjengelig.
-Redegjørelsen etter første ledd skal gis i årsberetningen eller i annet offentlig tilgjengelig dokument. Dersom redegjørelsen gis i annet offentlig tilgjengelig dokument, og foretaket har en plikt til å levere årsberetning, skal det opplyses i årsberetningen hvor dokumentet finnes offentlig tilgjengelig.
-Opplysninger om forhold som nevnt i § 3-3a niende og tiende ledd kan inntas i en redegjørelse etter første ledd som er gitt som eget dokument, istedenfor i årsberetningen. Dersom denne adgangen benyttes, skal det opplyses særskilt om dette i årsberetningen. Første punktum gjelder ikke for redegjørelse som er gitt annet sted enn i årsberetningen i samsvar med reglene i tredje og fjerde ledd.
-Departementet kan i forskrift gi utfyllende regler om hvilke opplysninger som skal gis i redegjørelsen etter første ledd, nærmere bestemmelser om avleggelse og oppdatering av opplysninger i redegjørelsen gitt i eget dokument, samt nærmere bestemmelser om revisors plikter i forbindelse med opplysningene i slikt eget dokument.
-[usikker: LOV-2021-04-30-26, LOV-2021-12-22-161]
-
-§ 3-3 d. Rapportering om betalinger til myndigheter m.v.
-Regnskapspliktige som driver virksomhet innen utvinningsindustrien, skal utarbeide og offentliggjøre en årlig rapport med opplysninger om sine betalinger til myndigheter på land- og prosjektnivå. Det samme gjelder regnskapspliktige som driver skogsdrift innen ikke-beplantet skog. Det skal i årsberetningen opplyses om hvor rapporten er offentliggjort.
-Plikten til å utarbeide en årlig rapport etter første ledd første og annet punktum gjelder ikke for regnskapspliktige som utarbeider en årlig rapport etter tilsvarende utenlandsk regelverk. Det samme unntaket gjelder dersom opplysninger etter første ledd første punktum er tatt inn i morselskapets årlige rapport om konsernets betalinger til myndigheter utarbeidet som konsernrapportering etter reglene i denne paragraf med tilhørende forskrift eller etter tilsvarende utenlandsk regelverk.
-Departementet kan i forskrift fastsette at rapporteringsplikten etter første ledd bare skal gjelde for regnskapspliktige over en gitt størrelse og betalinger over gitte terskelverdier, samt fastsette andre unntak fra første ledd. Departementet kan i forskrift også fastsette at rapporten skal inneholde andre opplysninger enn betalinger til myndigheter, hva som anses som tilsvarende utenlandsk regelverk, samt gi nærmere regler om definisjoner, offentliggjøring og konsernrapportering.
 
 § 3-4. Regnskapsvaluta, presentasjonsvaluta og språk
 Regnskapsvaluta for årsregnskapet skal være norske kroner eller den valuta virksomheten i hovedsak er knyttet til (funksjonell valuta). Morselskap kan anvende funksjonell valuta i konsernregnskapet og norske kroner i selskapsregnskapet. Ved endring av regnskapsvaluta kan omregning skje til kursen på gjennomføringstidspunktet.
 Årsregnskapet kan presenteres i norske kroner, euro eller regnskapsvalutaen.
 Årsregnskapet skal være på norsk. Departementet kan ved forskrift eller enkeltvedtak bestemme at årsregnskapet kan være på et annet språk.
 
-§ 3-5. Undertegning av årsregnskapet og årsberetningen
-For regnskapspliktige som har styre, skal årsregnskapet og årsberetningen underskrives av samtlige styremedlemmer. For regnskapspliktige som har daglig leder, skal også daglig leder underskrive. For regnskapspliktige som verken har styre eller daglig leder, skal deltakerne eller medlemmene underskrive.
-Har en som skal underskrive innvendinger mot årsregnskapet eller årsberetningen, skal vedkommende underskrive med påtegnet forbehold og gi nærmere redegjørelse i årsberetningen.
-Underskrift på årsberetningen etter bestemmelsens første ledd og påtegnet forbehold etter bestemmelsens annet ledd skal anses å omfatte redegjørelsen for foretaksstyring, opplysninger i redegjørelsen for samfunnsansvar og rapport om betaling til myndigheter mv., jf. § 3-3b, § 3-3c første ledd og § 3-3d, når det er henvist til slike redegjørelser eller slik rapport i årsberetningen.
+§ 3-5. Signering av årsregnskapet
+For regnskapspliktige som har styre, skal årsregnskapet signeres av samtlige styremedlemmer. For regnskapspliktige som har daglig leder, skal også daglig leder signere. For regnskapspliktige som verken har styre eller daglig leder, skal deltakerne eller medlemmene signere.
+Har en som skal signere innvendinger mot årsregnskapet eller årsberetningen, skal vedkommende signere med påtegnet forbehold og gi en nærmere redegjørelse.
 
 § 3-6. Konsernregnskap
 Konsernregnskapet skal bygge på de konsoliderte foretakenes selskapsregnskaper.
@@ -515,7 +467,7 @@ Plikten til å utarbeide konsernregnskap gjelder ikke for regnskapspliktig som s
 Dersom den regnskapspliktige er foretak hvor én aksje- eller andelseier eier mer enn 90 prosent av selskapskapitalen gjelder adgangen til ikke å utarbeide konsernregnskap bare dersom de øvrige aksje- eller andelseierne godkjenner dette.
 Aksje- eller andelseiere som eier minst 10 prosent av selskapskapitalen kan kreve at det utarbeides konsernregnskap i tilfeller som omfattes av første ledd. Slikt krav må framsettes senest seks måneder før regnskapsårets slutt. Kravet kan sendes ved bruk av elektronisk kommunikasjon til den e-postadressen eller på den måten selskapet har oppgitt til dette formålet dersom det er benyttet en betryggende metode som autentiserer avsender og sikrer kravets innhold.
 Departementet kan i enkeltvedtak gjøre tilsvarende unntak fra konsernregnskapsplikten når morselskapet hører hjemme i annen stat enn EØS-stat.
-Regnskapspliktig hvis aksjer, andeler, grunnfondsbevis eller obligasjoner noteres på børs, autorisert markedsplass eller tilsvarende regulert marked i utlandet, kan ikke anvende unntaksbestemmelsene etter denne paragrafen.
+Regnskapspliktige som er noterte foretak, kan ikke anvende unntaksbestemmelsene i første til fjerde ledd.
 
 § 3-8. Utelatelse av datterselskap fra konsolidering
 Et datterselskap skal utelates fra konsolideringen etter § 3-2 annet ledd hvis aksjene eller andelene i datterselskapet er anskaffet med sikte på midlertidig eie og holdes i påvente av salg. Et datterselskap kan utelates fra konsolidering hvis det er særlig vanskelig og uforholdsmessig kostbart å hente inn informasjon om datterselskapet innen en rimelig frist, eller det foreligger alvorlige og langvarige begrensninger som i vesentlig grad er til hinder for morselskapets utøvelse av sine rettigheter.
@@ -595,7 +547,7 @@ Goodwill er differansen mellom anskaffelseskost ved kjøp av en virksomhet og vi
 Finansielle instrumenter og varederivater skal vurderes til virkelig verdi dersom de
   1) er klassifisert som omløpsmiddel,
   2) inngår i en handelsportefølje med henblikk på videresalg,
-  3) omsettes på børs, autorisert markedsplass eller tilsvarende regulert marked i utlandet, og
+  3) omsettes på regulert marked i EØS eller tilsvarende markedsplass utenfor EØS, og
   4) har god eierspredning og likviditet.
 Små foretak kan uten hinder av bestemmelsen i første ledd vurdere markedsbaserte finansielle omløpsmidler etter vurderingsregelen for omløpsmidler i § 5-2.
 Departementet kan i forskrift gi nærmere bestemmelser om regnskapsføring av finansielle instrumenter og varederivater, herunder om hvilke finansielle instrumenter og varederivater som ikke kan vurderes til virkelig verdi.
@@ -945,7 +897,7 @@ Transaksjoner mellom konsoliderte foretak kan unnlates opplyst i konsernregnskap
 Opplysninger om individuelle transaksjoner etter første ledd kan grupperes etter typen av transaksjoner, med mindre særskilte opplysninger er nødvendige for å forstå virkningene av transaksjonene for den regnskapspliktiges og konsernets stilling.
 Departementet kan i forskrift gi nærmere bestemmelser om definisjonen av nærstående parter og bestemmelser om at regnskapspliktige som direkte eller indirekte eies helt eller delvis av offentlig myndighet, kan unnlate å gi opplysninger som kreves etter første ledd.
 
-§ 7-31. Ytelser til ledende personer m.v. i foretak som ikke er store
+§ 7-31. Ytelser til ledende personer mv. i foretak som ikke er foretak av allmenn interesse
 Regnskapspliktige som ikke er store foretak skal opplyse om samlede utgifter til henholdsvis lønn, pensjonsforpliktelser og annen godtgjørelse til daglig leder og medlemmer av styret og bedriftsforsamlingen.
 Det skal opplyses om arten og omfanget av forpliktelser til å gi daglig leder eller leder av styret særskilt vederlag ved opphør eller endring av ansettelsesforholdet eller vervet. Tilsvarende gjelder avtaler om bonuser, overskuddsdelinger og lignende til fordel for daglig leder eller leder av styret.
 Når en eller flere opplysninger som nevnt i første eller annet ledd ikke gis fordi den regnskapspliktige ikke har hatt slike utgifter eller forpliktelser skal det opplyses særskilt om dette.
@@ -1064,16 +1016,19 @@ Dersom det er usikkerhet om fortsatt drift, skal det opplyses om usikkerheten.
 Kapittel 8 Offentlighet, innsendelse av regnskap, straff
 
 § 8-1. Offentlighet
-Årsregnskapet, årsberetningen og revisjonsberetningen er offentlige. Enhver har rett til å gjøre seg kjent med innholdet av dokumentene hos den regnskapspliktige eller hos Regnskapsregisteret.
-Årsregnskap, årsberetning og revisjonsberetning utarbeidet på grunnlag av regnskapsplikt etter § 1-2 første ledd nr. 13 (filialregnskap) er ikke offentlige. Dette gjelder også for regnskapspliktig etter § 1-2 første ledd nr. 13 som i tillegg er regnskapspliktig på annet grunnlag. Regnskapsregisteret kan ikke gjøre innholdet i dokumentene kjent for andre enn kontrollmyndigheter og myndigheter som utarbeider offisiell statistikk. Første til tredje punktum gjelder ikke dersom den regnskapspliktige ikke har fastsatt et årsregnskap som er utarbeidet, revidert og offentliggjort i samsvar med lovgivningen i hjemstaten. Første til tredje punktum gjelder heller ikke dersom dette årsregnskapet ikke er utarbeidet i samsvar med reglene i direktiv 78/660/EØF og 83/349/EØF eller på tilsvarende måte. Det samme gjelder dersom den regnskapspliktige ikke har oppfylt innsendingsplikten etter § 8-2 annet ledd.
+Årsregnskapet, årsberetningen, revisjonsberetningen og attestasjonsuttalelsen om bærekraftsrapporteringen er offentlige. Enhver har rett til å gjøre seg kjent med innholdet av denne rapporteringen hos den regnskapspliktige eller hos Regnskapsregisteret. Regnskapspliktig som etter § 2-3 skal utarbeide bærekraftsrapportering, skal gjøre årsberetningen tilgjengelig på sin nettside. Første og annet punktum gjelder tilsvarende for bærekraftsrapporten, attestasjonsuttalelsen og erklæringene som nevnt i § 8-2 fjerde ledd.
+Årsregnskap, årsberetning og revisjonsberetning utarbeidet på grunnlag av regnskapsplikt etter § 1-2 første ledd nr. 13 (filialregnskap) er ikke offentlige. Dette gjelder også for regnskapspliktig etter § 1-2 første ledd nr. 13 som i tillegg er regnskapspliktig på annet grunnlag. Regnskapsregisteret kan ikke gjøre innholdet i dokumentene kjent for andre enn kontrollmyndigheter og myndigheter som utarbeider offisiell statistikk. Første til tredje punktum gjelder ikke dersom den regnskapspliktige ikke har fastsatt et årsregnskap som er utarbeidet, revidert og offentliggjort i samsvar med lovgivningen i hjemstaten. Første til tredje punktum gjelder heller ikke dersom dette årsregnskapet ikke er utarbeidet i samsvar med reglene i regnskapsdirektivet (direktiv 2013/34/EU med senere endringer) eller på tilsvarende måte. Det samme gjelder dersom den regnskapspliktige ikke har oppfylt innsendingsplikten etter § 8-2 annet ledd.
 Departementet kan gi nærmere regler om hvordan innholdet av dokumentene skal gjøres tilgjengelige, og kan fastsette bestemmelser om betaling av gebyr. Dersom det begjæres innsyn hos den regnskapspliktige selv, skal gebyret ikke overstige den regnskapspliktiges kostnader ved innsynet. Slik begjæring kan avvises dersom dokumentene er tilgjengelige i Regnskapsregisteret.
 
 § 8-2. Innsending til Regnskapsregisteret
-Senest én måned etter fastsetting av årsregnskapet skal regnskapspliktige sende et eksemplar av årsregnskapet, årsberetningen, revisjonsberetningen og eventuelt rapport om betalinger til myndigheter mv. etter § 3-3d til Regnskapsregisteret, vedlagt et oversendelsesbrev. Det skal opplyses når årsregnskapet er fastsatt.
+Senest én måned etter fastsetting av årsregnskapet skal regnskapspliktige sende et eksemplar av årsregnskapet, årsberetningen, revisjonsberetningen, attestasjonsuttalelsen om bærekraftsrapporteringen og eventuelt rapport om betalinger til myndigheter mv. etter § 2-10 til Regnskapsregisteret, vedlagt et oversendelsesbrev. Det skal opplyses når årsregnskapet er fastsatt.
 Regnskapspliktig som nevnt i § 1-2 første ledd nr. 13 skal sende inn et eksemplar av årsregnskapet, årsberetningen og revisjonsberetningen for det foretaket filialen er en del av slik disse regnskapsdokumentene er utarbeidet, revidert og offentliggjort i henhold til lovgivningen i hjemstaten senest samtidig med at dette årsregnskapet skal offentliggjøres etter lovgivningen i hjemstaten, vedlagt et oversendelsesbrev. Det skal opplyses når årsregnskapet er fastsatt, og når det skal offentliggjøres etter lovgivningen i hjemstaten. Regnskapsdokumentene skal være utarbeidet på eller oversatt til norsk, dansk, svensk eller engelsk.
+Datterselskap som er unntatt fra plikt til å utarbeide bærekraftsrapportering fordi datterselskapet er omfattet av den konsoliderte bærekraftsrapporteringen til et morselskap som er etablert utenfor EØS, jf. § 2-3 femte ledd, skal sende inn den konsoliderte bærekraftsrapporteringen, jf. § 2-3 syvende ledd.
+Regnskapspliktig som er datterselskap eller filial som nevnt i § 2-8, skal sende inn bærekraftsrapporten som nevnt i § 2-8 første til femte ledd, attestasjonsuttalelsen som nevnt i § 2-8 sjette ledd og i tilfelle erklæringene som nevnt i § 2-8 femte og sjette ledd.
 Regnskapsregisteret føres av den Kongen bestemmer. Innholdet av de innsendte dokumentene skal holdes tilgjengelig ved Regnskapsregisteret i 10 år.
 Departementet kan gi forskrifter om at visse regnskapspliktige skal være fritatt fra plikten etter første ledd. Departementet kan fastsette nærmere regler om innsending til Regnskapsregisteret og krav til innholdet i oversendelsesbrevet som nevnt i første ledd og kan gi regler som pålegger de regnskapspliktige elektronisk innsending. Departementet kan videre gi regler om at bestemmelser fastsatt i eller i medhold av § 8-1, skal gjelde tilsvarende for opplysninger den regnskapspliktige har sendt til Regnskapsregisteret i oversendelsesbrevet eller på annen måte.
-[usikker: LOV-2023-06-16-67, LOV-2025-06-20-106]
+Foretaksregisterloven § 6-2 om registrering og kunngjøring av selskapsopplysninger og dokumenter på Unionens offisielle språk gjelder tilsvarende for innsending av oversettelser av årsregnskapet, årsberetningen og revisjonsberetningen. Foretaksregisterloven § 9-4 om utveksling av opplysninger etter direktiv (EU) 2017/1132 gjelder tilsvarende for opplysninger i Regnskapsregisteret.
+[usikker: LOV-2023-06-16-67]
 
 § 8-2 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
 Foretak som er omfattet av § 2-3 første og annet ledd eller § 2-8 første og annet ledd, skal sende dokumenter som nevnt i § 8-2 første til fjerde ledd til Regnskapsregisteret eller til en offisielt utpekt lagringsmekanisme i et datauttrekkbart eller maskinlesbart format. Regnskapsregisteret eller den offisielt utpekte lagringsmekanismen skal sørge for tilgjengeliggjøring gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
@@ -1115,10 +1070,8 @@ Departementet kan ved forskrift bestemme at forvaltningsorgan skal gi opplysning
 
 Kapittel 10 Sluttbestemmelser
 
-§ 10-1. Regler som utfyller eller fraviker loven
-Departementet kan gi forskrifter som utfyller reglene i kapittel 2. For regnskapspliktige som nevnt i § 1-2 annet ledd kan departementet i forskrift gjøre unntak fra bestemmelsene i kapittel 2.
-Departementet kan i forskrift gjøre unntak fra plikten til å oppbevare regnskapsmateriale i Norge, jf. § 2-7 annet ledd.
-For regnskapspliktige som nevnt i § 1-2 første ledd nr. 5, 6 , 7, 8, 10, 11, 12 eller 14, kan departementet gi forskrift som utfyller eller fraviker kapittel 3 til 7, og som unntar regnskapspliktig som nevnt i § 1-2 første ledd nr. 14 fra regnskapsplikt.
+§ 10-1
+For regnskapspliktig som nevnt i § 1-2 første ledd nr. 5 til 11 eller 13, kan departementet gi forskrift som utfyller eller fraviker kapittel 2 til 7 og som unntar regnskapspliktig som nevnt i § 1-2 første ledd nr. 13 fra regnskapsplikt.
 [usikker: LOV-2005-04-29-22, LOV-2005-06-10-46]
 
 § 10-2. Ikrafttredelse
