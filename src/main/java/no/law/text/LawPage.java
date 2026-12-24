@@ -382,7 +382,7 @@ public class LawPage {
     // ---- What each of them says
 
     private static final Pattern NAME_AND_TITLE = Pattern.compile(
-            "^(§+\\s*[\\d-]+(?:\\s?[a-zæøå]\\b)?(?:\\s*\\([^)]*\\))?|art(?:ikkel|\\.)?\\s*[\\divxlc]+)\\.?\\s*(.*)$", FLAGS);
+            "^(§+\\s*(?:\\d+\\s?[a-zæøå]-\\d+|[\\d-]+)(?:\\s?[a-zæøå]\\b)?(?:\\s*\\([^)]*\\))?|art(?:ikkel|\\.)?\\s*[\\divxlc]+)\\.?\\s*(.*)$", FLAGS);
 
     static Provision readProvision(Node node) {
         Node header = node.nodes().stream().filter(n -> n.is(Node.PROVISION_HEADER)).findFirst().orElse(null);

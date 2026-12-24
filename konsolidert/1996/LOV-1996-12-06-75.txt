@@ -10,7 +10,7 @@ Lov 6. desember 1996 nr. 75 om sikringsordninger for banker, forsikringsselskape
 
 OPPHEVET ved LOV-2015-04-10-17
 
-IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
   LOV-1999-04-23-20: I lov av 6. desember 1996 nr. 75 om sikringsordninger for banker og offentlig administrasjon m.v. av finansinstitusjoner skal § 2-11 annet ledd første punktum lyde: (§ 2-11 has text between its ledd)
   LOV-2001-12-21-117: § 4-13 annet ledd nytt tredje punktum skal lyde: (1 places, 2 texts)
   LOV-2002-06-07-17: § 4-3 annet ledd første punktum skal lyde: (§ 4-3 has text between its ledd)
@@ -25,7 +25,6 @@ IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
   LOV-2004-06-25-44: § 5-3 annet, tredje og fjerde ledd skal lyde: (§ 5-3 has no ledd 3)
   LOV-2004-06-25-44: § 5-3 annet, tredje og fjerde ledd skal lyde: (§ 5-3 has no ledd 3)
   LOV-2004-06-25-44: § 5-3 annet, tredje og fjerde ledd skal lyde: (§ 5-3 has no ledd 3)
-  LOV-2005-06-10-43: Nytt kapittel 2A skal lyde: (there is a § 2A already)
   LOV-2008-03-14-6: § 2-7 annet ledd første punktum skal lyde: (an earlier change of § 2-7 was left out)
   LOV-2012-12-14-84: § 2-7 første ledd skal lyde: (an earlier change of § 2-7 was left out)
   LOV-2012-12-14-84: § 2-11 annet ledd skal lyde: (an earlier change of § 2-11 was left out)
@@ -158,6 +157,44 @@ Fondet skal ha et styre på syv medlemmer. Fem medlemmer og fem varamedlemmer ve
 De valgte medlemmer og varamedlemmer velges for to år. Styret velger leder og nestleder for ett år om gangen.
 For gyldig vedtak i styret kreves at minst fire medlemmer stemmer for forslaget, med mindre annet følger av § 2-10 femte ledd og § 2-12 tredje ledd.
 Det skal føres styreprotokoll. Kredittilsynet kan kreve fondets styreprotokoller fremlagt.
+
+Kapittel 2A. Forsikringsselskapenes garantiordninger
+
+§ 2A-1. Formål og virkeområde
+Skadeforsikringsselskapenes garantiordning skal bidra til å sikre utbetaling av krav som følger av avtale om direkte skadeforsikring, til sikrede og skadet tredjemann.
+Garantiordningen dekker ikke krav som gjelder en forsikret risiko som ikke består her i riket. Departementet kan i forskrift gi nærmere regler om når en forsikret risiko anses å bestå her i riket.
+Departementet kan i forskrift fastsette nærmere regler om garantiordningen, herunder hvilke avtaler om direkte skadeforsikring som faller inn under garantiordningenes dekningsområde, hvilke personer garantiordningen gjelder for, grense for maksimalt beløp som dekkes per skadetilfelle, og dekningsgraden for krav mot garantiordningen.
+Kongen kan i forskrift gi nærmere regler om anvendelsen av forvaltningsloven og offentlighetsloven for garantiordningen. Slike regler kan utfylle, supplere eller avvike fra regler gitt i eller i medhold av forvaltningsloven og offentlighetsloven.
+
+§ 2A-2. Styre og vedtekter m.m.
+Garantiordningen er et eget rettssubjekt. Ingen av medlemmene har eiendomsrett til noen del av garantiordningens midler. Garantiordningen skal ha vedtekter godkjent av departementet.
+Garantiordningen ledes av et styre bestående av fem medlemmer med personlige varamedlemmer. Kongen oppnevner medlemmene, varamedlemmene og utpeker styrets leder. Oppnevningsperioden er fire år.
+Gyldig vedtak i styret krever tilslutning fra minst tre stemmer.
+Kredittilsynet kan kalle sammen styret. Departementet kan i forskrift gi nærmere regler om Kredittilsynets adgang og plikt til å kalle sammen styret.
+
+§ 2A-3. Medlemskap
+Forsikringsselskap som er gitt tillatelse til å drive direkte skadeforsikring her i riket, skal være medlem av garantiordningen.
+Når et forsikringsselskap med hovedsete i annen EØS-stat driver direkte skadeforsikring gjennom filial etablert her i riket, skal filialen være medlem av garantiordningen.
+Departementet kan i forskrift fastsette nærmere regler om medlemskap i ordningen, herunder fastsette unntak fra plikten til å være medlem.
+
+§ 2A-4. Medlemmenes ansvar overfor garantiordningen
+Et medlems maksimale ansvar overfor garantiordningen skal hvert år være 1,5 % av summen av medlemmets opptjente bruttopremie de siste tre regnskapsår før innkallingsåret ved direkte skadeforsikring som omfattes av garantiordningen. Kredittilsynet kan fastsette nærmere regler om hvilke premieinntekter som skal inngå i beregningsgrunnlaget.
+Til dekning av ansvaret skal hvert medlem foreta årlige avsetninger etter regler fastsatt av Kredittilsynet.
+
+§ 2A-5. Innkalling av kapital
+Styret treffer vedtak om innkalling av kapital fra medlemmene for å dekke utbetalinger fra, og omkostninger knyttet til, garantiordningen. Det beløp som innkalles, fordeles forholdsmessig på medlemmene i samsvar med § 2A-4 første ledd.
+Kredittilsynet kan i de tilfeller det ikke skal foretas utbetaling fra ordningen, bestemme at kostnadene knyttet til driften av garantiordningen skal dekkes av Kredittilsynet og utlignes på skadeforsikringsselskapene i samsvar med Kredittilsynsloven § 9.
+
+§ 2A-6. Utbetaling fra garantiordningen
+Styret avgjør hvordan garantiordningens midler skal nyttes for å hindre eller redusere tap for sikrede eller skadet tredjemann og kan fastsette vilkår for utbetaling.
+Departementet kan i forskrift fastsette utfyllende regler om utbetaling under garantiordningen, herunder om reduksjon av dekningsbeløp, delutbetaling, adgang til å sette vilkår for utbetalingen og om dekning av rentekrav.
+Garantiordningen trer inn i de sikredes krav mot selskapet med samme prioritet i den utstrekning kravene dekkes gjennom garantiordningen. Styret bestemmer om midler som kommer inn ved at krav blir innfridd skal betales tilbake til medlemmene eller tillegges den innbetalte kapital.
+
+§ 2A-7. Rapportering, regnskap og revisjon
+Departementet kan i forskrift gi nærmere regler om styrets plikt til å legge frem rapport om virksomheten, regnskap og revisjon.
+
+§ 2A-8. Andre garantiordninger
+Departementet kan bestemme at det skal etableres garantiordninger for kredittforsikringsselskaper, livsforsikringsselskaper og pensjonskasser, og fastsette regler for ordningene.
 
 Kapittel 3. Betalings- og soliditetsvansker
 
