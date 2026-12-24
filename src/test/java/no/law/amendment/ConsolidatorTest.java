@@ -355,6 +355,17 @@ public class ConsolidatorTest {
         assertOutline(result, "null: § 5, § 6, § 7");
     }
 
+    /** "endres ordene «namsmann» og «namsmannen»" is for the §§ that have one of them, also first in a sentence. */
+    @Test
+    void severalWordsInOnePlace() {
+        Consolidated result = change(law(new Chapter(null, 0), provision("§ 5", null, new Unit("Namsmannen bestemmer. En namsmannen."))),
+                "! I § 5 skal ordene «namsmann» og «namsmannen» endres til henholdsvis «namsfogd» og «namsfogden».");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Namsfogden bestemmer. En namsfogden.");
+        assertNotApplied(change(threeLedd(), "! I § 5 skal ordene «namsmann» og «namsmannen» endres til henholdsvis «namsfogd» og «namsfogden»."),
+                "«namsmann», «namsmannen» is not there", "«namsmann», «namsmannen» is not there");
+    }
+
     @Test
     void words() {
         assertLedd(change(threeLedd(), "! I § 5 annet ledd endres «Andre» til «Neste»."), "§ 5", "En. To. Tre.", "Neste.", "Tredje.");

@@ -21,13 +21,13 @@ import java.util.stream.Collectors;
  */
 public class InstructionReader {
     private static final String QUOTED_LIST = Token.QUOTED + "(?:(?:\\s*,\\s*|\\s+og\\s+)" + Token.QUOTED + ")*";
-    private static final String WORD = "(?:ordet|orda|ordene|uttrykket|uttrykkene|tallet|betegnelsen";
+    private static final String WORD = "(?:ordet|orda|ordene|uttrykket|uttrykkene|tallet|betegnelsen|betegnelsene|benevnelsen|benevnelsene|begrepet|begrepene";
     /** "§ 5 annet ledd, «A» erstattes med «B»" and its variants. */
     private static final Pattern WORDS = Pattern.compile("(?:I\\s+)?(?<where>[^«»\"“”]*?)[,\\s]+"
             + "(?:(?:skal|blir|vert|endres|endrast|erstattes|byttes|ut)\\s+)*"
             + "(?:" + WORD + "|(?:til)?visning(?:en|a|ene)?(?:\\s+til)?|henvisning(?:en|ene)?(?:\\s+til)?)\\s+)?"
             + "(?<old>" + QUOTED_LIST + ")\\s+"
-            + "(?:(?:endres|endrast|erstattes|erstattast|byttes|bytast|blir|vert|endra|erstatta|ut)\\s+)*(?:til|med)\\s+"
+            + "(?:(?:endres|endrast|erstattes|erstattast|byttes|bytast|blir|vert|endra|endret|erstatta|erstattet|ut)\\s+)*(?:til|med)\\s+"
             + "(?:henholdsvis\\s+)?(?:" + WORD + ")\\s+)?"
             + "(?<new>" + QUOTED_LIST + ")\\.?", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS);
 

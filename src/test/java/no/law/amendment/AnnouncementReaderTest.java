@@ -509,6 +509,22 @@ public class AnnouncementReaderTest {
         assertEquals(1, a.inForce.size());
     }
 
+    /** The places stand on the line, on the next one, one on each line, or in a list. */
+    @Test
+    void wordsReplacedInTheFollowingPlaces() {
+        String first = "LOV-1990-02-01-7: replace_words § 5: «a» -> «b»";
+        String second = "LOV-1990-02-01-7: replace_words § 6/ledd 2: «a» -> «b»";
+        String next = "LOV-1990-02-01-7: repeal § 7";
+        assertAmendments(changes("! I følgende bestemmelser erstattes «a» med «b»: § 5 og § 6 annet ledd.", "! § 7 oppheves."), first, second, next);
+        assertAmendments(changes("! I følgende bestemmelser skal ordet «a» endres til «b»:", "! § 5 og § 6 annet ledd (to steder).", "! § 7 oppheves."), first, second, next);
+        assertAmendments(changes("! I følgjande paragrafar blir benevnelsen «a» endret til «b»:", "! § 5", "! § 6 annet ledd", "! § 7 oppheves."), first, second, next);
+        assertAmendments(changes("! Følgende steder endres ordet «a» til ordet «b»:", "a) § 5", "b) § 6 annet ledd", "! § 7 oppheves."), first, second, next);
+        Announcement unknown = changes("! Følgende steder endres ordet «a» til ordet «b»:", "! § 5", "! § 6 her og der", "! § 7 oppheves.");
+        assertAmendments(unknown, first, next);
+        assertEquals(1, unknown.unknown.size());
+        assertTrue(unknown.unknown.get(0).provisions.contains("6"));
+    }
+
     @Test
     void chapterIntroducedByItsOwnHeading() {
         String start = "<div id='documentMeta'><h1>Lov om endringer</h1></div><div id='documentBody'>"

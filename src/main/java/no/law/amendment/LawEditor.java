@@ -11,6 +11,7 @@ import no.law.text.StructuredLaw;
 import no.law.text.Unit;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.HashMap;
@@ -91,7 +92,9 @@ final class LawEditor {
 
     private void apply(List<Amendment> all) {
         List<Amendment> amendments = only(all, a -> !dependsOnLeftOutChange(a));
-        each(only(amendments, a -> is(a, Action.REPLACE_WORDS)), this::replaceWords);
+        only(amendments, a -> is(a, Action.REPLACE_WORDS)).stream()
+                .collect(Collectors.groupingBy(a -> Arrays.asList(a.instruction, a.operation.place), LinkedHashMap::new, Collectors.toList()))
+                .values().forEach(group -> attempt(group, () -> replaceWords(group)));
         List<Amendment> others = only(amendments, a -> !is(a, Action.REPLACE_WORDS));
         List<Amendment> repealsFirst = only(others, a -> is(a, Action.REPEAL) && kind(a) == Kind.KAPITTEL && !losesProvisionsBefore(a, others));
         each(repealsFirst, this::repealChapter);
@@ -234,10 +237,27 @@ final class LawEditor {
 
     // ---- Words, headings, and what is inside a §
 
-    private void replaceWords(Amendment amendment) {
+    /** The words of one line in one place. One of them is enough. */
+    private void replaceWords(List<Amendment> amendments) {
+        long found = amendments.stream().filter(this::replaceWords).count();
+        if (found == 0) {
+            throw new CannotApply(amendments.stream().map(a -> "«" + a.operation.oldWords + "»").collect(Collectors.joining(", ")) + " is not there");
+        }
+    }
+
+    private static String replaced(String text, String oldWords, String newWords) {
+        return Pattern.compile("(?<!\\w)" + Pattern.quote(oldWords) + "(?!\\w)", Pattern.UNICODE_CHARACTER_CLASS)
+                .matcher(text).replaceAll(Matcher.quoteReplacement(newWords));
+    }
+
+    private static String capital(String words) {
+        return words.substring(0, 1).toUpperCase() + words.substring(1);
+    }
+
+    private boolean replaceWords(Amendment amendment) {
         Operation operation = amendment.operation;
-        Pattern words = Pattern.compile("(?<!\\w)" + Pattern.quote(operation.oldWords) + "(?!\\w)", Pattern.UNICODE_CHARACTER_CLASS);
-        UnaryOperator<String> replace = text -> words.matcher(text).replaceAll(Matcher.quoteReplacement(operation.newWords));
+        UnaryOperator<String> replace = text -> replaced(replaced(text, operation.oldWords, operation.newWords),
+                capital(operation.oldWords), capital(operation.newWords));
         boolean changed = false;
         if (kind(amendment) == Kind.PARAGRAF) {
             Provision provision = provision(value(amendment));
@@ -254,9 +274,7 @@ final class LawEditor {
         } else {
             changed = siblings(operation.place).get(value(amendment)).changeTexts(replace);
         }
-        if (!changed) {
-            throw new CannotApply("«" + operation.oldWords + "» is not there");
-        }
+        return changed;
     }
 
     private boolean replaceWordsInHeading(List<Place> place, UnaryOperator<String> replace) {
