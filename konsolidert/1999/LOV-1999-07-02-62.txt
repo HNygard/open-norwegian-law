@@ -10,17 +10,17 @@ Lov om etablering og gjennomføring av psykisk helsevern (psykisk helsevernloven
 
 IKKE FULLSTENDIG: 32 endringer er ikke satt inn:
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
+  LOV-2006-06-30-45: Ny § 4-10 skal lyde: (there is a § 4-10 already)
+  LOV-2006-06-30-45: I følgende bestemmelser skal uttrykket «nærmeste» endres til «nærmeste pårørende»: (not understood)
   LOV-2009-12-18-131: 3. I lov 2. juli 1999 nr. 62 om pasientrettigheter skal § 8-2 første ledd lyde: (1 places, 2 texts)
   LOV-2011-06-24-30: § 22 andre og tredje ledd skal lyde: (no § 22)
   LOV-2011-06-24-30: § 22 andre og tredje ledd skal lyde: (no § 22)
   LOV-2013-06-14-37: Ny § 4A-6 a skal lyde: (§ 4a-6a wanted, § 4a given)
   LOV-2015-06-19-65: § 4A-11 tredje ledd skal lyde: (no § 4a-11)
   LOV-2015-06-19-65: § 4A-11 femte ledd skal lyde: (no § 4a-11)
-  LOV-2016-05-20-10: § 4-7 a skal lyde: (no § 4-7a)
   LOV-2016-06-10-21: § 4A-4 første ledd første punktum skal lyde: (no § 4a-4)
   LOV-2016-06-10-21: § 4A-6 andre ledd skal lyde: (no § 4a-6)
   LOV-2016-06-10-21: § 4A-10 andre ledd skal lyde: (no § 4a-10)
-  LOV-2017-02-10-6: § 3-7 fjerde ledd andre punktum skal lyde: (§ 3-7 has no ledd 4)
   LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
   LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
   LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
@@ -86,29 +86,23 @@ Bestemmelser i eller i medhold av loven her som krever eller forutsetter skriftl
 
 Kapittel 2. Særlige samtykkebestemmelser
 
-§ 2-1. Frivillig psykisk helsevern
+§ 2-1. Hovedregelen om samtykke
 Psykisk helsevern ytes på bakgrunn av samtykke etter bestemmelsene i pasient- og brukerrettighetsloven, med mindre annet følger av loven her. Undersøkelse og behandling av pasienter over 18 år som mangler beslutningskompetanse, og som ikke motsetter seg helsehjelpen, kan også skje etter pasient- og brukerrettighetsloven § 4-6.
-Den som har fylt 16 år, kan ikke samtykke dersom vedkommende åpenbart ikke er i stand til å forstå begrunnelsen for frivillig psykisk helsevern. Den faglig ansvarlige avgjør om samtykkeevne foreligger. Vedkommende og den nærmeste skal snarest mulig underrettes om avgjørelsen.
-Skyldes mangelen på samtykkeevne psykisk utviklingshemming, gjelder lov om pasientrettigheter § 4-5 første og tredje ledd samt §§ 4-6 til og med 4-8. Med unntak av § 4-5 gjelder det samme når mangelen på samtykkeevne skyldes senil demens.
-For barn under 16 år kreves samtykke fra den eller de som har foreldreansvaret for barnet. Har barnet fylt 12 år og selv ikke er enig i tiltaket, skal spørsmålet om etablering av psykisk helsevern bringes inn for kontrollkommisjonen.
+Ved undersøkelse eller behandling med opphold i institusjon for barn som har fylt 12 år og ikke selv er enig i tiltaket, skal spørsmålet om etablering av psykisk helsevern bringes inn for kontrollkommisjonen.
 
-§ 2-2. Samtykke til å være undergitt reglene om tvungent psykisk helsevern i § 3-1
-Person som søker psykisk helsevern som nevnt i § 2-1 første ledd kan, etter at den faglig ansvarlige har begjært det, samtykke i å være undergitt reglene etter § 3-1 i inntil tre uker fra etableringen av vernet. Samtykket innebærer ikke samtykke til anvendelse av § 4-4 eller § 4-5 annet ledd.
-Med hensyn til samtykkeevnen gjelder § 2-1 annet og tredje ledd tilsvarende.
-For barn under 16 år kreves slikt samtykke som nevnt i første ledd fra den eller de som har foreldreansvaret for barnet.
-Grunnen til begjæringen om slikt samtykke og selve samtykket skal nedtegnes i et dokument som undertegnes av pasienten og den faglig ansvarlige. Gjelder det psykisk utviklingshemmede eller senil demente, undertegner den faglig ansvarlige og den som eventuelt handler på pasientens vegne. Gjelder det barn under 16 år, undertegner den faglig ansvarlige og den eller de som har foreldreansvaret for barnet.
-Den faglig ansvarliges beslutning om å kreve samtykke, kan bringes inn for kontrollkommisjonen av pasienten, den nærmeste eller den som handler på pasientens vegne. Gjelder beslutningen barn som har fylt 12 år, og barnet selv ikke er enig i tiltaket, skal beslutningen bringes inn for kontrollkommisjonen.
+§ 2-2. Samtykke til å være undergitt reglene om tvungent psykisk helsevern i § 3-5
+Person som søker psykisk helsevern kan, etter at den faglig ansvarlige har begjært det, samtykke i å være undergitt reglene etter § 3-5 i inntil tre uker fra etableringen av vernet. Samtykket innebærer ikke samtykke til anvendelse av § 4-4 eller § 4-5 annet ledd.
+For barn under 16 år kreves slikt samtykke etter bestemmelsene i pasientrettighetsloven § 4-4.
+Grunnen til begjæringen om slikt samtykke og selve samtykket skal nedtegnes i et dokument som undertegnes av pasienten og den faglig ansvarlige. Gjelder det personer som på grunn av fysiske eller psykiske forstyrrelser, senil demens eller psykisk utviklingshemning åpenbart ikke er i stand til å forstå hva samtykket omfatter, undertegner den faglig ansvarlige og den som eventuelt handler på pasientens vegne, med de begrensninger som følger av pasientrettighetsloven § 4-3. Gjelder det barn under 16 år, undertegner den faglig ansvarlige og den eller de som samtykker på vegne av barnet.
+Den faglig ansvarliges beslutning om å kreve samtykke, kan bringes inn for kontrollkommisjonen av pasienten, den nærmeste pårørende eller den som handler på pasientens vegne. Gjelder beslutningen barn som har fylt 12 år, og barnet selv ikke er enig i tiltaket, skal beslutningen bringes inn for kontrollkommisjonen.
 
-§ 2-3. Forbud mot overføring fra frivillig til tvungent psykisk helsevern
-Ingen som er under psykisk helsevern etter eget samtykke kan overføres til tvungent psykisk helsevern mens det frivillige vernet pågår.
+Kapittel 3. Etablering og opphør av tvungent psykisk helsevern
 
-Kapittel 3. Tvungent psykisk helsevern
-
-§ 3-1. Hva tvungent psykisk helsevern kan omfatte
-Tvungent psykisk helsevern kan gis ved døgnopphold i institusjon som er godkjent for dette formål. Pasienten kan holdes tilbake mot sin vilje og hentes tilbake ved unnvikelse, om nødvendig med tvang og med bistand fra offentlig myndighet.
-Tvungent psykisk helsevern kan også skje uten døgnopphold i institusjon hvor dette er et bedre alternativ for pasienten. Tvungent psykisk helsevern kan da gis mens pasienten har opphold på egen bopel og kan bare omfatte pålegg overfor pasienten om frammøte til behandling. Pasienten kan om nødvendig avhentes. Dersom det er nødvendig, kan avhentingen gjennomføres med tvang og med bistand fra offentlig myndighet.
-Tvungent psykisk helsevern uten døgnopphold kan bare skje under ansvar av institusjon som er godkjent for den aktuelle behandlingsformen.
-Kongen i statsråd gir forskrifter om tvungent psykisk helsevern med og uten døgnopphold i institusjon.
+§ 3-1. Legeundersøkelse
+Tvungent psykisk helsevern kan ikke etableres uten at en lege personlig har undersøkt vedkommende for å bringe på det rene om lovens vilkår for slikt vern er oppfylt. Legen som foretar undersøkelsen, skal gi skriftlig uttalelse.
+Foreligger behov for legeundersøkelse som nevnt i første ledd, men vedkommende unndrar seg slik undersøkelse, kan kommunelegen etter eget tiltak eller etter begjæring fra annen offentlig myndighet eller fra vedkommendes nærmeste pårørende, vedta at det skal foretas en slik legeundersøkelse. Om nødvendig kan vedkommende avhentes og undersøkes med tvang.
+Kommunelegens vedtak om tvungen undersøkelse skal straks nedtegnes skriftlig. Vedtaket kan påklages til fylkesmannen uten oppsettende virkning.
+Kongen gir forskrifter om delegering av kommunelegens myndighet.
 
 § 3-2. Vilkår for vedtak om tvungen observasjon
 På bakgrunn av opplysninger fra legeundersøkelsen etter § 3-1, foretar den faglig ansvarlige en vurdering av om de følgende vilkårene for tvungen observasjon er oppfylt:
@@ -146,67 +140,47 @@ Pasienten, samt hans eller hennes nærmeste pårørende og eventuelt den myndigh
 Kongen i statsråd gir forskrifter om vedtak og klage etter paragrafen her.
 [usikker: LOV-2025-04-25-13, LOV-2025-06-20-67]
 
-§ 3-4. Legeundersøkelse
+§ 3-4. Forbud mot overføring fra frivillig til tvungent psykisk helsevern
 Den som er under psykisk helsevern etter eget samtykke, eller med grunnlag i beslutning etter pasient- og brukerrettighetsloven § 4-6, kan ikke overføres til tvungen observasjon eller tvungent psykisk helsevern.
-Legen som foretar undersøkelsen, skal gi skriftlig uttalelse.
+Forbudet i første ledd gjelder likevel ikke hvor utskrivning innebærer at pasienten utgjør en nærliggende og alvorlig fare for eget eller andres liv eller helse. I forbindelse med kontroll etter § 3-8 første ledd skal kontrollkommisjonen ved skriftlig redegjørelse gjøres særskilt oppmerksom på at det er truffet en beslutning om overføring.
 
-§ 3-5. Tvungen undersøkelse
-Foreligger behov for undersøkelse som nevnt i § 3-4 første ledd, men vedkommende unndrar seg slik undersøkelse, kan kommunelegen etter eget tiltak eller etter begjæring fra annen offentlig myndighet eller fra vedkommendes nærmeste, vedta at det skal foretas personlig undersøkelse av lege for å bringe dette på det rene. Om nødvendig kan vedkommende avhentes og undersøkes med tvang og bistand fra annen offentlig myndighet. Kongen gir forskrifter om delegasjon av kommunelegens myndighet.
-Kommunelegens vedtak om tvungen undersøkelse skal straks nedtegnes skriftlig. Vedtaket kan påklages til fylkesmannen uten oppsettende virkning.
+§ 3-5. Hva tvungen observasjon og tvungent psykisk helsevern kan omfatte
+Tvungen observasjon eller tvungent psykisk helsevern kan gis ved døgnopphold i institusjon som er godkjent for disse formålene. Pasienten kan holdes tilbake mot sin vilje og hentes tilbake ved unnvikelse, om nødvendig med tvang.
+Dersom det er nødvendig av hensyn til forsvarlig helsehjelp, kan tvungent psykisk helsevern gis ved midlertidig døgnopphold i institusjon som ikke er godkjent etter første ledd. Den godkjente institusjonen skal i slike tilfeller være ansvarlig for det tvungne vernet.
 Tvungen observasjon eller tvungent psykisk helsevern kan også skje uten døgnopphold i institusjon dersom dette er et bedre alternativ for pasienten. Den faglig ansvarlige skal gjøre vurderingen i samråd med kommunale helse- og omsorgstjenester. Ved vurderingen skal det også tas tilbørlig hensyn til de som er gitt rettigheter som nærmeste pårørende etter pasient- og brukerrettighetsloven § 1-3 bokstav b, og pårørende som pasienten bor sammen med. Tvungen observasjon og tvungent psykisk helsevern kan bare omfatte pålegg overfor pasienten om frammøte til undersøkelse eller behandling. Pasienten kan om nødvendig avhentes. Dersom det er nødvendig, kan avhentingen gjennomføres med tvang.
+Tvungent psykisk helsevern uten døgnopphold kan bare skje under ansvar av en institusjon som er godkjent for den aktuelle behandlingsformen.
+Kongen i statsråd gir forskrifter om tvungen observasjon og tvungent psykisk helsevern med og uten døgnopphold i institusjon.
 
-§ 3-6. Begjæring om videre undersøkelse (observasjon)
+§ 3-6. Varslings- og bistandsplikt for offentlig myndighet
 Offentlig myndighet skal ved varsling av helse- og omsorgstjenesten og ved nødvendig bistand som beskrevet i loven her, bidra til at personer som må antas å fylle vilkårene for tvungent psykisk helsevern, og som ikke selv søker behandling, blir undersøkt av lege. Om nødvendig skal det fremmes begjæring om tvungen undersøkelse, tvungen observasjon eller tvungent psykisk helsevern.
+Offentlig myndighet skal gi nødvendig bistand for å få vedkommende til tvungen undersøkelse eller tvungen observasjon eller bringe vedkommende under tvungent psykisk helsevern. Offentlig myndighet skal også gi nødvendig bistand i forbindelse med avhenting eller tilbakehenting etter bestemmelsene i loven her. Offentlig myndighet kan om nødvendig anvende tvang.
+Kongen kan gi forskrift om innholdet i offentlige myndigheters plikter etter første og annet ledd.
 
-§ 3-7. Begjæring om tvungent psykisk helsevern
-Offentlig myndighet eller den nærmeste kan på grunnlag av uttalelse fra lege i henhold til §§ 3-4 eller 3-5 samt eventuell videre undersøkelse ved institusjon etter § 3-8, begjære vedkommende undergitt tvungent psykisk helsevern som angitt i § 3-1.
-Begjæringen sendes den institusjonen som tvungent psykisk helsevern ønskes etablert ved.
-[usikker: LOV-2017-02-10-6]
+§ 3-7. Vedtak om opphør av tvungen observasjon eller tvungent psykisk helsevern
+Ingen kan beholdes under tvungen observasjon eller tvungent psykisk helsevern etter § 3-5 uten at vilkårene i § 3-2 første ledd eller § 3-3 første ledd fremdeles er oppfylt.
+Den faglig ansvarlige vurderer om tvungen observasjon eller tvungent psykisk helsevern skal opprettholdes, og treffer vedtak om opphør av vernet dersom vedkommende finner at de krav og vilkår som nevnt i første ledd ikke lenger er tilstede.
+Pasienten, samt dennes nærmeste pårørende, kan når som helst be om at tvungen observasjon eller tvungent psykisk helsevern opphører. Den faglig ansvarlige treffer vedtak i saken.
+Pasienten eller vedkommendes nærmeste pårørende eller eventuelt den myndighet som har begjært tvungen observasjon eller tvungent psykisk helsevern, kan påklage den faglig ansvarliges vedtak etter annet og tredje ledd til kontrollkommisjonen. Pasienten kan påklage vedtak om opprettholdelse av tvungen observasjon eller tvungent psykisk helsevern i inntil 3 måneder etter at observasjonen eller vernet er opphørt. Dersom klage fremsettes, kan kontrollkommisjonens leder beslutte utsatt iverksetting av vedtak som nevnt i annet ledd inntil klagesaken er avgjort.
 
-§ 3-8. Vedtak om videre undersøkelse (observasjon) og vedtak om tvungent psykisk helsevern
-Den faglig ansvarlige vedtar på grunnlag av begjæringen og de framlagte legeopplysninger og uttalelser, om vedkommende skal undersøkes som nevnt i § 3-6 eller tas under tvungent psykisk helsevern etter § 3-1.
-Den videre undersøkelse kan også vedtas gjennomført ved institusjonen uten at vedkommende gis døgnopphold.
-Videre undersøkelse kan ikke vare utover 10 dager fra undersøkelsens begynnelse uten vedkommendes samtykke. Overføring til tvungent psykisk helsevern etter § 3-1 kan skje før eller ved utløpet av denne fristen, dersom vilkårene for slikt vern er til stede og offentlig myndighet eller eventuelt den nærmeste begjærer det.
-Offentlig myndighet skal gi den bistand som er nødvendig for å få vedkommende til videre undersøkelse eller bringe vedkommende under tvungent psykisk helsevern, og kan om nødvendig anvende tvang.
-Før vedtak skal det ved den ansvarlige institusjonen foretas personlig legeundersøkelse av den som begjæres videre undersøkt eller tatt under tvungent psykisk helsevern.
-Den faglig ansvarliges vedtak og grunnlaget for det skal straks nedtegnes.
-Den som begjæres videre undersøkt eller tatt under tvungent psykisk helsevern, samt hans eller hennes nærmeste og eventuelt den myndighet som har framsatt begjæringen, kan påklage vedtak etter denne paragrafen til kontrollkommisjonen. Pasienten kan påklage vedtak om etablering av tvungent psykisk helsevern i inntil 3 måneder etter at vernet er opphørt.
+§ 3-8. Etterprøving uten klage samt opphør og forlengelse av tvungent psykisk helsevern
+Når noen blir undergitt tvungen observasjon eller tvungent psykisk helsevern, skal underretning sendes kontrollkommisjonen sammen med kopi av underlagsdokumentene. Kontrollkommisjonen skal så snart som mulig forvisse seg om at riktig framgangsmåte er fulgt og at vedtaket bygger på en vurdering av vilkårene i §§ 3-2 eller 3-3.
+Dersom det ikke klages over etableringen av tvungent psykisk helsevern, skal likevel kontrollkommisjonen, når det har gått tre måneder etter vedtaket, av eget tiltak vurdere om det er behov for tvungent vern og kontrollere at det foreligger en individuell plan for pasienten, jf. § 4-1.
+Tvungent psykisk helsevern opphører etter ett år hvis ikke kontrollkommisjonen samtykker i at vernet forlenges. Kommisjonen kan samtykke i forlengelse av vernet med inntil ett år av gangen, regnet fra årsdagen for etableringen.
 
-§ 3-9. Begjæring om opphør av tvungent psykisk helsevern
-Ingen kan beholdes under tvungent psykisk helsevern etter § 3-1 uten at de grunnleggende kravene etter § 3-2 og vilkårene etter § 3-3 fremdeles er oppfylt.
-Den faglig ansvarlige vurderer om tvungent psykisk helsevern skal opprettholdes, og treffer vedtak om opphør av vernet dersom han finner at de krav og vilkår som nevnt i første ledd ikke lenger er tilstede.
-Den som er under tvungent psykisk helsevern eller hans eller hennes nærmeste, kan når som helst be om at dette vernet opphører. Den faglig ansvarlige treffer vedtak i saken.
-Pasienten eller hans eller hennes nærmeste eller eventuelt den myndighet som har begjært tvungent psykisk helsevern, kan påklage den faglig ansvarliges vedtak etter annet og tredje ledd til kontrollkommisjonen. Pasienten kan påklage vedtak om opprettholdelse av tvungent psykisk helsevern i inntil 3 måneder etter at vernet er opphørt. Vedtak som nevnt i annet ledd gjennomføres ikke før klagesaken er avgjort.
+§ 3-9. Rett til å uttale seg
+Før vedtak fattes etter dette kapittel, skal den person saken direkte gjelder, gis anledning til å uttale seg. Retten til å uttale seg gjelder blant annet spørsmålet om etablering av tvungen observasjon og tvungent psykisk helsevern, samt hvilken institusjon som skal ha ansvaret for det tvungne vernet. Også vedkommendes nærmeste pårørende og offentlig myndighet som er direkte engasjert i saken, har rett til å uttale seg.
+Opplysningene etter første ledd skal nedtegnes og ligge til grunn for vedtaket. Det skal legges særlig vekt på uttalelser om tidligere erfaring med bruk av tvang.
 
-§ 3-10. Etterprøving uten klage samt opphør og forlengelse av tvungent psykisk helsevern
-Når noen blir undergitt tvungent psykisk helsevern, skal underretning sendes kontrollkommisjonen sammen med kopi av underlagsdokumentene. Kontrollkommisjonen skal så snart som mulig forvisse seg om at riktig framgangsmåte er fulgt og at vedtaket bygger på en vurdering av de grunnleggende kravene i § 3-2 og vilkårene etter § 3-3.
-Dersom det ikke klages over etableringen av tvungent psykisk helsevern, skal likevel kontrollkommisjonen, når det har gått tre måneder etter vedtaket, av eget tiltak vurdere om det er behov for tvungent vern.
-Tvungent psykisk helsevern opphører etter ett år hvis ikke kontrollkommisjonen samtykker i at vernet forlenges. Kommisjonen kan forlenge vernet med inntil ett år av gangen.
-
-§ 3-11. Klage til Sosial- og helsedirektoratet
-Sosial- og helsedirektoratet kan etter klage endre kontrollkommisjonens vedtak om ikke å innlegge en person som søkes overført fra annen institusjon eller anstalt. Klageordningen gjelder bare overføringer som søkes for pasienter under tvungent psykisk helsevern og bare for:
-  a) pasienter i institusjoner for døgnopphold som er godkjent for tvungent psykisk helsevern. Overføring mellom institusjoner for døgnopphold under samme regionale helseforetak omfattes likevel ikke av klageordningen.
-  b) innsatte i kriminalomsorgens anstalter.
-Kontrollkommisjonens vedtak kan ikke endres for så vidt det er begrunnet med at vedkommende ikke oppfyller vilkårene for tvungent psykisk helsevern etter § 3-3 første ledd.
-Klageretten til Sosial- og helsedirektoratet i saker som er nevnt i første ledd, utøves av pasienten eller vedkommende faglig ansvarlige, eller av den innsatte eller ansvarlig myndighet innen kriminalomsorgen. De som kan klage, kan også be om overføring som nevnt i første ledd og kan klage vedtaket inn for kontrollkommisjonen.
-
-§ 3-12. Rett til å uttale seg
-Før vedtak fattes etter dette kapittel, skal den person saken direkte gjelder, gis anledning til å uttale seg. Retten til å uttale seg gjelder blant annet spørsmålet om etablering av tvungent psykisk helsevern samt hvilken institusjon som skal ha ansvaret for det tvungne vernet. Også vedkommendes nærmeste og offentlig myndighet som er direkte engasjert i saken, har rett til å uttale seg.
-
-§ 3-13. Forskrifter om tvungent psykisk helsevern
-Kongen kan gi nærmere forskrifter om hvordan etablering av tvungent psykisk helsevern gjennomføres.
-Kongen i statsråd kan dessuten gi forskrifter om godkjenning av institusjoner som kan anvende eller være ansvarlige for tvungent psykisk helsevern etter loven § 3-1 og om de nærmere vilkårene for slik godkjenning.
+§ 3-10. Forskrifter om tvungent psykisk helsevern
+Kongen kan gi nærmere forskrifter om hvordan etablering av tvungen observasjon og tvungent psykisk helsevern gjennomføres.
+Kongen i statsråd kan dessuten gi forskrifter om godkjenning av institusjoner som kan anvende eller være ansvarlige for tvungen observasjon og tvungent psykisk helsevern etter § 3-5 og om de nærmere vilkårene for slik godkjenning.
 
 Kapittel 4. Gjennomføring av psykisk helsevern
 
 § 4-1. Individuell plan
-Når en pasient er under psykisk helsevern, skal institusjonen utarbeide en individuell plan for vernet. Ved frivillig psykisk helsevern skal ikke planen utarbeides uten vedkommendes samtykke. Dersom en person er under tvungent psykisk helsevern, skal det søkes å oppnå et samarbeid med vedkommende om planleggingen.
+Institusjonen skal utarbeide en individuell plan for pasienter med behov for langvarige og koordinerte tilbud. Institusjonen skal samarbeide med andre tjenesteytere om planen for å bidra til et helhetlig tilbud for pasientene.
 Dersom en person har behov for tilbud både etter loven her og etter helse- og omsorgstjenesteloven, skal kommunen sørge for at arbeidet med planen settes i gang og koordineres. Institusjonen skal så snart som mulig varsle kommunen når den ser at det er behov for en individuell plan som også omfatter kommunale helse- og omsorgstjenester, og skal i slike tilfeller medvirke i kommunens arbeid med individuell plan.
 Kongen i statsråd kan i forskrift gi nærmere bestemmelser om hvilke pasientgrupper plikten omfatter etter første ledd, og om innholdet i individuelle planer.
-Den individuelle planen skal beskrive gjennomføringen av vernet og det nødvendige samarbeidet med andre helse- og sosialtjenester. Det skal foretas nødvendige revisjoner av planen.
-De tjenester som er nevnt ovenfor plikter å medvirke til planleggingen.
-Dersom det ikke er utarbeidet en individuell plan innen rimelig tid, kan Helsetilsynet i fylket pålegge institusjonen å utarbeide en slik plan.
-Kongen kan gi nærmere forskrifter om utarbeidelse og revisjon av individuelle planer som nevnt i paragrafen her.
 
 § 4-2. Vern om personlig integritet
 Restriksjoner og tvang skal innskrenkes til det strengt nødvendige, og det skal så langt det er mulig tas hensyn til pasientens syn på slike tiltak. Det kan bare benyttes tiltak som gir en så gunstig virkning at den klart oppveier ulempene med tiltaket.
@@ -225,8 +199,9 @@ Lovens vilkår for tvangsbruk skal være oppfylt hele tiden mens vedtaket gjenno
 [usikker: LOV-2025-06-20-67]
 
 § 4-3. Skjerming
-Dersom pasienten under opphold i en enhet lider av sterk uro eller har utagerende atferd, kan den faglig ansvarlige bestemme at pasienten av behandlingsmessige grunner eller av hensyn til andre pasienter skal holdes helt eller delvis atskilt fra medpasienter og fra personell som ikke deltar i undersøkelse og behandling av og omsorg for pasienten. Når skjerming opprettholdes over 48 timer, skal det treffes vedtak i saken. Vedtaket om skjerming skal nedtegnes uten ugrunnet opphold. Vedtak kan bare treffes for inntil tre uker om gangen.
-Det skal fattes vedtak hvis pasienten motsetter seg skjerming, eller hvis skjerming opprettholdes ut over 24 timer.
+Dersom en pasients psykiske tilstand eller utagerende adferd under oppholdet gjør skjerming nødvendig, kan den faglig ansvarlige bestemme at pasienten av behandlingsmessige grunner eller av hensyn til andre pasienter skal holdes helt eller delvis atskilt fra medpasienter og fra personell som ikke deltar i undersøkelse og behandling av og omsorg for pasienten.
+Det skal fattes vedtak hvis pasienten motsetter seg skjerming, eller hvis skjerming opprettholdes ut over 24 timer. Dersom pasienten overføres til skjermet enhet eller liknende som innebærer en betydelig endring av vedkommendes omgivelser eller bevegelsesfrihet, skal det treffes vedtak dersom skjerming opprettholdes ut over 12 timer. Vedtak om skjerming skal nedtegnes uten ugrunnet opphold. Vedtak kan bare treffes for inntil to uker om gangen.
+Vedtak om skjerming og om forlengelse av skjerming kan påklages til kontrollkommisjonen av pasienten og hans eller hennes nærmeste.
 Kongen kan gi nærmere forskrifter om vilkårene for skjerming og gjennomføringen av den.
 
 § 4-4. Vilkår for vedtak om undersøkelse og behandling uten eget samtykke
@@ -285,15 +260,21 @@ Den faglig ansvarlige kan vedta at rusmidler, legemidler, skadelige stoffer, rø
 Vedtaket skal nedtegnes uten opphold. Pasienten eller hans eller hennes nærmeste kan påklage vedtaket til kontrollkommisjonen. Vedtak om tilintetgjøring kan ikke gjennomføres før klagesaken er avgjort.
 Kongen i statsråd gir nærmere forskrifter om adgangen til å bruke tiltak som nevnt i paragrafen her.
 
+§ 4-7 a. Rusmiddeltesting av biologisk materiale
+Ved mistanke om at en pasient misbruker rusmidler, kan pasienten etter begjæring fra den faglig ansvarlige gi samtykke til at det kan tas prøver av pasientens biologiske materiale for å avdekke rusmiddelmisbruk i forbindelse med et behandlingsforløp. Slik begjæring kan bare fremsettes dersom dette fremstår som strengt nødvendig av hensyn til helsehjelpen. Begrunnelsen for begjæringen om slikt samtykke og selve samtykket skal nedtegnes i et dokument som undertegnes av pasienten og den faglig ansvarlige.
+Ved mistanke om at en pasient under tvungen observasjon eller tvungent psykisk helsevern misbruker rusmidler, kan den faglig ansvarlige treffe vedtak om at det kan tas prøver av pasientens biologiske materiale for å avdekke rusmiddelmisbruk i forbindelse med et behandlingsforløp. Slikt vedtak kan bare treffes såfremt dette fremstår som strengt nødvendig av hensyn til helsehjelpen. Vedtaket kan påklages av pasienten eller av pasientens nærmeste pårørende til kontrollkommisjonen.
+Kongen kan gi nærmere forskrifter om gjennomføring av rusmiddeltesting av biologisk materiale, herunder gjennomføring i det psykiske helsevernet av slike vedtak truffet med hjemmel i annen lov.
+
 § 4-8. Bruk av tvangsmidler i institusjon for døgnopphold
 Tvangsmidler skal bare brukes overfor pasienten når dette er uomgjengelig nødvendig for å hindre ham i å skade seg selv eller andre, eller for å avverge betydelig skade på bygninger, klær, inventar eller andre ting. Tvangsmidler skal bare brukes når lempeligere midler har vist seg å være åpenbart forgjeves eller utilstrekkelige.
 Som tvangsmiddel kan anvendes:
   a) mekaniske tvangsmidler som hindrer pasientens bevegelsesfrihet, herunder belter og remmer samt skadeforebyggende spesialklær.
-  b) kortvarig anbringelse bak avlåst dør uten personale til stede.
+  b) kortvarig anbringelse bak låst eller stengt dør uten personale til stede.
   c) enkeltstående bruk av korttidsvirkende legemidler i beroligende eller bedøvende hensikt.
+  d) kortvarig fastholding.
 For pasienter under 16 år er det ikke adgang til å bruke tvangsmidler som nevnt i bokstavene a og b i foregående ledd.
 Pasient som underkastes tvangsmiddel skal ha kontinuerlig tilsyn av pleiepersonale. Ved fastspenning i seng eller stol skal pleiepersonell oppholde seg i samme rom som pasienten hvis ikke pasienten motsetter seg dette.
-Tvangsmiddel kan bare benyttes etter vedtak av lege, med mindre en akutt nødsituasjon gjør at umiddelbar kontakt med lege ikke er mulig. Vedtaket skal nedtegnes uten opphold. Vedtaket kan påklages til kontrollkommisjonen av pasienten eller hans eller hennes nærmeste.
+Tvangsmiddel kan bare benyttes etter vedtak av den faglig ansvarlige, dersom ikke annet er fastsatt i forskrift. Vedtaket skal nedtegnes uten opphold. Vedtaket kan påklages til kontrollkommisjonen av pasienten eller hans eller hennes nærmeste pårørende.
 Kongen i statsråd gir nærmere forskrifter om bruk av tvangsmiddel.
 
 § 4-8 a. Legemiddelbehandling uten eget samtykke på sykehjem
@@ -302,12 +283,13 @@ Behandling som pasienten motsetter seg, kan ikke gjennomføres på pasientens ro
 [usikker: LOV-2025-06-20-67]
 
 § 4-9. Kontrollundersøkelser
-Når pasient er under tvungent psykisk helsevern, skal den faglig ansvarlige sørge for at det minst en gang hver tredje måned ved undersøkelse vurderes om de grunnleggende kravene etter § 3-2 og vilkårene for vernet etter § 3-3, fremdeles er til stede. Vurderingene skal nedtegnes i journalen.
+Når pasient er under tvungent psykisk helsevern, skal den faglig ansvarlige sørge for at det minst en gang hver tredje måned ved undersøkelse vurderes om vilkårene for vernet etter § 3-3 fremdeles er til stede. Vurderingene skal nedtegnes i journalen.
 Kongen kan gi forskrifter om slike kontrollundersøkelser.
 
 § 4-10. Overføring
 Den som er under tvungent psykisk helsevern eller hans eller hennes nærmeste kan påklage til kontrollkommisjonen alle vedtak om overføring til opphold i eller til andre tiltak under ansvar av institusjon som nevnt i § 3-1.
 Vedtak om overføring settes ikke i verk før klagefristen er ute eller det er klart at vedtaket ikke vil bli påklaget. Vedtaket gjennomføres ikke før klagesaken er avgjort, med mindre pasientens tilstand gjør det uomgjengelig nødvendig at overføring skjer uten opphold.
+[usikker: LOV-2006-06-30-45]
 
 Kap. 4 A Sikkerhetstiltak i regionale sikkerhetsavdelinger og i enhet med særlig høyt sikkerhetsnivå
 
@@ -341,7 +323,7 @@ Den faglig ansvarlige bestemmer deretter hvordan det tvungne psykiske helseverne
 Dersom særlige hensyn tilsier det, skal faglig ansvarlig konsultere påtalemyndigheten før domfelte overføres mellom ulike sikkerhetsnivåer innen samme institusjon eller får permisjon.
 
 § 5-4. Klage til kontrollkommisjonen
-Etter at tre ukers døgnopphold i institusjon etter § 5-3 er gjennomført, kan alle vedtak om overføring til opphold i eller til andre tiltak under ansvar av institusjon som nevnt i § 3-1, påklages til kontrollkommisjonen. Kontrollkommisjonen prøver om vedtaket fremstår som urimelig ut fra hensynet til den domfelte, andres liv, helse og frihet, plasseringsalternativene og forholdene ellers.
+Etter at tre ukers døgnopphold i institusjon etter § 5-3 er gjennomført, kan alle vedtak om overføring til opphold i eller til andre tiltak under ansvar av institusjon som nevnt i § 3-5, påklages til kontrollkommisjonen. Kontrollkommisjonen prøver om vedtaket fremstår som urimelig ut fra hensynet til den domfelte, andres liv, helse og frihet, plasseringsalternativene og forholdene ellers. Vedtakene meddeles de klageberettigede, som er den domfelte selv, hans eller hennes nærmeste pårørende samt påtalemyndigheten.
 Vedtak om overføring fra døgnopphold i en institusjon til psykisk helsevern uten døgnopphold eller til døgnopphold i en annen institusjon, settes ikke i verk før klagefristen er ute eller det er klart at vedtaket ikke vil bli påklaget. Vedtaket gjennomføres ikke før klagesaken er avgjort, med mindre den domfeltes tilstand gjør det uomgjengelig nødvendig at overføring skjer raskt.
 
 § 5-5. Begjæring om endring i gjennomføringen
@@ -385,7 +367,7 @@ Kontrollkommisjonen er uavhengig i sin virksomhet.
 Lederen skal påse at kommisjonen ikke følger arbeidsrutiner som undergraver kommisjonens uavhengighet.
 
 § 6-4. Særlige saksbehandlingsregler
-Før kontrollkommisjonen avgjør sak om videre undersøkelse, etablering, opprettholdelse eller opphør av tvungent psykisk helsevern, samt sak om overføring, skal pasienten eller den som handler på hans eller hennes vegne, gis adgang til å uttale seg.
+Før kontrollkommisjonen avgjør sak om tvungen observasjon, etablering, opprettholdelse eller opphør av tvungent psykisk helsevern, samt sak om overføring, skal pasienten eller den som handler på hans eller hennes vegne, gis adgang til å uttale seg.
 Kontrollkommisjonen skal sørge for at saken blir best mulig opplyst. Enhver har plikt til å møte for kommisjonen som vitne eller sakkyndige etter reglene i tvisteloven kapittel 24 og 25.
 Kontrollkommisjonen kan begjære bevisopptak ved herreds- eller byretten, hvis et vitne ikke har møteplikt for kommisjonen eller hvis frammøte for kommisjonen ville være forbundet med uforholdsmessig omkostning eller ulempe, eller hvis et slikt bevisopptak av andre grunner må anses særlig praktisk.
 Advokater har rett til å bli kjent med alle opplysninger i saken og til å være til stede under parts- og vitneavhør. I den utstrekning kontrollkommisjonen finner det tilrådelig, gjelder dette også pasienten selv eller den som handler på hans eller hennes vegne.
@@ -401,7 +383,7 @@ Kongen kan gi forskrifter om den nærmere saksbehandlingen i kontrollkommisjonen
 
 Kapittel 7. Domstolprøving
 
-§ 7-1. Domstolprøving
+§ 7-1
 Kontrollkommisjonens vedtak i sak om tvungen observasjon, etablering eller opprettholdelse av tvungent psykisk helsevern etter §§ 3-2, 3-3 og 3-7, kan av pasienten eller vedkommendes nærmeste pårørende bringes inn for tingretten etter reglene i tvisteloven kapittel 36. Det samme gjelder kontrollkommisjonens vedtak om overføring til døgnopphold i institusjon, jf. §§ 4-10 og 5-4.
 
 Kapittel 8. Forskjellige bestemmelser

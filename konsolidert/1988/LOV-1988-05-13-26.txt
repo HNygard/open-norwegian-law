@@ -10,7 +10,7 @@ Lov om inkassovirksomhet og annen inndriving av forfalte pengekrav (inkassoloven
 
 OPPHEVET ved LOV-2026-05-22-19
 
-IKKE FULLSTENDIG: 31 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 32 endringer er ikke satt inn:
   LOV-1993-06-11-83: § 4 første ledd nytt annet og tredje punktum skal lyde: (the sentence has a list)
   LOV-1993-06-11-83: § 4 første ledd nytt annet og tredje punktum skal lyde: (the sentence has a list)
   LOV-1993-06-11-83: § 19 nytt annet ledd skal lyde: (ledd 2 became 5, not 3)
@@ -37,6 +37,7 @@ IKKE FULLSTENDIG: 31 endringer er ikke satt inn:
   LOV-2012-06-22-35: I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav skal § 30 første ledd lyde: (no § 30)
   LOV-2015-06-19-65: § 32 første ledd innledningen skal lyde: (no § 32)
   LOV-2015-06-19-65: § 32 annet ledd skal lyde: (no § 32)
+  LOV-2017-03-31-14: § 10 første ledd første punktum skal lyde: (an earlier change of § 10 was left out)
   LOV-2018-06-01-23: 5. Lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav § 28 nytt tredje ledd skal lyde: (an earlier change of § 28 was left out)
   LOV-2019-12-13-79: § 28 nytt fjerde ledd skal lyde: (an earlier change of § 28 was left out)
   LOV-2019-12-20-109: 2. I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav skal § 28 andre ledd lyde: (an earlier change of § 28 was left out)
@@ -66,6 +67,9 @@ Med inkassator menes et foretak som har bevilling til å drive inkassovirksomhet
 
 § 3. Fravikelighet
 Bestemmelsene i eller i medhold av §§ 9 til 11, § 17 første ledd og § 19 kan fravikes ved avtale mellom fordringshaveren og skyldneren, men ikke til skade for en skyldner som har pådratt seg forpliktelsen i egenskap av forbruker. Bestemmelsene i §§ 14, 15 og 16 første ledd kan fravikes ved avtale mellom fordringshaveren og inkassatoren. For øvrig kan loven ikke fravikes ved avtale.
+
+§ 3 a. Elektronisk kommunikasjon
+Krav i eller i medhold av denne loven om at meddelelser til skyldneren skal gis skriftlig, er ikke til hinder for bruk av elektronisk kommunikasjon dersom meddelelsen er sendt på en betryggende måte. Kongen kan i forskrift gi nærmere bestemmelser om hva som kan anses for en betryggende måte.
 
 Kapittel II. Vilkår for inkassovirksomhet m.m
 
@@ -112,7 +116,7 @@ Kapittel IV. Nærmere regler om inkassatorens forhold til skyldneren
 
 § 9. Inkassovarsel og betalingsfrist
 Før en inkassator kan sette i verk inkassotiltak, skal fordringshaveren eller inkassatoren
-  a) etter kravets forfall ha sendt skyldneren skriftlig varsel på papir om at inkasso vil bli satt i verk, og
+  a) etter kravets forfall ha sendt skyldneren skriftlig varsel om at inkasso vil bli satt i verk, og
   b) i varslet ha gitt skyldneren en betalingsfrist som må ha løpt ut uten at beløpet er betalt.
 Fristen for betaling etter første ledd skal være minst 14 dager regnet fra det tidspunkt da varslet ble sendt. Betalingen skal anses å ha skjedd innen fristen dersom betalingsoppdraget er mottatt av bank innen fristens utløp.
 
@@ -126,7 +130,7 @@ Betalingsoppfordringen skal angi
   e) at unnlatt betaling kan føre til ytterligere kostnader for skyldneren og til rettslig inndriving.
 Fullstendige opplysninger som nevnt i andre ledd bokstavene c og d er det ikke nødvendig å gi dersom beregningen av kravet er særdeles omfattende. Samlet krav må likevel alltid oppgis, og det må opplyses at en fullstendig oppstilling vil bli gitt ved forespørsel.
 Varsel om rettslig inndriving som nevnt i andre ledd bokstav e kan isteden sendes som et særskilt senere varsel med en egen betalingsfrist på minst 14 dager. § 9 andre ledd gjelder tilsvarende.
-[usikker: LOV-2002-12-20-106, LOV-2005-06-17-83]
+[usikker: LOV-2002-12-20-106, LOV-2005-06-17-83, LOV-2017-03-31-14]
 
 § 11. Plikter før rettslig inndriving
 Før en inkassator setter i verk rettslig inndriving, må inkassatoren ha sendt skyldneren en betalingsoppfordring med varsel om at rettslig inndriving vil bli satt i verk, jf § 10. De betalingsfrister som skyldneren har fått, må dessuten ha løpt ut, og inkassatoren må ha vurdert om kravet er rettmessig.

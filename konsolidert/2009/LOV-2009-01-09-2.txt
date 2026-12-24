@@ -8,17 +8,14 @@ Endringslover: LOV-2009-06-19-43, LOV-2010-09-03-53, LOV-2012-05-25-27, LOV-2013
 
 Lov om kontroll med markedsføring og avtalevilkår mv. (markedsføringsloven)
 
-IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
   LOV-2013-05-31-25: § 48 a skal lyde: (no § 48a)
   LOV-2013-05-31-25: § 412 ny nr. 270 skal lyde: (1 places, no text)
   LOV-2014-05-09-16: Lov om retting av feil i lovverket m.m. (listed as changed, but no change was read)
-  LOV-2015-06-19-65: § 48 a skal lyde: (no § 48a)
-  LOV-2020-03-27-15: § 48 b første ledd første punktum innledningen skal lyde: (no § 48b)
+  LOV-2020-03-27-15: § 48 b første ledd første punktum innledningen skal lyde: (no list to introduce)
   LOV-2020-05-20-42: § 41 første ledd skal lyde: (§ 41 has no ledd 3)
   LOV-2020-05-20-42: § 41 tredje ledd skal lyde: (§ 41 has no ledd 3)
   LOV-2020-05-20-42: § 39 første ledd skal lyde: (1 places, 2 texts)
-  LOV-2021-06-18-122: § 48 a tredje ledd oppheves. Nåværende fjerde ledd blir nytt tredje ledd. (no § 48a)
-  LOV-2021-06-18-122: § 48 a tredje ledd oppheves. Nåværende fjerde ledd blir nytt tredje ledd. (no § 48a)
   LOV-2023-06-16-38: § 10 tredje ledd annet punktum bokstav b og ny bokstav c skal lyde: (§ 10 ledd 3 punktum 2 has no bokstav b)
   LOV-2023-06-16-38: § 10 tredje ledd annet punktum bokstav b og ny bokstav c skal lyde: (§ 10 ledd 3 punktum 2 has no bokstav b)
   LOV-2025-04-25-12: § 41 femte ledd oppheves. § 41 nåværende sjette ledd blir femte ledd. (an earlier change of § 41 was left out)
@@ -370,6 +367,22 @@ Uaktsom vesentlig overtredelse av § 7 eller § 8 jf. § 6 fjerde ledd jf. førs
 Ved vurderingen av om en overtredelse er vesentlig, skal det særlig legges vekt på overtredelsens omfang, virkninger og graden av skyld. Dersom personen eller foretaket tidligere er ilagt straff eller overtredelsesgebyr for overtredelse av denne lov eller forskrift i medhold av loven, kan straff etter første og annet ledd anvendes selv om overtredelsen ikke er vesentlig.
 Den som forsettlig eller uaktsomt overtrer vedtak som er gjort i medhold av denne lov, straffes med bøter, fengsel inntil 6 måneder eller begge deler dersom ikke strengere straffebestemmelse kommer til anvendelse.
 Straff kommer ikke til anvendelse for overtredelse foretatt av en ekspeditør, betjent eller annen liknende underordnet når overtredelsen vesentlig har vært foranlediget av vedkommendes avhengige stilling til den næringsdrivende.
+
+§ 48 a. Straff og sivilrettslige sanksjoner ved ulovlig bruk av geografiske betegnelser
+Den som bruker en geografisk betegnelse i strid med §§ 25, 26 eller 31, straffes med bøter eller fengsel inntil ett år.
+Dersom det foreligger særlig skjerpende omstendigheter, er straffen bøter eller fengsel inntil tre år. Ved vurderingen av om særlig skjerpende omstendigheter foreligger, skal det særlig legges vekt på den skade som er påført den forurettede, herunder skade på dennes kommersielle omdømme, den vinning som krenkeren har oppnådd, og omfanget av krenkelsen for øvrig.
+Bestemmelsene om sanksjoner mot varemerkeinngrep i varemerkeloven kapittel 8, bortsett fra §§ 60, 61 og 61 a, gjelder tilsvarende ved bruk av geografiske betegnelser i strid med §§ 25, 26 eller 31.
+[usikker: LOV-2013-05-31-25]
+
+§ 48 b. Vederlag og erstatning ved overtredelse av visse bestemmelser i kapittel 6
+For forsettlig eller uaktsom overtredelse av §§ 28, 29 og 30 skal overtrederen betale til den forurettede:
+  a) vederlag svarende til en rimelig lisensavgift for utnyttelsen, samt erstatning for skade som følge av overtredelsen som ikke ville oppstått ved lisensiering,
+  b) erstatning for skade som følge av overtredelsen, eller
+  c) vederlag svarende til vinningen som er oppnådd ved overtredelsen.
+Vederlag og erstatning fastsettes etter det av grunnlagene i bokstav a til c som er gunstigst for den forurettede.
+Første ledd gjelder tilsvarende ved medvirkning.
+Første og annet ledd gjelder tilsvarende ved overtredelse av §§ 25 og 26 som består i etterligning av annens produkt, kjennetegn, reklamemidler eller andre frembringelser.
+[usikker: LOV-2020-03-27-15]
 
 § 48 c. Avhjelpende tiltak for forbrukere
 Har en næringsdrivende handlet i strid med bestemmelsene i kapittel 1 til 5 eller bestemmelser gitt i medhold av § 35, og en forbruker lider skade som følge av overtredelsen, kan forbrukeren ha krav på blant annet erstatning, prisavslag og heving etter kontraktsrettslige, avtalerettslige og erstatningsrettslige regler.

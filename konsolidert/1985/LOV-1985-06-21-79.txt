@@ -43,7 +43,7 @@ IKKE FULLSTENDIG: 69 endringer er ikke satt inn:
   LOV-2007-06-29-81: Noverande § 2-2 åttande til fjortande ledd blir § 2-2 niande til femtande ledd. (an earlier change of § 2-2 was left out)
   LOV-2007-06-29-81: Noverande § 2-2 åttande til fjortande ledd blir § 2-2 niande til femtande ledd. (an earlier change of § 2-2 was left out)
   LOV-2007-06-29-81: Noverande § 2-2 åttande til fjortande ledd blir § 2-2 niande til femtande ledd. (an earlier change of § 2-2 was left out)
-  LOV-2010-03-26-8: Kapitteloverskriften til kapittel 4 skal lyde: (1 places, no text)
+  LOV-2010-03-26-8: Kapitteloverskriften til kapittel 4 skal lyde: (no chapter 4)
   LOV-2012-06-22-58: § 3-7 skal lyde: (no § 3-7)
   LOV-2012-06-22-58: § 3-8 fjerde ledd skal lyde: (no § 3-8)
   LOV-2013-05-31-25: Kapittel 6 overskriften skal lyde: (no chapter 6)
@@ -171,6 +171,13 @@ Ved overdragelse av virksomheten eller den vesentligste del av denne går retten
 Rett til firma kan ikke være gjenstand for utlegg eller annen separat tvangsforfølgning.
 Ved konkurs går retten til firmaet over til konkursboet Inneholder firmaet et personnavn, gjelder dette bare for den øvrige del av firmaet med mindre vedkommende person er død, eller firmaet er sterkt innarbeidet eller vedkommende ikke har rimelig grunn til å motsette seg at boet råder over hele firmaet. Firma som ikke tilhører konkursboet kan likevel anvendes for den tid virksomheten fortsetter for boets regning.
 
+§ 4-3
+Rett til sekundært forretningskjennetegn kan overdras i eller uten forbindelse med den virksomheten som kjennetegnet er knyttet til.
+Bestemmelsene i § 4-1 annet ledd og § 4-2 første ledd gjelder tilsvarende for sekundære forretningskjennetegn. Ved konkurs går retten til sekundære forretningskjennetegn over til konkursboet. Inneholder kjennetegnet et personnavn, gjelder dette bare for den øvrige del av kjennetegnet, med mindre kjennetegnet er et registrert eller innarbeidet varemerke, eller vedkommende person er død eller ikke har rimelig grunn til å motsette seg at boet råder over hele kjennetegnet. Kjennetegn som etter dette ikke tilhører konkursboet kan likevel anvendes for den tid virksomheten fortsetter for boets regning.
+En innehaver av sekundært forretningskjennetegn kan gi en annen rett til å bruke kjennetegnet i næringsvirksomhet (lisens). Lisenshaveren kan ikke overdra sin rett videre, med mindre avtalen med innehaveren gir rett til dette.
+Innehaveren av et sekundært forretningskjennetegn kan påberope sin kjennetegnsrett overfor en lisenshaver som overtrer lisensavtalens bestemmelser om varigheten av lisensen, i hvilken utforming kjennetegnet kan brukes, hvilke former for virksomhet det kan brukes for, hvilket geografisk område det kan brukes i eller kvaliteten av de ytelser lisenshaveren tilbyr.
+Hvis et sekundært forretningskjennetegn er villedende, eller av innehaveren eller noen annen med innehaverens samtykke blir brukt på en måte som er egnet til å villede, kan retten ved dom forby bruk av kjennetegnet eller slike former for bruk som er villedende, og ellers gi de påbud som finnes nødvendig. Søksmål etter forrige punktum kan reises av enhver som har rettslig interesse i det.
+
 Kapittel V. Firmabruk i strid med loven, søksmålskompetanse m.m.
 
 § 5-1
@@ -183,15 +190,23 @@ Hvis et eldre varemerke eller foretaksnavn bare har vært i reell bruk for deler
 § 5-2
 Retten kan i tilknytning til søksmål etter §§ 5-1, 6-2 eller 6-3, eller etter selvstendig søksmål, treffe slike forholdsregler at fortsatt bruk av foretaksnavnet i uforandret form hindres. Således kan det bestemmes at skilter, reklamemateriell o.L skal endres, tilintetgjøres, eller etter påstand fra den krenkede, overleveres ham uten eller mot vederlag etter rettens skjønn.
 
-Kapittel VI. Straff og erstatning
-
 § 6-1
-Den som bruker foretaksnavn i strid med denne lov straffes med bøter eller med fengsel inntil 3 måneder, for så vidt ikke strengere straffebestemmelse kommer til anvendelse. Medvirkning straffes ikke. Offentlig påtale finner bare sted etter begjæring fra fornærmede.
+Den som forsettlig bruker foretaksnavn som er vernet etter §§ 3-2 og 3-3 i strid med annens rett eller som medvirker til det, straffes med bøter eller fengsel inntil ett år.
+Dersom det foreligger særlig skjerpende omstendigheter, er straffen bøter eller fengsel inntil tre år. Ved vurderingen av om særlig skjerpende omstendigheter foreligger, skal det særlig legges vekt på den skade som er påført rettighetshaveren, herunder skade på rettighetshaverens kommersielle omdømme, den vinning som krenkeren har oppnådd, og omfanget av krenkelsen for øvrig.
+Offentlig påtale finner bare sted hvis den fornærmede ber om det, med mindre det kreves av allmenne hensyn.
+Bestemmelsene om sanksjoner mot varemerkeinngrep i varemerkeloven kapittel 8, bortsett fra § 61, gjelder tilsvarende ved bruk av foretaksnavn som er vernet etter §§ 3-2 og 3-3 i strid med annens rett.
+For bruk av andre foretaksnavn enn dem som er vernet etter §§ 3-2 og 3-3 i strid med denne lov eller annens rett, gjelder §§ 5-2, 6-2 og 6-3.
 [usikker: LOV-2013-05-31-25, LOV-2015-06-19-65, LOV-2021-06-18-122]
 
 § 6-2
 Den som bruker foretaksnavn i strid med denne lov straffes med bøter eller med fengsel inntil tre måneder, for så vidt ikke strengere straffebestemmelse kommer til anvendelse. Medvirkning straffes ikke.
 [usikker: LOV-2013-05-31-25]
+
+Kapittel VI. Straff og erstatning
+
+§ 6-3
+Den som forsettlig eller uaktsomt har brukt firma i strid med annens rett, plikter å erstatte skaden. Erstatningen kan nedsettes eller falle helt bort når det bare er lite å legge skadegjøreren til last.
+Er bruken skjedd i god tro, kan retten i den utstrekning det finnes rimelig, pålegge brukeren å erstatte skaden, dog ikke ut over den vinning som må antas å være oppnådd.
 
 Kapittel VII. Forskjellige bestemmelser
 

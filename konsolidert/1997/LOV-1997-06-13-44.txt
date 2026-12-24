@@ -1341,7 +1341,7 @@ III. Fusjonsplanen og øvrige saksdokumenter
   2) fra hvilket tidspunkt transaksjoner i et overdragende selskap regnskapsmessig skal anses å være foretatt for det overtakende selskapets regning;
   3) det vederlaget som skal ytes til aksjeeierne i det eller de overdragende selskapene;
   4) vilkår for utøvelse av rettigheter som aksjeeier i det overtakende selskapet og for innføring i aksjeeierboken;
-  5) hvilke rettigheter aksjeeiere med særlige rettigheter og innehavere av tegningsrett som nevnt i § 11-1 i det eller de overdragende selskapene skal ha i det overtakende selskapet;
+  5) hvilke rettigheter aksjeeiere med særlige rettigheter og innehavere av tegningsrett som nevnt i §§ 11-1, 11-10 og 11-12 i det eller de overdragende selskapene skal ha i det overtakende selskapet;
   6) enhver særlig rett eller fordel som skal tilfalle medlemmer av styret eller daglig leder ved fusjonen.
 (2) I fusjonsplanen kan det fastsettes at det overtakende selskapet skal overta forvaltningen av det eller de overdragende selskapene så snart planen er godkjent av alle selskapene som deltar i fusjonen.
 
@@ -1407,7 +1407,7 @@ Foretaksregisteret skal kunngjøre beslutningene om fusjon i Brønnøysundregist
 Det overtakende selskapet skal oppbevare det eller de overdragende selskapenes oppbevaringspliktige regnskapsmateriale etter regnskapsloven § 2-7 og bøker i minst ti år etter at fusjonen er registrert. Registrerte regnskapsopplysninger i det eller de overdragende selskapene på fusjonstidspunktet skal kunne gjengis som angitt i regnskapsloven § 2-2 i minst ti år etter at fusjonen er registrert.
 
 § 13-18. Særlige rettigheter i et overdragende selskap
-(1) Aksjeeier eller andre som har tegningsrett etter § 11-1 eller andre særlige rettigheter i et overdragende selskap, kan kreve rettighetene innløst av det overdragende eller det overtakende selskapet dersom rettighetene i det overtakende selskapet ikke minst tilsvarer rettighetene vedkommende hadde i det overdragende selskapet.
+Aksjeeier eller andre som har tegningsrett etter §§ 11-1, 11-10 eller 11-12 eller andre særlige rettigheter i et overdragende selskap, kan kreve rettighetene innløst av det overdragende eller det overtakende selskapet dersom rettighetene i det overtakende selskapet ikke minst tilsvarer rettighetene vedkommende hadde i det overdragende selskapet.
 (2) Innløsningssummen skal fastsettes etter rettighetenes virkelige verdi. Oppnås ikke enighet, fastsettes innløsningssummen ved skjønn, med mindre en annen fremgangsmåte blir avtalt.
 
 V. Ugyldig fusjon
@@ -1602,12 +1602,12 @@ II. Oppløsning og avvikling etter kjennelse fra skifteretten
 (2) Skifteretten kan bare beslutte selskapet oppløst som følge av bestemmelse i vedtektene når en aksjeeier har fremsatt krav om det og generalforsamlingen har unnlatt å treffe beslutning om oppløsning etter § 16-1.
 
 § 16-16. Behandling av saker om oppløsning etter § 16-15
-(1) Når vilkårene i § 16-15 første ledd nr 1 til 4 er oppfylt, skal Foretaksregisteret gi selskapet varsel om dette. I tilfelle som nevnt i § 16-15 første ledd nr 5 gis varsel av Regnskapsregisteret. Selskapet skal gis en frist på en måned til å bringe forholdet i orden og underrettes om følgene av at fristen oversittes.
+Når vilkårene i § 16-15 første ledd nr 1 til 4 er oppfylt, skal Foretaksregisteret sende selskapet varsel om dette. I tilfelle som nevnt i § 16-15 første ledd nr 5 sendes varsel av Regnskapsregisteret. Selskapet skal gis en frist på en måned til å bringe forholdet i orden og underrettes om følgene av at fristen oversittes.
 Har selskapet ikke brakt forholdet i orden ved fristens utløp, skal Foretaksregisteret eller Regnskapsregisteret gjenta varselet ved kunngjøring i Brønnøysundregistrenes elektroniske kunngjøringspublikasjon. I kunngjøringen skal det angis at vilkårene for oppløsning av selskapet er oppfylt, og at selskapet har en frist på fire uker fra kunngjøringen til å bringe forholdet i orden. Følgene av at fristen oversittes, skal også angis.
 (3) Dersom det finnes hensiktsmessig, kan varsel etter denne bestemmelsen i stedet gis av skifteretten.
 
 § 16-17. Skifterettens kjennelse
-(1) Har selskapet oversittet fristen etter § 16-16 annet ledd, skal Foretaksregisteret eller Regnskapsregisteret varsle skifteretten om dette.
+Er varsel til selskapet kunngjort etter § 16-16 annet ledd og selskapet har oversittet fristen i kunngjøringen, skal Foretaksregisteret eller Regnskapsregisteret varsle tingretten om dette.
 (2) Skifteretten skal uten ytterligere varsel ved kjennelse beslutte selskapet oppløst etter § 16-15, med mindre beslutning om oppløsning allerede er truffet av generalforsamlingen. Kjennelsen har virkning som kjennelse om konkursåpning etter konkursloven kapittel VIII.
 
 § 16-18. Avvikling av selskapet

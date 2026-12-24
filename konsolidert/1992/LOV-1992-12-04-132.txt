@@ -8,7 +8,7 @@ Endringslover: LOV-1994-12-09-65, LOV-1996-12-20-109, LOV-1997-06-06-35, LOV-199
 
 Lov om legemidler m.v. og om endringer i visse andre lover som følge av EØS-avtalen.
 
-IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 43 endringer er ikke satt inn:
   LOV-1996-12-20-109: Overskriften for kapittel V skal lyde: (not understood)
   LOV-1996-12-20-109: Overskriften for kapittel VI skal lyde: (not understood)
   LOV-1997-12-19-99: Nytt kapittel VIII a skal lyde: (not a place in a §)
@@ -44,7 +44,14 @@ IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
   LOV-2024-06-21-43: § 28 a annet ledd første punktum skal lyde: (a move in § 28a was not understood)
   LOV-2024-06-21-43: Nåverande fjerde ledd blir oppheva. Nåverande femte til sjuande ledd blir fjerde til sjette ledd. (not understood)
   LOV-2024-06-25-68: Nytt § 6 fjerde ledd andre punktum skal lyde: (§ 6 ledd 4 has no punktum 2)
+  LOV-2024-06-25-68: § 28 femte ledd skal lyde: (an earlier change of § 28 was left out)
+  LOV-2024-06-25-68: § 28 a andre ledd første punktum skal lyde: (an earlier change of § 28a was left out)
+  LOV-2024-06-25-68: Nåværende femte til åttende ledd blir sjette til nytt niende ledd. (not understood)
   LOV-2024-12-20-97: I lov 4. desember 1992 nr. 132 om legemidler m.v. skal § 2 b nytt andre ledd lyde: (no § 2b)
+  LOV-2025-06-20-83: § 31 andre og tredje ledd skal lyde: (an earlier change of § 31 was left out)
+  LOV-2025-06-20-83: § 31 andre og tredje ledd skal lyde: (an earlier change of § 31 was left out)
+  LOV-2025-06-20-83: Nåværende tredje og fjerde ledd blir fjerde og nytt femte ledd. (an earlier change of § 31 was left out)
+  LOV-2025-06-20-83: Nåværende tredje og fjerde ledd blir fjerde og nytt femte ledd. (an earlier change of § 31 was left out)
 
 Ot.prp.nr.70 (1991–1992), Innst.O.nr.8 (1992–1993), Besl.O.nr.19 (1992–1993). Odels- og lagtingsvedtak hhv. 13. og 16. november 1992. Fremmet av Sosialdepartementet.
 Endringer i følgende lover:
@@ -164,31 +171,36 @@ Ved tilbakehold skal mottakeren varsles om at legemidlene vil bli vurdert beslag
 Kap. VI. Grossistvirksomhet, formidling og detaljomsetning av legemidler
 
 § 14
-Med engrosomsetning menes all virksomhet som går ut på anskaffelse, oppbevaring, utlevering eller eksport av legemidler, med unntak for utlevering av legemidler til allmennheten. Med grossist menes virksomhet eller person som driver med engrosomsetning.
-Engrosomsetning må ikke skje uten særskilt godkjenning fra departementet. Tilvirkere etter § 12 og importører etter § 13, 1. ledd kan likevel, uten særskilt godkjenning, drive engrosomsetning av de legemidler tilvirker- eller importgodkjenningen gjelder for.
-Departementet kan fastsette forskrifter om vilkår for godkjenning til engrosomsetning, samt krav til ansvarshavendes faglige kvalifikasjoner, til lokaler, varehåndtering m.v. Departementet kan i forskrift pålegge grossister som utleverer legemidler til apotek, visse forpliktelser til offentlig tjenesteytelse.
+Grossistvirksomhet med legemidler til mennesker omfatter alle former for virksomhet som består i å skaffe til veie, oppbevare, selge, utlevere eller eksportere legemidler, med unntak av vanlig apotekvirksomhet og annen utlevering av legemidler til allmennheten. Med grossist menes innehaver av grossisttillatelse eller av annen tillatelse som gir rett til å utøve grossistvirksomhet med legemidler.
+Grossistvirksomhet med legemidler krever en særskilt godkjenning fra departementet. Tilvirkere etter § 12 og importører etter § 13 første ledd kan likevel, uten særskilt godkjenning, drive grossistvirksomhet med de legemidlene tilvirker- eller importgodkjenningen gjelder for.
+Departementet kan gi forskrift om vilkår for godkjenning til grossistvirksomhet og krav til ansvarshavendes faglige kvalifikasjoner, til lokaler, varehåndtering mv. Departementet kan også gi forskrift om at grossister som utleverer legemidler til apotek, pålegges visse forpliktelser til offentlig tjenesteytelse.
 Godkjenning kan gis betinget og tidsbegrenset og kan kalles tilbake dersom betingelsene for godkjenning ikke oppfylles.
 Departementet kan pålegge grossister og andre som driver grossistvirksomhet, å registrere opplysninger om omsetningen, logistiske utfordringer, tilgjengelighet av legemidler og prognoser for etterspørsel av legemidler. Opplysningene skal gjøres tilgjengelige for departementet. Departementet kan gi forskrift om hvordan opplysningene skal oppbevares og gjøres tilgjengelig. Departementet kan i forskrift bestemme at Det europeiske legemiddelbyrå kan pålegge grossister og andre som driver grossistvirksomhet, å gjøre opplysninger om logistiske utfordringer tilgjengelige for byrået.
+Grossister og andre som driver grossistvirksomhet, plikter å gi departementet elektronisk tilgang til opplysninger om lagerstatus ved fare for tilgangen til legemidler i Norge. Departementet kan gi forskrift om gjennomføringen av første punktum.
 
 § 15
-Grossister kan bare få forsyninger av legemidler fra andre grossister eller fra tilvirkere og importører med rett til å drive engrosomsetning etter § 14, 2. ledd, 2. punktum.
+Grossister kan bare få forsyninger av legemidler fra andre grossister eller fra tilvirkere og importører med rett til å drive grossistvirksomhet etter § 14 andre ledd, andre punktum.
 Grossister kan, med de unntak som er fastsatt i eller i medhold av denne lov, bare utlevere legemidler til andre grossister, tilvirkere etter § 12, importører etter § 13, 1. ledd eller til personer eller virksomhet som driver med detaljomsetning etter § 16.
-Grossister kan likevel utlevere legemidler til sykehus, offentlige og offentlig godkjente laboratorier, vitenskapelige institusjoner og andre lignende institusjoner eller bedrifter, etter nærmere bestemmelser av departementet.
+Grossister kan utlevere legemidler til profesjonelle sluttbrukere. Departementet kan gi forskrift om slikt salg og hvem som skal anses som profesjonelle sluttbrukere.
 Departementet kan bestemme at grossister også skal kunne utlevere legemidler som skal anvendes til dyr, til personer som har fått departementets godkjenning til dette. Departementet kan i forskrift gi nærmere bestemmelser om slik godkjenning.
 
 § 15 a
-Med legemiddelformidling menes enhver form for virksomhet knyttet til salg eller kjøp av legemidler, unntatt engros- og detaljomsetning, som ikke innebærer fysisk håndtering og som består i å forhandle uavhengig og på vegne av en annen juridisk eller fysisk person.
+Med legemiddelformidling menes enhver form for virksomhet knyttet til salg eller kjøp av legemidler, unntatt grossistvirksomhet og detaljomsetning, som ikke innebærer fysisk håndtering og som består i å forhandle uavhengig og på vegne av en annen juridisk eller fysisk person.
 Med legemiddelformidler menes virksomhet eller person som driver med formidling av legemidler etter første ledd.
 Departementet kan i forskrift fastsette nærmere krav til legemiddelformidlere.
 
 § 16
 Med detaljomsetning menes salg av legemidler til allmennheten, herunder helseinstitusjoner eller andre brukere av legemidler.
 Detaljomsetning av legemidler må, med de unntak som er fastsatt i eller i medhold av denne lov, bare forestås av apotek.
-Varer som regnes som legemidler etter denne lov, kan til teknisk, vitenskapelig og annet ikke-medisinsk bruk selges av tilvirkere og kjøpmenn i samsvar med forskrifter gitt av departementet.
+Varer som regnes som legemidler etter denne loven, kan til teknisk, vitenskapelig og annen ikke-medisinsk bruk selges av apotek, tilvirkere, grossister og andre som har fått tillatelse i samsvar med forskrifter gitt av departementet.
 Departementet kan i forskrift bestemme at visse reseptfrie legemidler skal kunne selges av kjøpmenn, samt gi nærmere bestemmelser for slikt salg. I forskrift kan det fastsettes plikt til å betale sektoravgift for omsetning av legemidler etter paragrafen her for å dekke utgifter til myndighetenes administrasjon og tilsyn med salgsordningen.
 
 § 18
-Departementet kan gi forskrift om sektoravgift på salg av legemidler fra grossister og andre som driver engrosomsetning. Grossisten og andre som driver engrosomsetning skal kreve sektoravgiften dekket av legemidlets kjøper. Sektoravgiften skal dekke tilskudd til apotek og Relis, fraktrefusjon av legemidler samt myndighetenes utgifter til forvaltning av apotek.
+Departementet kan gi forskrift om sektoravgift på salg av legemidler fra grossister og andre som driver grossistvirksomhet. Grossisten og andre som driver grossistvirksomhet, skal kreve sektoravgiften dekket av legemiddelets kjøper. Sektoravgiften skal dekke tilskudd til apotek og Relis, fraktrefusjon av legemidler samt myndighetenes utgifter til forvaltning av apotek.
+
+§ 18 a
+Departementet kan ved fare for tilgangen til legemidler i Norge pålegge grossister og andre som driver grossistvirksomhet, restriksjoner på salg, utlevering og parallelleksport av legemidler.
+Departementet kan gi forskrift om gjennomføringen av første ledd.
 
 Kap. VII. Reklame for legemidler m.v.
 
@@ -227,7 +239,7 @@ I forskriftene kan inntas forbud mot besittelse, bruk, tilvirkning, anskaffelse,
 
 § 23
 Tilvirkning av narkotika må bare foregå i den utstrekning det er uttrykkelig fastsatt i tillatelse etter § 12.
-Innførsel av og engros- og detaljomsetning med narkotika må bare foregå i den utstrekning dette er uttrykkelig fastsatt i tillatelse etter §§ 13, 14 og 16. Apotek er unntatt denne bestemmelsen.
+Innførsel av narkotika, grossistvirksomhet og detaljomsetning med narkotika kan bare foregå i den utstrekning dette er uttrykkelig fastsatt i tillatelse etter §§ 13, 14 og 16. Apotek er unntatt denne bestemmelsen.
 Dersom ikke annet er bestemt i forskrifter, må innførsel, utførsel og transitt av narkotika bare skje etter særskilt tillatelse (sertifikat) for hver gang og på de vilkår som er fastsatt i tillatelsen eller i forskrifter. Tillatelsen utstedes av den myndighet som Kongen bestemmer.
 Omsetning, utlevering og forsendelse av narkotika er bare tillatt til medisinsk og vitenskapelig bruk. Departementet kan i forskrift tillate industriell bruk av narkotika.
 Tilvirkere og selgere er pliktige til å gi de meldinger og opplysninger som departementet krever.
@@ -278,7 +290,7 @@ Dersom frist for oppfyllelse av pålegg oversittes kan departementet ilegge adre
 Er det tvil om en vare som skal innføres eller bringes i handelen, inneholder stoff som kommer inn under denne lov, kan departementet forlange at tilvirkeren eller importøren gir opplysning om innholdsstoffene i den utstrekning dette er nødvendig for å avgjøre spørsmålet.
 Departementet kan forby innførsel eller salg inntil opplysningene er gitt.
 Ved overtredelse av legemiddelloven § 19 og 21 eller forskrifter gitt med hjemmel i disse bestemmelsene, kan departementet kreve skriftlig bekreftelse fra overtrederen på at det ulovlige forholdet skal opphøre.
-[usikker: LOV-2008-12-19-110, LOV-2010-06-18-24, LOV-2017-06-16-57, LOV-2018-06-22-76, LOV-2020-05-20-42, LOV-2022-06-17-54]
+[usikker: LOV-2008-12-19-110, LOV-2010-06-18-24, LOV-2017-06-16-57, LOV-2018-06-22-76, LOV-2020-05-20-42, LOV-2022-06-17-54, LOV-2024-06-25-68]
 
 § 28 a
 EFTAs overvåkingsorgan kan treffe vedtak om overtredelsesgebyr og tvangsmulkt for overtredelse av forpliktelser som følger av markedsføringstillatelse utstedt i sentral prosedyre.
@@ -288,7 +300,7 @@ Fysiske personer kan bare ilegges overtredelsesgebyr for forsettlige eller uakts
 Departementet kan gi forskrift om hvilke hensyn det kan eller skal legges vekt på ved vurderingen av om overtredelsesgebyr skal ilegges.
 Departementet fastsetter i forskrift nærmere bestemmelser om utmåling og betaling av overtredelsesgebyr og tvangsmulkt, herunder om renter og tilleggsgebyr dersom overtredelsesgebyret eller tvangsmulkten ikke blir betalt ved forfall.
 Departementets adgang til å ilegge overtredelsesgebyr foreldes etter 2 år. Fristen regnes fra tidspunktet overtredelsen fant sted. Fristen avbrytes ved at departementet gir forhåndsvarsel eller fatter vedtak om overtredelsesgebyr. Departementet kan gi nærmere bestemmelser om foreldelse i forskrift, herunder fravike bestemmelsene om foreldelsesfrist og fristavbrudd for særlige typer overtredelser.
-[usikker: LOV-2024-06-21-43]
+[usikker: LOV-2024-06-21-43, LOV-2024-06-25-68]
 
 § 29
 Den som har legemidler i sin besittelse plikter å oppbevare dem forsvarlig.
@@ -308,7 +320,15 @@ Den som forsettlig eller uaktsomt overtrer denne lov, eller forskrifter, forbud 
 Besittelse og bruk av narkotika, jf. § 24 første ledd, og erverv, besittelse og bruk av dopingmidler, jf. § 24 a første ledd, straffes med bøter eller fengsel inntil 6 måneder, eller begge deler.
 Dersom den straffbare handling gjelder overdragelse av legemiddel som ikke regnes som narkotika og det foreligger særlig skjerpende omstendigheter, er straffen bøter eller fengsel i inntil 2 år, eller begge deler.
 Forsøk straffes som fullbyrdet overtredelse.
-[usikker: LOV-2015-06-19-65, LOV-2022-06-17-54]
+[usikker: LOV-2015-06-19-65, LOV-2022-06-17-54, LOV-2025-06-20-83]
+
+§ 31 a
+Kongen kan bestemme at bøteleggelse på stedet eller i ettertid for lovbrudd av nærmere angitt art kan skje ved forenklet forelegg etter faste bøtesatser. I slikt forelegg kan straffebudet og det straffbare forhold betegnes ved stikkord eller på liknende måte.
+Forelegget kan omfatte inndragning i tillegg til bot.
+Forelegg utskrevet på stedet faller bort dersom det ikke straks vedtas. For forelegg utskrevet i ettertid gjelder straffeprosessloven § 256 nr. 5 tilsvarende. Slikt forelegg faller bort dersom det ikke vedtas innen fristen. Kongen kan gi nærmere regler om framgangsmåten når forelegget utskrives i ettertid.
+Påtalemyndigheten kan til gunst for siktede oppheve vedtatt forelegg.
+Polititjenesteperson som ellers ikke har foreleggsmyndighet, kan gis myndighet til å utferdige forenklet forelegg.
+Kongen gir nærmere regler om bruk av forenklet forelegg og fastsetter bøtesatser og subsidiær fengselsstraff for de forskjellige lovbrudd som ordningen skal omfatte.
 
 § 32
 Dersom vilkårene for inndragning etter straffeloven er oppfylt, kan påtalemyndigheten beslutte at beslaglagte stoffer som er oppført på narkotikalisten inndras. Beslutningen skal være skriftlig og begrunnet. Eieren eller besitteren skal så vidt mulig underrettes om påtalemyndighetens beslutning og kan kreve saken forelagt for retten innen 1 måned etter at beslaget ble foretatt.
@@ -317,6 +337,12 @@ Departementet bestemmer også hva som skal gjøres med narkotika som er å regne
 Dersom vilkårene for inndragning etter straffeloven er oppfylt, kan påtalemyndigheten beslutte at beslaglagte stoffer som er oppført på narkotikalisten, inndras. Beslutningen skal være skriftlig og begrunnet. Eieren eller besitteren skal så vidt mulig underrettes om påtalemyndighetens beslutning og kan kreve saken forelagt for retten innen 1 måned etter at beslaget ble foretatt.
 Departementet bestemmer hva som skal gjøres med inndratte legemidler.
 Departementet bestemmer også hva som skal gjøres med narkotika m.v. som er å regne som hittegods.
+
+§ 33
+Den som med skjellig grunn mistenkes for overtredelse av § 31 andre ledd, jf. § 24 første ledd, kan av polititjenesteperson undersøkes for tegn og symptomer på bruk av narkotika, dersom undersøkelsen antas å være av betydning for opplysningen av saken og ikke fremstår som et uforholdsmessig inngrep.
+Den som med skjellig grunn mistenkes for overtredelse av § 31 andre ledd, jf. § 24 første ledd, kan etter kjennelse fra retten testes for bruk av narkotika, blant annet ved innhenting av spyttprøve, urinprøve eller blodprøve, dersom undersøkelsen antas å være av vesentlig betydning for opplysningen av saken og ikke fremstår som et uforholdsmessig inngrep.
+Dersom formålet med undersøkelsen ellers kunne forspilles, kan ordre fra påtalemyndigheten tre i stedet for kjennelse av retten. Ordren skal være skriftlig og grunngitt. Er det fare ved opphold, kan beslutningen gis muntlig, men den skal da snarest mulig nedtegnes.
+Reglene i straffeprosessloven § 157 femte ledd gjelder tilsvarende for undersøkelser etter denne paragrafen.
 
 § 34
 Loven trer i kraft fra den tid EØS-avtalen trer i kraft for Norge.

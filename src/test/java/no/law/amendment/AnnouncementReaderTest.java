@@ -286,6 +286,15 @@ public class AnnouncementReaderTest {
                 "LOV-1959-10-23-3: repeal § 30/nr 8", "LOV-1974-12-20-68: repeal § 2");
     }
 
+    /** § 10-4 in LOV-2009-06-19-60: the move was printed as the end of the new § 10-4. */
+    @Test
+    void currentProvisionThatMovesIsNoLawText() {
+        Announcement a = changes("! § 5 skal lyde:", "§ 5 Ny", "Ett.", "! Gjeldende § 5 om sletting av opplysninger blir § 6.");
+        assertAmendments(a, "LOV-1990-02-01-7: replace § 5");
+        assertEquals(1, a.amendments.get(0).provision.ledd.size());
+        assertUnknown(a, "LOV-1990-02-01-7: Gjeldende § 5 om sletting av opplysninger blir § 6. (not understood)");
+    }
+
     /** From LOV-2003-06-20-45, no. 109: not the law of the line before, and not its §. */
     @Test
     void lawLineThatIsNotUnderstoodStillNamesTheLaw() {

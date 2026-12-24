@@ -8,14 +8,17 @@ Endringslover: LOV-2018-06-22-74, LOV-2019-04-10-13, LOV-2020-06-19-90, LOV-2020
 
 Lov om eierseksjoner (eierseksjonsloven)
 
-IKKE FULLSTENDIG: 10 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2019-04-10-13: § 38 første, nytt andre og tredje ledd skal lyde: (a move in § 38 was not understood)
   LOV-2019-04-10-13: § 38 første, nytt andre og tredje ledd skal lyde: (a move in § 38 was not understood)
   LOV-2019-04-10-13: § 38 første, nytt andre og tredje ledd skal lyde: (a move in § 38 was not understood)
   LOV-2019-04-10-13: Noverande andre ledd blir nytt fjerde ledd, og noverande tredje ledd blir nytt femte ledd. (not understood)
   LOV-2019-04-10-13: Overskrifta for kapittel VIII skal lyde: (not understood)
   LOV-2020-06-19-90: Midlertidig lov om forlenget frist og unntak fra krav til fysisk generalforsamling og årsmøte mv. i boligbyggelag, borettslag og eierseksjonssameier for å avhjelpe konsekvenser av utbrudd av covid-19 (listed as changed, but no change was read)
-  LOV-2020-12-04-137: Del IV endringen i lov 16. juni 2017 nr. 65 om eierseksjoner § 49 andre ledd bokstav f skal lyde: (§ 49 ledd 2 has no bokstav f)
+  LOV-2020-12-04-137: § 49 andre ledd bokstav e og ny bokstav f skal lyde: (two texts for bokstav f)
+  LOV-2020-12-04-137: § 49 andre ledd bokstav e og ny bokstav f skal lyde: (two texts for bokstav f)
+  LOV-2020-12-04-137: Del IV endringen i lov 16. juni 2017 nr. 65 om eierseksjoner § 49 andre ledd bokstav f skal lyde: (two texts for bokstav f)
+  LOV-2020-12-04-137: Overskriften til § 21 skal lyde: (more text than the heading)
   LOV-2020-12-04-137: Referansefeltet siste punktum skal lyde: (not understood)
   LOV-2021-05-11-37: § 49 annet ledd bokstav f og ny bokstav g skal lyde: (an earlier change of § 49 was left out)
   LOV-2021-05-11-37: § 49 annet ledd bokstav f og ny bokstav g skal lyde: (an earlier change of § 49 was left out)
@@ -170,12 +173,30 @@ Søknad om reseksjonering i andre tilfeller enn nevnt i § 20 skal settes frem a
 Søknad om tillatelse til endring av bruksenhetens formål fra boligformål til næringsformål eller omvendt, skal settes frem av seksjonenes hjemmelshaver med samtykke fra årsmøtet, jf. § 49 annet ledd bokstav d. Vilkårene i § 7 første ledd bokstav g gjelder tilsvarende.
 Reseksjonering etter første og annet ledd kan bare skje med samtykke fra alle som har tinglyst pant i de seksjonene det gjelder.
 To eller flere eierseksjonssameier kan slås sammen til ett eierseksjonssameie. Dersom bruksenhetene ikke endres ved sammenslåingen, beholder tinglyste rettigheter sin prioritet og det er ikke krav til samtykke fra den som har tinglyst rettighet i den enkelte seksjon.
+[usikker: LOV-2020-12-04-137]
 
 § 22. Kommunens rett til å kreve reseksjonering
 Dersom en eiendom ble seksjonert før den var ferdig utbygd, og det når ferdigattesten er utstedt, eller etter fem år fra seksjoneringen ble tinglyst, viser seg at det er avvik av betydning mellom det seksjonerte og de ferdige bruksenhetene, kan kommunen pålegge de seksjonseierne som er berørt av avviket, å reseksjonere slik at seksjoneringen stemmer med virkeligheten. Er sameiebrøken fastsatt på grunnlag av bruksenhetenes areal eller det er andre klare holdepunkter for grunnlaget for fastsetting av brøken, skal brøken endres tilsvarende. Reseksjonering kan gjennomføres uten panthavers samtykke og uten hinder av eventuelle rådighetsinnskrenkninger som hefter på de aktuelle seksjonene.
 Dersom en eiendom ble seksjonert før den var ferdig utbygd, og det ikke har blitt bygget ut to eller flere bruksenheter på eiendommen innen fem år etter at seksjoneringen ble tinglyst, kan kommunen vedta at seksjoneringen skal slettes. Med ferdig utbygd menes i denne paragrafen at en bruksenhet er bygget i slik utstrekning at den oppfyller minstekravene til den type seksjon (boligseksjon eller næringsseksjon) det er tale om. Kommunen skal sende melding om at seksjoneringen er slettet i matrikkelen til tinglysingsmyndigheten, som deretter skal slette seksjoneringen i grunnboken. Slettingen kan gjennomføres uten hinder av eventuelle rådighetsinnskrenkninger som hefter på noen av seksjonene. Tinglysingsmyndigheten sender melding om slettingen til kommunen som fullfører slettingen av seksjonene i matrikkelen og utsteder matrikkelbrev.
 Kommunen skal gi en frist for å søke om reseksjonering etter første ledd som skal være minst 30 dager. Dersom pålegget ikke etterkommes innen fristen, kan kommunen etter forutgående varsel ilegge de aktuelle seksjonseierne tvangsmulkt. Tvangsmulkten løper fra et tidspunkt fastsatt i varselet og frem til søknad om reseksjonering er mottatt av kommunen. Tvangsmulkten tilfaller kommunen.
 Dersom en eiendom eller bruksenhet etter vedtak om bruksendring etter plan- og bygningsloven § 20-1 første ledd bokstav d endrer formål fra bolig til næring eller motsatt, kan kommunen pålegge seksjonseierne å reseksjonere.
+
+§ 22 a. Sammenslåing av eierseksjonssameier
+To eller flere eierseksjonssameier kan slås sammen til ett eierseksjonssameie.
+Det kreves et flertall på minst to tredjedeler av de avgitte stemmene på årsmøtene i de berørte sameiene for å treffe en beslutning om sammenslåing.
+Dersom det relative forholdet mellom sameiebrøkene i de enkelte eierseksjonssameiene forrykkes, må de seksjonseierne som berøres, samtykke. Dersom ikke samtlige seksjonseiere er enige om et annet fordelingsprinsipp, skal hoveddelenes areal legges til grunn for beregningen av nye sameierbrøker.
+Dersom bruksenhetene ikke endres ved sammenslåingen, beholder tinglyste rettigheter sin prioritet, og det er ikke krav til samtykke fra den som har en tinglyst rettighet i seksjonen.
+Nye vedtekter for det utvidede sameiet må senest samtidig med beslutningen om sammenslåing vedtas med slikt flertall som er fastsatt i lov eller vedtekter.
+Departementet kan i forskrift gi nærmere regler om hvordan sammenslåing av eierseksjonssameier skal gjennomføres.
+
+§ 22 b. Plan for sammenslåing
+Styret skal senest i innkallingen til årsmøtet legge frem en plan for sammenslåingen som minst viser
+  a) en angivelse av sameiene med gårds-, bruks- og seksjonsnummer
+  b) et forslag til nye vedtekter for det utvidede sameiet
+  c) en utregning av sameiebrøker i det utvidede sameiet
+  d) det siste årsregnskapet, den siste årsmeldingen og revisjonsmeldingen hvis det foreligger for de sameiene som skal slås sammen.
+Departementet kan i forskrift fastsette at søknad om sammenslåing og vedleggene til denne skal fremsettes på fastsatte blanketter.
+§ 25 første ledd tredje og fjerde punktum blir oppheva.
 
 Kapittel V. Disposisjonsretten over seksjonene
 
@@ -218,6 +239,10 @@ Bruksenheten kan bare brukes i samsvar med formålet, jf. § 7 første ledd boks
 Dersom eieren samtykker, kan det i vedtektene fastsettes bestemmelser om bruken av en næringsseksjon.
 I boligsameier kan det fastsettes i vedtektene at én eller flere seksjonseiere har enerett til å bruke bestemte deler av fellesarealene i inntil tretti år. Vedtektene kan fastsette nærmere regulering av eneretten, for eksempel om kostnadsfordeling eller vedlikeholdsplikt. Etablering av slik midlertidig enerett krever samtykke fra seksjonseiere som får enerett. Endring av en etablert midlertidig enerett krever samtykke fra de seksjonseierne som direkte berøres av endringen. Begrensningen i § 7 annet ledd gjelder på samme måte.
 I sameier som inneholder næringsseksjoner, kan det fastsettes i vedtektene at én eller flere seksjonseiere har enerett til å bruke bestemte deler av fellesarealene i inntil tretti år. I vedtektene kan det også fastsettes at det til to eller flere seksjoner skal knyttes slik enerett i mer enn tretti år, eller uten tidsbegrensning. I sameier hvor næringsseksjonene bare skal brukes av boligseksjonene til parkering, boder eller annet, kan slik enerett likevel ikke gjelde for mer enn tretti år. Vedtektene kan fastsette nærmere regulering av enerett etter første til tredje punktum, for eksempel om kostnadsfordeling eller vedlikeholdsplikt. Etablering av enerett for inntil tretti år krever samtykke fra seksjonseierne som får eneretten, mens samtykke fra alle seksjonseierne kreves hvis eneretten varer i mer enn tretti år eller er uten tidsbegrensning. Endring av en etablert enerett krever samtykke fra de seksjonseierne som direkte berøres av endringen. Begrensningen i § 7 annet ledd gjelder på samme måte.
+
+§ 25 a. Rett til å sette opp ladepunkt for elbil og ladbar hybridbil
+En seksjonseier som disponerer egen parkeringsplass på eierseksjonssameiets eiendom, har med styrets samtykke rett til å sette opp ladepunkt for elbil og ladbar hybridbil i tilknytning til parkeringsplassen. Samtykke kan bare nektes om det foreligger saklig grunn til det.
+En seksjonseier som har rett til å parkere på eierseksjonssameiets eiendom, men uten å disponere egen plass, kan kreve at det blir satt opp ladepunkt for elbil og ladbar hybridbil. Styret skal etterkomme kravet med mindre det foreligger saklig grunn til å nekte. Styret bestemmer hvor ladepunktet skal settes opp.
 
 § 26. Parkering og andre tiltak for seksjonseiere med nedsatt funksjonsevne
 En seksjonseier kan med samtykke fra styret gjennomføre tiltak på fellesarealene som er nødvendige på grunn av seksjonseierens eller husstandsmedlemmenes nedsatte funksjonsevne. Styret kan bare nekte å samtykke dersom det foreligger en saklig grunn.

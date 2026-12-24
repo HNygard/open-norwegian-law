@@ -8,7 +8,7 @@ Endringslover: LOV-2000-06-23-56, LOV-2000-09-08-77, LOV-2001-06-15-93, LOV-2002
 
 Lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m. (spesialisthelsetjenesteloven)
 
-IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 35 endringer er ikke satt inn:
   LOV-2000-06-23-56: Lov om helsemessig og sosial beredskap. (listed as changed, but no change was read)
   LOV-2001-06-15-93: Nåværende § 2-1a blir § 2-1b og skal lyde: (no § 2-1a)
   LOV-2001-06-15-93: Nåværende § 2-1a blir § 2-1b og skal lyde: (no § 2-1b)
@@ -44,7 +44,6 @@ IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
   LOV-2021-06-18-127: § 6-1 første ledd skal lyde: (an earlier change of § 6-1 was left out)
   LOV-2021-06-18-127: § 6-1 tredje ledd oppheves. (an earlier change of § 6-1 was left out)
   LOV-2023-06-02-17: Lov om endringer i lov om midlertidige endringer i lovverket som følge av ankomst av fordrevne fra Ukraina (videreføring mv.) (listed as changed, but no change was read)
-  LOV-2023-12-20-106: I lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m. skal § 7-3 første ledd lyde: (no § 7-3)
 
 Ot.prp.nr.10 (1998–1999), Innst.O.nr.65 (1998–1999), Besl.O.nr.70 (1998–1999). Odels- og lagtingsvedtak hhv. 27. mai og 3. juni 1999. Fremmet av Sosial- og helsedepartementet.
 Opphevelse av følgende lov:
@@ -336,6 +335,10 @@ Kapittel 7. Forskjellige bestemmelser
 § 7-1. Pålegg og tvangsmulkt
 Tilsynsmyndighetene kan gi pålegg om retting. Statens helsetilsyn kan gi pålegg om stenging og fastsette tvangsmulkt etter reglene i helsetilsynsloven §§ 8 og 9. Hvis statsforvalteren mener at det bør ilegges tvangsmulkt etter § 9, skal saken oversendes Statens helsetilsyn.
 [usikker: LOV-2001-06-15-93]
+
+§ 7-3. Nasjonale faglige retningslinjer, veiledere og kvalitetsindikatorer
+Helsedirektoratet skal utvikle, formidle og vedlikeholde nasjonale faglige retningslinjer og veiledere som understøtter de mål som er satt for helse- og omsorgstjenesten. Departementet kan bestemme på hvilke områder direktoratet skal utarbeide slike retningslinjer og veiledere. Retningslinjer og veiledere skal baseres på kunnskap om god praksis og skal bidra til kontinuerlig forbedring av virksomhet og tjenester.
+Helsedirektoratet skal utvikle, formidle og vedlikeholde nasjonale kvalitetsindikatorer som hjelpemiddel for ledelse og kvalitetsforbedring i spesialisthelsetjenesten, og som grunnlag for at pasienter kan ivareta sine rettigheter. Kvalitetsindikatorene skal gjøres offentlig tilgjengelige.
 
 § 7-4
 Helsepersonell som er ansatt i offentlig eide helseinstitusjoner som omfattes av denne loven, eller som mottar tilskudd fra fylkeskommunen til sin virksomhet, skal gi kommunehelsetjenesten råd, veiledning og opplysninger om helsemessige forhold som er påkrevet for at kommunehelsetjenesten skal kunne løse sine oppgaver etter lov og forskrift.
