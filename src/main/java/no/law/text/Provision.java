@@ -15,6 +15,8 @@ public class Provision {
     public final List<String> changedBy = new ArrayList<>();
     /** The laws that changed it in a way that could not be put in. */
     public final List<String> uncertain = new ArrayList<>();
+    /** A change was left out since the whole § was last written: the numbers of its ledd may be others by now. */
+    public boolean missesChange;
 
     public Provision(String name, String title) {
         this.name = name;
@@ -27,6 +29,7 @@ public class Provision {
         copy.headingBefore = headingBefore;
         copy.changedBy.addAll(changedBy);
         copy.uncertain.addAll(uncertain);
+        copy.missesChange = missesChange;
         return copy;
     }
 

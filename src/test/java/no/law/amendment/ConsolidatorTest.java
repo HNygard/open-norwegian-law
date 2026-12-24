@@ -6,6 +6,7 @@ import no.law.text.StructuredLaw;
 import no.law.text.Unit;
 import org.junit.jupiter.api.Test;
 
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
@@ -319,6 +320,83 @@ public class ConsolidatorTest {
     void repealedLaw() {
         Announcement a = read("LOV-2002-01-01-1", "Fra samme tid oppheves lov 1. februar 1990 nr. 7 om testing.");
         assertEquals("LOV-2002-01-01-1", Consolidator.consolidate(threeLedd(), Collections.singletonList(a), null).repealedBy);
+    }
+
+    // ---- After a change that was left out
+
+    /** Skatteloven § 10-40: as announced, and with a rewrite in 2005 that is not read. */
+    private static Consolidated afterRewriteNotRead(String... lines) {
+        StructuredLaw law = law(new Chapter(null, 0),
+                provision("§ 10-39", null, new Unit("Før."), new Unit("Mer.")),
+                provision("§ 10-40", "Virkeområde", new Unit("En."), new Unit("To."), new Unit("Tre.")),
+                provision("§ 10-43", null, new Unit("Gammel."), new Unit("Også gammel.")));
+        return Consolidator.consolidate(law, Arrays.asList(
+                read("LOV-2005-06-17-74", Pages.TEST_LAW, "! §§ 10-40 til 10-48 med deloverskrift skal lyde:", "Ny tekst."),
+                read("LOV-2024-06-25-61", withTestLaw(lines))), null);
+    }
+
+    private static String[] withTestLaw(String... lines) {
+        List<String> all = new ArrayList<>(Arrays.asList(lines));
+        all.add(0, Pages.TEST_LAW);
+        return all.toArray(new String[0]);
+    }
+
+    @Test
+    void editByPositionAfterRewriteThatWasLeftOut() {
+        Consolidated result = afterRewriteNotRead("! § 10-40 andre ledd skal lyde:", "Ny.");
+        assertNotApplied(result, "not understood", "an earlier change of § 10-40 was left out");
+        assertLedd(result, "§ 10-40", "En.", "To.", "Tre.");
+    }
+
+    @Test
+    void editByPositionIsReadAgainWhenTheWholeProvisionIsReplaced() {
+        Consolidated result = afterRewriteNotRead("! § 10-43 skal lyde:", "§ 10-43 Ny", "Ny første.", "Ny andre.");
+        Announcement later = read("LOV-2025-01-01-1", Pages.TEST_LAW, "! § 10-43 andre ledd skal lyde:", "Nyere.");
+        result = Consolidator.consolidate(result.law, Collections.singletonList(later), null);
+        assertNotApplied(result);
+        assertLedd(result, "§ 10-43", "Ny første.", "Nyere.");
+    }
+
+    @Test
+    void whatDoesNotGoByPositionIsStillAppliedAfterAChangeThatWasLeftOut() {
+        Consolidated result = afterRewriteNotRead("! § 10-40 overskriften skal lyde:", "Nytt navn", "! I § 10-40 erstattes «Tre» med «3».",
+                "! § 10-39 andre ledd skal lyde:", "Ny.");
+        assertNotApplied(result, "not understood");
+        assertEquals("Nytt navn", result.law.provision("10-40").title);
+        assertLedd(result, "§ 10-40", "En.", "To.", "3.");
+        assertLedd(result, "§ 10-39", "Før.", "Ny.");
+    }
+
+    @Test
+    void provisionsOfAnUnreadChangeAreMarkedUncertain() {
+        Consolidated result = afterRewriteNotRead("! § 10-40 overskriften skal lyde:", "Nytt navn");
+        assertEquals(Collections.singletonList("LOV-2005-06-17-74"), result.law.provision("10-43").uncertain);
+        assertEquals(Collections.emptyList(), result.law.provision("10-39").uncertain);
+    }
+
+    /** Seen in LOV-2010-06-25-41: "§ 5 tabellen skal lyde:", then "Sjette ledd skal lyde:". */
+    @Test
+    void unreadLineWithoutProvisionIsAboutTheOneBefore() {
+        Consolidated result = Consolidator.consolidate(threeLedd(), Arrays.asList(
+                read("LOV-2010-12-10-72", Pages.TEST_LAW, "! § 5 annet ledd skal lyde:", "Ny.", "! Tredje ledd tabellen skal lyde:", "x"),
+                read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 5 tredje ledd skal lyde:", "Ny.")), null);
+        assertNotApplied(result, "not understood", "an earlier change of § 5 was left out");
+    }
+
+    @Test
+    void provisionsInTheTextOfAnUnreadChange() {
+        Consolidated result = Consolidator.consolidate(threeLedd(), Arrays.asList(
+                read("LOV-2010-12-10-72", Pages.TEST_LAW, "! Første del med tabell skal lyde:", "§ 5 Navn", "x"),
+                read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 5 tredje ledd skal lyde:", "Ny.")), null);
+        assertNotApplied(result, "not understood", "an earlier change of § 5 was left out");
+    }
+
+    @Test
+    void provisionsOfAChapterThatWasLeftOut() {
+        Consolidated result = Consolidator.consolidate(twoChapters(), Arrays.asList(
+                read("LOV-2010-12-10-72", Pages.TEST_LAW, "! Kapittel 2 skal lyde:", "! Kapittel 2. Ny slutt", "§ 1 En", "x", "§ 8 Åtte", "y"),
+                read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 9 første ledd skal lyde:", "Ny.", "! § 1 første ledd skal lyde:", "Ny.")), null);
+        assertNotApplied(result, "there is a § 1 already", "an earlier change of § 9 was left out", "an earlier change of § 1 was left out");
     }
 
     // ---- A real law

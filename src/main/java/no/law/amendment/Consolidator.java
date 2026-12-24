@@ -5,14 +5,18 @@ import no.law.amendment.Announcement.Unknown;
 import no.law.amendment.Consolidated.Change;
 import no.law.amendment.Operation.Action;
 import no.law.amendment.Place.Kind;
+import no.law.text.Block;
+import no.law.text.Chapter;
 import no.law.text.Provision;
 import no.law.text.StructuredLaw;
 
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.function.Predicate;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
@@ -71,10 +75,14 @@ public class Consolidator {
             (why == null ? out.applied : out.notApplied).add(
                     new Change(by, amendment.instruction, inForce(announcement, amendment.part), why));
             mark(out.law, amendment.operation, by, why == null);
+            if (why != null) {
+                mark(out.law, provisionsOfChapter(out.law, amendment)::contains, by, false);
+            }
         }
         for (Unknown unknown : announcement.unknown) {
             if (lawId.equals(unknown.lawId)) {
                 out.notApplied.add(new Change(by, unknown.instruction, inForce(announcement, unknown.part), unknown.why));
+                mark(out.law, unknown.provisions::contains, by, false);
             }
         }
         boolean nothingRead = out.applied.size() + out.notApplied.size() == before && !by.equals(out.repealedBy);
@@ -90,12 +98,39 @@ public class Consolidator {
             places.addAll(operation.to);
         }
         Set<String> numbers = places.stream().filter(p -> p.kind == Kind.PARAGRAF).map(p -> Provision.number(p.value)).collect(Collectors.toSet());
-        law.chapters.stream().flatMap(c -> c.provisions.stream()).filter(p -> numbers.contains(p.number())).forEach(provision -> {
+        mark(law, numbers::contains, by, applied);
+    }
+
+    private static void mark(StructuredLaw law, Predicate<String> which, String by, boolean applied) {
+        law.chapters.stream().flatMap(c -> c.provisions.stream()).filter(p -> which.test(p.number())).forEach(provision -> {
             List<String> marks = applied ? provision.changedBy : provision.uncertain;
             if (!marks.contains(by)) {
                 marks.add(by);
             }
+            provision.missesChange |= !applied;
         });
+    }
+
+    /** The §§ in a chapter that was not changed, and those in the new text it did not get. */
+    private static Set<String> provisionsOfChapter(StructuredLaw law, Amendment amendment) {
+        Set<String> out = new HashSet<>();
+        Place place = LawEditor.last(amendment.operation.place);
+        if (place.kind != Kind.KAPITTEL && place.kind != Kind.AVSNITT || amendment.operation.action == Action.RENUMBER) {
+            return out;
+        }
+        if (amendment.blocks != null) {
+            amendment.blocks.stream().filter(b -> b.type == Block.Type.PROVISION).forEach(b -> out.add(b.provision.number()));
+        }
+        if (amendment.operation.action != Action.INSERT) {
+            Place outer = amendment.operation.place.get(0);
+            law.chapters.stream().filter(c -> isIn(c, Provision.number(outer.value)))
+                    .flatMap(c -> c.provisions.stream()).forEach(p -> out.add(p.number()));
+        }
+        return out;
+    }
+
+    private static boolean isIn(Chapter chapter, String number) {
+        return chapter != null && (number.equals(NewTexts.chapterNumber(chapter.name)) || isIn(chapter.parent, number));
     }
 
     /** A date, "Kongen", or null when it takes a reader to say. */

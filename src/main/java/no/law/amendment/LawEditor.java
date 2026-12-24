@@ -66,13 +66,29 @@ final class LawEditor {
         return amendments.stream().filter(which).collect(Collectors.toList());
     }
 
-    private void apply(List<Amendment> amendments) {
+    private void apply(List<Amendment> all) {
+        List<Amendment> amendments = only(all, a -> !followsLeftOutChange(a));
         each(only(amendments, a -> is(a, Action.REPLACE_WORDS)), this::replaceWords);
         List<Amendment> others = only(amendments, a -> !is(a, Action.REPLACE_WORDS));
         each(only(others, a -> kind(a).isWithoutValue()), this::replaceHeading);
         applyInside(only(others, a -> !kind(a).isWithoutValue() && !kind(a).isOuter() && kind(a) != Kind.AVSNITT));
         applyProvisions(only(others, a -> kind(a) == Kind.PARAGRAF));
         applyChapters(only(others, a -> kind(a) == Kind.KAPITTEL || kind(a) == Kind.AVSNITT));
+    }
+
+    /** "§ 5 annet ledd" is not the same place when an earlier change of § 5 is missing. */
+    private boolean followsLeftOutChange(Amendment amendment) {
+        List<Place> steps = insideLaw(amendment.operation.place);
+        if (steps.size() < 2 || steps.get(0).kind != Kind.PARAGRAF || kind(amendment) == Kind.OVERSKRIFT) {
+            return false;
+        }
+        String number = steps.get(0).value;
+        boolean follows = law.chapters.stream().flatMap(c -> c.provisions.stream())
+                .anyMatch(p -> p.missesChange && p.number().equals(number));
+        if (follows) {
+            failed.put(amendment, "an earlier change of § " + number + " was left out");
+        }
+        return follows;
     }
 
     private void each(List<Amendment> amendments, Consumer<Amendment> change) {

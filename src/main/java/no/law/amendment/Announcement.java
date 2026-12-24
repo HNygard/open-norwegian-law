@@ -49,13 +49,16 @@ public class Announcement {
         public final String why;
         /** The text that follows the instruction. */
         public final String text;
+        /** The §§ it is about, as far as they can be told. */
+        final NamedProvisions provisions;
 
-        Unknown(String part, String lawId, String instruction, String why, String text) {
+        Unknown(String part, String lawId, String instruction, String why, String text, NamedProvisions provisions) {
             this.part = part;
             this.lawId = lawId;
             this.instruction = instruction;
             this.why = why;
             this.text = text;
+            this.provisions = provisions;
         }
 
         @Override
