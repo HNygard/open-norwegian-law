@@ -131,4 +131,14 @@ public class LawPageTest {
         Provision p = LawPage.read(html).blocks(s -> false).get(0).provision;
         assertEquals("10-23a", p.number());
     }
+
+    @Test
+    void compoundAddressInLinkedHeading() {
+        String html = "<div id='documentMeta'><h1>Lov om endringer</h1></div><div id='documentBody'>"
+                + "<div class='morTag_pp display-only paragraf'><a data-id='lov/1988-06-10-40/§2a-8'>§ 2a-8</a>. "
+                + "<em>Transaksjoner mellom foretakene i et finanskonsern mv.</em></div></div>";
+        Provision p = LawPage.read(html).blocks(s -> false).get(0).provision;
+        assertEquals("Transaksjoner mellom foretakene i et finanskonsern mv.", p.title);
+        assertEquals("2a-8", p.number());
+    }
 }
