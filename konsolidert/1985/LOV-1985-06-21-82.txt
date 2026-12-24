@@ -10,7 +10,7 @@ Lov om kredittkjøp m.m.
 
 OPPHEVET ved LOV-2010-05-07-15
 
-IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
   LOV-1986-06-27-48: Lov om endringer i rettergangslovgivningen. (listed as changed, but no change was read)
   LOV-1992-11-27-113: § 5 Opplysningsplikt ved kontokredittavtale skal lyde: (not understood)
   LOV-1992-11-27-113: Ny § 5a Kredittavtalen skal lyde: (not understood)
@@ -22,6 +22,7 @@ IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-1992-11-27-113: I nytt kapittel V skal ny § 27a Forbrukertjenester på kreditt lyde: (not understood)
   LOV-1992-11-27-113: § 28 Forskrifter om opplysningsplikt skal lyde: (not understood)
   LOV-1999-06-25-46: I lov 21. juni 1985 nr. 82 om kredittkjøp m.m. skal § 13 lyde: (1 places, no text)
+  LOV-2007-06-15-36: I lov 21. juni 1985 nr. 82 om kredittkjøp m.m. skal § 6 første punktum lyde: (an earlier change of § 6 was left out)
   LOV-2008-06-20-45: I kapittel II under avsnittet «Forbrukerkredittkjøp» skal § 9 a lyde: (not understood)
   LOV-2008-06-20-45: § 27 a bokstav i, j, k og l skal lyde: (not understood)
 
@@ -87,9 +88,11 @@ Bestemmelsene i første ledd gjelder ikke for kontokjøp, og ellers bare når de
 Før det blir inngått kontokredittavtale for forbrukerkredittkjøp, skal kredittyteren skriftlig opplyse om
   a) renter, gebyrer og andre kredittkostnader som i alt belastes kontohaveren
   b) effektiv rente, slik at det går fram hva renten blir ved ulike måter å utnytte kreditten på.
+[usikker: LOV-1992-11-27-113]
 
 § 6. Opplysningsplikt ved markedsføring
-Når det som ledd i næringsvirksomhet markedsføres kreditt som helt eller delvis retter seg til forbrukerkjøper, skal det også opplyses om den effektive rente etter §§ 4 eller 5.
+Når det som ledd i næringsvirksomhet opplyses om kredittvilkår i annonse eller annen skriftlig markedsføring som helt eller delvis retter seg til forbrukerkjøper, skal det også opplyses om den effektive rente etter §§ 4 eller 5. Gjelder tilbudet en bestemt vare, skal også kontantprisen og kredittkjøpsprisen opplyses.
+[usikker: LOV-1992-11-27-113, LOV-2007-06-15-36]
 
 § 7. Minste kontantinnsats
 For forbrukerkredittkjøp kan Kongen gi forskrifter om at minst 20 pst av varens kontantpris skal betales kontant.
@@ -102,6 +105,7 @@ Reglene i paragrafen her gjelder ikke for kjøperens innsigelser eller pengekrav
 
 § 9. Forbud mot bruk av veksel m m
 For en fordring i forbindelse med forbrukerkredittkjøp må det ikke utstedes veksel. Det samme gjelder annen skylderklæring som ved overdragelse eller Pantsetting avskjærer eller innskrenker kjøperens rett til å gjøre gjeldende innsigelser på grunnlag av kjøpet overfor den som i god tro har ervervet dokumentet.
+[usikker: LOV-1992-11-27-113]
 
 Forbrukerkredittkjøp og andre kredittkjøp
 
@@ -161,6 +165,7 @@ Kap VI. Forbrukertjenester på kreditt
 
 § 28. Forskrifter om opplysningsplikt
 Kongen kan gi utfyllende forskrifter om hvordan opplysningsplikten etter §§ 4, 5 og 6 skal oppfylles. I forskriftene kan det bl a gis bestemmelser om bruk og godkjenning av formularer, om beregning av effektiv rente og om samordning med eventuelle regler om fradrag for renter og kostnader ved kredittkjøp etter skattelovgivningen.
+[usikker: LOV-1992-11-27-113]
 
 § 29. Forskrifter om forbrukerleie
 Kongen kan gi forskrifter om forbrukerleie som i realiteten tjener til å sikre et avhendingsvederlag, eller som ellers i det vesentlige fyller samme økonomiske funksjon som kredittsalg, selv om det ikke er meningen at leieren skal bli eier eller ha rett til å bli eier. I forskriftene kan det gis bestemmelser om:

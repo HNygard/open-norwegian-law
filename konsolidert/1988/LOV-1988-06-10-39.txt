@@ -10,7 +10,7 @@ Lov om forsikringsvirksomhet.
 
 OPPHEVET ved LOV-2005-06-10-44
 
-IKKE FULLSTENDIG: 21 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
   LOV-1990-06-15-19: § 3-7 (forhøyelse av ansvarlig kapital) skal lyde: (not understood)
   LOV-1990-06-15-19: § 5-4 Representantskap tredje ledd skal lyde: (not understood)
   LOV-1990-06-15-19: § 5-5 (kontrollkomité) første ledd tredje punktum skal lyde: (not understood)
@@ -19,12 +19,24 @@ IKKE FULLSTENDIG: 21 endringer er ikke satt inn:
   LOV-1990-06-15-19: § 7-4 (kapitalforvaltning) første ledd første punktum skal lyde: (not understood)
   LOV-1990-06-15-19: § 7-8 (rett til overføring av oppsamlede midler på en livsforsikring og på egen eller tjenestepensjonsforsikring til nytt forsikringsselskap) første ledd skal lyde: (not understood)
   LOV-1992-06-26-86: § 14-1 tredje ledd annet punktum skal lyde: (1 places, 2 texts)
-  LOV-1993-12-20-140: § 7-2 tredje ledd annet punktum skal lyde: (§ 7-2 ledd 3 has no punktum 2)
+  LOV-1993-12-20-140: § 7-2 tredje ledd annet punktum skal lyde: (an earlier change of § 7-2 was left out)
+  LOV-1994-06-24-28: § 7-4 første ledd skal lyde: (an earlier change of § 7-4 was left out)
   LOV-1994-06-24-28: § 7-3 (krav til kapitaldekning) skal lyde: (not understood)
+  LOV-1995-12-22-80: § 7-4 annet ledd annet punktum oppheves. (an earlier change of § 7-4 was left out)
+  LOV-1997-06-13-44: § 3-7 annet ledd oppheves. (an earlier change of § 3-7 was left out)
+  LOV-1997-06-13-44: § 5-4 femte og sjette ledd skal lyde: (an earlier change of § 5-4 was left out)
+  LOV-1997-06-13-44: § 5-4 femte og sjette ledd skal lyde: (an earlier change of § 5-4 was left out)
   LOV-1997-06-13-44: § 5-8 første ledd og annet ledd første punktum skal lyde: (several kinds of places)
+  LOV-1997-06-19-79: § 7-2 tredje ledd skal lyde: (an earlier change of § 7-2 was left out)
   LOV-1999-01-15-2: I lov av 10. juni 1988 nr. 39 om forsikringsvirksomhet skal § 6-2 annet ledd lyde: (no § 6-2)
+  LOV-1999-01-15-3: § 3-7 annet ledd oppheves. (an earlier change of § 3-7 was left out)
   LOV-1999-12-17-95: § 6-2 annet ledd oppheves. (no § 6-2)
+  LOV-2001-06-15-41: § 7-2 første ledd skal lyde: (an earlier change of § 7-2 was left out)
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
+  LOV-2003-06-20-42: § 5-4 sjette ledd skal lyde: (an earlier change of § 5-4 was left out)
+  LOV-2003-06-20-42: § 5-5 tredje ledd første punktum skal lyde: (an earlier change of § 5-5 was left out)
+  LOV-2003-06-20-42: § 5-8 første ledd oppheves. Annet ledd blir første ledd. (an earlier change of § 5-8 was left out)
+  LOV-2003-06-20-42: § 5-8 første ledd oppheves. Annet ledd blir første ledd. (an earlier change of § 5-8 was left out)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-19-121: Nytt kapittel 8b skal lyde: (there is a § 8b already)
   LOV-2004-12-10-80: Nytt kapittel 8a skal lyde: (there is a § 8a already)
@@ -142,6 +154,9 @@ Erverv av aksjer i et forsikringsselskap som allerede har tillatelse etter § 2-
 
 § 3-7. (forhøyelse av aksjekapital og ansvarlig lånekapital)
 Forhøyelse av aksjekapitalen i et forsikringsaksjeselskap kan ikke registreres før Kongen har gitt tillatelse til forhøyelsen.
+Et forsikringsselskap kan bare med samtykke av Kongen skaffe seg kapital mot lånebevis som skal stå tilbake for selskapets vanlige forpliktelser. Et gjensidig forsikringsselskap må også ha Kongens samtykke for å skaffe seg andre former for garantikapital.
+Aksjelovens regler om reservefond gjelder ikke for forsikringsselskaper.
+[usikker: LOV-1990-06-15-19, LOV-1997-06-13-44, LOV-1999-01-15-3]
 
 § 3-8
 Overdragelse av hele eller deler av et selskaps forsikringsportefølje krever tillatelse fra Kongen når forsikringsporteføljen enten er tegnet etter reglene om etableringsadgang eller etter reglene om adgang til å yte tjenester som følger av EØS-avtalen, og forsikringsporteføljen ønskes overdratt til forsikringsselskap med hovedsete i EØS-området.
@@ -228,14 +243,16 @@ I forsikringsselskaper med mer enn 50 ansatte skal det velges et representantska
 2/3 av medlemmene med varamenn velges av generalforsamlingen. De valgte medlemmer skal til sammen avspeile selskapets interessegrupper, kundestruktur og samfunnsfunksjon. Vedtektene skal fastsette nærmere regler om dette. I vedtektene kan valgretten overføres til andre.
 1/3 av medlemmene med varamedlemmer velges av og blant de ansatte.
 Kongen kan dispensere fra kravet om at selskapet skal ha representantskap. I så fall skal selskapets styre såvidt mulig sammensettes etter reglene i denne paragraf.
-Representantskapet skal ha de oppgaver som påligger en bedriftsforsamling etter allmennaksjeloven §§ 6-35 til 6-40, med mindre selskapets vedtekter gir representantskapet en videre kompetanse.
-Reglene i første, annet, tredje og femte ledd gjelder også for morselskap til forsikringsaksjeselskap eller forsikringsallmennaksjeselskap.
+Representantskapet skal ha de oppgaver som påligger en bedriftsforsamling etter aksjelovens § 8-18 til 8-22, med mindre selskapets vedtekter gir representantskapet en videre kompetanse.
+Reglene i første, annet, tredje og femte ledd gjelder også for et selskap som eier et forsikringsaksjeselskap etter reglene i lov om finansieringsvirksomhet og finansinstitusjoner § 2-2 annet ledd nr. 1 bokstav a).
+[usikker: LOV-1990-06-15-19, LOV-1997-06-13-44, LOV-2003-06-20-42]
 
 § 5-5. (kontrollkomité)
 Forsikringsselskap skal ha en kontrollkomité med minst tre medlemmer og et varamedlem. Medlemmer og varamedlemmer velges av generalforsamlingen. Et medlem av komiteen skal tilfredsstille de krav som stilles til dommer etter lov av 13. august 1915 nr. 5 om domstolene § 59 annet ledd. Valget av dette medlem skal godkjennes av Kredittilsynet. Kredittilsynet kan dispensere fra bestemmelsene i de to foregående punktum.
 Samarbeidende selskaper kan ha felles kontrollkomité.
-Reglene i denne paragraf gjelder også for morselskap til forsikringsaksjeselskap eller forsikringsallmennaksjeselskap. I disse tilfellene bestemmer Kongen om første ledd skal gjelde for det selskap som eies.
+Reglene i denne paragraf gjelder også for et selskap som eier et forsikringsaksjeselskap etter reglene i lov om finansieringsvirksomhet og finansinstitusjoner § 2-2 annet ledd nr. 1 bokstav a). I disse tilfellene bestemmer Kongen om første ledd skal gjelde for det selskap som eies.
 Medlemmene i kontrollkomiteen kan ikke være formann eller nestformann i representantskapet, styremedlem, varamedlem til styret, selskapets revisor eller ansatt i forsikringsselskapet, eller så nært beslektet eller besvogret med disse som nevnt i forvaltningslovens § 6.
+[usikker: LOV-1990-06-15-19, LOV-2003-06-20-42]
 
 § 5-6. (kontrollkomiteens oppgaver og myndighet)
 Kontrollkomiteen skal føre tilsyn med forsikringsselskapets virksomhet, og påse at det følger lover, forskrifter og vilkår, samt vedtekter og vedtak i selskapets besluttende organer. Kontrollkomiteen kan ta ethvert forhold innen selskapet opp til behandling.
@@ -248,7 +265,9 @@ Kontrollkomiteen skal gi innberetning til representantskapet minst en gang i år
 Får komiteen kjennskap til betydelige forsømmelser, feil eller misligheter av større betydning eller rekkevidde eller mener den at selskapet har lidt store tap, skal den straks ta dette opp med Kredittilsynet.
 
 § 5-8. (generalforsamling)
+På generalforsamlingen i forsikringsaksjeselskap, og i selskap som eier et forsikringsaksjeselskap etter reglene i lov om finansieringsvirksomhet og finansinstitusjoner § 2-2 annet ledd nr. 1 bokstav a), gjelder de stemmerettsbegrensninger som følger lov om finansieringsvirksomhet og finansinstitusjoner § 2-4.
 Kredittilsynet trer i skifterettens sted ved utøvelse av myndighet som nevnt i aksjelovens §§ 9-8 annet ledd og 9-11 første ledd femte punktum. Aksjelovens bestemmelser om generalforsamling får tilsvarende anvendelse på gjensidige selskaper.
+[usikker: LOV-1997-06-13-44, LOV-2003-06-20-42]
 
 § 6-1. (revisjon og gransking)
 Representantskapet velger en eller flere registrerte eller statsautoriserte revisorer, og godkjenner revisors godtgjørelse.
@@ -266,21 +285,23 @@ Bestemmelsen i første ledd er ikke til hinder for at et forsikringsselskap midl
 Kongen kan gi nærmere regler om hva slags virksomhet forsikringsselskaper kan drive, og gjøre generelle eller individuelle unntak fra bestemmelsen i første ledd.
 
 § 7-2. (eierandeler og innflytelse i andre selskaper)
-Et forsikringsselskap kan ikke eie eller ved stemmegivning representere mer enn 15 prosent av aksjene eller andelene i et selskap som driver virksomhet som etter § 7-1 ikke kan drives av forsikringsselskap. Forbudet gjelder likevel ikke for så vidt den samlede verdi av slike eiendeler er mindre enn forsikringsselskapets midler etter fradrag for avsetninger til dekning av forsikringsforpliktelsene, så fremt den økonomiske risiko ved investeringen er begrenset til verdien av den aktuelle investeringen.
+Et forsikringsselskap kan ikke eie eller ved stemmegivning representere mer enn 10 prosent av aksjene eller andelene i et selskap som driver virksomhet som etter § 7-1 ikke kan drives av forsikringsselskap.
 Bestemmelsen i første ledd er ikke til hinder for at et forsikringsselskap eier og ved stemmegivning representerer inntil 30 prosent av aksjene i administrasjonsselskap for aksjefond. Bestemmelsen i § 3-5 første ledd bokstav b) siste punktum gjelder tilsvarende.
-Bestemmelsen i paragrafen gjelder ikke forsikringsselskapers adgang til å eie aksjer eller andeler i finansinstitusjoner. Som finansinstitusjon regnes også verdipapir- og eiendomsmeglerforetak, foretak som forvalter verdipapirfond, samt utenlandsk finansinstitusjon.
+Kongen kan i særlige tilfelle gjøre unntak fra bestemmelsene i denne paragraf og sette vilkår for unntaket.
 Bestemmelsen i paragrafen her gjelder ikke forsikringsselskapers adgang til å eie aksjer eller andeler i finansinstitusjoner. Som finansinstitusjon regnes her også fondsmegler- og eiendomsmeglerforetak, foretak som forvalter aksjefond, samt utenlandsk finansinstitusjon.
-[usikker: LOV-1993-12-20-140]
+[usikker: LOV-1990-06-15-19, LOV-1993-12-20-140, LOV-1997-06-19-79, LOV-2001-06-15-41]
 
 § 7-3. (krav til egenkapital)
 Hvis ikke et annet kapitaldekningskrav eller beregningsgrunnlag følger av forskrifter fastsatt av Kongen, skal et forsikringsselskap ha en egenkapital som til enhver tid utgjør minst 4,5 prosent av selskapets samlede passiva med fradrag av egenkapitalen og et beløp svarende til selskapets kassebeholdning, tilgodehavende i Norges Bank og på postgiro, beholdning av statskasseveksler og stats- og statsgaranterte obligasjoner samt utlån som er garantert av staten eller av statsinstitusjoner som departementet i denne sammenheng likestiller med staten. Kongen kan fastsette et minstebeløp på egenkapitalen.
 Som egenkapital regnes innbetalt garantifond, aksjekapital og andre fond og avsetninger som fremgår av årsregnskapet, unntatt skatteavsetninger og forsikringstekniske avsetninger, herunder både sikkerhetsavsetninger og avsetninger til dekning av risikofaktorer avledet av forsikringsvirksomheten, og avsetninger til garantiordning. Kongen kan samtykke i at ansvarlig lånekapital helt eller delvis kan likestilles med aksjekapital i denne forbindelse.
 Kredittilsynet fører kontroll med forsikringsselskapenes solvens. Hvis et selskap ikke oppfyller egenkapitalkravet i første ledd, kan Kongen gi selskapet pålegg om å stanse nytegning. Kongen kan også pålegge selskapet å foreta bestemte disposisjoner med sikte på å oppfylle egenkapitalkravet.
+[usikker: LOV-1990-06-15-19, LOV-1994-06-24-28]
 
 § 7-4. (kapitalforvaltning)
-Et forsikringsselskap skal sørge for en forsvarlig kapitalforvaltning. Et forsikringsselskap skal for å sikre oppfyllelse av dets forsikringsforpliktelser sørge for at eiendeler til dekning av de forsikringsmessige avsetninger til enhver tid er plassert på en hensiktsmessig og betryggende måte sett i forhold til arten av forsikringsforpliktelsene og hensynet til sikkerhet, risikospredning, likviditet og avkastning.
-Kongen gir nærmere regler om kapitalforvaltningen.
+Et forsikringsselskap må ikke plassere mer enn 12 pst. av forvaltningskapitalen etter siste års regnskap i aksjer og andre selskapsandeler. Kredittilsynet kan dispensere fra bestemmelsen i forrige punktum. Aksjer i andre forsikringsselskaper i konsernet og i selskaper som nevnt i § 7-2 annet ledd medregnes ikke. Det samme gjelder aksjer i finansierings- og låneformidlingsforetak i tilfelle som nevnt i lov om finansieringsvirksomhet og finansinstitusjoner § 2-2 annet ledd nr. 2. Grensen kan overskrides av grunner som nevnt i § 7-1 annet ledd, som i så fall gjelder tilsvarende.
+Kongen gir nærmere regler om kapitalforvaltningen. Aksjelovens § 12-10 første og annet ledd gjelder ikke for forsikringsaksjeselskaper.
 Finner Kredittilsynet at et forsikringsselskap har plassert sin kapital i strid med lov eller forskrifter eller for øvrig på ubetryggende eller åpenbart uheldig måte, kan Kredittilsynet pålegge selskapet å endre plasseringen innen en fastsatt frist.
+[usikker: LOV-1990-06-15-19, LOV-1994-06-24-28, LOV-1995-12-22-80]
 
 § 7-5. (fordeling av kostnader, tap, inntekter og fond m.v.)
 Et forsikringsselskap skal fordele sine kostnader, tap, inntekter samt alle fond m.v. på en rimelig måte mellom forsikringsbransjer, forsikringskontrakter og forsikrede. Tilsvarende gjelder i forholdet mellom selskaper i samme konsern.
@@ -361,6 +382,7 @@ Kapittel 10 Avvikling og fusjon
 Vedtak om avvikling, oppløsning eller flytting av forsikringsselskap må godkjennes av Kongen. Dette gjelder ikke hvis selskapets konsesjon trekkes tilbake. I så fall plikter styret straks å iverksette avvikling.
 Etter at vedtak som nevnt i første ledd første punktum er godkjent, må tegning av nye og fornyelse av eldre forsikringer ikke finne sted.
 Kredittilsynet trer i skifterettens sted ved anvendelsen av reglene i aksjeloven og allmennaksjeloven kapittel 16. Aksjeloven kapittel 16 får tilsvarende anvendelse på gjensidige selskaper.
+[usikker: LOV-2005-04-01-14]
 
 § 10-2. (plikt til å avvikle gjensidig selskap)
 Synker forsikringsbestanden i et gjensidig forsikringsselskap under det som er vedtektsfestet etter § 4-3 nr. 3, plikter styret straks og med høyst 14 dagers varsel å sammenkalle det selskapsorgan som har myndighet til å vedta avvikling av selskapet.
@@ -457,6 +479,7 @@ Kapittel 14 Straffebestemmelser
 § 14-1. (straffeansvar)
 Tillits- eller tjenestemenn i institusjoner som er underlagt denne lov og som forsettlig eller uaktsomt overtrer loven eller bestemmelse eller pålegg gitt med hjemmel i loven eller som overtrer ellers gjeldende regelverk for virksomheten eller som medvirker til dette, straffes med bøter, eller under særlig skjerpende omstendigheter med fengsel inntil 1 år, dersom forholdet ikke går inn under noen strengere straffebestemmelse.
 Hvis et pålegg av tilsynet ikke blir etterkommet, kan vedkommende departement bestemme at de personer og eller den institusjon, institusjonens morselskap eller morselskapet i det konsern institusjonen er en del av, som skal oppfylle pålegget, skal betale en daglig løpende mulkt til forholdet er rettet. Mulkten kan inndrives ved utpanting.
+[usikker: LOV-1992-06-26-86]
 
 Kapittel 15. Ikrafttredelses- og overgangsbestemmelser
 

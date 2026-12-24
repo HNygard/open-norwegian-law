@@ -8,15 +8,7 @@ Endringslover: LOV-2021-06-18-113
 
 Lov om endringer i skatteloven
 
-IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
-  LOV-2021-06-18-113: § 10-80 andre ledd bokstav b skal lyde: (§ 10-80 has text between its ledd)
-  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (§ 10-80 has text between its ledd)
-  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (§ 10-80 has text between its ledd)
-  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (§ 10-80 has text between its ledd)
-  LOV-2021-06-18-113: § 10-81 andre ledd bokstav b skal lyde: (§ 10-81 has text between its ledd)
-  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (§ 10-81 has text between its ledd)
-  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (§ 10-81 has text between its ledd)
-  LOV-2021-06-18-113: Noverande bokstav b til d vert bokstav c til ny bokstav e. (§ 10-81 has text between its ledd)
+IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
   LOV-2021-06-18-113: I del V fjerde ledd i endringslova skal nytt andre punktum lyde: (not understood)
 
 Prop.1 LS (2020–2021), Innst.4 L (2020–2021), Lovvedtak 51 (2020–2021). Stortingets første og andre gangs behandling hhv. 15. og 18. desember 2020. Fremmet av Finansdepartementet.
@@ -124,11 +116,11 @@ Selskap eller innretning hjemmehørende i et lavskatteland, jf. § 10-63, skal s
 Nærstående etter denne bestemmelsen er regulert i § 10-82.
 Skatteplikt etter første ledd gjelder ikke for
   a) selskap eller innretning som er reelt etablert og driver reell økonomisk aktivitet i et EØS-land på tilsvarende vilkår som fastsatt i § 10-64 bokstav b,
-  b) renter som skattlegges etter § 2-3 første ledd bokstav b, eller petroleumsskatteloven § 1, jf. § 2,
-  c) rentebetalinger ved leasing av fysiske eiendeler for selskaper som skattlegges etter §§ 8-10 til 8-20, eller
-  d) andel av rentebetaling når deltaker i selskap med deltakerfastsetting, jf. første ledd bokstav b, ikke kan skattlegges i Norge for sin del av selskapets inntekt. Skatteplikten reduseres forholdsmessig.
+  b) selskap eller innretning der alle deltakerne oppfyller vilkårene for å svare skatt for deltakelse i selskapet etter reglene i §§ 10-60 til 10-68,
+  c) renter som skattlegges etter § 2-3 første ledd bokstav b, eller petroleumsskatteloven § 1, jf. § 2,
+  d) rentebetalinger ved leasing av fysiske eiendeler for selskaper som skattlegges etter §§ 8-10 til 8-20, eller
+  e) andel av rentebetaling når deltaker i selskap med deltakerfastsetting, jf. første ledd bokstav b, ikke kan skattlegges i Norge for sin del av selskapets inntekt. Skatteplikten reduseres forholdsmessig.
 Ny § 10-81 skal lyde:
-[usikker: LOV-2021-06-18-113]
 
 § 10-81. Kildeskatt på vederlag for bruk eller rett til å bruke immaterielle rettigheter og visse fysiske eiendeler
 Selskap eller innretning hjemmehørende i et lavskatteland, jf. § 10-63, skal svare skatt til staten av vederlag for bruk av eller retten til å bruke immaterielle rettigheter, jf. § 5-20 første ledd, eller for bruk av eller retten til å bruke skip, fartøy, rigger mv., fly og helikopter, mottatt fra nærstående selskap eller innretning
@@ -139,11 +131,11 @@ Selskap eller innretning hjemmehørende i et lavskatteland, jf. § 10-63, skal s
 Nærstående etter denne bestemmelsen er regulert i § 10-82.
 Skatteplikt etter første ledd gjelder ikke for
   a) selskap eller innretning som er reelt etablert og driver reell økonomisk aktivitet i et EØS-land på tilsvarende vilkår som fastsatt i § 10-64 bokstav b,
-  b) vederlag som skattlegges etter § 2-3 første ledd bokstav a eller b, eller petroleumsskatteloven § 1, jf. § 2,
-  c) vederlag for bruk eller retten til å bruke skip og fartøyer mottatt fra selskap som skattlegges etter bestemmelsene i §§ 8-10 til 8-20, eller
-  d) andel av vederlag når deltaker i selskap med deltakerfastsetting, jf. første ledd bokstav b, ikke kan skattlegges i Norge her for sin del av selskapets inntekt. Skatteplikten reduseres forholdsmessig.
+  b) selskap eller innretning der alle deltakerne oppfyller vilkårene for å svare skatt for deltakelse i selskapet etter reglene i §§ 10-60 til 10-68,
+  c) vederlag som skattlegges etter § 2-3 første ledd bokstav a eller b, eller petroleumsskatteloven § 1, jf. § 2,
+  d) vederlag for bruk eller retten til å bruke skip og fartøyer mottatt fra selskap som skattlegges etter bestemmelsene i §§ 8-10 til 8-20, eller
+  e) andel av vederlag når deltaker i selskap med deltakerfastsetting, jf. første ledd bokstav b, ikke kan skattlegges i Norge her for sin del av selskapets inntekt. Skatteplikten reduseres forholdsmessig.
 Ny § 10-82 skal lyde:
-[usikker: LOV-2021-06-18-113]
 
 § 10-82. Nærstående selskap eller innretning
 Som nærstående etter §§ 10-80 og 10-81 regnes:

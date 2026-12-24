@@ -19,7 +19,7 @@ Lovens formål er å gjennomføre reglene i Europaparlaments- og rådsdirektiv 9
 § 2. Standarder for overføring av fjernsynssignaler m.v.
 For alle fjernsynstjenester som overføres til fjernsynsseere via kabel-, satellitt- eller bakkebaserte systemer gjelder følgende:
   a) Dersom de er i bredskjermformat og basert på 625 linjer og ikke helt ut er digitale, skal overføringssystemet D2-MAC i skjermformatet 16:9 som er helt forenlig med PAL eller SECAM, benyttes.
-En fjernsynstjeneste for bredskjermformat består av programmer som produseres og redigeres for visning i bredskjermformat.
+     En fjernsynstjeneste for bredskjermformat består av programmer som produseres og redigeres for visning i bredskjermformat.
 Formatet 16:9 er referanseformatet for fjernsynstjenester for bredskjerm.
   b) Dersom de er med høy oppløsning og ikke helt ut er digitale, anvendes overføringssystemet HD-MAC.
   c) Dersom de er helt ut digitale, anvendes et overføringssystem som bygger på standarder utarbeidet av et anerkjent europeisk standardiseringsorgan. I denne forbindelse omfatter et overføringssystem følgende elementer: Behandling av programsignaler (kildekoding av lydsignaler og videosignaler samt multipleksing av signaler) og tilpassing til overføringsmedier (kanalkoding, modulasjon, eventuelt også energifordeling).

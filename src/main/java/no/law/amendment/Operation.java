@@ -1,6 +1,11 @@
 package no.law.amendment;
 
+import no.law.text.Provision;
+
 import java.util.List;
+import java.util.Set;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
 
 /** What one instruction in an amending law does, and where. */
 public final class Operation {
@@ -44,6 +49,12 @@ public final class Operation {
 
     public static Operation replaceWords(List<Place> place, String oldWords, String newWords) {
         return new Operation(Action.REPLACE_WORDS, place, null, oldWords, newWords);
+    }
+
+    /** The numbers of the §§ it is about: where it was and where it goes. */
+    Set<String> provisions() {
+        return Stream.of(place, to == null ? place : to).flatMap(List::stream).filter(p -> p.kind == Place.Kind.PARAGRAF)
+                .map(p -> Provision.number(p.value)).collect(Collectors.toSet());
     }
 
     /** "replace § 5/ledd 2", "renumber § 7 -> § 8", "replace_words § 5: «a» -> «b»" */

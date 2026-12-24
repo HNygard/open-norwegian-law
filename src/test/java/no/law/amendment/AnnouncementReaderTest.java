@@ -259,6 +259,17 @@ public class AnnouncementReaderTest {
                 "LOV-1959-10-23-3: repeal § 30/nr 8", "LOV-1974-12-20-68: repeal § 2");
     }
 
+    /** From LOV-2003-06-20-45, no. 109: not the law of the line before, and not its §. */
+    @Test
+    void lawLineThatIsNotUnderstoodStillNamesTheLaw() {
+        Announcement a = read("LOV-2000-01-01-1", "! 1. I lov 25. september 1992 nr. 107 skal § 29 lyde:", "§ 29. Tittel", "Tekst.",
+                "! 2. I lov 27. november 1992 nr. 113 om endringer i enkelte lover skal II nr. 2 tredje ledd lyde:", "Ny tekst.",
+                "! § 4 oppheves.");
+        assertAmendments(a, "LOV-1992-09-25-107: replace § 29", "LOV-1992-11-27-113: repeal § 4");
+        assertUnknown(a, "LOV-1992-11-27-113: 2. I lov 27. november 1992 nr. 113 om endringer i enkelte lover skal II nr. 2 tredje ledd lyde: (not understood)");
+        assertTrue(a.unknown.get(0).provisions.isEmpty());
+    }
+
     @Test
     void theLineBeforeGivesTheProvision() {
         assertTexts(changes("! I § 5 gjøres følgende endringer:", "! Annet ledd oppheves.", "! Nytt tredje ledd skal lyde:", "Tre."),

@@ -8,7 +8,7 @@ Endringslover: LOV-2001-06-15-64, LOV-2001-06-15-93, LOV-2001-12-14-98, LOV-2001
 
 Lov om etablering og gjennomføring av psykisk helsevern (psykisk helsevernloven).
 
-IKKE FULLSTENDIG: 35 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2003-06-20-45: Lov om retting av feil m.m. i lovverket. (listed as changed, but no change was read)
   LOV-2009-06-19-74: § 5-6 første ledd annet og tredje punktum skal lyde: (2 places, 1 sentences)
@@ -18,6 +18,7 @@ IKKE FULLSTENDIG: 35 endringer er ikke satt inn:
   LOV-2013-06-14-37: Ny § 4A-6 a skal lyde: (§ 4a-6a wanted, § 4a given)
   LOV-2015-06-19-65: § 4A-11 tredje ledd skal lyde: (no § 4a-11)
   LOV-2015-06-19-65: § 4A-11 femte ledd skal lyde: (no § 4a-11)
+  LOV-2015-06-19-65: § 5-6 tredje ledd skal lyde: (an earlier change of § 5-6 was left out)
   LOV-2015-06-19-65: § 5-6 første ledd annet og tredje punktum skal lyde: (2 places, 1 sentences)
   LOV-2016-05-20-10: § 4-7 a skal lyde: (no § 4-7a)
   LOV-2016-06-10-21: § 4A-4 første ledd første punktum skal lyde: (no § 4a-4)
@@ -36,11 +37,11 @@ IKKE FULLSTENDIG: 35 endringer er ikke satt inn:
   LOV-2025-04-25-13: § 3-3 a fjerde til sjette ledd skal lyde: (§ 3-3a has no ledd 6)
   LOV-2025-04-25-13: Nåværende fjerde og femte ledd blir nye sjuende og åttende ledd. (§ 3-3a has no ledd 6)
   LOV-2025-04-25-13: Nåværende fjerde og femte ledd blir nye sjuende og åttende ledd. (§ 3-3a has no ledd 6)
-  LOV-2025-06-20-67: § 3-3 a fjerde til sjette ledd skal lyde: (§ 3-3a has no ledd 6)
-  LOV-2025-06-20-67: § 3-3 a fjerde til sjette ledd skal lyde: (§ 3-3a has no ledd 6)
-  LOV-2025-06-20-67: § 3-3 a fjerde til sjette ledd skal lyde: (§ 3-3a has no ledd 6)
-  LOV-2025-06-20-67: Nåværende fjerde og femte ledd blir nye sjuende og åttende ledd. (§ 3-3a has no ledd 6)
-  LOV-2025-06-20-67: Nåværende fjerde og femte ledd blir nye sjuende og åttende ledd. (§ 3-3a has no ledd 6)
+  LOV-2025-06-20-67: § 3-3 a fjerde til sjette ledd skal lyde: (an earlier change of § 3-3a was left out)
+  LOV-2025-06-20-67: § 3-3 a fjerde til sjette ledd skal lyde: (an earlier change of § 3-3a was left out)
+  LOV-2025-06-20-67: § 3-3 a fjerde til sjette ledd skal lyde: (an earlier change of § 3-3a was left out)
+  LOV-2025-06-20-67: Nåværende fjerde og femte ledd blir nye sjuende og åttende ledd. (an earlier change of § 3-3a was left out)
+  LOV-2025-06-20-67: Nåværende fjerde og femte ledd blir nye sjuende og åttende ledd. (an earlier change of § 3-3a was left out)
   LOV-2025-06-20-67: Ny § 4-2 a skal lyde: (there is a § 4-2a already)
   LOV-2025-06-20-67: Ny § 4-4 b skal lyde: (there is a § 4-4b already)
   LOV-2025-06-20-67: Ny § 4-8 a skal lyde: (there is a § 4-8a already)
@@ -417,6 +418,7 @@ Kongen gir forskrifter om lovens anvendelse på Svalbard og Jan Mayen og kan fas
 § 8-2. Ikrafttredelse
 Loven her trer i kraft fra den tid Kongen i statsråd bestemmer. Kongen i statsråd kan bestemme at de enkelte bestemmelsene i loven skal tre i kraft til forskjellig tid. Kapittel 5 trer i kraft i henhold til egen lov.
 Fra lovens ikrafttredelse oppheves lov av 28. april 1961 nr. 2 om psykisk helsevern.
+[usikker: LOV-2009-12-18-131]
 
 § 8-3. Endringer i andre lover
 Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover:

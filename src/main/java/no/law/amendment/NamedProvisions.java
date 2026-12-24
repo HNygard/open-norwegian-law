@@ -1,0 +1,94 @@
+package no.law.amendment;
+
+import no.law.text.Provision;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+/** The §§ a text names, also in a line that is not understood: "§§ 10-40 til 10-48 med deloverskrift skal lyde:". */
+final class NamedProvisions {
+    private static final int FLAGS = Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS;
+    private static final String NUMBER = "\\d+(?:\\s?[a-zæøå](?=-\\d))?(?:-\\d+)*(?:\\s?(?!i\\s)[a-zæøå](?!\\w))?";
+    private static final Pattern FIRST = Pattern.compile("§+\\s*(" + NUMBER + ")", FLAGS);
+    private static final Pattern NEXT = Pattern.compile("\\G\\s*(til(?:\\s+og\\s+med)?|[–-]|og|,)\\s*(?:nye?\\s+)?§*\\s*("
+            + NUMBER + "|(?<=\\s)[a-zæøå](?!\\w))", FLAGS);
+
+    /** What may stand after a number in "§§ 7 femte ledd, 14 tredje ledd bokstav a og b og 48". */
+    private static final Pattern INSIDE = Pattern.compile("\\G(?:\\s+[a-zæøå]+(?:(?:,\\s*|\\s+(?:og|til)\\s+)[a-zæøå]+)*\\s+(?:ledd|punktum)"
+            + "|\\s+nr\\.?\\s*\\d+|\\s+bokstav(?:ene|er)?\\s+[a-zæøå](?:(?:,\\s*|\\s+(?:og|til)\\s+)[a-zæøå](?!\\w))*)*", FLAGS);
+
+    /** "§§ 5-9" may be the §§ from 5 to 9 or the one called 5-9. */
+    private static final Pattern OPEN_RANGE = Pattern.compile("§§\\s*(\\d+)-(\\d+)");
+
+    private static final class Span {
+        final String from;
+        final String to;
+
+        Span(String from, String to) {
+            this.from = from;
+            this.to = to;
+        }
+
+        boolean contains(String number) {
+            return number.equals(from) || number.equals(to)
+                    || hyphens(number) == hyphens(from) && hyphens(number) == hyphens(to)
+                    && NumberOrder.PLAIN.compare(from, number) < 0 && NumberOrder.PLAIN.compare(number, to) < 0;
+        }
+
+        private static long hyphens(String number) {
+            return number.chars().filter(c -> c == '-').count();
+        }
+    }
+
+    private final List<Span> spans = new ArrayList<>();
+
+    static NamedProvisions in(String text) {
+        NamedProvisions out = new NamedProvisions();
+        Matcher first = FIRST.matcher(text);
+        int at = 0;
+        while (first.find(at)) {
+            String number = Provision.number(first.group(1));
+            out.add(number);
+            at = first.end();
+            Matcher next = NEXT.matcher(text);
+            Matcher openRange = OPEN_RANGE.matcher(first.group());
+            if (openRange.matches() && !next.find(at)) {
+                out.spans.add(new Span(openRange.group(1), openRange.group(2)));
+            }
+            boolean several = first.group().startsWith("§§");
+            at = several ? afterPlaces(text, at) : at;
+            while (next.find(at)) {
+                String to = Provision.number(next.group(2));
+                if (!Character.isDigit(to.charAt(0))) {
+                    if (Character.isDigit(number.charAt(number.length() - 1))) {
+                        break;
+                    }
+                    to = number.substring(0, number.length() - 1) + to;
+                }
+                out.spans.add(new Span(next.group(1).matches("(?iu)til.*|[–-]") ? number : to, to));
+                number = to;
+                at = several ? afterPlaces(text, next.end()) : next.end();
+            }
+        }
+        return out;
+    }
+
+    private static int afterPlaces(String text, int at) {
+        Matcher inside = INSIDE.matcher(text);
+        return inside.find(at) ? inside.end() : at;
+    }
+
+    void add(String number) {
+        spans.add(new Span(number, number));
+    }
+
+    boolean isEmpty() {
+        return spans.isEmpty();
+    }
+
+    boolean contains(String number) {
+        return spans.stream().anyMatch(s -> s.contains(number));
+    }
+}

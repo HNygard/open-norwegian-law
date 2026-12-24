@@ -2,6 +2,7 @@ package no.law.amendment;
 
 import no.law.amendment.Place.Kind;
 import no.law.text.Block;
+import no.law.text.ClosingParagraphs;
 import no.law.text.Provision;
 import no.law.text.Sentences;
 import no.law.text.Unit;
@@ -107,8 +108,10 @@ final class NewTexts {
             Amendment only = amendments.get(0);
             only.provision = new Provision("§ " + last(only).value, null);
             only.provision.ledd = units(blocks);
+            ClosingParagraphs.join(only.provision.ledd);
             return;
         }
+        provisions.forEach(p -> ClosingParagraphs.join(p.ledd));
         if (!before.isEmpty()) {
             throw new NotUnderstood("text before the first §");
         }
@@ -210,6 +213,10 @@ final class NewTexts {
     /** The text of each bokstav or nr, by its marker. */
     private static List<Unit> items(List<String> values, List<Unit> units) {
         Unit first = units.get(0);
+        if (units.size() == 1 && first.after == null && !first.text.isEmpty()
+                && first.items.stream().map(i -> Provision.number(i.marker)).collect(Collectors.toList()).equals(values)) {
+            return first.items; // "Med bøter straffes den som 1. ..." shows where nr. 1 stands
+        }
         if (units.size() == 1 && !first.items.isEmpty() && first.text.isEmpty() && first.after == null) {
             List<Unit> found = values.stream()
                     .map(v -> first.items.stream().filter(i -> Provision.number(i.marker).equals(v)).findFirst().orElse(null))

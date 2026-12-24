@@ -10,7 +10,7 @@ Lov om telekommunikasjon (teleloven).
 
 OPPHEVET ved LOV-2003-07-04-83
 
-IKKE FULLSTENDIG: 22 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 29 endringer er ikke satt inn:
   LOV-1998-06-26-53: Ny § 2-2 første ledd innledningen skal lyde: (no list to introduce)
   LOV-1998-06-26-53: Ny § 2-2 første ledd bokstav h) skal lyde: (§ 2-2 ledd 1 has no bokstav h)
   LOV-1998-06-26-53: bokstav d) bruker blir ny bokstav b) og skal lyde: (not understood)
@@ -20,6 +20,13 @@ IKKE FULLSTENDIG: 22 endringer er ikke satt inn:
   LOV-1998-06-26-53: Ny bokstav i) skal lyde: (not understood)
   LOV-1998-06-26-53: Ny bokstav j) skal lyde: (not understood)
   LOV-1998-06-26-53: Ny bokstav k) skal lyde: (not understood)
+  LOV-2001-06-15-83: § 1-6 bokstav b, c, g, h, j og k skal lyde: (an earlier change of § 1-6 was left out)
+  LOV-2001-06-15-83: § 1-6 bokstav b, c, g, h, j og k skal lyde: (an earlier change of § 1-6 was left out)
+  LOV-2001-06-15-83: § 1-6 bokstav b, c, g, h, j og k skal lyde: (an earlier change of § 1-6 was left out)
+  LOV-2001-06-15-83: § 1-6 bokstav b, c, g, h, j og k skal lyde: (an earlier change of § 1-6 was left out)
+  LOV-2001-06-15-83: § 1-6 bokstav b, c, g, h, j og k skal lyde: (an earlier change of § 1-6 was left out)
+  LOV-2001-06-15-83: § 1-6 bokstav b, c, g, h, j og k skal lyde: (an earlier change of § 1-6 was left out)
+  LOV-2001-06-15-83: § 2-2 første ledd bokstav f skal lyde: (an earlier change of § 2-2 was left out)
   LOV-2001-06-15-83: § 3-4 første ledd bokstav d, e, g, m og ny bokstav n skal lyde: (§ 3-4 ledd 1 has no bokstav d)
   LOV-2001-06-15-83: § 3-4 første ledd bokstav d, e, g, m og ny bokstav n skal lyde: (§ 3-4 ledd 1 has no bokstav d)
   LOV-2001-06-15-83: § 3-4 første ledd bokstav d, e, g, m og ny bokstav n skal lyde: (§ 3-4 ledd 1 has no bokstav d)
@@ -82,18 +89,19 @@ Kongen, departementet, Statens teleforvaltningsråd og Post- og teletilsynet er 
 § 1-6. Definisjoner
 I denne lov menes med:
   a) telekommunikasjon: overføring av lyd, tekst, bilder eller andre data ved hjelp av lys, radiosignaler eller andre elektromagnetiske signaler i et kommunikasjonssystem for signalbefordring
-  b) sluttbruker: person, foretak, sammenslutning eller offentlig organ som inngår avtale om tilgang til telenett eller teletjeneste til egen bruk eller utlån
-  c) telenett: nett for transport og fordeling av signaler mellom termineringspunkter ved hjelp av elektromagnetiske bølger i fritt rom, kabelforbindelser, radioutstyr, svitsjer eller annet formidlingsutstyr
+  b) teleoperatør: person, foretak, sammenslutning eller myndighet som er gitt en særskilt rett til å anlegge offentlig telenett eller tilby offentlig teletjeneste
+  c) tjenesteleverandør: person, foretak, sammenslutning eller myndighet som tilbyr teletjeneste som ikke er konsesjonspliktig; en teleoperatør regnes som tjenesteleverandør når teleoperatøren tilbyr slik teletjeneste
   d) bruker: person, foretak, sammenslutning eller myndighet som inngår avtale om tilgang til telenett eller teletjeneste til egen bruk eller utlån (sluttbruker), eller for å rette tilbud til andre (tjenesteleverandør)
   e) telenett: nett for transport og fordeling av signaler mellom bestemte termineringspunkter ved hjelp av trådforbindelser, radio, optiske eller andre elektromagnetiske medier
   f) teletjeneste: tilbud i næringsøyemed om formidling av telekommunikasjon helt eller delvis ved hjelp av overføring i telenett, som ikke er kringkasting
-  g) teleterminalutstyr: produkt eller deler av produkt som kan nyttes til telekommunikasjon og som er beregnet for direkte eller indirekte tilknytning til grensesnitt i offentlig telenett
-  h) radioutstyr: produkt eller deler av produkt, som tilsiktet utstråler eller mottar elektromagnetiske bølger overført i fritt rom, med unntak av produkt som bare mottar kringkastingsprogram
+  g) offentlig telenett og offentlig teletjeneste: telenett eller teletjeneste som er tilgjengelig for allmennheten eller beregnet til bruk for allmennheten
+  h) leid samband: utleid kapasitet i telenett som ikke omfatter brukerkontrollert svitsjing, og som ikke er leietakers fremleie av kapasitet (videresalg)
   i) teleutstyr: apparater, terminaler, radioutstyr eller andre tekniske innretninger, herunder programvare, som kan nyttes til telekommunikasjonsformål eller er beregnet for slik bruk. Radioutstyr er innretninger som sender eller på annen måte utstråler signaler (radiosender), samt innretninger som mottar signaler (radiomottaker). Apparater som bare mottar kringkastingsprogram er ikke teleutstyr
-  j) samlokalisering: felles bruk av eiendom i form av lokaler, master, føringsveier for kabler m.m. som nyttes eller vil bli nyttet til plassering av utstyr for telekommunikasjon
-  k) offentlig telefontjeneste: offentlig telefontjeneste som består av direkte formidling og svitsjing av sanntids tale gjennom offentlig svitsjet fast eller mobilnett, slik at sluttbruker ved bruk av fast eller mobilt teleterminalutstyr får mulighet til å kommunisere via et nettermineringspunkt med andre sluttbrukere.
+  j) interne telenett: telenett som er anlagt innenfor grunnmur eller avgrenset geografisk område (husstands- eller bedriftsinterne nett), og som er beregnet på eller kan tilknyttes offentlig telenett
+  k) lukket telenett: telenett som tilhører en person, foretak, sammenslutning eller myndighet, som nyttes i egen virksomhet og som ikke er tilknyttet offentlig telenett eller kan nyttes til signalformidling ut over landets grenser
   l) kringkastingsnett: telenett som bare nyttes til kringkastingsformål. Dette omfatter landsdekkende eller geografisk avgrenset radionett og overføringsnett for kringkasting
   m) radiovirksomhet: enhver etablering og bruk av radioutstyr til utstråling, utsending, overføring eller mottaking av radiosignaler, herunder kringkasting, navigasjon, fjernmåling og fjernstyring og til medisinsk, industrielt eller vitenskapelig bruk eller annen tilsiktet eller utilsiktet virkning av bruk av radioutstyr slik at annet utstyrs eller apparats funksjoner påvirkes. Lysforbindelser i fritt rom brukt til telekommunikasjonsformål kan anses som radiovirksomhet.
+[usikker: LOV-1998-06-26-53, LOV-2001-06-15-83]
 
 Kap. 2 Om konsesjonspliktig virksomhet
 
@@ -111,11 +119,11 @@ Det kan knyttes vilkår til konsesjon etter §§ 2-1 og 2-2. Slike vilkår kan g
   c) bruk av nummer, adresser m.v. i samsvar med nummerplaner
   d) bruk av standarder
   e) beregning av priser og prisfastsetting og krav til regnskapssystem
-  f) krav til leveringsvilkår og unntak fra offentliggjorte vilkår
+  f) krav til abonnementsvilkår og unntak fra offentliggjorte vilkår
   g) tilknytning mellom jordbundet og ikke-jordbundet telenett på nærmere bestemte vilkår
   h) avgifter for tilgang til telenett eller teletjeneste som drives av annen teleoperatør. Kongen kan knytte andre vilkår til konsesjonen.
 Telemyndigheten kan gi forskrifter om konsesjonsvilkår, herunder om vederlaget for tilgang til nett og tjenester som nevnt under bokstav h).
-[usikker: LOV-1998-06-26-53]
+[usikker: LOV-1998-06-26-53, LOV-2001-06-15-83]
 
 § 2-3
 § 2-3. Tilgang til offentlig telenett og offentlig teletjeneste

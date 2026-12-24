@@ -8,8 +8,10 @@ Endringslover: LOV-2015-06-19-65, LOV-2022-06-22-83, LOV-2025-02-28-2
 
 Lov om beskyttelse av mindreårige mot skadelige bildeprogram mv.
 
-IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 3 endringer er ikke satt inn:
   LOV-2015-06-19-65: § 13 annet ledd skal lyde: (1 places, 3 texts)
+  LOV-2025-02-28-2: § 8 andre ledd skal lyde: (an earlier change of § 8 was left out)
+  LOV-2025-02-28-2: § 13 første ledd skal lyde: (an earlier change of § 13 was left out)
 
 Prop.123 L (2013–2014), Innst.65 L (2014–2015), Lovvedtak 16 (2014–2015). Stortingets første og andre gangs behandling hhv. 10. og 15. desember 2014. Fremmet av Kulturdepartementet.
 Endringer i følgende lover:
@@ -75,12 +77,14 @@ Informasjon om bildeprogrammets aldersgrense skal som minimum gjøres tilgjengel
   c) Ved fremvisning ved allmenn sammenkomst skal visnings- og omsetningssted informere om aldersgrensen ved annonsering og billettkjøp.
   d) Ved tilgjengeliggjøring av videogram skal bildeprogramdistributør informere om aldersgrensen ved tydelig merking på forsiden av videogrammets omslag.
 Departementet kan gi forskrift om informasjonsplikt, inkludert om unntak og merking.
+[usikker: LOV-2015-06-19-65]
 
 Kapittel 3 Alderskontroll og andre beskyttelsestiltak
 
 § 8. Plikt til å iverksette beskyttelsestiltak
 Enhver som tilgjengeliggjør bildeprogram, plikter å iverksette egnede tiltak for å beskytte mindreårige mot skadelig og alvorlig skadelig innhold.
-Departementet kan gi forskrift om alderskontroll, andre beskyttelsestiltak og om bruk av personopplysninger som gjelder mindreårige.
+Departementet kan gi forskrift om alderskontroll og andre beskyttelsestiltak.
+[usikker: LOV-2015-06-19-65, LOV-2025-02-28-2]
 
 § 9. Beskyttelsestiltak ved tilgjengeliggjøring i fjernsyn
 Bildeprogram med alvorlig skadelig innhold kan ikke sendes på fjernsyn.
@@ -104,8 +108,9 @@ Tilknyttet materiale skal være tilpasset bildeprogrammets aldersgrense.
 Kapittel 4 Tilsyn og klage mv.
 
 § 13. Tilsyn
-Datatilsynet fører tilsyn med behandlingen av personopplysninger etter § 9 tredje ledd og § 10 tredje ledd. Medietilsynet fører tilsyn med at øvrige bestemmelser gitt i og i medhold av denne lov blir overholdt.
+Medietilsynet fører tilsyn med at bestemmelsene gitt i og i medhold av denne lov blir overholdt.
 Dersom Medietilsynet gjennom sin tilsynsvirksomhet blir kjent med bildeprogram som rammes av straffeloven § 204a, skal forholdet meldes til politiet.
+[usikker: LOV-2015-06-19-65, LOV-2025-02-28-2]
 
 § 14. Oppbevarings- og utleveringsplikt
 Bildeprogramdistributør plikter å oppbevare bildeprogrammet i minst to måneder etter at bildeprogrammet første gang ble vist offentlig eller tilgjengeliggjort på annen måte. Dersom det reises klagesak i medhold av § 16, skal bildeprogrammet oppbevares inntil klagen er avgjort. Bildeprogrammet skal også oppbevares inntil saken er rettskraftig avgjort, dersom det blir gitt melding om at det blir reist søksmål.

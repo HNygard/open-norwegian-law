@@ -43,6 +43,8 @@ What looks like an instruction but is not fully understood, or whose text does n
 - The text is the law as adopted, up to the day given. Each change says when it came into force: a date, `Kongen`
   (decided later by the King), or null when the announcement says more than the rules read.
 - A change that does not fit is left out, with the reason, and the law says `IKKE FULLSTENDIG`. Its § is marked `usikker`.
+- After a left-out change of a §, later edits of its ledd, punktum, bokstav and nr are left out too, until the whole §
+  is written anew: the numbers they use may not be the numbers we have.
 - Not official texts. Not read: corrections, laws announced before the pages in norsk-lovtidend begin, and
   decisions by the King on when a law comes into force.
 

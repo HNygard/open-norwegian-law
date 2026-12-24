@@ -17,13 +17,13 @@ IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2001-06-15-34: § 3 nr. 1 nytt tredje ledd skal lyde: (§ 3 has 2 lists)
   LOV-2001-06-15-34: § 3 nr. 3 skal lyde: (§ 3 has 2 lists)
   LOV-2005-12-21-136: § 10 nr. 5 skal lyde: (§ 10 has 3 lists)
-  LOV-2005-12-21-136: § 19 nr. 4 første punktum skal lyde: (§ 19 has 2 lists)
-  LOV-2005-12-21-136: § 19 nr. 7 skal lyde: (§ 19 has 2 lists)
-  LOV-2007-01-26-3: § 19 nr. 4 første punktum skal lyde: (§ 19 has 2 lists)
-  LOV-2007-01-26-3: § 19 nr. 5 annet ledd annet punktum skal lyde: (§ 19 has 2 lists)
+  LOV-2005-12-21-136: § 19 nr. 4 første punktum skal lyde: (an earlier change of § 19 was left out)
+  LOV-2005-12-21-136: § 19 nr. 7 skal lyde: (an earlier change of § 19 was left out)
+  LOV-2007-01-26-3: § 19 nr. 4 første punktum skal lyde: (an earlier change of § 19 was left out)
+  LOV-2007-01-26-3: § 19 nr. 5 annet ledd annet punktum skal lyde: (an earlier change of § 19 was left out)
   LOV-2009-06-19-74: Ny § 15 a skal lyde: (1 places, no text)
-  LOV-2016-01-22-1: § 13 nr. 6 blir oppheva. (§ 13 has 4 lists)
-  LOV-2016-01-22-1: § 13 nr. 7 blir § 13 nr. 6. (§ 13 has 4 lists)
+  LOV-2016-01-22-1: § 13 nr. 6 blir oppheva. (§ 13 has 3 lists)
+  LOV-2016-01-22-1: § 13 nr. 7 blir § 13 nr. 6. (§ 13 has 3 lists)
 
 Ot.prp.nr.72 (1981–1982), Innst.O.nr.37 (1981–1982) og Besl.O.nr.42 (1981–1982). Odels- og Lagtingsvedtak hhv. 14. og 17. februar 1983. Fremmet av Forbruker- og administrasjonsdepartementet.
 Oppheving av:µ
@@ -101,7 +101,7 @@ Solidaransvaret gjelder ikke når det er åpnet konkurs i bemanningsforetaket.
 § 4. Innstilling.
   1) Kongen kan fastsette regler om hvem som skal gi tilråding om innstilling til utnevning eller konstitusjon.
   2) Når tjenestemann skal tilsettes, gir enten et innstillingsråd eller nærmest foresatte tjenestemyndighet innstilling.
-Det fastsettes ved reglement om det skal være innstillingsråd eller om innstillingsretten skal ligge til nærmest foresatte tjenestemyndighet. I et innstillingsråd skal nærmest foresatte tjenestemyndighet være medlem og det skal bestå av like mange ordinære representanter for tjenestemennene som for administrasjonen. I tillegg skal administrasjonen oppnevne formannen. For øvrig skal det ved reglement gis nærmere regler om sammensetningen og om oppnevning av tjenestemannsrepresentanter.
+     Det fastsettes ved reglement om det skal være innstillingsråd eller om innstillingsretten skal ligge til nærmest foresatte tjenestemyndighet. I et innstillingsråd skal nærmest foresatte tjenestemyndighet være medlem og det skal bestå av like mange ordinære representanter for tjenestemennene som for administrasjonen. I tillegg skal administrasjonen oppnevne formannen. For øvrig skal det ved reglement gis nærmere regler om sammensetningen og om oppnevning av tjenestemannsrepresentanter.
 Der det er tvil, kan vedkommende departement avgjøre hvem som skal regnes som nærmest foresatte tjenestemyndighet og kan bestemme at en annen skal tre i stedet, når særlige grunner taler for det.
   3) Nærmest foresatt tjenestemyndighet som er medlem av et styre eller et tilsettingsråd som har tilsettingsretten, skal ikke gi egen innstilling.
   4) Er det flere kvalifiserte søkere til en stilling, skal vanligvis tre søkere innstilles i den rekkefølge de bør komme i betraktning.
@@ -132,7 +132,7 @@ Annet kapittel. Tjenestens opphør, ordensstraff, avskjed m.m.
 § 7. Opphør av midlertidig tjeneste.
   1) Når en embetsmann er konstituert i embetet og grunnen til at konstitusjonsformen ble nyttet, er falt bort, skal vedkommende pålegges å fratre embetet. Er embetsmannen utnevnt i åremålsstilling, plikter vedkommende å fratre når åremålet er utløpt. Har konstitusjonen eller åremålsstillingen vart mer enn ett år, skal vedkommende ha minst en måneds varsel. Men har embetsmannen vært konstituert av Kongen etter forutgående kunngjøring, kan vedkommende i stedet utnevnes uten ny kunngjøring. Embetsmann utnevnt i åremålsstilling kan ikke utnevnes i embetet uten ny kunngjøring.
   2) Tjenestemann som er tilsatt for et bestemt tidsrom, på åremål eller i utdanningsstilling, fratrer uten oppsigelse når tiden er ute.
-Tjenestemann som er tilsatt som vikar, fratrer uten oppsigelse når stillingens faste innehaver inntrer i stillingen.
+     Tjenestemann som er tilsatt som vikar, fratrer uten oppsigelse når stillingens faste innehaver inntrer i stillingen.
 Har den midlertidige tjenesten vart mer enn ett år, skal tjenestemannen ha minst en måneds varsel.
 Andre midlertidige tjenestemenn sies opp med slike frister som er fastsatt i §§ 8, 9 og 10.
 
@@ -149,7 +149,7 @@ Regler om beregning av tjenestetiden fastsettes ved reglement.
 
 § 10. Oppsigelse etter de første tjenesteår.
   1) Fast tilsatt tjenestemann med mer enn to års sammenhengende tjeneste og midlertidig tjenestemann med mer enn fire års sammenhengende tjeneste kan sies opp med seks måneders frist når stillingen inndras eller arbeidet faller bort.
-Regler om beregning av tjenestetiden fastsettes ved reglement.
+     Regler om beregning av tjenestetiden fastsettes ved reglement.
 Disse regler gjelder ikke åremålsstillinger eller utdanningsstillinger. Ved forskrift kan Kongen fastsette særlige regler for slike stillinger.
   2) Tjenestemann kan videre sies opp med samme frist når vedkommende
        a) på grunn av sykdom er varig uskikket til forsvarlig å utføre sin tjeneste,
@@ -194,10 +194,10 @@ Kan tjenestemannen tilbys ny stilling i samme virksomhet, tilsettes vedkommende 
        a) overtredelse av tjenesteplikter eller unnlatelse av å oppfylle tjenesteplikter,
        b) utilbørlig atferd i eller utenfor tjenesten som skader den aktelse eller tillit som er nødvendig for stillingen.
   2) Som ordensstraff kan embets- eller tjenestemann ilegges skriftlig irettesettelse, eller tap av ansiennitet fra en måned til to år.
-Tjenestemann kan videre som ordensstraff, enten varig eller for en begrenset tid, settes ned i en lavere stilling.
+     Tjenestemann kan videre som ordensstraff, enten varig eller for en begrenset tid, settes ned i en lavere stilling.
 En alminnelig tjenestlig tilrettevisning er ikke ordensstraff.
   3) Ordensstraff føres på rulleblad eller personalkort. Det fastsettes ved reglement når anmerkningen skal slettes.
-Enhver kan forlange utskrift av sitt rulleblad eller personalkort.
+     Enhver kan forlange utskrift av sitt rulleblad eller personalkort.
 
 § 15. Avskjed.
 En embets- eller tjenestemann kan avskjediges når vedkommende:
@@ -222,7 +222,7 @@ Påstand om avskjed etter denne bestemmelsen og om tjenestens tap som straff, ka
   2) Kongen kan gi vedkommende departement fullmakt til å gi embetsmann avskjed etter søknad eller ved nådd aldersgrense, vedta opphør av suspensjon eller konstitusjon eller ilegge ordensstraff. Det samme gjelder tjenestemann som tilsettes av Kongen i statsråd.
   3) Vedtak om at en tjenestemann skal sies opp, ilegges ordensstraff, gis avskjed eller suspenderes, treffes av tilsettingsorganet, medmindre det ved reglement er bestemt at vedtaket skal treffes av et innstillingsråd. Ved reglement kan det videre bestemmes at vedtaket skal treffes av et kollegialt styre eller et sentralt tilsettingsråd om tilsettingsretten ellers er lagt til et lokalt eller regionalt tilsettingsråd.
   4) Dersom saken krever særlig rask avgjørelse, kan vedtak om suspensjon eller overføring til annen tjeneste etter § 16 også treffes av foresatt tjenestemyndighet.
-Vedtaket skal straks meldes fra til den som ellers skulle truffet det og til det departement virksomheten hører under. Vedkommende organ eller departement kan omgjøre vedtaket og kan også treffe vedtak etter § 18 om vilkårene for det foreligger.
+     Vedtaket skal straks meldes fra til den som ellers skulle truffet det og til det departement virksomheten hører under. Vedkommende organ eller departement kan omgjøre vedtaket og kan også treffe vedtak etter § 18 om vilkårene for det foreligger.
 
 § 18. Saksbehandlingsregler.
   1) Før en tjenestemann ilegges ordensstraff, sies opp eller gis avskjed, skal vedkommende – i tillegg til sine rettigheter etter forvaltningsloven – gis høve til å forklare seg muntlig for den myndighet som skal avgjøre saken. Skal Kongen treffe avgjørelsen, kan forklaringen skje for vedkommende departement. Det samme gjelder embetsmann, hvis departementet vil fremme forslag om avskjed eller ordensstraff.

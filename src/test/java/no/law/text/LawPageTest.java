@@ -3,6 +3,7 @@ package no.law.text;
 import org.junit.jupiter.api.Test;
 
 import java.util.Arrays;
+import java.util.List;
 import java.util.stream.Collectors;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -41,6 +42,54 @@ public class LawPageTest {
         assertEquals("Tekst.", law.chapters.get(2).texts.get(0).text);
     }
 
+    /** § 16-2 of LOV-2015-04-10-17: "(3) ... a) ... b) ..." and then a closing sentence of (3). It is not ledd 4. */
+    @Test
+    void paragraphWithoutNumberAfterTheListOfANumberedLedd() {
+        String list = "<table class='listeItem' data-level='1'><tr><td class='listeitemNummer'>a)</td><td>formålet er kontroll</td></tr></table>";
+        String closing = "<p class='morTag_a avsnitt'>Det kan bare skje etter vedtak.</p>";
+        assertEquals(Arrays.asList("1", "2 +"), ledd(numbered(1) + numbered(2) + list + closing));
+        assertEquals(Arrays.asList("1 +", "2"), ledd(numbered(1) + list + closing + numbered(2)));
+        assertEquals(Arrays.asList("1", "null", "3"), ledd(numbered(1) + list + closing + numbered(3)));
+        assertEquals(Arrays.asList("1", "2", "null"), ledd(numbered(1) + numbered(2) + closing));
+        assertEquals(Arrays.asList("1", "null", "null", "2"), ledd(numbered(1) + list + closing + closing + numbered(2)));
+    }
+
+    private static final String LIST = "<table class='listeItem' data-level='1'><tr><td class='listeitemNummer'>a)</td><td>kreditt</td></tr></table>";
+
+    /** § 4-2 of LOV-2024-01-12-1: the text of bokstav b is in two paragraphs, both as far in as the list. */
+    @Test
+    void paragraphInsideAListItem() {
+        Provision provision = law(provision(numbered(1) + LIST + "<p class='morTag_na leftMargin_1 avsnitt'>Valget foretas årlig.</p>" + numbered(2))).provision("5");
+        assertEquals(Arrays.asList("Ledd 1\na) kreditt\nValget foretas årlig.", "Ledd 2"), provision.ledd.stream().map(Unit::allText).collect(Collectors.toList()));
+        assertEquals("Valget foretas årlig.", provision.ledd.get(0).items.get(0).after.text);
+    }
+
+    /** § 9 a in LOV-1994-06-24-40: the sentence goes on after its list. */
+    @Test
+    void sentenceThatGoesOnAfterAList() {
+        assertEquals(Arrays.asList("null +", "null"), ledd("<p class='avsnitt'>Partene kan velge for:</p>" + LIST
+                + "<p class='marg'>såfremt avtalen gjelder for virksomheten.</p><p class='avsnitt'>Når noe annet er avtalt, gjelder det.</p>"));
+        assertEquals(Arrays.asList("null", "null"), ledd("<p class='avsnitt'>Partene kan velge for:</p>" + LIST + "<p class='marg'>Ikke for andre.</p>"));
+    }
+
+    /** § 5 of LOV-2005-05-20-28: "... a) ... b) ..., når handlingene: 1) ... 2) ..." is one ledd. */
+    @Test
+    void listInWhatGoesOnAfterAList() {
+        Provision provision = law(provision("<p class='avsnitt'>Loven gjelder handlinger</p>" + LIST + "<p class='marg'>når handlingene:</p>" + LIST
+                + "<p class='avsnitt'>To.</p>")).provision("5");
+        assertEquals(Arrays.asList("Loven gjelder handlinger\na) kreditt\nnår handlingene:\na) kreditt", "To."),
+                provision.ledd.stream().map(Unit::allText).collect(Collectors.toList()));
+    }
+
+    private static String numbered(int number) {
+        return "<table class='numeral'><tr><td><span class='avsnittNummer'>(" + number + ")</span> Ledd " + number + "</td></tr></table>";
+    }
+
+    /** The number of each ledd, and + when it goes on after its list. */
+    private static List<String> ledd(String content) {
+        return law(provision(content)).provision("5").ledd.stream().map(l -> l.marker + (l.after == null ? "" : " +")).collect(Collectors.toList());
+    }
+
     @Test
     void emptyHeading() {
         StructuredLaw law = law("<div class='kapittel'><h2> </h2>" + provision("<p class='morTag_a'>En.</p>") + "</div>");
@@ -52,5 +101,13 @@ public class LawPageTest {
     void sentences() {
         assertEquals(Arrays.asList("Se nr. 5 og jf. § 3 bokstav a.", "Kongen gir forskrift 13. mai mv. (loven).", "I 2020.", "Slutt"),
                 Sentences.split("Se nr. 5 og jf. § 3 bokstav a. Kongen gir forskrift 13. mai mv. (loven). I 2020. Slutt"));
+    }
+
+    @Test
+    void separateMarkedTitleBeforeFirstLedd() {
+        Provision p = law(provision("<span class=' paragrafTittel '><em>Lønnsopplysninger mv.</em></span>"
+                + "<p class='morTag_a avsnitt'>Den som selv eller gjennom andre</p>")).provision("5");
+        assertEquals("Lønnsopplysninger mv.", p.title);
+        assertEquals(1, p.ledd.size());
     }
 }

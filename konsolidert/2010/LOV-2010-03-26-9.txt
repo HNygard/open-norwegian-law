@@ -8,11 +8,12 @@ Endringslover: LOV-2011-06-24-30, LOV-2013-04-05-12, LOV-2013-06-21-100, LOV-201
 
 Lov om vergemål (vergemålsloven)
 
-IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 6 endringer er ikke satt inn:
   LOV-2013-04-05-12: § 51 annet ledd annet punktum skal lyde: (§ 51 ledd 2 has no punktum 2)
   LOV-2016-04-22-3: 27. I lov 26. mars 2010 nr. 9 om vergemål skal § 5 første ledd lyde: (1 places, 2 texts)
   LOV-2018-06-15-37: 14. I lov 26. mars 2010 nr. 9 om vergemål skal § 36 tredje ledd første punktum lyde: (1 places, 2 texts)
   LOV-2020-12-18-149: § 42 skal lyde: (1 places, no text)
+  LOV-2021-05-07-34: I lov 26. mars 2010 nr. 9 om vergemål skal § 5 første ledd første punktum lyde: (an earlier change of § 5 was left out)
   LOV-2023-03-31-5: § 59 første ledd annet punktum bokstav e skal lyde: (§ 59 ledd 1 punktum 2 has no bokstav e)
 
 Prop.4 L (2009–2010) jf Ot.prp.nr.110 (2008–2009), Innst.154 L (2009–2010), Lovvedtak 36 (2009–2010). Stortingets første og andre gangs behandling hhv. 4. og 11. mars 2010. Fremmet av Justis- og politidepartementet.
@@ -50,9 +51,10 @@ Kapittel 2. Vergemålsmyndigheten
 Fylkesmannen er lokal vergemålsmyndighet. På Svalbard er Sysselmesteren lokal vergemålsmyndighet. Det organ Kongen utpeker, er sentral vergemålsmyndighet.
 
 § 5. Inndeling i distrikter
-Området for hver statsforvalter utgjør et vergemålsdistrikt. Oslo og Akershus er likevel ett distrikt. Svalbard er et eget vergemålsdistrikt.
+Hvert fylke utgjør et vergemålsdistrikt. Oslo og Akershus er likevel ett distrikt. Svalbard er et eget vergemålsdistrikt.
 Fylkesmannen kan i særlige tilfeller bestemme at distriktet skal betjenes av ett eller flere kontorer, og fastsetter området det enkelte kontoret skal ha ansvaret for.
 Kongen kan gi nærmere regler om vergemålsdistriktene og opprettelse av kontorer innenfor det enkelte vergemålsdistrikt.
+[usikker: LOV-2016-04-22-3, LOV-2021-05-07-34]
 
 § 6. Den lokale vergemålsmyndigheten
 Fylkesmannen behandler saker etter loven her i første instans. Fylkesmannen skal føre tilsyn med vergene i sitt område.
@@ -205,6 +207,7 @@ Vergen har plikt til å føre regnskap i den utstrekning dette følger av forskr
 Vergen skal sørge for at de eiendeler som ikke forvaltes av fylkesmannen, holdes i god stand og blir sikret, oppbevart og eventuelt forsikret på en betryggende og sedvanemessig måte.
 Eiendeler som kan gi avkastning, skal drives eller plasseres på en sedvanemessig måte.
 Penger som ikke skal forvaltes av fylkesmannen, skal vergen sette på bankonto i eierens navn. Fylkesmannen kan inngå avtale med finansinstitusjonen om hvor mye vergen til enhver tid har rett til å heve. Vergen kan etter avtale med finansinstitusjonen gis tilgang til alminnelige betalingsinstrumenter knyttet til kontoen til den som er under vergemål.
+[usikker: LOV-2018-06-15-37]
 
 § 37. Vergens disponering av inntekter
 Vergen dekker utgiftene til den som er under vergemål, med de inntekter vedkommende har. Dette gjelder også inntekter av midler som forvaltes av fylkesmannen. Om vergen ved årsskiftet disponerer mer enn det som er fastsatt etter § 49 første ledd, betales det overskytende til fylkesmannen. Fylkesmannen kan samtykke til at en slik innbetaling unnlates.
@@ -241,6 +244,7 @@ Vergen kan på vegne av personen under vergemål begjære uskifte (jf. arveloven
 
 § 42. Avkall og avslag på arv eller gave
 Vergen skal ha fylkesmannens samtykke til å avslå en gave eller gi avkall eller avslag på arv på vegne av den som er under vergemål, med mindre gaven eller arven må anses å ha en ubetydelig verdi.
+[usikker: LOV-2020-12-18-149]
 
 § 43. Disposisjoner knyttet til næringsvirksomhet som er arvet
 Er den som er under vergemål, arving til næringsvirksomhet eller del av slik virksomhet, må vergen ha samtykke av fylkesmannen til på dennes vegne å delta i virksomheten eller å overta aksjer i et aksjeselskap eller allmennaksjeselskap som dannes for å fortsette virksomheten.

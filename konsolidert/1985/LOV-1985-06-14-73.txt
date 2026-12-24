@@ -8,10 +8,13 @@ Endringslover: LOV-1989-06-16-78, LOV-1991-12-20-87, LOV-1992-12-18-141, LOV-199
 
 Lov om tilskot til private grunnskular og private skular som gjev vidaregåande opplæring (privatskulelova).
 
-IKKE FULLSTENDIG: 28 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 32 endringer er ikke satt inn:
   LOV-1989-06-16-78: § 25.1 skal lyda: (not understood)
+  LOV-1991-12-20-87: § 25 nr. 2 siste punktum blir oppheva. (an earlier change of § 25 was left out)
   LOV-1991-12-20-87: I følgjande paragrafar skal ordet «skuledirektøren» endrast til «statens utdanningskontor»: (not understood)
   LOV-1993-06-11-85: § 7 nr. 2 skal lyde: (§ 7 has 2 lists)
+  LOV-1993-06-11-85: § 25 nr. 2 og nr. 6 skal lyde: (an earlier change of § 25 was left out)
+  LOV-1993-06-11-85: § 25 nr. 2 og nr. 6 skal lyde: (an earlier change of § 25 was left out)
   LOV-1993-06-11-85: § 23 første ledd skal lyde: (1 places, 2 texts)
   LOV-1995-08-11-56: § 26 tilskotsregel nr. 1 skal lyde: (not understood)
   LOV-1998-07-17-61: § 26 Tilskotsregel nr. 1 bokstav b skal lyde: (not understood)
@@ -20,6 +23,7 @@ IKKE FULLSTENDIG: 28 endringer er ikke satt inn:
   LOV-1998-07-17-61: § 26 Tilskotsregel nr. 7 andre leddet første punktum skal lyde: (not understood)
   LOV-1998-07-17-61: § 26 Tilskotsregel nr. 8 andre leddet første punktum skal lyde: (not understood)
   LOV-1998-07-17-61: § 26 Tilskotsregel nr. 11 andre punktum skal lyde: (not understood)
+  LOV-1998-12-18-83: § 25 nr. 4 skal lyde: (an earlier change of § 25 was left out)
   LOV-1998-12-18-83: § 26 tilskottsregel nr. 1 skal lyde: (not understood)
   LOV-1998-12-18-83: § 26 tilskottsregel nr. 3 skal lyde: (not understood)
   LOV-1998-12-18-83: § 26 tilskottsregel nr. 4 innleiinga skal lyde: (not understood)
@@ -80,7 +84,7 @@ Kap. 3 Elevane
 
 § 7. Inntak av elevar
   1) Skulane skal ha heile landet som inntaksområde. Dei skal stå opne for alle som fyller vilkåra for inntak i tilsvarande offentlege skular. Dette gjeld og norske skular i utlandet.
-Elevane må fritt kunne velja arbeidsstad/skule når skulegangen er avslutta, med mindre lærekontrakt er underskriven.
+     Elevane må fritt kunne velja arbeidsstad/skule når skulegangen er avslutta, med mindre lærekontrakt er underskriven.
 Departementet kan dispensera frå reglane i første lekken.
   2) Styret fastset inntaksreglement for skulen innanfor den avgrensing som fylgjer av nr. 1. Skuleleiaren avgjer i samsvar med reglementet kven av søkjarane som skal takast inn ved byrjinga av skuleåret. Lærarrådet kan ta inn nye elevar i skuleåret. Melding om inntak av elevar i private grunnskular vert sende til skulestyret i eleven sin heimkommune. Melding om inntak i vidaregåande skular med parallellar i det offentlege skuleverket vert sende til fylkeskulestyret i eleven sitt heimfylke, i andre vidaregåande skular til departementet.
   3) Ved vedtak som gjeld inntak av elevar, gjeld reglane i lov 10. februar 1967 om behandlingsmåten i forvaltningssaker kap. V -VI. Departementet er klagesinstans.
@@ -166,6 +170,7 @@ Det kan gjerast avtale mellom privat barnehage og privat grunnskule om felles sa
 § 23. Skuleutval
 Ved kvar vidaregåande skule skal det vera eit Skuleutval med 7 medlemer. Dette skal setjast saman slik: 2 representantar valde av lærarrådet, 2 representantar valde av elevrådet, 1 representant vald av andre tilsette ved skulen, 1 representant vald av styret for skulen, og skuleleiaren.
 Skuleutvalet vel formann og varaformann for eitt år om gongen. Elevrådsrepresentantane med varamedlemer vert valde for eitt år, dei andre for to skuleår om gongen.
+[usikker: LOV-1993-06-11-85]
 
 § 23 b. Dispensasjonsrege
 Departementet kan, når særlege grunnar tilseier det, gje dispensasjon frå kravet om elevråd (§ 19), foreldreråd (§ 20), samarbeidsutval (§ 22) og Skuleutval (§ 23).
@@ -178,11 +183,12 @@ Kap. 6 Godkjenning og tilskot
 
 § 25. Godkjenning
   1) Ein privat skule som kjem inn under denne lova eller lov 15. mai 1964 om fagskulane i landbruket, jf. § 2, kan etter søknad gjevast offentleg godkjenning med rett til tilskot.
-  2) Vertskommunen og statens utdanningskontor i fylket skal gje fråsegn når det gjeld ein grunnskule. Vertsfylket skal gje fråsegn når det gjeld ein vidaregåande skule.
+  2) Skulestyret i vertskommunen og skuledirektøren i fylket skal gje fråsegn når det gjeld ein grunnskule. Fylkesskulestyret i vertsfylket skal gje fråsegn når det gjeld ein vidaregåande skule. Vedkomande sakkyndige råd skal og uttala seg om skulen.
   3) Vedkomande departement avgjer i kvart einskilde tilfelle om skulen tilfredstiller krava etter denne lova, og om skulen etter ei samla vurdering skal godkjennast med rett til tilskot.
-  4) Departementet kan dra godkjenninga attende dersom vilkåra i denne lova ikkje vert fylte.
+  4) Departementet skal dra godkjenninga attende dersom vilkår i denne lova ikkje vert fylte innan den frist som departementet set.
   5) Departementet gjev kvart år melding til Stortinget om godkjenning av skular.
-  6) Ein skule som søkjer om offentleg godkjenning med rett til tilskot, eller vedkomande kommune eller fylkeskommune kan klage departementet si avgjerd etter denne paragraf inn for Kongen.
+  6) Ein skule som søkjer om offentleg godkjenning med rett til tilskot, eller vedkomande skulestyre eller fylkesskulestyre kan anka departementet si avgjerd etter denne paragraf inn for Kongen.
+[usikker: LOV-1989-06-16-78, LOV-1991-12-20-87, LOV-1993-06-11-85, LOV-1998-12-18-83]
 
 § 26. Offentleg tilskot
 Private skular som er godkjende ifylgje § 25, får etter søknad offentleg tilskot etter reglane i denne paragrafen. Skular som kjem inn under tilskotsreglane 3-6, kan i særlege tilfelle etter søknad få statstilskot til andre utgifter enn dei som er nemde under vedkomande tilskotsregel.
@@ -226,6 +232,7 @@ Tilskotsregel nr. 10:
 Til norske statsborgarar som er elevar ved utanlandske eller internasjonale grunnskular i Noreg eller i utlandet, kan det ytast tilskot etter denne lov til kompletterande undervisning. Til norske statsborgarar som er elevar ved utenlandske eller internasjonale vidaregåande skular i Noreg eller i utlandet, kan det ytast tilskot til delvis dekning av skulepengar. Departementet gjev nærare reglar.
 Tilskotsregel nr. 11:
 Arbeidsgjevardelen av pensjoninnskot for undervisningspersonale i private grunnskular vert betalt av departementet direkte til Statens Pensjonskasse. For private vidaregåande skular som er godkjende i medhald av lov 21. juni 1974 nr. 55 om videregående opplæring, eller som er skipa som eit fagleg/pedagogisk alternativ til slike skular, vert arbeidsgivardelen betalt på same måte som for personalet i den offentlege vidaregåande skulen.
+[usikker: LOV-1995-08-11-56, LOV-1998-07-17-61, LOV-1998-12-18-83, LOV-2000-06-30-63]
 
 § 27. Elevane og dei offentlege tilskota, skulepengar
 Alle offentlege driftstilskot og eigendelar frå elevane skal koma elevane til gode.

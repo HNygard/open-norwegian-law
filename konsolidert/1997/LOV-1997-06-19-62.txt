@@ -8,12 +8,14 @@ Endringslover: LOV-2000-04-14-31, LOV-2001-06-15-38, LOV-2003-05-09-29, LOV-2003
 
 Lov om familievernkontorer.
 
-IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
   LOV-2015-06-19-65: 155. I lov 19. juni 1997 nr. 62 om familievernkontorer skal § 5 annet ledd lyde: (1 places, 2 texts)
+  LOV-2018-06-15-38: 10. I lov 19. juni 1997 nr. 62 om familievernkontorer oppheves § 11 tredje ledd. (a move in § 11 was not understood)
   LOV-2018-06-15-38: Någjeldende fjerde ledd blir nytt tredje ledd. (not understood)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-06-18-97: 9. I lov 19. juni 1997 nr. 62 om familievernkontorer skal § 10 lyde: (1 places, no text)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
+  LOV-2025-06-20-40: § 11 tredje ledd skal lyde: (an earlier change of § 11 was left out)
 
 Ot.prp.nr.6 (1996–1997), Innst.O.nr.70 (1996–1997), Besl.O.nr.92 (1996–1997), Besl.L.nr.3 (1996–1997), Besl.O.nr.122 (1996–1997). Odels- og lagtingsvedtak hhv. 26. mai og 5. juni og 16. og 19. juni 1997. Fremmet av Barne- og familiedepartementet.
 § 1. Familievernkontorenes oppgaver
@@ -46,6 +48,7 @@ I tilfeller der faglig leder ikke er psykiater eller annen lege, og det er ansat
 § 5. Taushetsplikt
 Overtredelse av taushetsplikt etter denne bestemmelsen kan straffes etter straffeloven § 209.
 Overtredelse av taushetsplikt etter denne bestemmelsen kan straffes etter straffeloven § 121.
+[usikker: LOV-2015-06-19-65]
 
 § 5 a
 Den som foretar mekling etter ekteskapsloven § 26 og barneloven §§ 10-2, 12-6, 12-9 og 14-4 har taushetsplikt om det som kommer fram om personlige forhold i forbindelse med oppdraget. §§ 6, 7, 9 og 10 i loven her gjelder tilsvarende.
@@ -77,12 +80,15 @@ Fagpersonellet skal uten hinder av taushetsplikt melde fra til barneverntjeneste
   c) når et barn viser alvorlige atferdsvansker i form av alvorlig eller gjentatt kriminalitet, misbruk av rusmidler eller en annen form for utpreget normløs atferd,
   d) når det er grunn til å tro at et barn blir eller vil bli utnyttet til menneskehandel.
 Fagpersonellet plikter også å gi opplysninger etter pålegg i samsvar med barnevernloven § 6-4.
+[usikker: LOV-2021-06-18-97]
 
 § 11
 § 11. Klientjournal m.m.
 Ansvarlig behandler plikter å føre ordnede opptegninger over sin virksomhet. Det skal føres journal over hver klientenhet; par, familier og enkeltklienter. Helsepersonell som fører journal etter denne bestemmelsen plikter derfor ikke å føre journal for den enkelte klienten etter helsepersonelloven § 39.
-Plikten til å føre journal gjelder ikke ved mekling etter ekteskapsloven § 26 og barneloven §§ 10-2, 12-9 og 14-4.
+Departementet gir forskrifter om hva klientjournalen skal inneholde og hvordan klientjournal skal føres, herunder regler om supplering, retting og sletting samt oppbevaring og videre behandling.
+Klientjournal er ikke konsesjonspliktig etter personopplysningsloven § 33.
 Plikten til å føre journal gjelder ikke ved mekling etter lov om ekteskap § 26 og barneloven § 51.
+[usikker: LOV-2018-06-15-38, LOV-2025-06-20-40]
 
 § 12. Klienters rett til innsyn i journal
 Enhver har rett til innsyn i klientjournal for de opplysninger som direkte bare gjelder ham eller henne. Innsyn utover dette er avhengig av samtykke fra den eller de opplysningene direkte gjelder.

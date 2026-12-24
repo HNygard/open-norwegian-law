@@ -11,13 +11,13 @@ Lov om vern mot smittsomme sykdommer.
 IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
   LOV-2000-06-23-56: Lov om helsemessig og sosial beredskap. (listed as changed, but no change was read)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
-  LOV-2001-12-21-119: § 3-7 fjerde og femte ledd skal lyde: (§ 3-7 has text between its ledd)
-  LOV-2001-12-21-119: § 3-7 fjerde og femte ledd skal lyde: (§ 3-7 has text between its ledd)
   LOV-2005-06-17-90: § 5-9 skal lyde: (1 places, no text)
+  LOV-2011-06-24-29: § 4-10 tredje ledd oppheves. (a move in § 4-10 was not understood)
   LOV-2011-06-24-29: § 4-10 første til tredje ledd skal lyde: (3 places, 2 texts)
   LOV-2011-06-24-29: Nåværende fjerde ledd blir nytt tredje ledd og skal lyde: (1 places, 2 texts)
   LOV-2011-06-24-30: § 7-2 andre ledd bokstav a skal lyde: (a wanted, 1 given)
   LOV-2015-12-18-121: Lov om endringer i helselovgivningen (Nasjonalt klageorgan for helsetjenesten mv.) (listed as changed, but no change was read)
+  LOV-2017-03-03-8: § 4-10 første ledd skal lyde: (an earlier change of § 4-10 was left out)
   LOV-2019-06-21-46: Kapitel 7 tittelen skal lyde: (not understood)
   LOV-2020-03-27-17: Midlertidig lov om forskriftshjemmel for å avhjelpe konsekvenser av utbrudd av Covid-19 mv. (koronaloven) (listed as changed, but no change was read)
   LOV-2020-04-24-34: Lov om endringer i midlertidig lov om forskriftshjemmel for å avhjelpe konsekvenser av utbrudd av Covid-19 mv. (koronaloven) (listed as changed, but no change was read)
@@ -159,9 +159,8 @@ Laboratorier/institusjoner kan likevel utføre kartleggingsundersøkelser ved br
   - bedømme om og i tilfelle hvor godt befolkningen er beskyttet mot en smittsom sykdom som det vaksineres mot,
 og undersøkelsens resultat er av betydning for smittevernarbeidet.
 Laboratorier/institusjoner kan også utføre metodeutprøving ved bruk av tilgjengelig prøvemateriale som nevnt i første ledd uten samtykke fra de som har avgitt prøvene dersom formålet med utprøvingen er å utvikle ny metodikk eller forbedre eksisterende metodikk for påvisning og karakterisering av en smittsom sykdom.
-Statens helsetilsyn kan pålegge et laboratorium eller en institusjon å utføre kartleggingsundersøkelser som nevnt i andre ledd når dette anses påkrevd av hensyn til smittevernet.
-Statens helsetilsyn kan i forskrift gi nærmere bestemmelser om gjennomføringen av undersøkelser etter denne paragraf, og om bruken av resultatene, herunder plikt for laboratorier/institusjoner til å gi melding om analysefunn uten hinder av lovbestemt taushetsplikt.
-[usikker: LOV-2001-12-21-119]
+Sosial- og helsedirektoratet kan pålegge et laboratorium eller en institusjon å utføre kartleggingsundersøkelser som nevnt i andre ledd når dette anses påkrevd av hensyn til smittevernet.
+Departementet kan i forskrift gi nærmere bestemmelser om gjennomføringen av undersøkelser etter denne paragraf, og om bruken av resultatene, herunder plikt for laboratorier/institusjoner til å gi melding om analysefunn uten hinder av lovbestemt taushetsplikt.
 
 § 3-8. Vaksinering og immunisering av befolkningen
 Departementet skal fastlegge et nasjonalt program for vaksinering mot smittsomme sykdommer. Kommunen skal tilby befolkningen dette programmet.
@@ -245,6 +244,7 @@ Ansatte etter første ledd skal uten hinder av lovbestemt taushetsplikt underret
 Mattilsynet skal straks underrette kommunelegen og Folkehelseinstituttet ved mistanke om eller tilfelle av smittsom dyresykdom som kan utgjøre en fare for mennesker eller ved mistanke om smittsom sykdom som formidles til mennesker via næringsmidler.
 I tillegg til pliktene etter første og andre ledd skal politiet etter anmodning bistå med gjennomføringen av tiltak etter §§ 4-1, 4-3, 5-2, 5-3 og 5-4.
 Departementet kan i forskrift fastsette nærmere plikter for andre myndigheter, herunder bestemme hvem som skal betale for utgiftene til bistand.
+[usikker: LOV-2011-06-24-29, LOV-2017-03-03-8]
 
 Kap. 5 Plikter for smittede personer – tvangstiltak
 
@@ -295,6 +295,7 @@ Kopi av hastevedtak skal omgående sendes til smittevernnemnda.
 Smittevernnemndas vedtak kan bringes inn for tingretten etter reglene i tvisteloven kapittel 36. Dette gjelder også hastevedtak etter § 5-8.
 Vedtak om tvungen isolering i sykehus etter § 5-3 kan settes i verk dersom vedtaket bringes inn for tingretten. Vedtak om tvungen legemiddelbehandling etter § 5-3 skal ikke settes i verk dersom vedtaket bringes inn for tingretten.
 Søksmål kan reises av den vedtaket retter seg mot eller vedkommendes nærmeste, av fylkesmannen eller Statens helsetilsyn. En mindreårig kan opptre som part og gjøre partsrettigheter gjeldende dersom vedkommende er fylt 12 år og forstår hva saken gjelder.
+[usikker: LOV-2005-06-17-90]
 
 Kap. 6 Rett til smittevernhjelp m.m.
 
@@ -329,6 +330,7 @@ Kommunelegen skal
   f) utføre alle andre oppgaver som følger av loven eller bestemmelser i medhold av loven, og medvirke til effektive tiltak for å forebygge smittsomme sykdommer og motvirke at de blir overført.
 Departementet kan i forskrift bestemme at kommunelegen også skal ha andre oppgaver, og herunder angi det nærmere innholdet i de enkelte oppgaver.
 Når kommunen har lagt smittevernoppgavene til et interkommunalt organ, jf. § 7-1 sjette ledd, kan kommunestyret delegere kommunelegens myndighet etter denne lov til en eller flere leger ansatt i dette organet.
+[usikker: LOV-2011-06-24-30]
 
 § 7-3
 § 7-3. Det regionale helseforetakets ansvar

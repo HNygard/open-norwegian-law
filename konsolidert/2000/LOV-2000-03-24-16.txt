@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-15-97, LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-200
 
 Lov om foretakspensjon.
 
-IKKE FULLSTENDIG: 48 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
   LOV-2000-12-21-107: § 2-4 første ledd oppheves. (ledd 2 became 2, not 1)
   LOV-2000-12-21-107: § 2-4 nåværende annet ledd blir første ledd og skal lyde: (ledd 2 became 2, not 1)
   LOV-2000-12-21-107: § 2-4 nåværende annet ledd blir første ledd og skal lyde: (ledd 2 became 2, not 1)
@@ -28,35 +28,70 @@ IKKE FULLSTENDIG: 48 endringer er ikke satt inn:
   LOV-2000-12-21-107: Kapittel 5 nytt nr. V skal omfatte § 5-13 og skal lyde: (not understood)
   LOV-2000-12-21-107: Kapittel 9 nytt nr. I skal omfatte §§ 9-2 til 9-5 og skal lyde: (not understood)
   LOV-2000-12-21-107: Kapittel 9 nytt nr. II skal omfatte §§ 9-6 til 9-8 og skal lyde: (not understood)
-  LOV-2001-06-15-40: § 4-2 annet ledd tredje punktum skal lyde: (§ 4-2 ledd 2 has no punktum 3)
-  LOV-2001-06-15-40: § 11-1 første og annet ledd skal lyde: (§ 11-1 has no ledd 2)
-  LOV-2001-06-15-40: § 11-1 første og annet ledd skal lyde: (§ 11-1 has no ledd 2)
+  LOV-2001-06-15-40: § 2-4 første ledd første punktum skal lyde: (an earlier change of § 2-4 was left out)
+  LOV-2001-06-15-40: § 4-2 annet ledd tredje punktum skal lyde: (an earlier change of § 4-2 was left out)
+  LOV-2001-06-15-40: § 11-1 første og annet ledd skal lyde: (an earlier change of § 11-1 was left out)
+  LOV-2001-06-15-40: § 11-1 første og annet ledd skal lyde: (an earlier change of § 11-1 was left out)
   LOV-2001-06-15-41: Kapittel 2 avsnitt II skal lyde: (a change of a whole avsnitt)
   LOV-2001-06-15-41: Kapittel 2 avsnitt I skal omfatte §§ 2-1 til 2-8. Avsnittets tittel skal lyde: (not understood)
   LOV-2001-06-15-41: Ny tittel i § 15-5 skal lyde: (not understood)
-  LOV-2003-06-20-43: § 11-4 annet ledd annet punktum skal lyde: (§ 11-4 has no ledd 2)
+  LOV-2001-12-21-117: § 2-5 annet ledd annet punktum skal lyde: (an earlier change of § 2-5 was left out)
+  LOV-2001-12-21-117: Nåværende annet punktum blir nytt tredje punktum. (an earlier change of § 2-5 was left out)
+  LOV-2001-12-21-117: § 2-8 annet ledd nytt annet og tredje punktum skal lyde: (an earlier change of § 2-8 was left out)
+  LOV-2001-12-21-117: § 2-8 annet ledd nytt annet og tredje punktum skal lyde: (an earlier change of § 2-8 was left out)
+  LOV-2003-06-20-43: § 11-4 annet ledd annet punktum skal lyde: (an earlier change of § 11-4 was left out)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-19-121: Nytt kapittel 8c skal lyde: (there is a § 8c already)
+  LOV-2003-12-19-121: § 4-12 tredje ledd oppheves. (an earlier change of § 4-12 was left out)
+  LOV-2003-12-19-121: § 9-3 nytt femte ledd skal lyde: (an earlier change of § 9-3 was left out)
   LOV-2004-12-10-80: Tittelen skal lyde: (not understood)
-  LOV-2005-06-10-45: I lov 24. mars 2000 nr. 16 om foretakspensjon (foretakspensjonsloven) skal § 9-6 annet ledd annet punktum lyde: (§ 9-6 ledd 2 has no punktum 2)
-  LOV-2006-06-16-30: § 1-2 første ledd bokstav h skal lyde: (§ 1-2 has text between its ledd)
+  LOV-2005-06-10-44: § 2-2 annet ledd første punktum skal lyde: (an earlier change of § 2-2 was left out)
+  LOV-2005-06-10-45: I lov 24. mars 2000 nr. 16 om foretakspensjon (foretakspensjonsloven) skal § 9-6 annet ledd annet punktum lyde: (an earlier change of § 9-6 was left out)
+  LOV-2005-12-21-124: § 2-2 første ledd skal lyde: (an earlier change of § 2-2 was left out)
+  LOV-2005-12-21-124: § 2-2 tredje ledd skal lyde: (an earlier change of § 2-2 was left out)
+  LOV-2006-06-16-30: § 1-2 første ledd bokstav h skal lyde: (an earlier change of § 1-2 was left out)
+  LOV-2007-06-15-28: § 5-10 første ledd skal lyde: (an earlier change of § 5-10 was left out)
+  LOV-2007-06-15-28: § 5-10 nytt tredje ledd skal lyde: (an earlier change of § 5-10 was left out)
+  LOV-2007-06-15-28: Nåværende tredje ledd blir nytt fjerde ledd. (an earlier change of § 5-10 was left out)
   LOV-2007-06-15-28: § 3-7 annet ledd skal lyde: (1 places, 2 texts)
   LOV-2008-06-27-53: Lov om endringer i ekteskapsloven, barnelova, adopsjonsloven, bioteknologiloven mv. (felles ekteskapslov for heterofile og homofile par) (listed as changed, but no change was read)
-  LOV-2010-12-17-83: § 1-2 første ledd bokstav b skal lyde: (§ 1-2 has text between its ledd)
-  LOV-2010-12-17-83: § 1-2 første ledd bokstav m skal lyde: (§ 1-2 has text between its ledd)
-  LOV-2010-12-17-83: § 1-2 annet ledd bokstav c skal lyde: (§ 1-2 has text between its ledd)
+  LOV-2009-06-19-48: § 2-2 første ledd innledningen skal lyde: (an earlier change of § 2-2 was left out)
+  LOV-2009-06-19-48: § 2-2 tredje ledd første punktum skal lyde: (an earlier change of § 2-2 was left out)
+  LOV-2010-12-17-83: § 1-2 første ledd bokstav b skal lyde: (an earlier change of § 1-2 was left out)
+  LOV-2010-12-17-83: § 1-2 første ledd bokstav m skal lyde: (an earlier change of § 1-2 was left out)
+  LOV-2010-12-17-83: § 1-2 annet ledd bokstav c skal lyde: (an earlier change of § 1-2 was left out)
+  LOV-2010-12-17-83: § 2-3 tredje ledd skal lyde: (an earlier change of § 2-3 was left out)
   LOV-2010-12-17-83: § 2-9 annet ledd bokstav b oppheves. Nåværende bokstav c og d blir bokstav b og c. (no § 2-9)
   LOV-2010-12-17-83: § 2-9 annet ledd bokstav b oppheves. Nåværende bokstav c og d blir bokstav b og c. (no § 2-9)
   LOV-2010-12-17-83: § 2-9 annet ledd bokstav b oppheves. Nåværende bokstav c og d blir bokstav b og c. (no § 2-9)
+  LOV-2010-12-17-83: § 4-2 første ledd skal lyde: (an earlier change of § 4-2 was left out)
+  LOV-2010-12-17-83: § 5-3 nytt fjerde ledd skal lyde: (an earlier change of § 5-3 was left out)
+  LOV-2010-12-17-83: § 5-4 annet ledd bokstav b skal lyde: (an earlier change of § 5-4 was left out)
+  LOV-2010-12-17-83: § 5-5 nytt fjerde ledd skal lyde: (an earlier change of § 5-5 was left out)
+  LOV-2010-12-17-83: § 5-6 første ledd bokstav b skal lyde: (an earlier change of § 5-6 was left out)
+  LOV-2010-12-17-83: § 5-7 tredje ledd og nytt fjerde ledd skal lyde: (an earlier change of § 5-7 was left out)
+  LOV-2010-12-17-83: § 5-7 tredje ledd og nytt fjerde ledd skal lyde: (an earlier change of § 5-7 was left out)
   LOV-2010-12-17-83: Kapittel 5 nytt avsnitt II a skal lyde: (1 places, no text)
+  LOV-2012-12-14-84: § 2-3 annet ledd nytt annet punktum skal lyde: (an earlier change of § 2-3 was left out)
+  LOV-2012-12-14-84: § 5-6 annet ledd første punktum skal lyde: (an earlier change of § 5-6 was left out)
   LOV-2012-12-14-84: § 5-7 d tredje ledd nytt annet punktum skal lyde: (no § 5-7d)
-  LOV-2012-12-14-84: § 11-2 nytt femte ledd skal lyde: (§ 11-2 has no ledd 5)
+  LOV-2012-12-14-84: § 11-2 nytt femte ledd skal lyde: (an earlier change of § 11-2 was left out)
   LOV-2013-12-13-106: § 2-9 skal lyde: (no § 2-9)
   LOV-2013-12-13-106: § 2-11 første ledd skal lyde: (no § 2-11)
-  LOV-2016-05-27-14: § 1-2 første ledd bokstav h skal lyde: (§ 1-2 has text between its ledd)
+  LOV-2015-12-04-96: § 2-2 annet ledd første punktum skal lyde: (an earlier change of § 2-2 was left out)
+  LOV-2016-05-27-14: § 1-2 første ledd bokstav h skal lyde: (an earlier change of § 1-2 was left out)
+  LOV-2016-05-27-14: § 2-6 første og annet ledd skal lyde: (an earlier change of § 2-6 was left out)
+  LOV-2016-05-27-14: § 2-6 første og annet ledd skal lyde: (an earlier change of § 2-6 was left out)
   LOV-2016-05-27-14: § 2-6 overskriften skal lyde: (1 places, no text)
+  LOV-2019-12-13-79: I lov 24. mars 2000 nr. 16 om foretakspensjon skal § 2-8 nytt tredje ledd lyde: (an earlier change of § 2-8 was left out)
+  LOV-2019-12-13-79: Nåværende tredje ledd blir nytt fjerde ledd. (an earlier change of § 2-8 was left out)
+  LOV-2020-04-17-20: I lov 24. mars 2000 nr. 16 om foretakspensjon skal § 3-7 nytt fjerde og femte ledd lyde: (an earlier change of § 3-7 was left out)
+  LOV-2020-04-17-20: I lov 24. mars 2000 nr. 16 om foretakspensjon skal § 3-7 nytt fjerde og femte ledd lyde: (an earlier change of § 3-7 was left out)
   LOV-2021-12-22-164: § 4-7 a. nytt sjette ledd skal lyde: (1 places, 2 texts)
-  LOV-2023-06-16-43: § 11-2 femte ledd skal lyde: (§ 11-2 has no ledd 5)
+  LOV-2023-06-16-43: § 4-7 a første ledd tredje punktum skal lyde: (an earlier change of § 4-7a was left out)
+  LOV-2023-06-16-43: § 11-2 femte ledd skal lyde: (an earlier change of § 11-2 was left out)
+  LOV-2026-05-07-16: § 4-7 a femte ledd tredje punktum skal lyde: (an earlier change of § 4-7a was left out)
+  LOV-2026-05-07-16: § 4-7 a syvende ledd skal lyde: (an earlier change of § 4-7a was left out)
 
 Ot.prp.nr.47 (1998–1999), Innst.O.nr.50 (1999–2000) og Besl.O.nr.55 (1999–2000). Odels- og lagtingsvedtak hhv. 24. februar og 7. mars 2000. Fremmet av Finansdepartementet.
 Endringer i følgende lover:
@@ -97,7 +132,7 @@ Når det følger av regelverket, skal arbeidstaker som slutter hos forsikringsta
        1) har felles bolig og felles barn med, eller
        2) lever sammen med i ekteskaps- eller partnerskapslignende forhold når det godtgjøres at forholdet har bestått uavbrutt i de siste fem årene før dødsfallet, og det ikke forelå forhold som ville hindre at lovlig ekteskap eller partnerskap ble inngått.
   g) Forsikrede: Pensjonsordningens medlemmer, deres ektefelle, barn, registrert partner og samboer når de er sikret eller mottar pensjon etter regelverket.
-[usikker: LOV-2006-06-16-30, LOV-2010-12-17-83, LOV-2016-05-27-14]
+[usikker: LOV-2000-12-21-107, LOV-2006-06-16-30, LOV-2010-12-17-83, LOV-2016-05-27-14]
 
 § 1-3. Forskrifter
 (1) Kongen kan fastsette nærmere regler til utfylling og gjennomføring av bestemmelsene i loven her.
@@ -110,36 +145,40 @@ Kapittel 2 Opprettelse av pensjonsordninger
 Et foretak kan opprette pensjonsordning i samsvar med reglene i loven her for å sikre arbeidstakere i foretaket og andre forsikrede pensjonsytelser i tillegg til de ytelser som til enhver tid utbetales i henhold til lov om folketrygd. Regelverket for pensjonsordningen skal i sin helhet være i samsvar med bestemmelsene i loven her med tilhørende forskrifter.
 Pensjonsordningen skal gi rett til alderspensjon utformet enten som ytelsesbasert alderspensjon eller som engangsbetalt alderspensjon. Foretaket skal tegne forsikring som gir rett til premie- eller innskuddsfritak ved uførhet i samsvar med uføregraden etter reglene i § 6-6.
 Pensjonsordningen kan i tillegg til alderspensjon gi rett til uførepensjon etter tjenestepensjonsloven til medlemmer som helt eller delvis mister inntektsevnen. Pensjonsordningen kan også gi rett til pensjon til etterlatt barn, ektefelle, registrert partner og samboer. Det kan opprettes særskilt pensjonsordning for rett til uførepensjon etter tjenestepensjonsloven og særskilt pensjonsordning for rett til pensjoner til etterlatte etter kapittel 7 i loven her.
+[usikker: LOV-2001-06-15-41]
 
 § 2-2. Minstekrav til foretakspensjonsordninger
-Et foretak kan opprette pensjonsordning i henhold til loven her dersom foretaket har:
-  a) minst to personer i foretaket som begge har en arbeidstid og lønn som utgjør 75 prosent eller mer av full stilling,
-  b) minst én arbeidstaker uten eierinteresse i foretaket som har en arbeidstid og lønn i foretaket som utgjør 75 prosent eller mer av full stilling, eller
-  c) personer i foretaket som hver har en arbeidstid og lønn som utgjør 20 prosent eller mer av full stilling, og som til sammen utfører arbeid som tilsvarer minst to årsverk.
-Pensjonsordning kan også opprettes i pensjonskasse som er i samsvar med bestemmelser gitt i eller i medhold av forsikringsvirksomhetsloven. Skal pensjonskassen ha mindre enn 50 medlemmer, skal vedtektene for pensjonskassen inneholde særlige bestemmelser om gjenforsikring av forsikringsrisiko og begrensning av risiko knyttet til kapitalforvaltningen slik at medlemmenes rett til pensjon er betryggende sikret. Kredittilsynet fastsetter nærmere regler om dette.
-Dersom foretaket ved utløpet av et kalenderår ikke oppfyller vilkårene i første ledd, og foretaket heller ikke i løpet av et kalenderår igjen oppfyller vilkårene, skal pensjonsordningen opphøre og avvikles etter reglene i kapittel 15.
+(1) Pensjonsordningen skal omfatte:
+  a) minst to personer i foretaket som begge har en arbeidstid og lønn som utgjør 75 prosent eller mer av full stilling, eller
+  b) minst en arbeidstaker uten eierinteresse i foretaket som har en arbeidstid og lønn i foretaket som utgjør 75 prosent eller mer av full stilling.
+(2) Pensjonsordning kan også opprettes i pensjonskasse som er i samsvar med bestemmelser gitt i eller i medhold av forsikringsvirksomhetsloven. Skal pensjonskassen ha mindre enn 50 medlemmer, skal vedtektene for pensjonskassen inneholde særlige bestemmelser om gjenforsikring av forsikringsrisiko og begrensning av risiko knyttet til kapitalforvaltningen slik at medlemmenes rett til pensjon er betryggende sikret. Kredittilsynet fastsetter nærmere regler om dette.
+(3) Dersom pensjonsordningen etter en periode på seks måneder ikke oppfyller kravene i første eller annet ledd, skal pensjonsordningen opphøre og avvikles etter reglene i kapittel 15. Pensjonsordning i pensjonskasse som skal opphøre, kan videreføres som pensjonsforsikring i samsvar med første ledd.
+[usikker: LOV-2001-06-15-41, LOV-2005-06-10-44, LOV-2005-12-21-124, LOV-2009-06-19-48, LOV-2015-12-04-96]
 
 § 2-3. Pensjonsplan
 (1) Det skal fastsettes en pensjonsplan som angir vilkårene for og omfanget av pensjonsytelsene. Har pensjonsordningen engangsbetalt alderspensjon, skal pensjonsplanen også inneholde en innskuddspremieplan i samsvar med § 5-2 fjerde ledd.
-Ytelser opptjent etter pensjonsplanen skal være garantert av forsikringsselskapet for så vidt annet ikke følger av reglene om kollektivt investeringsvalg i § 11-1 a eller investeringsvalg for det enkelte medlem i § 11-2. For fripolise tilknyttet egen investeringsportefølje gjelder reglene i §§ 4-7 a og 4-7 b.
-Pensjonsplanen skal gjelde for alle arbeidstakere og andre forsikrede som omfattes av pensjonsordningen, med mindre annet følger av loven her med tilhørende forskrift.
+Ytelser opptjent etter pensjonsplanen skal være garantert av forsikringsselskapet for så vidt annet ikke følger av reglene om kollektivt investeringsvalg i § 11-1 a eller investeringsvalg for det enkelte medlem i § 11-2.
+(2) Pensjonsplanen skal gjelde for alle arbeidstakere og andre forsikrede som omfattes av pensjonsordningen, med mindre annet følger av loven her med tilhørende forskrift. Det kan settes som vilkår for utbetaling at de forsikrede framsetter krav om ytelser etter lov om folketrygd.
+[usikker: LOV-2001-06-15-41, LOV-2010-12-17-83, LOV-2012-12-14-84]
 
 § 2-4. Styringsgruppe
-Foretak som har pensjonsordning som omfatter 15 eller flere medlemmer eller har pensjonsordning med kollektivt investeringsvalg etter § 11-1 a, skal opprette en styringsgruppe for pensjonsordningen på minst tre personer.
+(1) Styret i en pensjonskasse forestår forvaltningen og praktiseringen av pensjonsordningen.
 (2) Foretak som har pensjonsforsikring som omfatter 15 eller flere medlemmer skal opprette en styringsgruppe for pensjonsordningen på minst tre personer. Minst en av personene skal velges av og blant medlemmene.
 (3) Styringsgruppen skal uttale seg om saker som gjelder forvaltningen og praktiseringen av pensjonsordningen. Regelverket skal behandles av styringsgruppen før det vedtas eller endres.
-[usikker: LOV-2000-12-21-107]
+[usikker: LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-2001-06-15-41]
 
 § 2-5. Livsforsikringsselskapets plikter
 (1) Et livsforsikringsselskap kan bare tegne «Foretakspensjonsordning med skattefordel» når forsikringsavtalen og pensjonsordningen er i samsvar med loven her med tilhørende forskrifter.
-(2) Livsforsikringsselskapet skal påse at foretaket avgir skriftlig erklæring om at foretaket ikke har opprettet eller er tilsluttet annen pensjonsordning. Oversendelse kan skje ved bruk av elektronisk kommunikasjon dersom det er benyttet en betryggende metode som autentiserer avsender og sikrer kravets innhold. Dersom foretaket har annen pensjonsordning må forsikringsselskapet påse at samtlige pensjonsordninger sett i sammenheng, er i samsvar med loven her med tilhørende forskrifter.
+(2) Livsforsikringsselskapet skal påse at foretaket avgir skriftlig erklæring om at foretaket ikke har opprettet eller er tilsluttet annen pensjonsordning. Dersom foretaket har annen pensjonsordning må forsikringsselskapet påse at samtlige pensjonsordninger sett i sammenheng, er i samsvar med loven her med tilhørende forskrifter.
 (3) Bestemmelsene i første og annet ledd gjelder så langt de passer for pensjonskasser.
+[usikker: LOV-2001-06-15-41, LOV-2001-12-21-117]
 
 § 2-6. Ligningsforhold
-Det skal fremgå av regelverket for pensjonsordningen, premiekvitteringer og meldinger til skattemyndighetene at dokumentene gjelder foretakspensjonsordning etter loven her.
-Premiekvitteringer og meldinger til skattemyndighetene skal inneholde spesifiserte opplysninger om de innbetalinger som foretaket har foretatt av årets premie, tilskudd til premiefond og tilskudd til pensjonistenes overskuddsfond.
+(1) Det skal fremgå av regelverket for pensjonsordningen, premiekvitteringer og meldinger til ligningsmyndighetene at dokumentene gjelder foretakspensjonsordning etter loven her.
+(2) Premiekvitteringer og meldinger til ligningsmyndighetene skal inneholde spesifiserte opplysninger om de innbetalinger som foretaket har foretatt av årets premie, tilskudd til premiefond og tilskudd til pensjonistenes overskuddsfond.
 (3) Er årets premie betalt ved overføring fra premiefondet, skal dette angis særskilt. Tilsvarende gjelder ved tilbakeføring av premiefondsmidler til foretaket.
 (4) Forsikringsselskapet, pensjonskassen og foretaket er ansvarlig for at opplysninger som nevnt i denne bestemmelsen er riktige. Det samme gjelder institusjon som forvalter premiefond.
+[usikker: LOV-2001-06-15-41, LOV-2016-05-27-14]
 
 § 2-7. Tilsyn
 (1) Kredittilsynet fører tilsyn med foretakspensjonsordninger.
@@ -147,13 +186,14 @@ Premiekvitteringer og meldinger til skattemyndighetene skal inneholde spesifiser
 (3) Finner Kredittilsynet at en beregning eller fordeling av midler er foretatt i strid med gjeldende regler, kan Kredittilsynet kreve at beregningen eller fordelingen endres innen en fastsatt frist.
 (4) Dersom frist gitt i medhold av annet og tredje ledd ikke overholdes, kan Kredittilsynet gi nærmere retningslinjer for virksomheten, oppnevne nytt styre eller styringsgruppe for pensjonsordningen, eller bestemme at pensjonsordningen skal opphøre og avvikles etter bestemmelsene i kapittel 15.
 (5) Bestemmer Kredittilsynet at pensjonsordningen skal opphøre, skal tilsynet gi melding om vedtaket til Skattedirektoratet.
+[usikker: LOV-2001-06-15-41]
 
 § 2-8
 § 2-8. Informasjon til arbeidstakerne
-(1) Foretaket skal gi arbeidstakerne en skriftlig oversikt over regelverket for pensjonsordningen. Krav om skriftlighet i eller i medhold av loven her er ikke til hinder for bruk av elektronisk kommunikasjon. Opplysninger som har betydning for arbeidstakers pensjonsrettigheter kan likevel bare gis ved bruk av elektronisk kommunikasjon dersom den enkelte arbeidstaker har gitt uttrykkelig samtykke til dette. Det skal legges vekt på å gi arbeidstakerne et godt bilde av medlemmenes rettigheter, premiene og hvilken alderspensjon disse kan ventes å gi. Tilsvarende gjelder opplysninger om forsikring som vil gi uføreytelser eller ytelser til etterlatte.
-Foretaket skal på anmodning fra en arbeidstaker gi informasjon om vilkårene for opptjening av rett til pensjon, hvilken betydning det har for pensjonsrettighetene å avslutte arbeidsforholdet, verdien av de opptjente pensjonsrettigheter og vilkårene for forvaltning og regulering av opptjente pensjonsrettigheter.
+(1) Foretaket skal gi arbeidstakerne en skriftlig oversikt over regelverket for pensjonsordningen. Det skal legges vekt på å gi arbeidstakerne et godt bilde av medlemmenes rettigheter, premiene og hvilken alderspensjon disse kan ventes å gi. Tilsvarende gjelder opplysninger om forsikring som vil gi uføreytelser eller ytelser til etterlatte.
 (2) Foretaket skal gi arbeidstakerne skriftlig opplysning om endringer i regelverket av betydning.
 (3) Kongen kan fastsette regler om hvilken informasjon som skal gis fra institusjon eller foretak i tilknytning til ordningen.
+[usikker: LOV-2001-06-15-41, LOV-2001-12-21-117, LOV-2019-12-13-79]
 
 III. Kombinerte pensjonsordninger
 
@@ -208,8 +248,7 @@ Nåværende §§ 3-7 til 3-11 blir nye §§ 3-6 til 3-10.
   a) særlige regler om opptjening av pensjon mens permisjonen varer, eller
   b) at medlemskapet skal opphøre fra permisjonstidspunktet.
 (3) Regelverket kan fastsette at arbeidstakere som er permitterte som følge av driftsinnskrenkninger m.v. skal være medlemmer av pensjonsordningen.
-Foretak som ikke har bestemmelser i regelverket som nevnt i tredje ledd, kan beslutte at arbeidstakere likevel skal være medlem av pensjonsordningen under permitteringen. Foretaket har ikke plikt til å betale premie for pensjonssparing, forsikring som gir rett til premiefritak ved uførhet, eller eventuelle uføre- og etterlatteforsikringer for de permitterte arbeidstakerne.
-Adgangen til å beholde medlemskap under permittering som nevnt i fjerde ledd, gjelder så lenge arbeidstaker er lovlig permittert fra foretaket. Arbeidstaker som blir sykemeldt under permittering og fortsatt er sykemeldt når permitteringsperioden avsluttes, skal likevel beholde medlemskapet i pensjonsordningen frem til vedkommende gjeninntrer i arbeidsforholdet eller arbeidsforholdet opphører. Arbeidstakeren skal beholde medlemskapet i pensjonsordningen under permittering selv om arbeidstakeren meldes inn i ny pensjonsordning hos annen arbeidsgiver.
+[usikker: LOV-2007-06-15-28, LOV-2020-04-17-20]
 
 § 3-8. Arbeidstakere som ikke er arbeidsføre
 En arbeidstaker skal tas opp som medlem av pensjonsordningen etter bestemmelsene i §§ 3-3 til 3-7 selv om arbeidstakeren ved ansettelsen har mindre enn 10 år igjen til opptjeningsalderen etter § 4-1.
@@ -242,10 +281,10 @@ Kongen kan fastsette lavere opptjeningsalder enn 67 år for stillinger som:
   b) krever at de ansatte har særlige fysiske eller psykiske egenskaper for at arbeidet skal bli tilfredsstillende utført på forsvarlig måte.
 
 § 4-2
-Opptjent ytelsesbasert alderspensjon for et medlem skal til enhver tid utgjøre en så stor del av full alderspensjon for medlemmet i henhold til pensjonsplanen, som medlemmets pensjonsgivende tjenestetid fra medlemmet er opptatt i pensjonsordningen og til beregningstidspunktet utgjør i forhold til den tjenestetid ved nådd opptjeningsalder som kreves for rett til full pensjon (lineær opptjening). Den pensjonsgivende tjenestetiden som kreves for at et medlem skal ha rett til full alderspensjon, beregnes for det enkelte medlem og utgjør tiden fra medlemmet er opptatt i pensjonsordningen og til medlemmet vil nå den opptjeningsalder som er fastsatt i regelverket, likevel slik at det i alle tilfelle skal kreves en tjenestetid ved nådd opptjeningsalder som minst tilsvarer kravet til tjenestetid fastsatt i regelverket etter § 4-3 første ledd.
+§ 4-2. Opptjent pensjon
 (1) Opptjent ytelsesbasert pensjon for et medlem skal til enhver tid utgjøre en så stor del av full pensjon for medlemmet i henhold til pensjonsplanen, som den pensjonsgivende tjenestetid utgjør i forhold til den tjenestetid som kreves for rett til full pensjon (lineær opptjening). Tjenestetiden som kreves for rett til full pensjon er tiden fra opptak i ordningen fram til pensjonsalderen, men ikke mindre enn tiden som følger av § 4-3 første ledd.
 (2) Har pensjonsordningen engangsbetalt alderspensjon, skal opptjent pensjon til enhver tid utgjøre summen av de rettigheter til pensjon som medlemmet har ervervet i samsvar med regelverket og beregningsgrunnlaget for pensjonsordningen. Avkastning i tillegg til midler tilført etter beregningsgrunnlaget skal hvert år benyttes som engangspremie for forhøyelse av opptjent pensjon. Har medlemmet egen pensjonskonto etter § 11-2, skal opptjent pensjon likevel ikke overstige den rett til pensjon som etter beregningsgrunnlaget for pensjonsordningen motsvarer det beløp som til enhver tid framgår av pensjonskontoen.
-[usikker: LOV-2000-12-21-107, LOV-2001-06-15-40]
+[usikker: LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-2010-12-17-83]
 
 § 4-3. Krav til tjenestetid
 I regelverket skal det kreves en tjenestetid i foretaket på minst 30 år ved den opptjeningsalder som er fastsatt etter § 4-1, men ikke mer enn 40 år, for å ha rett til fulle pensjonsytelser.
@@ -260,11 +299,13 @@ Dersom lønnen til en arbeidstaker blir satt ned som følge av skifte av stillin
   b) tjenestetiden før endringstidspunktet skal medregnes ved beregning av pensjonen, og
   c) det skal utstedes fripolise etter reglene i §§ 4-7 til 4-9 som sikrer arbeidstakerens rett til den del av opptjent pensjon på endringstidspunktet som overstiger den pensjon som da ville vært opptjent om lønnen etter bokstav a legges til grunn ved beregningen.
 Dersom en arbeidstaker skifter stilling i foretaket og dette fører til endring av opptjeningsalderen, skal opptjent pensjon beregnes særskilt for den tjenestetid arbeidstakeren har i hver av stillingene. I regelverket kan det likevel fastsettes at opptjent pensjon skal beregnes ut fra samlet tjenestetid i foretaket og opptjeningsalderen i den nye stillingen.
+[usikker: LOV-2000-12-21-107]
 
 § 4-5. Medlem som har nådd opptjeningsalderen
 Opptjening av ytelsesbasert foretakspensjon opphører når arbeidstakere har fylt 75 år.
 Medlem som ved nådd opptjeningsalder ikke har opptjent full pensjon etter § 4-2 første ledd annet punktum, og som fortsatt har stilling i foretaket, skal godskrives etterfølgende tjenestetid. Ved beregningen av pensjonsopptjening etter nådd opptjeningsalder skal det ses bort fra endringer i lønn og beregnet folketrygd for medlemmet etter nådd opptjeningsalder. For øvrig gjelder bestemmelsene i § 4-4 tilsvarende.
 For medlem som har opptjent rett til full pensjon, og som fortsatt har stilling i foretaket, gjelder § 3-9 annet ledd tilsvarende.
+[usikker: LOV-2000-12-21-107]
 
 II Opphør av medlemskap. Fripolise
 
@@ -278,18 +319,19 @@ Når et medlem slutter i foretaket med rett til opptjent pensjon, skal pensjonsi
 (2) Fripolise i henhold til foretakspensjonsforsikring skal utstedes av livsforsikringsselskapet som har tegnet forsikringen. Er pensjonsordningen i en pensjonskasse, utstedes fripolise etter reglene i § 4-8. Fripolise kan utstedes elektronisk dersom arbeidstakeren uttrykkelig godtar dette.
 
 § 4-7 a. Fripolise med investeringsvalg
-Ved utstedelse av fripolise kan fripoliseinnehaveren og pensjonsinnretningen avtale at midler som angitt i tredje punktum skal forvaltes som en egen investeringsportefølje tilordnet fripolisen. Avtalen skal angi hvordan porteføljen skal settes sammen og hvilken adgang fripoliseinnehaveren har til å endre sammensetningen. En slik avtale kan bare omfatte midler tilsvarende premiereserven knyttet til alderspensjon med tilhørende bufferfond og administrasjonsreserve knyttet til fripolisen.
+Ved utstedelse av fripolise kan fripoliseinnehaveren og pensjonsinnretningen avtale at midler som angitt i tredje punktum skal forvaltes som en egen investeringsportefølje tilordnet fripolisen. Avtalen skal angi hvordan porteføljen skal settes sammen og hvilken adgang fripoliseinnehaveren har til å endre sammensetningen. En slik avtale kan bare omfatte midler tilsvarende premiereserven knyttet til alderspensjon med tilhørende tilleggsavsetninger og administrasjonsreserve knyttet til fripolisen.
 Avtale etter første ledd kan også omfatte kompensasjon fra pensjonsinnretningen til fripoliseinnehaveren for bortfall av rentegarantien. Kompensasjonen skal reflektere verdien av rentegarantien på avtaletidspunktet, basert på realistiske forutsetninger om fremtidig renteutvikling. Kompensasjonen skal tilføres investeringsporteføljen tilknyttet fripoliseinnehaveren.
 Fripolisekontoen skal tilordnes avkastningen av investeringsporteføljen. Fripoliseinnehaveren bærer risikoen for at verdien av investeringsporteføljen blir redusert, hvis ikke noe annet er fastsatt i avtale med pensjonsinnretningen.
 Pensjonsinnretningen kan kreve vederlag for administrasjon og forvaltning av fripolisen, for fripoliseinnehaverens bruk av rett til å endre investeringsporteføljen, samt for eventuell avkastningsgaranti knyttet til fripolisen. Kongen kan gi nærmere regler i forskrift om vederlag knyttet til fripolisen og om dekning av vederlag ved belastning av fripolisekontoen.
-Ved uttak av alderspensjon gjelder reglene i §§ 5-7 a til 5-7 d. Årlig alderspensjon beregnes med utgangspunkt i investeringsporteføljens verdi på uttakstidspunktet. Midlene knyttet til fripolisen skal på uttakstidspunktet overføres til alminnelig forvaltning i kollektivporteføljen, med mindre fripoliseinnehaveren krever at midlene knyttet til fripolisen fortsatt skal forvaltes som egen investeringsportefølje. Midlene knyttet til fripolisen skal på uttakstidspunktet fortsatt forvaltes som egen investeringsportefølje, med mindre fripoliseinnehaveren krever at midlene knyttet til fripolisen overføres til alminnelig forvaltning i kollektivporteføljen. Kongen kan gi nærmere regler om beregning og utbetaling av årlig alderspensjon fra fripolisen i forskrift.
+Ved uttak av alderspensjon gjelder reglene i §§ 5-7 a til 5-7 d. Årlig alderspensjon beregnes med utgangspunkt i investeringsporteføljens verdi på uttakstidspunktet. Midlene knyttet til fripolisen skal på uttakstidspunktet overføres til alminnelig forvaltning i kollektivporteføljen, med mindre fripoliseinnehaveren krever at midlene knyttet til fripolisen fortsatt skal forvaltes som egen investeringsportefølje. Hvis fripolisen fortsatt skal forvaltes som egen investeringsportefølje, skal årlig alderspensjon beregnes ut fra investeringsporteføljens verdi ved hver utbetaling. Kongen kan gi nærmere regler om beregning og utbetaling av årlig alderspensjon fra fripolisen i forskrift.
 Før det inngås avtale om utstedelse av fripolise tilordnet egen investeringsportefølje, skal pensjonsinnretningen skriftlig opplyse fripoliseinnehaveren om at:
   a) investeringsporteføljen tilordnet fripolisen vil bli forvaltet for fripoliseinnehaverens regning og risiko,
   b) pensjonsytelsene bestemmes ut fra verdien av porteføljen på tidspunktet for uttak av pensjon,
   c) pensjonsinnretningens ansvar for avkastningsresultatet og verdiutviklingen over tid bortfaller med mindre annet er avtalt, og at
   d) pensjonsinnretningen har rett til vederlag som nevnt i tredje ledd.
-Pensjonsinnretningen har plikt til å kartlegge fripoliseinnehaverens behov og ønske om risiko. Pensjonsinnretningen skal opplyse både om eventuelle forhold som taler for at en avtale om forvaltning av fripolisen i en egen investeringsportefølje vil være i fripoliseinnehaverens interesse, og om eventuelle forhold som taler mot. Før det inngås avtale om utstedelse av fripolise tilordnet en egen investeringsportefølje, skal pensjonsinnretningen gi fripoliseinnehaveren råd om sammensetningen av investeringsporteføljen. Når fripoliseinnehaveren har nådd en alder med få år igjen til uttak av pensjon, skal pensjonsinnretningen informere om risikoreduserende tiltak. En skriftlig sammenfatning av de opplysninger og råd som pensjonsinnretningen gir etter leddet her, skal sendes fripoliseinnehaveren. Kongen kan gi nærmere regler om pliktig informasjon og rådgivning i forskrift.
+For hvert forhold det opplyses om etter bokstav a til d skal det samtidig opplyses skriftlig om hvilke vilkår som gjelder for en fripolise som undergis alminnelig forvaltning.
 Pensjonsinnretningen har plikt til å kartlegge fripoliseinnehaverens behov og ønske om risiko og til å opplyse om eventuelle forhold som tilsier at en avtale om forvaltning av fripolisen i en egen investeringsportefølje ikke vil være i fripoliseinnehaverens interesse. Før det inngås avtale om utstedelse av fripolise tilordnet en egen investeringsportefølje, skal pensjonsinnretningen i alle tilfelle gi fripoliseinnehaveren råd om sammensetningen av investeringsporteføljen tilpasset blant annet gjenstående tid til uttak av alderspensjon og størrelsen av midlene knyttet til fripolisen. Når fripoliseinnehaveren har nådd en alder med få år igjen til uttak av pensjon, skal pensjonsinnretningen gi råd om risikoreduserende tiltak. En skriftlig sammenfatning av de opplysninger og råd som pensjonsinnretningen gir etter leddet her, skal sendes fripoliseinnehaveren. Kongen kan gi nærmere regler om pliktig informasjon og rådgivning i forskrift.
+[usikker: LOV-2021-12-22-164, LOV-2023-06-16-43, LOV-2026-05-07-16]
 
 § 4-7 b. Investeringsvalg knyttet til utstedte fripoliser
 Er det utstedt fripolise med kontraktsfastsatte ytelser, kan fripoliseinnehaveren og pensjonsinnretningen avtale at midler som angitt i tredje punktum skal forvaltes som en egen investeringsportefølje tilordnet fripolisen. Avtalen skal angi hvordan porteføljen skal settes sammen og hvilken adgang fripoliseinnehaveren har til å endre sammensetningen. En slik avtale kan bare omfatte midler tilsvarende premiereserven knyttet til alderspensjon med tilhørende bufferfond og administrasjonsreserve knyttet til fripolisen.
@@ -319,7 +361,8 @@ I regelverket for en pensjonsordning som har regler om medregning, skal det fast
 § 4-12. Regler for medregning
 (1) Ved medregning av tjenestetid for medlemskap i annen pensjonsordning skal tillegget i tjenestetid settes lik tjenestetiden i den tidligere ordningen dersom premiereserven for den pensjon som er opptjent der, er minst like stor som premiereserven ville være i den nye ordningen etter like lang opptjeningstid. Ved beregningen av premiereserven i den nye ordningen legges de ytelser som gjelder for arbeidstakeren ved opptaket i den nye ordningen til grunn. Er premiereserven fra den tidligere ordningen mindre, avkortes tillegget i tjenestetid slik at det svarer til den overførte premiereserve.
 (2) Fradraget i pensjonsytelsene settes lik de pensjonsytelser som vil tilsvare premiereserven fra den tidligere ordningen, men ikke mer enn de ytelser i den nye ordningen som svarer til den tidligere tjenestetid.
-[usikker: LOV-2000-12-21-107]
+(3) Foretaket kan likevel beslutte at ved medregning av tjenestetid for medlemskap i annen pensjonsordning skal tillegget i tjenestetid settes lik tjenestetiden i den tidligere ordningen, og fradraget i pensjonsytelsene lik de pensjonsytelser som vil tilsvare premiereserven fra den tidligere ordningen.
+[usikker: LOV-2000-12-21-107, LOV-2003-12-19-121]
 
 § 4-13. Overføring av premiereserve
 (1) Midler som overstiger den premiereserve som etter § 4-12 medgår for å sikre full medregning av tidligere tjenestetid, herunder midler knyttet til rett til ytelser som ikke kan videreføres i pensjonsordningen, skal sikres ved fripolise etter § 5-9 annet ledd.
@@ -361,15 +404,16 @@ Endring i lønn som følge av særskilt avtale eller av den alminnelige lønnsut
 (1) I pensjonsplanen skal ytelsene fastsettes slik at forholdet mellom de enkelte medlemmers samlede pensjonsytelser fra pensjonsordningen og beregnet folketrygd blir rimelig ut fra lønn og tjenestetid i foretaket. Det kan likevel fastsettes at alle medlemmer uten hensyn til lønn skal ha rett til en minsteytelse på inntil grunnbeløpet i folketrygden opptjent forholdsmessig etter tjenestetiden.
 (2) De samlede pensjonsytelser fra pensjonsordningen og beregnet folketrygd skal ikke utgjøre en større prosentdel av lønnen for medlemmer med høyere lønn enn for medlemmer med lavere lønn.
 (3) For medlemmer som omfattes av andre pensjonsordninger som foretaket har betalt eller betaler premie til, skal ytelser fra slike ordninger også inngå ved beregningen av de samlede pensjonsytelser.
-Ved beregningen av ytelsene fra folketrygden gjelder reglene i § 5-5.
+[usikker: LOV-2000-12-21-107, LOV-2010-12-17-83]
 
 § 5-4. Beregning av lønn
 (1) Ved beregning av pensjonsytelsene skal som et medlems lønn regnes den lønn som medlemmet mottar fra foretaket.
 (2) Regelverket kan fastsette at:
   a) det skal ses bort fra godtgjørelse for overtid, skattepliktige naturalytelser og utgiftsgodtgjørelser eller andre varierende eller midlertidige tillegg,
-  b) siste års lønn, eller gjennomsnittet av de to eller tre siste års lønn før medlemmet starter uttak av alderspensjon, skal legges til grunn,
+  b) siste års lønn, eller gjennomsnittet av de to eller tre siste års lønn før pensjonsalderen oppnås, skal legges til grunn,
   c) det skal benyttes et normert lønnsgrunnlag for en eller flere grupper av medlemmer, med mindre dette gir et vesentlig annet resultat enn om det enkelte medlems lønn ble lagt til grunn,
   d) det skal ses bort fra en andel av lønn etter første ledd. Andelen skal ikke overstige 10 prosent av lønn. Hvis regelverket inneholder denne bestemmelse, kan det ikke inneholde regler etter bokstav a.
+[usikker: LOV-2000-12-21-107, LOV-2010-12-17-83]
 
 § 5-5. Beregnet folketrygd
 (1) Forutsetter pensjonsplanen at pensjonsytelsene for de enkelte medlemmer skal utgjøre et beløp fastsatt ut fra lønn og beregnet folketrygd, skal folketrygdens ytelser beregnes etter følgende regler:
@@ -378,14 +422,15 @@ Ved beregningen av ytelsene fra folketrygden gjelder reglene i § 5-5.
   c) senere endringer i folketrygdens regelverk skal være uten betydning for rett til opptjent pensjon.
 (2) I regelverket kan det fastsettes at arbeidstakere som på grunn av alder ikke har rett til full tilleggspensjon etter folketrygden, skal gis et tillegg til pensjonsytelsen som tilsvarer den manglende tilleggspensjon etter folketrygden.
 (3) Skal det ved fastsettelse av pensjonsytelsen tas hensyn til deltidsansettelse, beregnes ytelsen fra folketrygden på grunnlag av lønn i full stilling og reduseres forholdsmessig på samme måte som ved beregningen av pensjonsgrunnlaget for deltidsstilling.
-Ved beregningen av ytelsene fra folketrygden i samsvar med bestemmelsene i første til tredje ledd skal det regelverk som gjaldt for folketrygdloven kapittel 19 pr. 31. desember 2010 legges til grunn. Som folketrygdens grunnbeløp benyttes likevel det til enhver tid gjeldende grunnbeløp i folketrygden.
+[usikker: LOV-2000-12-21-107, LOV-2010-12-17-83]
 
 § 5-6. Særlige regler om beregning av pensjonsytelser
 (1) I regelverket kan det fastsettes at:
   a) det ved endringer i lønn som går ut over den alminnelige lønnsutvikling i foretaket, ikke skal tas hensyn til tidligere tjenestetid,
-  b) pensjonsgrunnlaget de siste 10 år før et medlem når opptjeningsalderen, bare skal reguleres etter den alminnelige lønnsutvikling i foretaket,
+  b) pensjonsgrunnlaget de siste ti år før et medlem når pensjonsalderen, bare skal reguleres etter den alminnelige lønnsutvikling i foretaket,
   c) grupper av arbeidstakere som etter reglene i kapittel 3 ikke har rett til medlemskap i pensjonsordningen, skal ha lavere ytelser enn andre medlemmer.
-For livsvarige ytelser kan regelverket fastsette at pensjonens løpetid skal settes ned til det antall hele år som er nødvendig for at årlig pensjon kommer opp på et nivå tilsvarende om lag 30 prosent av folketrygdens grunnbeløp. Forsikringsteknisk kontantverdi av pensjonen skal være den samme før og etter omregningen.
+(2) Regelverket kan fastsette at pensjonens løpetid skal settes ned til det antall hele år som er nødvendig for at årlig pensjon kommer opp på et nivå tilsvarende omlag 20 prosent av folketrygdens grunnbeløp. Forsikringsteknisk kontantverdi av pensjonen skal være den samme før og etter omregningen.
+[usikker: LOV-2000-12-21-107, LOV-2010-12-17-83, LOV-2012-12-14-84]
 
 § 5-7. Grense for samlede pensjonsytelser
 (1) Pensjonsytelsene skal fastsettes slik at de samlede pensjonsytelser fra pensjonsordningen og beregnet folketrygd for hvert medlem ikke vil overstige:
@@ -393,8 +438,8 @@ For livsvarige ytelser kan regelverket fastsette at pensjonens løpetid skal set
   b) 70 prosent av den del av medlemmets lønn som ligger mellom 6 G og 12 G, og
   c) 0 prosent av den del av medlemmets lønn som overstiger 12 G.
 (2) For medlemmer som ikke har full stilling i foretaket, skal grensen for de samlede pensjonsytelser utgjøre en forholdsmessig del av den grense som ville gjelde dersom medlemmet hadde hatt fulltidsstilling.
-I de siste to år før et medlem vil nå opptjeningsalderen og i det år dette skjer, kan grensen for medlemmets samlede pensjonsytelser etter paragrafen her ikke beregnes på grunnlag av høyere lønn enn gjennomsnittet av medlemmets årslønn i disse tre årene.
-Ved beregningen av ytelsene fra folketrygden gjelder reglene i § 5-5.
+(3) I de siste to år før et medlem vil nå pensjonsalderen og i det år dette skjer, kan grensen for medlemmets samlede pensjonsytelser etter paragrafen her ikke beregnes på grunnlag av høyere lønn enn gjennomsnittet av medlemmets årslønn i disse tre årene.
+[usikker: LOV-2000-12-21-107, LOV-2010-12-17-83]
 
 II Endringer i pensjonsplanen m.v.
 
@@ -408,25 +453,28 @@ II Endringer i pensjonsplanen m.v.
 (2) Det skal utstedes fripolise etter reglene i §§ 4-7 til 4-9 som sikrer arbeidstakerens rett til den del av opptjent pensjon som overstiger det som ut fra lønn og tjenestetid på endringstidspunktet ville være opptjent etter den nye pensjonsplanen.
 
 § 5-10
-Midler tilført pensjonistenes overskuddsfond skal hvert år benyttes som engangspremie for tillegg til alderspensjoner under utbetaling. Alle pensjoner skal gis samme prosentvise årlige tillegg.
+§ 5-10. Årlig regulering
 (1) Midler tilført pensjonistenes overskuddsfond skal hvert år benyttes som engangspremie for tillegg til ytelsene til pensjonistene. Alle pensjoner skal gis samme prosentvise tillegg.
-Det kan i regelverket fastsettes at midler i pensjonistenes overskuddsfond også skal benyttes som engangspremie for årlig tillegg til rett til alderspensjon for medlemmer som mottar uførepensjon. I det enkelte år skal det i tilfelle gis samme prosentvise tillegg som for pensjoner under utbetaling, jf. første ledd. Tillegget beregnes med utgangspunkt i den pensjon medlemmet vil ha rett til etter § 4-3 tredje ledd.
 (2) Omfatter pensjonsordningen uførepensjon eller etterlattepensjoner i tillegg til alderspensjon, skal slike pensjoner gis samme prosentvise tillegg som i tilfelle gis til alderspensjon under utbetaling.
 (3) Tillegg til pensjoner kan i et enkelt år prosentvis ikke overstige den prosentvise økning av folketrygdens grunnbeløp i året. Det kan likevel gis høyere tillegg for at reguleringen av pensjonene i året og de to foregående år til sammen skal svare til den prosentvise økning av grunnbeløpet i disse tre årene.
+[usikker: LOV-2000-12-21-107, LOV-2007-06-15-28]
 
 § 5-11
 § 5-11. Tilskudd til pensjonistenes overskuddsfond
 (1) Er midlene i pensjonistenes overskuddsfond i et år ikke tilstrekkelige til å dekke engangspremien for tillegg etter § 5-10 i samsvar med den prosentvise økningen av folketrygdens grunnbeløp i året, kan foretaket bestemme at de nødvendige midler skal overføres fra premiefondet eller foretaket til overskuddsfondet.
+[usikker: LOV-2000-12-21-107]
 
 § 5-12
 § 5-12. Overskudd i pensjonistenes overskuddsfond
 (1) Overstiger midlene i pensjonistenes overskuddsfond i et år det beløp som trengs til engangspremie for tillegg til pensjoner fastsatt etter § 5-10, skal resten av midlene tilføres premiefondet, senest ved utgangen av året.
+[usikker: LOV-2000-12-21-107]
 
 § 5-13
 § 5-13. Grense for årlig utbetaling av engangsbetalt alderspensjon
 (1) Årlig utbetaling av alderspensjon kan ikke overstige differansen mellom 10,2 G og beregnet folketrygd etter § 5-5 første ledd for lønnsgrunnlag lik 12 G, der grunnpensjonen settes til grunnbeløpet.
 (2) Gir premiereserven grunnlag for større årlige utbetalinger enn det som framkommer av første ledd, skal utbetaling av alderspensjon fordeles over flere år.
 (3) Dersom institusjonen ikke garanterer alderspensjonen, skal pensjonen i ett enkelt år ikke være større enn at samme alderspensjon etter beregningsgrunnlaget vil kunne utbetales hvert år i gjenværende utbetalingsperiode.
+[usikker: LOV-2000-12-21-107]
 
 Kapittel 6 Uførepensjon. Premiefritak ved uførhet
 
@@ -522,38 +570,43 @@ Kapittel 9 Premie. Premiereserve
 (1) Pensjonsordningen skal hvert år tilføres en premie som etter beregningsgrunnlaget for ordningen vil være tilstrekkelig til å sikre den rett til pensjon som medlemmene opptjener i løpet av året, med tillegg av årets risikopremier og kostnader etter beregningsgrunnlaget.
 (2) Er årets premie som følge av lønnsøkning høyere enn to ganger gjennomsnittet av premiene i de tre foregående år, kan en firedel av det beløp som overstiger premiefondet, innbetales neste år.
 (3) Fastsettes det ved opprettelsen av en pensjonsordning regler om medregning av tidligere tjenestetid i foretaket, kan den premiereserve som trengs for å sikre den rett til pensjon slik medregning innebærer, innbetales som premietillegg med en tredel i hvert år deretter.
+[usikker: LOV-2000-12-21-107]
 
 § 9-3. Premieberegningen
 (1) Årets premie for pensjonsordningen skal beregnes etter de retningslinjer (beregningsgrunnlaget) som selskapet eller pensjonskassen har meddelt Kredittilsynet. Grunnlagsrenten for ordningen skal være i samsvar med regler fastsatt av departementet.
 (2) Er pensjonsalderen for en gruppe medlemmer satt høyere enn den laveste tillatte pensjonsalder, kan premien beregnes slik at premiebetaling opphører ved den laveste tillatte pensjonsalder. Omfatter pensjonsordningen premiefritak ved uførhet, skal premien beregnes slik at det ikke skal betales premie for medlemmer som blir uføre, likevel slik at premiefritaket skal reduseres forholdsmessig etter uføregraden.
 (3) Omfatter pensjonsordningen uførepensjon, skal premien beregnes slik at det ikke skal betales premie for medlemmer som får utbetalt uførepensjon. For medlemmer som får utbetalt delvis uførepensjon, reduseres premiefritaket forholdsmessig.
 (4) Omfatter pensjonsordningen etterlattpensjon, skal det legges til grunn at foretaket ikke skal betale premie for etterlattpensjon for medlemmer som dør før pensjonsalderen nås.
-Skal tidligere tjenestetid fra annen pensjonsordning medregnes etter reglene i §§ 4-11 og 4-12, regnes tidspunktet for medlemskap fra et tilsvarende tidligere tidspunkt.
+[usikker: LOV-2000-12-21-107, LOV-2003-12-19-121]
 
 § 9-4. Arbeidstakernes tilskudd
 (1) Skal arbeidstakerne betale tilskudd til pensjonsordningen, kan det årlige tilskudd for hver arbeidstaker ikke settes høyere enn 4 prosent av arbeidstakerens lønn beregnet etter § 5-4.
 (2) Tilskudd fra en arbeidstaker skal ikke i noe tilfelle utgjøre mer enn halvparten av den premie uten omkostningstillegg som skal betales for arbeidstakeren.
+[usikker: LOV-2000-12-21-107]
 
 § 9-5. Endring av beregningsgrunnlaget
 (1) Kredittilsynet kan kreve at beregningsgrunnlaget for pensjonsordningen endres dersom beregningsgrunnlaget ikke gir betryggende sikkerhet for medlemmenes opptjente pensjon.
 (2) Det nye beregningsgrunnlaget skal legges til grunn ved beregning av premier som forfaller etter Kredittilsynets vedtak. Inndekning av manglende premiereserve etter det nye beregningsgrunnlaget kan fordeles over tre år med en tredel hvert år.
 (3) Regelverket skal inneholde forbehold om rett til endring av premien eller andre vilkår dersom vesentlige forutsetninger for beregningsgrunnlaget blir endret.
+[usikker: LOV-2000-12-21-107]
 
 § 9-6
 § 9-6. Innskuddspremie m.v.
 (1) Pensjonsordningen skal tilføres innskuddspremie for medlemmene i samsvar med det som er fastsatt i innskuddspremieplanen.
 (2) Omfatter pensjonsordningen også uførepensjon og etterlattpensjon, skal pensjonsordningen hvert år også tilføres årets premier for slike ytelser, jf. § 9-2 første ledd. § 9-3 tredje og fjerde ledd gjelder tilsvarende.
 (3) Kostnader etter beregningsgrunnlaget skal dekkes i tillegg til premie etter første og annet ledd.
-[usikker: LOV-2005-06-10-45]
+[usikker: LOV-2000-12-21-107, LOV-2005-06-10-45]
 
 § 9-7
 § 9-7. Avkastning
 (1) Kongen kan fastsette at premiereserven for opptjent alderspensjon, i tillegg til midler tilført etter beregningsgrunnlaget, årlig skal tilføres en bestemt del av overskudd eller annen avkastning som tilføres pensjonsordningen.
+[usikker: LOV-2000-12-21-107]
 
 § 9-8
 § 9-8. Grense for innskuddspremie
 (1) Kongen kan fastsette nærmere regler om at innskuddspremie for alderspensjon ikke skal overstige et fastsatt beløp for hvert medlem eller en fastsatt prosent av medlemmets lønn. Det kan fastsettes ulike prosentsatser for lønn inntil 6 G og for de deler av lønnen som ligger mellom 6 G og 12 G.
 (2) Ved beregning av innskuddspremie etter innskuddspremieplanen kan det ikke benyttes høyere beløp eller prosentsatser enn det som til enhver tid er fastsatt av Kongen i henhold til paragrafen her.
+[usikker: LOV-2000-12-21-107]
 
 Kapittel 10 Premiefond
 
@@ -591,7 +644,7 @@ Kapittel 11 Pensjonsregulering
 
 § 11-1. Regulering av pensjonsytelsene
 (1) Regulering av pensjonsytelsene kan skje ved endring av pensjonsplanen. Ved endring av pensjonsplanen gjelder bestemmelsene i kapitlene 3 til 7 tilsvarende.
-[usikker: LOV-2001-06-15-40]
+[usikker: LOV-2000-12-21-107, LOV-2001-06-15-40]
 
 § 11-1 a
 § 11-1 a. Engangsbetalt foretakspensjon med kollektivt investeringsvalg
@@ -603,14 +656,15 @@ Det kan i regelverket fastsettes at medlemmenes premiereserve for alderspensjon 
 (1) Midler tilført pensjonistenes overskuddsfond skal hvert år benyttes som engangspremie for tillegg til ytelsene til pensjonistene. Alle pensjoner skal gis samme prosentvise tillegg.
 (2) Omfatter pensjonsordningen uførepensjon eller etterlattepensjoner i tillegg til alderspensjon, skal slike pensjoner gis samme prosentvise tillegg som i tilfelle gis til alderspensjon under utbetaling.
 (3) Tillegg til pensjoner kan i et enkelt år prosentvis ikke overstige den prosentvise økning av folketrygdens grunnbeløp i året. Det kan likevel gis høyere tillegg for at reguleringen av pensjonene i året og de to foregående år til sammen skal svare til den prosentvise økning av grunnbeløpet i disse tre årene.
-[usikker: LOV-2012-12-14-84, LOV-2023-06-16-43]
+[usikker: LOV-2000-12-21-107, LOV-2012-12-14-84, LOV-2023-06-16-43]
 
 § 11-3. Tilskudd til pensjonistenes overskuddsfond
 (1) Er midlene i pensjonistenes overskuddsfond i et år ikke tilstrekkelige til å dekke engangspremien for tillegg etter § 11-2 i samsvar med den prosentvise økningen av folketrygdens grunnbeløp i året, kan foretaket bestemme at de nødvendige midler skal overføres fra premiefondet eller foretaket til overskuddsfondet.
+[usikker: LOV-2000-12-21-107]
 
 § 11-4. Overskudd i pensjonistenes overskuddsfond
 (1) Overstiger midlene i pensjonistenes overskuddsfond i et år det beløp som trengs til engangspremie for tillegg til pensjoner fastsatt etter § 11-2, skal resten av midlene tilføres premiefondet, senest ved utgangen av året.
-[usikker: LOV-2003-06-20-43]
+[usikker: LOV-2000-12-21-107, LOV-2003-06-20-43]
 
 Del 4 Konsernforhold. Selskapsendringer. Opphør
 
@@ -747,6 +801,7 @@ Ved opprettelse av ordning med engangsbetalt alderspensjon kan foretaket velge �
 Foretaket kan velge å kun videreføre ytelsesbasert foretakspensjonsordning for arbeidstakere som er medlem av ordningen på tidspunktet for opprettelse av ny foretakspensjonsordning med engangsbetalt alderspensjon, og som da har 15 år eller mindre igjen til oppnådd pensjonsalder. Ved slik videreføring av foretakspensjonsordning, omfattes ikke disse arbeidstakere av femte ledd annet punktum. Femte ledd tredje punktum gjelder tilsvarende.
 Dersom pensjonsordningens administrasjonsreserve ikke er tilstrekkelig til å dekke kostnadene knyttet til utstedelse av fripoliser ved omdanning og lukking etter paragrafen her, skal de resterende kostnadene først dekkes av midler i premiefondet og deretter ved innbetaling fra foretaket dersom midlene i premiefondet ikke er tilstrekkelige.
 (4) Omdanning av en pensjonsordning er uten innvirkning på de rettigheter som tilkommer personer som får utbetalt pensjon.
+[usikker: LOV-2001-06-15-41]
 
 § 15-6. Omdanning til innskuddspensjonsordning eller tjenestepensjonsordning og lukking
 Et foretak som har pensjonsordning etter loven her og som i stedet vil opprette pensjonsordning etter innskuddspensjonsloven eller tjenestepensjonsloven, skal avvikle pensjonsordningen etter reglene i kapitlet her. Premiefond knyttet til pensjonsordningen kan likevel overføres som innskuddsfond for den nye pensjonsordningen.

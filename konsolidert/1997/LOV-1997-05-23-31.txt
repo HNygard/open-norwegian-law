@@ -10,14 +10,17 @@ Lov om eierseksjoner (eierseksjonsloven).
 
 OPPHEVET ved LOV-2017-06-16-65
 
-IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
   LOV-1998-11-27-68: § 22 fjerde ledd skal lyde: (1 places, 2 texts)
   LOV-1999-03-26-17: Lov om husleieavtaler (husleieloven). (listed as changed, but no change was read)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
+  LOV-2002-06-21-35: § 22 fjerde ledd skal lyde: (an earlier change of § 22 was left out)
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
+  LOV-2003-06-06-39: § 22 tredje ledd tredje punktum skal lyde: (an earlier change of § 22 was left out)
   LOV-2005-06-17-101: § 14 fjerde ledd andre punktum skal lyde: (§ 14 ledd 4 has no punktum 2)
   LOV-2007-06-29-94: I § 9 andre ledd skal båe uttrykka «lov om eigedomsregistrering» endrast til «matrikkelloven». (not understood)
   LOV-2007-12-21-127: § 27 første ledd fjerde punktum skal lyde: (§ 27 ledd 1 has no punktum 4)
+  LOV-2008-04-25-11: I lov 23. mai 1997 nr. 31 om eierseksjoner (eierseksjonsloven) skal § 22 nytt sjette ledd lyde: (an earlier change of § 22 was left out)
   LOV-2017-06-16-51: § 3-3 sjette og syvende ledd oppheves. (no § 3-3)
   LOV-2017-06-16-51: § 3-3 sjette og syvende ledd oppheves. (no § 3-3)
   LOV-2017-06-16-51: § 3-3a tiende og ellevte ledd oppheves. (no § 3-3a)
@@ -94,6 +97,7 @@ Kommunens seksjoneringsvedtak skal omfatte avgrensningen av de enkelte bruksenhe
 Bruksenhet som skal omfatte ubebygde deler kan ikke registreres i matrikkelen før det er holdt oppmålingsforretning for grensene for utearealet etter lov om eigedomsregistrering. Matrikkelbrev skal utarbeides av kommunen etter reglene i lov om eigedomsregistrering uten særskilt søknad.
 Kommunen skal sende gjenpart av seksjoneringsvedtaket uten vedleggene sammen med orientering om leiernes klageadgang og om deres rettigheter etter kapittel III til de leiere som er oppført på listen som følger begjæringen, jf. § 7 tredje ledd.
 Departementet kan gi forskrifter om innholdet av seksjoneringsvedtaket og kan fastsette blanketter som skal brukes.
+[usikker: LOV-2007-06-29-94]
 
 § 10. Klage
 Kommunens seksjoneringsvedtak kan påklages til departementet. Departementet kan delegere avgjørelsesmyndigheten til fylkesmannen. Avslag på søknad om seksjonering med hjemmel i § 8 første ledd kan likevel ikke påklages.
@@ -175,16 +179,10 @@ En sameier kan med styrets godkjenning gjennomføre tiltak på fellesarealene so
 § 22. Rettslig rådighet
 Den enkelte sameier rår som en eier over seksjonen.
 Med tilslutning fra de sameiere det gjelder, kan det i vedtektene gis bestemmelser som begrenser den rettslige rådigheten over seksjonen. Dersom det er bestemt at erverver av seksjon eller leier av bruksenhet skal godkjennes, kan godkjenning bare nektes dersom det foreligger saklig grunn.
-Ingen kan erverve mer enn to boligseksjoner, bortsett fra fritidsboliger, i sameiet. Dette gjelder likevel ikke ved ekspropriasjon, arv, forskudd på arv eller tilfelle hvor kreditor erverver seksjoner for å redde sin fordring som er sikret med pant i seksjonen. Borettslag, staten, fylkeskommuner, kommuner samt selskaper og organisasjoner som eies eller kontrolleres av stat, fylkeskommune eller kommune og som har til formål å skaffe boliger, kan erverve flere seksjoner. Det samme gjelder institusjoner eller sammenslutninger med samfunnsnyttig formål som har til formål å skaffe boliger samt arbeidsgiver som skal leie ut seksjonene til sine ansatte.
-Selv om det er nedlagt forbud mot at juridiske personer kan erverve seksjoner, eller det er fastsatt en begrensning på hvor mange seksjoner noen kan eie, kan følgende juridiske personer til sammen erverve inntil 10 prosent, men likevel minst én seksjon, i eierseksjonssameier som består av fem eller flere seksjoner:
-  a) staten,
-  b) fylkeskommuner,
-  c) kommuner,
-  d) selskaper som har til formål å skaffe boliger og som ledes og kontrolleres av staten, en fylkeskommune eller en kommune,
-  e) stiftelser som har til formål å skaffe boliger og som er opprettet av staten, en fylkeskommune eller kommune og
-  f) selskaper, stiftelser eller andre som har inngått samarbeidsavtale med staten, en fylkeskommune eller en kommune om å skaffe boliger til vanskeligstilte.
+Ingen kan erverve mer enn to boligseksjoner, bortsett fra fritidsboliger, i sameiet. Dette gjelder likevel ikke ved ekspropriasjon, arv, forskudd på arv eller tilfelle hvor kreditor erverver seksjoner for å redde sin fordring som er sikret med pant i seksjonen. Staten, fylkeskommuner, kommuner samt selskaper og organisasjoner som eies eller kontrolleres av stat, fylkeskommune eller kommune og som har til formål å skaffe boliger, kan erverve flere seksjoner. Det samme gjelder institusjoner eller sammenslutninger med samfunnsnyttig formål som har til formål å skaffe boliger samt arbeidsgiver som skal leie ut seksjonene til sine ansatte.
+Selv om det er nedlagt forbud mot at juridiske personer kan erverve seksjoner, eller det er fastsatt en begrensning på hvor mange seksjoner noen kan eie, kan staten, fylkeskommuner og kommuner samt selskaper som har til formål å skaffe boliger og som ledes og kontrolleres av en av disse instansene, til sammen erverve inntil 10 prosent, dog minimum én seksjon, i eierseksjonssameier som består av fem eller flere seksjoner. Hvis et eierseksjonssameie består av flere adskilte bygninger skal adgangen til å erverve minst én seksjon bare gjelde for bygninger med fem seksjoner eller mer.
 Den som bruker kjøperett etter kapittel III, er ikke bundet av vedtektsbestemmelser som nevnt i annet ledd, dersom bestemmelsene er gitt før seksjonen er overtatt.
-Eventuell forkjøpsrett kan ikke gjøres gjeldende ved overføring av boligseksjon fra eier som nevnt i fjerde ledd til leier av seksjonen.
+[usikker: LOV-1998-11-27-68, LOV-2002-06-21-35, LOV-2003-06-06-39, LOV-2008-04-25-11]
 
 § 23. Fordeling av felleskostnader og fellesinntekter
 Kostnader med eiendommen som ikke knytter seg til den enkelte bruksenhet, skal fordeles mellom sameierne etter sameiebrøken med mindre særlige grunner taler for å fordele kostnadene etter nytten for den enkelte bruksenhet eller etter forbruk.

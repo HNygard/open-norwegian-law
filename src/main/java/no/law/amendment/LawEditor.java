@@ -1,9 +1,11 @@
 package no.law.amendment;
 
+import no.law.amendment.Announcement.Unknown;
 import no.law.amendment.Operation.Action;
 import no.law.amendment.Place.Kind;
 import no.law.text.Block;
 import no.law.text.Chapter;
+import no.law.text.ClosingParagraphs;
 import no.law.text.Provision;
 import no.law.text.StructuredLaw;
 import no.law.text.Unit;
@@ -35,13 +37,21 @@ final class LawEditor {
     private final StructuredLaw law;
     private final Map<Amendment, String> failed = new IdentityHashMap<>();
 
-    private LawEditor(StructuredLaw law) {
+    private static final Pattern MOVE_INSIDE = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+)\\b.*\\b(?:ledd|punktum|bokstav\\w*|nr|strekpunkt)\\b");
+    private final List<Unknown> unreadMoves;
+
+    private LawEditor(StructuredLaw law, List<Unknown> unread) {
         this.law = law;
+        this.unreadMoves = unread.stream().filter(u -> MOVE_INSIDE.matcher(u.instruction).find()).collect(Collectors.toList());
     }
 
-    /** Gives those that could not be put in, with the reason. */
-    static Map<Amendment, String> apply(StructuredLaw law, List<Amendment> amendments) {
-        LawEditor editor = new LawEditor(law);
+    /**
+     * Gives those that could not be put in, with the reason.
+     *
+     * @param unread what the same announcement changes in this law, and is not understood
+     */
+    static Map<Amendment, String> apply(StructuredLaw law, List<Amendment> amendments, List<Unknown> unread) {
+        LawEditor editor = new LawEditor(law, unread);
         editor.apply(amendments);
         return editor.failed;
     }
@@ -66,13 +76,34 @@ final class LawEditor {
         return amendments.stream().filter(which).collect(Collectors.toList());
     }
 
-    private void apply(List<Amendment> amendments) {
+    private void apply(List<Amendment> all) {
+        List<Amendment> amendments = only(all, a -> !dependsOnLeftOutChange(a));
         each(only(amendments, a -> is(a, Action.REPLACE_WORDS)), this::replaceWords);
         List<Amendment> others = only(amendments, a -> !is(a, Action.REPLACE_WORDS));
         each(only(others, a -> kind(a).isWithoutValue()), this::replaceHeading);
         applyInside(only(others, a -> !kind(a).isWithoutValue() && !kind(a).isOuter() && kind(a) != Kind.AVSNITT));
         applyProvisions(only(others, a -> kind(a) == Kind.PARAGRAF));
         applyChapters(only(others, a -> kind(a) == Kind.KAPITTEL || kind(a) == Kind.AVSNITT));
+    }
+
+    /** "§ 5 annet ledd" is not the same place when an earlier change of § 5 is missing. */
+    private boolean dependsOnLeftOutChange(Amendment amendment) {
+        List<Place> steps = insideLaw(amendment.operation.place);
+        if (steps.size() < 2 || steps.get(0).kind != Kind.PARAGRAF || kind(amendment) == Kind.OVERSKRIFT) {
+            return false;
+        }
+        String number = steps.get(0).value;
+        boolean follows = law.chapters.stream().flatMap(c -> c.provisions.stream())
+                .anyMatch(p -> p.missesChange && p.number().equals(number));
+        if (follows) {
+            failed.put(amendment, "an earlier change of § " + number + " was left out");
+            return true;
+        }
+        if (unreadMoves.stream().anyMatch(u -> u.provisions.contains(number))) {
+            failed.put(amendment, "a move in § " + number + " was not understood");
+            return true;
+        }
+        return false;
     }
 
     private void each(List<Amendment> amendments, Consumer<Amendment> change) {
@@ -499,6 +530,7 @@ final class LawEditor {
                 if (provision.ledd.isEmpty()) {
                     throw new CannotApply(provision.name + " has no text");
                 }
+                ClosingParagraphs.join(provision.ledd);
                 provision.ledd.forEach(l -> l.outsideLedd = false);
             }
         }

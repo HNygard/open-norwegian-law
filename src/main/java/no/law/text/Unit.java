@@ -13,6 +13,8 @@ public class Unit {
     public String marker;
     /** A heading or a note between the ledd, not a ledd. */
     public boolean outsideLedd;
+    /** A paragraph set as far in as the items of a list. */
+    boolean asFarInAsList;
     public String text = "";
     public List<Unit> items = new ArrayList<>();
     /** Rows of cells. */
@@ -34,6 +36,7 @@ public class Unit {
     public Unit copy() {
         Unit copy = new Unit(marker, text);
         copy.outsideLedd = outsideLedd;
+        copy.asFarInAsList = asFarInAsList;
         items.forEach(i -> copy.items.add(i.copy()));
         table.forEach(row -> copy.table.add(new ArrayList<>(row)));
         copy.after = after == null ? null : after.copy();

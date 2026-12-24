@@ -8,7 +8,7 @@ Endringslover: LOV-1992-06-19-61, LOV-1992-06-26-86, LOV-2000-11-24-82, LOV-2003
 
 Lov om laksefisk og innlandsfisk m.v.
 
-IKKE FULLSTENDIG: 30 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 35 endringer er ikke satt inn:
   LOV-1992-06-19-61: Lov om opphevelse av og endringer i gjeldende lovgivning om allmenninger m.v. (listed as changed, but no change was read)
   LOV-2003-06-20-45: § 8-4 skal lyde: (no § 8-4)
   LOV-2003-06-20-45: § 8-6 fjerde ledd skal lyde: (no § 8-6)
@@ -23,20 +23,25 @@ IKKE FULLSTENDIG: 30 endringer er ikke satt inn:
   LOV-2009-06-19-100: § 7 femte ledd blir nytt fjerde ledd og skal lyde: (ledd 5 became 5, not 4)
   LOV-2009-06-19-100: § 7 femte ledd blir nytt fjerde ledd og skal lyde: (ledd 5 became 5, not 4)
   LOV-2012-12-14-94: Ny § 3 skal lyde: (there is a § 3 already)
+  LOV-2012-12-14-94: § 7 første ledd skal lyde: (an earlier change of § 7 was left out)
   LOV-2012-12-14-94: Lovens overskrift skal lyde: (not understood)
   LOV-2012-12-14-94: § 2 første og annet ledd skal lyde: (2 places, 3 texts)
   LOV-2013-06-14-48: Lov om endringer i friluftsloven mv. (listed as changed, but no change was read)
   LOV-2013-06-21-100: 12. I lov 15. mai 1992 nr. 47 om laksefisk og innlandsfisk m.v. skal § 25 åttande ledd lyde: (§ 25 has no ledd 8)
-  LOV-2017-05-11-26: 15. I lov 19. juni 1992 nr. 59 om bygdeallmenninger skal § 6-11. (skjønn) lyde: (not understood)
-  LOV-2020-06-19-84: § 25 annet ledd og tredje ledd skal lyde: (§ 25 has no ledd 6)
-  LOV-2020-06-19-84: § 25 annet ledd og tredje ledd skal lyde: (§ 25 has no ledd 6)
-  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (§ 25 has no ledd 6)
-  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (§ 25 has no ledd 6)
-  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (§ 25 has no ledd 6)
-  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (§ 25 has no ledd 6)
-  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (§ 25 has no ledd 6)
-  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (§ 25 has no ledd 6)
+  LOV-2017-06-21-101: § 7 fjerde ledd skal lyde: (an earlier change of § 7 was left out)
+  LOV-2020-06-19-84: § 2 annet ledd skal lyde: (an earlier change of § 2 was left out)
+  LOV-2020-06-19-84: § 7 nytt fjerde ledd skal lyde: (an earlier change of § 7 was left out)
+  LOV-2020-06-19-84: Nåværende § 7 fjerde ledd blir nytt femte ledd. (an earlier change of § 7 was left out)
+  LOV-2020-06-19-84: § 25 annet ledd og tredje ledd skal lyde: (an earlier change of § 25 was left out)
+  LOV-2020-06-19-84: § 25 annet ledd og tredje ledd skal lyde: (an earlier change of § 25 was left out)
+  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (an earlier change of § 25 was left out)
+  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (an earlier change of § 25 was left out)
+  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (an earlier change of § 25 was left out)
+  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (an earlier change of § 25 was left out)
+  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (an earlier change of § 25 was left out)
+  LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (an earlier change of § 25 was left out)
   LOV-2020-06-19-84: § 37 sjette ledd skal lyde: (§ 37 has no ledd 6)
+  LOV-2020-06-19-84: § 42 annet ledd skal lyde: (an earlier change of § 42 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2025-06-20-88: I følgende paragrafer oppheves punktumet i paragrafoverskriften: (not understood)
 
@@ -57,9 +62,10 @@ Lovens formål er å sikre at naturlige bestander av anadrome laksefisk, innland
 
 § 2
 Loven gjelder for anadrome laksefisk og innlandsfisk på det norske fastland. Loven gjelder også for anadrome laksefisk i norsk indre farvann, norsk territorialfarvann og i Norges økonomiske sone utenfor det norske fastland. Lov om forvaltning av viltlevande marine ressursar § 4 tredje ledd får tilsvarende anvendelse.
-Loven gjelder på det norske fastland, og for anadrome laksefisk i norsk indre farvann, norsk territorialfarvann og i Norges økonomiske sone utenfor det norske fastland. Havressurslova § 4 tredje ledd får tilsvarende anvendelse. Tillatelse til vitenskapelige undersøkelser etter § 13 i loven her kan gis med virkning også i andre jurisdiksjonsområder opprettet i medhold av økonomiske soneloven § 1 og med virkning for norske fartøy for undersøkelser over den norske kontinentalsokkelen.
+Loven gjelder for fiske etter saltvannsfisk når dette går fram av bestemmelsene.
 Kongen kan bestemme at loven skal gjelde for Svalbards landterritorium, indre farvann og territorialfarvann.
 Denne lov gjelder med de begrensninger som følger av folkeretten eller overenskomst med fremmed stat. Når avtaler med fremmed stat eller internasjonale konvensjoner gjør det nødvendig, kan Kongen gi regler uten hinder av bestemmelser gitt i eller i medhold av denne lov.
+[usikker: LOV-2012-12-14-94, LOV-2020-06-19-84]
 
 § 3. Adgang til å utvide lovens saklige virkeområde
 Kongen kan ved forskrift bestemme at loven skal gjøres gjeldende for andre ferskvannsorganismer (planter og dyr) enn anadrome laksefisk og innlandsfisk.
@@ -90,13 +96,12 @@ Departementet kan gi forskrift om at fylkeskommunen og kommunen tildeles ansvare
 Kapittel III. Vern og utvikling av fiskestammer og biotoper
 
 § 7. Regulering av utbygging og annen virksomhet
-Hensynet til fiskeinteressene og ivaretakelse av fiskens og andre ferskvannsorganismers økologiske funksjonsområder skal innpasses i planer etter plan- og bygningsloven i kommune og fylke.
+Hensynet til fiskeinteressene og fiskens leveområder skal innpasses i oversiktsplanleggingen etter plan- og bygningsloven i kommune og fylke.
 I områder som har særlig verdi for fiskeressursene, kan Kongen fastsette forbud mot anlegg, bygging og annen virksomhet eller bruk av vannressursene dersom dette er nødvendig for å bevare eller utvikle fiskens livsmiljø. Behandlingen av slikt vedtak skjer etter bestemmelsene i lov av 19. juni 1970 nr. 63 om naturvern § 18. Departementet kan på forhånd treffe vedtak om midlertidig forbud inntil saken er avgjort.
 Departementet kan gi bestemmelser om at fysiske tiltak, herunder terskler og fiskehøler skal godkjennes.
-Er det nødvendig for å gjennomføre pålegg etter tredje ledd, kan det gjøres bruk av den ansvarliges eller andres faste eiendom. Blir det gjort bruk av andres faste eiendom, skal vedkommende ha erstatning av den ansvarlige for tap som skyldes skade og ulempe. Staten innestår for beløpet.
-Annet ledd gjelder ikke for kraftutbyggingstiltak som krever konsesjon etter vassdragsreguleringsloven eller vannressursloven, og heller ikke for andre tiltak som krever konsesjon etter vannressursloven, med mindre formålet med tiltaket er å øke fangsten av fisk på stedet, forskyve fangsten av fisk i vassdraget, eller forandre én eller flere arters produksjon, bestandsstørrelse eller utbredelse.
+Departementet kan forlange at tiltak, anlegg eller annen virksomhet som er satt i verk i strid med bestemmelsene i denne paragraf fjernes og at den opprinnelige tilstand i vassdraget blir gjenopprettet. Dersom pålegget ikke blir etterfulgt innen den frist som blir satt, kan departementet la arbeidet bli utført for vedkommendes regning. Utgifter ved dette er tvangsgrunnlag for utlegg.
 Andre og tredje ledd gjelder ikke for kraftutbyggingstiltak som krever konsesjon etter lov 14. desember 1917 nr. 17 om vasdragsreguleringer eller vannressursloven. Tredje ledd gjelder heller ikke for tiltak som krever konsesjon etter vannressursloven, med mindre formålet med tiltaket er å øke fangsten av fisk på stedet, forskyve fangsten av fisk i vassdraget, eller forandre én eller flere arters produksjon, bestandsstørrelse eller utbredelse.
-[usikker: LOV-2009-06-19-100]
+[usikker: LOV-2009-06-19-100, LOV-2012-12-14-94, LOV-2017-06-21-101, LOV-2020-06-19-84]
 
 § 7 a. Nasjonale laksevassdrag og nasjonale laksefjorder
 Når det treffes vedtak eller gjennomføres tiltak som kan påvirke laksens levevilkår, skal de særskilte hensyn som følger av Stortingets vedtak om nasjonale laksevassdrag og nasjonale laksefjorder legges til grunn. I disse områdene skal laksen sikres en særlig beskyttelse mot skadelige inngrep.
@@ -289,9 +294,10 @@ Kapittel IX. Kontroll og oppsyn. Registrering. Oppgaveplikt
 
 § 42. Kontroll og oppsyn
 Departementet skal føre kontroll med at bestemmelsene gitt i eller i medhold av denne lov blir overholdt og påse at nødvendig oppsyn blir etablert.
-Departementets oppsyn skal under sin kontrollvirksomhet gis uhindret adgang til båt eller fartøy og til områder der virksomheten drives fra. Under kontrollvirksomheten kan båt eller fartøy stanses for undersøkelse, og oppsynet kan trekke redskaper og forankring for slike, eller gi den ansvarlige pålegg om dette. Oppsynet kan videre kreve å få vist fram redskaper som kan benyttes til fiske, samt fangst som er tatt om bord i båt eller fartøy. Den ansvarlige for virksomheten skal gi oppsynet nødvendig bistand og opplysninger. Oppsynet kan om nødvendig kreve hjelp av politiet for å utføre kontrollen.
+Departementets oppsyn skal under sin kontrollvirksomhet gis uhindret adgang til båt eller fartøy og til områder der virksomheten drives fra. Under denne virksomhet kan båt eller fartøy stanses for undersøkelse. Den ansvarlige for virksomheten skal gi departementet nødvendig bistand og opplysninger. Oppsynet kan om nødvendig kreve hjelp av politiet for å utføre kontrollen.
 Departementet kan gi forskrifter om kontroll som utøves etter første ledd og instruks for oppsynsmenn.
 Fiskeforvaltningen kan utenom statsallmenning tilsette oppsyn. Oppsynet bør gis politimyndighet etter § 15 i lov av 13. mars 1936 nr. 3 om politiet.
+[usikker: LOV-2003-06-20-45, LOV-2020-06-19-84]
 
 § 43. Registrering
 Den som i sjø eller vassdrag fisker anadrome laksefisk med andre redskap enn stang, håndsnøre, dorg og oter, plikter å registrere redskapet før fisket tar til. Er fisket bortleid er såvel eier som leier ansvarlig for at registrering skjer.

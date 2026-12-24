@@ -240,7 +240,7 @@ public class LawPage {
             } else if (node.is("div") && node.has("tabell")) {
                 out.add(new Node(Node.PARAGRAPH, null, node.children));
             } else if (node.is("p")) {
-                out.add(new Node(node.has("morTag_a") ? Node.LEDD : Node.PARAGRAPH, null, inline(node.children)));
+                out.add(new Node(node.has("morTag_a") ? Node.LEDD : Node.PARAGRAPH, node.classes, null, inline(node.children)));
             } else if (node.is("div") && !node.has("fotnote", "fotnoter")
                     && node.nodes().stream().anyMatch(n -> n.is("p", "table", "div") || n.isHeading())) {
                 out.addAll(structure(node.children));
@@ -354,8 +354,17 @@ public class LawPage {
         } else { // "§ 1. Med skytevåpen forstås ...": the number is in the text itself
             Node name = div.walk().stream().filter(n -> n.has("paragrafValue")).findFirst().orElse(null);
             if (name != null) {
-                children.add(new Node(Node.PROVISION_HEADER, null,
-                        Collections.singletonList(new Node(Node.PROVISION_NAME, null, name.children))));
+                List<Object> parts = new ArrayList<>();
+                parts.add(new Node(Node.PROVISION_NAME, null, name.children));
+                int next = div.children.indexOf(name) + 1;
+                if (next > 0 && next < div.children.size() && div.children.get(next) instanceof Node) {
+                    Node title = (Node) div.children.get(next);
+                    if (title.has("paragrafTittel")) {
+                        parts.add(new Node(Node.PROVISION_TITLE, null, inline(title.children)));
+                        div.children.remove(next);
+                    }
+                }
+                children.add(new Node(Node.PROVISION_HEADER, null, parts));
                 name.children.clear();
             }
         }
@@ -406,6 +415,7 @@ public class LawPage {
                 }
             }
         }
+        ClosingParagraphs.join(provision.ledd);
         if (provision.ledd.stream().allMatch(l -> l.outsideLedd)) { // no ledd marked as such: then the texts are the ledd
             provision.ledd.stream().filter(l -> !headings.contains(l)).forEach(l -> l.outsideLedd = false);
         }
@@ -432,6 +442,7 @@ public class LawPage {
         if (node.is(Node.NUMBERED_LEDD)) {
             readNumber(unit, node.value);
         }
+        unit.asFarInAsList = node.has("leftMargin_1");
         return unit;
     }
 

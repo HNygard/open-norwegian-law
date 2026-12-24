@@ -8,19 +8,20 @@ Endringslover: LOV-2002-07-05-64, LOV-2007-06-29-75, LOV-2009-06-19-48, LOV-2009
 
 Lov om betalingssystemer m.v.
 
-IKKE FULLSTENDIG: 12 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2009-06-19-48: Lov om endringer i lov 12. juni 1981 nr. 52 om verdipapirfond og enkelte andre lover (listed as changed, but no change was read)
   LOV-2010-06-04-20: Nytt kapittel 5 skal lyde: (there is a § 5-1 already)
   LOV-2010-06-04-20: Nåværende kapittel 5 blir kapittel 6, og nåværende §§ 5-1 til 5-4 blir §§ 6-1 til 6-4. Nåværende kapittel 6 blir nytt kapittel 7 og nåværende § 6-1 blir ny § 7-1. (not understood)
   LOV-2015-06-19-65: § 6-3 første ledd siste punktum og annet ledd første punktum oppheves. (no § 6-3)
   LOV-2015-06-19-65: § 6-3 første ledd siste punktum og annet ledd første punktum oppheves. (no § 6-3)
-  LOV-2018-11-23-87: § 5-1 første ledd skal lyde: (§ 5-1 has no ledd 2)
-  LOV-2018-11-23-87: § 5-1 annet ledd skal lyde: (§ 5-1 has no ledd 2)
+  LOV-2018-11-23-87: § 5-1 første ledd skal lyde: (an earlier change of § 5-1 was left out)
+  LOV-2018-11-23-87: § 5-1 annet ledd skal lyde: (an earlier change of § 5-1 was left out)
   LOV-2018-11-23-87: Nåværende §§ 6-1 til 6-4 blir §§ 6-2 til 6-5. (no § 6-3)
   LOV-2018-11-23-87: Nåværende §§ 6-1 til 6-4 blir §§ 6-2 til 6-5. (no § 6-4)
   LOV-2018-12-20-103: § 6-1 første ledd bokstav a skal lyde: (§ 6-1 ledd 1 has no bokstav a)
+  LOV-2018-12-20-103: § 6-2 annet ledd skal lyde: (an earlier change of § 6-2 was left out)
   LOV-2019-12-13-79: Lov om endringer i finansforetaksloven mv. (diverse endringer) (listed as changed, but no change was read)
-  LOV-2020-12-18-146: 6. I lov 17. desember 1999 nr. 95 om betalingssystemer m.v. skal § 5-1 tredje ledd lyde: (§ 5-1 has no ledd 3)
+  LOV-2020-12-18-146: 6. I lov 17. desember 1999 nr. 95 om betalingssystemer m.v. skal § 5-1 tredje ledd lyde: (an earlier change of § 5-1 was left out)
 
 Ot.prp.nr.96 (1998–1999), Innst.O.nr.13 (1999–2000), Besl.O.nr.16 (1999–2000). Odels- og lagtingsvedtak hhv. 30. november og 9. desember 1999. Fremmet av Finans- og tolldepartementet.
 Opphevelse av følgende lov:
@@ -159,20 +160,23 @@ Departementet kan fastsette nærmere regler om:
   b) avregning, oppgjør og overføring av betalingsmidler til og fra utlandet,
   c) systemer for betalinger som ikke er knyttet til kundekonti i banker og finansieringsforetak,
   d) utfylling og avgrensning av bestemmelsene i loven her.
-[usikker: LOV-2018-11-23-87, LOV-2020-12-18-146]
+[usikker: LOV-2010-06-04-20, LOV-2018-11-23-87, LOV-2020-12-18-146]
 
 § 5-2. Taushetsplikt
 Ansatte og tillitsvalgte i en institusjon som omfattes av denne lov, har taushetsplikt med hensyn til opplysninger de får om andres forretningsmessige eller private forhold, med mindre annet følger av lov. Tilsvarende gjelder andre som utfører oppdrag for institusjonen.
 Taushetsplikten er ikke til hinder for at styret eller noen som har fullmakt fra styret gir andre finansinstitusjoner opplysninger som er mottatt i egenskap av operatør.
+[usikker: LOV-2010-06-04-20]
 
 § 5-3. Unntak
 Reglene i § 5-2 gjelder ikke for
   a) betalingssystemer som omfattes av rådsdirektiv 98/26/EF om endelig oppgjør i betalingssystem og i oppgjørssystem for verdipapir,
   b) betalingssystemer som utelukkende er sammensatt av ytere av betalingstjenester innenfor et finanskonsern.
 Deltaker i et betalingssystem som omfattes av rådsdirektiv 98/26/EF om endelig oppgjør i betalingssystem og i oppgjørssystem for verdipapir som gir én betalingstjenestetilbyder adgang til å sende transaksjoner gjennom systemet, skal på anmodning gi andre betalingstjenestetilbydere tilsvarende tilgang i samsvar med § 5-2. Deltaker i det notifiserte systemet som avslår å gi betalingstjenestetilbyderen mulighet til å sende betalingsordre gjennom systemet, skal gi betalingstjenestetilbyderen begrunnelse for avslaget.
+[usikker: LOV-2010-06-04-20]
 
 § 5-4. Lovens anvendelse på Svalbard
 Kongen gir forskrift om denne lovs anvendelse for Norges økonomiske sone og for Svalbard, Jan Mayen og bilandene, og kan fastsette særlige regler under hensyn til forholdene der.
+[usikker: LOV-2010-06-04-20]
 
 § 6-1. Tilgang til kredittinstitusjoners betalingskontotjenester
 En kredittinstitusjon skal gi betalingsforetak adgang til sine betalingskontotjenester på objektive, ikke-diskriminerende og forholdsmessige vilkår. Slik tilgang skal gis i den utstrekning som kreves for at betalingsforetaket uhindret og effektivt skal kunne tilby betalingstjenester.
@@ -181,7 +185,8 @@ Dersom en kredittinstitusjon gir et betalingsforetak avslag på tilgang til inst
 
 § 6-2. Ikrafttredelse og overgangsregler
 Loven trer i kraft fra den tid Kongen bestemmer. De enkelte bestemmelser kan settes i kraft til ulik tid.
-Taushetsplikten er ikke til hinder for at styret eller noen som har fullmakt fra styret gir andre finansforetak opplysninger som er mottatt i egenskap av operatør.
+Departementet kan fastsette nærmere overgangsregler.
+[usikker: LOV-2010-06-04-20, LOV-2018-12-20-103]
 
 Kapittel 6. Ikrafttredelse. Overgangsregler. Endringer i andre lover
 
@@ -218,4 +223,4 @@ Banken kan kjøpe og selge gjeldsdokumenter som er utstedt eller garantert av st
 § 6-1 annet ledd skal lyde:
 Kredittilsynet trer inn i skifterettens sted ved utøvelse av myndighet etter aksjelovens og allmennaksjeloven §§ 5-25 til 5-27 og § 7-3. Reglene i aksjeloven kapittel 7 og §§ 5-25 til 5-27 og revisorloven gjelder tilsvarende for gjensidige forsikringsselskaper.
 § 6-2 annet ledd oppheves.
-[usikker: LOV-2018-11-23-87]
+[usikker: LOV-2010-06-04-20, LOV-2018-11-23-87]

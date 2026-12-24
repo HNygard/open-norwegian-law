@@ -11,11 +11,11 @@ Lov om integrering gjennom opplæring, utdanning og arbeid (integreringsloven)
 IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-06-11-78: Ny § 50 skal lyde: (there is a § 50 already)
-  LOV-2021-06-11-79: Lov om offentlige organers ansvar for bruk av tolk mv. (tolkeloven) (listed as changed, but no change was read)
+  LOV-2021-06-11-79: I lov 6. november 2020 nr. 127 om integrering gjennom opplæring, utdanning og arbeid oppheves §§ 45 og 46 andre ledd bokstav j. (not understood)
   LOV-2021-06-18-97: 29. I lov 6. november 2020 nr. 127 om integrering gjennom opplæring, utdanning og arbeid skal § 49 lyde: (1 places, no text)
   LOV-2023-06-02-17: Ny del X a skal lyde: (not understood)
-  LOV-2023-06-09-24: I § 50 første ledd første punktum og tredje ledd skal «deltakere» endres til «deltagere». («deltakere» is not there)
-  LOV-2023-06-09-24: I § 50 første ledd første punktum og tredje ledd skal «deltakere» endres til «deltagere». (§ 50 has no ledd 3)
+  LOV-2023-06-09-24: I § 50 første ledd første punktum og tredje ledd skal «deltakere» endres til «deltagere». (an earlier change of § 50 was left out)
+  LOV-2023-06-09-24: I § 50 første ledd første punktum og tredje ledd skal «deltakere» endres til «deltagere». (an earlier change of § 50 was left out)
   LOV-2023-06-09-24: I følgende bestemmelser skal «deltakeren» endres til «deltageren»: (not understood)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
 
@@ -351,6 +351,7 @@ Departementet kan gi forskrift om adgangen til å pålegge utlevering av persono
 For å øke bruken av kvalifisert tolk i offentlig sektor skal det være et register over kvalifiserte tolker (Nasjonalt tolkeregister). Registeret skal forvaltes av Integrerings- og mangfoldsdirektoratet.
 Direktoratet kan innhente personopplysninger om tolker fra Folkeregisteret og utlendingsmyndighetenes registre uten hinder av lovbestemt taushetsplikt når det er nødvendig for å oppnå formålet med registeret. Direktoratet kan behandle opplysninger om etnisk opprinnelse når det er nødvendig for å oppnå formålet med registeret. Personopplysninger fra Nasjonalt tolkeregister som ikke er underlagt taushetsplikt, kan gjøres tilgjengelig for offentligheten.
 Departementet kan gi forskrift om formelle krav for oppføring i Nasjonalt tolkregister, hvilke språklige og tolkefaglige ferdigheter som kreves, tolkers opplysningsplikt, krav til forvaltningen av registeret og hvilke opplysninger som kan registreres. Departementet kan også gi forskrift om advarsel og utestengelse fra Nasjonalt tolkeregister.
+[usikker: LOV-2021-06-11-79]
 
 Kapittel 8 Saksbehandlingsregler
 
@@ -369,6 +370,7 @@ Som enkeltvedtak etter denne loven regnes avgjørelser om:
   j) oppføring i og utestengelse fra Nasjonalt tolkeregister
 Personer som har rett til tjenester etter denne loven regnes ikke som parter i samme sak. Det kan ikke klages over at en annen har fått ytelsen.
 Forvaltningsloven §§ 28 til 34 om klage gjelder ikke for vedtak om tildeling av bosettingskommune.
+[usikker: LOV-2021-06-11-79]
 
 § 47. Klage
 Enkeltvedtak truffet etter loven kan påklages til fylkesmannen.
@@ -387,6 +389,7 @@ Personell som arbeider innenfor rammen av denne loven, skal uten hinder av taush
   c) når et barn viser alvorlige atferdsvansker i form av alvorlig eller gjentatt kriminalitet, misbruk av rusmidler eller en annen form for utpreget normløs atferd,
   d) når det er grunn til å tro at et barn blir eller vil bli utnyttet til menneskehandel.
 Personell som arbeider innenfor rammen av denne loven, plikter også å gi opplysninger etter pålegg i samsvar med barnevernloven § 6-4.
+[usikker: LOV-2021-06-18-97]
 
 Kapittel 9 Sluttbestemmelser
 

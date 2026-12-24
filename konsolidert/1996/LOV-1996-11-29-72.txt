@@ -8,7 +8,7 @@ Endringslover: LOV-1999-06-25-54, LOV-2001-05-18-23, LOV-2001-12-14-98, LOV-2002
 
 Lov om petroleumsvirksomhet.
 
-IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
   LOV-1999-06-25-54: § 11-1 femte ledd skal lyde: (1 places, 2 texts)
   LOV-2001-05-18-23: Nytt kapittel 11 skal lyde: (text before the first § of the chapter)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
@@ -18,14 +18,21 @@ IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
   LOV-2003-06-27-68: Nåværende § 9-3 syvende ledd oppheves, og nåværende åttende ledd blir § 9-4 syvende ledd. (moves to another place)
   LOV-2003-06-27-68: Nåværende §§ 4-9, 4-10, 4-11 og 4-12 blir henholdsvis §§ 4-10, 4-11, 4-12 og ny 4-13. (not understood)
   LOV-2003-06-27-68: Nåværende §§ 9-3, 9-4, 9-5 og 9-6 blir henholdsvis §§ 9-4, 9-5, 9-6 og ny 9-7. (not understood)
+  LOV-2006-05-19-16: § 4-9 fjerde ledd skal lyde: (an earlier change of § 4-9 was left out)
   LOV-2006-05-19-16: § 11-9 første ledd skal lyde: (no § 11-9)
-  LOV-2009-06-19-104: § 9-5 annet og tredje ledd oppheves. (§ 9-5 has no ledd 2)
-  LOV-2009-06-19-104: § 9-5 annet og tredje ledd oppheves. (§ 9-5 has no ledd 2)
+  LOV-2009-06-19-104: § 4-9 fjerde ledd skal lyde: (an earlier change of § 4-9 was left out)
+  LOV-2009-06-19-104: § 9-5 annet og tredje ledd oppheves. (an earlier change of § 9-5 was left out)
+  LOV-2009-06-19-104: § 9-5 annet og tredje ledd oppheves. (an earlier change of § 9-5 was left out)
   LOV-2009-06-19-104: § 5-3 nytt tredje ledd skal lyde: (1 places, 2 texts)
+  LOV-2010-06-18-27: § 10-18 første ledd skal lyde: (a move in § 10-18 was not understood)
+  LOV-2010-06-18-27: § 10-18 andre ledd skal lyde: (a move in § 10-18 was not understood)
+  LOV-2010-06-18-27: § 10-18 tredje ledd skal lyde: (a move in § 10-18 was not understood)
   LOV-2010-06-18-27: Nåværende andre og tredje ledd blir hhv. nytt fjerde og femte ledd. (not understood)
+  LOV-2011-06-24-38: § 4-12 annet ledd annet punktum skal lyde: (an earlier change of § 4-12 was left out)
   LOV-2011-06-24-38: § 4-13 annet ledd første punktum skal lyde: (no § 4-13)
   LOV-2015-06-19-65: § 10-17 tredje punktum oppheves. Nåværende fjerde punktum blir tredje punktum. (§ 10-17 has no punktum 4)
   LOV-2015-06-19-65: § 10-17 tredje punktum oppheves. Nåværende fjerde punktum blir tredje punktum. (§ 10-17 has no punktum 4)
+  LOV-2025-06-20-109: I lov 29. november 1996 nr. 72 om petroleumsvirksomhet skal § 10-18 tredje ledd lyde: (an earlier change of § 10-18 was left out)
   LOV-2025-06-20-109: Nåværende tredje til femte ledd blir fjerde til nytt sjette ledd. (not understood)
   LOV-2026-06-19-48: § 11-3 annet ledd skal lyde: (no § 11-3)
 
@@ -213,18 +220,22 @@ Departementet kan, på tilsvarende vilkår som nevnt i første ledd første punk
 Departementet kan utpeke den som skal ha et særlig operatøransvar for den helhetlige driften av oppstrøms gassrørledningsnett og tilknyttede anlegg, herunder foreta skifte av operatør når særlige grunner tilsier det.
 Den helhetlige driften av oppstrøms gassrørledningsnett og tilknyttede anlegg skal skje i samsvar med forsvarlige tekniske og sunne økonomiske prinsipper. Den som har det særlige operatøransvar som nevnt i første ledd, skal opptre nøytralt og ikke-diskriminerende.
 Kongen kan gi nærmere regler om ansvar som nevnt i første og annet ledd, herunder bestemme at den som skal ha dette ansvaret, også skal treffe avgjørelser vedrørende adgang til oppstrøms gassrørledningnett, og at denne kan gi pålegg til eiere og brukere av oppstrøms gassrørledningsnett og tilknyttede anlegg og til rettighetshavere til utvinningstillatelser hvor det utvinnes petroleum, om å tilpasse sin virksomhet. Slikt pålegg skal kunne gis for å sikre en forsvarlig ressursforvaltning og effektiv drift av det aktuelle oppstrøms gassrørledningsnett.
-Kongen kan fastsette at lov 10. februar 1967 om behandlingsmåten i forvaltningssaker ikke skal gjelde for den som har et særlig operatøransvar etter første ledd.
+Kongen kan bestemme at lov 10. februar 1967 om behandlingsmåten i forvaltningssaker og lov 19. juni 1970 nr. 69 om offentlighet i forvaltningen ikke skal gjelde for den som har et særlig operativansvar etter første ledd.
+[usikker: LOV-2003-06-27-68, LOV-2006-05-19-16, LOV-2009-06-19-104]
 
 § 4-10. Ilandføring av petroleum
 Kongen bestemmer hvor og på hvilken måte ilandføring av petroleum skal skje.
+[usikker: LOV-2003-06-27-68]
 
 § 4-11. Levering til nasjonalt behov
 Kongen kan bestemme at rettighetshaver skal levere av sin produksjon til dekning av nasjonalt behov og besørge transport til Norge. Kongen kan videre bestemme hvem slik petroleum skal leveres til.
 For den petroleum som leveres skal det betales en pris som bestemmes på samme måte som den pris som legges til grunn ved beregning av produksjonsavgift med tillegg av transportomkostninger. For transporten gjelder § 4-9 fjerde ledd tilsvarende. Såfremt det ikke oppnås enighet om de øvrige vilkår for levering, fastsettes disse av departementet.
+[usikker: LOV-2003-06-27-68]
 
 § 4-12. Levering i tilfelle krig, krigsfare m.v.
 I tilfelle krig, krigsfare eller andre ekstraordinære kriseforhold kan Kongen bestemme at rettighetshaver skal stille petroleum til disposisjon for norske myndigheter.
-Bestemmelsene i § 4-11 annet ledd kommer tilsvarende til anvendelse såfremt den spesielle situasjon ikke tilsier noe annet. For transporten gjelder § 4-10 fjerde ledd tilsvarende.
+Bestemmelsene i § 4-11 annet ledd kommer tilsvarende til anvendelse såfremt den spesielle situasjon ikke tilsier noe annet. Kongen fastsetter i en slik situasjon prisen med bindende virkning.
+[usikker: LOV-2003-06-27-68, LOV-2011-06-24-38]
 
 Kapittel 5 Avslutning av petroleumsvirksomheten
 
@@ -244,6 +255,7 @@ Dersom en innretning er overdratt i medhold av § 10-12, er rettighetshaver og e
 Dersom vedtaket går ut på at innretningen skal brukes videre i petroleumsvirksomheten eller annen bruk, er rettighetshaver, eier og bruker i fellesskap forpliktet til å sørge for at fremtidige vedtak om disponering blir gjennomført, med mindre departementet bestemmer noe annet.
 Dersom vedtak om disponering ikke blir gjennomført innen den fastsatte frist, kan departementet iverksette nødvendige tiltak på vegne av rettighetshaver eller annen ansvarlig og for deres regning og risiko. Utgifter til slike tiltak er tvangsgrunnlag for utlegg.
 Bruk av innretning til annet enn petroleumsvirksomhet, hel eller delvis fjerning eller etterlatelse kan ikke vedtas etter denne lov for en innretning på land eller sjøgrunn undergitt privat eiendomsrett.
+[usikker: LOV-2009-06-19-104]
 
 § 5-4. Ansvar
 Den som er forpliktet til å gjennomføre disponeringsvedtak etter § 5-3 er ansvarlig for skade eller ulempe som voldes forsettlig eller uaktsomt i forbindelse med disponering av innretningen eller gjennomføring av vedtaket ellers.
@@ -389,11 +401,12 @@ Når vedtak som nevnt i annet ledd er begrunnet i forhold som ikke skyldes retti
 
 § 9-5. Krav til sikkerhetsdokumentasjon
 Beslutter rettighetshaver å utarbeide planer med sikte på godkjennelse eller tillatelse etter §§ 4-2 eller 4-3, skal planene og rettighetshavers dokumentasjon for gjennomføring av dette arbeidet forelegges departementet som ledd i tilsynet med sikkerheten.
-[usikker: LOV-2009-06-19-104]
+[usikker: LOV-2003-06-27-68, LOV-2009-06-19-104]
 
 § 9-6. Kvalifikasjoner
 Rettighetshaver og andre som deltar i petroleumsvirksomhet skal ha de nødvendige kvalifikasjoner til å utføre arbeidet på en forsvarlig måte. Opplæring skal finne sted i nødvendig utstrekning.
 Rettighetshaver plikter i tillegg å påse at enhver som utfører arbeid for seg overholder bestemmelsene i første ledd.
+[usikker: LOV-2003-06-27-68]
 
 Kapittel 10 Alminnelige bestemmelser
 
@@ -474,9 +487,10 @@ Forsettlig eller uaktsom overtredelse av bestemmelser eller vedtak truffet i ell
 [usikker: LOV-2015-06-19-65]
 
 § 10-18. Myndighet til å gi forskrifter og fastsette vilkår
-Kongen kan gi forskrifter til utfylling og gjennomføring av denne lov, herunder bl.a. bestemmelser om arbeidsforhold, taushetsplikt, og om rettighetshavers plikt til å gjøre opplysninger om virksomhet etter loven offentlig tilgjengelig.
-Kongen kan i forskrift pålegge rettighetshaver og forvaltningsorganer å gi opplysninger om betalinger. Forvaltningsorganer kan pålegges å gi slike opplysninger uten hinder av taushetsplikt. Opplysningene kan offentliggjøres både av avgiver og mottaker av opplysningene.
-Rettighetshaveren skal sørge for at ansatte på skip som leverer tjenester til petroleumsvirksomhet, ikke har dårligere lønnsvilkår enn det som følger av gjeldende landsomfattende tariffavtaler. Dette gjelder likevel ikke transport av petroleum i bulk. Kongen kan gi forskrift om hvordan rettighetshaverens forpliktelser kan oppfylles.
+Kongen kan gi forskrifter til utfylling og gjennomføring av denne lov, herunder bl.a. bestemmelser om arbeidsforhold, taushetsplikt, og om rettighetshavers plikt til å gjøre opplysninger om virksomhet etter loven offentlig tilgjengelig. Kongen kan også gi forskrifter om opplysningsplikt for ivaretakelse av Norges plikter etter EØS-avtalen.
+I forbindelse med enkeltvedtak kan det settes andre vilkår enn de som er nevnt i denne lov, når de har en naturlig tilknytning til det tiltak eller den virksomhet som enkeltvedtaket gjelder.
+Departementet kan i forskrift gi pålegg om at fartøy som driver undersøkelse etter petroleum skal ha om bord og bruke utstyr som overvåker og rapporterer aktiviteten til fartøyet, som for eksempel satelittsporingsutstyr og ferdskriver.
+[usikker: LOV-2010-06-18-27, LOV-2025-06-20-109]
 
 Kapittel 11 Ikrafttredelse og endring av lover
 
@@ -486,6 +500,7 @@ Denne lov trer i kraft fra den tid Kongen bestemmer. Kongen kan bestemme at enke
 § 4-5 gjelder ikke utvinningstillatelser som er gitt før 1. juli 1985.
 Departementet kan fravike bestemmelsene i § 4-9 annet ledd om utvinningsområdets avskipningspunkt overfor utvinningstillatelser som er gitt i medhold av kgl.res. 9. april 1965 om utforsking og utnyttelse av undersjøiske petroleumsforekomster (1965-resolusjonen).
 Forskrifter gitt i medhold av tidligere lov av 21. juni 1963 nr. 12 om vitenskapelig utforskning og undersøkelse etter og utnyttelse av andre undersjøiske naturforekomster enn petroleumsforekomster eller lov av 22. mars 1985 nr. 11 om petroleumsvirksomhet eller med hjemmel i forskrifter gitt i medhold av disse lovene gjelder for så vidt ikke annet er eller blir bestemt.
+[usikker: LOV-1999-06-25-54]
 
 § 11-2. Opphevelse og endring av lover
 Fra den tid loven trer i kraft, oppheves lov av 22. mars 1985 nr. 11 om petroleumsvirksomhet.
