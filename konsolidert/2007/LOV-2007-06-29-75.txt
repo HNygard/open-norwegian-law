@@ -8,7 +8,7 @@ Endringslover: LOV-2008-03-14-6, LOV-2008-06-27-63, LOV-2009-03-06-12, LOV-2009-
 
 Lov om verdipapirhandel (verdipapirhandelloven)
 
-IKKE FULLSTENDIG: 201 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 200 endringer er ikke satt inn:
   LOV-2009-03-06-12: I lov 29. juni 2007 nr. 75 om verdipapirhandel (verdipapirhandelloven) skal § 6-3 nytt annet ledd lyde: (1 places, 4 texts)
   LOV-2009-06-19-48: Lov om endringer i lov 12. juni 1981 nr. 52 om verdipapirfond og enkelte andre lover (listed as changed, but no change was read)
   LOV-2009-06-19-77: Lov om endringer i aksjeloven og allmennaksjeloven mv. (gjennomføring av aksjonærrettighetsdirektivet i norsk rett mv.) (listed as changed, but no change was read)
@@ -128,7 +128,6 @@ IKKE FULLSTENDIG: 201 endringer er ikke satt inn:
   LOV-2024-06-21-41: § 14-4 første ledd nr. 5 skal lyde: (no § 14-4)
   LOV-2024-06-21-41: § 19-6 tredje og fjerde ledd skal lyde: (no § 19-6)
   LOV-2024-06-21-41: § 19-6 tredje og fjerde ledd skal lyde: (no § 19-6)
-  LOV-2024-06-25-60: Kapitteloverskriften til kapittel 8 skal lyde: (1 places, no text)
   LOV-2024-12-13-76: 3. I lov 29. juni 2007 nr. 75 om verdipapirhandel skal § 19-3 tredje ledd nr. 4 og fjerde ledd første punktum lyde: (several kinds of places)
   LOV-2024-12-20-93: § 2-8 fjerde og nytt femte ledd skal lyde: (no § 2-8)
   LOV-2024-12-20-93: § 2-8 fjerde og nytt femte ledd skal lyde: (no § 2-8)
@@ -818,7 +817,7 @@ Dersom det orienteres om tilbud i annonser eller på annen måte, skal det samti
 Dersom prospektet ikke inneholder opplysninger om pris eller fremgangsmåten for prisfastsettelsen, kan aksept av tilbudet tilbakekalles innen to dager etter at endelig pris og antall verdipapirer som tilbys er registrert hos prospektmyndigheten eller i Foretaksregisteret. Departementet kan i forskrift fastsette regler om slik registrering.
 Dersom det offentliggjøres tillegg som nevnt i § 7-15, kan aksept av tilbudt gjort før tillegget ble offentliggjort tilbakekalles innen to dager etter slik offentliggjøring dersom den nye omstendigheten, feilen eller unøyaktigheten som nevnt i § 7-15 fremkom før akseptfristens utløp og før levering av verdipapirene. Siste dato for tilbakekall av aksepten skal angis i tillegget.
 
-Kapittel 8. Egenhandel
+Kapittel 8 Gjennomføring av verdipapirmarkedsforordningen og DLT-forordningen
 
 § 8-1. Verdipapirmarkedsforordningen
 Bestemmelsene i dette kapittel gjelder ansatte i:

@@ -8,7 +8,7 @@ Endringslover: LOV-1999-06-18-41, LOV-1999-12-17-93, LOV-2000-03-10-15, LOV-2000
 
 Lov om årsregnskap m.v. (regnskapsloven).
 
-IKKE FULLSTENDIG: 71 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 70 endringer er ikke satt inn:
   LOV-2000-12-21-108: § 9-2 første ledd annet og tredje punktum skal lyde: (2 places, 1 sentences)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-19-122: Nåværende åttende og niende ledd blir nye niende og tiende ledd, der tiende ledd skal lyde: (not understood)
@@ -62,7 +62,6 @@ IKKE FULLSTENDIG: 71 endringer er ikke satt inn:
   LOV-2021-12-22-161: Nåværende tiende ledd blir nytt ellevte ledd. (an earlier change of § 3-3c was left out)
   LOV-2023-06-16-67: § 8-2 femte ledd skal lyde: (§ 8-2 has no ledd 5)
   LOV-2024-06-21-41: 2. I lov 17. juli 1998 nr. 56 om årsregnskap m.v. skal § 1-2 første ledd nr. 5 lyde: (an earlier change of § 1-2 was left out)
-  LOV-2024-06-21-42: I kapittel 3 skal kapitteloverskriften lyde: (1 places, no text)
   LOV-2025-04-10-11: § 3-2 første ledd skal lyde: (ledd 3 became 4, not 2)
   LOV-2025-04-10-11: § 3-2 annet ledd oppheves. (ledd 3 became 4, not 2)
   LOV-2025-04-10-11: Nåværende tredje og fjerde ledd blir annet og tredje ledd og skal lyde: (ledd 3 became 4, not 2)
@@ -408,7 +407,7 @@ Første ledd gjelder også for redegjørelsen om foretaksstyring som nevnt i § 
 Bestemmelsene i § 3-5 om signering av årsregnskapet og påtegnet forbehold gjelder også for årsberetningen.
 Signering av årsberetningen og påtegnet forbehold skal anses å omfatte redegjørelsen om foretaksstyring som nevnt i § 2-9 og rapport om betaling til myndigheter mv. som nevnt i § 2-10, når det er henvist til slike redegjørelser eller slik rapport i årsberetningen.
 
-Kapittel 3 Årsregnskap og årsberetning
+Kapittel 3 Årsregnskap
 
 § 3-1. Plikt til å utarbeide årsregnskap og årsberetning
 Regnskapspliktige skal for hvert regnskapsår utarbeide årsregnskap i samsvar med bestemmelsene i denne loven. Små foretak kan ved utarbeidelse av årsregnskap følge de unntaksbestemmelser som fremgår av loven.

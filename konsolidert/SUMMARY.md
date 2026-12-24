@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 216
   - Ikke fullstendige: 633
 - Uten endringer funnet: 4182
-- Endringer satt inn: 23037
-- Endringer utelatt: 10136
+- Endringer satt inn: 23042
+- Endringer utelatt: 10131
 
 ## Per år
 
@@ -84,12 +84,12 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § X ledd N has no punktum N | 206 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
 | there is a § X already | 172 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-78 |
 | § X has text between its ledd | 151 | LOV-1984-06-08-51, LOV-1985-06-14-77, LOV-1988-05-20-32 |
-| N places, no text | 143 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1983-03-04-3 |
+| N places, no text | 136 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1983-03-04-3 |
 | § X has N lists | 110 | LOV-1982-12-17-86, LOV-1983-03-04-3, LOV-1983-03-04-7 |
 | § X ledd N has no nr N | 70 | LOV-1982-11-19-66, LOV-1984-06-08-58, LOV-1984-06-08-59 |
 | § X wanted, § X given | 70 | LOV-1982-11-19-66, LOV-1985-06-14-77, LOV-1988-06-10-40 |
 | § X ledd N has no bokstav X | 69 | LOV-1984-06-08-59, LOV-1985-06-14-61, LOV-1985-06-14-77 |
-| no chapter X | 52 | LOV-1984-06-08-58, LOV-1985-06-21-79, LOV-1985-12-20-108 |
+| no chapter X | 54 | LOV-1984-06-08-58, LOV-1985-06-21-79, LOV-1985-12-20-108 |
 | punktum N became M, not K | 48 | LOV-1985-06-14-77, LOV-1985-06-21-78, LOV-1991-07-04-47 |
 | several kinds of places | 47 | LOV-1982-12-17-86, LOV-1984-06-08-58, LOV-1985-05-24-28 |
 | not a place in a § | 34 | LOV-1992-12-04-132, LOV-1995-08-04-53, LOV-1997-02-28-19 |

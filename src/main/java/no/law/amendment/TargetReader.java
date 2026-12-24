@@ -115,7 +115,7 @@ final class TargetReader {
 
     private void readLeaf(Token token) {
         Kind kind = token.type == Type.INTRO ? Kind.INNLEDNING
-                : token.text.toLowerCase().contains("lov") ? Kind.TITTEL : Kind.OVERSKRIFT;
+                : token.text.matches("(?iu).*\\blov(?:a|en)s?\\b.*") ? Kind.TITTEL : Kind.OVERSKRIFT;
         if (leaf != null) {
             throw new NotUnderstood("two headings");
         }
