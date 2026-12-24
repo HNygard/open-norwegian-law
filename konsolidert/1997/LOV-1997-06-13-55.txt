@@ -8,7 +8,9 @@ Endringslover: LOV-1999-12-22-104, LOV-2007-12-21-133, LOV-2009-06-19-103, LOV-2
 
 Lov om serveringsvirksomhet (serveringsloven).
 
-IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 4 endringer er ikke satt inn:
+  LOV-2007-12-21-133: § 15 nytt første ledd skal lyde: (ledd 3 became 4: old or new number?)
+  LOV-2007-12-21-133: § 15 tredje ledd skal lyde: (ledd 3 became 4: old or new number?)
   LOV-2015-06-19-65: § 21 annet ledd oppheves. (§ 21 has no ledd 2)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
 
@@ -109,12 +111,12 @@ Bevillingshaveren plikter uten ugrunnet opphold å sende melding til kommunen ve
 Melding om forhold som nevnt i bokstav a og b skal inneholde slik dokumentasjon som kreves etter § 8.
 
 § 15. Åpningstider
-Kommunen kan i forskrift fastsette åpningstider for de serveringsstedene som ligger i kommunen.
 Serveringsstedet kan holdes åpent fra kl. 06.00 til kl. 01.00 med mindre kommunen fastsetter annet i forskrift.
-Vedtak om å innskrenke åpningstidene fastsatt etter kommunale forskrifter kan tidligst tre i kraft tre måneder etter at vedtaket er truffet.
 Kommunen kan, når særlige grunner foreligger, gjøre unntak fra gjeldende åpningstidsbestemmelser for det enkelte serveringssted.
+Vedtak om å innskrenke åpningstidene etter første eller andre ledd, kan tidligst tre i kraft tre måneder etter at vedtaket er truffet.
 Kommunen kan ved enkeltstående anledninger gi tillatelse til å lukke senere eller åpne tidligere enn til de tider som er fastsatt etter første eller andre ledd. Når en innehaver av skjenkebevilling får innvilget søknad om utvidet skjenketid ved enkeltanledninger etter alkohollovens § 4-4, innebærer dette samtidig at åpningstiden er utvidet tilsvarende.
 Åpningstider fastsatt etter første, andre eller fjerde ledd gjelder ikke servering ved overnattingssteder til overnattingsgjester.
+[usikker: LOV-2007-12-21-133]
 
 § 16. Ordensvakter og bortvisning av gjester
 Når politiet finner det påkrevet, skal det ved serveringssteder holdes ordensvakter i henhold til lov 5. januar 2001 nr. 1 om vaktvirksomhet.

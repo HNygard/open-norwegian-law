@@ -8,15 +8,12 @@ Endringslover: LOV-1992-01-24-13, LOV-1993-06-11-83, LOV-1997-06-13-44, LOV-1998
 
 Lov om statsforetak.
 
-IKKE FULLSTENDIG: 10 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
   LOV-1992-01-24-13: § 61 nr. 5 oppheves. (§ 61 has 5 lists)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
-  LOV-2005-06-17-103: § 55 tredje ledd oppheves. (ledd 4 became 4, not 3)
-  LOV-2005-06-17-103: Nåværende § 55 fjerde ledd blir nytt tredje ledd og skal lyde: (ledd 4 became 4, not 3)
-  LOV-2005-06-17-103: Nåværende § 55 fjerde ledd blir nytt tredje ledd og skal lyde: (ledd 4 became 4, not 3)
-  LOV-2016-01-22-1: § 55 tredje ledd blir oppheva. (an earlier change of § 55 was left out)
-  LOV-2016-01-22-1: Noverande § 55 fjerde ledd blir tredje ledd og skal lyde: (an earlier change of § 55 was left out)
-  LOV-2016-01-22-1: Noverande § 55 fjerde ledd blir tredje ledd og skal lyde: (an earlier change of § 55 was left out)
+  LOV-2016-01-22-1: § 55 tredje ledd blir oppheva. (§ 55 has no ledd 4)
+  LOV-2016-01-22-1: Noverande § 55 fjerde ledd blir tredje ledd og skal lyde: (§ 55 has no ledd 4)
+  LOV-2016-01-22-1: Noverande § 55 fjerde ledd blir tredje ledd og skal lyde: (§ 55 has no ledd 4)
   LOV-2020-05-26-54: Midlertidig lov om unntak fra krav til fysisk møte mv. i foretakslovgivningen for å avhjelpe konsekvenser av utbrudd av covid-19 (listed as changed, but no change was read)
   LOV-2025-04-10-9: Lov om statsføretak (statsføretakslova) (listed as changed, but no change was read)
 
@@ -303,9 +300,8 @@ Kap. 11. Omdanning til statsforetak
 § 55. Omdanning til statsforetak
 En statlig virksomhet eller virksomhet som drives av et heleid statsaksjeselskap eller statsallmennaksjeselskap, eller del av slik virksomhet, kan som helhet overføres til et statsforetak ved at eiendeler, rettigheter, herunder offentlige tillatelser, og forpliktelser som er knyttet til virksomheten overføres til statsforetaket. Fordringshavere og øvrige rettighetshavere kan ikke motsette seg overføringen eller gjøre gjeldende at den utgjør en bortfallsgrunn for rettsforholdet.
 Som heleid statsaksjeselskap og statsallmennaksjeselskap etter første ledd regnes også heleid datteraksjeselskap eller datterallmennaksjeselskap til et aksjeselskap eller allmennaksjeselskap hvor staten eier alle aksjer, og heleid datteraksjeselskap eller datterallmennaksjeselskap til et statsforetak.
-Tjenestemannsloven § 13 nr. 2 til nr. 6 om fortrinnsrett til annen statsstilling og ventelønn skal ved omdanning av statlig virksomhet til statsforetak fortsatt gjelde for arbeidstakere som blir sagt opp av grunn som nevnt i tjenestemannsloven § 13 nr. 1 (a), (b) og (c), og som var omfattet av disse reglene før omdanningen. Fortrinnsretten til annen statsstilling og retten til ventelønn etter forrige punktum opphører på et nærmere fastsatt tidspunkt etter omdanningen til statsforetak. Tidspunktet fastsettes av departementet for det enkelte statsforetak, og angis i stiftelsesdokumentet, jfr. § 8 første ledd nr. 5. Bestemmelsen i leddet her gjør ingen innskrenkninger i arbeidstakerens rettigheter etter arbeidsmiljøloven §§ 14-2 og 15-7 andre ledd.
-Kongen kan i forskrift eller for det enkelte tilfelle gi nærmere bestemmelser om overføring av virksomhet til statsforetak etter første, annet og tredje ledd.
-[usikker: LOV-2005-06-17-103, LOV-2016-01-22-1]
+Kongen kan i forskrift eller for det enkelte tilfelle gi nærmere bestemmelser om overføring av virksomhet til statsforetak etter første og annet ledd.
+[usikker: LOV-2016-01-22-1]
 
 Kap. 12. Erstatnings- og straffeansvar
 

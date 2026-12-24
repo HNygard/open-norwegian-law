@@ -671,6 +671,16 @@ public class ConsolidatorTest {
         assertLedd(result, "§ 15-4", "En.", text, "Seks.");
     }
 
+    /** Is "fjerde ledd" the old fourth or the new one? Nothing says. */
+    @Test
+    void newTextForALeddThatGetsAnotherNumber() {
+        String down = "ledd 3 became 2: old or new number?";
+        assertNotApplied(change(threeLedd(), "! § 5 første ledd oppheves.", "! § 5 tredje ledd skal lyde:", "Ny."), down, down);
+        String up = "ledd 3 became 4: old or new number?";
+        assertNotApplied(change(threeLedd(), "! § 5 nytt annet ledd skal lyde:", "Ny.", "! § 5 tredje ledd skal lyde:", "Ny."), up, up);
+        assertLedd(change(threeLedd(), "! § 5 tredje ledd oppheves.", "! § 5 annet ledd skal lyde:", "Ny."), "§ 5", "En. To. Tre.", "Ny.");
+    }
+
     @Test
     void moveCannotDisplaceAnUnrepealedParagraph() {
         Consolidated result = change(threeLedd(), "! § 5 nåværende annet ledd blir første ledd og skal lyde:", "Ny.");

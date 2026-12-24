@@ -208,7 +208,30 @@ final class Siblings {
                 }
             }
         }
+        if (kind == Kind.LEDD) {
+            replaced.retainAll(texts.keySet());
+            checkPlaces(old.keySet(), moved, repealed, texts.keySet(), replaced);
+        }
         store.accept(isCounted ? byPosition(old, moved, gone, texts, replaced) : byNumber(old, moved, gone, texts));
+    }
+
+    /** A ledd with a new text, and no word about a move, must keep its number: else it may be the old or the new one. */
+    private void checkPlaces(Set<String> old, Map<String, String> moved, Set<String> repealed, Set<String> texts, Set<String> replaced) {
+        Set<String> inserted = new HashSet<>(texts);
+        inserted.removeAll(replaced);
+        int position = 1;
+        for (String at : old) {
+            if (repealed.contains(at)) {
+                continue;
+            }
+            while (inserted.contains(String.valueOf(position))) {
+                position++;
+            }
+            if (replaced.contains(at) && !moved.containsKey(at) && !moved.containsValue(at) && !at.equals(String.valueOf(position))) {
+                throw new CannotApply(kind.text + " " + at + " became " + position + ": old or new number?");
+            }
+            position++;
+        }
     }
 
     /** Bokstav and nr carry their own number. */

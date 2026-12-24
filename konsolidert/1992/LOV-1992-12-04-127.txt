@@ -8,7 +8,7 @@ Endringslover: LOV-1993-12-17-126, LOV-1994-06-16-18, LOV-1994-06-24-45, LOV-199
 
 Lov om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsloven)
 
-IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 29 endringer er ikke satt inn:
   LOV-1993-12-17-126: § 5-4 første ledd tredje og fjerde punktum skal lyde: (§ 5-4 ledd 1 has no punktum 4)
   LOV-1993-12-17-126: § 5-4 første ledd tredje og fjerde punktum skal lyde: (§ 5-4 ledd 1 has no punktum 4)
   LOV-1996-02-02-6: Kapittel 6 skal lyde: (the chapter's text does not start with its heading)
@@ -36,10 +36,6 @@ IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
   LOV-2015-02-06-7: § 3-1 andre ledd skal lyde: (an earlier change of § 3-1 was left out)
   LOV-2015-06-19-65: § 10-1 fjerde ledd oppheves. (§ 10-1 has no ledd 4)
   LOV-2019-06-21-58: § 6-2 andre ledd oppheves. (an earlier change of § 6-2 was left out)
-  LOV-2019-06-21-58: § 7-1 andre ledd skal lyde: (ledd 4 became 4, not 3)
-  LOV-2019-06-21-58: § 7-1 tredje ledd oppheves. Nåværende fjerde ledd blir nytt tredje ledd, som skal lyde: (ledd 4 became 4, not 3)
-  LOV-2019-06-21-58: § 7-1 tredje ledd oppheves. Nåværende fjerde ledd blir nytt tredje ledd, som skal lyde: (ledd 4 became 4, not 3)
-  LOV-2019-06-21-58: § 7-1 tredje ledd oppheves. Nåværende fjerde ledd blir nytt tredje ledd, som skal lyde: (ledd 4 became 4, not 3)
   LOV-2024-12-13-76: 2. I lov 4. desember 1992 nr. 127 om kringkasting og audiovisuelle bestillingstjenester skal § 2-2 første ledd lyde: (an earlier change of § 2-2 was left out)
   LOV-2025-02-28-2: § 2-1 tredje ledd skal lyde: (an earlier change of § 2-1 was left out)
 
@@ -392,10 +388,8 @@ Kap. 7. Kringkastingsrådet og distriktsprogramrådene
 
 § 7-1. Kringkastingsrådets oppgave
 Kringkastingsrådet skal drøfte og uttale seg om hovedlinjene for programvirksomheten i Norsk rikskringkasting.
-Kringkastingsrådet skal uttale seg i de programsaker som kringkastingssjefen forelegger for det, eller som Kringkastingsrådet finner grunn til å ta opp.
-Styret og kringkastingssjefen kan innhente Kringkastingsrådets uttalelse i administrative og økonomiske saker.
-Kongen kan gi instruks for Kringkastingsrådet.
-[usikker: LOV-2019-06-21-58]
+Kringkastingsrådet skal uttale seg i de programsaker som kringkastingssjefen forelegger for det, blant annet på grunnlag av innkomne henvendelser fra publikum om programvirksomheten, eller som Kringkastingsrådet finner grunn til å ta opp.
+Kongen kan gi forskrift om Kringkastingsrådet.
 
 § 7-2. Kringkastingsrådets sammensetning
 Kringkastingsrådet består av 14 medlemmer med personlige varamedlemmer. Stortinget oppnevner ti medlemmer, hvorav ett medlem er lederen av Samisk Programråd. Kongen oppnevner fire medlemmer, deriblant lederen og nestlederen.

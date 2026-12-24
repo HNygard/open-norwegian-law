@@ -8,7 +8,7 @@ Endringslover: LOV-1994-03-11-3, LOV-1994-06-24-39, LOV-1996-11-22-67, LOV-1997-
 
 Lov av 11. juni 1993 nr. 101 om luftfart (luftfartsloven)
 
-IKKE FULLSTENDIG: 51 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 46 endringer er ikke satt inn:
   LOV-1994-03-11-3: I kapittel III skal nytt avsnitt F med §§ 3-50, 3-51 og 3-52 lyde: (not understood)
   LOV-1996-11-22-67: I følgende bestemmelser skal «bank som eies av staten ved Postverket» endres til «Postbanken BA»: (not understood)
   LOV-1998-01-09-5: Lov om endringer i lov 29. november 1996 nr 73 om formidling av landsdekkende postsendinger (postloven) og i enkelte andre lover. (listed as changed, but no change was read)
@@ -29,11 +29,6 @@ IKKE FULLSTENDIG: 51 endringer er ikke satt inn:
   LOV-2003-06-20-52: § 13-8 nytt første ledd skal lyde: (a move in § 13-8 was not understood)
   LOV-2003-06-20-52: Nåværende første ledd i § 13-8 blir nytt annet ledd. (not understood)
   LOV-2004-01-16-4: Første ledd annet punktum skal lyde: (the sentence has a list)
-  LOV-2004-01-16-4: Første ledd skal lyde: (ledd 3 became 3, not 2)
-  LOV-2004-01-16-4: Annet ledd oppheves. (ledd 3 became 3, not 2)
-  LOV-2004-01-16-4: Nåværende tredje ledd blir annet ledd og skal lyde: (ledd 3 became 3, not 2)
-  LOV-2004-01-16-4: Nåværende tredje ledd blir annet ledd og skal lyde: (ledd 3 became 3, not 2)
-  LOV-2004-01-16-4: Nåværende fjerde ledd blir tredje ledd. (ledd 3 became 3, not 2)
   LOV-2007-01-26-3: § 13-2 fjerde ledd skal lyde: (an earlier change of § 13-2 was left out)
   LOV-2007-04-20-15: Ny § 13-4 skal lyde: (there is a § 13-4 already)
   LOV-2007-04-20-15: Nytt underkapittel G i kapittel X skal lyde: (not understood)
@@ -882,11 +877,9 @@ Som lufttransport regnes i paragrafen her den tid som godset er i fraktførerens
 Fraktføreren er ansvarlig for tap som følge av forsinkelse ved lufttransport av passasjerer, reisegods og gods, med mindre han godtgjør at han selv og hans folk har tatt alle forholdsregler som med rimelighet kan kreves for å unngå tapet, eller at dette ikke har vært mulig for dem.
 
 § 10-21. Om skadelidtes medvirkning m.v.
-Ved befordring av passasjerer eller reisegods skal erstatning settes ned eller helt falle bort dersom den skadelidte selv ved egen skyld har medvirket til skaden. Blir en passasjer drept eller skadd og noen annen enn passasjeren selv krever erstatning, skal erstatningen også settes ned eller helt falle bort dersom fraktføreren godtgjør at passasjeren ved egen skyld har medvirket til skaden.
-Ved godstransport skal erstatningen settes ned eller helt falle bort dersom skadelidte ved egen skyld har medvirket til skaden.
-Nedsetting eller bortfall av erstatning etter første og annet ledd skjer etter en vurdering av hva som er rimelig hensett til graden av medvirkning.
+Erstatning etter kapitlet her skal settes ned eller helt falle bort dersom fraktføreren godtgjør at den skadelidte, eller den som skadelidte utleder sin rett fra, ved egen skyld har medvirket til skaden. Blir en passasjer drept eller skadd og noen annen enn passasjeren selv krever erstatning, skal erstatningen også settes ned eller helt falle bort dersom fraktføreren godtgjør at passasjeren ved egen skyld har medvirket til skaden.
+Nedsetting eller bortfall av erstatning etter første ledd skjer etter en vurdering av hva som er rimelig hensett til graden av medvirkning.
 For lufttransport innen riket som foretas uten mellomlanding utenlands, gjelder lov 13. juni 1969 nr. 26 om skadeserstatning §§ 5-1 og 5-2.
-[usikker: LOV-2004-01-16-4]
 
 § 10-22. Begrensninger i fraktførers ansvar
 Fraktføreren kan ikke fraskrive seg eller begrense ansvar etter § 10-17 ved befordring av passasjerer, som ikke overstiger et erstatningsbeløp fastsatt av departementet i forskrift for hver enkelt passasjer. For beløp som overstiger beløpet fastsatt av departementet i forskrift for hver enkelt passasjer, er fraktføreren ikke ansvarlig etter § 10-17 dersom fraktføreren godtgjør at:
