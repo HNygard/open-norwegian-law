@@ -12,12 +12,24 @@ import java.util.stream.Collectors;
 /** One line of an amending law gives what it does, and where. The lines are from real announcements. */
 public class InstructionReaderTest {
     @Test
+    void pairedMoves() {
+        Assertions.assertFalse(InstructionReader.read("Nåværende fjerde, femte og sjette ledd blir henholdsvis femte, sjette og sjuende ledd.",
+                Collections.singletonList(new Place(Place.Kind.PARAGRAF, "3-2"))).isPresent());
+        assertUnknown("§ 2 første ledd og § 3 annet ledd blir henholdsvis tredje og fjerde ledd.");
+        assertUnknown("§ 85 annet ledd oppheves. Nåværende tredje og fjerde ledd blir henholdsvis annet og tredje ledd.");
+        assertReads("Nåværende annet og tredje ledd blir henholdsvis tredje og fjerde ledd.",
+                Collections.singletonList(new Place(Place.Kind.PARAGRAF, "7")),
+                "renumber § 7/ledd 2 -> § 7/ledd 3", "renumber § 7/ledd 3 -> § 7/ledd 4");
+    }
+
+    @Test
     void pluralLetters() {
         assertUnknown("§ 2 bokstav h og i oppheves. Nye bokstaver k og l skal lyde:");
         assertUnknown("§ 2 bokstaver æ til ø oppheves.");
         assertUnknown("§ 2a-2 nye bokstaver f, g, h og i skal lyde:");
         assertReads("§ 2-3 første ledd nye bokstaver k, l og m skal lyde:", "insert § 2-3/ledd 1/bokstav k", "insert § 2-3/ledd 1/bokstav l", "insert § 2-3/ledd 1/bokstav m");
     }
+
 
     @Test
     void movesWithTil() {
