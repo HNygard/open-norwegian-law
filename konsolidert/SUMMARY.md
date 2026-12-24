@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 216
   - Ikke fullstendige: 633
 - Uten endringer funnet: 4182
-- Endringer satt inn: 23042
-- Endringer utelatt: 10131
+- Endringer satt inn: 23040
+- Endringer utelatt: 10133
 
 ## Per år
 
@@ -89,7 +89,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § X ledd N has no nr N | 70 | LOV-1982-11-19-66, LOV-1984-06-08-58, LOV-1984-06-08-59 |
 | § X wanted, § X given | 70 | LOV-1982-11-19-66, LOV-1985-06-14-77, LOV-1988-06-10-40 |
 | § X ledd N has no bokstav X | 69 | LOV-1984-06-08-59, LOV-1985-06-14-61, LOV-1985-06-14-77 |
-| no chapter X | 54 | LOV-1984-06-08-58, LOV-1985-06-21-79, LOV-1985-12-20-108 |
+| no chapter X | 50 | LOV-1985-06-21-79, LOV-1985-12-20-108, LOV-1986-07-11-53 |
 | punktum N became M, not K | 48 | LOV-1985-06-14-77, LOV-1985-06-21-78, LOV-1991-07-04-47 |
 | several kinds of places | 47 | LOV-1982-12-17-86, LOV-1984-06-08-58, LOV-1985-05-24-28 |
 | not a place in a § | 34 | LOV-1992-12-04-132, LOV-1995-08-04-53, LOV-1997-02-28-19 |
@@ -115,6 +115,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | two texts for punktum N | 8 | LOV-1999-03-26-14, LOV-2001-05-18-21 |
 | § X ledd N would be empty | 8 | LOV-1992-12-04-132, LOV-1997-06-13-42, LOV-1997-06-13-44 |
 | no list to introduce | 6 | LOV-1984-06-08-59, LOV-1995-06-23-39, LOV-2004-11-19-73 |
+| the heading is for a new chapter X | 6 | LOV-1984-06-08-58, LOV-1985-06-21-82, LOV-1992-09-25-107 |
 | two texts for bokstav X | 4 | LOV-1999-03-26-14, LOV-2001-05-18-21 |
 | § X ledd N bokstav X has no nr N | 4 | LOV-1989-06-16-69, LOV-1999-03-26-14, LOV-1999-06-25-46 |
 | N wanted, -, N given | 3 | LOV-1999-03-26-14, LOV-2024-01-12-1 |
