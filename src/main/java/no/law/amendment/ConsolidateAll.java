@@ -88,7 +88,7 @@ public class ConsolidateAll {
         int withAmendments = 0;
         int completeWithAmendments = 0;
         int amendingLawCount = 0;
-        Map<String, Integer> reasons = new TreeMap<>();
+        Omissions reasons = new Omissions();
         Map<String, int[]> perYear = new TreeMap<>(); // year -> [total, complete, incomplete]
 
         for (String lawId : lawIds) {
@@ -124,7 +124,7 @@ public class ConsolidateAll {
             perYear.computeIfAbsent(year, y -> new int[3])[0]++;
             perYear.get(year)[isComplete ? 1 : 2]++;
             for (Consolidated.Change change : consolidated.notApplied) {
-                reasons.merge(change.why, 1, Integer::sum);
+                reasons.add(lawId, change, contents.get(change.changedBy));
             }
         }
 
@@ -207,7 +207,7 @@ public class ConsolidateAll {
 
     private static String summary(int total, int complete, int incomplete, int withAmendments,
                                   int completeWithAmendments, int applied, int notApplied,
-                                  Map<String, Integer> reasons, Map<String, int[]> perYear,
+                                  Omissions reasons, Map<String, int[]> perYear,
                                   int amendingLawCount) {
         StringBuilder out = new StringBuilder();
         out.append("# Konsolidering fra Norsk Lovtidend\n\n");
@@ -236,12 +236,7 @@ public class ConsolidateAll {
                 .append(" | ").append(counts[2])
                 .append(" |\n"));
         out.append("\n## Utelatte endringer, gruppert etter grunn\n\n");
-        out.append("| Grunn | Antall |\n");
-        out.append("|---|---:|\n");
-        reasons.entrySet().stream()
-                .sorted(Map.Entry.<String, Integer>comparingByValue().reversed()
-                        .thenComparing(Map.Entry.comparingByKey()))
-                .forEach(e -> out.append("| ").append(e.getKey()).append(" | ").append(e.getValue()).append(" |\n"));
+        out.append(reasons);
         return out.toString();
     }
 }
