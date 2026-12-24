@@ -505,4 +505,14 @@ public class AnnouncementReaderTest {
         assertAmendments(AnnouncementReader.read(LawPage.read(html), "LOV-2015-06-19-65", Collections.emptyMap()),
                 "LOV-1990-02-01-7: repeal § 5", "LOV-1902-05-22-13: repeal § 1", "LOV-1902-05-22-13: repeal § 34", "LOV-1902-05-22-13: repeal § 35");
     }
+
+    /** At the end of LOV-2010-03-26-8: the corrections are in the announced law. */
+    @Test
+    void correctionsAfterTheProvisions() {
+        String html = "<div id='documentMeta'><h1>Lov om testing</h1></div><div id='documentBody'>"
+                + "<div class='paragraf'><h2 class='paragrafHeader'><span class='paragrafValue'>§ 3.</span></h2>"
+                + "<p class='avsnitt'>Fra samme tid gjøres følgende endringer i lov 1. februar 1990 nr. 7:</p><p class='marg'>§ 5 oppheves.</p></div>"
+                + "<div class='kapittel'><h2>Rettelser</h2><p class='marg'>§ 11 første ledd skal lyde:</p><p class='avsnitt'>Rettet.</p></div></div>";
+        assertAmendments(AnnouncementReader.read(LawPage.read(html), "LOV-2010-03-26-8", Collections.emptyMap()), "LOV-1990-02-01-7: repeal § 5");
+    }
 }

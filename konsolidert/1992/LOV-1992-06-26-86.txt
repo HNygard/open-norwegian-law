@@ -8,7 +8,7 @@ Endringslover: LOV-1992-07-17-99, LOV-1992-11-27-110, LOV-1993-01-08-20, LOV-199
 
 Lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse (tvangsfullbyrdelsesloven)
 
-IKKE FULLSTENDIG: 67 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 70 endringer er ikke satt inn:
   LOV-1992-07-17-99: 4) I lov av 26. juni 1992 nr. 86 om tvangsfullbyrdelse og midlertidig sikring (tvangsfullbyrdelsesloven), § 16-3 nr. 98 oppheves endringen i lov av 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 4 første ledd. (not understood)
   LOV-1992-11-27-110: § 5-2 annet ledd nytt femte punktum skal lyde: (§ 5-2 has text between its ledd)
   LOV-1992-11-27-110: § 5-2 annet ledd nåværende femte punktum blir nytt sjette punktum. (§ 5-2 has text between its ledd)
@@ -67,13 +67,16 @@ IKKE FULLSTENDIG: 67 endringer er ikke satt inn:
   LOV-2019-03-15-6: § 7-20 fjerde og femte ledd skal lyde: (an earlier change of § 7-20 was left out)
   LOV-2019-06-21-31: § 1-2 nytt tredje ledd skal lyde: (an earlier change of § 1-2 was left out)
   LOV-2021-05-28-47: I lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse skal § 1-2 andre ledd lyde: (an earlier change of § 1-2 was left out)
-  LOV-2025-04-25-12: Lov om innkreving av statlige krav mv. (innkrevingsloven) (listed as changed, but no change was read)
+  LOV-2025-04-25-12: Kapittel 7 skal lyde: (the text of chapter 7 has no §§)
+  LOV-2025-04-25-12: Kapittel 2 avsnitt II skal lyde: (1 places, no text)
   LOV-2025-06-20-78: § 5-1 andre ledd tredje punktum skal lyde: (an earlier change of § 5-1 was left out)
   LOV-2025-06-20-104: Lov om besøksbidrag (besøksbidragsloven) (listed as changed, but no change was read)
   LOV-2025-12-22-124: Lov om endringer i innkrevingsloven (listed as changed, but no change was read)
   LOV-2026-05-22-19: § 5-1 andre ledd andre punktum skal lyde: (an earlier change of § 5-1 was left out)
   LOV-2026-06-19-45: § 2-9 annet ledd skal lyde: (§ 2-9 has no ledd 2)
   LOV-2026-06-19-45: § 2-17 første ledd første punktum skal lyde: (no § 2-17)
+  LOV-2026-06-19-45: § 7-21 annet ledd annet punktum skal lyde: (an earlier change of § 7-21 was left out)
+  LOV-2026-06-19-45: § 7-21 tredje ledd annet punktum skal lyde: (an earlier change of § 7-21 was left out)
   LOV-2026-06-19-45: Følgende steder endres ordene «namsmann», «namsmannen» og «namsmannens» til henholdsvis ordene «namsfogd», «namsfogden» og «namsfogdens»: (not understood)
   LOV-2026-06-19-45: Følgende steder endres ordet «namsmenn» til ordet «namsfogder»: (not understood)
 
@@ -499,44 +502,57 @@ Om prosessfullmektig gjelder tvistemålsloven kapittel 4 tilsvarende. For adgang
 [usikker: LOV-2007-01-26-3, LOV-2025-06-20-78, LOV-2026-05-22-19]
 
 § 5-2. Begjæring om tvangsfullbyrdelse
-Begjæring om tvangsfullbyrdelse skal inneholde:
+Begjæring om tvangsfullbyrdelse skal inneholde
   a) opplysning om hva slags tvangsfullbyrdelse som begjæres,
-  b) saksøkerens og saksøktes navn og adresse,
-  c) dersom saksøkeren bruker prosessfullmektig, prosessfullmektigens navn og adresse,
-  d) bestemt betegnelse av kravet, og for pengekrav særskilt angivelse av hovedkrav og grunngitte tilleggskrav,
-  e) bestemt betegnelse av tvangsgrunnlaget, og dessuten de opplysninger namsmannen ellers trenger for å avgjøre om det er adgang til å ta begjæringen til følge.
-Begjæring kan fremsettes så vel muntlig som skriftlig. En skriftlig begjæring skal være undertegnet. En muntlig begjæring nedtegnes av namsmannen og undertegnes av saksøkeren.
-Skriftlige tvangsgrunnlag skal legges ved i gjenpart eller original hvis ikke annet er bestemt. Saksøkeren trenger ikke legge fram bevis for at grunnlaget ikke er angrepet. Dersom tvangsgrunnlaget er en utenlandsk avgjørelse som nevnt i § 4-1 annet ledd bokstav f, skal det legges ved dokumentasjon for at avgjørelsen kan fullbyrdes i vedkommende fremmede stat, og de øvrige dokumenter som overenskomsten med den fremmede stat bestemmer. Er grunnlaget en avgjørelse som nevnt i § 4-1 annet ledd bokstav g, skal det legges ved dokumentasjon for at avgjørelsen er tvangskraftig. Om oversettelse av dokumenter gjelder domstolloven § 136 tilsvarende.
-Kongen kan gi nærmere regler om bruk av skjemaer.
+  b) saksøkerens navn, adresse og fødselsnummer, d-nummer eller organisasjonsnummer,
+  c) saksøktes navn, adresse og fødselsnummer, d-nummer eller organisasjonsnummer,
+  d) dersom saksøkeren bruker prosessfullmektig, prosessfullmektigens navn, adresse og fødselsnummer, d-nummer eller organisasjonsnummer,
+  e) bestemt betegnelse av kravet, og for pengekrav særskilt angivelse av hovedkrav og grunngitte tilleggskrav,
+  f) bestemt betegnelse av tvangsgrunnlaget, og dessuten de opplysninger namsmannen ellers trenger for å avgjøre om det er adgang til å ta begjæringen til følge.
+Privatpersoner kan i begjæringen unnlate å opplyse om saksøktes fødselsnummer eller d-nummer og kun opplyse om saksøktes fødselsdato.
+Dersom saksøktes fødselsdato ikke kan fremskaffes eller saksøkte, saksøkeren eller saksøkerens prosessfullmektig ikke har fått tildelt fødselsnummer, d-nummer eller organisasjonsnummer, kan opplysningen utelates.
+Skriftlige tvangsgrunnlag skal legges ved i gjenpart eller original hvis ikke annet er bestemt. Saksøkeren trenger ikke legge fram bevis for at grunnlaget ikke er angrepet. Dersom tvangsgrunnlaget er en utenlandsk avgjørelse som nevnt i § 4-1 annet ledd bokstav f, skal det legges ved dokumentasjon for at avgjørelsen kan fullbyrdes i vedkommende fremmede stat, og de øvrige dokumenter som overenskomsten med den fremmede stat bestemmer. Er grunnlaget en avgjørelse som nevnt i § 4-1 annet ledd bokstav g, skal det legges ved dokumentasjon for at avgjørelsen er tvangskraftig. Dersom tvangsgrunnlaget er et utenlandsk tvangsgrunnlag som nevnt i § 4-1 annet ledd bokstav h, vedlegges de dokumenter som overenskomsten bestemmer. Om oversettelse av dokumenter gjelder domstolloven § 136 tilsvarende.
+Begjæring kan fremsettes så vel muntlig som skriftlig. En skriftlig begjæring skal være undertegnet. En muntlig begjæring nedtegnes av namsmannen og undertegnes av saksøkeren. Kongen kan i forskrift bestemme at begjæringer skal settes fram på en nærmere angitt måte. Andre enn privatpersoner kan pålegges å sende begjæringer elektronisk. Det kan fastsettes hvilket format opplysningene i elektroniske begjæringer skal ha.
+Kongen fastsetter i forskrift i hvilken utstrekning krav til innhold og vedlegg i begjæringer kan oppfylles ved at det i begjæringen vises til dokumenter som allerede er elektronisk tilgjengelige for namsmannen. Andre enn privatpersoner kan i forskrift pålegges i slike tilfeller å vise til dokumentet i stedet for å legge det ved. Som tilgjengelige for namsmannen regnes også dokumenter som er tilgjengelige for namsmannen som sekretariat for forliksrådet og dokumenter som er tilgjengelige for andre namsmenn.
 [usikker: LOV-1992-11-27-110]
 
-§ 5-3. Namsmannens ansvar for opplysning av saken
+§ 5-3. Namsmannens og partenes ansvar for opplysning av saken
 Namsmannen skal av eget tiltak påse at denne er kompetent til å behandle saken, at partene har partsevne og er prosessdyktige, og dessuten at det foreligger tvangskraftig tvangsgrunnlag for kravet. Det påhviler ellers partene å gjøre rede for de faktiske forhold og bevis som kan være av betydning for namsmannens avgjørelser under fullbyrdelsen.
 Namsmannen skal gi partene og andre interesserte den veiledning som er nødvendig for å forebygge eller rette feil og forsømmelser.
+Namsmannen kan av eget tiltak innhente uttalelser fra partene og andre, og kan oppfordre dem til å skaffe bevis. Namsmannen avgjør om slike opplysninger skal forelegges for partene og interesserte før avgjørelse blir truffet.
+I saker om utlegg skal namsmannen av eget tiltak i rimelig utstrekning undersøke om saksøkte har formuesgoder eller lønnsinntekter mv. som det kan tas utlegg i.
 
 § 5-4. Foreløpig prøving av begjæringen
 Når en begjæring om tvangsfullbyrdelse innkommer til namsmannen, skal denne snarest mulig foreta en foreløpig prøving av begjæringen. Dersom namsmannen av eget tiltak skal nekte fullbyrdelsen fremmet, treffer namsmannen straks avgjørelse om det.
 Dersom feilen kan rettes, skal saksøkeren få en frist til å rette feilen. Blir feilen ikke rettet, skal fullbyrdelsen nektes fremmet uten at begjæringen blir forelagt for saksøkte.
 
 § 5-5. Overføring av sak
-Er en begjæring om tvangsfullbyrdelse satt fram for en namsmann som ikke er kompetent, kan namsmannen istedenfor å nekte fullbyrdelsen fremmet, overføre saken til den namsmyndigheten som er stedlig og saklig kompetent. Det samme gjelder om det senere viser seg at fullbyrdelsen ikke kan gjennomføres i namsmannens distrikt. Ved overføringen skal namsmannen oversende saksdokumentene og gi de nødvendige opplysninger om saken og dessuten underrette saksøkeren om overføringen.
+Er en begjæring om tvangsfullbyrdelse satt fram for en namsmann som ikke er kompetent, kan namsmannen istedenfor å nekte fullbyrdelsen fremmet, overføre saken til den namsmyndigheten som er stedlig og saklig kompetent. Det samme gjelder om det senere viser seg at fullbyrdelsen ikke kan gjennomføres i namsmannens distrikt. Ved overføringen skal namsmannen gi de nødvendige opplysninger om saken og dessuten underrette saksøkeren om overføringen.
 En namsmann som mottar en sak ved overføring, overtar saken i den stilling den sto for den foregående namsmann. Namsmann som mottar saken kan likevel gjenta skritt som den foregående namsmann har foretatt, og er ikke bundet av dennes avgjørelser i større utstrekning enn denne selv er.
 
 § 5-6. Innvendinger og begjæringer
 Innvendinger og begjæringer under saken kan settes fram både muntlig og skriftlig. Settes de fram muntlig, skal namsmannen skrive dem ned. Innvendinger og begjæringer som settes fram under en forretning eller et møte, bør avgjøres med det samme.
 Innvendinger kan settes ut av betraktning hvis de ikke blir satt fram så snart det er anledning til det. Innvendinger mot at saksøkerens krav består eller mot størrelsen av kravet kan likevel ikke settes ut av betraktning. Det samme gjelder innvendinger mot at det foreligger tvangsgrunnlag eller mot at de materielle og personlige vilkår for tvangskraft er oppfylt.
 
-§ 5-7. Bevisførsel
-Namsmannen kan av eget tiltak innhente uttalelser fra partene og andre og kan oppfordre dem til å skaffe bevis. Namsmannen avgjør om en opplysning skal forelegges for partene og interesserte før avgjørelse blir truffet.
-Namsmannen kan ikke pålegge andre enn partene å gi opplysninger eller legge fram bevis, om ikke annet er bestemt. Offentlige tjenestemenn og andre som handler på vegne av stat eller kommune, plikter likevel å gi opplysning om forhold de er blitt kjent med i sin stilling eller sitt verv, dersom det kan skje uten å krenke taushetsplikt de har etter lov, forskrift eller instruks.
+§ 5-7. Namsmannens adgang til å pålegge partene og andre opplysningsplikt
+Namsmannen kan pålegge partene å gi opplysninger eller legge fram bevis som kan ha betydning for tvangsfullbyrdelsen. Når et formuesgode er besluttet tvangssolgt, har saksøkte plikt til å gi slike opplysninger også etter forespørsel fra en medhjelper.
+Namsmannen kan pålegge enhver tredjeperson å gi opplysninger som kan ha betydning for tvangsfullbyrdelsen. I den utstrekning opplysningene ikke knytter seg til deres næringsvirksomhet, plikter fysiske personer bare å gi opplysninger om
+  a) krav som saksøkte har eller har hatt mot dem, og om hvordan kravet har falt bort
+  b) formuesgoder som saksøkte eier, og som de har eller har hatt i sin besittelse, og hvordan besittelsen opphørte.
+Opplysningsplikten om forhold som nevnt i annet ledd bokstav a og b gjelder uten hinder av taushetsplikt. Tvisteloven kapittel 22 gjelder tilsvarende.
+Departementet kan gi forskrift om at offentlige myndigheter, offentlige innretninger mv. og deres ansatte skal gi opplysninger som kan ha betydning for tvangsfullbyrdelsen, uten hinder av taushetsplikt.
+Namsmannen kan kreve at folkeregistermyndigheten uten hinder av taushetsplikt skal gi opplysninger som kan ha betydning for namsmannens arbeid etter denne loven.
+Klage til tingretten over pålegg etter annet ledd har oppsettende virkning. Namsmannen eller tingretten kan bestemme at klagen likevel ikke skal ha oppsettende virkning dersom den er åpenbart grunnløs.
+Opplysninger og bevis som er mottatt av en namsmann, kan deles med andre namsmenn, dersom de kan ha betydning for saken.
+Kongen kan i forskrift gi nærmere regler om hvordan opplysninger skal gis, signatur, leveringsfrist og leveringssted.
 
 § 5-8. Partenes møteplikt, rett til å være til stede
 Partene har bare plikt til å være til stede ved en forretning eller et møte når namsmannen pålegger dem det. Uteblir en part som plikter å være til stede, avgjør namsmannen om forretningen eller møtet skal holdes eller utsettes. Dersom saksøkeren uteblir uten at det er opplyst eller sannsynlig at vedkommende har gyldig fravær, kan saken heves.
 Alle som har en rett som blir berørt av det som skal foretas, har rett til å være til stede ved namsmannens forretninger og møter. Andre har ikke rett til å være til stede om ikke namsmannen tillater det. Den som opptrer forstyrrende, kan vises bort.
 
-§ 5-9. Saksøktes opplysningsplikt m m
-Når namsmannen gir pålegg om det, har saksøkte plikt til å gi de opplysninger som er nødvendige for tvangsfullbyrdelsen og som saksøkte har adgang til. Når et formuesgode er besluttet tvangssolgt, har saksøkte plikt til å gi slike opplysninger også etter forespørsel fra en medhjelper.
-I den utstrekning det er nødvendig for fullbyrdelsen, kan namsmannen kreve å få adkomst til bolig, forretningslokaler eller annen eiendom som saksøkte helt eller delvis eier eller besitter. Når et formuesgode er besluttet tvangssolgt, har saksøkte og besitteren plikt til å gi medhjelper og andre etter namsmannens eller medhjelperens bestemmelse adkomst til salgsgjenstanden. Namsmannen kan bestemme at saksøkte ikke skal ha anledning til å være til stede når de som er interessert i å kjøpe gis adgang til å besiktige salgsgjenstanden.
+§ 5-9. Namsmannens adgang til bolig, forretningslokaler m.m.
+I den utstrekning det er nødvendig for fullbyrdelsen, kan namsmannen kreve å få adkomst til bolig, forretningslokaler eller annen eiendom som saksøkte helt eller delvis eier eller besitter.
+Når et formuesgode er besluttet tvangssolgt, har saksøkte og besitteren plikt til å gi medhjelper og andre etter namsmannens eller medhjelperens bestemmelse adkomst til salgsgjenstanden. Namsmannen kan bestemme at saksøkte ikke skal ha anledning til å være til stede når de som er interessert i å kjøpe, gis adgang til å besiktige salgsgjenstanden.
 
 § 5-10. Bruk av makt og plikt til varsomhet under fullbyrdelsen
 Dersom tvangsfullbyrdelse møter motstand, eller en person som er varslet om en tvangsforretning unnlater å være til stede for å åpne, kan namsmannen bruke nødvendig makt. Namsmannen kan om nødvendig kreve bistand fra politiet.
@@ -557,7 +573,7 @@ Dersom namsmannen nekter å ta en begjæring om tvangsfullbyrdelse til følge, s
 Dersom namsmannen tar en begjæring om tvangsdekning til følge etter at saksøkte eller tredjeperson har fremsatt innvendinger, skal vedkommende varsles om det før dekningen gjennomføres.
 
 § 5-14. Adgang til å unnlate å gi meddelelse, fullbyrdelse mot ukjent eier
-Selv om namsmannen etter loven er pålagt å gi noen en meddelelse, kan tvangsfullbyrdelsen likevel gjennomføres uten meddelelse dersom vedkommende ikke har kjent oppholdssted eller kjent fullmektig med kjent oppholdssted.
+Selv om namsmannen etter loven er pålagt å gi noen en meddelelse, kan tvangsfullbyrdelsen likevel gjennomføres uten meddelelse dersom vedkommende ikke har kjent adresse eller kjent fullmektig med kjent adresse.
 Foreligger det tvangsgrunnlag for fullbyrdelse mot en person i egenskap av eier av et formuesgode eller en annen gjenstand, hindres ikke gjennomføringen av at eieren er ukjent.
 
 § 5-15. Omgjøring
@@ -565,7 +581,7 @@ Namsmannen kan av eget tiltak omgjøre en beslutning om fremme av tvangsfullbyrd
 
 § 5-16. Klage
 Namsmannens avgjørelser og handlemåte under tvangsfullbyrdelsen kan påklages til namsretten av alle som rammes, i den grad fullbyrdelsen ikke er avsluttet. Klagen settes fram for namsmannen. Klagen kan fremsettes så vel muntlig som skriftlig. En skriftlig klage skal være undertegnet. En muntlig klage nedtegnes av namsmannen og undertegnes av klageren. Klagen har ikke oppsettende virkning om ikke namsmannen eller namsretten bestemmer det. Klage over namsmannens avgjørelse om fravikelse etter § 13-2 tredje ledd bokstavene a og b har oppsettende virkning. Namsmannen eller namsretten kan bestemme at klagen likevel ikke skal ha oppsettende virkning dersom den er åpenbart grunnløs.
-Finner namsmannen klagen berettiget, skal namsmannen omgjøre sin avgjørelse dersom det er adgang til det. Ellers forelegges klagen sammen med de tilhørende dokumenter og opplysninger uten opphold for tingretten i rettskretsen der saksøkte bor. Hvis namsmannens stedlige kompetanse bygger på annet grunnlag enn saksøktes bosted, forelegges klagen for tingretten i rettskretsen som saken har slik tilknytning til. Om namsrettens behandling av klagen gjelder saksbehandlingsreglene i kapittel 6.
+Finner namsmannen klagen berettiget, skal namsmannen omgjøre sin avgjørelse dersom det er adgang til det. Dersom namsmannen ikke omgjør avgjørelsen, skal klageren få beskjed om det med en begrunnelse og en frist for å opprettholde klagen, med mindre klageren har bedt om at klagen straks oversendes til retten. Opprettholdes klagen, oversendes den sammen med de tilhørende dokumenter og opplysninger uten opphold til tingretten i rettskretsen der saksøkte bor. Hvis namsmannens stedlige kompetanse bygger på annet grunnlag enn saksøktes bopel, oversendes klagen til tingretten i rettskretsen som saken har slik tilknytning til. Om rettens behandling av klagen gjelder saksbehandlingsreglene i kapittel 6.
 Etter at saken er avsluttet, kan saksøkeren påklage en beslutning om å nekte å ta en begjæring om tvangsfullbyrdelse til følge eller om å heve en sak, såfremt klagen fremsettes innen en måned etter at saksøkeren ble underrettet om beslutningen. Namsmannens avgjørelse av krav om sakskostnader kan påklages innen en måned etter underretningen om avslutningen av saken. Det samme gjelder dersom namsmannen har unnlatt å ta stilling til kostnadskravet.
 
 § 5-17. Heving av sak
@@ -580,16 +596,27 @@ Når en sak heves, skal det gis meddelelse til partene og andre som er underrett
 § 5-18. Overgang av kravet under saken
 Dersom saksøkerens krav går over til en annen under saken, har erververen rett til å tre inn i saken slik den står. Trenger erververen tid til å områ seg, skal utsettelse gis. Vil ikke erververen tre inn i saken, skal den heves.
 
-§ 5-19. Namsboken, innsyn m m
-For forretninger og møter under en sak skal det føres en bok med opplysning om sted, tid, partene, hvem som var til stede og hva som i det vesentlige skjedde. Det skal gå fram om det ble ytet eller tilbudt oppfyllelse av eller for saksøkte. Boken signeres av namsmannen. Domstolloven § 197 a annet ledd gjelder tilsvarende.
-Alle som har en rett som blir berørt, har rett til på namsmannens kontor å undersøke namsboken og dokumenter som angår saken, og kan kreve gjenpart. Det samme gjelder andre når begge parter samtykker.
+§ 5-19. Namsbok m.m.
+For forretninger og møter under en sak skal det føres en protokoll kalt namsbok med opplysning om sted, tid, partene, hvem som var til stede og hva som i det vesentlige skjedde. Det skal gå fram om det ble ytet eller tilbudt oppfyllelse av eller for saksøkte.
 Kongen kan gi bestemmelser om føring, arkivering, oppbevaring og tilintetgjøring av namsbøker og andre dokumenter.
+
+§ 5-20. Innsyn
+Alle som har en rett som blir berørt, kan, uten hinder av taushetsplikt, kreve gjenpart av namsboken og dokumenter som angår saken. Det samme gjelder andre når begge parter samtykker. Begrensningene nevnt i forvaltningsloven §§ 18 til 19 gjelder tilsvarende. Kongen kan i forskrift gi bestemmelser om saksøkers innsyn i opplysninger om løpende utleggstrekk.
+
+§ 5-21. Sammenstilling og automatiserte avgjørelser
+Namsmannen kan sammenstille innhentede personopplysninger når det er nødvendig for namsmannens arbeid, herunder til kontroll-, veilednings-, analyse- og statistikkformål.
+Namsmannen kan treffe avgjørelser som utelukkende er basert på automatisert behandling. Behandlingen må sikre partenes krav til forsvarlig saksbehandling og være forenlig med retten til vern av personopplysninger. Avgjørelsen kan ikke bygge på skjønnsmessige vilkår i lov eller forskrift, med mindre avgjørelsen er utvilsom. Partene har rett til manuell overprøving av avgjørelsen.
+Kongen kan i forskrift gi nærmere regler om sammenstilling og automatiserte avgjørelser, blant annet om formålet med behandlingen, hvilke personopplysninger som kan behandles, og hvem det kan behandles opplysninger om.
+
+§ 5-22. Bruk av personopplysninger ved utvikling og testing av IT-systemer
+Det kan behandles innhentede personopplysninger for å utvikle og teste IT-systemer dersom det vil være umulig eller uforholdsmessig vanskelig å oppnå formålet ved å bruke anonyme eller fiktive opplysninger.
+Kongen kan i forskrift gi nærmere regler om behandling etter første ledd.
 
 Kapittel 6 Saksbehandlingen i saker for namsretten
 
 § 6-1. Forholdet til andre regler
 Tvisteloven første, fjerde og femte del, med unntak for kapittel 4, 16 III og IV og 20, samt kapittel 8 gjelder for tingretten.
-Kapittel 5 i loven her gjelder tilsvarende for namsretten. Det gjelder likevel ikke § 5-1, § 5-7 annet ledd, § 5-8 annet ledd, § 5-13 annet ledd, § 5-15, § 5-16 og § 5-17 første ledd annet og tredje punktum. § 5-14 gjelder tilsvarende også når loven her foreskriver forkynnelse. I saker om tvangsdekning i fast eiendom, borettslagsandel eller adkomstdokument til leierett eller borett til bolig, kan retten i særlige tilfeller beslutte utsettelse etter § 5-12 selv om saksøkte ikke betaler en femtedel av saksøkerens samlede krav dersom tvangsdekningen vil medføre at saksøkte taper retten til nødvendig bolig for seg og sin familie.
+Kapittel 5 i loven her gjelder tilsvarende for namsretten. Det gjelder likevel ikke § 5-1, § 5-7, § 5-8 annet ledd, § 5-13 annet ledd, § 5-15, § 5-16 og § 5-17 første ledd annet og tredje punktum. § 5-14 gjelder tilsvarende også når loven her foreskriver forkynnelse. I saker om tvangsdekning i fast eiendom, borettslagsandel eller adkomstdokument til leierett eller borett til bolig, kan retten i særlige tilfeller beslutte utsettelse etter § 5-12 selv om saksøkte ikke betaler en femtedel av saksøkerens samlede krav dersom tvangsdekningen vil medføre at saksøkte taper retten til nødvendig bolig for seg og sin familie.
 Om rettsbøker for tingrettens rettsmøter gjelder tvisteloven kapittel 13 II og 14. Om innføring i rettsbok og opptak av forklaringer gjelder samme regler som under hovedforhandling.
 
 § 6-2
@@ -620,6 +647,7 @@ I Begjæring om utlegg
 § 7-1. Innledning
 Den som har et pengekrav mot en annen kan begjære utlegg for kravet når det foreligger tvangskraftig tvangsgrunnlag.
 Utlegg kan tas i ethvert formuesgode som tilhører saksøkte og som det etter dekningsloven kapittel 2 kan tas beslag i. Utlegg tas ved at det stiftes panterett for kravet (utleggspant). I lønnskrav og andre pengekrav som nevnt i dekningsloven § 2-7 tas utlegg ved pålegg om trekk (utleggstrekk).
+[usikker: LOV-2025-04-25-12]
 
 § 7-2. Tvangsgrunnlag
 Tvangsgrunnlag for utlegg er foruten de alminnelige tvangsgrunnlagene:
@@ -631,6 +659,7 @@ Tvangsgrunnlag for utlegg er foruten de alminnelige tvangsgrunnlagene:
   f) Skriftlig meddelelse som fordringshaveren selv har sendt skyldneren og som viser kravets grunnlag og omfang.
   g) Elektronisk gjeldserklæring som lyder på en bestemt pengesum, når erklæringen er avgitt til foretak med rett til å drive finansieringsvirksomhet etter finansforetaksloven § 2-1 eller til institusjon som nevnt i finansforetaksloven § 1-6 første ledd, og erklæringen inneholder vedtakelse av at gjelden kan inndrives uten søksmål, samt elektronisk erklæring om kausjonsansvar som selvskyldner eller på forfallsvilkår som nevnt i finansavtaleloven § 6-10 for en slik forpliktelse når kausjonserklæringen er avgitt til foretak eller institusjon som nevnt og inneholder vedtakelse av inndrivelse uten søksmål.
 Tvangsgrunnlag som nevnt i første ledd er også tvangsgrunnlag for utenrettslige inndrivingskostnader og renter med mindre annet følger av lov eller tvangsgrunnlaget.
+[usikker: LOV-2025-04-25-12]
 
 § 7-3. Kompetent namsmyndighet
 Begjæring om utlegg skal settes fram for namsmannen i det distriktet der saksøkte har hjemting.
@@ -643,28 +672,33 @@ Begjæring om utlegg kan settes fram for namsmannen i et annet distrikt hvor sak
   f) tvangsfullbyrdelsen ellers vil bli vesentlig vanskeliggjort.
 Utleggstrekk kan bare besluttes av namsmannen i det distrikt der saksøkte har hjemting.
 Dersom det begjæres utlegg på grunnlag av et utenlandsk tvangsgrunnlag som nevnt i § 4-1 annet ledd bokstav f og g, skal begjæringen settes fram for namsretten istedenfor namsmannen. Namsretten forelegger begjæringen for saksøkte etter § 7-6. Etter utløpet av fristen avgjør namsretten om begjæringen skal tas til følge og sender i tilfelle saken til namsmannen for gjennomføring.
-[usikker: LOV-1992-11-27-110, LOV-2004-06-25-53, LOV-2005-06-17-89, LOV-2007-01-26-3]
+[usikker: LOV-1992-11-27-110, LOV-2004-06-25-53, LOV-2005-06-17-89, LOV-2007-01-26-3, LOV-2025-04-25-12]
 
 § 7-4. Kumulasjon
 Saksøkeren kan i samme begjæring kreve utlegg for flere pengekrav mot samme saksøkte. Det kan i samme begjæring kreves utlegg mot flere saksøkte når de er forpliktet i fellesskap og det kan begjæres utlegg mot alle i samme distrikt.
 I samme begjæring kan det ikke kreves utlegg etter tvangsgrunnlag som nevnt i § 7-2 bokstav f og etter et alminnelig tvangsgrunnlag.
+[usikker: LOV-2025-04-25-12]
 
 § 7-5. Begjæringens innhold
 Foruten å oppfylle kravene i § 5-2 skal utleggsbegjæringen opplyse om saksøktes fødselsdato. For juridiske personer som er registrert i Foretaksregisteret, skal foretaksnummeret opplyses.
 En begjæring om utlegg etter § 7-2 bokstav f skal i tillegg oppfylle kravene til forliksklager i tvisteloven § 6-3. Begjæringen skal opplyse om saksøker ønsker behandling i forliksrådet dersom saksøkte reiser innvendinger mot kravet.
+[usikker: LOV-2025-04-25-12]
 
 § 7-6. Foreleggelse av begjæringen
 Finner namsmannen at begjæringen kan tas til følge, skal begjæringen meddeles saksøkte med oppfordring om innen to uker å uttale seg om forhold av betydning for om utlegg skal tas, og om valg av gjenstand for utlegget. Saksøkte skal i oppfordringen gjøres oppmerksom på hvilke kostnader som er påløpt, på at ytterligere kostnader vil påløpe om utlegg blir tatt, og på at utlegg kan unngås ved at kravet med renter og kostnader betales innen fristen etter første punktum. Det kan samtidig opplyses om tid og sted for avholdelse av utleggsforretning.
 Ved begjæring om utlegg etter § 7-2 bokstav f skal saksøkte dessuten oppfordres til å opplyse om sitt standpunkt til saksøkerens krav. Saksøkte skal også oppfordres til å opplyse om vedkommende ønsker at namsmannen anmoder saksøkeren om å sette seg i forbindelse med saksøkte med sikte på å finne frem til en nedbetalingsordning eller en annen minnelig løsning. Saksøkte skal opplyses om at saken vil bli behandlet i forliksrådet eller hevet dersom det reises innvendinger mot kravet og saksøkte ikke har bedt namsmannen anmode saksøkeren om å sette seg i forbindelse med saksøkte. Dersom saksøkte samtidig varsles om tid og sted for avholdelse av utleggsforretning, skal det opplyses at berammelsen faller bort dersom saksøkte reiser innvendinger mot kravet eller ber namsmannen anmode saksøkeren om å sette seg i forbindelse med saksøkte.
 Vil tvangsfullbyrdelsen ellers bli vesentlig vanskeliggjort, kan meddelelse til saksøkte unnlates. Dette gjelder likevel ikke ved begjæring om utlegg etter § 7-2 bokstav f.
+[usikker: LOV-2025-04-25-12]
 
 § 7-7. Beslutning om å holde utleggsforretning. Behandling i forliksrådet m.m.
 Når saksøkte har uttalt seg eller fristen for å uttale seg har løpt ut, avgjør namsmannen om utleggsforretning skal holdes.
 Ved begjæring om utlegg etter § 7-2 bokstav f skal namsmannen anmode saksøkeren om å sette seg i forbindelse med saksøkte dersom saksøkte har bedt om det innen fristen etter § 7-6. Samtidig skal saksøkeren gis de opplysninger namsmannen finner å kunne gi. Har saksøkte ikke bedt namsmannen om det, skal saken behandles i forliksrådet dersom saksøkte har reist innvendinger mot saksøkerens krav og saksøkeren i begjæringen har opplyst at behandling i forliksrådet i så fall ønskes. Dersom saksøkte har reist innvendinger mot kravet, og saksøkeren ikke har ønsket behandling i forliksrådet, skal namsmannen heve saken. Saksøktes innvendinger legges ved underretningen til saksøkeren. Saksøkeren kan ombestemme seg med hensyn til behandling i forliksrådet dersom melding om det kommer fram til namsmannen før innkalling til forliksrådet eller meddelelse om heving er sendt. Dersom saksøkeren ikke har bedt om annet innen en måned etter at namsmannen anmodet saksøkeren om å sette seg i forbindelse med saksøkte, skal namsmannen behandle saken etter tredje og fjerde punktum i leddet her.
 Avsluttes en sak som er behandlet i forliksrådet etter annet ledd, med en kjennelse eller dom i forliksrådet som pålegger innklagede en betalingsplikt overfor klageren, kan klageren innen en måned etter utløpet av dennes frist for å overprøve avgjørelsen uten oppfriskning ved begjæring til namsmannen kreve at utleggssaken skal fortsette. Avsluttes saken med rettsforlik i forliksrådet, kan slikt krav fremmes innen en måned etter at forliket er inngått.
+[usikker: LOV-2025-04-25-12]
 
 § 7-8. Flere begjæringer mot samme saksøkt
 Dersom namsmannen har mottatt flere begjæringer om utlegg mot samme saksøkte, gjennomføres utleggsforretningene i den rekkefølgen begjæringene er kommet inn. Rekkefølgen kan fravikes dersom gjennomføringen av en utleggsforretning ellers ville bli forsinket av grunner som bare vedrører en annen sak.
+[usikker: LOV-2025-04-25-12]
 
 II Gjennomføring av utleggsforretning
 
@@ -674,49 +708,60 @@ En utleggsforretning kan holdes på namsmannens kontor eller på et annet sted i
   a) når det tas utleggspant i løsøre som ikke er realregistrert eller i verdipapirer, og løsøret eller verdipapiret blir holdt skjult eller stadig flyttet eller det allerede er tatt utleggspant i det,
   b) når det ikke blir tatt utlegg forutsatt at det er overveiende sannsynlig at saksøkte ikke har formuesgoder det kan tas utlegg i, og namsmannen i anledning saken har oppsøkt saksøktes bopel eller forretnings- eller driftssted, og
   c) når saksøkte ikke har bopel eller forretnings- eller driftssted i distriktet.
+[usikker: LOV-2025-04-25-12]
 
 § 7-10. Varsel om utleggsforretningen
 Før utleggsforretningen holdes, skal saksøkte gis meddelelse om tid og sted for forretningen. Dette gjelder likevel ikke dersom namsmannen finner saksøkte eller en myndig person i saksøktes husstand på stedet, dersom fullbyrdelsen ville bli vesentlig vanskeliggjort om slik meddelelse ble gitt, eller dersom forretningen holdes på namsmannens kontor etter § 7-9 annet ledd bokstav b.
 Saksøkeren skal gis meddelelse om tid og sted for utleggsforretningen dersom denne har bedt om å bli varslet. Slik meddelelse kan unnlates når forretningen holdes på namsmannens kontor etter § 7-9 annet ledd bokstav b.
 Ved begjæring om utlegg etter § 7-2 bokstav f kan varsel til saksøkte om forretningen bare unnlates dersom namsmannen finner saksøkte på stedet.
+[usikker: LOV-2025-04-25-12]
 
 § 7-11. Innledning av utleggsforretningen
 Utleggsforretningen begynner med at saksøkte oppfordres til å betale saksøkerens krav etter tvangsgrunnlaget med sakskostnader. Dersom saksøkte ikke betaler, skal namsmannen gjøre oppmerksom på bestemmelsene i dekningsloven kapittel 2 om hva som kan unntas fra utlegg. Saksøkte skal gis anledning til å uttale seg om valget av utleggsgjenstand. Dersom saksøkte ikke er til stede, skal en myndig person i husstanden som er til stede, gis anledning til å uttale seg.
 Namsmannen skal ta imot betaling eller avdrag på saksøkerens vegne når det tilbys. Er tvangsgrunnlaget et verdipapir som ikke er innsendt tidligere, varsler namsmannen saksøkeren om betalingen og pålegger denne å fremlegge dokumentet. Betalingen påføres dokumentet før beløpet betales til saksøkeren.
 Før utlegg blir tatt i et formuesgode, skal namsmannen i rimelig utstrekning undersøke om andre har rettigheter i formuesgodet.
 Ved begjæring om utlegg etter § 7-2 bokstav f gjelder § 7-7 annet ledd tredje til sjette punktum tilsvarende dersom saksøkte reiser innvendinger mot kravet før utlegg er tatt. Namsmannen kan beslutte at utleggsforretningen likevel skal gjennomføres dersom innvendingen er åpenbart grunnløs.
+[usikker: LOV-2025-04-25-12]
 
 § 7-12. Tredjepersons opplysningsplikt
 For å undersøke hvilke formuesgoder saksøkte har, kan namsmannen pålegge tredjepersoner å gi opplysninger om krav som saksøkte har mot dem, og om formuesgoder som de har i sin besittelse og som saksøkte eier. Namsmannen kan i rimelig utstrekning også pålegge tredjepersoner å gi opplysninger om krav som saksøkte i løpet av de siste 2 årene har hatt mot dem og om hvordan kravet falt bort, og om formuesgoder som de i løpet av de siste 2 årene har hatt i sin besittelse og som saksøkte da eide og om hvordan besittelsen opphørte. Arbeidsgiver plikter å gi opplysninger om saksøktes lønns- og ansettelsesforhold og om pålagte trekk i lønnen. Opplysningsplikten gjelder uten hinder av taushetsplikt. Tvisteloven kapittel 22 gjelder tilsvarende.
 Klage til namsretten over pålegg etter første ledd har oppsettende virkning. Namsmannen eller namsretten kan bestemme at klagen likevel ikke skal ha oppsettende virkning dersom den er åpenbart grunnløs.
+[usikker: LOV-2025-04-25-12]
 
 § 7-13. Formuesgoder hos saksøkte som påstås eiet av en tredjeperson
 Utlegg kan tas i ikke-realregistrert løsøre og verdipapirer som er i saksøktes besittelse, dersom det ikke sannsynliggjøres at en annen er eier. Det samme gjelder realregistrerte formuesgoder, finansielle instrumenter registrert i en verdipapirsentral, aksjer og adkomstdokumenter til leierett eller borett til husrom som saksøkte er registrert eller meldt som eier av.
 Er ikke-realregistrert løsøre eller verdipapirer i sambesittelse mellom saksøkte og en eller flere andre, kan utlegg tas i hele formuesgodet dersom det ikke sannsynliggjøres at en annen helt eller delvis er eier.
 Dersom saksøkte er gift eller lever i et ekteskapslignende forhold som har vart i minst to år, eller hvor samboeren har, har hatt eller venter barn med saksøkte, kan utlegg tas i en ideell halvdel av felles bolig ervervet under samlivet, hvis ikke et annet eierforhold blir sannsynliggjort. At bare den ene part er registrert eller meldt som eier, er ikke i seg selv tilstrekkelig til å sannsynliggjøre partens enerett.
+[usikker: LOV-2025-04-25-12]
 
 § 7-14. Formuesgoder hos en tredjeperson
 Utlegg kan tas i ikke-realregistrert løsøre og verdipapirer som er i en tredjepersons besittelse, dersom det er sannsynlig at saksøkte er eier. Det samme gjelder realregistrerte formuesgoder, finansielle instrumenter registrert i en verdipapirsentral, aksjer og adkomstdokumenter til leierett eller borett til husrom som en tredjeperson er registrert eller meldt som eier av.
+[usikker: LOV-2025-04-25-12]
 
 § 7-15. Utlegg i usikre krav og i deler av formuesgoder m m
 Dersom det finnes andre formuesgoder det kan tas tilfredsstillende utlegg i, skal det ikke tas utlegg i omtvistede eller usikre krav eller rettigheter, i fysiske eller ideelle deler av et formuesgode eller i formuesgoder som det vil være vanskelig å søke tvangsdekning i.
 Det skal ikke tas utleggspant i enkelte gjenstander i et pantsatt tingsinnbegrep, jf panteloven §§ 3-4 til 3-13. Det skal heller ikke tas utleggspant i en enkeltfordring som inngår i pant etter panteloven § 4-10.
+[usikker: LOV-2025-04-25-12]
 
 § 7-16. Utlegg i formuesgoder saksøkeren har panterett eller tilbakeholdsrett i
 Er saksøkerens krav sikret ved panterett eller tilbakeholdsrett i et formuesgode, kan saksøkeren kreve utlegg i dette formuesgodet dersom ikke annet er bestemt i eller i medhold av lov.
+[usikker: LOV-2025-04-25-12]
 
 § 7-17. Utleggspant umiddelbart i forbindelse med utbetaling av lønn m v
 Utleggspant skal ikke tas i saksøktes lønn eller andre ytelser som nevnt i dekningsloven § 2-7 umiddelbart i forbindelse med utbetalingen.
+[usikker: LOV-2025-04-25-12]
 
 § 7-18. Beslutning om utleggspant
 Utleggspant stiftes ved at namsmannen fører inn i namsboken at det for saksøkerens krav etter tvangsgrunnlaget med sakskostnader er tatt utlegg i et eller flere bestemte formuesgoder.
 Namsmannen verdsetter de formuesgodene det tas utlegg i. Formuesgodene verdsettes til det beløp som de antas å ville innbringe ved tvangsdekning. Verdsettingen føres inn i namsboken. Verdsetting er ikke nødvendig når det er åpenbart at tvangsdekning vil gi saksøkeren full dekning.
 Begrensede rettigheter i formuesgodet som namsmannen kjenner til, skal anmerkes i namsboken. For rettigheter som er registrert i et offentlig register, er det tilstrekkelig at namsboken nevner i hvilket register rettighetene er registrert.
 Når det blir tatt utlegg i en hovedgjenstand med tilbehør, behøver ikke tilbehøret oppregnes enkeltvis. Verdsettingen skjer samlet for hovedgjenstand og tilbehør. Tilsvarende gjelder ved utlegg i tingsinnbegrep eller i enkle krav etter panteloven § 4-10.
+[usikker: LOV-2025-04-25-12]
 
 § 7-19. Underretning om utleggspant
 Når det er tatt utleggspant, skal namsmannen gjøre saksøkte kjent med utlegget og med at det er forbudt å forføye over det utlagte formuesgodet i strid med saksøkerens panterett, og med at saksøkeren har rett til å begjære tvangsdekning to uker etter at utleggsforretningen er holdt. Dersom utlegget skal registreres i Løsøreregisteret, skal det opplyses om det i namsboken. Saksøkte skal gis utskrift av namsboken. I tilfeller som nevnt i § 7-14, skal namsmannen også gi slik underretning og utskrift av namsboken til vedkommende tredjeperson.
 Namsmannen skal gi saksøkeren utskrift av namsboken. Dersom namsmannen etter § 7-20 skal sørge for at utlegget blir registrert i et annet register enn Løsøreregisteret, gis saksøkeren i stedet underretning om utlegget ved at registeret sender utskriften av namsboken med påtegning om registreringen til saksøkeren.
+[usikker: LOV-2025-04-25-12]
 
 § 7-20. Avslutning av forretning for utleggspant
 Ved utlegg i et formuesgode som er registrert i et realregister, i en registrert særlig rett i et slikt formuesgode eller i en ideell andel i et slikt formuesgode eller en slik rett, sender namsmannen omgående utskrift av namsboken til registrering i realregisteret. Tilsvarende gjelder ved utlegg i utinglyst rettighet i fast eiendom. For tilbehør til fast eiendom, gjelder annet ledd tilsvarende.
@@ -730,45 +775,53 @@ Ved utlegg i enkle krav underretter namsmannen dersom det lar seg gjøre snarest
 Ved utlegg i immaterialrettigheter som det finnes særskilt register for, sender namsmannen omgående utskrift av namsboken til registrering i registeret.
 Ved utlegg i andre formuesgoder enn nevnt i første ledd, sørger namsmannen omgående for at utlegget blir registrert i Løsøreregisteret.
 Dersom et formuesgode befinner seg hos en tredjeperson, kan namsmannen pålegge vedkommende å utlevere formuesgodet dersom ikke tredjepersonen har en rett til å sitte med formuesgodet som har bedre prioritet enn saksøkerens panterett.
-[usikker: LOV-2015-01-23-4, LOV-2019-03-15-6]
+[usikker: LOV-2015-01-23-4, LOV-2019-03-15-6, LOV-2025-04-25-12]
 
 § 7-21. Beslutning og underretning om utleggstrekk
 Når det tas utleggstrekk, skal namsmannen fastsette trekkets størrelse og i hvilken periode trekk skal gjennomføres. Trekkperioden kan ikke overstige to år regnet fra dagen for beslutningen om utleggstrekk dersom ikke annet følger av dekningsloven § 2-7 tredje ledd. Beslutningen føres inn i namsboken sammen med en nøyaktig beregning av saksøkerens krav med sakskostnader og renter fram til utleggsdagen og nøyaktige opplysninger om beregningen av renter fra utleggsdagen.
-Namsmannen underretter den trekkpliktige om plikten til å foreta trekk. Hvis Innkrevingsmyndigheten ikke har krav i trekket, treffes avgjørelsen av den namsfogden som har kompetanse etter § 7-3 fjerde ledd til å etablere utleggstrekk. Partene og den trekkpliktige gis utskrift av namsboken. Namsmannen sørger omgående for at utleggstrekket blir registrert i Løsøreregisteret. Får trekket bedre prioritet enn et trekk som allerede løper og som er besluttet av en annen namsmyndighet, skal denne namsmyndigheten underrettes.
-Før utleggstrekk nedlegges, skal namsmannen undersøke om det allerede løper trekk mot skyldneren. En namsfogd inntar oppfordring som nevnt i namsboken.
+Namsmannen underretter den trekkpliktige om plikten til å foreta trekk. I namsboken skal det opplyses at utleggstrekket vil bli registrert i Løsøreregisteret. Partene og den trekkpliktige gis utskrift av namsboken. Namsmannen sørger omgående for at utleggstrekket blir registrert i Løsøreregisteret. Får trekket bedre prioritet enn et trekk som allerede løper og som er besluttet av en annen namsmyndighet, skal denne namsmyndigheten underrettes.
+Før utleggstrekk nedlegges, skal namsmannen undersøke om det allerede løper trekk mot skyldneren. Utleggstrekk kan ikke besluttes etter et alminnelig tvangsgrunnlag før grunnlaget er rettskraftig.
+[usikker: LOV-2025-04-25-12, LOV-2026-06-19-45]
 
 § 7-22. Den trekkpliktiges oppgaver ved utleggstrekk
 Den trekkpliktige skal foreta trekk i samsvar med namsmannens beslutning. Trukket beløp skal utbetales til saksøkeren når ikke annet er fastsatt. Forfaller ytelsene oftere enn en gang i måneden, kan trukkede beløp utbetales månedsvis dersom ikke namsmannen har bestemt at de skal utbetales straks.
 Den trekkpliktige skal underrette namsmannen og den som trukkede beløp skal utbetales til, dersom saksøktes krav mot den trekkpliktige faller bort i trekkperioden. Skyldes bortfallet at saksøkte har skiftet arbeidsgiver, skal underretningen så vidt mulig inneholde opplysning om nytt arbeidssted. Har saksøkte flyttet, skal det så vidt mulig opplyses om saksøktes nye bosted.
 Dersom et trekkpålegg ikke blir etterkommet eller beløp som er trukket ikke blir utbetalt, er den trekkpliktige ansvarlig for beløpet. Unnlatelse av å foreta trekk medfører likevel ikke ansvar når det godtgjøres at forholdet ikke skyldes forsømmelighet eller mangel på tilbørlig aktsomhet fra den trekkpliktige eller noen i dennes tjeneste. Den trekkpliktiges ansvar er tvangsgrunnlag for utlegg.
+[usikker: LOV-2025-04-25-12]
 
 § 7-23. Endring av utleggstrekk og skifte av arbeidsgiver eller alminnelig verneting.
 Dersom det inntrer vesentlige endringer i saksøktes økonomiske forhold, kan partene begjære regulering av utleggstrekket.
 Dersom saksøkte skifter arbeidsgiver, kan namsmannen etter begjæring fra saksøkeren pålegge den nye arbeidsgiveren trekkplikt for resten av trekkperioden. Er den nye lønnen vesentlig forskjellig fra den tidligere, skal namsmannen vurdere om trekket bør reguleres. Første og annet punktum gjelder tilsvarende for andre ytelser som nevnt i dekningsloven § 2-7.
 Dersom saksøkte har flyttet til et annet distrikt, treffes avgjørelser som nevnt i første og annet ledd av namsmannen i det nye distriktet. Saken overføres til denne etter reglene i § 5-5.
+[usikker: LOV-2025-04-25-12]
 
 § 7-24. Endring av utleggstrekk som følge av senere trekkpålegg
 Dersom det i en ytelse blir besluttet et nytt trekk med bedre prioritet, skal den namsmyndighet som har besluttet det første trekket, av eget tiltak ta opp spørsmålet om regulering av trekket når den blir oppmerksom på forholdet. Etter at partene er gitt anledning til å uttale seg, avgjør namsmyndigheten om trekket skal opprettholdes, nedsettes, utsettes eller falle bort. Partene og den trekkpliktige underrettes om avgjørelsen.
+[usikker: LOV-2025-04-25-12]
 
 § 7-25. Avslutning av en sak der det ikke blir tatt utlegg
 Når det ikke blir tatt utlegg fordi saksøkte ikke har formuesgoder eller lønn eller andre pengekrav som nevnt i dekningsloven § 2-7 som det kan tas utlegg i, avsluttes saken ved at namsmannen gir begge parter utskrift av namsboken som viser utfallet og hva som er foretatt. I namsboken skal det opplyses at utleggsforretningen vil bli registrert i Løsøreregisteret. Namsmannen sørger omgående for at utleggsforretningen blir registrert i Løsøreregisteret. Tredje punktum gjelder ikke for særnamsmyndigheter som ikke har kompetanse til å gjennomføre forretning for utleggspant i enhver type formuesgode.
+[usikker: LOV-2025-04-25-12]
 
 III Klage, bortfall og opphevelse av utlegg
 
 § 7-26. Klage
 Når det er tatt utleggspant, kan klage til namsretten etter § 5-16 settes fram så lenge tvangsdekning ikke er begjært. Når det er tatt utleggstrekk, kan klage settes fram så lenge trekkperioden ikke er utløpt. Partene kan likevel ikke klage over valg av utleggsgjenstand senere enn en måned etter at de ble underrettet om utlegget.
+[usikker: LOV-2025-04-25-12]
 
 § 7-27. Erklæring om bortfall
 Dersom et utlegg er falt bort, plikter saksøkeren skriftlig å gi avkall på sin rett etter utlegget.
+[usikker: LOV-2025-04-25-12]
 
 § 7-28. Beslutning om opphevelse av utlegg
 Er det krav som er sikret ved utlegget, dekket eller opphørt på annen måte, eller er tvangsgrunnlaget opphevet, falt bort eller kjent ugyldig, skal namsmannen på begjæring treffe beslutning om opphevelse av utlegget. Viser det seg at utlegg er tatt i større omfang enn nødvendig, fordi saksøkte har betalt avdrag eller tvangsgrunnlaget er blitt begrenset, skal namsmannen på begjæring treffe beslutning om delvis opphevelse.
 Før namsmannen treffer beslutning etter første ledd, skal saksøkeren gis anledning til å uttale seg. Partene gis meddelelse om beslutningen. Beslutning om opphevelse eller delvis opphevelse av utlegg kan ikke gjennomføres før klagefristen etter § 5-16 er løpt ut. Klage har oppsettende virkning.
+[usikker: LOV-2025-04-25-12]
 
 § 7-29. Sletting av registreringer av «intet til utlegg»
 Bestemmelsene i §§ 7-27 og 7-28 om erklæring om bortfall og om beslutning om opphevelse av utlegg gjelder tilsvarende for registreringer i Løsøreregisteret av «intet til utlegg» etter § 7-25.
 Løsøreregisteret skal av eget tiltak slette registreringer av «intet til utlegg» tre år etter at utleggsforretningen ble holdt. Kongen kan gi regler om det nærmere tidspunktet for slettingen.
-[usikker: LOV-2005-06-17-89]
+[usikker: LOV-2005-06-17-89, LOV-2025-04-25-12]
 
 Kapittel 8 Tvangsdekning i løsøre
 

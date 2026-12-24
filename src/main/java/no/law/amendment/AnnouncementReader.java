@@ -81,7 +81,7 @@ public class AnnouncementReader {
             "(?iu)kap(?:ittel|itel|[.]?)\\s+(?:[0-9]+[a-zæøå]?|[ivxlc]+)[.]?\\s+.+");
     private static final Pattern SAYS_SOMETHING = pattern("(?<!\\w)(?:gjelder|gjeld|får|kommer|kjem|skal|kan|er)(?!\\w)");
     private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+\\b");
-    private static final Pattern BARE_PART_NUMBER = Pattern.compile("[IVXL]*\\.?");
+    private static final Pattern ENDS_OWN_PROVISION = Pattern.compile("[IVXL]*\\.?|(?i:rettelser?)\\b.*");
 
     private static final Pattern IN_FORCE = pattern("\\b(?:tre[r]?|sett?es|tek|tar|ta)\\b.{0,60}?\\b(?:i\\s+kraft|til\\s+å\\s+gjelde?)"
             + "|\\b(?:gjelder|gjeld)\\s+(?:fra|frå|straks)");
@@ -371,7 +371,7 @@ public class AnnouncementReader {
         lastNamed = new NamedProvisions();
         context = Collections.emptyList();
         listing = Listing.NONE;
-        inOwnProvision &= !BARE_PART_NUMBER.matcher(name).matches();
+        inOwnProvision &= !ENDS_OWN_PROVISION.matcher(name).matches();
         if (!inOwnProvision) {
             lawId = onlyLaw;
         }

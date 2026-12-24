@@ -8,7 +8,7 @@ Endringslover: LOV-2015-12-04-96, LOV-2016-06-17-29, LOV-2016-12-09-88, LOV-2016
 
 Lov om finansforetak og finanskonsern (finansforetaksloven)
 
-IKKE FULLSTENDIG: 93 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 94 endringer er ikke satt inn:
   LOV-2015-12-04-96: § 2-1 femte ledd skal lyde: (several § 2-1)
   LOV-2015-12-04-96: § 2-4 første ledd første punktum skal lyde: (several § 2-4)
   LOV-2015-12-04-96: § 2-8 annet punktum skal lyde: (several § 2-8)
@@ -54,6 +54,7 @@ IKKE FULLSTENDIG: 93 endringer er ikke satt inn:
   LOV-2021-06-18-100: § 20-25 nåværende annet til fjerde ledd blir tredje til nytt femte ledd. (not understood)
   LOV-2021-06-18-101: § 2-1 første ledd skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2021-12-22-163: Foran § 16-1 skal nytt avsnitt I i kapittel 16 lyde: (not understood)
+  LOV-2021-12-22-163: Etter § 16-10 skal nytt avsnitt II i kapittel 16 lyde: (not understood)
   LOV-2022-04-08-20: § 4-2 første ledd første punktum skal lyde: (§ 4-2 ledd 1 goes on after its list)
   LOV-2022-04-08-20: I kapittel 14 avsnitt III skal ny § 14-17 lyde: (several chapters in one instruction)
   LOV-2022-05-23-31: § 11-10 skal lyde: (§ 11-10 wanted, § 11-10, 11-11 given)
@@ -1613,6 +1614,7 @@ Finanstilsynet skal føre kontroll for å påse at de forsikringsvilkår som ben
 
 § 16-10. Lenke til nettbasert prisportal
 Departementet kan gi forskrift om plikt for finansforetak om å lenke til prisopplysninger i nettbaserte prisportaler.
+[usikker: LOV-2021-12-22-163]
 
 Kapittel 17. Finanskonsern og samarbeidsavtaler
 
@@ -2136,6 +2138,11 @@ Ved avgjørelsen av om overtredelsesgebyr skal ilegges og ved utmåling av overt
 § 22-6. Foreldelse mv.
 Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen har opphørt. Fristen avbrytes ved at Finanstilsynet sender forhåndsvarsel eller treffer vedtak.
 Departementet kan fastsette forskrifter om renter ved forsinket betaling av overtredelsesgebyr og nærmere bestemmelser om foreldelse.
+
+§ 22-7. Finanstilsynets taushetsplikt mv.
+Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om identiteten til personer som har gitt meldinger, tips eller liknende opplysninger om overtredelser av loven og tilhørende forskrifter, og om andre opplysninger som kan gjøre identiteten kjent, med mindre bruk av opplysningene er nødvendig som ledd i ytterligere undersøkelser av overtredelsen eller etterfølgende rettsforfølgning av saken. Taushetsplikten etter første punktum gjelder også identiteten til den fysiske personen opplysningene gjelder. Taushetsplikten etter første og annet punktum gjelder også overfor sakens parter og deres representanter.
+Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om opplysninger som omhandler sanksjoner og andre tiltak som knytter seg til overtredelse av regler i loven her, eller forskrifter gitt i medhold av loven, dersom offentliggjøring av opplysningene kan skape alvorlig uro på finansmarkedene eller påføre de berørte parter uforholdsmessig stor skade. Forvaltningsloven § 13 og §§ 13 b til 13 e gjelder ikke for opplysninger som nevnt i første punktum.
+Departementet kan i forskrift gi regler som utfyller bestemmelsene i paragrafen her.
 
 Kapittel 23. Ikrafttreden, overgangsbestemmelser, oppheving og endring av andre lover
 
