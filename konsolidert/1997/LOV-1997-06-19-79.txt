@@ -45,12 +45,12 @@ IKKE FULLSTENDIG: 40 endringer er ikke satt inn:
   LOV-2003-06-20-43: § 2a-5 annet og nytt tredje ledd skal lyde: (no § 2a-5)
   LOV-2003-06-20-43: § 2a-5 annet og nytt tredje ledd skal lyde: (no § 2a-5)
   LOV-2003-06-20-43: § 2a-6 annet ledd skal lyde: (no § 2a-6)
-  LOV-2003-06-20-43: § 14-3 annet ledd nr. 1 skal lyde: (§ 14-3 ledd 2 has no nr 1)
+  LOV-2003-06-20-43: § 14-3 annet ledd nr. 1 skal lyde: (an earlier change of § 14-3 was left out)
   LOV-2003-12-19-130: 3. I lov 19. juni 1997 nr. 79 om verdipapirhandel skal § 2a-1 første ledd nr. 7 lyde: (no § 2a-1)
   LOV-2005-03-04-11: Ny § 8-13 skal lyde: (there is a § 8-13 already)
+  LOV-2005-03-04-11: § 14-3 første og annet ledd skal lyde: (an earlier change of § 14-3 was left out)
+  LOV-2005-03-04-11: § 14-3 første og annet ledd skal lyde: (an earlier change of § 14-3 was left out)
   LOV-2005-06-10-42: Lovens kapittel 5 skal lyde: (not understood)
-  LOV-2005-06-10-43: § 8-12 annet ledd skal lyde: (§ 8-12 has text between its ledd)
-  LOV-2005-06-10-43: Nåværende annet ledd blir tredje ledd. (§ 8-12 has text between its ledd)
 
 Ot.prp.nr.29 (1996–1997), Innst.O.nr.83 (1996–1997), Besl.O.nr.104 (1996–1997). Odels- og lagtingsvedtak hhv. 30. mai og 5. juni 1997. Fremmet av Finans- og tolldepartementet.
 Endringer i følgende lover:
@@ -581,6 +581,7 @@ Et verdipapirforetak kan ikke:
   2) ha eierandeler i og delta i driften av annen næringsvirksomhet, eller
   3) ha slik innflytelse som nevnt i aksjeloven § 1-2 i annet foretak
 dersom dette svekker verdipapirforetakets uavhengige stilling.
+[usikker: LOV-1998-07-17-56]
 
 § 8-4. Ansattes adgang til å drive næringsvirksomhet m.m.
 Ansatte i verdipapirforetak som normalt har innsyn i eller arbeider med foretakets investeringstjenester må ikke være medlem av styre, bedriftsforsamling eller representantskap i foretak med finansielle instrumenter som er gjenstand for organisert omsetning eller forvaltningsselskap for verdipapirfond. Vedkommende må heller ikke ha slik innflytelse som nevnt i aksjeloven § 1-3 annet ledd eller allmennaksjeloven § 1-3 annet ledd i slikt selskap.
@@ -665,8 +666,10 @@ Dersom verdipapirforetaket:
   2) direkte eller indirekte har 20 prosent eller mer av stemmerettene eller kapitalen i foretak som nevnt i nr. 1, eller
   3) har morselskap som ikke driver annen virksomhet enn å forvalte sine eierinteresser i konsernet
 skal kravene i §§ 8-10 og 8-11 anvendes på konsolidert grunnlag.
+Dersom verdipapirforetaket:
+  1) har en kapitalinteresse i et annet foretak som nevnt i finansieringsvirksomhetsloven § 2a-2 bokstav h i annet foretak, eller
+  2) er underlagt felles ledelse som et annet foretak som nevnt i finansieringsvirksomhetsloven § 2a-2 bokstav i, med annet foretak skal kravene i § 8-10 anvendes på konsolidert grunnlag. Kredittilsynet kan ved enkeltvedtak eller i forskrift gjøre unntak fra første punktum.
 Departementet kan gi nærmere regler om konsolidering, herunder om hva som skal regnes som datterforetak eller morselskap etter første ledd.
-[usikker: LOV-2005-06-10-43]
 
 § 8-13. Sikkerhetsstillelse
 Verdipapirforetak skal ha en forsikring eller annen sikkerhet som dekker ansvar foretaket kan pådra seg ved utøvelsen av sin virksomhet.
@@ -882,14 +885,8 @@ Kravet om vinningsavståelse foreldes etter ti år. For øvrig får reglene i lo
 Dersom overtredelsen behandles av påtalemyndigheten eller retten etter lov av 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker, skal eventuelt krav om vinningsavståelse tas med som inndragningskrav etter straffeloven § 34.
 
 § 14-3
-Med bøter eller fengsel inntil seks år, straffes den som forsettlig eller uaktsomt overtrer § 2-3 første ledd eller § 2-8, jf. forskrift gitt i medhold av denne.
-Med bøter eller fengsel inntil 1 år, straffes den som forsettlig eller uaktsomt:
-  1) overtrer § 2-4, § 2-5, § 2-7, § 2-11, §§ 2a-1 til 2a-7, § 3-1, § 5-1, § 5-7, § 5-8, § 6-1 første ledd, § 6-5, § 7-1, § 7-11, §§ 8-2 til 8-8, §§ 9-3 til 9-8, § 11-3, § 12-2, eller § 12-2 a, jf. forskrifter gitt i medhold av disse bestemmelsene,
-  2) overtrer § 2-6 dersom det foreligger innsideinformasjon i foretaket,
-  3) gir villedende eller uriktige opplysninger i prospekt, annonser mv. som nevnt i § 5-5,
-  4) overtrer plikten i § 9-1 første ledd nr. 3 til å oppbevare finansielle instrumenter og midler som tilhører investoren atskilt fra foretakets,
-  5) unnlater å etterkomme krav etter § 12-2 b eller pålegg etter § 12-4, eller
-  6) grovt eller gjentatte ganger overtrer § 2-9, § 2-10, eller § 9-2, jf. forskrifter gitt i medhold av disse bestemmelsene.
+§ 14-3. Straff
+Med bøter eller fengsel inntil seks år, straffes den som forsettlig eller uaktsomt overtrer § 2-1 første ledd eller § 2-6 første eller annet ledd.
 Med bøter eller fengsel inntil 1 år, straffes den som forsettlig eller uaktsomt:
   1) overtrer § 2-2, §§ 2a-1 til 2a-7, § 2-6 tredje ledd, § 3-1, § 5-1, § 5-7, § 5-8, § 6-1 første ledd, § 6-5, § 7-11, §§ 8-2 til 8-8, §§ 9-3 til 9-8, § 11-3 eller § 12-2,
   2) overtrer § 2-3 dersom det foreligger innsideopplysninger i foretaket,
@@ -900,7 +897,7 @@ Med bøter eller fengsel inntil 1 år, straffes den som forsettlig eller uaktsom
 Med bøter straffes den som forsettlig eller uaktsomt overtrer §§ 3-2 eller 3-3.
 Medvirkning straffes på samme måte. Overtredelse av annet og tredje ledd er forseelse uten hensyn til straffens størrelse.
 Påtale finner sted bare når allmenne hensyn krever det.
-[usikker: LOV-2002-06-07-17, LOV-2003-06-20-43]
+[usikker: LOV-2002-06-07-17, LOV-2003-06-20-43, LOV-2005-03-04-11]
 
 Kapittel 15 Ikrafttredelses- og overgangsbestemmelser. Endringer i andre lover
 

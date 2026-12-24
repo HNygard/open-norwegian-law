@@ -10,12 +10,14 @@ Lov om Den norske kirke (kirkeloven).
 
 OPPHEVET ved LOV-2020-04-24-31
 
-IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
   LOV-2002-08-30-68: § 14 første ledd bokstav f) oppheves. (§ 14 ledd 1 has no bokstav f)
   LOV-2011-08-26-40: § 3 nr. 4 annet ledd annet punktum oppheves. (§ 3 has 4 lists)
-  LOV-2016-05-27-17: § 3 nummer 8 første ledd skal lyde: (§ 3 has 4 lists)
-  LOV-2016-05-27-17: § 3 nummer 8 fjerde ledd skal lyde: (§ 3 has 4 lists)
-  LOV-2016-05-27-17: § 3 nummer 10 nytt annet punktum skal lyde: (§ 3 has 4 lists)
+  LOV-2011-08-26-40: § 14 annet ledd bokstav b skal lyde: (an earlier change of § 14 was left out)
+  LOV-2016-05-27-17: § 3 nummer 8 første ledd skal lyde: (an earlier change of § 3 was left out)
+  LOV-2016-05-27-17: § 3 nummer 8 fjerde ledd skal lyde: (an earlier change of § 3 was left out)
+  LOV-2016-05-27-17: § 3 nummer 10 nytt annet punktum skal lyde: (an earlier change of § 3 was left out)
+  LOV-2016-05-27-17: § 14 femte ledd skal lyde: (an earlier change of § 14 was left out)
 
 Ot.prp.nr.64 (1994–1995), Innst.O.nr.46 (1995–1996), Besl.O.nr.48 (1995–1996), Besl.L.nr.2 (1995–1996), Besl.O.nr.55 (1995–1996). Odels- og lagtingsvedtak hhv. 21. og 26. mars og 15. og 18. april 1996. Fremmet av Kirke-, utdannings- og forskningsdepartementet.
 Følgende lover oppheves:
@@ -58,7 +60,7 @@ Retten for foreldre eller verge til å gi melding etter nr 2 og 3 vedvarer til b
   6) Den som er over 15 år, kan melde seg inn i eller ut av Den norske kirke.
   7) Ingen kan bli medlem av Den norske kirke så lenge vedkommende er medlem av et annet trossamfunn i Norge. Den som ikke tidligere er døpt, må la seg døpe etter Den norske kirkes ritual for å kunne bli medlem av kirken.
   8) Innmelding i, og utmelding av Den norske kirke skjer ved personlig henvendelse til kirkebokføreren på bostedet. Utmelding kan også skje skriftlig. Er vedkommende bosatt i utlandet, rettes henvendelsen til kirkebokføreren på siste bosted her, eller såfremt vedkommende ikke har hatt bosted her, til den kirkebokfører departementet bestemmer.
-Melding etter nr 2-4 skjer ved personlig eller skriftlig henvendelse til kirkebokføreren på barnets bosted. Er barnet bosatt i utlandet, gjelder regelen i første ledd tredje punktum tilsvarende.
+     Melding etter nr 2-4 skjer ved personlig eller skriftlig henvendelse til kirkebokføreren på barnets bosted. Er barnet bosatt i utlandet, gjelder regelen i første ledd tredje punktum tilsvarende.
 Den som mottar henvendelse etter reglene foran, skal påse at lovens vilkår er til stede, foreta registrering i kirkeboken og gi attest om det som blir registrert.
 Departementet gir nærmere regler om fremgangsmåten ved innmelding og utmelding og melding etter dette nummer, herunder om hvilke opplysninger som kan kreves.
   9) Departementet avgjør i tvilstilfelle om en person skal anses som medlem av Den norske kirke.
@@ -139,7 +141,7 @@ Nærmere regler om formene for kirkelig fellesråds virksomhet gis av Kirkemøte
 Kirkelig fellesråd skal ivareta administrative og økonomiske oppgaver på vegne av soknene, utarbeide mål og planer for den kirkelige virksomhet i kommunen, fremme samarbeid mellom menighetsrådene og ivareta soknenes interesser i forhold til kommunen.
 Kirkelig fellesråd er ansvarlig for:
   a) bygging, drift og vedlikehold av kirker,
-  b) anlegg, drift og forvaltning av gravplasser,
+  b) anlegg, drift og forvaltning av kirkegårder,
   c) opprettelse og nedleggelse av stillinger som lønnes over fellesrådets budsjett,
   d) anskaffelse og drift av menighets- og prestekontor,
   e) administrativ hjelp for prosten når staten yter tilskudd til det,
@@ -147,8 +149,8 @@ Kirkelig fellesråd er ansvarlig for:
   g) anskaffelse av lokaler, utstyr og materiell til konfirmasjonsopplæring.
 Kirkelig fellesråd foretar tilsetting av og har arbeidsgiveransvaret for alle tilsatte som lønnes over fellesrådets budsjett. Før tilsetting og fastsetting av instruks skal vedkommende menighetsråd gis anledning til å uttale seg. Kirkelig fellesråd kan bemyndige menighetsråd til å utøve tilsettingmyndighet og andre arbeidsgiverfunksjoner for stilling hvor dette ellers ville ligge til fellesrådet. Kirkelig fellesråd kan også tildele utvalg som nevnt i § 35 første ledd myndighet til å foreta tilsetting og treffe avgjørelser i saker som gjelder forholdet mellom soknene eller soknet som arbeidsgiver og de tilsatte.
 Kirkelig fellesråd forvalter inntekter og formue knyttet til kirke og kirkefond, midler som utredes av kommunen eller staten og midler menighetsråd stiller til fellesrådets disposisjon for å løse oppgaver i soknene. Regler om budsjettordning, regnskapsføring og revisjon gis av departementet.
-Kirkelig fellesråd utfører for øvrig de oppgaver som etter avtale blir overlatt det av det enkelte menighetsråd.
-[usikker: LOV-2002-08-30-68]
+Kirkelig fellesråd utfører for øvrig de oppgaver som det til enhver tid er pålagt av Kongen eller departementet, eller som etter avtale blir overlatt det av det enkelte menighetsråd.
+[usikker: LOV-2002-08-30-68, LOV-2011-08-26-40, LOV-2016-05-27-17]
 
 § 15. Kommunens økonomiske ansvar.
 Kommunen utreder følgende utgifter etter budsjettforslag fra kirkelig fellesråd:

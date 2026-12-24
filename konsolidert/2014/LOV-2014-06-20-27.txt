@@ -12,13 +12,13 @@ IKKE FULLSTENDIG: 27 endringer er ikke satt inn:
   LOV-2020-12-18-146: § 5 bokstav e oppheves. Nåværende bokstav f til i blir ny bokstav e til h. (not understood)
   LOV-2023-06-16-38: § 5 bokstav i og nye bokstaver j til o skal lyde: (not understood)
   LOV-2023-06-16-39: § 2 bokstav g til i skal lyde: (not understood)
-  LOV-2026-06-19-34: § 2 bokstav i skal lyde: (§ 2 has no bokstav i)
-  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (§ 5 has no bokstav o)
-  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (§ 5 has no bokstav o)
-  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (§ 5 has no bokstav o)
-  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (§ 5 has no bokstav o)
-  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (§ 5 has no bokstav o)
-  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (§ 5 has no bokstav o)
+  LOV-2026-06-19-34: § 2 bokstav i skal lyde: (an earlier change of § 2 was left out)
+  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (an earlier change of § 5 was left out)
+  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (an earlier change of § 5 was left out)
+  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (an earlier change of § 5 was left out)
+  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (an earlier change of § 5 was left out)
+  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (an earlier change of § 5 was left out)
+  LOV-2026-06-19-34: § 5 bokstav o og ny bokstav p til t skal lyde: (an earlier change of § 5 was left out)
   LOV-2026-06-19-34: § 8 første ledd bokstav g til w skal lyde: (§ 8 ledd 1 has no bokstav s)
   LOV-2026-06-19-34: § 8 første ledd bokstav g til w skal lyde: (§ 8 ledd 1 has no bokstav s)
   LOV-2026-06-19-34: § 8 første ledd bokstav g til w skal lyde: (§ 8 ledd 1 has no bokstav s)
@@ -64,7 +64,7 @@ Loven gjelder ikke for:
   g) avtaler som er inngått med ekomtilbyder gjennom offentlig tilgjengelige betalingstelefoner for bruk av disse, eller som er inngått for bruk av én enkelt telefon-, Internett-, eller telefaksforbindelse opprettet av en forbruker,
   h) avtaler om salg av varer og tjenester utenom faste forretningslokaler når den samlede kontraktssummen, inkludert frakt- og tilleggskostnader som forbrukeren skal betale, er 300 kr eller mindre.
   j) avtaler om salg av varer som selges på tvangsauksjon eller på annen måte tvangsmessig i henhold til lov.
-[usikker: LOV-2026-06-19-34]
+[usikker: LOV-2023-06-16-39, LOV-2026-06-19-34]
 
 § 3. Ufravikelighet
 Loven kan ikke fravikes ved avtale til ulempe for en forbruker.
@@ -83,7 +83,7 @@ I loven menes med:
   g) tilknyttet avtale: avtale der forbrukeren mottar varer eller tjenester i forbindelse med en fjernsalgsavtale eller en avtale inngått utenom faste forretningslokaler, og der varene leveres eller tjenestene ytes av den næringsdrivende eller en tredjeperson på grunnlag av en ordning mellom en tredjeperson og den næringsdrivende,
   h) offentlig auksjon: salgsmetode der varer eller tjenester tilbys av den næringsdrivende til forbrukere, der forbrukeren er personlig til stede eller har mulighet til å være til stede, ved en åpen, konkurransebasert budprosedyre som ledes av en auksjonarius, og der budgiveren som får tilslaget, må kjøpe varene eller tjenestene,
   i) digitalt innhold: data som blir fremstilt og levert i digital form.
-[usikker: LOV-2026-06-19-34]
+[usikker: LOV-2020-12-18-146, LOV-2023-06-16-38, LOV-2026-06-19-34]
 
 § 6. Fristberegning
 Når en frist uttrykt i dager skal beregnes fra det tidspunkt en hendelse inntreffer eller en handling finner sted, skal den dag hendelsen inntreffer eller handlingen finner sted, ikke anses som en del av fristen.

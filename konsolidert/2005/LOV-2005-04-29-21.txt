@@ -8,12 +8,14 @@ Endringslover: LOV-2005-12-16-118, LOV-2006-06-16-20, LOV-2006-12-22-94, LOV-200
 
 Lov om supplerande stønad til personar med kort butid i Noreg.
 
-IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
   LOV-2005-12-16-118: I § 4 skal uttrykket «tre månader» erstattes med «90 dagar» og uttrykket «eit kalenderår» med «ein stønadsperiode». (not understood)
   LOV-2006-06-16-20: I følgende bestemmelser skal betegnelsen «trygdeetaten» endres til «Arbeids- og velferdsetaten»: (not understood)
   LOV-2006-06-16-20: I følgende bestemmelser skal betegnelsen «Rikstrygdeverket» endres til «Arbeids- og velferdsdirektoratet»: (not understood)
+  LOV-2019-12-20-84: § 10 andre ledd skal lyde: (a move in § 10 was not understood)
   LOV-2019-12-20-84: § 10 nåværende andre ledd andre punktum blir nytt tredje ledd og skal lyde: (not understood)
-  LOV-2026-05-07-15: I lov 29. april 2005 nr. 21 om supplerande stønad til personar med kort butid i Noreg skal § 10 nytt fjerde ledd lyde: (§ 10 has no ledd 4)
+  LOV-2020-12-18-138: I § 5 første ledd bokstav a og b og § 10 andre ledd skal ordene «minste pensjonsnivå» endres til «garantipensjonsnivå». (an earlier change of § 10 was left out)
+  LOV-2026-05-07-15: I lov 29. april 2005 nr. 21 om supplerande stønad til personar med kort butid i Noreg skal § 10 nytt fjerde ledd lyde: (an earlier change of § 10 was left out)
 
 Ot.prp.nr.14 (2004–2005), Innst.O.nr.56 (2004–2005) og Besl.O.nr.49 (2004–2005). Odels- og lagtingsvedtak hhv. 15. mars og 12. april 2005. Fremmet av Arbeids- og sosialdepartementet.
 Kapittel 1. Formål – definisjonar
@@ -39,6 +41,7 @@ Det er eit vilkår for rett til supplerande stønad at stønadstakaren og ein ev
 Retten til supplerande stønad fell bort når ein person oppheld seg eller har tenkt å opphalde seg i utlandet i meir enn tre månader i samanheng eller i meir enn tre månader i alt i eit kalenderår.
 Dersom opphaldet i utlandet er meint å vare i meir enn tre månader i samanheng, fell ytingane bort frå og med månaden etter den månaden då opphaldet i utlandet tok til. I andre tilfelle fell ytingane bort frå og med månaden etter den månaden då vedkomande hadde vore i utlandet i tre månader eller summen av utanlandsopphalda i eit kalenderår utgjer tre månader.
 I tilfelle som går inn under andre leddet andre punktumet kan ytingar bli gitt for lengre tid enn nemnd dersom stønadstakaren legg fram dokumentasjon på at han eller ho ikkje kunne vende attende til Noreg på grunn av eigen sjukdom.
+[usikker: LOV-2005-12-16-118]
 
 Kapittel 3. Fastsetjing av ytingar
 
@@ -74,8 +77,8 @@ Supplerande stønad vert ikkje gitt dersom ytinga ville utgjere eit mindre belø
 
 § 10. Endringar
 Fastsett stønad skal setjast opp eller ned dersom det skjer endringar i inntektene eller dei andre tilhøva som er lagt til grunn ved fastsetjinga av stønaden, og dette fører med seg ei endring av stønaden med minst 10 prosent.
-Ved endring i garantipensjonsnivå og grunnbeløpet skal supplerande stønad regulerast i tråd med desse endringane.
-[usikker: LOV-2026-05-07-15]
+Ved endring i minste pensjonsnivå skal supplerande stønad regulerast i tråd med endringa. Frådrag i stønaden etter § 6 på grunn av alderspensjon frå folketrygda, samt ytingar som er direkte knytte til grunnbeløpet eller blir regulerte etter tilsvarande reglar som for alderspensjon frå folketrygda, skal regulerast i tråd med endringa i desse ytingane.
+[usikker: LOV-2019-12-20-84, LOV-2020-12-18-138, LOV-2026-05-07-15]
 
 § 11. Stønadsperiode og utbetaling
 Supplerande stønad vert gitt for ein periode på 12 månader. Stønadstakaren kan søkje om forlenging av ytingane med 12 månader om gongen.

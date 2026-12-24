@@ -11,7 +11,7 @@ Lov om finansavtaler (finansavtaleloven)
 IKKE FULLSTENDIG: 3 endringer er ikke satt inn:
   LOV-2023-06-16-59: § 3-22 annet ledd annet punktum bokstav a skal lyde: (§ 3-22 ledd 2 punktum 2 has no bokstav a)
   LOV-2023-06-16-59: § 8-3 nr. 9 oppheves. (§ 8-3 has 7 lists)
-  LOV-2026-06-19-48: I lov 18. desember 2020 nr. 146 om finansavtaler skal § 6-3 fjerde ledd lyde: (§ 6-3 has text between its ledd)
+  LOV-2026-02-06-2: § 3-22 annet ledd bokstav a skal lyde: (an earlier change of § 3-22 was left out)
 
 Prop.92 LS (2019–2020), Innst.104 L (2020–2021), Lovvedtak 24 (2020–2021). Stortingets første og andre gangs behandling hhv. 1. og 7. desember 2020. Fremmet av Justis- og beredskapsdepartementet.
 Følgende lover oppheves:
@@ -193,12 +193,10 @@ Ved førtidig tilbakebetaling av kreditt der en eller flere rentesatser etter av
 Dersom kreditor etter avtalen kan kreve dekning av tap etter første ledd, skal skyldneren i tilsvarende utstrekning godskrives gevinst som kreditor oppnår som følge av førtidig betaling. Retten til godskriving av slik gevinst kan fravikes i avtalen selv om skyldneren er forbruker. Forbrukeren må i så fall være gjort kjent med dette før avtaleinngåelsen.
 Kongen kan i forskrift gi nærmere regler om beregning av tap og gevinst etter bestemmelsen her.
 
-§ 2-11
-Tilbakelevering av gjeldsbrev mv.
+§ 2-11. Tilbakelevering av gjeldsbrev mv.
 Når pengekravet er tilbakebetalt eller på annen måte falt bort, skal skyldneren og kausjonisten gis en bekreftelse på dette i et skriftlig dokument, jf. § 3-2 fjerde ledd. Omsetningsgjeldsbrev skal gjøres ugyldig og leveres tilbake til skyldneren.
 
-§ 2-12
-Sletting av panteheftelser mv.
+§ 2-12. Sletting av panteheftelser mv.
 Når pengekravet er tilbakebetalt eller på annen måte falt bort, skal kreditor sørge for sletting eller frigivelse av pant og annen sikkerhet for pengekravet, dersom ikke noe annet er avtalt i forbindelse med tilbakebetalingen.
 
 III. Overdragelse av pengekrav (kreditorskifte)
@@ -371,14 +369,14 @@ IV. Opplysningsplikt om finansielle tjenester og avtalevilkår
 § 3-22. Opplysningsplikt før avtaleinngåelsen
 Når ikke noe annet er særskilt bestemt, skal tjenesteyteren i god tid før avtale inngås gi kunden avtalevilkårene og alle relevante opplysninger i samsvar med reglene gitt i eller i medhold av annet til sjette ledd og §§ 3-23 til 3-39.
 Opplysningsplikten etter §§ 3-24 til 3-29 gjelder for alle avtaler om finansielle tjenester som inngås ved fjernsalg, og for avtaler etter kapittel 4, 5 og 6 uansett salgsform. Opplysningsplikten etter §§ 3-24 til 3-29 gjelder uansett salgsform også for følgende avtaler:
-  a) avtaler om finansoppdrag som ikke er omfattet av verdipapirhandelloven, verdipapirfondloven eller folkefinansieringsloven
+  a) avtaler om finansoppdrag som ikke er omfattet av verdipapirhandelloven
   b) avtaler som inngås med en forbruker om leiefinansiering som nevnt i § 5-23 annet ledd når avtalen varer mer enn 30 dager regnet fra utløpet av leveringsmåneden for leieobjektet
   c) avtaler om finansiell garanti e.l. til fordel for en forbruker.
 Blir avtalen inngått på forespørsel fra kunden ved bruk av fjernkommunikasjon, slik at det ikke er mulig å gi kunden avtalevilkår og opplysninger før avtaleinngåelsen, skal avtalevilkårene og opplysningene gis kunden umiddelbart etter at avtalen er inngått eller det er gjennomført en enkeltstående betalingstransaksjon. Første punktum innebærer ingen begrensning i de regler som gjelder for avtaleinngåelsen, herunder krav til signatur. For alle avtaler om finansielle tjenester som inngås utenom tjenesteyterens faste forretningslokaler, skal tjenesteyteren sørge for at kunden gis opplysninger om angrerett som nevnt i § 3-25 bokstav h, selv om det for øvrig ikke gjelder en opplysningsplikt etter regler i annet ledd.
 Kunden kan så lenge avtaleforholdet består kreve å få avtalevilkårene og opplysningene nevnt i første ledd.
 Gjelder avtalen flere enkeltstående tjenester på like vilkår som leveres innenfor en periode på ett år, gjelder reglene i første ledd ved første gangs levering selv om det ikke er inngått en innledende avtale om levering av tjenestene. Er det gått mer enn ett år siden siste gang tjenesten ble levert, skal opplysninger gis i samsvar med første ledd.
 Kongen kan i forskrift gi nærmere regler om opplysningsplikt for visse avtaler eller finansielle tjenester som helt eller delvis fraviker opplysningsplikten i første ledd.
-[usikker: LOV-2023-06-16-59]
+[usikker: LOV-2023-06-16-59, LOV-2026-02-06-2]
 
 § 3-23. Hvordan opplysningene skal gis
 Når ikke noe annet er særskilt bestemt, skal avtalevilkårene og opplysningene nevnt i § 3-22 første ledd gis i et skriftlig dokument.
@@ -676,8 +674,7 @@ VIII. Finansoppdrag
 Med finansagent menes en tjenesteyter som formidler finansielle tjenester på oppdrag fra en eller flere tjenesteytere, og som handler fullt og helt på oppdragsgiverens ansvar for de finansielle tjenestene som formidles.
 Med finansmegler menes en tjenesteyter som formidler finansielle tjenester som et uavhengig mellomledd og ikke påtar seg å fremme noen av partenes interesser særskilt.
 
-§ 3-57
-Krav til finansmegleres uavhengighet mv.
+§ 3-57. Krav til finansmegleres uavhengighet mv.
 En finansmegler skal på betryggende måte ivareta partenes interesser i samsvar med god meglerskikk og ikke innrette seg eller opptre på en måte som er egnet til å skape tvil om stillingen som uavhengig mellomledd. Ved vurderingen av finansmeglerens uavhengighet skal det særlig ses hen til oppdragets art, partenes stilling og finansmeglerens interesser. Like med et foretaks interesser regnes interesser til
   a) andre foretak i samme konsern
   b) ansatte meglere og rådgivere, ledende ansatte og tillitsvalgte i foretaket
@@ -934,8 +931,7 @@ Første ledd gjelder ikke dersom betalingstjenesteyteren har rimelige grunner ti
 Hvis en betalingsfullmektig er involvert i en ikke godkjent betalingstransaksjon, er kontotilbyderen ansvarlig for tilbakeføring etter første ledd. Hvis betalingsfullmektigen er ansvarlig for den ikke godkjente betalingstransaksjonen, skal denne på forespørsel fra kontoens betalingstjenesteyter straks holde denne skadesløs, jf. § 4-33.
 Betalingstjenesteyteren kan kreve at en tredjeperson tilbakebetaler betalingsmidler som vedkommende urettmessig har mottatt som følge av en ikke godkjent betalingstransaksjon. Tilbakebetalt beløp som overstiger betalingstjenesteyterens tap, skal benyttes til å dekke kundens andel av tapet.
 
-§ 4-33
-Tjenesteyterens rett til erstatning for utlegg mv.
+§ 4-33. Tjenesteyterens rett til erstatning for utlegg mv.
 Har en betalingstjenesteyter dekket tap etter reglene i § 4-28 eller § 4-32, og tapet skyldes forhold hos en annen betalingstjenesteyter eller et mellomledd, skal den som har forårsaket tapet, erstatte utlegget og tapet som betalingstjenesteyteren er påført.
 Er betalingsfullmektigen ansvarlig for en betalingstransaksjon som ikke gjennomføres korrekt, skal betalingsfullmektigen umiddelbart på forespørsel fra kontotilbyderen erstatte tapet som er oppstått, herunder tap som er oppstått ved at en betalingstjenesteyter har unnlatt å bruke sterk kundeautentisering, og refusjonsbeløpet etter § 4-28 femte ledd.
 Tap som skyldes at en annen betalingstjenesteyter eller et mellomledd ikke bruker sterk kundeautentisering, kan kreves erstattet av den betalingstjenesteyteren som har dekket tapet.
@@ -1189,8 +1185,7 @@ En samskyldner kan på ethvert tidspunkt kreve at kredittyteren opplyser om
   b) hvilken rente og andre kredittkostnader som gjelder for kredittavtalen
   c) resultatet av eventuelle undersøkelser som kredittyteren har foretatt av en annen samskyldners evne til å oppfylle forpliktelsene etter kredittavtalen, eller av verdien av de sikkerheter som er stilt for kredittyterens krav. Begrunnelsen for resultatet kan oppgis bare med samtykke fra den samskyldneren som kredittvurderingen gjelder.
 
-§ 5-20
-Frigivelse av sikkerhet mv.
+§ 5-20. Frigivelse av sikkerhet mv.
 Uten uttrykkelig samtykke fra samskyldneren har kredittyteren ikke rett til å frigi sikkerhet som var stilt eller forutsatt stilt da kredittavtalen ble inngått. Dette gjelder ikke hvis det stilles annen tilsvarende sikkerhet eller frigivelsen ikke har betydning eller bare har meget begrenset betydning for samskyldnerens stilling.
 Samtykke etter første ledd kan bare gis i tilknytning til en nær forestående frigivelse av en bestemt angitt sikkerhet. Samtykke fra en forbruker skal være skriftlig og signert. § 3-9 tredje ledd gjelder tilsvarende for forbrukerens samtykke.
 
@@ -1231,18 +1226,15 @@ Kredittyteren kan inngå kausjonsavtale bare dersom det på grunnlag av kredittv
 
 II. Kausjonsforholdet
 
-§ 6-2
-Varslingsplikt ved manglende sikkerhetsstillelse mv.
+§ 6-2. Varslingsplikt ved manglende sikkerhetsstillelse mv.
 Kredittyteren skal uten ugrunnet opphold varsle kausjonisten i et skriftlig dokument dersom det ikke blir stilt sikkerhet som forutsatt da kausjonsavtalen ble inngått, eller dersom sikkerhetsstillelsen senere er falt bort. Det samme gjelder dersom det ikke er tegnet gjeldsforsikring som forutsatt da kausjonsavtalen ble inngått.
 Dersom gjeldsforsikring er tegnet som forutsatt, men det senere inntrer forhold som kan føre til at dekningen etter forsikringen faller bort eller blir vesentlig endret, skal kredittyteren varsle kausjonisten i god tid før dekningen endres.
 
-§ 6-3
-Varslingsplikt ved mislighold, betalingsutsettelse mv.
+§ 6-3. Varslingsplikt ved mislighold, betalingsutsettelse mv.
 Kredittyteren skal i et skriftlig dokument varsle kausjonisten om mislighold fra kredittkundens side senest tre måneder etter at misligholdet inntraff. Slikt varsel kan likevel unnlates ved forbigående mislighold. Som forbigående mislighold regnes mislighold som ikke overstiger to måneder, og som sett i sammenheng med tilsvarende tidligere mislighold heller ikke gir grunn til å frykte for svikt i kredittkundens betalingsevne.
 Når det er sendt varsel etter første ledd, skal kredittyteren holde kausjonisten informert om den videre utviklingen i kredittforholdet. Har kausjonisten grunn til å tro at forholdet er brakt i orden etter et varslet mislighold, gjelder det en ny varslingsplikt etter første ledd ved mislighold av en senere betalingsforpliktelse.
 Kredittyteren skal uten ugrunnet opphold varsle kausjonisten i et skriftlig dokument hver gang det avtales utsettelse for betaling av avdrag eller renter utover tre måneder.
-Blir kredittyteren kjent med at kredittkunden er død, at det er åpnet gjeldsforhandling eller konkurs i kredittkundens bo, eller at kredittkunden har søkt om gjeldsforhandling etter gjeldsordningsloven, skal kausjonisten varsles uten ugrunnet opphold.
-[usikker: LOV-2026-06-19-48]
+Blir kredittyteren kjent med at kredittkunden er død, at det er åpnet rekonstruksjonsforhandling eller konkurs i kredittkundens bo, eller at kredittkunden har søkt om gjeldsforhandling etter gjeldsordningsloven, skal kausjonisten varsles uten ugrunnet opphold.
 
 § 6-4. Kausjonistens rett til opplysninger
 Kausjonisten kan på ethvert tidspunkt kreve at kredittyteren opplyser om
@@ -1254,8 +1246,7 @@ Kausjonisten kan på ethvert tidspunkt kreve at kredittyteren opplyser om
 Kredittyteren kan med virkning for kausjonisten endre kredittavtalens vilkår om rentesatser, gebyrer og andre kredittkostnader når kredittyteren overfor kredittkunden har rett til å foreta endringen.
 Med unntak for endringer av vilkår som nevnt i første ledd har endring av kredittavtalen til kausjonistens skade ingen virkning for kausjonisten. Samtykker kausjonisten i endringen, gjelder reglene i §§ 3-9 og 3-22 tilsvarende ved endring av kausjonsavtalens vilkår.
 
-§ 6-6
-Frigivelse av sikkerhet mv.
+§ 6-6. Frigivelse av sikkerhet mv.
 Uten uttrykkelig samtykke fra kausjonisten har kredittyteren ikke rett til å frigi sikkerhet som var stilt eller forutsatt stilt da kausjonsavtalen ble inngått. Dette gjelder ikke hvis det stilles annen sikkerhet som er minst like god for kausjonisten som den sikkerheten som frigis, eller frigivelsen ikke har betydning eller bare har meget begrenset betydning for kausjonistens stilling.
 Samtykke etter første ledd kan bare gis i tilknytning til en nær forestående frigivelse av en bestemt angitt sikkerhet. Samtykke fra en forbruker skal være skriftlig og signert. § 3-9 tredje ledd gjelder tilsvarende for kausjonistens samtykke.
 Dersom sikkerhet frigis i strid med første ledd, er kausjonisten ikke lenger bundet av kausjonsavtalen.
@@ -1279,8 +1270,7 @@ Varsel etter første ledd kan unnlates hvis kredittyteren har tatt rettslige skr
 Ved innfrielse av kausjonsansvaret trer kausjonisten etter alminnelige regler inn i kredittavtalen og de sikkerhetene som er stilt for kredittyterens krav.
 Kredittyteren kan hindre at kausjonisten trer inn i kredittavtalen ved å frita kausjonisten for kausjonsansvaret i samme utstrekning som innfrielsen ville ha fritatt kausjonisten for videre ansvar.
 
-§ 6-10
-Kausjonens forfall mv.
+§ 6-10. Kausjonens forfall mv.
 Kredittyteren kan ikke rette krav mot kausjonisten før det er tatt rettslige skritt mot kredittkunden for å få tvangsgrunnlag.
 Har kredittyteren tvangsgrunnlag for utlegg, kan krav rettes mot kausjonisten når det er begjært utlegg mot kredittkunden.
 Har kredittkunden stilt sikkerhet for gjelden, kan krav rettes mot kausjonisten først når det er gått tre måneder etter at kredittyteren har begjært tvangsdekning i sikkerheten etter tvangsfullbyrdelsesloven.
@@ -1293,8 +1283,7 @@ Forfallsreglene i panteloven § 1-9 og sjøloven § 44 gjelder ikke for realkaus
 Når kredittyteren har varslet kausjonisten om kredittkundens mislighold i samsvar med § 6-3 første ledd, kan kredittyteren kreve kausjonisten for renter for tiden etter at det varslede misligholdet inntrådte, beregnet etter den rentesatsen som ville ha vært gjeldende i kredittavtalen om kreditten ikke var misligholdt. Er varsel sendt senere enn det som følger av § 6-3 første ledd, kan kredittyteren kreve renter som nevnt for betalingsforpliktelser som er forfalt senere enn tre måneder før varselet ble sendt.
 Kausjonisten svarer ikke for særlige forsinkelsesrenter som følger av kredittkundens mislighold. Når kausjonsansvaret er forfalt, er kausjonisten ansvarlig for forsinkelsesrenter etter alminnelige regler.
 
-§ 6-12
-Inndrivingskostnader mv.
+§ 6-12. Inndrivingskostnader mv.
 Kausjonisten svarer for rettsgebyr og vanlige inndrivingskostnader som er påløpt ved rettslige skritt som nevnt i § 6-10, bare dersom kausjonisten er varslet om inndrivingen på forhånd.
 Andre kostnader ved kredittyterens inndriving av kravet mot kredittkunden enn kostnader nevnt i første ledd svarer kausjonisten for bare dersom kausjonisten har samtykket i at de påløper. Slikt samtykke kan ikke gis før kausjonisten er blitt varslet av kredittyteren om kredittkundens mislighold.
 Kausjonisten er ansvarlig for kostnader ved inndriving av kausjonskravet etter alminnelige regler.
@@ -1359,7 +1348,7 @@ Ved kjøp på kreditt i forbrukerforhold må dessuten bestemmelser om minste kon
   f) rette krav mot kausjonisten, jf. finansavtaleloven § 6-10 fjerde ledd.
 § 4-8 første ledd bokstav i skal lyde:
   i) Gjeld oppstått etter åpenbart brudd på avslagsplikten etter finansavtaleloven § 5-4
-Gjeld som stammer fra lån eller kreditt som åpenbart skulle ha vært avslått i henhold til finansavtaleloven § 5-4, kan gis dårligere dekning enn andre krav med mindre det vil virke særlig urimelig overfor enkelte fordringshavere.
+     Gjeld som stammer fra lån eller kreditt som åpenbart skulle ha vært avslått i henhold til finansavtaleloven § 5-4, kan gis dårligere dekning enn andre krav med mindre det vil virke særlig urimelig overfor enkelte fordringshavere.
 5. Lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag oppheves.
 6. I lov 17. desember 1999 nr. 95 om betalingssystemer m.v. skal § 5-1 tredje ledd lyde:
 Med betalingstjenester menes aktiviteter som nevnt i finansavtaleloven § 1-5 første ledd med unntak for tjenester som det er gjort unntak for etter forskrift fastsatt med hjemmel i finansforetaksloven § 2-3 femte ledd første punktum.

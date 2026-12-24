@@ -8,21 +8,26 @@ Endringslover: LOV-2012-01-20-6, LOV-2013-06-21-82, LOV-2014-06-20-47, LOV-2014-
 
 Lov om behandling av opplysninger i politiet og påtalemyndigheten (politiregisterloven)
 
-IKKE FULLSTENDIG: 15 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
   LOV-2013-06-21-82: § 5 første ledd annet punktum nr. 2 nytt annet punktum skal lyde: (§ 5 ledd 1 punktum 2 has no nr 2)
   LOV-2014-06-20-47: I § 40 nr. 2, som endret ved lov 20. januar 2012 nr. 6, erstattes i bokstav g «tvunget» med «tvungent». (not understood)
   LOV-2014-06-20-47: § 40 nr. 6, som endret ved lov 20. januar 2012 nr. 6, skal lyde: (not understood)
   LOV-2016-04-22-3: Lov om endringer i vergemålsloven m.m. (listed as changed, but no change was read)
   LOV-2018-06-22-81: § 60 fjerde ledd skal lyde: (§ 60 has no ledd 4)
   LOV-2019-06-21-50: § 69 første ledd punkt 24 og nytt punkt 25 skal lyde: (not understood)
-  LOV-2021-06-11-72: § 69 første ledd nr. 15, nr. 25 og nytt nr. 26 skal lyde: (§ 69 ledd 1 has no nr 25)
-  LOV-2021-06-11-72: § 69 første ledd nr. 15, nr. 25 og nytt nr. 26 skal lyde: (§ 69 ledd 1 has no nr 25)
-  LOV-2021-06-11-72: § 69 første ledd nr. 15, nr. 25 og nytt nr. 26 skal lyde: (§ 69 ledd 1 has no nr 25)
+  LOV-2021-06-11-72: § 60 annet og tredje ledd skal lyde: (an earlier change of § 60 was left out)
+  LOV-2021-06-11-72: § 60 annet og tredje ledd skal lyde: (an earlier change of § 60 was left out)
+  LOV-2021-06-11-72: § 69 første ledd nr. 15, nr. 25 og nytt nr. 26 skal lyde: (an earlier change of § 69 was left out)
+  LOV-2021-06-11-72: § 69 første ledd nr. 15, nr. 25 og nytt nr. 26 skal lyde: (an earlier change of § 69 was left out)
+  LOV-2021-06-11-72: § 69 første ledd nr. 15, nr. 25 og nytt nr. 26 skal lyde: (an earlier change of § 69 was left out)
   LOV-2021-06-11-72: § 40 nr. 3 bokstav e–f og ny bokstav g–i skal lyde: (not understood)
   LOV-2021-06-18-97: Lov om barnevern (barnevernsloven) (listed as changed, but no change was read)
+  LOV-2022-04-29-26: I lov 28. mai 2010 nr. 16 om behandling av opplysninger i politiet og påtalemyndigheten skal § 69 første ledd nr. 11 lyde: (an earlier change of § 69 was left out)
+  LOV-2023-12-20-110: I lov 28. mai 2010 nr. 16 om behandling av opplysninger i politiet og påtalemyndigheten skal § 40 nr. 6 lyde: (an earlier change of § 40 was left out)
   LOV-2025-06-20-96: Lov om dokumentasjon og arkiv (arkivlova) (listed as changed, but no change was read)
-  LOV-2026-06-19-46: § 69 første ledd nr. 26 og nytt nr. 27 skal lyde: (§ 69 ledd 1 has no nr 26)
-  LOV-2026-06-19-46: § 69 første ledd nr. 26 og nytt nr. 27 skal lyde: (§ 69 ledd 1 has no nr 26)
+  LOV-2026-06-19-46: § 40 nr. 3 bokstav f oppheves. (an earlier change of § 40 was left out)
+  LOV-2026-06-19-46: § 69 første ledd nr. 26 og nytt nr. 27 skal lyde: (an earlier change of § 69 was left out)
+  LOV-2026-06-19-46: § 69 første ledd nr. 26 og nytt nr. 27 skal lyde: (an earlier change of § 69 was left out)
   LOV-2026-06-19-46: Nåværende bokstav g til i blir bokstav f til h. (not understood)
 
 Prop.12 L (2009–2010) og Ot.prp.nr.108 (2008–2009), Innst.139 L (2009–2010), Lovvedtak 38 (2009–2010). Stortingets første og andre gangs behandling hhv. 4. og 11. mars 2010. Fremmet av Justis- og politidepartementet.
@@ -296,12 +301,12 @@ Politiattest som er begrunnet i formål som nevnt i § 37 første ledd nr. 5 kan
        c) bot for lovbrudd med øvre strafferamme på fengsel inntil 6 måneder,
        d) forenklet forelegg,
        e) overføring til behandling i konfliktråd, jf. straffeprosessloven § 71a, eller
+       f) overføring til barneverntjenesten.
   4) Er det i samme reaksjonsileggelse ilagt reaksjoner som er omhandlet både i nr. 2 og 3, kan den samlede reaksjonen angis i attesten.
   5) I ordinær politiattest skal det ikke oppgis reaksjoner som er ilagt ved dom avsagt eller forelegg vedtatt mer enn 3 år før utstedelsen, med mindre annet følger av nr. 6, 7 eller 8. Varig rettighetstap oppgis alltid.
-  6) I ordinær politiattest skal det ikke oppgis dom på
-       a) betinget fengsel eller bot, dersom lovbruddet er begått av person under 18 år mer enn 2 år før utstedelsen av attesten,
-       b) ungdomsstraff eller samfunnsstraff der den subsidiære fengselsstraffen er inntil 6 måneder, dersom lovbruddet er begått av person under 18 år mer enn 2 år før utstedelsen av attesten, eller
-       c) ungdomsstraff eller samfunnsstraff der den subsidiære fengselsstraffen er over 6 måneder, dersom lovbruddet er begått av person under 18 år mer enn 5 år før utstedelsen av attesten.
+  6) I ordinær politiattest skal det ikke oppgis
+       a) dom på betinget fengsel eller bot, dersom lovbruddet er begått mer enn 2 år før utstedelsen av person under 18 år, eller
+       b) dom på ungdomsstraff eller samfunnsstraff, dersom lovbruddet er begått mer enn 5 år før utstedelsen av person under 18 år.
   7) På ordinær politiattest skal oppgis dom på
        a) ubetinget fengsel over 6 måneder, dersom den dømte er løslatt mindre enn 10 år før politiattesten utstedes,
        b) forvaring, eventuelt sikring, dersom den dømte er løslatt mindre enn 10 år før politiattesten utstedes,
@@ -310,6 +315,7 @@ Politiattest som er begrunnet i formål som nevnt i § 37 første ledd nr. 5 kan
        e) overføring til tvunget psykisk helsevern eller tvungen omsorg, eventuelt sikring, dersom reaksjonen opphørte mindre enn 10 år før politiattesten utstedes. Tilsvarende skal opphør av slik reaksjon anmerkes på attesten.
   8) Har en person flere dommer på ubetinget fengsel i 6 måneder eller mer, sikring, forvaring eller overføring til tvunget psykisk helsevern eller tvungen omsorg, tas alle dommene med i politiattesten, selv om bare en av dem skal oppgis etter tidsfristen i nr. 7.
   9) Kongen gir i forskrift nærmere regler om anmerkning av utenlandske reaksjoner og tiltak på politiattest.
+[usikker: LOV-2014-06-20-47, LOV-2021-06-11-72, LOV-2023-12-20-110, LOV-2026-06-19-46]
 
 § 41. Uttømmende og utvidet politiattest
   1) På uttømmende politiattest skal det anmerkes alle straffer, andre strafferettslige reaksjoner og andre tiltak som er registrert i reaksjonsregisteret som følge av lovbrudd. Tidsbegrensningene i § 40 gjelder ikke. På uttømmende politiattest skal det likevel ikke anmerkes
@@ -422,9 +428,9 @@ Bestemmelsen i § 54 siste ledd gjelder tilsvarende.
 
 § 60. Datatilsynets virkemidler
 Datatilsynet kan gi den behandlingsansvarlige pålegg om at behandling av opplysninger i strid med §§ 15 og 16 skal opphøre eller stille vilkår som må oppfylles for at behandlingen skal være i samsvar med disse bestemmelsene. Datatilsynet kan ved behandling av opplysninger utenfor straffesak dessuten gi den behandlingsansvarlige pålegg om at behandling i strid med denne loven skal opphøre eller stille vilkår som må oppfylles for at behandlingen skal være i samsvar med loven. Datatilsynet kan likevel ikke gi pålegg om innsyn i opplysninger som er unntatt fra innsynsrett etter § 49, eller gi pålegg om overholdelse av reglene om utlevering og taushetsplikt i kapittel 5 og 6 eller vandelskontroll i kapittel 7.
-Datatilsynet kan gi anmerkning dersom det finner at behandling av opplysninger i den enkelte straffesak er i strid med loven. Det samme gjelder for behandling som nevnt i første ledd siste punktum. Slik anmerkning skal meddeles den behandlingsansvarlige med gjenpart til den behandlingsansvarliges overordnete organ.
-Datatilsynets vedtak etter første ledd kan påklages til Personvernnemnda. Kongen gir nærmere regler i forskrift.
-[usikker: LOV-2018-06-22-81]
+Datatilsynet kan gi anmerkning dersom det finner at behandling av opplysninger i forbindelse med straffesaker er i strid med loven. Det samme gjelder for behandling som nevnt i første ledd siste punktum. Slik anmerkning skal meddeles den behandlingsansvarlige med gjenpart til den behandlingsansvarliges overordnete organ.
+Datatilsynets vedtak etter første ledd kan påklages til Personvernnemnda.
+[usikker: LOV-2018-06-22-81, LOV-2021-06-11-72]
 
 § 61. Tilgang
 Datatilsynet og Personvernnemnda kan kreve de opplysninger som er nødvendige for at de kan gjennomføre sine oppgaver.
@@ -498,7 +504,7 @@ Kongen kan i forskrift gi nærmere regler til gjennomføring av denne lov, herun
   8) internkontroll, jf. § 16,
   9) tilgang, herunder til formål som nevnt i politiregisterloven § 29, og hvem som har tjenestemessig behov for opplysninger, jf. § 21,
   10) utlevering av ikke-verifiserte opplysninger, jf. § 27,
-  11) gjennomføring av bestemmelsene om utlevering og taushetsplikt, jf. kapittel 5 og 6, herunder at opplysninger i nærmere bestemte registre alltid er omfattet av taushetsplikten.
+  11) gjennomføring av bestemmelsene om utlevering og taushetsplikt, jf. kapittel 5 og 6,
   12) bruk og utstedelse av politiattest, herunder
        a) bruk av politiattest i særlige tilfeller, jf. § 38,
        b) anmerkning av verserende saker, jf. § 41 nr. 2,
@@ -517,7 +523,7 @@ Kongen kan i forskrift gi nærmere regler til gjennomføring av denne lov, herun
   23) ansvarsfordelingen av tilsynsmyndighet etter § 58 mellom Datatilsynet og andre kontrollorganer, som har tilsynsmyndighet fastsatt i lov eller i forskrift gitt i medhold av lov,
   24) saksbehandlingsregler i forbindelse med kontroll etter §§ 59 og 60.
 Kongen kan videre i forskrift gi nærmere regler om behandling av opplysninger som følger av konvensjoner mv. som nevnt i § 22 annet ledd.
-[usikker: LOV-2021-06-11-72, LOV-2026-06-19-46]
+[usikker: LOV-2019-06-21-50, LOV-2021-06-11-72, LOV-2022-04-29-26, LOV-2026-06-19-46]
 
 Kapittel 13 Sluttbestemmelser
 

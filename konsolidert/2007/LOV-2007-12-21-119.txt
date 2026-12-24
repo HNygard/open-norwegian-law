@@ -10,21 +10,29 @@ Lov om toll og vareførsel (tolloven)
 
 OPPHEVET ved LOV-2022-03-11-9
 
-IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 22 endringer er ikke satt inn:
+  LOV-2008-05-09-32: § 12-1 annet ledd bokstav f annet punktum skal lyde: (a move in § 12-1 was not understood)
+  LOV-2008-05-09-32: § 12-1 annet ledd bokstav g skal lyde: (a move in § 12-1 was not understood)
   LOV-2008-05-09-32: Nåværende bokstav g og h blir bokstav h og i. (not understood)
+  LOV-2009-12-11-126: § 12-1 annet ledd bokstav b skal lyde: (an earlier change of § 12-1 was left out)
+  LOV-2010-06-25-42: § 12-1 tredje ledd skal lyde: (an earlier change of § 12-1 was left out)
+  LOV-2011-06-24-25: I lov 21. desember 2007 nr. 119 om toll og vareførsel skal § 12-1 fjerde ledd første punktum lyde: (an earlier change of § 12-1 was left out)
   LOV-2013-12-13-124: Ny § 13-5 skal lyde: (there is a § 13-5 already)
   LOV-2013-12-13-124: Ny § 13-6 skal lyde: (there is a § 13-6 already)
   LOV-2013-12-13-124: Nåværende § 13-5 til § 13-10 blir § 13-7 til ny § 13-12. (not understood)
+  LOV-2015-05-29-36: § 12-1 annet ledd bokstav f skal lyde: (an earlier change of § 12-1 was left out)
   LOV-2015-06-19-65: § 16-1 tredje og fjerde ledd oppheves. (§ 16-1 has no ledd 4)
   LOV-2015-06-19-65: § 16-1 tredje og fjerde ledd oppheves. (§ 16-1 has no ledd 4)
+  LOV-2016-06-10-24: § 12-1 nytt syvende ledd skal lyde: (an earlier change of § 12-1 was left out)
   LOV-2016-12-20-115: § 13-12 første ledd nytt annet punktum skal lyde: (no § 13-12)
   LOV-2016-12-20-115: § 13-12 tredje ledd nytt tredje punktum skal lyde: (no § 13-12)
   LOV-2018-06-15-38: 23. I lov 21. desember 2007 nr. 119 om toll og vareførsel skal § 13-12 første ledd lyde: (no § 13-12)
   LOV-2018-12-20-107: § 12-1 annet ledd bokstav h og i og nye bokstaver j, k og l skal lyde: (not understood)
   LOV-2019-06-21-39: Lov om endring i lov 20. desember 2018 nr. 107 om endringer i tolloven (listed as changed, but no change was read)
-  LOV-2021-06-18-126: § 15-7 første ledd andre punktum skal lyde: (§ 15-7 ledd 1 has no punktum 2)
-  LOV-2021-06-18-126: § 15-7 første ledd nytt tredje punktum skal lyde: (§ 15-7 ledd 1 has no punktum 2)
+  LOV-2021-06-18-126: § 15-7 første ledd andre punktum skal lyde: (§ 15-7 ledd 1 goes on after its list)
+  LOV-2021-06-18-126: § 15-7 første ledd nytt tredje punktum skal lyde: (§ 15-7 ledd 1 goes on after its list)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
+  LOV-2022-03-04-7: § 12-1 syvende ledd skal lyde: (an earlier change of § 12-1 was left out)
 
 Ot.prp.nr.58 (2006–2007), Innst.O.nr.22 (2007–2008) og Besl.O.nr.37 (2007–2008). Odels- og lagtingsvedtak hhv. 14. og 18. desember 2007. Fremmet av Finansdepartementet.
 Følgende lov oppheves:
@@ -762,18 +770,20 @@ Kapittel 12 Særlige forvaltningsregler
 Enhver som har eller har hatt verv, stilling eller oppdrag knyttet til tollforvaltningen, skal hindre at uvedkommende får adgang eller kjennskap til det vedkommende i sitt arbeid har fått vite om noens formues- eller inntektsforhold eller andre økonomiske, bedriftsmessige eller personlige forhold. Taushetsplikten er ikke til hinder for at opplysningene i en sak gjøres kjent for sakens parter eller deres representanter. Den som tiltrer verv, stilling eller oppdrag skal avgi skriftlig erklæring om at denne kjenner og vil overholde taushetsplikten.
 Taushetsplikten etter første ledd er ikke til hinder for at opplysninger gis:
   a) til offentlig myndighet som kan ha bruk for dem i sitt arbeid med toll, skatt, avgifter, trygder, tilskudd eller bidrag av offentlige midler,
-  b) til offentlig myndighet for bruk i forbindelse med håndheving av lovgivningen om inn- og utførsel av varer, regnskapsplikt og regnskapsførere, revisjonsvesen, valutaregulering eller aksjeselskaper, eller som reviderer offentlig virksomhet, samt til Tilsynsrådet for advokatvirksomhet til bruk for tilsynsformål,
+  b) til offentlig myndighet for bruk i forbindelse med håndheving av lovgivningen om inn- og utførsel av varer, regnskapsplikt og regnskapsførere, revisjonsvesen, valutaregulering eller aksjeselskaper, eller som reviderer offentlig virksomhet,
   c) til offentlig myndighet for bruk til statistikkformål,
   d) til offentlig myndighet når det er nødvendig for å innhente ytterligere opplysninger,
   e) til offentlig oppnevnt granskningskommisjon,
-  f) til politi, påtalemyndighet eller skattemyndighet i forbindelse med samarbeid med sikte på å bekjempe, hindre og undersøke overtredelser av tollovgivningen. Utenfor tollmyndighetenes forvaltningsområde kan opplysninger gis dersom det er grunn til å undersøke om noen forbereder, begår eller har begått en handling som kan medføre høyere straff enn fengsel i seks måneder. På samme vilkår som i annet punktum kan opplysninger også gis til Direktoratet for samfunnssikkerhet og beredskap.
-  g) til Økokrim etter anmodning grunnet i en melding om en mistenkelig transaksjon gitt i medhold av hvitvaskingsloven.
+  f) til politi, påtalemyndighet eller skattemyndighet i forbindelse med samarbeid med sikte på å bekjempe, hindre og undersøke overtredelser av tollovgivningen. Gjelder opplysningene straffbare handlinger utenfor tollmyndighetenes forvaltningsområde, kan opplysninger bare gis når det foreligger skjellig grunn til mistanke om overtredelse som kan medføre høyere straff enn fengsel i seks måneder,
+  g) til andre ifølge lovpåbud som fastsetter eller klart forutsetter at taushetsplikten ikke skal være til hinder for å gi opplysningene, eller
   h) i forbindelse med utveksling av informasjon (samordning) som forutsatt i lov 6. juni 1997 nr. 35 om Oppgaveregisteret.
-Departementet kan uten hinder av første ledd godkjenne at opplysninger gis til forskningsformål i samsvar med forvaltningsloven § 13 d.
-Hvis opplysninger gis med hjemmel i annet ledd eller tredje ledd, til noen som ikke selv har like streng eller tilsvarende taushetsplikt etter annen lov, gjelder taushetsplikten etter første ledd tilsvarende for den som får opplysningene. Den som gir opplysningene skal samtidig gjøre oppmerksom på dette. Opplysningene kan likevel brukes til det formål som begrunnet at de ble gitt.
+Departementet kan uten hinder av første ledd godkjenne at opplysninger gis:
+  a) til forskningsformål i samsvar med forvaltningsloven § 13 d,
+  b) som vitneprov eller ved dokumentfremleggelse under rettergang.
+Hvis opplysninger gis med hjemmel i annet ledd eller tredje ledd bokstav a, til noen som ikke selv har like streng eller tilsvarende taushetsplikt etter annen lov, gjelder taushetsplikten etter første ledd tilsvarende for den som får opplysningene. Den som gir opplysningene skal samtidig gjøre oppmerksom på dette. Opplysningene kan likevel brukes til det formål som begrunnet at de ble gitt.
 Forvaltningsloven §§ 13 til 13 e gjelder ikke som utfyllende bestemmelser for taushetsplikten etter denne paragraf.
 Informasjonsutveksling med fremmed stat eller til organisasjon på mandat fra De forente nasjoner (FN) som Norge har akseptert som offentlig myndighet, er ikke omfattet av denne bestemmelse.
-Registreringspliktig statsstøtte etter lov om nasjonale saksbehandlingsregler i saker om offentlig støtte § 7 første ledd kan offentliggjøres uten hinder av taushetsplikten.
+[usikker: LOV-2008-05-09-32, LOV-2009-12-11-126, LOV-2010-06-25-42, LOV-2011-06-24-25, LOV-2015-05-29-36, LOV-2016-06-10-24, LOV-2018-12-20-107, LOV-2022-03-04-7]
 
 § 12-1 a. Opplysningsplikt om egne forhold
 Den som har plikt til å gi opplysninger etter denne loven, skal opptre aktsomt og lojalt. Han skal bidra til at spørsmål om tollskyld i rett tid blir klarlagt og oppfylt. Han skal gjøre tollmyndighetene oppmerksom på feil ved tollekspedisjonen.
@@ -929,22 +939,26 @@ Departementet kan gi forskrift om tollmyndighetenes adgang til å bruke makt ett
 § 13-7. Plikt til å medvirke ved tollkontroll
 Enhver som befinner seg på et sted og under forhold som nevnt i §§ 13-1 og 13-3, skal stanse når tollmyndighetene ved tegn eller på annen måte krever det. Vedkommende skal gi de opplysningene og yte den hjelpen som tollmyndighetene finner nødvendig for at de kan gjennomføre kontrollen. Vedkommende skal vise frem varer som han eller hun bringer med når tollmyndighetene krever det.
 Departementet kan gi forskrift om medvirkningsplikten etter denne paragraf.
+[usikker: LOV-2013-12-13-124]
 
 § 13-8. Tollvakt
 Dersom tollmyndighetene finner at betryggende kontroll med et transportmiddel bare kan skje ved hjelp av tollvakt, skal den ansvarlige for transportmiddelet dekke ekstraomkostningene med dette. Tollskyldneren har samme plikt når tollvakt er nødvendig for kontroll med varer som blir liggende på losse- eller lasteplass eller i lagerskur.
 Tollmyndighetene kan kreve at det stilles sikkerhet for betaling av utgiftene. I tilfelle som nevnt i første ledd første punktum, kan transportmiddelet tilbakeholdes inntil sikkerhetsstillelse eller betaling skjer.
 Når tollmyndighetene krever det, skal den ansvarlige sørge for at tollvakten skaffes passende oppholdssted, og i fartøy også køyeplass.
 Departementet kan gi forskrift om tollvakt etter denne paragraf.
+[usikker: LOV-2013-12-13-124]
 
 § 13-9. Bruk av tollsegl
 Dersom kontrollformål tilsier det, kan tollmyndighetene benytte tollsegl.
 Departementet kan gi forskrift om bruk av tollsegl etter denne paragraf.
+[usikker: LOV-2013-12-13-124]
 
 § 13-10. Planlegging, målretting og gjennomføring av kontroller
 Ved planlegging, målretting og gjennomføring av kontroller kan tollmyndighetene innhente, lagre, sammenstille og bruke nødvendige personopplysninger, herunder sensitive personopplysninger som nevnt i personopplysningsloven § 2 nr. 8 bokstav b og c.
 Kildene for personopplysningene kan være anonyme. Det er ikke krav om at personopplysningene er fullstendige og verifiserte. Tollmyndighetene må innen fire måneder avklare om ikke-verifiserte personopplysninger er korrekte og relevante.
 Personopplysninger skal ikke lagres lenger enn det som er nødvendig ut fra formålet med behandlingen. Personopplysninger knyttet til resultatene av analyser av varer og substanser, kan lagres i inntil fem år eller inntil rettskraftig dom foreligger.
 Departementet kan gi forskrift til utfylling og gjennomføring av reglene i denne paragraf.
+[usikker: LOV-2013-12-13-124]
 
 Kapittel 14 Tollsamarbeid med annen stat
 
@@ -1083,8 +1097,8 @@ Tollmyndighetene kan besørge ødeleggelse av varer i småforsendelser som holde
   d) mottakeren er varslet etter §§ 15-4 eller 15-5, og har innen ti virkedager fra varselet ble gitt skriftlig samtykket til ødeleggelse av varene.
 Hvis mottakeren innen ti virkedager ikke har motsatt seg ødeleggelse av varene, anses samtykke etter bokstav d som gitt.
 På forespørsel kan tollmyndighetene gi rettighetshaveren opplysninger om de ødelagte varenes art og antallet varer.
+Hvis vilkårene for ødeleggelse etter første ledd ikke er oppfylt, skal rettighetshaveren varsles om dette og gis opplysninger som nevnt i § 15-5 andre ledd, i den utstrekning opplysningene er kjent for tollmyndighetene. Tilbakeholdet skal oppheves og varene frigis så snart tollbehandlingen er avsluttet, med mindre rettighetshaveren innen ti virkedager regnet fra da varselet ble gitt, godtgjør at det er innledet rettssak for å få avgjort om det foreligger inngrep i en immaterialrettighet eller annet forhold omfattet av § 15-1 første ledd.
 Departementet kan gi forskrift om hva som anses som småforsendelser og om ødeleggelse av varer etter paragrafen her.
-Departementet gir forskrift om hva som anses som småforsendelser etter paragrafen her.
 
 § 15-9. Deklarering, ansvar for lagerleie mv.
 Tollmyndighetenes tilbakeholdelse av varer etter §§ 15-4 eller 15-5 endrer ikke plikten til å deklarere varene og til å svare toll og omkostninger. Rettighetshaveren er ansvarlig for kostnadene til lagerleie i tidsrommet varer holdes tilbake etter §§ 15-4 eller 15-5 og skal varsles etter skattebetalingsloven § 14-10 annet ledd, på samme måte som mottakeren av varen, før varen kan tvangsselges på grunn av manglende betaling av lagerleie.

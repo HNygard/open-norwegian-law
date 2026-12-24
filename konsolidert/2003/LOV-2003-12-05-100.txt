@@ -8,7 +8,7 @@ Endringslover: LOV-2004-06-25-45, LOV-2007-06-15-31, LOV-2008-06-27-53, LOV-2009
 
 Lov om humanmedisinsk bruk av bioteknologi m.m. (bioteknologiloven).
 
-IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 27 endringer er ikke satt inn:
   LOV-2007-06-15-31: § 2-16 annet og tredje ledd skal lyde: (§ 2-16 has no ledd 3)
   LOV-2007-06-15-31: § 2-16 annet og tredje ledd skal lyde: (§ 2-16 has no ledd 3)
   LOV-2007-06-15-31: Nytt kapittel 2 A skal lyde: (there is a § 2A already)
@@ -32,8 +32,9 @@ IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
   LOV-2025-06-20-68: Noverande tredje til femte ledd blir nye femte til sjuande ledd. (no § 2a-1)
   LOV-2025-06-20-68: Noverande tredje til femte ledd blir nye femte til sjuande ledd. (no § 2a-1)
   LOV-2025-06-20-68: Noverande tredje til femte ledd blir nye femte til sjuande ledd. (no § 2a-1)
-  LOV-2025-06-20-68: § 5-8 tredje ledd skal lyde: (§ 5-8 has no ledd 6)
-  LOV-2025-06-20-68: § 5-8 sjette ledd skal lyde: (§ 5-8 has no ledd 6)
+  LOV-2025-06-20-68: § 5-8 første ledd andre punktum skal lyde: (a move in § 5-8 was not understood)
+  LOV-2025-06-20-68: § 5-8 tredje ledd skal lyde: (a move in § 5-8 was not understood)
+  LOV-2025-06-20-68: § 5-8 sjette ledd skal lyde: (a move in § 5-8 was not understood)
   LOV-2025-06-20-68: Noverande tredje til femte ledd blir fjerde til nytt sjette ledd. (not understood)
 
 Ot.prp.nr.64 (2002–2003), Innst.O.nr.16 (2003–2004) og Besl.O.nr.10 (2003–2004). Odels- og lagtingsvedtak hhv. 18. og 27. november 2003. Fremmet av Helsedepartementet.
@@ -235,12 +236,12 @@ Genetiske undersøkelser som nevnt i § 5-1, er forbudt å utføre på barn unde
 Departementet kan i særlige tilfeller gjøre unntak fra forbudet i første ledd.
 
 § 5-8. Forbud mot bruk av genetiske opplysninger utenfor helse- og omsorgstjenesten
-Det er forbudt å be om, motta, besitte, eller bruke genetiske opplysninger om en annen person som er fremkommet ved genetiske undersøkelser som omfattes av § 5-1 annet ledd bokstav b, eller ved systematisk kartlegging av arvelig sykdom i en familie. Det samme gjelder genetiske opplysninger om risiko for fremtidig sykdom som er fremkommet ved genetiske undersøkelser som omfattes av § 5-1 annet ledd bokstav a eller d.
+Det er forbudt å be om, motta, besitte, eller bruke genetiske opplysninger om en annen person som er fremkommet ved genetiske undersøkelser som omfattes av § 5-1 annet ledd bokstav b, eller ved systematisk kartlegging av arvelig sykdom i en familie. Det samme gjelder genetiske opplysninger om risiko for fremtidig sykdom som er fremkommet ved genetiske undersøkelser som omfattes av § 5-1 annet ledd bokstav a.
 Det er forbudt å spørre om genetiske undersøkelser eller systematisk kartlegging av arvelig sykdom i en familie har vært utført.
 Forbudet i første og annet ledd omfatter ikke virksomheter som er godkjent etter § 7-1 til å utføre genetiske undersøkelser som omfattes av § 5-1 annet ledd, eller til forskningsformål. Dersom genetiske opplysninger skal benyttes til forskningsformål må den opplysningene gjelder ha gitt samtykke til dette.
 Forbudet i første ledd gjelder ikke privatpersoner som opptrer på vegne av eller etter samtykke fra den personen opplysningene gjelder.
 Unntatt fra forbudet i første og annet ledd er helsepersonell som trenger opplysningene i diagnostisk og behandlingsmessig øyemed.
-[usikker: LOV-2025-06-20-68]
+[usikker: LOV-2011-06-24-30, LOV-2025-06-20-68]
 
 § 5-9. Oppsøkende genetisk informasjonsvirksomhet
 Med oppsøkende genetisk informasjonsvirksomhet forstås i denne loven helsepersonells adgang til å informere pasientens berørte slektninger om arvelig sykdom i familien.

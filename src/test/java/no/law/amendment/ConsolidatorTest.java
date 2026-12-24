@@ -162,6 +162,22 @@ public class ConsolidatorTest {
         assertLedd(change(withList(), "! § 5 første ledd innledningen skal lyde:", "Nytt er:"), "§ 5", "Nytt er:\na) ah\nb) be\nc) se", "Andre.");
     }
 
+    /** § 14-23 a nr. 1 in LOV-2002-12-13-83: the text above the list is there only to say where nr. 1 stands. */
+    @Test
+    void itemWithTheTextAboveItsList() {
+        assertLedd(change(withList(), "! § 5 første ledd bokstav b skal lyde:", "Dette er", "b) ny"), "§ 5", "Dette er:\na) ah\nb) ny\nc) se", "Andre.");
+    }
+
+    /** § 2-38 of LOV-1999-03-26-14, new in LOV-2004-12-10-77: (4) has a paragraph after its list, and later changes came one ledd off. */
+    @Test
+    void newProvisionWithTextAfterAList() {
+        Consolidated result = change(threeLedd(), "! § 5 skal lyde:", "§ 5 Ny", "(1) Som nær regnes:", "a) ah", "Betydelig er minst ti prosent.", "(2) To:", "a) ah",
+                "når det er avtalt.");
+        assertLedd(result, "§ 5", "Som nær regnes:\na) ah\nBetydelig er minst ti prosent.", "To:\na) ah\nnår det er avtalt.");
+        result = change(twoChapters(), "! Nytt kapittel 3 skal lyde:", "! Kapittel 3. Regning", "§ 15 Ny", "(1) Som nær regnes:", "a) ah", "Betydelig er minst ti prosent.");
+        assertLedd(result, "§ 15", "Som nær regnes:\na) ah\nBetydelig er minst ti prosent.");
+    }
+
     @Test
     void insertItemInTheMiddle() {
         Consolidated result = change(withList(), "! § 5 første ledd ny bokstav b skal lyde:", "b) ny", "! Nåværende bokstav b og c blir bokstav c og d.");
@@ -399,6 +415,15 @@ public class ConsolidatorTest {
                 read("LOV-2010-12-10-72", Pages.TEST_LAW, "! § 5 annet ledd skal lyde:", "Ny.", move, "! § 6 første ledd skal lyde:", "Ny.")), null);
         assertNotApplied(result, "a move in § 5 was not understood", "not understood");
         assertLedd(result, "§ 5", "En. To. Tre.", "Andre.", "Tredje.");
+    }
+
+    /** § 2-38 of LOV-1999-03-26-14 in LOV-2008-06-27-60: bokstav k was lost. */
+    @Test
+    void newBokstavWhereAnUnreadMoveTakesTheOldOneAway() {
+        String move = "! Nåværende første ledd bokstav a blir ny bokstav b foran det andre.";
+        Consolidated result = Consolidator.consolidate(threeLedd(), Collections.singletonList(
+                read("LOV-2010-12-10-72", Pages.TEST_LAW, "! § 5 første ledd skal lyde:", "Ny.", move)), null);
+        assertNotApplied(result, "a move in § 5 was not understood", "not understood");
     }
 
     @Test

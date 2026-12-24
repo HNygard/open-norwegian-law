@@ -39,7 +39,7 @@ class Pages {
     }
 
     /**
-     * Lines: "! text" an instruction, "§ 5 Title" the header of a quoted §, "a) text" an item in a list, "# II" a part,
+     * Lines: "! text" an instruction, "§ 5 Title" the header of a quoted §, "a) text" an item in a list, "(1) text" a numbered ledd, "# II" a part,
      * else a ledd. Part I starts by itself, unless the first line is "# ".
      */
     static LawPage page(String title, String... lines) {
@@ -62,6 +62,9 @@ class Pages {
             } else if (line.matches("^\\w\\) .*")) {
                 out.append("<table data-level=\"1\" class=\"listeItem\"><tr><td class=\"listeitemNummer\">").append(line, 0, 2)
                         .append("</td><td>").append(line.substring(3)).append("</td></tr></table>");
+            } else if (line.matches("^\\(\\d\\) .*")) {
+                out.append("<table class=\"numeral\"><tr><td><span class=\"avsnittNummer\">").append(line, 0, 3).append("</span>").append(line.substring(3))
+                        .append("</td></tr></table>");
             } else {
                 out.append("<p class=\"morTag_a avsnitt\">").append(line).append("</p>");
             }

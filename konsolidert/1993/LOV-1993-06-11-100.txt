@@ -8,7 +8,7 @@ Endringslover: LOV-1995-06-23-38, LOV-2001-06-15-84, LOV-2002-05-03-14, LOV-2002
 
 Lov om anlegg og drift av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m. (jernbaneloven).
 
-IKKE FULLSTENDIG: 21 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 25 endringer er ikke satt inn:
   LOV-1995-06-23-38: § 6 annet ledd ny bokstav c skal lyde: (there is a bokstav c already)
   LOV-2001-06-15-84: Kapittel V skal lyde: (text before the first § of the chapter)
   LOV-2005-06-03-34: Kapittel V oppheves. (no chapter V)
@@ -20,6 +20,9 @@ IKKE FULLSTENDIG: 21 endringer er ikke satt inn:
   LOV-2009-06-19-107: § 3 e blir ny § 3 g og skal lyde: (no § 3e)
   LOV-2009-06-19-107: § 3 e blir ny § 3 g og skal lyde: (no § 3g)
   LOV-2015-06-19-65: § 22 annet ledd annet punktum oppheves. (§ 22 ledd 2 has no punktum 2)
+  LOV-2016-12-16-101: § 6 annet og nytt tredje ledd skal lyde: (an earlier change of § 6 was left out)
+  LOV-2016-12-16-101: § 6 annet og nytt tredje ledd skal lyde: (an earlier change of § 6 was left out)
+  LOV-2016-12-16-101: Noverande annet ledd blir nytt fjerde ledd. (an earlier change of § 6 was left out)
   LOV-2016-12-16-101: § 8 a skal lyde: (no § 8a)
   LOV-2016-12-16-101: § 8 c vert oppheva. (no § 8c)
   LOV-2016-12-16-101: § 8 d vert oppheva. (no § 8d)
@@ -28,6 +31,7 @@ IKKE FULLSTENDIG: 21 endringer er ikke satt inn:
   LOV-2016-12-16-102: § 3 a skal lyde: (no § 3a)
   LOV-2016-12-16-102: § 3 c skal lyde: (no § 3c)
   LOV-2017-06-09-40: § 7 b skal lyde: (no § 7b)
+  LOV-2021-06-11-87: § 8 d fjerde ledd skal lyde: (an earlier change of § 8d was left out)
   LOV-2021-06-11-87: Ny § 13 a skal lyde: (there is a § 13a already)
   LOV-2024-06-07-29: § 7 b annet ledd skal lyde: (no § 7b)
 
@@ -103,7 +107,7 @@ Departementet kan ved forskrift eller enkeltvedtak fastsette nærmere bestemmels
   f) støyskjerming og gjerdehold,
   g) registerføring
 Departementet kan ved forskrift fastsette at det skal kreves ordinær politiattest fra søkeren eller daglig leder av virksomheten og fra personell som har sikkerhetsansvar.
-[usikker: LOV-1995-06-23-38]
+[usikker: LOV-1995-06-23-38, LOV-2016-12-16-101]
 
 § 6 a. (Sikring mot tilsiktede uønskede handlinger)
 Departementet kan fastsette forskrift om sikring mot tilsiktede uønskede handlinger, herunder bestemmelser om kriseledelse, om taushetsplikt og om hvilke virksomheter som skal omfattes av forskriften.
@@ -147,8 +151,8 @@ Retten til å utøve persontransport etter første ledd kan begrenses dersom tra
 Reglene i arbeidsmiljøloven §§ 16-2 til 16-7 om arbeidstakernes rettigheter ved virksomhetsoverdragelse gjelder tilsvarende ved konkurranse om avtale om persontransport med jernbane, dersom virksomheten etter konkurransen blir drevet med samme type transportmiddel som før.
 Oppdragsgiveren skal informere de som vil delta i konkurransen, om hvor mange ansatte i den virksomheten som driver den transporten oppdraget gjelder, som blir berørt av konkurransen, og om deres ansiennitet, alder og lønns- og arbeidsvilkår.
 Fylkeskommunen kan i forbindelse med slik konkurranse kreve informasjonen nevnt i andre ledd, utlevert fra enhver virksomhet som driver persontransport med jernbane.
-Oppdragsgiveren skal i sine kontrakter stille krav om at ansatte hos leverandører og eventuelle underleverandører som direkte medvirker til å oppfylle kontrakten, har lønns- og arbeidsvilkår i samsvar med anskaffelsesloven med forskrifter.
-[usikker: LOV-2016-12-16-101]
+Den som får tildelt avtale om persontransport med jernbane gjennom konkurranse, må forplikte seg til å sikre at de ansatte som direkte medvirker til å oppfylle kontrakten, får lønns- og arbeidsvilkår som ikke er dårligere enn det som følger av gjeldende landsomfattende tariffavtale, eller det som ellers er normalt for vedkommende sted og yrke. Tilsvarende plikt gjelder også for underleverandører.
+[usikker: LOV-2016-12-16-101, LOV-2021-06-11-87]
 
 Kapittel III Allmennhetens plikter m.v.
 

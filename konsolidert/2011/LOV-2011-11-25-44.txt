@@ -8,11 +8,13 @@ Endringslover: LOV-2012-06-22-35, LOV-2014-04-11-12, LOV-2014-06-20-28, LOV-2014
 
 Lov om verdipapirfond (verdipapirfondloven)
 
-IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
   LOV-2014-04-11-12: § 7-2 annet ledd nytt tredje punktum skal lyde: (§ 7-2 ledd 2 has no punktum 3)
   LOV-2014-04-11-12: § 1-2 første ledd nr. 9 underpunkt nr. 4 skal lyde: (not understood)
   LOV-2014-06-20-28: § 9-4 første ledd annet punktum nr. 6 skal lyde: (§ 9-4 ledd 1 punktum 2 has no nr 6)
   LOV-2015-12-04-96: § 1-2 første ledd nr. 9 underpunkt nr. 2 skal lyde: (not understood)
+  LOV-2016-12-16-90: § 1-2 første ledd ny nr. 11 skal lyde: (an earlier change of § 1-2 was left out)
+  LOV-2022-06-22-79: § 9-4 første ledd nr. 5 skal lyde: (an earlier change of § 9-4 was left out)
   LOV-2026-06-19-48: Lov om endringer i konkursloven mv. (rekonstruksjonsforhandling) (listed as changed, but no change was read)
 
 Prop.149 L (2010–2011), Innst.27 L (2011–2012), Lovvedtak 4 (2011–2012). Stortingets første og andre gangs behandling hhv. 10. og 15. november 2011. Fremmet av Finansdepartementet.
@@ -44,7 +46,7 @@ I denne lov forstås med:
        4) selskap hvor vedkommende selv eller noen som er nevnt i bokstav a, b eller e har slik innflytelse som nevnt i aksjeloven eller allmennaksjeloven § 1-3 annet ledd eller selskapsloven § 1-2 annet ledd, eller selskap hvor vedkommende selv eller noen som er nevnt i bokstav a, b eller e har eller kontrollerer minst 20 prosent av stemmerettighetene eller selskapets kapital, og
        5) noen som det må antas at vedkommende har forpliktende samarbeid med når det gjelder å gjøre bruk av rettighetene som eier av et finansielt instrument.
   10) Varig medium: en innretning som gjør det mulig for en investor å lagre informasjon adressert personlig til vedkommende investor. Informasjonen må være tilgjengelig for fremtidig bruk i et tidsrom som er tilstrekkelig for informasjonens formål, og informasjonen må kunne reproduseres uforandret.
-  11) Finansielle instrumenter: finansielle instrumenter som definert i verdipapirhandelloven § 2-2 og tilhørende forskrift.
+[usikker: LOV-2014-04-11-12, LOV-2015-12-04-96, LOV-2016-12-16-90]
 
 § 1-3. Forvaltning av verdipapirfond
 Verdipapirfond skal forvaltes av et forvaltningsselskap i samsvar med reglene i denne lov. Dette medfører ingen innskrenkning i aksjeselskapers, allmennaksjeselskapers og andre selskapers adgang til utstedelse av egne aksjer og andeler.
@@ -718,7 +720,7 @@ Utenlandsk verdipapirfond som ikke omfattes av EØS-regler som svarer til rådsd
   2) det er etablert tilfredsstillende samarbeid om tilsyn mellom tilsynsmyndighetene i forvaltningsselskapets hjemland og Norge,
   3) verdipapirfondet og forvaltningen av det er underlagt betryggende tilsyn i hjemlandet,
   4) verdipapirfondet og forvaltningen av det oppfyller de krav som gjelder for å drive virksomheten i hjemlandet, og disse kravene gir investorer i Norge beskyttelse minst på linje med den beskyttelse de har ved investering i nasjonale fond,
-  5) kravene til fasiliteter som følger av § 9-3 tredje og fjerde ledd, er oppfylt, og
+  5) forvalteren av verdipapirfondet gjør det som er nødvendig for her i riket å kunne foreta utbetalinger til deltakerne, innløse andeler og gi den informasjon som foretaket skal utarbeide i henhold til reglene i hjemlandet, og
   6) salg i Norge av andeler i verdipapirfondet skjer gjennom forvaltningsselskap med tillatelse etter §§ 2-1, 3-3 eller 3-4, kredittinstitusjon med rett til å drive finansieringsvirksomhet i Norge, forsikringsselskap med rett til å drive forsikringsvirksomhet i Norge eller verdipapirforetak med rett til å yte investeringstjenester i Norge.
 Finanstilsynet kan sette vilkår for tillatelse etter første ledd for å sikre beskyttelsen av investorer i Norge. Det kan settes vilkår om plikt til å gi opplysninger til investorer og myndigheter og om hvordan salg av andeler i Norge skal skje.
 Finanstilsynet kan kalle tilbake tillatelse etter første ledd dersom
@@ -726,7 +728,7 @@ Finanstilsynet kan kalle tilbake tillatelse etter første ledd dersom
   2) vilkår for tillatelsen er brutt,
   3) regler fastsatt i medhold av § 9-5 ikke er overholdt, eller
   4) krav i § 8-5 om språk ikke er overholdt.
-[usikker: LOV-2014-06-20-28]
+[usikker: LOV-2014-06-20-28, LOV-2022-06-22-79]
 
 § 9-5. Forskriftshjemmel
 Departementet kan i forskrift gi nærmere regler om hva som regnes som salg og markedsføring, og om hvordan salg og markedsføring i Norge skal skje.

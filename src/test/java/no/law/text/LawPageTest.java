@@ -54,6 +54,33 @@ public class LawPageTest {
         assertEquals(Arrays.asList("1", "null", "null", "2"), ledd(numbered(1) + list + closing + closing + numbered(2)));
     }
 
+    private static final String LIST = "<table class='listeItem' data-level='1'><tr><td class='listeitemNummer'>a)</td><td>kreditt</td></tr></table>";
+
+    /** § 4-2 of LOV-2024-01-12-1: the text of bokstav b is in two paragraphs, both as far in as the list. */
+    @Test
+    void paragraphInsideAListItem() {
+        Provision provision = law(provision(numbered(1) + LIST + "<p class='morTag_na leftMargin_1 avsnitt'>Valget foretas årlig.</p>" + numbered(2))).provision("5");
+        assertEquals(Arrays.asList("Ledd 1\na) kreditt\nValget foretas årlig.", "Ledd 2"), provision.ledd.stream().map(Unit::allText).collect(Collectors.toList()));
+        assertEquals("Valget foretas årlig.", provision.ledd.get(0).items.get(0).after.text);
+    }
+
+    /** § 9 a in LOV-1994-06-24-40: the sentence goes on after its list. */
+    @Test
+    void sentenceThatGoesOnAfterAList() {
+        assertEquals(Arrays.asList("null +", "null"), ledd("<p class='avsnitt'>Partene kan velge for:</p>" + LIST
+                + "<p class='marg'>såfremt avtalen gjelder for virksomheten.</p><p class='avsnitt'>Når noe annet er avtalt, gjelder det.</p>"));
+        assertEquals(Arrays.asList("null", "null"), ledd("<p class='avsnitt'>Partene kan velge for:</p>" + LIST + "<p class='marg'>Ikke for andre.</p>"));
+    }
+
+    /** § 5 of LOV-2005-05-20-28: "... a) ... b) ..., når handlingene: 1) ... 2) ..." is one ledd. */
+    @Test
+    void listInWhatGoesOnAfterAList() {
+        Provision provision = law(provision("<p class='avsnitt'>Loven gjelder handlinger</p>" + LIST + "<p class='marg'>når handlingene:</p>" + LIST
+                + "<p class='avsnitt'>To.</p>")).provision("5");
+        assertEquals(Arrays.asList("Loven gjelder handlinger\na) kreditt\nnår handlingene:\na) kreditt", "To."),
+                provision.ledd.stream().map(Unit::allText).collect(Collectors.toList()));
+    }
+
     private static String numbered(int number) {
         return "<table class='numeral'><tr><td><span class='avsnittNummer'>(" + number + ")</span> Ledd " + number + "</td></tr></table>";
     }

@@ -10,7 +10,7 @@ Lov 13. desember 1991 nr. 81 om sosiale tjenester m.v. (sosialtjenesteloven)
 
 OPPHEVET ved LOV-2011-06-24-30
 
-IKKE FULLSTENDIG: 40 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
   LOV-1993-06-11-85: Lov om endringer i særlovgivningen for kommuner og fylkeskommuner. (listed as changed, but no change was read)
   LOV-1993-06-11-90: Lov om endringar i lover som gjeld inntektssystemet for kommunane og fylkeskommunane. (listed as changed, but no change was read)
   LOV-1998-12-18-87: Nytt femte ledd skal lyde: (not understood)
@@ -39,6 +39,8 @@ IKKE FULLSTENDIG: 40 endringer er ikke satt inn:
   LOV-2006-12-01-65: § 4A-11 annet ledd skal lyde: (no § 4a-11)
   LOV-2006-12-01-65: § 4A-11 tredje ledd skal lyde: (no § 4a-11)
   LOV-2006-12-01-65: § 4A-12 første ledd annet punktum skal lyde: (no § 4a-12)
+  LOV-2006-12-01-65: § 6-2a tredje ledd skal lyde: (an earlier change of § 6-2a was left out)
+  LOV-2006-12-01-65: § 6-2a femte ledd skal lyde: (an earlier change of § 6-2a was left out)
   LOV-2006-12-01-65: Ny 6-5 skal lyde: (not understood)
   LOV-2007-01-26-3: § 4A-12 første ledd første punktum skal lyde: (no § 4a-12)
   LOV-2007-01-26-3: § 4A-12 fjerde og femte ledd oppheves. (no § 4a-12)
@@ -249,11 +251,11 @@ Et foreløpig vedtak etter første ledd kan treffes av sosialtjenesten dersom de
 § 6-2 a
 Det kan vedtas at en gravid rusmiddelmisbruker uten eget samtykke skal tas inn på institusjon utpekt av regionalt helseforetak, jf. lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m. § 2-1a annet ledd, og holdes tilbake der i hele svangerskapet dersom misbruket er av en slik art at det er overveiende sannsynlig at barnet vil bli født med skade, og dersom hjelpetiltak etter § 6-1 ikke er tilstrekkelig. Fylkesnemnda skal samtidig ta stilling til om det skal være adgang til å ta urinprøver av den gravide under institusjonsoppholdet.
 Det kan vedtas at en gravid rusmiddelmisbruker uten eget samtykke skal tas inn på institusjon og holdes tilbake der i hele svangerskapet dersom misbruket er av en slik art at det er overveiende sannsynlig at barnet vil bli født med skade, og dersom hjelpetiltak etter § 6-1 ikke er tilstrekkelig.
-Sosialtjenesten skal, i samråd med institusjonen, minst hver tredje måned vurdere om det fortsatt er grunnlag for tilbakeholdelse. Tilbakeholdelsen kan bare fortsette dersom sosialtjenesten treffer avgjørelse om det innen denne fristen.
+Sosialtjenesten skal, i samråd med institusjonen, minst hver tredje måned vurdere om det fortsatt er grunnlag for tilbakeholdelse. Under oppholdet skal det legges vekt på at kvinnen tilbys tilfredsstillende hjelp for sitt rusmiddelmisbruk og for å bli i stand til å ta vare på barnet.
 Sosialtjenesten skal minst hver tredje måned vurdere om det fortsatt er grunnlag for tilbakeholdelse. Tilbakeholdelsen kan bare fortsette dersom sosialtjenesten treffer avgjørelse om det innen denne fristen. Saksbehandlingen følger ellers reglene i kapittel 9.
-Et midlertidig vedtak etter første ledd kan treffes av sosialtjenesten dersom de interesser bestemmelsen skal ivareta kan bli vesentlig skadelidende dersom vedtaket ikke treffes og gjennomføres straks. For øvrig gjelder reglene i barnevernloven §§ 7-22 og 7-23.
+Sosialtjenesten kan la være å sette et vedtak i verk om forholdene tilsier det. Er vedtaket ikke satt i verk innen to uker, faller det bort.
 Et midlertidig vedtak etter første ledd kan treffes av sosialtjenesten dersom de interesser bestemmelsen skal ivareta kan bli vesentlig skadelidende dersom vedtaket ikke treffes og gjennomføres straks. Midlertidig vedtak sendes lederen for fylkesnemnda for foreløpig godkjennelse straks, og om mulig innen 48 timer. Er det truffet midlertidig vedtak skal forslag sendes nemnda innen to uker. Dersom saken ikke er sendt nemnda innen denne fristen, faller vedtaket bort.
-[usikker: LOV-2003-11-28-99]
+[usikker: LOV-2003-11-28-99, LOV-2006-12-01-65]
 
 § 6-3. Tilbakehold i institusjon på grunnlag av eget samtykke
 Når en rusmiddelmisbruker på grunnlag av eget samtykke blir tatt inn i en institusjon utpekt av regionalt helseforetak, jf. lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m. § 2-1a annet ledd, kan institusjonen sette som vilkår at misbrukeren kan holdes tilbake i opptil tre uker regnet fra inntaket.

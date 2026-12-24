@@ -240,7 +240,7 @@ public class LawPage {
             } else if (node.is("div") && node.has("tabell")) {
                 out.add(new Node(Node.PARAGRAPH, null, node.children));
             } else if (node.is("p")) {
-                out.add(new Node(node.has("morTag_a") ? Node.LEDD : Node.PARAGRAPH, null, inline(node.children)));
+                out.add(new Node(node.has("morTag_a") ? Node.LEDD : Node.PARAGRAPH, node.classes, null, inline(node.children)));
             } else if (node.is("div") && !node.has("fotnote", "fotnoter")
                     && node.nodes().stream().anyMatch(n -> n.is("p", "table", "div") || n.isHeading())) {
                 out.addAll(structure(node.children));
@@ -415,35 +415,11 @@ public class LawPage {
                 }
             }
         }
-        joinClosingParagraphs(provision.ledd);
+        ClosingParagraphs.join(provision.ledd);
         if (provision.ledd.stream().allMatch(l -> l.outsideLedd)) { // no ledd marked as such: then the texts are the ledd
             provision.ledd.stream().filter(l -> !headings.contains(l)).forEach(l -> l.outsideLedd = false);
         }
         return provision;
-    }
-
-    /** In "(1) ... a) ... b) ... Text. (2) ..." the text without a number is no ledd: it goes on after the list. */
-    private static void joinClosingParagraphs(List<Unit> ledd) {
-        List<Unit> joined = new ArrayList<>();
-        List<Unit> closing = new ArrayList<>();
-        for (Unit unit : ledd) {
-            Unit last = joined.isEmpty() ? null : joined.get(joined.size() - 1);
-            if (String.valueOf(joined.size() + 1).equals(unit.marker)) {
-                joined.add(unit);
-                closing.add(null);
-            } else if (unit.marker == null && !unit.hasMore() && last != null && !last.items.isEmpty()
-                    && last.after == null && closing.get(closing.size() - 1) == null) {
-                closing.set(closing.size() - 1, unit);
-            } else {
-                return;
-            }
-        }
-        for (int i = 0; i < joined.size(); i++) {
-            if (closing.get(i) != null) {
-                joined.get(i).after = closing.get(i);
-            }
-        }
-        ledd.retainAll(joined);
     }
 
     private static Unit addLedd(Provision provision, Node node) {
@@ -466,6 +442,7 @@ public class LawPage {
         if (node.is(Node.NUMBERED_LEDD)) {
             readNumber(unit, node.value);
         }
+        unit.asFarInAsList = node.has("leftMargin_1");
         return unit;
     }
 

@@ -5,6 +5,7 @@ import no.law.amendment.Operation.Action;
 import no.law.amendment.Place.Kind;
 import no.law.text.Block;
 import no.law.text.Chapter;
+import no.law.text.ClosingParagraphs;
 import no.law.text.Provision;
 import no.law.text.StructuredLaw;
 import no.law.text.Unit;
@@ -36,7 +37,7 @@ final class LawEditor {
     private final StructuredLaw law;
     private final Map<Amendment, String> failed = new IdentityHashMap<>();
 
-    private static final Pattern MOVE_INSIDE = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+)\\b.*\\b(?:ledd|punktum)\\b");
+    private static final Pattern MOVE_INSIDE = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+)\\b.*\\b(?:ledd|punktum|bokstav\\w*|nr|strekpunkt)\\b");
     private final List<Unknown> unreadMoves;
 
     private LawEditor(StructuredLaw law, List<Unknown> unread) {
@@ -529,6 +530,7 @@ final class LawEditor {
                 if (provision.ledd.isEmpty()) {
                     throw new CannotApply(provision.name + " has no text");
                 }
+                ClosingParagraphs.join(provision.ledd);
                 provision.ledd.forEach(l -> l.outsideLedd = false);
             }
         }

@@ -10,11 +10,12 @@ Lov om brannvern m.v.
 
 OPPHEVET ved LOV-2002-06-14-20
 
-IKKE FULLSTENDIG: 4 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
   LOV-1993-06-11-85: I § 22, § 23 annet ledd og § 25 endres «brannstyret» til «kommunestyret». («brannstyret» is not there)
   LOV-1993-06-11-85: I § 22, § 23 annet ledd og § 25 endres «brannstyret» til «kommunestyret». («brannstyret» is not there)
-  LOV-1993-06-11-85: § 35 første ledd nr. 1 og 2 skal lyde: (2 places, 1 texts)
   LOV-1993-06-11-88: § 36 annet ledd skal lyde: (1 places, 2 texts)
+  LOV-2000-12-08-85: § 25 annet ledd skal lyde: (an earlier change of § 25 was left out)
+  LOV-2000-12-08-85: § 36 nytt annet ledd skal lyde: (an earlier change of § 36 was left out)
 
 Ot.prp.nr.43 (1986–1987), Innst.O.nr.66 (1986–1987) og Besl.O.nr.82 (1986–1987). Odels- og Lagtingsvedtak henholdsvis 29. mai og 3. juni 1987. Fremmet av Kommunal- og arbeidsdepartementet.
 Oppheving av:
@@ -153,8 +154,8 @@ I enkelttilfeller kan dette fastsettes av brannsjefen.
 
 § 25. Sikringstiltak for enhver bygning, område m.v.
 Brannstyret kan for enhver bygning, grupper av bygninger, områder m.v. i det enkelte tilfelle fastsette sikringstiltak som finnes påkrevd til vern mot brann, og kan gi pålegg om utførelse av disse tiltak innen en fastsatt frist.
-Direktoratet for brann- og eksplosjonsvern kan pålegge eier av en vegtunnel, som anses å utgjøre en ekstraordinær risiko innen en kommune, å etablere en egen brann- og ulykkesberedskap eller bekoste og vedlikeholde en nødvendig oppgradering av det kommunale brannvesen.
-[usikker: LOV-1993-06-11-85]
+§ 23 annet ledd siste punktum gjelder tilsvarende.
+[usikker: LOV-1993-06-11-85, LOV-2000-12-08-85]
 
 § 26. Sikringstiltak ved arrangementer o.l.
 Forestillinger, utstillinger, større møter og andre tilstelninger i forsamlingslokaler, telt o.l. skal i god tid meldes til brannsjefen av eieren eller bestyreren av vedkommende lokale. Brannsjefen kan kreve de opplysninger som trengs for vurdering av brannfaren, og fastsetter hvilke brannsikringstiltak som skal gjennomføres, herunder fastsette det maksimale antall personer som kan oppholde seg i lokalet. Brannsjefen kan frita for meldeplikten når det gjelder permanente forsamlingslokaler som er i stadig bruk.
@@ -198,14 +199,14 @@ Departementet kan, når særlige grunner foreligger, dispensere fra reglene i lo
 
 § 35. Klage.
 Klageinstans for vedtak etter loven med forskrifter og vedtekter er:
-  1) Brannstyret for så vidt avgjørelsen er truffet av brannvesenets eller feiervesenets tjenestemenn.
-  2) Direktoratet for brann- og eksplosjonsvern for så vidt avgjørelsen er truffet av brannstyret eller fylkesmannen.
+  1) Kommunestyret for så vidt avgjørelsen er truffet av brannvesenet eller feiervesenets tjenestemenn
+  2) Direktoratet for brann- og eksplosjonsvern for så vidt avgjørelsen er truffet av kommunestyret eller fylkesmannen. Dersom kommunestyret har delegert sin myndighet til en kommunal nemnd, eller brannsjefen, er Direktoratet for brann- og eksplosjonsvern klageinstans for vedkommende vedtak.
   3) Departementet for så vidt avgjørelsen er truffet av Direktoratet for brann- og eksplosjonsvern.
 Reglene om klage i forvaltningsloven gjelder tilsvarende for avgjørelser som retter seg mot en eller flere bestemte kommuner.
 
 § 36. Straffeansvar
 Den som forsettlig eller uaktsomt overtrer loven her eller forskrifter, vedtekter eller enkeltavgjørelser fastsatt i medhold av loven, eller som medvirker til dette, straffes med bøter eller med fengsel inntil 3 måneder.
-Den som legger hindringer i veien for undersøkelser som offentlig myndighet iverksetter etter denne lov, eller unnlater å yte pliktig bistand eller å gi opplysninger som kreves for utførelsen av tilsynet etter denne lov, straffes med bøter såfremt forholdet ikke rammes av strengere straffebud.
+[usikker: LOV-1993-06-11-88, LOV-2000-12-08-85]
 
 § 37
 § 37. Forelegg

@@ -12,7 +12,7 @@ IKKE FULLSTENDIG: 6 endringer er ikke satt inn:
   LOV-2013-06-14-48: Lov om endringer i friluftsloven mv. (listed as changed, but no change was read)
   LOV-2019-04-10-12: § 2. Geografisk avgrensning skal lyde: (not understood)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2025-06-06-25: § 2 nytt sjette ledd skal lyde: (§ 2 has no ledd 6)
+  LOV-2025-06-06-25: § 2 nytt sjette ledd skal lyde: (an earlier change of § 2 was left out)
   LOV-2026-06-19-53: § 10 første ledd fjerde punktum bokstav m og ny bokstav n skal lyde: (§ 10 ledd 1 punktum 4 has no bokstav m)
   LOV-2026-06-19-53: § 10 første ledd fjerde punktum bokstav m og ny bokstav n skal lyde: (§ 10 ledd 1 punktum 4 has no bokstav m)
 
@@ -28,7 +28,7 @@ Det skal samtidig tas hensyn til bærekraftig bruk til andre formål.
 § 2. Stedlig og saklig virkeområde
 Lovens geografiske virkeområde (Marka) består av følgende områder: Kjekstadmarka, Vardåsmarka, Vestmarka, Krokskogen, Bærumsmarka, Nordmarka, Lillomarka, Romeriksåsene, Gjelleråsmarka, Østmarka og Sørmarka. Virkeområdet er nærmere avgrenset som det fremgår av Miljøverndepartementets digitale kart «Markagrensen» datert 2. april 2009.
 Kongen kan ved forskrift treffe vedtak om justering av grensen etter første ledd og gjøre loven gjeldende for nærliggende områder som har, eller gjennom tilrettelegging eller skjøtsel kan få, tilsvarende verdi for friluftslivet.
-[usikker: LOV-2025-06-06-25]
+[usikker: LOV-2019-04-10-12, LOV-2025-06-06-25]
 
 § 3. Myndighet etter loven
 Departementet er øverste forvaltningsmyndighet etter denne lov. Departementet kan legge nærmere angitte oppgaver etter denne lov til den enkelte statsforvalter eller Miljødirektoratet.

@@ -8,14 +8,13 @@ Endringslover: LOV-1995-05-12-23, LOV-1996-01-05-2, LOV-1996-12-20-106, LOV-1998
 
 Lov om bygdeallmenninger.
 
-IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
   LOV-1995-05-12-23: Lov om jord (jordlova). (listed as changed, but no change was read)
   LOV-1996-12-20-106: Lov om tomtefeste. (listed as changed, but no change was read)
   LOV-2003-06-20-45: Lov om retting av feil m.m. i lovverket. (listed as changed, but no change was read)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2013-06-21-100: § 1-4 (jordskifte) skal lyde: (not understood)
-  LOV-2013-06-21-100: 14. I lov 19. juni 1992 nr. 60 om skogsdrift m.v. i statsallmenningene skal § 4-2 (jordskifte) lyde: (not understood)
-  LOV-2017-05-11-26: Lov om endringer i rettergangslovgivningen mv. (organiseringen av den sivile rettspleien på grunnplanet) (listed as changed, but no change was read)
+  LOV-2017-05-11-26: 15. I lov 19. juni 1992 nr. 59 om bygdeallmenninger skal § 6-11. (skjønn) lyde: (not understood)
   LOV-2019-05-24-18: I §§ 7-2 tredje punktum og 7-5 fjerde ledd erstattes ordet «viltnemnda» med ordet «kommunen». (not understood)
 
 Ot.prp.nr.37 (1991–1992), Innst.O.nr.67 (1991–1992), Besl.O.nr.89 (1991–1992). Odels- og Lagtingsvedtak hhv. 2. og 11. juni 1992. Fremmet av Landbruksdepartementet.
@@ -42,6 +41,7 @@ Sagbruk og andre faste anlegg som en bygdeallmenning eier eller er medeier i, ka
 Bygdeallmenning kan inngå i slikt jordskifte som omhandlet i lov av 21. desember 1979 nr. 77 om jordskifte o.a. § 2 første ledd bokstavene b og e.
 Grenser mellom bygdeallmenning og statsallmenning, mellom bygdeallmenninger, og mellom bygdeallmenning og annen tilstøtende eiendom, kan klarlegges, oppmerkes og beskrives etter reglene i jordskiftelovens §§ 88 og 89.
 For øvrig får jordskiftelovens bestemmelser ikke anvendelse på bygdeallmenninger, bortsett fra § 33 annet ledd om beiteordning.
+[usikker: LOV-2013-06-21-100]
 
 § 1-5. (sammenslåing)
 Eierne av jordbrukseiendommer med tilliggende bruksrett kan ved avstemning beslutte å slå flere bygdeallmenninger sammen. For sammenslåing kreves to tredjedels flertall av de avgitte stemmer i hver av de allmenningene det gjelder. Bestemmelsene i §§ 4-1 og 4-2 gjelder tilsvarende.
@@ -361,6 +361,7 @@ Vilkårene for utvisning etter denne paragraf fastsettes ved avtale. Med allmenn
 
 § 6-11. (skjønn)
 Når allmenningsstyret har gitt samtykke etter § 6-1 annet ledd, tillatelse etter § 6-2, eller foretatt utvisning etter § 6-4 annet ledd eller § 6-10 første ledd, eller festet bort setergrunn etter § 6-8 første ledd annet punktum, og noen bruksberettiget mener vilkårene ikke foreligger, kan vedkommende kreve dette spørsmålet avgjort ved rettslig skjønn.
+[usikker: LOV-2017-05-11-26]
 
 Kapittel 7. Jakt og fangst
 
@@ -370,6 +371,7 @@ Rett som nevnt i første ledd, har også føderådsfolk som bor på eiendommen, 
 
 § 7-2. (utvidet adgang til jakt og fangst)
 Allmenningsstyret avgjør om andre personer enn de i § 7-1 nevnte skal gis adgang til slik jakt og fangst som der nevnt, i hvilken utstrekning og på hvilke vilkår. Er det fastsatt bestemmelser om dette i bruksregler for den enkelte allmenning, jfr. §§ 3-7 og 7-6, er allmenningsstyret bundet av disse. Før avgjørelse treffes skal det innhentes uttalelse fra viltnemnda.
+[usikker: LOV-2019-05-24-18]
 
 § 7-4. (driftsavtale)
 Allmenningsstyret kan inngå avtale om at administrasjonen av jakt i bygdeallmenning skal utøves av en organisasjon som har fremme av jakt og viltpleie som formål.
@@ -380,6 +382,7 @@ Allmenningsstyret kan, for så vidt ikke annet er bestemt i bruksregler for den 
 Bruksberettiget som protesterer mot bortleie kan ikke utelukkes fra slik rett til jakt og fangst som omhandlet i § 7-1. Utøvelsen av jakt og fangst etter § 7-1 kan ved avtale som nevnt i første ledd likevel begrenses til nærmere angitte områder i allmenningen eller til en del av jakttiden.
 Under ellers like vilkår skal organisasjon som har fremme av jakt og viltpleie som formål ha fortrinnsrett til leie etter denne paragraf.
 Før avtale etter denne paragraf inngås, skal et utkast ha vært forelagt viltnemnda til uttalelse.
+[usikker: LOV-2019-05-24-18]
 
 § 7-6. (nærmere regler om forvaltning m.v.)
 Nærmere regler om forvaltningen av jakt og fangst i bygdeallmenning – herunder hvordan det skal forholdes med jakt på hjortevilt og bever – fastsettes i bruksregler for den enkelte allmenning, jfr. § 3-7. I reglene kan det fastsettes begrensninger i antall jegere, i antall vilt av ulike slag som tillates felt eller fanget, og begrensninger i tid, område og måten for utøvelse av jakt og fangst.
