@@ -8,7 +8,7 @@ Endringslover: LOV-2001-06-15-40, LOV-2001-06-15-41, LOV-2001-12-21-117, LOV-200
 
 Lov om innskuddspensjon i arbeidsforhold (innskuddspensjonsloven).
 
-IKKE FULLSTENDIG: 47 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 44 endringer er ikke satt inn:
   LOV-2001-06-15-41: Kapittel 2 avsnitt II skal lyde: (a change of a whole avsnitt)
   LOV-2001-06-15-41: § 7-3 første ledd annet punktum skal lyde: (the sentence has a list)
   LOV-2001-06-15-41: Kapittel 2 avsnitt I skal omfatte §§ 2-1 til 2-9. Avsnittets tittel skal lyde: (not understood)
@@ -52,9 +52,6 @@ IKKE FULLSTENDIG: 47 endringer er ikke satt inn:
   LOV-2019-12-13-79: Nåværende annet og tredje ledd blir nye tredje og fjerde ledd. (an earlier change of § 2-7 was left out)
   LOV-2020-04-17-21: I lov 24. november 2000 nr. 81 om innskuddspensjon i arbeidsforhold skal § 4-3 nytt fjerde og femte ledd lyde: (an earlier change of § 4-3 was left out)
   LOV-2020-04-17-21: I lov 24. november 2000 nr. 81 om innskuddspensjon i arbeidsforhold skal § 4-3 nytt fjerde og femte ledd lyde: (an earlier change of § 4-3 was left out)
-  LOV-2022-04-08-20: § 3-6 første ledd fjerde og femte punktum skal lyde: (§ 3-6 ledd 1 has no punktum 5)
-  LOV-2022-04-08-20: § 3-6 første ledd fjerde og femte punktum skal lyde: (§ 3-6 ledd 1 has no punktum 5)
-  LOV-2022-04-08-20: Nåværende femte punktum blir nytt sjette punktum. (§ 3-6 ledd 1 has no punktum 5)
   LOV-2023-06-16-43: § 1-2 bokstav l annet punktum skal lyde: (an earlier change of § 1-2 was left out)
 
 Ot.prp.nr.71 (1999–2000), Innst.O.nr.2 (2000–2001) og Besl.O.nr.3 (2000–2001). Odels- og lagtingsvedtak hhv. 19. og 31. oktober 2000. Fremmet av Finansdepartementet.
@@ -199,13 +196,12 @@ Et medlem i en pensjonsordning som forvalter pensjonskapitalen med investeringsv
 Endringer i innskuddsplanen påvirker ikke størrelsen av opptjent pensjonskapital på tidspunktet for endringen.
 
 § 3-6. Egen pensjonskonto hos arbeidsgiver
-Medlemmets pensjonskapitalbevis fra annen innskuddspensjonsordning eller fra individuell pensjonsspareavtale etter lov om individuell pensjonsordning skal overføres til medlemmets pensjonskonto i arbeidsgivers pensjonsordning dersom denne forvaltes i henhold til §§ 3-2a eller 3-3. Medlemmet kan reservere seg mot slik overføring. Medlemmet kan også velge forvaltning hos en annen institusjon etter § 3-7. Dersom medlemmet ikke har reservert seg innen tre måneder etter at informasjon er mottatt etter § 2-7, gjennomføres overføringen innen fristen for flytting av pensjonskapitalbevis og individuelle avtaler i forsikringsvirksomhetsloven kapittel 6. Departementet kan i forskrift gi nærmere regler om at medlemmets reservasjon mot overføring av pensjonsmidler eller valg av forvaltning hos en annen institusjon skal gjelde også for fremtidige arbeidsforhold.
+Medlemmets pensjonskapitalbevis fra annen innskuddspensjonsordning eller fra individuell pensjonsspareavtale etter lov om individuell pensjonsordning skal overføres til medlemmets pensjonskonto i arbeidsgivers pensjonsordning dersom denne forvaltes i henhold til §§ 3-2a eller 3-3. Medlemmet kan reservere seg mot slik overføring. Medlemmet kan også velge forvaltning hos en annen institusjon etter § 3-7. Dersom medlemmet ikke har reservert seg innen tre måneder etter at informasjon er mottatt etter § 2-7, gjennomføres overføringen i henhold til frist fastsatt av departementet i forskrift. Medlemmet kan fremskynde fristen på tre måneder ved å gi aktivt samtykke til overføring til arbeidsgivers pensjonsordning. Departementet kan i forskrift gi nærmere regler om at medlemmets reservasjon mot overføring av pensjonsmidler eller valg av forvaltning hos en annen institusjon skal gjelde også for fremtidige arbeidsforhold.
 Kostnader til forvaltning av tidligere opptjent pensjonskapital dekkes av medlemmet. Foretaket dekker kostnader til forvaltning av den pensjonskapital medlemmet har opptjent i arbeidsforholdet. Det kan avtales en annen fordeling av forvaltningskostnadene for tidligere opptjent pensjonskapital. Foretaket dekker kostnader til administrasjon av ordningen.
 Institusjonen som forvalter arbeidsgivers pensjonsordning, skal innhente informasjon om hvilke pensjonskapitalbevis medlemmet har, størrelsen på midlene og hvilken institusjon som forvalter dem. Institusjonen skal også be institusjonen som forvalter pensjonskapitalbeviset, om å gjøre informasjon om kostnader, investeringsvalg mv. knyttet til pensjonskapitalbeviset tilgjengelig for arbeidstaker. Institusjonen som forvalter pensjonskapitalbeviset plikter å utlevere informasjon etter første og annet punktum.
 Medlemmet kan flytte den del av midlene som knytter seg til tidligere opptjent pensjonskapital, til en annen institusjon.
 Dersom medlemmet har flere arbeidsgivere med ordning som nevnt i første ledd, skal pensjonskapitalbevisene overføres til den ordningen hvor medlemmets opptjente pensjonskapital er størst.
 Departementet kan gi nærmere regler i forskrift om overføring av pensjonsmidler etter bestemmelsen her.
-[usikker: LOV-2022-04-08-20]
 
 § 3-7. Egen pensjonskonto hos selvvalgt institusjon
 Medlem i pensjonsordning som forvaltes i henhold til §§ 3-2a eller 3-3 kan inngå avtale med en selvvalgt institusjon om at denne institusjonen skal forvalte medlemmets tidligere opptjente pensjonskapital og opptjening i nåværende arbeidsforhold.

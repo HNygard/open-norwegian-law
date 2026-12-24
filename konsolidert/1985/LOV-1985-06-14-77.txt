@@ -8,7 +8,7 @@ Endringslover: LOV-1986-06-20-37, LOV-1987-06-05-25, LOV-1987-06-12-70, LOV-1989
 
 Lov om plan- og bygningslov.
 
-IKKE FULLSTENDIG: 214 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 212 endringer er ikke satt inn:
   LOV-1986-06-20-37: § 11-1 nr. 3 skal lyde: (§ 11-1 has 2 lists)
   LOV-1986-06-20-37: § 25 første ledd nr. 1 skal lyde: (§ 25 has text between its ledd)
   LOV-1986-06-20-37: § 27-2 nr. 3 første ledd, nytt sjette og sjuende punktum skal lyde: (ledd in § 27-2 nr 3)
@@ -75,8 +75,6 @@ IKKE FULLSTENDIG: 214 endringer er ikke satt inn:
   LOV-1993-06-11-85: § 10-1 fjerde og femte ledd oppheves. (ledd 3 became 3, not 2)
   LOV-1993-06-11-85: § 10-1 fjerde og femte ledd oppheves. (ledd 3 became 3, not 2)
   LOV-1993-06-11-85: § 18 siste ledd siste punktum skal lyde: (an earlier change of § 18 was left out)
-  LOV-1993-06-11-85: § 20-2 første ledd tredje punktum oppheves. (§ 20-2 ledd 1 has no punktum 4)
-  LOV-1993-06-11-85: Nåværende fjerde punktum blir nytt tredje punktum. (§ 20-2 ledd 1 has no punktum 4)
   LOV-1993-06-11-85: I § 27-2 nr. 1 erstattes «bygningsrådet» med «det faste utvalget for plansaker selv». (an earlier change of § 27-2 was left out)
   LOV-1993-06-11-85: § 27-2 nr. 2 siste punktum oppheves. (an earlier change of § 27-2 was left out)
   LOV-1993-06-11-85: I § 27-2 nr. 3 erstattes «bygningsrådet» med «kommunen». (an earlier change of § 27-2 was left out)
@@ -417,9 +415,9 @@ Minst en gang i løpet av hver valgperiode skal kommunestyret vurdere kommunepla
 Departementet skal føre tilsyn med at plikten til løpende kommuneplanlegging blir overholdt.
 
 § 20-2. Organisering avkommuneplanarbeidet
-Kommunen organiserer kommuneplanarbeidet i samsvar med reglene i §§ 9-1, 9-3 og 9-3. Den oppretter de utvalg og treffer de tiltak som synes nødvendig for samordning, samarbeid og samråd etter § 16. Kommunestyret kan pålegge bygningsrådet å hjelpe til med planleggingsarbeidet og engasjere annen sakkyndig hjelp. Fylkeskommunen skal så langt det er mulig gi kommunen planfaglig hjelp og rettledning.
+Kommunen organiserer kommuneplanarbeidet i samsvar med reglene i §§ 9-1, 9-3 og 9-3. Den oppretter de utvalg og treffer de tiltak som synes nødvendig for samordning, samarbeid og samråd etter § 16. Fylkeskommunen skal så langt det er mulig gi kommunen planfaglig hjelp og rettledning.
 Kommunen skal på et tidlig tidspunkt under forberedelsen søke samarbeid med offentlige myndigheter, organisasjoner m.v. som har særlige interesser i kommuneplanarbeidet.
-[usikker: LOV-1993-06-11-85, LOV-2004-09-24-72]
+[usikker: LOV-2004-09-24-72]
 
 § 20-3. Interkommunalt plansamarbeid
 Departementet kan gi nærmere bestemmelser om interkommunalt plansamarbeid. Herunder kan departementet gi bestemmelser om oppretting av de nødvendige samarbeidsorganer, om hvilke oppgaver samarbeidet skal gjelde og om hvilket geografisk område det skal omfatte. Før slike bestemmelser gis, skal vedkommende kommuner ha høve til å uttale seg.

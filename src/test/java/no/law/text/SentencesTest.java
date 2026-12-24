@@ -2,6 +2,8 @@ package no.law.text;
 
 import org.junit.jupiter.api.Test;
 
+import java.util.Arrays;
+
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class SentencesTest {
@@ -34,5 +36,13 @@ public class SentencesTest {
 
     private static void assertSentences(int count, String text) {
         assertEquals(count, Sentences.split(text).size(), text);
+    }
+
+    /** § 6-50 in LOV-2001-06-15-59 */
+    @Test
+    void lawNameBeforeAProvision() {
+        assertEquals(Arrays.asList("Som følger av lov om stiftelser m.m. § 14 og 15.", "Den må søke."),
+                Sentences.split("Som følger av lov om stiftelser m.m. § 14 og 15. Den må søke."));
+        assertEquals(Arrays.asList("Det gjelder varer mv.", "Kongen kan gi regler."), Sentences.split("Det gjelder varer mv. Kongen kan gi regler."));
     }
 }

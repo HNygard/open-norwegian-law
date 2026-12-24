@@ -8,7 +8,7 @@ Endringslover: LOV-1992-07-17-100, LOV-1993-01-08-20, LOV-1993-04-30-40, LOV-199
 
 Lov om ekteskap (ekteskapsloven)
 
-IKKE FULLSTENDIG: 63 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 60 endringer er ikke satt inn:
   LOV-1993-04-30-40: § 7 første ledd bokstav e skal lyde: (§ 7 has text between its ledd)
   LOV-1993-04-30-40: § 7 første ledd bokstav j første ledd skal lyde: (§ 7 has text between its ledd)
   LOV-1994-06-24-24: § 5a skal lyda: (no § 5a)
@@ -16,7 +16,6 @@ IKKE FULLSTENDIG: 63 endringer er ikke satt inn:
   LOV-1994-06-24-24: Tredje og fjerde ledd blir femte og sjette ledd. (ledd 3 became 3, not 5)
   LOV-1994-06-24-24: Tredje og fjerde ledd blir femte og sjette ledd. (ledd 3 became 3, not 5)
   LOV-2002-08-30-67: § 7 bokstav e annet ledd skal lyde: (an earlier change of § 7 was left out)
-  LOV-2002-08-30-67: § 91 annet punktum skal lyde: (§ 91 has no punktum 2)
   LOV-2003-07-04-72: § 7 ny bokstav l skal lyde: (an earlier change of § 7 was left out)
   LOV-2003-12-19-119: § 7 bokstav a første punktum skal lyde: (an earlier change of § 7 was left out)
   LOV-2003-12-19-119: § 7 bokstav h andre punktum skal lyde: (an earlier change of § 7 was left out)
@@ -34,7 +33,6 @@ IKKE FULLSTENDIG: 63 endringer er ikke satt inn:
   LOV-2007-01-26-3: § 57 første ledd bokstav c fjerde punktum oppheves. Femte og sjette punktum blir fjerde og femte punktum og skal lyde: (punktum 5 became 6, not 4)
   LOV-2007-01-26-3: § 57 første ledd bokstav c fjerde punktum oppheves. Femte og sjette punktum blir fjerde og femte punktum og skal lyde: (punktum 5 became 6, not 4)
   LOV-2007-01-26-3: § 57 første ledd bokstav c fjerde punktum oppheves. Femte og sjette punktum blir fjerde og femte punktum og skal lyde: (punktum 5 became 6, not 4)
-  LOV-2007-01-26-3: § 91 første punktum skal lyde: (an earlier change of § 91 was left out)
   LOV-2007-06-29-56: § 7 bokstav a første punktum skal lyde: (an earlier change of § 7 was left out)
   LOV-2007-06-29-56: § 7 bokstav h andre punktum skal lyde: (an earlier change of § 7 was left out)
   LOV-2008-06-27-53: Ny § 1 skal lyde: (there is a § 1 already)
@@ -60,7 +58,6 @@ IKKE FULLSTENDIG: 63 endringer er ikke satt inn:
   LOV-2020-12-18-149: § 7 bokstav e første og annet ledd skal lyde: (an earlier change of § 7 was left out)
   LOV-2020-12-18-149: § 7 bokstav e første og annet ledd skal lyde: (an earlier change of § 7 was left out)
   LOV-2020-12-18-149: I kapittel 15 skal ny § 78 a lyde: (there is a § 78a already)
-  LOV-2020-12-18-149: § 91 annet punktum skal lyde: (an earlier change of § 91 was left out)
   LOV-2020-12-18-149: Etter § 93 skal ny del V lyde: (not understood)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-06-11-63: § 7 første ledd bokstav b oppheves. (an earlier change of § 7 was left out)
@@ -646,8 +643,7 @@ Kapittel 17 Registrering av ektefellenes eiendeler. Midlertidig forføyning og m
 Er det satt fram begjæring om mekling eller er det satt fram begjæring om eller reist søksmål med krav om separasjon eller skilsmisse, kan hver av ektefellene kreve at skifteretten straks tar opp fortegnelse over ektefellenes eiendeler og gjeld. Tilsvarende gjelder dersom det er satt fram begjæring om deling etter § 57. Reglene om registrering i arveloven § 91 får tilsvarende anvendelse så langt de passer.
 
 § 91. Midlertidig forføyning for å sikre en ektefelles rettigheter ved delingsoppgjøret
-Er det etter at separasjon er krevd eller søksmål om skilsmisse er reist, grunn til å frykte at en ektefelle vil unndra eiendeler fra delingen eller på annen måte gjøre det vanskelig å oppfylle den andre ektefellens rettigheter etter kapitlene 12 til 14, kan vedkommende ektefelle kreve midlertidig forføyning etter tvangsfullbyrdelsesloven kapittel 15. Når det er åpnet offentlig skifte, treffer skifteretten avgjørelsen, jf skifteloven § 57.
-[usikker: LOV-2002-08-30-67, LOV-2007-01-26-3, LOV-2020-12-18-149]
+Er det etter at separasjon er krevd eller søksmål om skilsmisse er reist, grunn til å frykte at en ektefelle vil unndra eiendeler fra delingen eller på annen måte gjøre det vanskelig å oppfylle den andre ektefellens rettigheter etter kapitlene 12 til 14, kan vedkommende ektefelle kreve midlertidig forføyning etter tvisteloven kapittel 32 og 34. Når det er åpnet offentlig skifte, treffer den tingrett som skifter boet avgjørelsen, jf § 104.
 
 § 92. Midlertidig avgjørelse om separasjon, bruksrett, bidrag m v
 Etter begjæring av en ektefelle kan retten ved kjennelse treffe midlertidig avgjørelse om separasjon, rett til bidrag eller bruksrett til bolig eller vanlig innbo i det felles hjemmet. Før separasjon er krevd eller søksmål om skilsmisse er reist, kan midlertidig avgjørelse bare treffes dersom særlige grunner taler for det. Når ikke annet er bestemt, gjelder en midlertidig avgjørelse fram til spørsmålet om separasjon, bidrag eller bruksrett er rettskraftig avgjort.

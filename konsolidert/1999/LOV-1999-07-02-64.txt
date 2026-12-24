@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-21-127, LOV-2001-05-18-24, LOV-2001-06-15-93, LOV-200
 
 Lov om helsepersonell m.v. (helsepersonelloven).
 
-IKKE FULLSTENDIG: 43 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
   LOV-2000-12-21-127: § 48 andre ledd bokstav c) oppheves. (a move in § 48 was not understood)
   LOV-2000-12-21-127: § 48 andre ledd skal lyde: (a move in § 48 was not understood)
   LOV-2000-12-21-127: § 77 andre ledd nr. 5 oppheves. (§ 77 has text between its ledd)
@@ -51,7 +51,6 @@ IKKE FULLSTENDIG: 43 endringer er ikke satt inn:
   LOV-2023-03-03-2: § 20 a første ledd skal lyde: (no § 20a)
   LOV-2023-12-20-110: I lov 2. juli 1999 nr. 64 om helsepersonell mv. skal § 12 tredje ledd første punktum lyde: (an earlier change of § 12 was left out)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
-  LOV-2025-06-20-96: Lov om dokumentasjon og arkiv (arkivlova) (listed as changed, but no change was read)
 
 Ot.prp.nr.13 (1998–1999), Innst.O.nr.58 (1998–1999), Besl.O.nr.64 (1998–1999). Odels- og lagtingsvedtak hhv. 22. og 27. april 1999. Fremmet av Sosial- og helsedepartementet.
 Opphevelse av følgende lover:
@@ -391,11 +390,11 @@ Departementet kan gi forskrift om fremgangsmåten ved retting.
 [usikker: LOV-2000-12-21-127, LOV-2003-08-29-87, LOV-2011-06-24-30, LOV-2016-06-17-47]
 
 § 43. Sletting av journalopplysninger
-Etter krav fra den journalopplysningene gjelder, eller av eget tiltak, skal helsepersonell som nevnt i § 39 slette opplysninger eller utsagn i journalen, dersom dette er ubetenkelig ut fra allmenne hensyn, ikke strider mot bestemmelsene i eller i medhold av arkivloven §§ 9 eller 18 og:
-  1) opplysningene er feilaktige eller misvisende og føles belastende for den de gjelder eller
+Etter krav fra den journalopplysningene gjelder, eller av eget tiltak, skal helsepersonell som nevnt i § 39 slette opplysninger eller utsagn i journalen, dersom dette er ubetenkelig ut fra allmenne hensyn, ikke strider mot bestemmelsene gitt i eller i medhold av arkivlova § 6 bokstav b, § 13 eller § 20 og:
+  1) opplysningene er feilaktige eller misvisende og føles belastende for den de gjelder, eller
   2) opplysningene åpenbart ikke er nødvendige for å gi pasienten helsehjelp.
 Dersom krav om sletting avslås, skal kravet om sletting og begrunnelse for avslaget nedtegnes i journalen.
-Avslag på krav om sletting kan påklages til Fylkesmannen. Dersom Fylkesmannen mener at sletting kan være i strid med arkivlova §§ 9 eller 18, skal det innhentes uttalelse fra Riksarkivaren.
+Avslag på krav om sletting kan påklages til statsforvalteren. Dersom statsforvalteren mener at sletting kan være i strid med bestemmelsene gitt i eller i medhold av arkivlova § 6 bokstav b, § 13 eller § 20, skal det innhentes uttalelse fra Nasjonalarkivet.
 Departementet kan i forskrift gi nærmere bestemmelser om sletting etter denne bestemmelse.
 
 § 44. Journal på feil person

@@ -51,7 +51,7 @@ public class Sentences {
         char follows = rest.charAt(0);
         Matcher word = LAST_WORD.matcher(before);
         if (word.find() && AND_SO_ON.matcher(word.group()).matches()) {
-            if (follows == '(') {
+            if (follows == '(' || follows == '§') {
                 return false;
             }
         } else if (ABBREVIATION.matcher(before).find()) {

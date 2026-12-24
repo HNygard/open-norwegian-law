@@ -10,9 +10,7 @@ Lov om elektronisk kommunikasjon (ekomloven).
 
 OPPHEVET ved LOV-2024-12-13-76
 
-IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
-  LOV-2004-03-05-12: 5. I lov 4. juli 2003 nr. 83 om elektronisk kommunikasjon (ekomloven) skal § 9-6 annet ledd annet punktum lyde: (§ 9-6 ledd 2 has no punktum 2)
-  LOV-2008-01-11-2: § 3-4 annet ledd annet punktum skal lyde: (§ 3-4 ledd 2 has no punktum 2)
+IKKE FULLSTENDIG: 18 endringer er ikke satt inn:
   LOV-2008-01-11-2: Nåværende annet til fjerde punktum blir nytt fjerde ledd første til tredje punktum. (moves to another place)
   LOV-2008-01-11-2: Nåværende annet til fjerde punktum blir nytt fjerde ledd første til tredje punktum. (moves to another place)
   LOV-2008-01-11-2: Nåværende annet til fjerde punktum blir nytt fjerde ledd første til tredje punktum. (moves to another place)
@@ -24,12 +22,9 @@ IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
   LOV-2013-06-14-54: § 9-3 nytt annet ledd skal lyde: (an earlier change of § 9-3 was left out)
   LOV-2013-06-14-54: Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd. (an earlier change of § 9-3 was left out)
   LOV-2013-06-14-54: Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd. (an earlier change of § 9-3 was left out)
-  LOV-2013-06-14-54: § 9-6 annet ledd første punktum skal lyde: (an earlier change of § 9-6 was left out)
   LOV-2013-06-14-54: § 11-7 tredje ledd skal lyde: (an earlier change of § 11-7 was left out)
   LOV-2013-06-14-54: Fjerde ledd oppheves. (an earlier change of § 11-7 was left out)
   LOV-2015-06-19-65: § 12-4 tredje ledd oppheves. (§ 12-4 has no ledd 3)
-  LOV-2017-03-17-9: § 3-4 første og annet ledd skal lyde: (an earlier change of § 3-4 was left out)
-  LOV-2017-03-17-9: § 3-4 første og annet ledd skal lyde: (an earlier change of § 3-4 was left out)
   LOV-2017-03-17-9: § 9-3 første ledd skal lyde: (an earlier change of § 9-3 was left out)
   LOV-2017-03-17-9: § 12-4 første ledd nr. 2 skal lyde: (an earlier change of § 12-4 was left out)
   LOV-2019-06-21-56: Ny 11-8 skal lyde: (not understood)
@@ -250,11 +245,10 @@ Myndigheten skal notifisere markedsanalyser i henhold til frister angitt i § 9-
 Myndigheten kan gi forskrifter om markedsanalyser.
 
 § 3-4. Plikter for tilbyder med sterk markedsstilling
-Tilbyder som har sterk markedsstilling skal pålegges en eller flere særlige plikter som følger av §§ 4-1, 4-4, 4-5, 4-6, 4-7, 4-8, 4-9 og 4-10.
-Myndigheten kan i særlige tilfeller pålegge tilbyder som har sterk markedsstilling plikter utover det som følger av §§ 4-1, 4-4, 4-5, 4-6, 4-7, 4-8, 4-9 og 4-10. I slike tilfeller skal konsultasjonsprosedyren i § 9-3 følges.
+Tilbyder som har sterk markedsstilling skal pålegges en eller flere særlige plikter som følger av §§ 4-1, 4-4, 4-5, 4-6, 4-7, 4-8, 4-9, 4-9 a og 4-10.
+Myndigheten kan i særlige tilfeller pålegge tilbyder som har sterk markedsstilling plikter utover det som følger av §§ 4-1, 4-4, 4-5, 4-6, 4-7, 4-8, 4-9, 4-9 a og 4-10. I slike tilfeller skal EFTAs overvåkningsorgan konsulteres.
 Plikter etter første og annet ledd som pålegges i det enkelte tilfelle skal være egnet til å fremme bærekraftig konkurranse, samt legge forholdene til rette for nasjonal og internasjonal utvikling i markedet. Myndigheten kan endre pålagte plikter.
 Myndigheten kan gi forskrifter om plikter som pålegges tilbyder med sterk markedsstilling.
-[usikker: LOV-2008-01-11-2, LOV-2017-03-17-9]
 
 § 3-5. Frivillig utskillelse av aksessnett
 Tilbyder med sterk markedsstilling skal informere myndigheten dersom tilbyder planlegger å overføre rådigheten over hele eller vesentlige deler av sitt aksessnett til annet eierskap eller til forretningsenhet organisert på tilsvarende måte som ved funksjonelt skille etter § 4-9 a. Tilbyder skal også informere myndigheten om endringer i slike planer og om det endelige resultatet av prosessen.
@@ -524,8 +518,7 @@ Søknad om tillatelse til bruk av nummer som er reservert til særlige formål s
 
 § 9-6. Utveksling av taushetsbelagt informasjon mellom myndigheten og konkurransemyndighetene
 Uten hinder av lovbestemt taushetsplikt skal myndigheten og konkurransemyndighetene gjensidig og etter forespørsel utveksle den informasjon som er nødvendig etter artikkel 3(5) i direktiv 2002/21/EF om et felles rammeverk for elektroniske kommunikasjonsnett og -tjenester.
-Organet som mottar informasjon etter første ledd, skal ikke uten skriftlig samtykke fra avsenderorganet gi innsyn i informasjon som av avsenderorganet på tidspunktet for utveksling var unntatt offentlighet etter offentlighetsloven §§ 5 og 6. Myndigheten skal ikke, uten samtykke fra konkurransemyndighetene, gi innsyn i informasjon som nevnt i konkurranseloven § 6-3.
-[usikker: LOV-2004-03-05-12, LOV-2013-06-14-54]
+Organet som mottar informasjon etter første ledd skal ikke uten skriftlig samtykke fra avsenderorganet gi innsyn i informasjon som på tidspunktet for utveksling var unntatt offentlighet av avsenderorganet etter offentleglova §§ 12, 14, 15 eller §§ 20 til 26. Myndigheten skal ikke, uten samtykke fra konkurransemyndighetene, gi innsyn i informasjon som nevnt i konkurranseloven §§ 26 og 27.
 
 § 9-7. Utlevering av informasjon underlagt taushetsplikt til annen myndighet
 Uten hinder av lovbestemt taushetsplikt skal myndigheten utlevere informasjon til EFTAs overvåkningsorgan når det er fremmet en begrunnet forespørsel og informasjonen er nødvendig og forholdsmessig for gjennomføringen av oppgaver pålagt gjennom EØS-avtalen. Den opplysningene gjelder skal underrettes om videreformidling av taushetsbelagt informasjon dersom opplysningene opprinnelig er innhentet fra vedkommende.

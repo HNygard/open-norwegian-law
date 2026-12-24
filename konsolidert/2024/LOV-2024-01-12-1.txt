@@ -178,7 +178,7 @@ Den enkelte konsernenheten, samt felleskontrollert virksomhet og dens underenhet
 Kapittel 3 Beregning av en konsernenhets inntekt
 
 § 3-1. Utgangspunkt for beregning av justert resultat
-En konsernenhets justerte resultat er regnskapsmessig resultat justert i samsvar med §§ 3-2 til 3-5. Øvrige inntekter eller kostnader som fremgår i konsernregnskapet, skal kun tas med dersom de på en pålitelig og konsekvent måte kan føres tilbake til den bestemte konsernenheten.
+En konsernenhets justerte resultat er regnskapsmessig resultat justert i samsvar med §§ 3-2 til 3-5. Endringer i inntekt eller kostnad som skyldes oppkjøpsmetoden for en ervervet virksomhet og som fremgår i konsernregnskapet, skal ikke tas med ved beregningen av en konsernenhets regnskapsmessige resultat. Øvrige inntekter eller kostnader som fremgår i konsernregnskapet, skal kun tas med dersom de på en pålitelig og konsekvent måte kan føres tilbake til den bestemte konsernenheten.
 Er det ikke praktisk mulig å beregne konsernenhetens regnskapsmessige resultat på grunnlag av det regnskapsspråket som ble brukt ved utarbeidelsen av det øverste morselskapets konsernregnskap, kan det beregnes ved å benytte et annet akseptert eller autorisert regnskapsspråk, forutsatt at:
   a) konsernenhetens regnskap er ført i samsvar med dette regnskapsspråket,
   b) informasjonen i regnskapet er pålitelig, og
@@ -343,8 +343,8 @@ Gjennomsnittet beregnes basert på det inneværende og de to foregående regnska
 Denne paragrafen gjelder ikke for statsløse konsernenheter eller investeringsenheter. Inntekt eller justert resultat for slike konsernenheter skal ikke medregnes etter første ledd.
 
 § 5-6. Minoritetseide konsernenheter
-For konsernenheter som er del av et minoritetseid underkonsern, skal den effektive skattesatsen og suppleringsskatten for en jurisdiksjon beregnes som om underkonsernet var et eget konsern i samsvar med reglene i kapittel 3 til 8.
-For en minoritetseid konsernenhet som ikke er del av et minoritetseid underkonsern og ikke er en investeringsenhet, skal den effektive skattesatsen og suppleringsskatten beregnes isolert for konsernenheten i samsvar med reglene i kapittel 3 til 8.
+For konsernenheter som er del av et minoritetseid underkonsern, skal den effektive skattesatsen og suppleringsskatten for en jurisdiksjon beregnes som om underkonsernet var et eget konsern i samsvar med reglene i kapittel 3 til 8. Slike konsernenheters justerte skatter og justerte resultat skal holdes utenfor ved beregningen av resten av konsernets effektive skattesats og samlede overskudd etter § 5-2 første og andre ledd.
+For en minoritetseid konsernenhet som ikke er del av et minoritetseid underkonsern og ikke er en investeringsenhet, skal den effektive skattesatsen og suppleringsskatten beregnes isolert for konsernenheten i samsvar med reglene i kapittel 3 til 8. Konsernenhetens justerte skatter og justerte resultat skal holdes utenfor ved beregningen av resten av konsernets effektive skattesats og samlede overskudd etter § 5-2 første og andre ledd.
 
 Kapittel 6 Omorganiseringer og holdingstrukturer mv.
 

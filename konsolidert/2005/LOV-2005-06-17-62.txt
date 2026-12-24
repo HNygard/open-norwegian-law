@@ -8,7 +8,7 @@ Endringslover: LOV-2005-12-21-121, LOV-2006-04-21-10, LOV-2006-06-16-20, LOV-200
 
 Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven).
 
-IKKE FULLSTENDIG: 95 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 92 endringer er ikke satt inn:
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
@@ -99,9 +99,6 @@ IKKE FULLSTENDIG: 95 endringer er ikke satt inn:
   LOV-2023-03-17-3: § 15-4 andre ledd fjerde og nytt femte punktum skal lyde: (an earlier change of § 15-4 was left out)
   LOV-2023-03-17-3: § 15-4 andre ledd fjerde og nytt femte punktum skal lyde: (an earlier change of § 15-4 was left out)
   LOV-2023-12-01-86: I lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. skal § 1-2 andre ledd lyde: (1 places, 2 texts)
-  LOV-2023-12-15-88: § 18-6 første ledd andre punktum skal lyde: (§ 18-6 ledd 1 has no punktum 2)
-  LOV-2025-06-20-34: § 18-6 første ledd første punktum skal lyde: (an earlier change of § 18-6 was left out)
-  LOV-2025-06-20-36: § 18-6 første ledd første punktum skal lyde: (an earlier change of § 18-6 was left out)
   LOV-2026-06-19-33: § 4-1 sjuende ledd skal lyde: (1 places, 2 texts)
   LOV-2026-06-19-48: Lov om endringer i konkursloven mv. (rekonstruksjonsforhandling) (listed as changed, but no change was read)
 
@@ -1199,7 +1196,7 @@ Opplysninger som nevnt i første ledd kan, når særlige forhold gjør det nødv
 Arbeidstilsynets rett til å kreve opplysninger etter tredje ledd omfatter ikke særlige kategorier av personopplysninger etter personvernforordningen artikkel 9. Forvaltningslovens regler om enkeltvedtak gjelder ikke for pålegg om opplysninger etter tredje ledd.
 
 § 18-6. Pålegg og andre enkeltvedtak
-Arbeidstilsynet gir de pålegg og treffer de enkeltvedtak ellers som er nødvendig for gjennomføringen av bestemmelsene i og i medhold av § 1-7, kapittel 2, § 2 A-6, kapittel 3 til kapittel 11, samt § 14-1 b andre ledd, §§ 14-5 til 14-8, § 14-12 første, andre, femte og sjette ledd, § 14-12 a første ledd, § 14-12 b første ledd, § 14-14 a, § 14-15 andre og sjette ledd og §§ 15-2, 15-15, 18-5 og 18-8. Dette gjelder likevel ikke § 10-2 andre til fjerde ledd og § 10-6 tiende ledd.
+Arbeidstilsynet gir de pålegg og treffer de enkeltvedtak ellers som er nødvendig for gjennomføringen av bestemmelsene i og i medhold av § 1-7, kapittel 2, § 2 A-6, kapittel 3 til kapittel 11, samt § 14-1 b andre ledd, §§ 14-5 til 14-8, § 14-12 første, andre, femte og sjette ledd, § 14-12 a første ledd, § 14-12 b første ledd, § 14-13 a, § 14-14 a, § 14-15 andre og sjette ledd og §§ 15-2, 15-15, § 18-4, 18-5 og 18-8. Dette gjelder likevel ikke § 10-2 andre til fjerde ledd, § 10-6 tiende ledd og § 14-6 tredje og fjerde ledd.
 Pålegg skal gis skriftlig, og det skal settes en frist for når det skal være utført. Ved overhengende fare kan Arbeidstilsynet kreve at nødvendige tiltak blir iverksatt straks. I pålegget skal det opplyses om klageadgang, klagefrist og den nærmere fremgangsmåte ved klage, samt retten til å se sakens dokumenter, jf. forvaltningsloven § 27.
 Arbeidstilsynet kan forby at farlige kjemikalier eller biologisk materiale fremstilles, pakkes, brukes eller oppbevares i virksomhet som går inn under loven. Arbeidstilsynet kan dessuten kreve at arbeidsgiver skal foreta spesielle undersøkelser eller levere prøver til undersøkelse. Utgifter i denne forbindelse bæres av arbeidsgiver.
 Arbeidstilsynet kan kreve at produsent eller importør av kjemikalier eller biologisk materiale foretar undersøkelser eller leverer prøve til undersøkelse for å få fastslått kjemikaliets eller materialets farlighetsgrad. Utgifter til slike undersøkelser bæres av den som har plikt til å foreta undersøkelsen eller levere prøven. Arbeidstilsynet kan forby omsetning av et kjemikalie eller biologisk materiale hvis en produsent eller importør forsømmer sin melde- eller merkeplikt, eller ikke gir supplerende opplysninger som kreves etter § 5-4 første ledd bokstav c.
@@ -1209,7 +1206,6 @@ Arbeidstilsynet kan gi pålegg om at den som leverer eller markedsfører et prod
 I forbindelse med tillatelse, samtykke, dispensasjon eller andre enkeltvedtak kan Arbeidstilsynet sette nærmere bestemte vilkår.
 Direktoratet for arbeidstilsynet er klageinstans for enkeltvedtak truffet av det lokale arbeidstilsyn. Departementet er klageinstans for enkeltvedtak truffet av direktoratet.
 Arbeidstakernes tillitsvalgte skal gjøres kjent med pålegg og andre enkeltvedtak som Arbeidstilsynet treffer.
-[usikker: LOV-2023-12-15-88, LOV-2025-06-20-34, LOV-2025-06-20-36]
 
 § 18-7. Tvangsmulkt
 I pålegg etter loven kan det fastsettes en løpende tvangsmulkt for hver dag eller uke eller måned som går etter utløpet av den frist som er satt for oppfyllelse av pålegget, inntil pålegget er oppfylt. Tvangsmulkt kan også fastsettes som engangsmulkt.

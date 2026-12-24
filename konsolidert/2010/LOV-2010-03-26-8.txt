@@ -8,8 +8,7 @@ Endringslover: LOV-2012-06-22-58, LOV-2013-05-31-25, LOV-2014-05-09-16, LOV-2015
 
 Lov om beskyttelse av varemerker (varemerkeloven)
 
-IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
-  LOV-2012-06-22-58: Lov om Patentstyret og Klagenemnda for industrielle rettar (patentstyrelova) (listed as changed, but no change was read)
+IKKE FULLSTENDIG: 12 endringer er ikke satt inn:
   LOV-2019-06-21-49: § 12 tredje ledd andre punktum skal lyde: (§ 12 has text between its ledd)
   LOV-2019-06-21-49: § 50 fjerde punktum skal lyde: (§ 50 has 2 ledd)
   LOV-2019-06-21-49: § 67 andre ledd tredje punktum skal lyde: (§ 67 has text between its ledd)
@@ -302,7 +301,7 @@ Den som har fremsatt krav om administrativ overprøving, kan ikke reise søksmå
 Krav om administrativ overprøving kan ikke fremsettes av en part som tidligere har reist søksmål om ugyldighet eller sletting hvis reglene om rettskraft er til hinder for at det reises nytt søksmål om det samme forholdet.
 
 § 42. Ugyldighet og sletting i visse særlige tilfeller
-Hvis merkehaveren og den som angriper registreringen av varemerket er enige om det, kan spørsmålet om registreringens gyldighet eller om sletting kreves endelig avgjort av Patentstyrets annen avdeling. Det skal betales fastsatt avgift.
+Hvis merkehaveren og den som angriper registreringen av varemerket, er enige om det, kan spørsmålet om registreringens gyldighet eller om sletting kreves endelig avgjort av Klagenemnden for industrielle rettigheter. Det skal betales fastsatt avgift.
 [usikker: LOV-2019-06-21-49]
 
 § 43. Sletting ved ukjent adresse mv.
@@ -332,11 +331,11 @@ Enhver kan kreve innsyn i dokumentene i saker for Patentstyret etter dette kapit
 
 Kapittel 6 Klage og søksmål
 
-§ 49. Klage over avgjørelse i Patentstyrets første avdeling
-Avgjørelsen i Patentstyrets første avdeling av en søknad om varemerkeregistrering eller et krav om at en internasjonal varemerkeregistrering skal ha virkning i Norge, kan påklages av søkeren til Patentstyrets annen avdeling hvis avgjørelsen har gått søkeren imot. Det samme gjelder avgjørelse i Patentstyrets første avdeling om å avvise en søknad om internasjonal varemerkeregistrering etter § 68 tredje ledd.
-Avgjørelsen av en innsigelsessak kan påklages til Patentstyrets annen avdeling av den parten som avgjørelsen har gått imot. Blir et krav om overføring av en søknad etter § 21 eller en registrering etter § 28 innvilget, kan avgjørelsen påklages til Patentstyrets annen avdeling av søkeren eller merkehaveren.
-Avgjørelsen av en sak om administrativ overprøving etter §§ 35 til 37, jf. § 40, kan påklages til Patentstyrets annen avdeling av den parten som avgjørelsen har gått imot. Dette gjelder ikke avgjørelse om å avvise kravet etter § 40 annet ledd tredje punktum.
-Avgjørelsen om å oppheve en registrering etter §§ 30 eller 45, eller om å slette en registrering etter § 43, kan påklages til Annen avdeling av merkehaveren.
+§ 49. Klage over avgjørelse fra Patentstyret
+Avgjørelsen fra Patentstyret av en søknad om varemerkeregistrering eller et krav om at en internasjonal varemerkeregistrering skal ha virkning i Norge, kan påklages av søkeren til Klagenemnden for industrielle rettigheter (Klagenemnden) hvis avgjørelsen har gått søkeren imot. Det samme gjelder avgjørelse fra Patentstyret om å avvise en søknad om internasjonal varemerkeregistrering etter § 68 tredje ledd.
+Avgjørelsen av en innsigelsessak kan påklages til Klagenemnden av den parten som avgjørelsen har gått imot. Blir et krav om overføring av en søknad etter § 21 eller en registrering etter § 28 innvilget, kan avgjørelsen påklages til Klagenemnden av søkeren eller merkehaveren.
+Avgjørelsen av en sak om administrativ overprøving etter §§ 35 til 37, jf. § 40, kan påklages til Klagenemnden av den parten som avgjørelsen har gått imot. Dette gjelder ikke avgjørelse om å avvise kravet etter § 40 annet ledd tredje punktum.
+Avgjørelsen om å oppheve en registrering etter §§ 30 eller 45, eller om å slette en registrering etter § 43, kan påklages til Klagenemnden av merkehaveren.
 Avgjørelsen om å avvise eller avslå krav om:
   1) gjenopptagelse etter § 23 fjerde ledd
   2) unntak fra offentlighet etter § 25 annet ledd, §§ 31, 48, § 51 femte ledd og § 76
@@ -344,8 +343,8 @@ Avgjørelsen om å avvise eller avslå krav om:
   4) fornyelse av varemerkeregistrering etter § 33
   5) endring av et varemerke etter § 34
   6) at saken blir tatt under behandling etter § 80
-kan påklages til Patentstyrets annen avdeling av den som har fremsatt kravet.
-Andre avgjørelser i Patentstyrets første avdeling kan ikke påklages.
+kan påklages til Klagenemnden av den som har fremsatt kravet.
+Andre avgjørelser fra Patentstyret kan ikke påklages.
 
 § 50. Levering av klage
 En klage leveres skriftlig til Patentstyret innen to måneder etter den dagen melding om avgjørelsen ble sendt vedkommende part. Klagen skal oppgi:
@@ -358,15 +357,15 @@ Klagen skal i tillegg oppfylle de vilkårene som er fastsatt av Kongen i forskri
 
 § 51. Behandling av klage
 Andre parter i saken skal snarest mulig gis melding om klagen med en rimelig frist for uttalelse.
-Er vilkårene for å behandle klagen oppfylt, kan Patentstyrets første avdeling oppheve eller endre avgjørelsen hvis den finner det klart at klagen vil føre frem. Blir det ikke truffet slik avgjørelse, skal saken forelegges for Patentstyrets annen avdeling. Gir Patentstyrets første avdeling en uttalelse til Annen avdeling, skal en kopi sendes til partene.
-Hvis vilkårene for å behandle klagen ikke er oppfylt, skal klageren gis en rimelig frist for uttalelse og om mulig retting av manglene. Blir manglene ikke rettet innen utløpet av fristen, skal klagen avvises hvis ikke Patentstyrets annen avdeling finner at det bør gis en ny frist for retting.
-Tas klagen under behandling, skal Patentstyrets annen avdeling foreta de undersøkelser som klagen gir grunn til. Den kan ta hensyn til forhold som ikke er berørt i klagen. Er klagen trukket tilbake, kan Patentstyret fortsette behandlingen av saken hvis det foreligger særlige grunner for dette. Ved klage over avgjørelse av innsigelse eller krav om administrativ overprøving kan Klagenemnden likevel bare ta hensyn til forhold som er berørt i innsigelsen eller kravet. Ved administrativ overprøving kan klagebehandlingen ikke fortsette hvis klagen er trukket tilbake.
+Er vilkårene for å behandle klagen oppfylt, kan Patentstyret oppheve eller endre avgjørelsen hvis det finner det klart at klagen vil føre frem. Blir det ikke truffet slik avgjørelse, skal saken forelegges for Klagenemnden. Gir Patentstyret en uttalelse til Klagenemnden, skal en kopi sendes til partene.
+Hvis vilkårene for å behandle klagen ikke er oppfylt, skal klageren gis en rimelig frist for uttalelse og om mulig retting av manglene. Blir manglene ikke rettet innen utløpet av fristen, skal klagen avvises hvis ikke Klagenemnden finner at det bør gis en ny frist for retting.
+Tas klagen under behandling, skal Klagenemnden foreta de undersøkelser som klagen gir grunn til. Den kan ta hensyn til forhold som ikke er berørt i klagen. Er klagen trukket tilbake, kan Klagenemnden fortsette behandlingen av saken hvis det foreligger særlige grunner for dette. Ved klage over avgjørelse av innsigelse eller krav om administrativ overprøving kan Klagenemnden likevel bare ta hensyn til forhold som er berørt i innsigelsen eller kravet. Ved administrativ overprøving kan klagebehandlingen ikke fortsette hvis klagen er trukket tilbake.
 Enhver kan kreve innsyn i dokumentene i klagesaker. Bestemmelsene i § 25 annet og tredje ledd gjelder tilsvarende.
 
-§ 52. Domstolprøving av avgjørelser i Patentstyrets annen avdeling
-Avgjørelse fra Patentstyret kan bare bringes inn for domstolene hvis klageretten etter § 49 har blitt brukt, og Patentstyrets annen avdeling har avgjort klagen. Første punktum berører ikke retten til å reise søksmål om ugyldighet eller sletting etter §§ 35 til 37 eller om retten til varemerket.
-Avgjørelsen i Patentstyrets annen avdeling i klagesak kan bringes inn for domstolene av den parten som avgjørelsen har gått imot, om ikke annet følger av tredje ledd. Søksmål må reises innen to måneder etter den dagen da melding om avgjørelsen ble sendt vedkommende part. Opplysning om søksmålsfristen skal inntas i meldingen om avgjørelsen.
-Avgjørelsen i Patentstyrets annen avdeling av sak om overføring av en søknad eller registrering kan ikke bringes inn for domstolene. Det samme gjelder avgjørelse der Patentstyrets annen avdeling avviser eller forkaster en innsigelse, avviser eller avslår et krav om administrativ overprøving etter § 40, eller opprettholder en avgjørelse i første avdeling om slik avvisning, forkasting eller avslag.
+§ 52. Domstolsprøving av avgjørelser fra Klagenemnden for industrielle rettigheter
+Avgjørelse fra Patentstyret kan bare bringes inn for domstolene hvis klageretten etter § 49 har blitt brukt, og Klagenemnden for industrielle rettigheter (Klagenemnden) har avgjort klagen. Første punktum berører ikke retten til å reise søksmål om ugyldighet eller sletting etter §§ 35 til 37 eller om retten til varemerket.
+Klagenemndens avgjørelse i klagesak kan bringes inn for domstolene av den parten som avgjørelsen har gått imot, om ikke annet følger av tredje ledd. Søksmål må reises innen to måneder etter den dagen da melding om avgjørelsen ble sendt vedkommende part. Opplysning om søksmålsfristen skal inntas i meldingen om avgjørelsen. Søksmål rettes mot staten ved Klagenemnden.
+Avgjørelsen i Klagenemnden av sak om overføring av en søknad eller registrering kan ikke bringes inn for domstolene. Det samme gjelder avgjørelse der Klagenemnden avviser eller forkaster en innsigelse, avviser eller avslår et krav om administrativ overprøving etter § 40, eller opprettholder en avgjørelse fattet av Patentstyret om slik avvisning, forkasting eller avslag.
 
 Kapittel 7 Overdragelse og lisens mv.
 
@@ -477,7 +476,7 @@ Søknad som leveres til Patentstyret må være skriftlig, avfattet på engelsk o
 Når Patentstyret får melding fra Det internasjonale byrået med krav fra innehaveren om at en internasjonal varemerkeregistrering skal ha virkning i Norge, skal Patentstyret undersøke om registreringsvilkårene i §§ 14 til 16 er oppfylt.
 Er registreringsvilkårene oppfylt, skal Patentstyret innføre den internasjonale varemerkeregistreringen i varemerkeregistret og kunngjøre at den har virkning i Norge.
 Er registreringsvilkårene ikke oppfylt, skal Patentstyret helt eller delvis avslå å gi den internasjonale registreringen virkning i Norge. Avslag må meldes til Det internasjonale byrået innen 18 måneder etter at Patentstyret fikk melding som nevnt i første ledd.
-Ved avslag kan innehaveren av den internasjonale registreringen på de vilkårene som er fastsatt i forskrift, kreve at Patentstyrets første avdeling foretar en fornyet vurdering av spørsmålet om den internasjonale registreringen skal ha virkning i Norge.
+Ved avslag kan innehaveren av den internasjonale registreringen på de vilkårene som er fastsatt i forskrift, kreve at Patentstyret foretar en fornyet vurdering av spørsmålet om den internasjonale registreringen skal ha virkning i Norge.
 For Patentstyrets behandling av krav om at en internasjonal varemerkeregistrering skal ha virkning i Norge, gjelder § 23 tilsvarende. Hvis innehaveren av den internasjonale registreringen har påberopt prioritet, gjelder § 19.
 
 § 71. Innsigelse
