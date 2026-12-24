@@ -391,6 +391,16 @@ public class ConsolidatorTest {
         assertNotApplied(result, "not understood", "an earlier change of § 5 was left out");
     }
 
+    /** § 15-11 in LOV-2009-06-19-39: the old one would be lost. */
+    @Test
+    void newTextWhereAnUnreadMoveTakesTheOldOneAway() {
+        String move = "! Nåværende annet ledd blir nytt tredje ledd foran det andre.";
+        Consolidated result = Consolidator.consolidate(threeLedd(), Collections.singletonList(
+                read("LOV-2010-12-10-72", Pages.TEST_LAW, "! § 5 annet ledd skal lyde:", "Ny.", move, "! § 6 første ledd skal lyde:", "Ny.")), null);
+        assertNotApplied(result, "a move in § 5 was not understood", "not understood");
+        assertLedd(result, "§ 5", "En. To. Tre.", "Andre.", "Tredje.");
+    }
+
     @Test
     void provisionsOfAChapterThatWasLeftOut() {
         Consolidated result = Consolidator.consolidate(twoChapters(), Arrays.asList(

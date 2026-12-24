@@ -68,8 +68,9 @@ public class Consolidator {
         if (mine.removeIf(a -> a.operation.action == Action.REPEAL_LAW)) {
             out.repealedBy = by;
         }
+        List<Unknown> unread = announcement.unknown.stream().filter(u -> lawId.equals(u.lawId)).collect(Collectors.toList());
         int before = out.applied.size() + out.notApplied.size();
-        Map<Amendment, String> failed = LawEditor.apply(out.law, mine);
+        Map<Amendment, String> failed = LawEditor.apply(out.law, mine, unread);
         for (Amendment amendment : mine) {
             String why = failed.get(amendment);
             (why == null ? out.applied : out.notApplied).add(
@@ -79,11 +80,9 @@ public class Consolidator {
                 mark(out.law, provisionsOfChapter(out.law, amendment)::contains, by, false);
             }
         }
-        for (Unknown unknown : announcement.unknown) {
-            if (lawId.equals(unknown.lawId)) {
-                out.notApplied.add(new Change(by, unknown.instruction, inForce(announcement, unknown.part), unknown.why));
-                mark(out.law, unknown.provisions::contains, by, false);
-            }
+        for (Unknown unknown : unread) {
+            out.notApplied.add(new Change(by, unknown.instruction, inForce(announcement, unknown.part), unknown.why));
+            mark(out.law, unknown.provisions::contains, by, false);
         }
         boolean nothingRead = out.applied.size() + out.notApplied.size() == before && !by.equals(out.repealedBy);
         if (nothingRead && announcement.changedLaws.contains(lawId)) {
