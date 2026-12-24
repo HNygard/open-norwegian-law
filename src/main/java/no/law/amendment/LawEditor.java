@@ -248,7 +248,7 @@ final class LawEditor {
             provision(outer.value).title = text;
         } else if (outer.kind == Kind.KAPITTEL) {
             Chapter chapter = chapter(outer.value);
-            Matcher prefix = Pattern.compile("(?iu)^kapittel\\s+\\d+\\s+").matcher(chapter.name);
+            Matcher prefix = Pattern.compile("(?iu)^kapittel\\s+\\d+\\.?\\s+").matcher(chapter.name);
             if (prefix.find() && NewTexts.chapterNumber(text) == null
                     && outer.value.equals(NewTexts.chapterNumber(prefix.group()))) {
                 text = prefix.group() + text;
