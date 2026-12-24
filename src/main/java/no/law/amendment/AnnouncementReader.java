@@ -39,7 +39,7 @@ public class AnnouncementReader {
     }
 
     private static final String INSTRUCTION = "\\b(?:skal lyde|skal lyda|skal heite|skal ha følgende|oppheves|vert oppheva|blir oppheva"
-            + "|opphevast|utgår|går ut|endres|endrast|vert endra|blir endra|tilføyes|tilføyast|blir ny|vert ny|erstattes|føyes)\\b";
+            + "|(?:blir|vert) .{0,60}sletta|slettast|opphevast|utgår|går ut|endres|endrast|vert endra|blir endra|tilføyes|tilføyast|blir ny|vert ny|erstattes|føyes)\\b";
     private static final Pattern LIKE_INSTRUCTION = pattern(INSTRUCTION + "|\\blyd[ea]\\b.{0,20}:$");
     private static final Pattern STARTS_LIKE_INSTRUCTION = Pattern.compile("^(?:I\\s|§|Ny|Nå|Gjeld|No|Kap|Overskr|Endring)");
     private static final Pattern MOVE = pattern("^(?:§[^.]{1,60})?(?:nåværende|noverande|nåverende|någjeldende|någjeldande|gjeldende)"
@@ -76,6 +76,7 @@ public class AnnouncementReader {
             Pattern.UNICODE_CHARACTER_CLASS);
     private static final Pattern CHAPTER_HEADING = Pattern.compile(
             "(?iu)kap(?:ittel|itel|[.]?)\\s+(?:[0-9]+[a-zæøå]?|[ivxlc]+)[.]?\\s+.+");
+    private static final Pattern SAYS_SOMETHING = pattern("(?<!\\w)(?:gjelder|gjeld|får|kommer|kjem|skal|kan|er)(?!\\w)");
     private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+\\b");
 
     private static final Pattern IN_FORCE = pattern("\\b(?:tre[r]?|sett?es|tek|tar|ta)\\b.{0,60}?\\b(?:i\\s+kraft|til\\s+å\\s+gjelde?)"
@@ -476,7 +477,7 @@ public class AnnouncementReader {
                 return true;
             }
         }
-        if (!awaitsLawTitle && (readLawLine(text) || readLawHeading(text))) {
+        if (!awaitsLawTitle && (readLawLine(text) || !isLeddAboutALaw(block, text) && readLawHeading(text))) {
             return true;
         }
         if (!block.lawText && readWithTextOnSameLine(text)) {
@@ -529,6 +530,11 @@ public class AnnouncementReader {
             start(text, operations, false, null);
         }
         return true;
+    }
+
+    /** "Lov 24. mars 2000 nr. 16 om foretakspensjon § 9-3 gjelder tilsvarende." in the text of a §. */
+    private boolean isLeddAboutALaw(Block block, String text) {
+        return block.lawText && takesText() && SAYS_SOMETHING.matcher(text).find();
     }
 
     /** "1. Lov 26 mai 1866 om Politivæsenet" alone on its line: the changes after it are in that law. */

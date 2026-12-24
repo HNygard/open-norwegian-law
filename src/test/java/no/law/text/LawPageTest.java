@@ -26,6 +26,21 @@ public class LawPageTest {
         assertEquals(Arrays.asList("En.", "To."), provision.ledd.stream().map(Unit::allText).collect(Collectors.toList()));
     }
 
+    /** § 4A-8 in LOV-2015-05-07-25: the change of another law stands right after the quoted ledd, in the same element. */
+    @Test
+    void changeAfterTheTextOfAQuotedProvision() {
+        String change = "<p class='morTag_a'>Lov 9. februar 1973 nr. 6 opphevast.</p>";
+        String quoted = "<div class='display-only paragraf'><h3 class='paragrafHeader'>§ 4A-8. <em>Reservasjonsrett</em></h3>";
+        assertEquals(Arrays.asList("PROVISION § 4A-8. Reservasjonsrett", "TEXT Lov 9. februar 1973 nr. 6 opphevast."),
+                blocks(quoted + "<p class='morTag_a'>Helsepersonell kan reservere seg.</p>" + change + "</div>"));
+        assertEquals("OWN_PROVISION ", blocks(quoted + change + "</div>").get(0));
+    }
+
+    private static List<String> blocks(String body) {
+        return LawPage.read("<div id='documentMeta'><h1>Lov</h1></div><div id='documentBody'>" + body + "</div>")
+                .blocks(line -> line.endsWith("opphevast.")).stream().map(Block::toString).collect(Collectors.toList());
+    }
+
     @Test
     void firstSentenceIsNotATitle() {
         Provision provision = law(provision("<p class='marg'>Dette gjelder.</p><p class='morTag_a'>En.</p>")).provision("5");
