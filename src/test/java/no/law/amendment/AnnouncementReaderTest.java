@@ -229,6 +229,18 @@ public class AnnouncementReaderTest {
 
     // ---- Which law
 
+    /** LOV-2024-06-21-42 for LOV-1998-07-17-56: the heading in the text is no new part of the announcement. */
+    @Test
+    void lawStaysTheSameAfterAChapterHeading() {
+        Announcement a = AnnouncementReader.read(page("Lov om endringer i flere lover", "# II",
+                "I lov 17. juli 1998 nr. 56 om årsregnskap gjøres følgende endringer:", "! Kapittel 3 overskriften skal lyde:",
+                "# Kapittel 3. Årsregnskap", "! § 3-1 første ledd skal lyde:", "Nytt.", "# III", "! § 4 oppheves."),
+                "LOV-2000-01-01-1", Collections.emptyMap());
+        assertAmendments(a, "LOV-1998-07-17-56: replace kapittel 3/overskrift", "LOV-1998-07-17-56: replace § 3-1/ledd 1");
+        assertEquals("II", a.amendments.get(1).part);
+        assertUnknown(a, "null: § 4 oppheves. (which law?)");
+    }
+
     @Test
     void lawAndInstructionInOneLine() {
         assertTexts(read("LOV-2000-01-01-1", "I lov 1. februar 1990 nr. 7 om testing skal § 5 første ledd lyde:", "Nytt."),

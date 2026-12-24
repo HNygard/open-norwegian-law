@@ -306,6 +306,8 @@ public class AnnouncementReader {
                     && place.get(0).kind == Kind.KAPITTEL && last(place).kind == Kind.OVERSKRIFT
                     && Provision.number(place.get(0).value).equals(NewTexts.chapterNumber(name))) {
                 open.blocks.add(Block.heading(new Unit(name)));
+                close();
+                return;
             }
         }
         if (takesText() && !PART_NUMBER.matcher(name).find() && open.isAbout(Kind.KAPITTEL, Kind.AVSNITT)) {
