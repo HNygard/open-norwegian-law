@@ -371,4 +371,12 @@ public class AnnouncementReaderTest {
         assertEquals(Arrays.asList(expected), list(a.inForce, f -> f.part + (f.parts.isEmpty() ? "" : " " + f.parts) + ": "
                 + (f.date != null ? f.date : f.decidedBy)));
     }
+
+    @Test
+    void nynorskOpeningSwitchesToDesignAct() {
+        assertAmendments(read("LOV-2012-06-22-58", Pages.TEST_LAW,
+                "5. I lov 14. mars 2003 nr. 15 om beskyttelse av design blir følgjande endringar gjorde:",
+                "! § 36 skal lyde:", "§ 36 Klage over avgjørelse i Patentstyret", "Avgjørelsen i Patentstyret av en designsøknad"),
+                "LOV-2003-03-14-15: replace § 36");
+    }
 }
