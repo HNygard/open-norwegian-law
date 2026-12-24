@@ -262,7 +262,16 @@ final class LawEditor {
         } else if (outer.kind == Kind.PARAGRAF) {
             provision(outer.value).title = text;
         } else if (outer.kind == Kind.KAPITTEL) {
-            chapter(outer.value).name = text;
+            Chapter chapter = chapter(outer.value);
+            Matcher prefix = Pattern.compile("(?iu)^kapittel\\s+\\d+\\s+").matcher(chapter.name);
+            if (prefix.find() && NewTexts.chapterNumber(text) == null
+                    && outer.value.equals(NewTexts.chapterNumber(prefix.group()))) {
+                text = prefix.group() + text;
+                if (!outer.value.equals(NewTexts.chapterNumber(text))) {
+                    throw new CannotApply("ambiguous chapter number");
+                }
+            }
+            chapter.name = text;
         } else {
             throw new CannotApply("a heading of " + outer.kind.text);
         }
