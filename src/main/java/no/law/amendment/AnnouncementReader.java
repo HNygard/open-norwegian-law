@@ -383,6 +383,10 @@ public class AnnouncementReader {
         } else if (isShort && !block.lawText && !hasList
                 && (LIKE_INSTRUCTION.matcher(text).find() || MOVE.matcher(text).find())
                 && (text.endsWith(":") || STARTS_LIKE_INSTRUCTION.matcher(text).find())) {
+            Matcher law = LawIds.LAW.matcher(withoutNumber(text).replaceFirst("^I\\s+", ""));
+            if (law.lookingAt()) {
+                changeLaw(LawIds.id(law));
+            }
             startUnknown(text, "not understood");
         } else if (takesText()) {
             open.blocks.add(block);
@@ -479,12 +483,17 @@ public class AnnouncementReader {
                 || SENTENCE_OR_COLON.matcher(bare.substring(law.end())).find()) {
             return false;
         }
+        changeLaw(LawIds.id(law));
+        return true;
+    }
+
+    /** The lines after this are about another law. */
+    private void changeLaw(String id) {
         close();
-        lawId = LawIds.id(law);
+        lawId = id;
         lastNamed = new NamedProvisions();
         listing = Listing.NONE;
         context = Collections.emptyList();
-        return true;
     }
 
     // ---- Repealed laws

@@ -10,7 +10,7 @@ import java.util.regex.Pattern;
 /** The §§ a text names, also in a line that is not understood: "§§ 10-40 til 10-48 med deloverskrift skal lyde:". */
 final class NamedProvisions {
     private static final int FLAGS = Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS;
-    private static final String NUMBER = "\\d+(?:-\\d+)*(?:\\s?(?!i\\s)[a-zæøå](?!\\w))?";
+    private static final String NUMBER = "\\d+(?:\\s?[a-zæøå](?=-\\d))?(?:-\\d+)*(?:\\s?(?!i\\s)[a-zæøå](?!\\w))?";
     private static final Pattern FIRST = Pattern.compile("§+\\s*(" + NUMBER + ")", FLAGS);
     private static final Pattern NEXT = Pattern.compile("\\G\\s*(til(?:\\s+og\\s+med)?|[–-]|og|,)\\s*(?:nye?\\s+)?§*\\s*("
             + NUMBER + "|(?<=\\s)[a-zæøå](?!\\w))", FLAGS);

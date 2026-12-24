@@ -27,8 +27,21 @@ public class NamedProvisionsTest {
         assertNamed("§§ 5–9 med tabell", "5", "5a", "5b", "5c", "6", "9");
     }
 
+    @Test
+    void letterInsideTheNumber() {
+        List<String> law = Arrays.asList("2", "2a", "2a-1", "2a-2", "2a-3", "2a-4", "3a-1", "11a-1a");
+        assertNamed(law, "§ 2a-2 nye bokstaver f, g, h og i skal lyde:", "2a-2");
+        assertNamed(law, "§ 3 A-1 med tabell", "3a-1");
+        assertNamed(law, "§ 11 A-1 a med tabell", "11a-1a");
+        assertNamed(law, "§§ 2a-2 til 2a-4 med tabell", "2a-2", "2a-3", "2a-4");
+    }
+
     private static void assertNamed(String line, String... expected) {
+        assertNamed(LAW, line, expected);
+    }
+
+    private static void assertNamed(List<String> law, String line, String... expected) {
         NamedProvisions named = NamedProvisions.in(line);
-        assertEquals(Arrays.asList(expected), LAW.stream().filter(named::contains).collect(Collectors.toList()), line);
+        assertEquals(Arrays.asList(expected), law.stream().filter(named::contains).collect(Collectors.toList()), line);
     }
 }
