@@ -422,6 +422,17 @@ public class AnnouncementReader {
             return true;
         }
         boolean awaitsLawTitle = awaitsText() && open.isAbout(Kind.TITTEL);
+        if (!block.lawText && NUMBERED.matcher(text).find() && withoutNumber(text).startsWith("I lov ")
+                && text.contains(" oppheves endringen i lov ")) {
+            Matcher target = startsWithLaw(withoutNumber(text).substring(2));
+            if (target != null) {
+                close();
+                lawId = LawIds.id(target);
+                listing = Listing.NONE;
+                startUnknown(text, "not understood");
+                return true;
+            }
+        }
         if (!awaitsLawTitle && (readLawLine(text) || readLawHeading(text))) {
             return true;
         }
