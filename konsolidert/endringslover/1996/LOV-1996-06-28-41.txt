@@ -31,11 +31,11 @@ Nettoinntekten i et kraftverk fordeles til beskatning i forhold til de skattemes
 Nye § 19 A-1 til § 19 A-4 skal lyde:
 § 19 A. Særregler ved beskatning av kraftforetak
 
-§ 19 A. -1.Særregler ved beskatning av offentlig eide kraftforetak
+§ 19 A-1. Særregler ved beskatning av offentlig eide kraftforetak
 Bestemmelsene i nr. 2 gjelder ved inntektsligningen av virksomhet som går ut på produksjon, overføring, distribusjon eller omsetning av vannkraft og som drives av stat, kommune eller fylkeskommune. Bestemmelsene gjelder videre for aksjeselskap, andelslag eller annen sammenslutning som driver virksomhet som nevnt i første punktum, og hvor staten, kommuner eller fylkeskommuner direkte eller indirekte eier minst to tredjedeler av aksjene eller andelene.
 Når skattyters faktiske netto finansomkostninger overstiger beregnede maksimale netto finansomkostninger, skal fradragsberettigede brutto finansomkostninger for skattepliktige som nevnt i nr. 1 reduseres med det samme beløp. Beregnede maksimale netto finansomkostninger skal utgjøre 70 pst. av gjennomsnittet av inntektsårets inngående og utgående skattemessige verdi av skattyters driftsmidler, multiplisert med en normrente som departementet fastsetter i forskrift. Med netto finansomkostninger menes gjeldsrenter, tap som følge av kurssvingninger på valuta samt andre finansielle utgifter, etter at det er gjort fradrag for renteinntekter, gevinst som følge av kurssvingninger på valuta og andre finansielle inntekter. Når skattyteren har inntekt i flere kommuner, fordeles fradragsberettigede brutto finansomkostninger, redusert med fradrag for eventuell positiv differanse mellom faktiske og maksimale netto finansomkostninger, forholdsmessig etter størrelsen av nettoinntekten i hver kommune.
 
-§ 19 A. -2.Naturressursskatt til kommunen
+§ 19 A-2. Naturressursskatt til kommunen
   1) Skattepliktig som eier vannkraftverk eller som er berettiget til uttak av kraft, skal svare naturressursskatt til de kommuner som kan skattlegge kraftanleggsformuen i henhold til § 19.
   2) Naturressursskatten fastsettes for hvert kraftverk på grunnlag av 1/15 av kraftverkets samlede produksjon av elektrisk kraft for inntektsåret og de 14 foregående år.
   3) Naturressursskatt til kommunen beregnes etter en sats på 1,0 øre pr. kilowattime.
@@ -43,12 +43,12 @@ Når skattyters faktiske netto finansomkostninger overstiger beregnede maksimale
   5) Ved utligning og betaling av naturressursskatt gjelder ligningsloven og skattebetalingsloven.
   6) Departementet kan i forskrift gi nærmere regler til utfylling og gjennomføring av denne bestemmelsen.
 
-§ 19 A. -3.Naturressursskatt til fylkeskommunen
+§ 19 A-3. Naturressursskatt til fylkeskommunen
   1) Skattepliktig som eier vannkraftverk eller som er berettiget til uttak av kraft, skal svare naturressursskatt til de fylkeskommuner som kan skattlegge kraftanleggsformuen i henhold til § 19.
   2) Naturressursskatt til fylkeskommunen beregnes etter en sats på 0,2 øre pr. kilowattime.
   3) Bestemmelsene i § 19 A-2 nr. 2, 4, 5 og 6 får tilsvarende anvendelse for naturressursskatt til fylkeskommunen.
 
-§ 19 A. -4.Grunnrenteskatt til staten
+§ 19 A-4. Grunnrenteskatt til staten
 Skattepliktig som eier vannkraftverk eller som er berettiget til uttak av kraft, skal svare skatt til staten på grunnlag av en grunnrenteinntekt som fastsettes etter bestemmelsene i nr. 2 til 7 for hvert kraftverk. Skatt på grunnrenteinntekt beregnes etter en sats som for det enkelte år vedtas av Stortinget.
 Årlige brutto salgsinntekter settes til summen av årets spotmarkedspriser pr. time multiplisert med faktisk produksjon ved verket i de tilhørende tidsavsnitt, med følgende unntak:
   a) Kraft som tas ut av verket i henhold til vilkår for konsesjon verdsettes til oppnådde priser.
@@ -82,7 +82,7 @@ Formue i anlegg for overføring og distribusjon av elektrisk kraft settes til sk
   g) Bygg og anlegg, hoteller, losjihus, bevertingssteder m.v. samt elektroteknisk utrustning i kraftforetak, 5 pst.
 Ny § 44 A-11 skal lyde:
 
-§ 44 A. -11.Lineære avskrivninger for særskilte driftsmidler i kraftverk
+§ 44 A-11. Lineære avskrivninger for særskilte driftsmidler i kraftverk
 Følgende særskilte driftsmidler i kraftvirksomhet skal avskrives lineært med inntil angitt andel av anskaffelsesverdi som årlig avskrivningsbeløp over angitt levetid:
   a) Dammer, tunneler, rørgater (ekskl. rør), kraftstasjoner (inkl. adkomsttunneler): 1,5 pst. årlig over 67 år.
   b) Maskinteknisk utrustning i kraftstasjon, generatorer, rør, foring i sjakt/tunnel, luker, rister, etc.: 2,5 pst. årlig over 40 år.

@@ -61,4 +61,25 @@ public class LawPageTest {
         assertEquals("Lønnsopplysninger mv.", p.title);
         assertEquals(1, p.ledd.size());
     }
+
+    @Test
+    void quotedProvisionKeepsTheFullMarkedAddress() {
+        String html = "<div id='documentMeta'><h1>Lov om endringer</h1></div><div id='documentBody'><div class='morTag_xp display-only paragraf'>"
+                + "<h3 class='paragrafHeader'><span class='paragrafValue'>§ 2a-1.</span>"
+                + "<span class='paragrafTittel'>Anvendelsesområde m.v.</span></h3>"
+                + "<p class='morTag_a'>Bestemmelsene i dette kapittel gjelder finanskonsern.</p></div></div>";
+        Provision p = LawPage.read(html).blocks(s -> false).get(0).provision;
+        assertEquals("2a-1", p.number());
+        assertEquals("Anvendelsesområde m.v.", p.title);
+    }
+
+    @Test
+    void combinedMarkerStillSplitsTitleFromNumber() {
+        String html = "<div id='documentMeta'><h1>Lov om endringer</h1></div><div id='documentBody'>"
+                + "<div class='display-only paragraf'><h3 class='paragrafHeader'>"
+                + "<span class='paragrafValue'>§ 10-23 a Tjenesteyting overfor profesjonelle kunder</span>"
+                + "</h3></div></div>";
+        Provision p = LawPage.read(html).blocks(s -> false).get(0).provision;
+        assertEquals("10-23a", p.number());
+    }
 }

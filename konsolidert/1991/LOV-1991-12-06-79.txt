@@ -40,11 +40,11 @@ Reglene om eier- og stemmerettsbegrensninger i denne lov §§ 2-2 og 2-4 gjelder
 Hvis stiftelsen ved fusjon av to finansinstitusjoner hvorav den ene tidligere er omdannet etter avsnitt III i loven her, velger å opprettholde virksomheten, skal kretsen av stemmeberettigede utvides til å gjelde hele den fusjonerte finansinstitusjon.
 Ved fusjon av to finansinstitusjoner som begge tidligere er omdannet etter avsnitt III i loven her, avgjør Kongen om de to stiftelsene skal fusjoneres, med mindre en av stiftelsene treffer vedtak om å avvikle virksomheten. Reglene i første og annet ledd og § 2-21 gjelder tilsvarende.
 Nytt kapittel 2a. Finanskonsern
-§ 2a. -1.Anvendelsesområde m.v.
+§ 2a-1. Anvendelsesområde m.v.
 Bestemmelsene i dette kapittel gjelder finanskonsern og deres virksomhet når ikke annet følger av bestemmelse i eller i medhold av lov.
 Nærmere regler om finanskonsern, morselskap i et finanskonsern eller i en del av dette, og deres virksomhet kan fastsettes ved forskrift gitt av Kongen.
 
-§ 2a. -2.Definisjoner
+§ 2a-2. Definisjoner
 Definisjoner:
   a) Som finanskonsern regnes i dette kapittel konsern der minst ett selskap, som ikke er morselskapet, er finansinstitusjon som omfattes av § 1-4.
   b) Som blandet konsern regnes i dette kapittel finanskonsern der det inngår både bank og forsikringsforetak.
@@ -53,14 +53,14 @@ Definisjoner:
 
 I. Konsesjon
 
-§ 2a. -3.Krav om konsesjon m.v.
+§ 2a-3. Krav om konsesjon m.v.
 En finansinstitusjon som er et morselskap som nevnt i § 2a-2 bokstav d) kan ikke etableres uten tillatelse gitt av Kongen.
 En finansinstitusjon kan ikke uten tillatelse gitt av Kongen ved etablering eller annet erverv inneha så store eierinteresser i annen finansinstitusjon at det vil bestå et konsernforhold mellom de to institusjonene. Som finansinstitusjon regnes også fondsmegler- og eiendomsmeglerforetak samt foretak som forvalter aksjefond. Som erverv regnes også overtagelse av en vesentlig del av virksomheten til en finansinstitusjon.
 En finansinstitusjon kan ikke uten tillatelse gitt av Kongen etablere datterselskap eller filial i utlandet eller erverve mer enn 10 prosent av eierandelene i utenlandsk finansinstitusjon.
 § 2-6 gjelder tilsvarende ved etablering eller erverv etter annet og tredje ledd.
 Kongen kan sette vilkår for tillatelse som nevnt under første, annet og tredje ledd. Som vilkår kan settes at virksomheten i konsernet eller foretak som inngår i dette, er organisert på en bestemt måte eller drives innenfor visse rammer eller at visse typer virksomhet ikke kan drives. Det kan også settes andre vilkår i samsvar med de hensyn som lovgivningen om finansinstitusjoner skal ivareta.
 
-§ 2a. -4.Søknad om konsesjon
+§ 2a-4. Søknad om konsesjon
 Søknad om tillatelse etter § 2a-3 skal inneholde de opplysninger som må anses å være av betydning for behandling av søknaden. Ved etablering eller erverv av en finansinstitusjon skal konsesjonssøker vedlegge vedtekter eller vedtektsutkast og en driftsplan for konsernets tre første driftsår. Driftsplanen bør inneholde:
   a) opplysninger om konsernets selskapsstruktur etter etableringen eller ervervet,
   b) en oversikt over driftsopplegg og rutiner for de forretninger og tjenester som de ulike foretak i konsernet vil tilby,
@@ -71,12 +71,12 @@ Søknad om tillatelse etter § 2a-3 skal inneholde de opplysninger som må anses
 
 II. Organisering
 
-§ 2a. -5.Morselskap i finanskonsern
+§ 2a-5. Morselskap i finanskonsern
 Med de begrensninger som følger av § 2-2 annet ledd kan morselskap i finanskonsern være:
   a) finansinstitusjon som omfattes av § 1-4, eller
   b) selskap som omfattes av § 2a-2 bokstav d).
 
-§ 2a. -6.Selskaper som kan inngå i finanskonsern
+§ 2a-6. Selskaper som kan inngå i finanskonsern
 I tillegg til morselskap som nevnt i § 2a-5, kan når ikke annet følger av lov, finanskonsern omfatte:
   a) finansinstitusjoner,
   b) forvaltningsselskap for aksjefond,
@@ -89,7 +89,7 @@ Foretak som formidler finansielle tjenester, skal organiseres slik at stillingen
 For foretak som driver forsikringsvirksomhet gjelder særlige regler fastsatt i eller i medhold av lov om forsikringsvirksomhet.
 Navnet på morselskapet, konsernenheten eller konsernet skal fremgå i navnet eller av et tillegg til navnet til ethvert foretak som inngår i et finanskonsern når dette er norsk.
 
-§ 2a. -7.Endringer i organiseringen
+§ 2a-7. Endringer i organiseringen
 Morselskapet i et finanskonsern plikter å melde til Kredittilsynet ved følgende endringer i organiseringen av et finanskonsern:
   a) avhendelse av eierandeler som nevnt under § 2a-3 tredje ledd i en finansinstitusjon,
   b) avhendelse av datterselskap i et finanskonsern som ikke omfattes av § 2a-3 annet ledd. Bestemmelsen gjelder tilsvarende ved avhendelse av en vesentlig del av virksomheten til et datterselskap,
@@ -98,14 +98,14 @@ Andre endringer i organiseringen enn nevnt i første ledd skal godkjennes av Kon
 
 III. Transaksjoner og konsolidering
 
-§ 2a. -8.Transaksjoner mellom foretakene i et finanskonsern
+§ 2a-8. Transaksjoner mellom foretakene i et finanskonsern
 Transaksjoner mellom foretak i et finanskonsern skal være i samsvar med vanlige forretningsmessige vilkår og prinsipper. Kredittilsynet kan gi pålegg om å endre transaksjoner mellom foretak i konsernet som ikke er i samsvar med bestemmelsen i første punktum.
 Et finanskonsern skal ha regler for virksomheten som sikrer at inntekter, kostnader, tap og gevinst blir fordelt på en mest mulig korrekt måte mellom foretak og virksomhetsområder. Kredittilsynet skal føre kontroll med fordelingen og kan gi pålegg om å endre transaksjoner mellom foretak i konsernet eller endre andre disposisjoner som fører til en fordeling som ikke samsvarer med prinsippene i dette ledds første punktum. Kredittilsynet kan gi nærmere regler om slik fordeling.
 Konsernbidrag kan ikke gis mellom søsterselskaper. Konsernbidrag kan heller ikke gis av livsforsikringsselskaper, med mindre annet er fastsatt i selskapets vedtekter. Bidraget må sammen med utbytte ikke overstige forsvarlig utdeling av utbytte basert på det enkelte års drift med mindre Kongen, for å sikre soliditeten i et konsernselskap eller konsernet, gir tillatelse til et høyere bidrag. Kongen kan fastsette utfyllende regler etter dette ledd.
 Et konsernselskap kan ikke yte lån eller stille garanti for et annet selskap i konsernet med mindre annet er fastsatt av Kongen.
 Meglerforetak som inngår i konsernet kan utføre oppdrag for et annet foretak i konsernet om ikke annet følger av konsesjonsvilkårene. I tilfeller hvor slik megling utføres, skal foretaket sørge for at motmegler benyttes med mindre konsesjonsvilkårene angir at dette ikke er nødvendig.
 
-§ 2a. -9.Konsolideringsregler
+§ 2a-9. Konsolideringsregler
 En finansinstitusjon skal ved anvendelsen av regler om kapitaldekningskrav og andre soliditets- og sikkerhetskrav, foreta konsolidering etter reglene i paragrafen her når den direkte eller indirekte har en eierandel som representerer 20 pst. eller mer av aksjekapitalen eller stemmene i
   a) annen norsk eller utenlandsk finansinstitusjon
   b) et norsk eller utenlandsk fondsmeglerforetak, gård eller eiendomsselskap, investeringsselskap eller annet selskap med betydelige finansielle aktiva.
@@ -117,34 +117,34 @@ Kredittilsynet kan fastsette nærmere regler om gjennomføringen av konsoliderin
 
 IV. Særregler om morselskap som nevnt i § 2a-2. bokstav d)
 
-§ 2a. -10.Organisasjonsform, vedtekter
+§ 2a-10. Organisasjonsform, vedtekter
 Morselskapet skal organiseres som aksjeselskap. Aksjelovens bestemmelser gjelder med mindre annet følger av lov eller forskrift.
 Selskapets vedtekter og endringer i disse skal godkjennes av Kredittilsynet.
 
-§ 2a. -11.Organer
+§ 2a-11. Organer
 Morselskap skal ha representantskap.
 Morselskap og foretak som inngår i konsernet kan ha identisk representantskap.
 Foretakene i konsernet skal ha samme revisor når ikke annet følger av lov eller forskrift.
 Et morselskap skal ha kontrollkomité. Kontrollkomiteen skal påse at virksomheten i hele konsernet drives på en hensiktsmessig og betryggende måte, herunder samarbeide med kontrollkomiteene i konsernselskapene. Departementet kan samtykke i at flere selskaper, herunder morselskap i konsernet, kan ha identisk kontrollkomité.
 
-§ 2a. -12.Økning av ansvarlig kapital
+§ 2a-12. Økning av ansvarlig kapital
 Uten samtykke av Kongen kan den ansvarlige kapital ikke økes på annen måte enn ved fondsopplegg.
 Vedtak om nedsettelse av aksjekapitalen er ikke gyldig uten samtykke av Kongen.
 
-§ 2a. -13.Taushetsplikt
+§ 2a-13. Taushetsplikt
 Ansatte og tillitsvalgte i morselskapet har taushetsplikt med hensyn til opplysninger de får om andres forretningsmessige eller private forhold, med mindre de etter lov eller forskrift har plikt til å gi opplysninger.
 
-§ 2a. -14.Fusjon og fisjon
+§ 2a-14. Fusjon og fisjon
 Fusjon og deling (fisjon) av morselskapet kan ikke gjennomføres uten tillatelse gitt av Kongen.
 
-§ 2a. -15.Avvikling m.v.
+§ 2a-15. Avvikling m.v.
 Vedtak om avvikling eller oppløsning av morselskapet kan ikke gjennomføres uten tillatelse gitt av Kongen. Dette gjelder ikke hvis selskapets konsesjon trekkes tilbake. I så fall plikter styret straks å iverksette avviklingen.
 Kredittilsynet trer i skifterettens sted ved anvendelsen av reglene i aksjelovens kapittel 13.
 Konkurs og gjeldsforhandling etter konkursloven kan ikke åpnes i morselskapet.
 
 V. Offentlig administrasjon
 
-§ 2a. -16.Offentlig administrasjon
+§ 2a-16. Offentlig administrasjon
 Dersom et foretak i finanskonsern ikke oppfyller kapitaldekningskravene etter lov og forskrift eller det er grunn til å anta at foretaket ikke er eller vil være i stand til å dekke sine forpliktelser etter hvert som de forfaller, skal morselskapets styre melde fra til Kredittilsynet. Kredittilsynet kan gi pålegg om virksomheten i foretaket.
 Kongen kan sette foretakets styrende organer ut av funksjon, oppnevne administrasjonsstyre og bestemme at hele finanskonsernet settes under administrasjon. Kredittilsynet gir nærmere regler om administrasjonstyrets virksomhet.
 

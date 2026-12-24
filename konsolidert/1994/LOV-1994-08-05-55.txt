@@ -8,7 +8,7 @@ Endringslover: LOV-1999-07-02-61, LOV-2000-06-23-56, LOV-2001-05-18-24, LOV-2001
 
 Lov om vern mot smittsomme sykdommer.
 
-IKKE FULLSTENDIG: 25 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
   LOV-2000-06-23-56: Lov om helsemessig og sosial beredskap. (listed as changed, but no change was read)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2001-12-21-119: § 3-7 fjerde og femte ledd skal lyde: (§ 3-7 has text between its ledd)
@@ -23,8 +23,6 @@ IKKE FULLSTENDIG: 25 endringer er ikke satt inn:
   LOV-2020-03-27-17: Midlertidig lov om forskriftshjemmel for å avhjelpe konsekvenser av utbrudd av Covid-19 mv. (koronaloven) (listed as changed, but no change was read)
   LOV-2020-04-24-34: Lov om endringer i midlertidig lov om forskriftshjemmel for å avhjelpe konsekvenser av utbrudd av Covid-19 mv. (koronaloven) (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2021-06-11-66: Nytt kapittel 4A skal lyde: (there is a § 4A already)
-  LOV-2022-06-17-55: Kapittel 4A skal lyde: (no chapter 4A)
   LOV-2022-06-17-55: § 8-1 andre og tredje ledd skal lyde: (§ 8-1 has no ledd 3)
   LOV-2022-06-17-55: § 8-1 andre og tredje ledd skal lyde: (§ 8-1 has no ledd 3)
   LOV-2023-12-20-106: § 3-8 nytt andre ledd skal lyde: (ledd 4 became 6, not 5)
@@ -247,6 +245,16 @@ Mattilsynet skal straks underrette kommunelegen og Folkehelseinstituttet ved mis
 I tillegg til pliktene etter første og andre ledd skal politiet etter anmodning bistå med gjennomføringen av tiltak etter §§ 4-1, 4-3, 5-2, 5-3 og 5-4.
 Departementet kan i forskrift fastsette nærmere plikter for andre myndigheter, herunder bestemme hvem som skal betale for utgiftene til bistand.
 [usikker: LOV-2011-06-24-29, LOV-2017-03-03-8]
+
+Kap. 4A Midlertidige bestemmelser om koronasertifikat
+
+§ 4A-1. Koronasertifikatet
+Koronasertifikatet skal i samsvar med et felles europeisk teknisk rammeverk dokumentere at en person er vaksinert mot covid-19, har gjennomgått covid-19 basert på godkjent test eller testresultat for SARS-CoV-2.
+Departementet kan gi forskrift for å gjennomføre forpliktelser som følger av EØS-avtalen om EUs koronasertifikat.
+
+§ 4A-2. Bruk av koronasertifikatet
+Ingen kan forskjellsbehandles på grunnlag av at de ikke kan fremvise koronasertifikat, med mindre bestemmelser i eller i medhold av lov gir adgang til dette.
+Når sykdommen covid-19 utløst av SARS-CoV-2 regnes som en allmennfarlig smittsom sykdom, jf. § 1-4, kan departementet gi forskrifter for hele eller deler av landet om bruk av koronasertifikat som dokumentasjon når vaksinasjonsstatus, gjennomgått covid-19 eller testresultat inngår i avgrensningen av smitteverntiltak etter loven. Bestemmelser om at koronasertifikat er eneste aksepterte dokumentasjon, kan bare fastsettes når det anses nødvendig med effektiv og sikker verifikasjon, og det etter smitteverntiltakets art og forholdene ellers ikke vil være uforholdsmessig.
 
 Kap. 5 Plikter for smittede personer – tvangstiltak
 
