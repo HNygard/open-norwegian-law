@@ -109,14 +109,13 @@ Når vilkårene i første og andre ledd er oppfylt, kan en tannlege, jordmor ell
 Helsepersonell som mottar opplysninger etter denne paragrafen, har samme taushetsplikt som den som gir opplysningene.
 Når det er nødvendig for iverksetting av tiltak eller for oversikt og kontroll i forbindelse med smittsomme sykdommer, kan kommunelegen, fylkesmannen, Helsedirektoratet, Statens helsetilsyn og Folkehelseinstituttet kreve opplysninger fra offentlige kilder eller privat helse- og omsorgstjeneste uten hinder av lovbestemt taushetsplikt. Helsedirektoratet og Folkehelseinstituttet kan i en smittesituasjon behandle opplysninger samlet inn etter dette ledd i samsvar med helseberedskapsloven § 2-4.
 
-§ 2-3
-§ 2-3. En lege, sykepleier, jordmor eller tannlege som i sin virksomhet oppdager en smittet person har varslingsplikt etter forskrifter gitt i medhold av fjerde ledd, uten hinder av lovbestemt taushetsplikt. Varslingsplikt for sykepleiere og jordmødre
-En lege som oppdager en smittet person, har meldingsplikt etter forskrifter gitt i medhold av fjerde ledd uten hinder av lovbestemt taushetsplikt. En sykepleier eller jordmor som i sin virksomhet oppdager en smittet person har varslingsplikt etter forskrifter gitt i medhold av fjerde ledd uten hinder av lovbestemt taushetsplikt.
+§ 2-3. Meldingsplikt for leger. Varslingsplikt for sykepleiere og jordmødre
+En lege som oppdager en smittet person, har meldingsplikt etter forskrifter gitt i medhold av fjerde ledd uten hinder av lovbestemt taushetsplikt. En lege, sykepleier, jordmor eller tannlege som i sin virksomhet oppdager en smittet person har varslingsplikt etter forskrifter gitt i medhold av fjerde ledd, uten hinder av lovbestemt taushetsplikt.
+Den som etter første ledd mottar opplysninger undergitt taushetsplikt, har samme taushetsplikt som dem som gir opplysningene.
 Når helsepersonell nevnt i bestemmelsen i første ledd, gir en melding eller varsel som identifiserer en person, skal det gis informasjon til den opplysningene angår, om hvem som er mottaker og hva opplysningene skal brukes til.
-Når en lege som er meldingspliktig etter bestemmelsen i første ledd, gir en melding som identifiserer en person, skal legen informere den meldingen angår, om hvem som skal få meldingen og hva den skal brukes til.
 Kongen i Statsråd kan gi forskrifter om behandling av helseopplysninger, herunder om bruk av navn, fødselsnummer eller andre personidentifiserende kjennetegn i samsvar med helseregisterloven. Forskriftene skal angi formålet med behandlingen av opplysningene, og hvilke smittsomme sykdommer som skal meldes eller varsles. Kongen i Statsråd kan også gi forskrifter om meldingsplikt for bivirkninger av forebyggende tiltak, og om undersøkelse, behandling og andre tiltak etter loven. Kongen kan gi nærmere bestemmelser om hvem som skal melde eller varsle, og om formkrav, meldingsskjemaer og frister for meldingene og varslene, herunder om hvem som kan eller skal motta meldinger og varsler.
+Uten samtykke fra departementet kan verken private eller offentlige sette i verk meldingsordninger for smittsomme sykdommer hos mennesker. Dette gjelder ikke interne systemer.
 Ved utbrudd av allmennfarlig smittsom sykdom, eller når det er fare for slikt utbrudd, og når det er nødvendig av hensyn til smittevernet, kan Sosial- og helsedirektoratet med øyeblikkelig virkning pålegge personer som nevnt i første ledd midlertidige meldings- og varslingsplikter som fraviker fra forskrifter etter fjerde ledd uten hinder av lovbestemt taushetsplikt.
-Ved utbrudd av allmennfarlig smittsom sykdom, eller når det er fare for slikt utbrudd, og når det er nødvendig av hensyn til smittevernet, kan Statens helsetilsyn med øyeblikkelig virkning pålegge personer som nevnt i første ledd midlertidige meldings- og varslingsplikter som fraviker fra forskrifter etter fjerde ledd uten hinder av lovbestemt taushetsplikt.
 
 Kap. 3 Undersøkelser og vaksinasjoner
 
@@ -332,7 +331,6 @@ Departementet kan i forskrift bestemme at kommunelegen også skal ha andre oppga
 Når kommunen har lagt smittevernoppgavene til et interkommunalt organ, jf. § 7-1 sjette ledd, kan kommunestyret delegere kommunelegens myndighet etter denne lov til en eller flere leger ansatt i dette organet.
 [usikker: LOV-2011-06-24-30]
 
-§ 7-3
 § 7-3. Det regionale helseforetakets ansvar
 Det regionale helseforetaket skal sørge for at befolkningen i helseregionen med hensyn til smittsom sykdom er sikret nødvendig spesialistundersøkelse, laboratorieundersøkelse, poliklinisk behandling og sykehusbehandling, forsvarlig isolering i sykehus, og annen spesialisthelsetjeneste.
 Det regionale helseforetaket skal utarbeide en plan om det regionale helseforetakets tiltak og tjenester for å forebygge smittsomme sykdommer eller motvirke at de blir overført.
@@ -358,21 +356,18 @@ I den enkelte sak skal smittevernnemnda være sammensatt av lederen pluss to med
 Folkehelseinstituttet er statens smitteverninstitutt. Folkehelseinstituttet skal overvåke den nasjonale epidemiologiske situasjonen og delta i overvåkingen av den internasjonale epidemiologiske situasjonen, utføre helseanalyser og drive forskning på smittevernområdet. Folkehelseinstituttet kan behandle helseopplysninger og andre personopplysninger som er nødvendig for å gjennomføre disse oppgavene.
 Folkehelseinstituttet skal gi smittevernfaglige råd og bistand til helsepersonell, kommuner, fylkeskommuner og statlige virksomheter i forbindelse med oppklaring og kontroll av utbrudd av smittsomme sykdommer.
 
-§ 7-10
+§ 7-10. Sosial- og helsedirektoratets oppgaver
 Helsedirektoratet skal, ved å utføre myndighetsoppgaver, medvirke til at befolkningens behov for tjenester og tiltak blir dekket i forbindelse med smittsomme sykdommer.
-Gjennom råd, veiledning, opplysning og vedtak etter loven skal Sosial- og helsedirektoratet medvirke til at befolkningens behov for tjenester og tiltak blir dekket i forbindelse med smittsomme sykdommer.
 Når det er nødvendig for å sikre et effektivt og forsvarlig smittevern, kan Sosial- og helsedirektoratet bestemme at kommuner, fylkeskommuner eller statlige institusjoner skal organisere eller utføre nærmere bestemte tjenester eller tiltak, samarbeide, eller følge nærmere bestemte retningslinjer.
 På tilsvarende måte som etter foregående ledd kan Sosial- og helsedirektoratet pålegge helsepersonell å følge nærmere bestemte faglige retningslinjer.
 
-§ 7-10 a
 § 7-10 a. Statens helsetilsyns oppgaver
 Statens helsetilsyn skal ha det overordnede tilsynet med at den kommunale, fylkeskommunale og statlige virksomheten er i samsvar med loven og med forskrift eller enkeltvedtak med hjemmel i loven.
-Kommuneloven kapittel 30 gjelder når det føres tilsyn med kommuner.
 Dersom virksomheten drives på en måte som er i strid med loven, forskriftene eller enkeltvedtak med hjemmel i loven, og dette kan ha skadelige følger for pasienter eller andre, eller på andre måter er uheldige eller uforsvarlige, kan Statens helsetilsyn gi pålegg om å rette forholdene.
+Kommuneloven kapittel 30 gjelder når det føres tilsyn med kommuner.
 
-§ 7-11
+§ 7-11. Forskrifter om organisering, samarbeid, oppgaver, utgiftsfordeling og smittevernberedskap
 Departementet kan i forskrift gi bestemmelser om samarbeid, og om hvilket ansvar og hvilke oppgaver kommuner, fylkeskommuner og regionale helseforetak skal ha etter denne loven, helse- og omsorgstjenesteloven og spesialisthelsetjenesteloven i forbindelse med smittsomme sykdommer.
-Departementet kan i forskrift gi bestemmelser om samarbeid, og om hvilket ansvar og hvilke oppgaver kommuner, fylkeskommuner og regionale helseforetak skal ha etter denne loven, kommunehelsetjenesteloven og lov om spesialisthelsetjenesten m.m. i forbindelse med smittsomme sykdommer.
 Departementet kan bestemme at lov 23. juni 2000 nr. 56 om helsemessig og sosial beredskap helt eller delvis skal gjelde på tilsvarende måte når det er påkrevd av hensyn til smittevernet, bl.a for å kunne pålegge kommuner, fylkeskommuner, regionale helseforetak og helsepersonell nødvendig smittevernberedskap. Departementet kan i forskrift fastsette nærmere bestemmelser om beredskap og beredskapsplaner i forbindelse med et alvorlig utbrudd av en allmennfarlig smittsom sykdom.
 
 § 7-12. Særlig fullmakt for Kongen

@@ -8,7 +8,7 @@ Endringslover: LOV-1992-07-17-99, LOV-1992-11-27-110, LOV-1993-01-08-20, LOV-199
 
 Lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse (tvangsfullbyrdelsesloven)
 
-IKKE FULLSTENDIG: 89 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 88 endringer er ikke satt inn:
   LOV-1992-07-17-99: Lov om frivillig og tvungen gjeldsordning for privatpersoner (gjeldsordningsloven). (listed as changed, but no change was read)
   LOV-1992-11-27-110: § 5-2 annet ledd nytt femte punktum skal lyde: (§ 5-2 has text between its ledd)
   LOV-1992-11-27-110: § 5-2 annet ledd nåværende femte punktum blir nytt sjette punktum. (§ 5-2 has text between its ledd)
@@ -46,7 +46,6 @@ IKKE FULLSTENDIG: 89 endringer er ikke satt inn:
   LOV-2002-07-05-64: Overskrift til kapittel 10 II skal lyde: (not understood)
   LOV-2002-07-05-64: § 15-9 fjerde ledd annet punktum skal lyde: (1 places, 2 texts)
   LOV-2003-06-06-39: § 11-14 nytt fjerde ledd skal lyde: (1 places, 2 texts)
-  LOV-2003-06-20-45: Lov om retting av feil m.m. i lovverket. (listed as changed, but no change was read)
   LOV-2004-06-25-53: § 7-3 annet ledd innledningen skal lyde: (an earlier change of § 7-3 was left out)
   LOV-2005-06-17-84: Lov om endringer i lov 25. juni 2004 nr. 53 om endringer i rettergangslovgivningen m.m. (organiseringen av den sivile rettspleie på grunnplanet). (listed as changed, but no change was read)
   LOV-2005-06-17-89: § 7-3 annet ledd annet punktum skal lyde: (an earlier change of § 7-3 was left out)
@@ -352,8 +351,7 @@ Om taushetsplikt for namsmannen og andre som utfører tjeneste eller arbeid for 
 § 2-7. Frister i saker for namsmannen
 Om beregning og avbrytelse av frister i saker for namsmannen gjelder domstolloven §§ 146 annet ledd, 148 og 149 tilsvarende. Om oppfriskning for oversittelse av frist for å klage til tingretten etter § 5-16 gjelder tvisteloven §§ 16-12 til 16-14 tilsvarende.
 
-§ 2-8
-Tingretten
+§ 2-8. Tingretten
 Tingretten behandler saker om tvangsfullbyrdelse og midlertidig sikring i sin rettskrets.
 Under retten hører de saker som loven legger til retten, klager over namsmannens avgjørelser og handlemåte etter § 5-16, og dessuten saker som retten av særlige grunner beslutter å overta fra namsmannen.
 
@@ -789,8 +787,7 @@ Dersom et utlegg er falt bort, plikter saksøkeren skriftlig å gi avkall på si
 Er det krav som er sikret ved utlegget, dekket eller opphørt på annen måte, eller er tvangsgrunnlaget opphevet, falt bort eller kjent ugyldig, skal namsmannen på begjæring treffe beslutning om opphevelse av utlegget. Viser det seg at utlegg er tatt i større omfang enn nødvendig, fordi saksøkte har betalt avdrag eller tvangsgrunnlaget er blitt begrenset, skal namsmannen på begjæring treffe beslutning om delvis opphevelse.
 Før namsmannen treffer beslutning etter første ledd, skal saksøkeren gis anledning til å uttale seg. Partene gis meddelelse om beslutningen. Beslutning om opphevelse eller delvis opphevelse av utlegg kan ikke gjennomføres før klagefristen etter § 5-16 er løpt ut. Klage har oppsettende virkning.
 
-§ 7-29
-Sletting av registreringer av «intet til utlegg»
+§ 7-29. Sletting av registreringer av «intet til utlegg»
 Bestemmelsene i §§ 7-27 og 7-28 om erklæring om bortfall og om beslutning om opphevelse av utlegg gjelder tilsvarende for registreringer i Løsøreregisteret av «intet til utlegg» etter § 7-25.
 Løsøreregisteret skal av eget tiltak slette registreringer av «intet til utlegg» tre år etter at utleggsforretningen ble holdt. Kongen kan gi regler om det nærmere tidspunktet for slettingen.
 [usikker: LOV-2005-06-17-89]
@@ -1351,7 +1348,7 @@ Når ingen flere bud blir gitt, skal auksjonsstyreren gjentatte ganger høyt og 
 § 11-50. Avslutning av auksjonsmøtet
 Er bindende bud gitt, skal auksjonsstyreren oppfordre partene, rettighetshaverne og byderne til å uttale seg om budene. Det skal opplyses at pengeheftelser faller bort i den utstrekning de ikke er dekket av budet. Auksjonsstyreren skal opplyse om at innvendinger kan komme for sent hvis de ikke blir satt fram i auksjonsmøtet og at grunnen for enhver innvending må oppgis.
 Saksøkeren skal deretter oppfordres til å begjære et eller flere av budene stadfestet. § 11-28 annet til fjerde ledd gjelder tilsvarende. I forhold til § 11-28 annet ledd første punktum skal av flere like bud det først avgitte anses som det høyeste med mindre budet svarer til en høyeste lovlig pris.
-Saksøkeren kan gjøre begjæringen om stadfestelse betinget av at byderen stiller sikkerhet for kjøpesummen. Underretning om at sikkerhet er stillet, må i tilfelle være kommet inn til namsretten innen en måned etter auksjonsdagen.
+Saksøkeren kan gjøre begjæringen om stadfestelse betinget av at byderen stiller sikkerhet for kjøpesummen. Underretning om at sikkerhet er stillet, må i tilfelle være kommet inn til tingretten innen en måned etter auksjonsdagen.
 Saksøkeren kan forbeholde seg en frist til å ta stilling til om bud vil bli begjært stadfestet. Begjæringen må i tilfelle være kommet inn til namsretten innen en måned etter auksjonsdagen. Forbeholder saksøkeren seg frist til å begjære stadfestelse, kan saksøkeren ikke gjøre begjæringen betinget av at byderen stiller sikkerhet.
 Er auksjonen holdt av namsmannen, skal sakens dokumenter og utskrift av auksjonsprotokollen straks sendes tilbake til namsretten etter at møtet er holdt. Vedlagt saksdokumentene skal følge et anslag over formuesgodets verdi. Saksdokumentene sendes ikke tilbake dersom det ikke er gitt bindende bud eller saksøkeren har erklært at ingen av budene vil bli begjært stadfestet, og det er uklart om saksøkeren vil kreve ny auksjon.
 
@@ -1426,7 +1423,6 @@ Kapittel 12. Tvangsdekning i adkomstdokument til leierett eller borett til husro
 
 I Begjæring om tvangssalg
 
-§ 12-1
 § 12-1. Innledning
 Den som har panterett i adkomstdokument til leierett til husrom, eller i en ideell del av et slikt formuesgode, kan begjære tvangssalg av pantet etter dette kapitlet når det foreligger tvangskraftig tvangsgrunnlag.
 
@@ -1437,7 +1433,6 @@ Grunnlag for tvangssalg etter dette kapitlet er foruten de alminnelige tvangsgru
   c) lovbestemt panterett som har rettsvern.
 For utlegg etter første ledd bokstav b som er stiftet av namsmyndighetene, kan salg begjæres uten forutgående varsel etter § 4-18, men ikke før to uker etter at underretning om utlegget ble sendt saksøkte. Dersom tvangsgrunnlaget for utlegget er et alminnelig tvangsgrunnlag, må dessuten dette grunnlaget ha blitt rettskraftig. Selv om vilkårene ikke er oppfylt, kan salg begjæres dersom fullbyrdelsen ellers ville bli vesentlig vanskeliggjort.
 
-§ 12-3
 § 12-3. Kompetent namsmyndighet
 Begjæring om tvangssalg settes fram for namsretten i den krets der husrommet er.
 [usikker: LOV-1993-01-08-20]
@@ -1606,8 +1601,7 @@ Arresten medfører at skyldneren mister retten til å råde over de arresterte f
 Arrest får rettsvern mot saksøktes rettslige disposisjoner etter reglene for utleggspant i panteloven. Om etablering av rettsvern m m gjelder § 7-20.
 Arrest i et formuesgode gir ikke arresthaveren rett til å kreve tvangsdekning. Dersom det er nødvendig for å forebygge vesentlig verdiforringelse, kan retten på arresthaverens begjæring ved kjennelse bestemme at arresthaveren skal gis adgang til å begjære tvangsdekning. For andel av utbytte som faller på arrestkravet gjelder §§ 8-19 tredje ledd og 11-36 tredje ledd.
 
-§ 14-12
-Særregler om arrest i luftfartøy
+§ 14-12. Særregler om arrest i luftfartøy
 Lov 20 juli 1893 nr 1 om Sjøfarten § 266e annet og tredje ledd gjelder tilsvarende ved arrest i luftfartøy. Dette gjelder likevel ikke dersom luftfartøyet er satt inn i regelmessig rute som er åpen for allmennheten, eller dersom luftfartøyet ellers nyttes til befordring av personer eller gods mot betaling når luftfartøyet er klart til avgang og arrestkravet ikke gjelder krav som er stiftet til gjennomføring av reisen.
 
 § 14-13. Etterfølgende muntlig forhandling
@@ -1717,10 +1711,9 @@ Midlertidig forføyning faller bort uten opphevelse:
 Fristene i første ledd bokstavene a og b kan på begjæring forlenges. § 15-11 tredje ledd gjelder tilsvarende. Forlengelse kan bare gis dersom begjæring kommer inn innen utløpet av fristen. Forlengelse kan etter samme regler gis på ny.
 Er midlertidig forføyning falt bort, plikter saksøkeren skriftlig å gi avkall på sin rett etter forføyningen. Saksøkte kan kreve at retten treffer avgjørelse om at forføyningen er falt bort. § 15-11 tredje ledd gjelder tilsvarende.
 
-§ 15-13
-Til sikring av immaterialrettigheter kan retten som midlertidig forføyning mot vareeieren, jf. tolloven § 1 nr. 3, beslutte at tollvesenet skal holde varer tilbake fra frigjøring, når innførsel eller utførsel av varene vil utgjøre et inngrep i en immaterialrettighet.
-Til sikring av immaterialrettigheter kan retten som midlertidig forføyning mot vareeieren, jf tolloven § 1 nr 3, beslutte at tollvesenet skal holde varer tilbake fra frigjøring, når innførsel av varen vil utgjøre et inngrep i en immaterialrettighet. Retten kan beslutte dette selv om vareeieren er ukjent. Forføyningen skal i så fall besluttes uten innkalling til muntlig forhandling, og det skal ikke fastsettes en frist for saksøkeren til å reise søksmål om kravet. Fra det tidspunkt tollvesenet holder varer tilbake i samsvar med forføyningen, får vareeieren stilling som saksøkt.
-For midlertidige forføyninger etter paragrafen her gjelder i tillegg til loven her reglene i tolloven § 41. § 15-9 gjelder ikke.
+§ 15-13. Særregler om midlertidige forføyninger til sikring av immaterialrettigheter
+Til sikring av immaterialrettigheter kan retten som midlertidig forføyning mot vareeieren, jf. tolloven § 1 nr. 3, beslutte at tollvesenet skal holde varer tilbake fra frigjøring, når innførsel eller utførsel av varene vil utgjøre et inngrep i en immaterialrettighet. Retten kan beslutte dette selv om vareeieren er ukjent. Forføyningen skal i så fall besluttes uten innkalling til muntlig forhandling, og det skal ikke fastsettes en frist for saksøkeren til å reise søksmål om kravet. Fra det tidspunkt tollvesenet holder varer tilbake i samsvar med forføyningen, får vareeieren stilling som saksøkt.
+For midlertidige forføyninger etter paragrafen her gjelder i tillegg til loven her reglene i tolloven § 39.
 
 § 15-14. Forholdet til andre regler m m
 Tvistemålsloven første del, unntatt kapittel 2, og annen del gjelder tilsvarende når ikke annet følger av kapitlet her. Om protokollasjon i rettsmøter gjelder samme regler som ved hovedforhandling i tvistemål. Før namsretten avsier en kjennelse, skal den så vidt mulig gi partene anledning til å uttale seg.

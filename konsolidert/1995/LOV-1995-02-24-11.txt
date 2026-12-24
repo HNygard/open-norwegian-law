@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-21-119, LOV-2003-08-29-90, LOV-2005-12-21-135, LOV-20
 
 Lov om lotterier m.v.
 
-IKKE FULLSTENDIG: 15 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2000-12-21-119: § 3 flyttes til kapittel I og skal lyde: Forskrifter (not understood)
   LOV-2003-08-29-90: § 3 annet ledd første punktum skal lyde: (no § 3)
   LOV-2003-08-29-90: Ny § 15 skal lyde: (there is a § 15 already)
@@ -16,12 +16,10 @@ IKKE FULLSTENDIG: 15 endringer er ikke satt inn:
   LOV-2007-12-21-131: Lovas tittel skal lyde: (not understood)
   LOV-2008-12-19-117: § 3 andre ledd andre punktum skal lyde: (no § 3)
   LOV-2008-12-19-117: I § 12 (tre steder) og § 13 (to steder) endres uttrykket «kontrollmyndigheten» til «lotterimyndigheten». (not understood)
-  LOV-2009-06-19-74: § 17 første ledd annet og tredje punktum oppheves. (§ 17 ledd 1 has no punktum 2)
-  LOV-2009-06-19-74: § 17 første ledd annet og tredje punktum oppheves. (§ 17 ledd 1 has no punktum 2)
-  LOV-2015-06-19-65: § 17 første ledd annet og tredje punktum oppheves. (an earlier change of § 17 was left out)
-  LOV-2015-06-19-65: § 17 første ledd annet og tredje punktum oppheves. (an earlier change of § 17 was left out)
-  LOV-2015-06-19-65: § 17 tredje ledd oppheves. Nåværende fjerde ledd blir tredje ledd. (an earlier change of § 17 was left out)
-  LOV-2015-06-19-65: § 17 tredje ledd oppheves. Nåværende fjerde ledd blir tredje ledd. (an earlier change of § 17 was left out)
+  LOV-2015-06-19-65: § 17 første ledd annet og tredje punktum oppheves. (§ 17 ledd 1 has no punktum 2)
+  LOV-2015-06-19-65: § 17 første ledd annet og tredje punktum oppheves. (§ 17 ledd 1 has no punktum 2)
+  LOV-2015-06-19-65: § 17 tredje ledd oppheves. Nåværende fjerde ledd blir tredje ledd. (§ 17 has no ledd 4)
+  LOV-2015-06-19-65: § 17 tredje ledd oppheves. Nåværende fjerde ledd blir tredje ledd. (§ 17 has no ledd 4)
   LOV-2020-05-20-42: § 12 fjerde ledd oppheves. (an earlier change of § 12 was left out)
   LOV-2022-03-18-12: Lov om pengespill (pengespilloven) (listed as changed, but no change was read)
 
@@ -182,12 +180,11 @@ Dersom en overtredelse av § 16 medfører en risiko for alvorlig skade på forbr
 Ved vurderingen av om pålegg skal gis, skal det blant annet tas hensyn til informasjons- og ytringsfriheten, forbrukernes interesser, saksøktes interesser samt mulighetene for mindre inngripende tiltak.
 Markedsføringsloven §§ 43 a til 43 c gjelder tilsvarende.
 
-§ 17
-Straff
+§ 17. Straff
+Den som forsettlig eller uaktsomt overtrer bestemmelser i loven her eller bestemmelser eller vilkår i medhold av denne loven, straffes med bøter eller fengsel inntil ett år.
 Grov overtredelse straffes med bøter eller fengsel inntil tre år. Ved avgjørelsen av om overtredelsen skal regnes som grov, skal det særlig legges vekt på om handlingen gjelder et betydelig beløp, er rettet mot barn eller av andre grunner må anses som særlig skadelig. Ved overtredelse av forskrift etter § 3 første ledd bokstav i og ved overtredelse av § 16 første og annet ledd skal forholdet alltid anses som grovt.
-Overtredelse som nevnt i første ledd er forseelse. Overtredelse som nevnt i andre ledd er forbrytelse.
 Ved overtredelse av § 4 f gjelder regnskapsloven § 8-5.
-[usikker: LOV-2009-06-19-74, LOV-2015-06-19-65]
+[usikker: LOV-2015-06-19-65]
 
 § 18. Lovens ikrafttreden
 Loven trer i kraft fra den tid Kongen bestemmer. Fra samme tid oppheves lov av 12. mai 1939 nr. 3 om lotterier m.v. Kongen kan fastsette overgangsbestemmelser.

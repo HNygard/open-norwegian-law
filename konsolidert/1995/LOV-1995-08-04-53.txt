@@ -8,10 +8,8 @@ Endringslover: LOV-1999-07-16-65, LOV-1999-07-16-67, LOV-2000-02-25-12, LOV-2001
 
 Lov om politiet (politiloven).
 
-IKKE FULLSTENDIG: 78 endringer er ikke satt inn:
-  LOV-2001-06-15-54: § 19 tredje ledd første og annet punktum skal lyde: (§ 19 ledd 3 has no punktum 2)
-  LOV-2001-06-15-54: § 19 tredje ledd første og annet punktum skal lyde: (§ 19 ledd 3 has no punktum 2)
-  LOV-2002-06-28-54: § 17 b første ledd nr. 5 første punktum skal lyde: (§ 17b ledd 1 has no nr 5)
+IKKE FULLSTENDIG: 76 endringer er ikke satt inn:
+  LOV-2002-06-28-54: § 17 b første ledd nr. 5 første punktum skal lyde: (a list in the middle of § 17b ledd 1 nr 5)
   LOV-2002-12-20-107: Nytt kapittel II a skal lyde: (not a place in a §)
   LOV-2003-07-04-74: § 14 første ledd nr. 1 nytt annet punktum skal lyde: (1 places, 5 texts)
   LOV-2004-07-02-60: § 9 nytt fjerde, femte, sjette ledd og syvende ledd skal lyde: (§ 9 has no ledd 7)
@@ -20,11 +18,11 @@ IKKE FULLSTENDIG: 78 endringer er ikke satt inn:
   LOV-2004-07-02-60: § 9 nytt fjerde, femte, sjette ledd og syvende ledd skal lyde: (§ 9 has no ledd 7)
   LOV-2004-07-02-60: Nåværende femte ledd blir nytt åttende ledd. (§ 9 has no ledd 7)
   LOV-2004-07-02-60: Nytt kapittel III A skal lyde: (the chapter's text does not start with its heading)
-  LOV-2004-07-02-60: § 19 annet til sjette ledd skal lyde: (an earlier change of § 19 was left out)
-  LOV-2004-07-02-60: § 19 annet til sjette ledd skal lyde: (an earlier change of § 19 was left out)
-  LOV-2004-07-02-60: § 19 annet til sjette ledd skal lyde: (an earlier change of § 19 was left out)
-  LOV-2004-07-02-60: § 19 annet til sjette ledd skal lyde: (an earlier change of § 19 was left out)
-  LOV-2004-07-02-60: § 19 annet til sjette ledd skal lyde: (an earlier change of § 19 was left out)
+  LOV-2004-07-02-60: § 19 annet til sjette ledd skal lyde: (§ 19 has no ledd 6)
+  LOV-2004-07-02-60: § 19 annet til sjette ledd skal lyde: (§ 19 has no ledd 6)
+  LOV-2004-07-02-60: § 19 annet til sjette ledd skal lyde: (§ 19 has no ledd 6)
+  LOV-2004-07-02-60: § 19 annet til sjette ledd skal lyde: (§ 19 has no ledd 6)
+  LOV-2004-07-02-60: § 19 annet til sjette ledd skal lyde: (§ 19 has no ledd 6)
   LOV-2005-06-17-84: Lov om endringer i lov 25. juni 2004 nr. 53 om endringer i rettergangslovgivningen m.m. (organiseringen av den sivile rettspleie på grunnplanet). (listed as changed, but no change was read)
   LOV-2005-06-17-87: Nytt kapittel III A skal lyde: (the chapter's text does not start with its heading)
   LOV-2005-12-21-130: Overskriften til kapittel III A, plassert umiddelbart foran § 17a, skal lyde: (not understood)
@@ -236,10 +234,9 @@ Kommunale vedtekter som nevnt i første ledd håndheves av politiet. Unnlater no
 
 Kapittel III. Politiets organisasjon
 
-§ 15
 § 15. Politiets sentrale ledelse
+Politiet er et rikspoliti som ledes av det departement Kongen bestemmer. Departementets myndighet etter loven her kan legges til Politidirektoratet. Departementet bestemmer hvilken myndighet og hvilke oppgaver som skal legges til Politidirektoratet.
 Politidirektoratet ledes av politidirektøren.
-Politidirektoratet ledes av direktøren for Politidirektoratet.
 
 § 16
 Riket inndeles i politidistrikter med en politimester som sjef for hvert distrikt. Inndelingen fastsettes av Kongen. Kongen fastsetter også hvordan distriktsinndelingen skal være for den norske del av kontinentalsokkelen og områder utenfor sjøterritoriet som norsk rett får anvendelse på.
@@ -260,7 +257,6 @@ Politiets sikkerhetstjeneste skal utarbeide analyser og etterretningsvurderinger
 [usikker: LOV-2005-12-21-130]
 
 § 17 b. Oppgavene til Politiets sikkerhetstjeneste som politiorgan
-§ 17 b. Oppgavene til Politiets sikkerhetstjeneste
 Politiets sikkerhetstjeneste skal forebygge og etterforske
   1) overtredelser av straffeloven kapitlene 8 og 9, lov om forsvarshemmeligheter og sikkerhetsloven,
   2) ulovlig etterretningsvirksomhet,
@@ -271,7 +267,6 @@ Politiets sikkerhetstjeneste kan etter anmodning bistå det øvrige politi i sak
 Departementet kan bestemme at Politiets sikkerhetstjeneste skal tillegges et ansvar i saker som gjelder organisert kriminalitet, forbrytelser mot menneskeheten, folkemord og grove krigsforbrytelser.
 [usikker: LOV-2002-06-28-54, LOV-2009-06-19-74, LOV-2015-06-19-65, LOV-2016-06-17-52, LOV-2021-04-16-18]
 
-§ 17 c
 § 17 c. Særlige oppgaver for den sentrale enhet i Politiets sikkerhetstjeneste
 Den sentrale enhet i Politiets sikkerhetstjeneste skal
   1) utarbeide trusselvurderinger til bruk for politiske myndigheter,
@@ -286,23 +281,21 @@ Politiet kan kreve fremleggelse av uttømmende og utvidet politiattest, jf. poli
 Departementet fastsetter krav for ansettelse i stillinger tillagt alminnelig politimyndighet.
 
 § 19. Ansettelse mv.
-§ 19. Tilsetting
 Direktøren for Politidirektoratet beskikkes av Kongen på åremål for et tidsrom av inntil 6 år om gangen med mulighet for forlengelse i ytterligere en periode på 3 år.
 Politimestre, visepolitimestre og sjefene for Kriminalpolitisentralen og Utrykningspolitiet utnevnes som embetsmenn.
-Sjefen for Politiets overvåkingstjeneste beskikkes av Kongen på åremål for inntil 6 år om gangen. Den som beskikkes som overvåkingssjef, kan uten oppsigelsesfrist sies opp av Kongen og har i såfall krav på lønn i inntil 6 måneder. Dette lønnskravet faller bort i den utstrekning vedkommende får utbetalt lønn i annen statsstilling.
+Sjefen for Politiets sikkerhetstjeneste beskikkes av Kongen på åremål for inntil 6 år om gangen. Den som beskikkes som sjef for Politiets sikkerhetstjeneste kan uten oppsigelsesfrist sies opp av Kongen og har i så fall krav på lønn i inntil 6 måneder. Dette lønnskravet faller bort i den utstrekning vedkommende får utbetalt lønn i annen statsstilling.
 Kongen kan bestemme at andre sjefer for politiets sentrale særorganer og politimestre ansettes på åremål. Kongen kan fastsette nærmere bestemmelser om åremålets varighet, fornyelse og opphør.
 For andre stillingskategorier i politi- og lensmannsetaten fastsetter departementet tilsettingsmåten.
-[usikker: LOV-2001-06-15-54, LOV-2004-07-02-60, LOV-2009-04-24-21, LOV-2016-06-10-22, LOV-2021-06-18-123]
+[usikker: LOV-2004-07-02-60, LOV-2009-04-24-21, LOV-2016-06-10-22, LOV-2021-06-18-123]
 
-§ 20
-Politidirektøren, embetsmenn og tjenestemenn med politigrader har politimyndighet i hele riket i kraft av sin stilling. Tildeling av politimyndighet og legitimasjon
-Direktøren for Politidirektoratet, embetsmenn og tjenestemenn med politigrader, lensmenn, lensmannsfullmektiger og lensmannsbetjenter har politimyndighet i hele riket i kraft av sin stilling. Departementet kan gjøre unntak for bestemte stillinger.
+§ 20. Tildeling av politimyndighet og legitimasjon
+Politidirektøren, embetsmenn og tjenestemenn med politigrader har politimyndighet i hele riket i kraft av sin stilling. Departementet kan gjøre unntak for bestemte stillinger.
 Departementet bestemmer hvilke andre ledere og tilsatte i Politidirektoratet og sjefer for politiets særorganer som har politimyndighet, og gir bestemmelse om tildeling av politimyndighet til studenter ved Politihøgskolen, tjenestemenn i reinpolitiet og personell i politireserven.
-Kongen kan bestemme at militært personell fra Forsvaret kan tildeles begrenset politimyndighet ved utøvelse av grenseoppsyn på landegrensen mellom Norge og Russland. Kongen gir nærmere bestemmelser om politimyndigheten.
 Politimyndighet kan unntaksvis gis til andre. Politimyndigheten skal i slike tilfeller i alminnelighet være begrenset i tid eller til nærmere bestemte saker eller funksjoner. Departementet gir nærmere bestemmelse om tildeling og anvendelsen av begrenset politimyndighet. Departementet gir også nærmere bestemmelser om adgang for tilsatte i politiet til å utføre særskilte oppdrag med begrenset politimyndighet.
+Kongen kan bestemme at militært personell fra Forsvaret kan tildeles begrenset politimyndighet ved utøvelse av grenseoppsyn på landegrensen mellom Norge og Russland. Kongen gir nærmere bestemmelser om politimyndigheten.
 Den som har politimyndighet, skal under utøvelse av myndigheten ha politilegitimasjon med seg. Begrensninger i politimyndigheten skal fremgå av legitimasjonen. Tjenestemannen plikter, så langt tjenesteforholdene på stedet tillater, å oppgi navn og grad eller stilling når dette forlanges av den som tjenestehandlingen direkte angår. Den som ikke er i politiuniform, skal på forlangende fremvise politilegitimasjon såfremt han ikke er kjent av den som forlanger det.
-Personer som tildeles begrenset politimyndighet etter tredje og fjerde ledd, skal fremlegge uttømmende og utvidet politiattest, jf. politiregisterloven § 41. Dersom situasjonen som begrunner tildeling av begrenset politimyndighet ikke tillater slik fremleggelse, kan godkjent sikkerhetsklarering tre i stedet for fremleggelse av uttømmende og utvidet politiattest.
 Kongen kan gi nærmere regler om uniform og politilegitimasjon.
+Personer som tildeles begrenset politimyndighet etter tredje og fjerde ledd, skal fremlegge uttømmende og utvidet politiattest, jf. politiregisterloven § 41. Dersom situasjonen som begrunner tildeling av begrenset politimyndighet ikke tillater slik fremleggelse, kan godkjent sikkerhetsklarering tre i stedet for fremleggelse av uttømmende og utvidet politiattest.
 [usikker: LOV-2015-09-04-86, LOV-2018-04-20-8, LOV-2021-06-18-123]
 
 § 20 a. Utenlandske polititjenestepersoner
@@ -311,9 +304,8 @@ Det kan unntaksvis gis politimyndighet til utenlandsk tjenestemann. § 20 tredje
 Utenlandsk tjenestemann som nevnt i første ledd, er å anse som offentlig tjenestemann i forhold til straffelovens bestemmelser.
 Kongen kan gi nærmere regler om vilkår for og gjennomføringen av internasjonalt samarbeid som nevnt i første ledd, herunder særlig om vilkårene for adgangen til å fortsette observasjon og forfølgelse som nevnt i første ledd annet punktum.
 
-§ 21
+§ 21. Tjenesteområdet for politiets personale
 Embetsmenn utnevnes og polititjenestepersoner ansettes i alminnelighet for å gjøre tjeneste i et politidistrikt eller i et av politiets særorganer. De er forpliktet til i det enkelte tilfelle å gjøre tjeneste uten hensyn til distriktsgrenser.
-Embetsmenn utnevnes og polititjenestemenn tilsettes i alminnelighet for å gjøre tjeneste i et politidistrikt eller i et av politiets særorganer. De er forpliktet til i det enkelte tilfelle å gjøre tjeneste uten hensyn til distriktsgrenser.
 Embets- og tjenestemenn i politi- og lensmannsetaten kan beordres til midlertidig å gjøre tjeneste i annet distrikt, i et av politiets særorganer, i departementet, i Politidirektoratet eller til å tjenestegjøre uten hensyn til distriktsgrenser, samt til å gjennomgå kurs ved Politihøgskolen eller annen utdanning for polititjenesten. På samme måte kan embets- og tjenestemenn i Politidirektoratet beordres til midlertidig tjeneste i et politidistrikt, i et særorgan eller i departementet.
 Når det bestemmes i medhold av § 16 at visse politigjøremål eller en bestemt politiaksjon skal utføres under felles ledelse for flere politidistrikter, kan departementet pålegge embets- og tjenestemenn i politi- og lensmannsetaten å utføre den felles ledelse eller andre oppgaver knyttet til oppdraget.
 Bestemmelsene i denne paragrafen gjelder ikke for personell uten politimyndighet, hvis ikke bestemmelsene uttrykkelig er gjort gjeldende i ansettelsesvilkårene.
@@ -342,8 +334,7 @@ Taushetsplikten gjelder for enhver som utfører tjeneste eller arbeid for politi
 Forvaltningsloven § 13 a nr. 1 gjelder ikke for opplysninger som kan skade politiets arbeid med å forebygge eller avdekke lovbrudd eller opprettholde ro og orden dersom de blir gjort kjent.
 Taushetsplikt etter forvaltningsloven § 13 er ikke til hinder for at opplysninger fra politiets forvaltningsvirksomhet og sivile gjøremål gjøres kjent for andre tjenestemenn i politiet og påtalemyndigheten i den utstrekning tjenestemessige behov tilsier det, med mindre formålet med behandlingen av opplysningene er begrenset i lov eller i forskrift gitt i medhold av lov.
 
-§ 24 a
-§ 24a. Politidirektoratets personale
+§ 24 a. Politidirektoratets personale
 Denne lovs bestemmelser om statsborgerskap, vandel, bierverv og taushetsplikt kommer tilsvarende til anvendelse på alle embets- og tjenestemenn i Politidirektoratet.
 
 Kapittel V. Forskjellige bestemmelser

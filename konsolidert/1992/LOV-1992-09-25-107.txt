@@ -10,7 +10,7 @@ Lov om kommuner og fylkeskommuner (kommuneloven).
 
 OPPHEVET ved LOV-2018-06-22-83
 
-IKKE FULLSTENDIG: 101 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 100 endringer er ikke satt inn:
   LOV-1993-01-08-20: § 62 nytt nr. 5 skal lyde: (1 places, no text)
   LOV-1997-01-10-8: § 3 nytt nr. 5 skal lyde: (§ 3 has 2 lists)
   LOV-1997-01-10-8: § 9 nr. 1 fjerde og nytt femte punktum skal lyde: (§ 9 has 3 lists)
@@ -48,7 +48,6 @@ IKKE FULLSTENDIG: 101 endringer er ikke satt inn:
   LOV-2002-06-28-57: Lov om valg til fylkesting og kommunestyrer (valgloven). (listed as changed, but no change was read)
   LOV-2003-01-10-4: § 14 nr. 1 bokstav b skal lyde: (an earlier change of § 14 was left out)
   LOV-2003-01-10-4: § 14 nr. 1 bokstav c andre punktum skal lyde: (an earlier change of § 14 was left out)
-  LOV-2003-06-20-45: Lov om retting av feil m.m. i lovverket. (listed as changed, but no change was read)
   LOV-2003-06-20-46: Lov om endringer i lov 28. juni 2002 nr. 57 om valg til fylkesting og kommunestyrer (valgloven). (listed as changed, but no change was read)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-12-113: Overskriften til kapittel 12 skal lyde: (no chapter 12)
@@ -315,7 +314,7 @@ Kapittel 4. Kommunens og fylkeskommunens administrasjon
   4) Kommunalt og fylkeskommunalt folkevalgt organ kan gi administrasjonssjefen myndighet til å treffe vedtak i enkeltsaker eller typer av saker som ikke er av prinsipiell betydning, hvis ikke kommunestyret eller fylkestinget har bestemt noe annet.
 
 § 24. Kommunale og fylkeskommunale stillinger
-  1) Kommunestyret og fylkestinget kan tildele formannskapet eller fylkesutvalget, kommunerådet eller fylkesrådet, utvalg, styre eller administrasjonssjefen myndighet til å opprette og nedlegge stillinger og til å treffe avgjørelse i personalsaker.
+  1) Kommunestyret og fylkestinget kan tildele formannskapet eller fylkesutvalget, kommunerådet eller fylkesrådet, utvalg, styre for institusjon eller administrasjonssjefen myndighet til å opprette og nedlegge stillinger og til å treffe avgjørelser i personalsaker.
   2) Det skal i alle kommuner og fylkeskommuner ansettes en regnskapskyndig person med faglig ansvar for regnskapet.
   3) Kommunestyret og fylkestinget kan selv bestemme at ledende administrative stillinger skal besettes på åremål. Slikt åremål skal være på minst seks år.
   4) Kommunestyret og fylkestinget kan opprette eller slutte seg til en pensjonsordning for kommunale eller fylkeskommunalt ansatte. Kongen kan i forskrift fastsette nærmere bestemmelser om slike pensjonsordninger.
@@ -424,13 +423,13 @@ Bestemmelsen i nr. 1 og 2 gjelder tilsvarende for vertskommunesamarbeid mellom f
 
 Kapittel 6. Saksbehandlingsregler i folkevalgte organer
 
-§ 29
-  1) Bestemmelsene i dette kapitlet gjelder for kommunestyre, fylkesting, formannskap, fylkesutvalg, faste utvalg, kommunestyrekomiteer, fylkestingskomiteer, kommunedelsutvalg, kommuneråd og fylkesråd samt kommunale eller fylkeskommunale nemnder opprettet i medhold av andre lover.
-  2) Bestemmelsene gjelder også for kontrollutvalg, dersom ikke annet fremgår av § 77.
-  3) Bestemmelsene gjelder også for andre folkevalgte organer, så langt kommunestyret, fylkestinget eller oppnevningsorganet ikke bestemmer noe annet. Det kan likevel ikke gjøres unntak fra §§ 36 til 38 a.
-  4) Bestemmelsene gjelder ikke for kommunale eller fylkeskommunale foretak, jf. kapittel 11. Bestemmelsene i § 30 nr. 4, §§ 31, 31 a, og § 32 nr. 3 og §§ 36 til 38 a kommer likevel til anvendelse.
-  5) Bestemmelsene gjelder ikke for virksomhet etablert i medhold av lov om interkommunale selskaper.
-  6) Bestemmelsene i §§ 36 til 38 a gjelder ikke for kommunestyrekomiteer og fylkestingskomiteer.
+§ 29. Bestemmelsenes anvendelsesområde
+Bestemmelsene i dette kapitlet gjelder for kommunestyre, fylkesting, formannskap, fylkesutvalg, faste utvalg, kommunestyrekomiteer, fylkestingskomiteer, kommunedelsutvalg, kommuneråd og fylkesråd samt kommunale eller fylkeskommunale nemnder opprettet i medhold av andre lover.
+Bestemmelsene gjelder også for kontrollutvalg, dersom ikke annet fremgår av § 77.
+Bestemmelsene gjelder også for andre folkevalgte organer, så langt kommunestyret, fylkestinget eller oppnevningsorganet ikke bestemmer noe annet. Det kan likevel ikke gjøres unntak fra §§ 36 til 38 a.
+Bestemmelsene gjelder ikke for kommunale eller fylkeskommunale foretak, jf. kapittel 11. Bestemmelsene i § 30 nr. 4, §§ 31, 31 a, og § 32 nr. 3 og §§ 36 til 38 a kommer likevel til anvendelse.
+Bestemmelsene gjelder ikke for virksomhet etablert i medhold av lov om interkommunale selskaper.
+Bestemmelsene i §§ 36 til 38 a gjelder ikke for kommunestyrekomiteer og fylkestingskomiteer.
 
 § 30. Møteprinsippet. Møtebok
   1) Folkevalgte organer treffer sine vedtak i møte.

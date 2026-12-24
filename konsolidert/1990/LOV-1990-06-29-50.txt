@@ -8,7 +8,7 @@ Endringslover: LOV-1991-07-20-66, LOV-1992-06-26-86, LOV-1992-11-27-119, LOV-199
 
 Om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven)
 
-IKKE FULLSTENDIG: 72 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 66 endringer er ikke satt inn:
   LOV-1993-06-11-98: § 6-2 første ledd første og annet punktum skal lyde: (a move in § 6-2 was not understood)
   LOV-1993-06-11-98: § 6-2 første ledd første og annet punktum skal lyde: (a move in § 6-2 was not understood)
   LOV-1993-06-11-98: Nåværende første ledd annet og tredje punktum blir nytt annet ledd. Nåværende annet og tredje ledd blir nytt tredje og fjerde ledd. (not understood)
@@ -43,8 +43,6 @@ IKKE FULLSTENDIG: 72 endringer er ikke satt inn:
   LOV-2013-01-11-3: § 10-7 annet ledd annet til fjerde punktum oppheves. (an earlier change of § 10-7 was left out)
   LOV-2013-01-11-3: § 10-7 annet ledd annet til fjerde punktum oppheves. (an earlier change of § 10-7 was left out)
   LOV-2013-01-11-3: § 10-7 annet ledd annet til fjerde punktum oppheves. (an earlier change of § 10-7 was left out)
-  LOV-2013-01-11-5: § 2-1 tredje ledd annet punktum og nytt tredje punktum skal lyde: (§ 2-1 ledd 3 has no punktum 2)
-  LOV-2013-01-11-5: § 2-1 tredje ledd annet punktum og nytt tredje punktum skal lyde: (§ 2-1 ledd 3 has no punktum 2)
   LOV-2013-06-14-53: § 10-3 sjette ledd oppheves. (an earlier change of § 10-3 was left out)
   LOV-2013-06-14-53: § 10-7 første ledd nr. 1 skal lyde: (an earlier change of § 10-7 was left out)
   LOV-2014-06-20-56: § 10-7 nytt tredje ledd og fjerde ledd skal lyde: (an earlier change of § 10-7 was left out)
@@ -65,13 +63,9 @@ IKKE FULLSTENDIG: 72 endringer er ikke satt inn:
   LOV-2024-06-14-32: Nytt kapittel 4 A skal lyde: (there is a § 4 A already)
   LOV-2024-06-14-32: Nåværende § 10-2 annet ledd blir nytt fjerde ledd. (ledd 2 became 2, not 4)
   LOV-2024-06-14-32: § 10-2 annet og nytt tredje ledd skal lyde: (2 places, 3 texts)
-  LOV-2025-06-20-46: Nåværende § 2-1 blir § 2-2. Femte til syvende ledd skal lyde: (an earlier change of § 2-1 was left out)
-  LOV-2025-06-20-46: Nåværende § 2-1 blir § 2-2. Femte til syvende ledd skal lyde: (an earlier change of § 2-1 was left out)
-  LOV-2025-06-20-46: Nåværende § 2-1 blir § 2-2. Femte til syvende ledd skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2025-06-20-46: § 10-2 første ledd skal lyde: (an earlier change of § 10-2 was left out)
   LOV-2025-06-20-46: § 10-7 første og annet ledd skal lyde: (an earlier change of § 10-7 was left out)
   LOV-2025-06-20-46: § 10-7 første og annet ledd skal lyde: (an earlier change of § 10-7 was left out)
-  LOV-2026-06-19-37: § 2-2 åttende ledd oppheves. (an earlier change of § 2-2 was left out)
   LOV-2026-06-19-38: § 7-2 overskriften skal lyde: (no § 7-2)
   LOV-2026-06-19-38: § 7-2 første og annet ledd skal lyde: (no § 7-2)
   LOV-2026-06-19-38: § 7-2 første og annet ledd skal lyde: (no § 7-2)
@@ -103,7 +97,6 @@ Loven gjelder ikke erverv av eiendomsrett eller bruksrett til vannfall og regule
 Departementet fastsetter hvor stor ytelse eller hvor mange abonnenter et fjernvarmeanlegg skal ha for at loven kommer til anvendelse. Anlegg som unntas fra loven kan pålegges å knytte seg til andre anlegg etter bestemmelsene i § 5-3.
 Kongen kan bestemme at deler av loven skal gjøres gjeldende for Svalbard.
 
-§ 1-2
 § 1-2. (Formål)
 Loven skal sikre at produksjon, omforming, overføring, omsetning, fordeling og bruk av energi foregår på en samfunnsmessig rasjonell måte, herunder skal det tas hensyn til allmenne og private interesser som blir berørt.
 
@@ -140,19 +133,15 @@ Konsesjonsmyndigheten kan ved enkeltvedtak avslutte behandlingen av en melding m
   c) tiltaket helt eller delvis er planlagt plassert i et område hvor det er særlig fare for naturskade
   d) tiltaket vil medføre vesentlige ulemper for miljø eller annen arealbruk som klart overstiger nytten ved tiltaket.
 Hvis forslagsstilleren ikke har søkt om konsesjon innen to år etter at utredningsprogrammet er fastsatt, må tiltaket meldes på nytt før det kan søkes om konsesjon. Konsesjonsmyndigheten kan forlenge fristen etter søknad.
-[usikker: LOV-2025-06-20-46]
 
-§ 2-2
-§ 2-1. (Søknad)
+§ 2-2. (Søknad)
+Søknad etter denne lov sendes konsesjonsmyndigheten.
 For søknader som omfattes av plan- og bygningsloven kapittel 14 skal konsekvensutredninger vedlegges søknaden.
-For søknader som omfattes av plan- og bygningsloven av 14. juni 1985 nr. 77 kapittel VII-a skal konsekvensutredninger vedlegges søknaden.
+Søknaden skal gi de opplysninger som er nødvendig for å vurdere om tillatelse bør gis og hvilke vilkår som skal settes. Departementet kan fastsette hvilke opplysninger eller undersøkelser søkeren må sørge for, herunder krav om gjennomføring av ekstern kvalitetssikring. Kreves gjennomføring av ekstern kvalitetssikring, skal departementet avgi en uttalelse om behov og konseptvalg før prosjektet kan meldes og omsøkes.
 Samtidig med søknad om kraftverksutbygging etter vassdragslovgivningen skal det som regel innsendes søknad om bygging av anlegg for produksjon, omforming og overføring av elektrisk energi.
-Samtidig med søknad om kraftverksutbygging etter vassdragslovgivningen skal det som regel innsendes søknad om bygging av anlegg for produksjon, omforming og overføring av elektrisk kraft.
-Søknad som tilfredsstiller kravene etter denne paragrafen skal legges ut i Norges vassdrags- og energidirektorat og i berørte kommuner eller annet høvelig sted i distriktet til gjennomsyn. Ved utleggelse fastsettes frist for å avgi uttalelse til konsesjonsmyndigheten. Utleggelse kan unnlates når det finnes ubetenkelig.
-Kunngjøring av søknaden, en kort beskrivelse av planene, opplysninger om hvor søknaden er utlagt og fristen for å gi uttalelse skal rykkes inn i Norsk lysingsblad og i en eller flere aviser alminnelig lest i distriktet. Søkeren betaler utgiftene ved utleggelse og kunngjøring. Reglene om innsigelse i plan- og bygningsloven §§ 5-4 til 5-6 gjelder så langt de passer ved behandling av søknader om konsesjon etter § 3-1 i denne lov. De samme organer som gis innsigelsesrett etter plan- og bygningsloven, gis også klagerett på konsesjonsvedtaket etter reglene i forvaltningsloven kapittel VI. Departementet gir nærmere forskrifter om bruk av innsigelse i konsesjonssaker etter denne lov. Kunngjøring kan unnlates når det finnes ubetenkelig.
-Offentlige organer og andre som tiltaket direkte gjelder, skal få søknaden tilsendt til uttalelse. Ved utsendelse fastsettes en frist for å avgi uttalelse til konsesjonsmyndigheten. Høring kan unnlates når det finnes ubetenkelig.
-Behandlingen av en søknad etter denne lov kan utsettes i påvente av en energiplan etter § 7-1.
-[usikker: LOV-2013-01-11-5, LOV-2026-06-19-37]
+En søknad som tilfredsstiller gjeldende krav, skal tilgjengeliggjøres på konsesjonsmyndighetens nettsted, kunngjøres i en eller flere aviser alminnelig lest i distriktet og sendes på høring. Offentlige organer som berøres av tiltaket, og andre som tiltaket direkte gjelder, skal få søknaden tilsendt i forbindelse med høringen. Det skal fastsettes en frist for å avgi uttalelse til konsesjonsmyndigheten. Søkeren skal betale utgiftene ved kunngjøringen og høringen. Kunngjøring og høring kan unnlates når det er klart at søknaden vil bli avslått, eller det av andre grunner finnes unødvendig.
+Reglene om innsigelse i plan- og bygningsloven §§ 5-4 til 5-6 gjelder så langt de passer ved behandling av søknader etter § 3-1 og § 10-4 annet ledd. De samme organene som har innsigelsesrett etter plan- og bygningsloven, har også klagerett på konsesjonsvedtaket etter reglene i forvaltningsloven kapittel VI. Departementet kan gi forskrift om bruk av innsigelse i konsesjonssaker etter loven her.
+Behandlingen av en søknad etter denne loven kan utsettes i påvente av en energiutredning etter forskrift fastsatt i medhold av § 7-1.
 
 § 2-3. (Mangelfull melding eller søknad)
 Har en melding etter § 2-1 eller søknad etter § 2-2 feil eller mangler som kan rettes, skal konsesjonsmyndigheten sette en frist for retting og gi nødvendig veiledning med opplysninger om følgene av at retting ikke foretas innen fristen.
@@ -191,10 +180,9 @@ En konsesjon etter § 3-1 bortfaller hvis arbeidet ikke er satt i gang innen fem
 Fristenes lengde kan fravikes i konsesjonen. Fristene kan etter søknad forlenges av konsesjonsmyndigheten med inntil to år av gangen. Beslutning om fristutsettelse treffes ved enkeltvedtak.
 I fristene etter første og annet ledd medregnes ikke den tid som på grunn av ekstraordinære forhold (force majeure) har vært umulig å utnytte.
 
-§ 3-2
+§ 3-2. (Områdekonsesjon)
 Innen et område kan konsesjon gis for bygging, eierskap og drift av anlegg for fordeling av elektrisk energi mellom spenningsnivåer som fastsettes av departementet.
 Konsesjoner etter første ledd omfatter også nødvendige nettanlegg som etableres for å oppfylle plikten etter § 3-4 a annet ledd.
-Innen et område kan konsesjon gis for bygging og drift av anlegg for fordeling av elektrisk energi med spenning opp til et nivå som fastsettes av departementet.
 
 § 3-3. (Områdekonsesjonærens leveringsplikt)
 Den som gis områdekonsesjon etter § 3-2, skal levere elektrisk energi til alle kunder innenfor det geografiske området konsesjonen gjelder for. Områdekonsesjonæren har plikt til å tilknytte nye anlegg for uttak av elektrisk energi og om nødvendig investere i nettanlegg innenfor det geografiske området konsesjonen gjelder for. Den samme plikten gjelder ved forbruksøkninger som medfører behov for investeringer i nett. Plikten til å foreta nødvendige investeringer i nettanlegg etter annet og tredje punktum gjelder også anleggskonsesjonærer der tilknytningen utløser et investeringsbehov.
@@ -219,8 +207,7 @@ Reguleringsmyndigheten skal ved enkeltvedtak
   a) fastsette eller godkjenne vilkår for tilknytning av anlegg, eller
   b) fastsette eller godkjenne metoder for å fastsette vilkår som nevnt i bokstav a.
 
-§ 3-5
-§ 3-4. (Vilkår)
+§ 3-5. (Vilkår)
 For konsesjoner etter §§ 3-1 og 3-2 kan departementet gi nærmere forskrifter og fastsette vilkår:
   1) av hensyn til etterspørsel av elektrisk energi og til en rasjonell energiforsyning.
   2) om påbegynnelse, bygging, utførelse, idriftsettelse, vedlikehold, drift og nedleggelse av det elektriske anlegget.
@@ -271,23 +258,21 @@ Når det er gitt konsesjon etter første ledd, skal reguleringsmyndigheten, inne
   a) fastsette eller godkjenne vilkår for tilgang til forbindelsen, eller
   b) fastsette eller godkjenne metoder for å fastsette vilkår som nevnt i bokstav a.
 
-§ 4-3
+§ 4-3. (Måling, avregning og fakturering)
 Departementet gir forskrift om måling, avregning og fakturering.
 Myndighet etter regelverket som nevnt i første ledd til å koordinere måling og avregning av kraftomsetning, tillegges den som utpekes av reguleringsmyndigheten, under nærmere fastsatte vilkår. Den avregningsansvarlige skal sørge for at all innmating og alt uttak av elektrisk energi blir korrekt avregnet slik at det oppnås økonomisk balanse i kraftmarkedet.
-Enhver som helt eller delvis eier eller driver nett, produksjon eller organisert markedsplass, samt omsettere og sluttbrukere plikter å rette seg etter den avregningsansvarliges instrukser under avregningskoordineringen, samt følge de bestemmelser om måling, avregning og fakturering som er fastsatt i eller i medhold av denne lov. Den avregningsansvarlige skal sørge for at all innmating og alt uttak av elektrisk energi blir korrekt avregnet slik at det oppnås økonomisk balanse i kraftmarkedet.
+Enhver som helt eller delvis eier eller driver nett, produksjon eller organisert markedsplass, samt omsettere og sluttbrukere plikter å rette seg etter den avregningsansvarliges instrukser under avregningskoordineringen, samt følge de bestemmelser om måling, avregning og fakturering som er fastsatt i eller i medhold av denne lov. Avgjørelser som fattes av den avregningsansvarlige under utøvelsen av avregningsansvaret er unntatt forvaltningsloven kap. IV-VI og VIII.
 Den avregningsansvarlige som nevnt i annet ledd plikter å utstede opprinnelsesgarantier for produsert elektrisk energi etter anmodning fra berettigede produsenter. Departementet gir forskrifter om utforming og gjennomføring av ordningen, herunder om berettiget produksjon, utstedelse, innhold i og innløsing av opprinnelsesgarantier, gebyr for utstedelse, rapportering og kontroll mv.
 Reguleringsmyndigheten skal ved enkeltvedtak
   a) fastsette eller godkjenne vilkår om utøvelsen av avregningsansvaret, eller
   b) fastsette eller godkjenne metoder for å fastsette vilkår som nevnt i bokstav a.
-Enhver som helt eller delvis eier eller driver nett, produksjon eller organisert markedsplass etter § 4-5, samt omsettere og sluttbrukere plikter å rette seg etter den avregningsansvarliges instrukser under avregningskoordineringen, samt følge de bestemmelser om måling, avregning og fakturering fastsatt i eller i medhold av denne lov. Avgjørelser som fattes av den avregningsansvarlige under utøvelsen av avregningsansvaret er unntatt forvaltningsloven kap. IV-VI og VIII.
 
-§ 4-4
 § 4-4. (Omlegging av energibruk og energiproduksjon)
 Departementet kan bestemme at omsetningskonsesjonær som tarifferer nettjenester skal legge et påslag i tariffen for uttak av elektrisk energi til sluttforbruk i nettet, som skal betales som bidrag til et energifond.
 Fondets midler skal anvendes til tiltak rettet mot omlegging av energibruk og energiproduksjon i samsvar med vedtekter som fastsettes av departementet.
 Skyldig bidrag er tvangsgrunnlag for utlegg. Betales bidraget ikke til forfallstid, svares rente som fastsatt i medhold av lov 17. desember 1976 nr. 100 om renter ved forsinket betaling m.m.
-Lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) kapittel IV, V og VI gjelder ikke når forvalteren av Energifondet treffer enkeltvedtak på vegne av staten om tildeling av midler fra Energifondet.
 Departementet gir forskrifter om utforming og gjennomføring av ordningen, herunder om størrelse på påslaget, grunnlag, beregning av bidraget, innbetalinger til fondet, rente, oppkreving og kontroll m.m.
+Lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) kapittel IV, V og VI gjelder ikke når forvalteren av Energifondet treffer enkeltvedtak på vegne av staten om tildeling av midler fra Energifondet.
 
 § 4-5. (Organiserte markedsplasser)
 Uten konsesjon fra reguleringsmyndigheten kan ingen andre enn staten forestå organisering eller drift av markedsplass for omsetning av elektrisk energi. Reguleringsmyndigheten avgjør i tvilstilfelle om konsesjonsplikt foreligger.
@@ -350,14 +335,12 @@ Fjernvarmeanlegg kan ikke bygges, eies eller drives uten konsesjon. Det samme gj
 Departementet kan fastsette hvor stor ytelse eller hvor mange abonnenter et fjernvarmeanlegg skal ha for at denne bestemmelse kommer til anvendelse.
 Departementet kan fastsette at denne bestemmelse ikke får anvendelse på fjernvarmeanlegg som forsyner offentlige institusjonsbygg, større forretningsbygg, industriell virksomhet, borettslag eller boligsameier.
 
-§ 5-2
 § 5-2. (Vilkår)
 For konsesjoner etter § 5-1 kan departementet gi nærmere forskrifter og fastsette vilkår:
   1) om påbegynnelse, bygging, utførelse, idriftsettelse, vedlikehold, drift og nedleggelse av fjernvarmeanlegget.
   2) om konsesjonærens organisasjon og kompetanse, kompetanse hos den som overlates driftsoppgaver og bestemmelser som regulerer bortsettelse av drift.
 Departementet kan i forbindelse med den enkelte konsesjon fastsette ytterligere vilkår dersom det finnes påkrevet av allmenne eller private interesser.
 
-§ 5-3
 § 5-3. (Tilknytningsplikt)
 Departementet kan pålegge ethvert fjernvarmeanlegg å knytte seg til andre fjernvarmeanlegg såfremt anlegget har et varmesystem som kan tilknyttes.
 

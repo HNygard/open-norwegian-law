@@ -10,7 +10,7 @@ Kapittel 2a. Finanskonsern mv.
 
 OPPHEVET ved LOV-2015-04-10-17
 
-IKKE FULLSTENDIG: 244 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 243 endringer er ikke satt inn:
   LOV-1990-06-15-19: § 2-1 Anvendelsesområde skal lyde: (not understood)
   LOV-1990-06-15-19: § 2-2 Eierandeler i finansinstitusjoner tredje ledd skal lyde: (not understood)
   LOV-1990-06-15-19: § 2-3 Eierandeler til andre enn norske statsborgere annet ledd skal lyde: (not understood)
@@ -166,7 +166,6 @@ IKKE FULLSTENDIG: 244 endringer er ikke satt inn:
   LOV-2003-06-20-42: § 2a-6 første og annet ledd skal lyde: (no § 2a-6)
   LOV-2003-06-20-42: § 2a-6 nytt sjette ledd skal lyde: (no § 2a-6)
   LOV-2003-06-20-42: § 2a-7 annet ledd første punktum skal lyde: (no § 2a-7)
-  LOV-2003-06-20-42: § 3-4 første ledd annet punktum skal lyde: (§ 3-4 ledd 1 has no punktum 2)
   LOV-2003-06-20-42: § 3-6 tredje ledd skal lyde: (an earlier change of § 3-6 was left out)
   LOV-2003-06-20-42: § 3-6 fjerde ledd oppheves. (an earlier change of § 3-6 was left out)
   LOV-2003-06-20-42: § 5-2 annet og nytt tredje ledd skal lyde: (no § 5-2)
@@ -432,8 +431,7 @@ Kongen kan fastsette forskrift om høyeste samlede engasjement med en enkelt mot
 En finansinstitusjon skal gi kundene opplysning om renter, provisjoner og andre priser på sine tjenester. Den skal også opplyse om tjenester som inngår i en produktpakke tilbys enkeltvis, og oppgi prisen på de enkelte tjenester som inngår i pakken.
 Kredittilsynet kan fastsette nærmere regler om gjennomføringen av opplysningsplikt etter første ledd.
 
-§ 2-11 a
-§ 2-11a. Begrensning av kredittinstitusjoners bruk av opplysninger om sikringsordninger i markedsføring
+§ 2-11 a. Begrensning av kredittinstitusjoners bruk av opplysninger om sikringsordninger i markedsføring
 Kongen kan ved forskrift fastsette regler som begrenser kredittinstitusjoners adgang til å bruke opplysninger om sikringsordninger i sin markedsføring.
 
 § 2-12. Opplysningsplikt overfor låntakere
@@ -526,13 +524,12 @@ Søknad om tillatelse etter første ledd skal nektes med mindre Kongen er overbe
 Avgjørelse av søknad om tillatelse etter første ledd skal meddeles søkeren innen seks måneder etter at søknaden er mottatt. Dersom søknaden ikke inneholder de opplysninger som er nødvendige for å avgjøre om tillatelse skal gis, regnes fristen fra det tidspunkt slike opplysninger ble mottatt.
 [usikker: LOV-2012-06-22-35]
 
-§ 3-4
-Utenlandske finansieringsforetaks virksomhet i Norge
-For filial av finansinstitusjon med tillatelse etter første ledd gjelder denne lovs bestemmelser med unntak av kapittel 2a og §§ 2-2, 2-3, 2-6, 2-18 til og med 2-24, 3-5, 3-6, 3-8 til og med 3-11 og 3-17. Denne lovs § 3-3 annet, tredje og sjette ledd gjelder tilsvarende for utenlandske finansieringsforetak. Tillatelse kan kun gis finansinstitusjon som har tillatelse i sitt hjemland til å drive tilsvarende virksomhet og som er underlagt betryggende tilsyn der. Kongen kan sette vilkår for tillatelsen og avgrense den virksomhet foretaket får tillatelse til å drive.
-For filial av finansinstitusjon med tillatelse etter første ledd gjelder denne lovs bestemmelser med unntak av kapittel 2a og §§ 2-2, 2-4, 2-6, 2-18 til og med 2-24, 3-5, 3-6, 3-8 til og med 3-11 og 3-17. Kongen kan fastsette nærmere regler for slike filialers virksomhet i Norge.
+§ 3-4. Utenlandske finansieringsforetaks virksomhet i Norge
+Kongen kan gi utenlandsk finansinstitusjon tillatelse til å drive virksomhet i Norge som finansieringsforetak gjennom filial eller foretak registrert i Norge. Denne lovs § 3-3 annet, tredje, sjette og syvende ledd gjelder tilsvarende for utenlandske finansieringsforetak. Tillatelse kan kun gis finansinstitusjon som har tillatelse i sitt hjemland til å drive tilsvarende virksomhet og som er underlagt betryggende tilsyn der. Kongen kan sette vilkår for tillatelsen og avgrense den virksomhet foretaket får tillatelse til å drive.
+For filial av finansinstitusjon med tillatelse etter første ledd gjelder denne lovs bestemmelser med unntak av kapittel 2a og §§ 2-2, 2-3, 2-6, 2-18 til og med 2-24, 3-5, 3-6, 3-8 til og med 3-11 og 3-17.
 Før en utenlandsk finansinstitusjon starter sin virksomhet i Norge gjennom filial, skal det være etablert et tilfredsstillende samarbeid om tilsyn mellom tilsynsmyndighetene i finansinstitusjonens hjemland og Kredittilsynet.
 Utenlandske finansieringsforetaks representasjonskontor i Norge må registreres hos Kredittilsynet.
-[usikker: LOV-1990-06-15-19, LOV-2003-06-20-42]
+[usikker: LOV-1990-06-15-19]
 
 § 3-5. Ansvarlig kapital
 Et finansieringsforetak kan ikke stiftes med mindre aksjekapital eller grunnfond enn et beløp i norske kroner som svarer til 5 millioner euro. Kongen kan i særlige tilfelle samtykke i at aksjekapitalen eller grunnfondet settes til et lavere beløp, men ikke lavere enn et beløp i norske kroner som svarer til 1 million euro. Foretaket skal til enhver tid ha en ansvarlig kapital som minst svarer til det beløp som ble krevet da tillatelse til å drive virksomhet ble gitt.

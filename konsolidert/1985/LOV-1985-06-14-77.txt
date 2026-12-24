@@ -8,7 +8,7 @@ Endringslover: LOV-1986-06-20-37, LOV-1987-06-05-25, LOV-1987-06-12-70, LOV-1989
 
 Lov om plan- og bygningslov.
 
-IKKE FULLSTENDIG: 212 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 211 endringer er ikke satt inn:
   LOV-1986-06-20-37: § 11-1 nr. 3 skal lyde: (§ 11-1 has 2 lists)
   LOV-1986-06-20-37: § 25 første ledd nr. 1 skal lyde: (§ 25 has text between its ledd)
   LOV-1986-06-20-37: § 27-2 nr. 3 første ledd, nytt sjette og sjuende punktum skal lyde: (ledd in § 27-2 nr 3)
@@ -105,7 +105,6 @@ IKKE FULLSTENDIG: 212 endringer er ikke satt inn:
   LOV-1995-05-05-20: § 13 fjerde ledd nytt annet punktum skal lyde: (punktum 2 became 3, not 4)
   LOV-1995-05-05-20: Nåværende annet og tredje punktum blir nye fjerde og femte punktum. (punktum 2 became 3, not 4)
   LOV-1995-05-05-20: Nåværende annet og tredje punktum blir nye fjerde og femte punktum. (punktum 2 became 3, not 4)
-  LOV-1995-05-05-20: § 20-4 annet ledd bokstav a skal lyde: (§ 20-4 ledd 2 has no bokstav a)
   LOV-1995-05-05-20: § 25 nr. 6 skal lyde: (an earlier change of § 25 was left out)
   LOV-1995-05-05-20: § 31 nr. 1 første ledd skal lyde: (an earlier change of § 31 was left out)
   LOV-1995-05-05-20: § 33 første ledd skal lyde: (an earlier change of § 33 was left out)
@@ -422,8 +421,7 @@ Kommunen skal på et tidlig tidspunkt under forberedelsen søke samarbeid med of
 § 20-3. Interkommunalt plansamarbeid
 Departementet kan gi nærmere bestemmelser om interkommunalt plansamarbeid. Herunder kan departementet gi bestemmelser om oppretting av de nødvendige samarbeidsorganer, om hvilke oppgaver samarbeidet skal gjelde og om hvilket geografisk område det skal omfatte. Før slike bestemmelser gis, skal vedkommende kommuner ha høve til å uttale seg.
 
-§ 20-4
-Arealdelen av kommuneplan
+§ 20-4. Arealdelen av kommuneplan
 Arealdelen skal i nødvendig utstrekning angi:
   1) Byggeområder.
   2) Landbruks-, natur- og friluftsområder.
@@ -432,7 +430,7 @@ Arealdelen skal i nødvendig utstrekning angi:
   5) Områder for særskilt bruk eller vern av sjø og vassdrag, herunder ferdsel-, fiske-, akvakultur-, natur- og friluftsområder hver for seg eller i kombinasjon med en eller flere av de nevnte brukskategorier.
   6) Viktige ledd i kommunikasjonssystemet.
 Til arealdelen kan det gis utfyllende bestemmelser:
-  a) For områder avsatt til utbyggingsformål, områder for råstoffutvinning og for områder langs vassdrag inntil 100 m fra strandlinjen målt i horisontalplanet ved gjennomsnittlig flomvannstand kan fastsettes at arbeid og tiltak som nevnt i lovens §§ 81, 84, 86a, 86b og 93 samt fradeling til slike formål ikke kan finne sted før området inngår i reguleringsplan eller bebyggelsesplan.
+  a) For områder avsatt til utbyggingsformål, områder for råstoffutvinning og for områder langs vassdrag inntil 100 m fra strandlinjen målt i horisontalplanet ved gjennomsnittlig flomvannstand kan fastsettes at tiltak som nevnt i denne lovs §§ 81, 86a, 86b og 93 ikke kan finne sted før området inngår i reguleringsplan eller bebyggelsesplan.
   b) For områder avsatt til utbyggingsformål kan fastsettes at utbygging skal skje i bestemt rekkefølge, og at utbyggingen innenfor vedkommende områder ikke kan finne sted før tekniske anlegg og samfunnstjenester som elektrisitetsforsyning, kommunikasjon, herunder gang- og sykkelvegnett, helse- og sosialtjeneste, herunder barnehager, skoler og fritidshjem, m.v. er etablert. I tilknytning til utbyggingsområder og i landbruks-, natur- og friluftsområder der spredt utbygging er tillatt, kan det også fastsettes bestemmelser om tillatt byggehøyde, grad av utnytting og andre former for styring av bygningers og anleggs størrelse, form m.v. Det kan også gis nærmere kriterier for lokalisering av ulik utbygging og arealbruk innen byggeområdene.
   c) For områder nevnt i første ledd nr. 2 kan gis bestemmelser om omfang og lokalisering av spredt boligbebyggelse og ervervsbebyggelse som ikke er tilknyttet stedbunden næring, og om fritidsbebyggelse, herunder stille krav om bebyggelsesplan.
   d) For byggeområder og for landbruks-, natur- og friluftsområder der det er adgang til spredt utbygging av boliger, kan det stilles areal- og funksjonskrav til lekearealer og andre uteoppholdsarealer, herunder krav om samtidig ferdigstillelse av bolig og uteområde.
@@ -440,7 +438,6 @@ Til arealdelen kan det gis utfyllende bestemmelser:
   f) For områder langs vassdrag inntil 100 m fra strandlinjen målt i horisontalplanet ved gjennomsnittlig flomvannstand kan fastsettes at det skal være forbudt å sette i verk bestemt angitte bygge- og anleggstiltak.
   g) For enkelte strekninger og enkelte tiltak på vegnettet kan fastsettes at det er tilstrekkelig at området inngår i bebyggelsesplan før anlegg settes i gang.
   h) For nærmere angitte arealer kan fastsettes at angivelse av arealbruk etter første ledd ikke skal ha rettsvirkninger etter § 20-6 annet ledd. Planen vil i tilfelle heller ikke ha virkning etter § 20-6 tredje ledd.
-[usikker: LOV-1995-05-05-20]
 
 § 20-5. Behandling av kommuneplanen
 I god tid før utkast til kommuneplan behandles i kommunestyret skal kommunen sørge for å gjøre de mest aktuelle spørsmål i kommuneplanarbeidet kjent på en måte den finner hensiktsmessig, slik at de kan bli gjenstand for offentlig debatt.
@@ -541,8 +538,7 @@ Bygningsrådets vedtak om bebyggelsesplan kan påklages til departementet.
 Ved endring av bebyggelsesplan gjelder bestemmelsene ovenfor tilsvarende.
 [usikker: LOV-1993-06-11-85, LOV-2003-05-09-32, LOV-2004-05-07-24]
 
-§ 2-9
-Bemyndigelse av funksjonærer
+§ 2-9. Bemyndigelse av funksjonærer
 Tingrettene kan overlate utførelsen av sine gjøremål etter denne lov til sine funksjonærer. Tingretten kan likevel ikke overlate til funksjonærer å avsi dommer og kjennelser eller å treffe beslutning om tvangssalg etter § 11-9. Kongen gir nærmere regler om bemyndigelse av funksjonærer.
 For namsmennenes adgang til å overlate gjøremål til sine underordnede gjelder politiloven § 29 annet ledd.
   25) I nr. 35 gjøres følgende endringer i endringene i lov 25. mars 1994 nr. 7 om sikring mot og erstatning for naturskader:

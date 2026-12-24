@@ -188,7 +188,6 @@ Ytelser opptjent etter pensjonsplanen skal være garantert av forsikringsselskap
 (5) Bestemmer Kredittilsynet at pensjonsordningen skal opphøre, skal tilsynet gi melding om vedtaket til Skattedirektoratet.
 [usikker: LOV-2001-06-15-41]
 
-§ 2-8
 § 2-8. Informasjon til arbeidstakerne
 (1) Foretaket skal gi arbeidstakerne en skriftlig oversikt over regelverket for pensjonsordningen. Det skal legges vekt på å gi arbeidstakerne et godt bilde av medlemmenes rettigheter, premiene og hvilken alderspensjon disse kan ventes å gi. Tilsvarende gjelder opplysninger om forsikring som vil gi uføreytelser eller ytelser til etterlatte.
 (2) Foretaket skal gi arbeidstakerne skriftlig opplysning om endringer i regelverket av betydning.
@@ -280,7 +279,6 @@ Kongen kan fastsette lavere opptjeningsalder enn 67 år for stillinger som:
   a) medfører uvanlig fysisk eller psykisk belastning for de ansatte, eller
   b) krever at de ansatte har særlige fysiske eller psykiske egenskaper for at arbeidet skal bli tilfredsstillende utført på forsvarlig måte.
 
-§ 4-2
 § 4-2. Opptjent pensjon
 (1) Opptjent ytelsesbasert pensjon for et medlem skal til enhver tid utgjøre en så stor del av full pensjon for medlemmet i henhold til pensjonsplanen, som den pensjonsgivende tjenestetid utgjør i forhold til den tjenestetid som kreves for rett til full pensjon (lineær opptjening). Tjenestetiden som kreves for rett til full pensjon er tiden fra opptak i ordningen fram til pensjonsalderen, men ikke mindre enn tiden som følger av § 4-3 første ledd.
 (2) Har pensjonsordningen engangsbetalt alderspensjon, skal opptjent pensjon til enhver tid utgjøre summen av de rettigheter til pensjon som medlemmet har ervervet i samsvar med regelverket og beregningsgrunnlaget for pensjonsordningen. Avkastning i tillegg til midler tilført etter beregningsgrunnlaget skal hvert år benyttes som engangspremie for forhøyelse av opptjent pensjon. Har medlemmet egen pensjonskonto etter § 11-2, skal opptjent pensjon likevel ikke overstige den rett til pensjon som etter beregningsgrunnlaget for pensjonsordningen motsvarer det beløp som til enhver tid framgår av pensjonskontoen.
@@ -390,15 +388,14 @@ Krav eller avtale om at utbetalingstiden reduseres som angitt i annet ledd annet
 For stillinger med rett til uttak av alderspensjon før 62 år kan det likevel fastsettes i regelverket at pensjonen bare skal løpe fram til, eller settes ned ved, fylte 67 år.
 Kongen kan i særlige tilfelle gjøre unntak fra første og annet ledd.
 
-§ 5-2
 § 5-2. Alderspensjonens størrelse
 (1) Ytelsesbasert alderspensjon kan fastsettes til:
   a) et beløp fastsatt ut fra lønn og beregnet folketrygd etter § 5-5,
   b) en bestemt del av medlemmets lønn, beregnet etter regler angitt i regelverket,
   c) et bestemt beløp pr. medlem, fastsatt i forhold til og ikke høyere enn folketrygdens grunnbeløp.
+(2) Engangsbetalt alderspensjon tilsvarer summen av de pensjonsrettigheter som et medlem etter regelverket hvert år erverver som følge av innbetaling av årlig innskuddspremie tillagt årlig avkastning.
 Endring i lønn som følge av særskilt avtale eller av den alminnelige lønnsutvikling i foretaket, skal tillegges virkning fra det tidspunkt endringen trer i kraft. Det samme gjelder når pensjonen er fastsatt som en bestemt del av folketrygdens grunnbeløp. Ved opptjening av pensjon etter nådd opptjeningsalder gjelder reglene i § 4-5.
-(3) Endring i lønn som følge av særskilt avtale eller av den alminnelige lønnsutvikling i foretaket, skal tillegges virkning fra det tidspunkt endringen trer i kraft. Det samme gjelder når pensjonen er fastsatt som en bestemt del av folketrygdens grunnbeløp. Forvaltes midler knyttet til alderspensjon med kollektivt investeringsvalg etter § 11-1 a eller med investeringsvalg for det enkelte medlem etter § 11-2, skal årlig avkastning i sin helhet benyttes som engangspremie for tillegg til pensjonsrettighetene.
-(4) I pensjonsordning med engangsbetalt alderspensjon skal innskuddspremieplanen utformes i samsvar med reglene gitt i eller i medhold av lov om innskuddspensjon kapittel 5. Innskuddspremieplanen skal angi hvor stor del av årlig avkastning som skal tilføres premiereserven og benyttes som engangspremie for tillegg til pensjonsrettighetene.
+(4) I pensjonsordning med engangsbetalt alderspensjon skal innskuddspremieplanen utformes i samsvar med reglene gitt i eller i medhold av lov om innskuddspensjon kapittel 5. Innskuddspremieplanen skal angi hvor stor del av årlig avkastning som skal tilføres premiereserven og benyttes som engangspremie for tillegg til pensjonsrettighetene. Forvaltes midler knyttet til alderspensjon med kollektivt investeringsvalg etter § 11-1 a eller med investeringsvalg for det enkelte medlem etter § 11-2, skal årlig avkastning i sin helhet benyttes som engangspremie for tillegg til pensjonsrettighetene.
 
 § 5-3. Forholdsmessighetsprinsippet
 (1) I pensjonsplanen skal ytelsene fastsettes slik at forholdet mellom de enkelte medlemmers samlede pensjonsytelser fra pensjonsordningen og beregnet folketrygd blir rimelig ut fra lønn og tjenestetid i foretaket. Det kan likevel fastsettes at alle medlemmer uten hensyn til lønn skal ha rett til en minsteytelse på inntil grunnbeløpet i folketrygden opptjent forholdsmessig etter tjenestetiden.
@@ -452,24 +449,20 @@ II Endringer i pensjonsplanen m.v.
 (1) Endres pensjonsplanen ved at pensjonsytelsene settes ned fra og med tidspunktet for endringen, skal tjenestetiden på endringstidspunktet medregnes ved fastsettelsen av den enkelte arbeidstakers rett til pensjon etter den nye pensjonsplanen.
 (2) Det skal utstedes fripolise etter reglene i §§ 4-7 til 4-9 som sikrer arbeidstakerens rett til den del av opptjent pensjon som overstiger det som ut fra lønn og tjenestetid på endringstidspunktet ville være opptjent etter den nye pensjonsplanen.
 
-§ 5-10
 § 5-10. Årlig regulering
 (1) Midler tilført pensjonistenes overskuddsfond skal hvert år benyttes som engangspremie for tillegg til ytelsene til pensjonistene. Alle pensjoner skal gis samme prosentvise tillegg.
 (2) Omfatter pensjonsordningen uførepensjon eller etterlattepensjoner i tillegg til alderspensjon, skal slike pensjoner gis samme prosentvise tillegg som i tilfelle gis til alderspensjon under utbetaling.
 (3) Tillegg til pensjoner kan i et enkelt år prosentvis ikke overstige den prosentvise økning av folketrygdens grunnbeløp i året. Det kan likevel gis høyere tillegg for at reguleringen av pensjonene i året og de to foregående år til sammen skal svare til den prosentvise økning av grunnbeløpet i disse tre årene.
 [usikker: LOV-2000-12-21-107, LOV-2007-06-15-28]
 
-§ 5-11
 § 5-11. Tilskudd til pensjonistenes overskuddsfond
 (1) Er midlene i pensjonistenes overskuddsfond i et år ikke tilstrekkelige til å dekke engangspremien for tillegg etter § 5-10 i samsvar med den prosentvise økningen av folketrygdens grunnbeløp i året, kan foretaket bestemme at de nødvendige midler skal overføres fra premiefondet eller foretaket til overskuddsfondet.
 [usikker: LOV-2000-12-21-107]
 
-§ 5-12
 § 5-12. Overskudd i pensjonistenes overskuddsfond
 (1) Overstiger midlene i pensjonistenes overskuddsfond i et år det beløp som trengs til engangspremie for tillegg til pensjoner fastsatt etter § 5-10, skal resten av midlene tilføres premiefondet, senest ved utgangen av året.
 [usikker: LOV-2000-12-21-107]
 
-§ 5-13
 § 5-13. Grense for årlig utbetaling av engangsbetalt alderspensjon
 (1) Årlig utbetaling av alderspensjon kan ikke overstige differansen mellom 10,2 G og beregnet folketrygd etter § 5-5 første ledd for lønnsgrunnlag lik 12 G, der grunnpensjonen settes til grunnbeløpet.
 (2) Gir premiereserven grunnlag for større årlige utbetalinger enn det som framkommer av første ledd, skal utbetaling av alderspensjon fordeles over flere år.
@@ -590,19 +583,16 @@ Kapittel 9 Premie. Premiereserve
 (3) Regelverket skal inneholde forbehold om rett til endring av premien eller andre vilkår dersom vesentlige forutsetninger for beregningsgrunnlaget blir endret.
 [usikker: LOV-2000-12-21-107]
 
-§ 9-6
 § 9-6. Innskuddspremie m.v.
 (1) Pensjonsordningen skal tilføres innskuddspremie for medlemmene i samsvar med det som er fastsatt i innskuddspremieplanen.
 (2) Omfatter pensjonsordningen også uførepensjon og etterlattpensjon, skal pensjonsordningen hvert år også tilføres årets premier for slike ytelser, jf. § 9-2 første ledd. § 9-3 tredje og fjerde ledd gjelder tilsvarende.
 (3) Kostnader etter beregningsgrunnlaget skal dekkes i tillegg til premie etter første og annet ledd.
 [usikker: LOV-2000-12-21-107, LOV-2005-06-10-45]
 
-§ 9-7
 § 9-7. Avkastning
 (1) Kongen kan fastsette at premiereserven for opptjent alderspensjon, i tillegg til midler tilført etter beregningsgrunnlaget, årlig skal tilføres en bestemt del av overskudd eller annen avkastning som tilføres pensjonsordningen.
 [usikker: LOV-2000-12-21-107]
 
-§ 9-8
 § 9-8. Grense for innskuddspremie
 (1) Kongen kan fastsette nærmere regler om at innskuddspremie for alderspensjon ikke skal overstige et fastsatt beløp for hvert medlem eller en fastsatt prosent av medlemmets lønn. Det kan fastsettes ulike prosentsatser for lønn inntil 6 G og for de deler av lønnen som ligger mellom 6 G og 12 G.
 (2) Ved beregning av innskuddspremie etter innskuddspremieplanen kan det ikke benyttes høyere beløp eller prosentsatser enn det som til enhver tid er fastsatt av Kongen i henhold til paragrafen her.
@@ -646,7 +636,6 @@ Kapittel 11 Pensjonsregulering
 (1) Regulering av pensjonsytelsene kan skje ved endring av pensjonsplanen. Ved endring av pensjonsplanen gjelder bestemmelsene i kapitlene 3 til 7 tilsvarende.
 [usikker: LOV-2000-12-21-107, LOV-2001-06-15-40]
 
-§ 11-1 a
 § 11-1 a. Engangsbetalt foretakspensjon med kollektivt investeringsvalg
 Er det fastsatt i regelverket at midler tilsvarende pensjonsordningens premiereserve for alderspensjon skal forvaltes med kollektivt investeringsvalg, skal foretaket inngå avtale med institusjonen om hvordan investeringsporteføljen skal sammensettes og hvilken adgang foretaket skal ha til å endre sammensetningen. Før foretaket gjør dette, skal styringsgruppen gis anledning til å uttale seg.
 Avkastning og tap ved forvaltningen av investeringsporteføljen skal årlig tilordnes porteføljen og fordeles mellom medlemmene etter opptjent premiereserve.
@@ -792,15 +781,14 @@ Skal mindre enn to tredeler av de arbeidstakere som er medlemmer i foretakets pe
 (1) Når en pensjonskasse opphører og skal avvikles, skal midler i sikkerhetsfondet overføres til premiefondet.
 (2) Egenkapitalen i pensjonskassen etter sluttregnskapet skal anvendes som fastsatt i vedtektene. For øvrig kan egenkapitalen med Kredittilsynets samtykke utbetales til foretaket.
 
-§ 15-5
 § 15-5. Omdanning
 (1) Omdanning av pensjonsordning med ytelsesbasert alderspensjon til en ordning med engangsbetalt alderspensjon, eller omvendt, gjennomføres ved at det blir foretatt nødvendige endringer i regelverket og pensjonsplanen.
 (2) Premiereserve for rett til pensjon opptjent før omdanningen skal benyttes til å sikre rett til pensjon etter den nye pensjonsplanen. §§ 5-8 og 5-9 gjelder tilsvarende. Skal pensjonsordningen etter omdanningen ha ytelsesbasert alderspensjon, gjelder reglene om medregning av tjenestetid i § 4-12 tilsvarende ved beregningen av medlemmenes rett til pensjon etter den nye pensjonsplanen.
 (3) Er premiereserven for rett til pensjon opptjent før omdanningen ikke tilstrekkelig til å sikre retten til pensjon etter den nye pensjonsplanen, dekkes det manglende ved overføring fra premiefondet eller ved tilskudd fra foretaket.
+(4) Omdanning av en pensjonsordning er uten innvirkning på de rettigheter som tilkommer personer som får utbetalt pensjon.
 Ved opprettelse av ordning med engangsbetalt alderspensjon kan foretaket velge å videreføre ytelsesbasert foretakspensjonsordning for arbeidstakere som er medlem av denne ordningen på tidspunktet for opprettelsen. Arbeidstakerne skal kunne velge å gå over til ny ordning med engangsbetalt alderspensjon. Den videreførte ordningen kan ikke endres slik at utformingen av rett til alderspensjon, uførepensjon og etterlattepensjon i de to ordningene gir ytelser som står i et mindre rimelig forhold til hverandre enn på tidspunktet for opprettelsen av ny ordning.
 Foretaket kan velge å kun videreføre ytelsesbasert foretakspensjonsordning for arbeidstakere som er medlem av ordningen på tidspunktet for opprettelse av ny foretakspensjonsordning med engangsbetalt alderspensjon, og som da har 15 år eller mindre igjen til oppnådd pensjonsalder. Ved slik videreføring av foretakspensjonsordning, omfattes ikke disse arbeidstakere av femte ledd annet punktum. Femte ledd tredje punktum gjelder tilsvarende.
 Dersom pensjonsordningens administrasjonsreserve ikke er tilstrekkelig til å dekke kostnadene knyttet til utstedelse av fripoliser ved omdanning og lukking etter paragrafen her, skal de resterende kostnadene først dekkes av midler i premiefondet og deretter ved innbetaling fra foretaket dersom midlene i premiefondet ikke er tilstrekkelige.
-(4) Omdanning av en pensjonsordning er uten innvirkning på de rettigheter som tilkommer personer som får utbetalt pensjon.
 [usikker: LOV-2001-06-15-41]
 
 § 15-6. Omdanning til innskuddspensjonsordning eller tjenestepensjonsordning og lukking
