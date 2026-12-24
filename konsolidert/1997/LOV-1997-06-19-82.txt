@@ -8,17 +8,21 @@ Endringslover: LOV-1999-12-22-100, LOV-2001-01-19-5, LOV-2002-05-03-13, LOV-2002
 
 Lov om pass (passloven).
 
-IKKE FULLSTENDIG: 10 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
   LOV-2007-06-15-35: I lov 19. juni 1997 nr. 82 om pass skal § 3 fjerde ledd annet punktum lyde: (§ 3 ledd 4 has no punktum 2)
   LOV-2007-12-21-124: I lov 19. juni 1997 nr. 82 om pass skal § 3 fjerde ledd lyde: (1 places, 2 texts)
   LOV-2015-06-19-65: Lov om ikraftsetting av straffeloven 2005 (straffelovens ikraftsettingslov) (listed as changed, but no change was read)
   LOV-2017-04-21-16: Lov om endringer i passloven og ID-kortloven (nektelse av reisedokumenter) (listed as changed, but no change was read)
+  LOV-2017-06-21-93: § 3 fjerde ledd oppheves. (an earlier change of § 3 was left out)
   LOV-2017-06-21-93: Nåværende § 8 a blir ny § 11. Overskriften og første ledd innledningen skal lyde: (not understood)
-  LOV-2019-12-20-106: § 3 fjerde ledd skal lyde: (§ 3 has no ledd 4)
+  LOV-2019-12-20-106: § 3 fjerde ledd skal lyde: (an earlier change of § 3 was left out)
   LOV-2019-12-20-107: § 5 tredje ledd bokstav f og ny bokstav g skal lyde: (§ 5 ledd 3 has no bokstav f)
   LOV-2019-12-20-107: § 5 tredje ledd bokstav f og ny bokstav g skal lyde: (§ 5 ledd 3 has no bokstav f)
   LOV-2020-06-12-65: Lov om endringer i utlendingsloven mv. (utlevering av opplysninger til politiet mv.) (listed as changed, but no change was read)
   LOV-2021-06-18-97: § 7 a skal lyde: (1 places, no text)
+  LOV-2025-12-19-113: § 5 tredje ledd bokstav d skal lyde: (an earlier change of § 5 was left out)
+  LOV-2025-12-22-115: § 5 første ledd bokstav b skal lyde: (an earlier change of § 5 was left out)
+  LOV-2025-12-22-115: § 5 femte ledd nytt andre punktum skal lyde: (an earlier change of § 5 was left out)
 
 Ot.prp.nr.61 (1996–1997), Innst.O.nr.91 (1996–1997), Besl.O.nr.109 (1996–1997). Odels- og lagtingsvedtak hhv. 5. og 10. juni 1997. Fremmet av Justis- og politidepartementet.
 § 1
@@ -36,7 +40,8 @@ Politidirektoratet er klageinstans for avgjørelser om pass etter loven.
 Vilkår for rett til pass etter denne lov er at søkeren godtgjør sin identitet og sitt norske statsborgerskap.
 Departementet kan gi forskrifter om krav til fotografi og fingeravtrykk.
 Søkeren plikter å gi korrekte opplysninger. Med mindre det foreligger særlige grunner, skal søkeren møte personlig for å undertegne nytt pass og innlevere tidligere pass for makulering før nytt mottas.
-[usikker: LOV-2007-06-15-35, LOV-2019-12-20-106]
+Ved utstedelse og fornyelse av pass betales et beløp stort kr 990. For pass til barn under 16 år betales et beløp stort kr 420.
+[usikker: LOV-2007-06-15-35, LOV-2007-12-21-124, LOV-2017-06-21-93, LOV-2019-12-20-106]
 
 § 4. Pass til mindreårige og personer som er fratatt rettslig handleevne
 Til mindreårige under 18 år utstedes ikke pass uten samtykke fra den eller de som har foreldreansvaret. Har foreldrene felles foreldreansvar for den mindreårige, må begge samtykke, med mindre barneloven gir adgang for en av foreldrene til å reise ut av landet med barnet uten den andres samtykke. I tilfeller som omfattes av barnevernsloven § 5-6 om forbud mot å ta med barnet ut av Norge, skal samtykke kun innhentes fra barnevernstjenesten.
@@ -46,7 +51,7 @@ Pass kan i særlige tilfeller utstedes til person som nevnt i første og annet l
 § 5. Passhindring
 Pass skal ikke utstedes
   a) dersom søkeren er etterlyst, er besluttet pågrepet eller varetektsfengslet eller har samtykket i innlevering av pass etter straffeprosessloven kapittel 14;
-  b) når utreiseforbud følger av tvisteloven § 33-11, konkursloven § 102 eller barnevernsloven §§ 4-6 eller 5-13;
+  b) når utreiseforbud følger av tvisteloven § 33-11 eller konkursloven § 102;
   c) når det foreligger lovhjemlet beslutning av offentlig myndighet som innebærer at utreise vil være ulovlig;
   d) dersom søkeren ikke kan reise ut av landet fordi det følger av innskrenkninger pålagt i henhold til straffeloven §§ 45 og 46 eller straffegjennomføringsloven § 43.
 Pass kan nektes utstedt dersom søkeren ikke kan reise ut av riket fordi det følger av
@@ -56,11 +61,11 @@ Også ellers kan pass nektes utstedt dersom
   a) søkeren tidligere har forfalsket pass, brukt falsk pass, rettsstridig har overlatt pass til tredjemann eller på annen måte har misbrukt pass;
   b) omstendighetene gir skjellig grunn til å tro at formålet med reisen er ulovlig virksomhet. Det samme gjelder dersom det er grunn til å tro at søkeren på grunn av sin vandel og omstendighetene for øvrig vil pådra det offentlige kostnader;
   c) søkeren har fått lån til hjemreise fra en norsk representasjon i utlandet mot sikkerhet i søkers pass, og tilbakebetaling av lånet ikke har funnet sted;
-  d) søkerens psykiske helsetilstand er alvorlig svekket, og det derfor er betydelig fare for at søkeren ikke vil være i stand til å ta vare på seg selv i utlandet;
+  d) søkeren er alvorlig sinnslidende eller psykisk utviklingshemmet og ikke vil være i stand til å ta vare på seg selv i utlandet;
   e) vilkårene for innlevering av tidligere utstedt pass etter § 7 første ledd bokstav e første alternativ er til stede.
 Pass må ikke nektes uten at tungtveiende hensyn taler for det. Ved avgjørelsen skal det tas i betraktning hvilken betydning pass vil ha for søkeren. Etter annet ledd skal det vurderes om søkeren vil unndra seg iverksettelse av den lovhjemlede forpliktelse.
-Personer som omfattes av passhindringer etter annet og tredje ledd kan i særlige tilfeller få utstedt pass med begrenset gyldighetsområde og begrenset gyldighetstid. Til personer som er underlagt utreiseforbud etter barnevernsloven § 5-13 første ledd, kan det, etter anmodning fra barnevernstjenesten, utstedes pass med begrenset gyldighetstid når barnevernstjenesten har gitt tillatelse til en enkeltreise etter barnevernsloven § 5-13 tredje ledd.
-[usikker: LOV-2019-12-20-107]
+Personer som omfattes av passhindringer etter annet og tredje ledd kan i særlige tilfeller få utstedt pass med begrenset gyldighetsområde og begrenset gyldighetstid.
+[usikker: LOV-2019-12-20-107, LOV-2025-12-19-113, LOV-2025-12-22-115]
 
 § 6. Passets innhold og oppbevaring
 Pass skal bare inneholde opplysninger om en enkelt person.
@@ -81,6 +86,7 @@ Politiet kan ta beslag i pass som forevises ved grensekontroll i inntil 3 uker n
 
 § 7 a. Underretningsplikt til kommunens barneverntjeneste
 Passmyndigheten skal straks underrette kommunens barneverntjeneste om vedtak om nektelse eller tilbakekall av pass etter § 5 tredje ledd bokstav g, jf. § 7 første ledd bokstav b.
+[usikker: LOV-2021-06-18-97]
 
 § 8. Passregister
 Det kan opprettes et sentralt passregister. Registeret kan kobles mot ID-kortregisteret. Også utlendingspass og reisebevis for flyktninger kan registreres i passregisteret.
@@ -102,6 +108,7 @@ Foruten til de formål som ligger innenfor loven her, kan politiet hente ut oppl
 Uthenting etter første ledd kan skje ved direkte tilgang.
 Opplysninger som er hentet fra passregisteret på grunnlag av bestemmelsen her, skal ikke lagres ut over det som er nødvendig for å oppfylle formålet med behandlingen av opplysningene eller dokumentere behandlingen av den saken som opplysningene er innhentet for.
 Til oppgaver nevnt i første ledd kan opplysninger fra passregisteret utleveres til utenlandske samarbeidende politimyndigheter og sikkerhetstjenester når utleveringen ikke anses uforholdsmessig. Utleveringen skal besluttes av den som Politidirektoratet utpeker. Første og annet punktum innebærer ingen begrensning i adgangen til å utlevere opplysninger på annet grunnlag.
+[usikker: LOV-2017-06-21-93]
 
 § 9. Tilgang (rett til søk)
 Passmyndigheten, ID-kortmyndigheten, Kripos og ansatte i norsk grensekontroll kan gis tilgang til opplysningene i passregisteret, eller opplysningene kan på annen måte gjøres tilgjengelig for dem, når det er tjenestemessig behov for opplysningene for utstedelse, innlevering eller beslag av pass, eller for utførelse av grensekontroll.

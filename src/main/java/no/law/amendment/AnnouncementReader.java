@@ -86,6 +86,9 @@ public class AnnouncementReader {
     private static final Pattern DECIDED_BY = Pattern.compile("\\b(Kongen|departementet)\\s+(?:bestemme|fastset|fastsett|avgjer)");
     private static final Pattern AT_ONCE = Pattern.compile("\\b(?:straks|med\\s+en\\s+gang|med\\s+ein\\s+gong)\\b");
 
+    private static final Pattern INSIDE_PROVISION = pattern("\\b(?:ledd|punktum|bokstav|nr|strekpunkt|overskrift)");
+    private static final Pattern OUTSIDE_PROVISION = pattern("\\b(?:kap|avsnitt|del|vedlegg|tillegg)");
+
     private enum Listing {
         NONE,
         /** Whole §§ follow. */
@@ -102,6 +105,7 @@ public class AnnouncementReader {
         final List<Operation> operations;
         final boolean listed;
         final List<Block> blocks = new ArrayList<>();
+        NamedProvisions provisions;
         String why;
 
         Open(String part, String lawId, String line, List<Operation> operations, boolean listed, String why) {
@@ -129,6 +133,8 @@ public class AnnouncementReader {
     private String lawId;
     private String part;
     private List<Place> context = Collections.emptyList();
+    /** The §§ of the line before, also when it was not understood. */
+    private NamedProvisions lastNamed = new NamedProvisions();
     private Listing listing = Listing.NONE;
     private Open open;
 
@@ -214,8 +220,19 @@ public class AnnouncementReader {
     private void start(String line, List<Operation> operations, boolean listed, String why) {
         close();
         open = new Open(part, lawId, line, operations, listed, why);
+        open.provisions = provisionsOf(line, operations);
+        lastNamed = open.provisions;
         Operation last = operations.isEmpty() ? null : operations.get(operations.size() - 1);
         context = last == null ? Collections.emptyList() : last.to != null ? last.to : last.place;
+    }
+
+    private NamedProvisions provisionsOf(String line, List<Operation> operations) {
+        NamedProvisions named = NamedProvisions.in(line);
+        for (Operation operation : operations) {
+            operation.provisions().forEach(named::add);
+        }
+        boolean goesOn = named.isEmpty() && INSIDE_PROVISION.matcher(line).find() && !OUTSIDE_PROVISION.matcher(line).find();
+        return goesOn ? lastNamed : named;
     }
 
     private void startUnknown(String line, String why) {
@@ -244,8 +261,9 @@ public class AnnouncementReader {
         if (done.why == null) {
             out.amendments.addAll(amendments);
         } else {
+            done.blocks.stream().filter(b -> b.type == Block.Type.PROVISION).forEach(b -> done.provisions.add(b.provision.number()));
             out.unknown.add(new Unknown(done.part, done.lawId, done.line, done.why, done.blocks.stream()
-                    .map(b -> b.type == Block.Type.PROVISION ? b.provision.toString() : b.unit.allText()).collect(Collectors.joining("\n"))));
+                    .map(b -> b.type == Block.Type.PROVISION ? b.provision.toString() : b.unit.allText()).collect(Collectors.joining("\n")), done.provisions));
         }
     }
 
@@ -294,6 +312,7 @@ public class AnnouncementReader {
         }
         close();
         part = name.isEmpty() ? part : name;
+        lastNamed = new NamedProvisions();
         context = Collections.emptyList();
         listing = Listing.NONE;
         lawId = onlyLaw;
@@ -443,6 +462,7 @@ public class AnnouncementReader {
         if (part == null) { // before part I: for every part that names no other
             onlyLaw = lawId;
         }
+        lastNamed = new NamedProvisions();
         listing = opens && LISTS_PROVISIONS.matcher(opening.group()).find() ? Listing.PROVISIONS : Listing.NONE;
         context = Collections.emptyList();
         if (!operations.isEmpty()) {
@@ -461,6 +481,7 @@ public class AnnouncementReader {
         }
         close();
         lawId = LawIds.id(law);
+        lastNamed = new NamedProvisions();
         listing = Listing.NONE;
         context = Collections.emptyList();
         return true;

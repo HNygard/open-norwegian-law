@@ -17,10 +17,10 @@ IKKE FULLSTENDIG: 15 endringer er ikke satt inn:
   LOV-2013-02-01-6: § 24 andre til sjuande ledd skal lyde: (§ 24 has no ledd 3)
   LOV-2013-02-01-6: § 24 andre til sjuande ledd skal lyde: (§ 24 has no ledd 3)
   LOV-2013-02-01-6: § 24 andre til sjuande ledd skal lyde: (§ 24 has no ledd 3)
-  LOV-2015-06-19-65: § 24 sjette ledd skal lyde: (§ 24 has no ledd 6)
+  LOV-2015-06-19-65: § 24 sjette ledd skal lyde: (an earlier change of § 24 was left out)
   LOV-2020-04-17-27: Midlertidig lov om unntak fra kommuneloven, IKS-loven og partiloven (tiltak for å avhjelpe konsekvensene av utbruddet av Covid-19) (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2021-06-18-127: I lov 17. juni 2005 nr. 102 om visse forhold vedrørende de politiske partiene skal § 24 sjuende ledd andre punktum lyde: (§ 24 has no ledd 7)
+  LOV-2021-06-18-127: I lov 17. juni 2005 nr. 102 om visse forhold vedrørende de politiske partiene skal § 24 sjuende ledd andre punktum lyde: (an earlier change of § 24 was left out)
   LOV-2023-06-16-62: § 3 andre ledd bokstav d skal lyde: (§ 3 ledd 2 has no bokstav d)
   LOV-2023-06-16-62: § 4 skal lyde: (1 places, no text)
   LOV-2025-06-20-94: § 17 a første og andre ledd skal lyde: (2 places, 3 texts)
@@ -63,6 +63,7 @@ Søknaden må ha blitt journalført hos registreringsmyndigheten innen 2. januar
 § 4. Endring av registrert partinavn. Sammenslåing av partier under nytt navn
 Et registrert politisk parti kan søke om å få endre det registrerte partinavnet. Bestemmelsene i § 3 gjelder tilsvarende. Til erstatning for stiftelsesprotokoll skal det legges ved protokoll fra det møtet hvor det ble vedtatt å endre navnet på partiet. Hvis partiet fikk minst 500 stemmer i ett valgdistrikt eller minst 5 000 stemmer i hele landet ved siste stortingsvalg, gjelder ikke vilkårene i § 3 annet ledd bokstav d.
 Hvis to eller flere registrerte partier slår seg sammen og søker registrering under et nytt navn, anses det for søknad om navneendring. Til erstatning for stiftelsesprotokoll skal det legges ved protokoll fra det møtet hvor det ble vedtatt å slå partiene sammen og søke registrering under et nytt navn. Hvis ett av partiene fikk minst 500 stemmer i ett valgdistrikt eller minst 5 000 stemmer i hele landet ved siste stortingsvalg, gjelder ikke vilkårene i § 3 annet ledd bokstav d.
+[usikker: LOV-2023-06-16-62]
 
 § 5. Avregistrering. Når et partinavn blir fritt
 Virkningen av registreringen opphører og partinavnet blir fritt når partiet ikke har stilt liste i noe valgdistrikt ved to påfølgende stortingsvalg. Partinavnet skal da strykes fra Partiregisteret.
@@ -134,6 +135,7 @@ Politiske partier og partiledd kan ikke motta bidrag fra:
 Med bidrag menes i denne paragraf enhver form for støtte.
 Ulovlige bidrag skal tilbakebetales til giver innen fire uker etter at de er mottatt. Bidrag som ikke kan tilbakebetales til giver, skal overføres til statskassen innen samme frist.
 Alle politiske partier og partiledd plikter å innberette ethvert bidrag etter denne paragraf som ikke er tilbakebetalt til giver eller overført til statskassen innen fristen i fjerde ledd. Reglene i § 19 første og annet ledd og § 20 sjette ledd gjelder tilsvarende. Slik innberetning skal gis senest fem måneder etter regnskapsårets avslutning.
+[usikker: LOV-2025-06-20-94]
 
 § 18. Regnskapsplikt, bokføringsplikt, innberetningsplikt mv.
 Alle politiske partier og partiledd som er nevnt i § 1 tredje ledd første punktum, har regnskapsplikt og bokføringsplikt etter denne loven og forskrift gitt med hjemmel i loven.

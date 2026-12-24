@@ -10,12 +10,13 @@ Lov om Enhetsregisteret.
 
 OPPHEVET ved LOV-2025-06-20-105
 
-IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2005-02-18-10: § 23 Dokumentopplysninger skal lyde: (not understood)
   LOV-2005-02-18-10: § 26 Sletting av opphørte enheter skal lyde: (not understood)
-  LOV-2006-01-27-4: § 26 nytt fjerde ledd skal lyde: (§ 26 has no ledd 4)
-  LOV-2009-06-19-58: § 23 tredje punktum skal lyde: (§ 23 has no punktum 3)
+  LOV-2006-01-27-4: § 26 nytt fjerde ledd skal lyde: (an earlier change of § 26 was left out)
+  LOV-2006-06-30-58: § 23 første punktum skal lyde: (an earlier change of § 23 was left out)
+  LOV-2009-06-19-58: § 23 tredje punktum skal lyde: (an earlier change of § 23 was left out)
   LOV-2023-06-16-67: § 12 skal lyde: (§ 12 wanted, § 12, 16a, 22a given)
   LOV-2023-12-20-114: § 6 første ledd bokstav b og c skal lyde: (§ 6 ledd 1 has no bokstav b)
   LOV-2023-12-20-114: § 6 første ledd bokstav b og c skal lyde: (§ 6 ledd 1 has no bokstav b)
@@ -119,6 +120,7 @@ Kapittel 4. Meldingene til Enhetsregisteret.
 En registreringsenhet skal meldes og registreres i Enhetsregisteret senest samtidig med at enheten registreres i tilknyttet register.
 Registreringsenhet som ikke registreres i tilknyttet register har rett til å bli registrert i Enhetsregisteret.
 Departementet kan i forskrift gi regler som pålegger de registreringspliktige elektronisk innsending til registeret.
+[usikker: LOV-2023-06-16-67]
 
 § 13. Oppfyllelse av meldingsplikten ved førstegangsmelding.
 Førstegangsregistrering i Enhetsregisteret skjer ved at enheten melder opplysninger som nevnt i §§ 5 og 6 direkte til Enhetsregisteret eller til tilknyttet register som enheten er registreringspliktig til. Sendes meldingen til tilknyttet register, skal dette straks formidle opplysninger som nevnt i § 5 annet ledd videre til Enhetsregisteret for identifikasjon og tildeling av organisasjonsnummer.
@@ -178,8 +180,8 @@ Departementet gir regler om hvordan opplysningene skal gjøres tilgjengelige, og
 Kapittel 7. Forskjellige bestemmelser.
 
 § 23. Dokumentopplysninger.
-En registreringsenhets hjemmesider på Internett, brev og forretningsdokumenter uavhengig av hvilket medium de forefinnes på, skal inneholde enhetens organisasjonsnummer og navn. For enheter registrert i Merverdiavgiftsmanntallet skal salgsdokumenter i tillegg inneholde bokstavene MVA plassert bak organisasjonsnummeret.
-[usikker: LOV-2009-06-19-58]
+En registreringsenhets brev og forretningsdokumenter skal inneholde enhetens organisasjonsnummer i Enhetsregisteret. For enheter registrert i Merverdiavgiftsmanntallet skal salgsdokumenter i tillegg inneholde bokstavene MVA plassert bak organisasjonsnummeret.
+[usikker: LOV-2005-02-18-10, LOV-2006-06-30-58, LOV-2009-06-19-58]
 
 § 24. Legitimasjonsvirkninger
 Når det følger av rettsregler at det er avgjørende for en tredjepersons rettsstilling om denne kjente til et forhold eller ikke, skal det som er registrert i Enhetsregisteret, anses for å ha kommet til tredjepersonens kunnskap.
@@ -193,7 +195,7 @@ Dersom det er uklart hvordan feilen skal rettes, eller den av andre grunner ikke
 § 26. Sletting av opphørte enheter.
 Dersom registerføreren har grunn til å tro at en enhet er opphørt, skal han varsle enheten eller den meldepliktige kontaktperson om at enheten kan bli slettet dersom det ikke innen en nærmere angitt frist fremkommer opplysninger som gjør det sannsynlig at den fortsatt består.
 Bestemmelsen i første ledd gjelder ikke dersom et tilknyttet register etter særlovgivningen er tillagt ansvar for sletting av opphørte enheter.
-[usikker: LOV-2006-01-27-4]
+[usikker: LOV-2005-02-18-10, LOV-2006-01-27-4]
 
 § 27. Erstatning.
 Dersom Enhetsregisteret gir feil opplysning ved utskrift eller på annen dokumenterbar måte, har den som uforskyldt lider tap rett til erstatning av staten så fremt tapet skyldes:

@@ -10,7 +10,7 @@ Lov om inkassovirksomhet og annen inndriving av forfalte pengekrav (inkassoloven
 
 OPPHEVET ved LOV-2026-05-22-19
 
-IKKE FULLSTENDIG: 25 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 31 endringer er ikke satt inn:
   LOV-1993-06-11-83: § 4 første ledd nytt annet og tredje punktum skal lyde: (the sentence has a list)
   LOV-1993-06-11-83: § 4 første ledd nytt annet og tredje punktum skal lyde: (the sentence has a list)
   LOV-1993-06-11-83: § 19 nytt annet ledd skal lyde: (ledd 2 became 5, not 3)
@@ -27,15 +27,21 @@ IKKE FULLSTENDIG: 25 endringer er ikke satt inn:
   LOV-2002-12-20-106: § 26 blir ny § 32 og vert endra slik: (not understood)
   LOV-2002-12-20-106: Første ledd skal lyde: (not understood)
   LOV-2002-12-20-106: Noverande kapittel VIII vert nytt kapittel IX og §§ 27-29 blir nye §§ 33-35. (not understood)
-  LOV-2004-06-25-51: I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav (inkassoloven) skal § 26 første punktum lyde: (§ 26 has 2 ledd)
-  LOV-2005-06-17-83: § 10 andre ledd bokstav f skal lyde: (§ 10 ledd 2 has no bokstav f)
+  LOV-2004-06-25-51: I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav (inkassoloven) skal § 26 første punktum lyde: (an earlier change of § 26 was left out)
+  LOV-2005-06-17-83: § 10 andre ledd bokstav f skal lyde: (an earlier change of § 10 was left out)
   LOV-2005-06-17-83: § 30 tredje ledd skal lyde: (no § 30)
+  LOV-2007-01-26-3: 88. I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav skal § 23 første ledd annet punktum lyde: (an earlier change of § 23 was left out)
   LOV-2009-06-19-48: Lov om endringer i lov 12. juni 1981 nr. 52 om verdipapirfond og enkelte andre lover (listed as changed, but no change was read)
   LOV-2009-06-19-74: § 32 annet ledd skal lyde: (no § 32)
   LOV-2009-06-19-74: § 32 første ledd innledningsvis skal lyde: (not understood)
   LOV-2012-06-22-35: I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav skal § 30 første ledd lyde: (no § 30)
   LOV-2015-06-19-65: § 32 første ledd innledningen skal lyde: (no § 32)
   LOV-2015-06-19-65: § 32 annet ledd skal lyde: (no § 32)
+  LOV-2018-06-01-23: 5. Lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav § 28 nytt tredje ledd skal lyde: (an earlier change of § 28 was left out)
+  LOV-2019-12-13-79: § 28 nytt fjerde ledd skal lyde: (an earlier change of § 28 was left out)
+  LOV-2019-12-20-109: 2. I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav skal § 28 andre ledd lyde: (an earlier change of § 28 was left out)
+  LOV-2022-05-12-28: 4. I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav skal § 19 andre ledd lyde: (an earlier change of § 19 was left out)
+  LOV-2024-06-21-46: 4. I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav skal § 19 andre ledd lyde: (an earlier change of § 19 was left out)
 
 Ot.prp.nr.2 (1987–1988), Innst.O.nr.53 (1987–1988), Besl.O.nr.67 (1987–1988). Odels- og Lagtingsvedtak henholdsvis 26. april og 3. mai 1988. Fremmet av Justis- og politidepartementet.
 Endringer i andre lover:
@@ -122,7 +128,7 @@ Betalingsoppfordringen skal angi
   e) at unnlatt betaling kan føre til ytterligere kostnader for skyldneren og til rettslig inndriving.
 Fullstendige opplysninger som nevnt i andre ledd bokstavene c og d er det ikke nødvendig å gi dersom beregningen av kravet er særdeles omfattende. Samlet krav må likevel alltid oppgis, og det må opplyses at en fullstendig oppstilling vil bli gitt ved forespørsel.
 Varsel om rettslig inndriving som nevnt i andre ledd bokstav e kan isteden sendes som et særskilt senere varsel med en egen betalingsfrist på minst 14 dager. § 9 andre ledd gjelder tilsvarende.
-[usikker: LOV-2005-06-17-83]
+[usikker: LOV-2002-12-20-106, LOV-2005-06-17-83]
 
 § 11. Plikter før rettslig inndriving
 Før en inkassator setter i verk rettslig inndriving, må inkassatoren ha sendt skyldneren en betalingsoppfordring med varsel om at rettslig inndriving vil bli satt i verk, jf § 10. De betalingsfrister som skyldneren har fått, må dessuten ha løpt ut, og inkassatoren må ha vurdert om kravet er rettmessig.
@@ -165,9 +171,9 @@ I forbrukerforhold kan gebyr eller annen godtgjørelse for utstedelse og sending
 Kongen kan ved forskrift fastsette beløp som fordringshavere kan kreve av en erstatningsansvarlig skyldner
   a) når det etter kravets forfall er sendt skriftlig purring, eller inkassovarsel etter § 9, og
   b) når fordringshaveren selv har sendt en betalingsoppfordring som tilfredsstiller kravene i § 10.
-Kongen kan gi forskrift om høyere beløp som en fordringshaver kan kreve av en erstatningsansvarlig skyldner som erstatning for kostnader ved å drive inn kravet selv, når en advokat som har stilt sikkerhet etter advokatloven § 5, har den faglige ledelse av inndrivingen.
+Beløpene som fastsettes kan variere etter størrelsen av pengekravene.
 Med de begrensninger som følger av § 20 kan en fordringshaver som har hatt større kostnader ved å drive inn kravet selv, kreve disse erstattet istedenfor beløp fastsatt i medhold av første ledd.
-[usikker: LOV-1993-06-11-83]
+[usikker: LOV-1993-06-11-83, LOV-2022-05-12-28, LOV-2024-06-21-46]
 
 § 20. Forskrift om maksimal erstatningsplikt
 Kongen kan ved forskrift fastsette maksimalsatser for den erstatning fordringshavere kan kreve av en skyldner for kostnader ved å ha engasjert en inkassator eller for andre kostnader ved utenrettslig inndriving. Satsene kan variere etter størrelsen av pengekravene.
@@ -180,35 +186,38 @@ Kapittel VIII. Taushetsplikt, sikkerhetsstillelse, tilsynsmyndighet og sanksjone
 § 22. Taushetsplikt
 En inkassator, dennes ansatte og andre hjelpere har plikt til å bevare taushet overfor uvedkommende om det de i forbindelse med inkassovirksomheten får vite om noens personlige forhold eller drifts- og forretningsforhold. Dette gjelder ikke dersom ingen berettiget interesse tilsier taushet.
 Første ledd hindrer ikke at opplysninger overlates til eller lovlig brukes i kredittopplysningsvirksomhet som drives i samsvar med personopplysningsloven.
+[usikker: LOV-2002-12-20-106]
 
 § 23. Sikkerhetsstillelse
-En inkassator som driver inkassovirksomhet i form av ervervsmessig og stadig inndriving av forfalte pengekrav for andre, skal stille sikkerhet. Gjelder tvisten fordringshaverens krav på å få dekket kostnadene ved inndrivingen, kan den likevel bringes inn etter tvistelovens regler til behandling for de alminnelige domstolene sammen med hovedkravet.
+En inkassator som driver inkassovirksomhet i form av ervervsmessig og stadig inndriving av forfalte pengekrav for andre, skal stille sikkerhet. Sikkerheten hefter for ansvar inkassatoren pådrar seg overfor fordringshavere og skyldnere ved utøvelsen av inkassovirksomheten.
 Kongen gir nærmere forskrift om sikkerhetsstillelsen.
+[usikker: LOV-2002-12-20-106, LOV-2007-01-26-3]
 
 § 24. Bevillings- og tilsynsmyndighet
 Tilsyn med inkassovirksomhet som drives i medhold av en inkassobevilling etter § 5, føres av Kredittilsynet etter lov 7 desember 1956 nr 1 om Kredittilsynet.
 Kredittilsynet tildeler og inndrar inkassobevillinger, jf §§ 5 og 25.
 Kredittilsynet kan gi inkassatorer som driver inkassovirksomhet i medhold av bevilling etter § 5, pålegg om å endre praksis som medfører fare for overtredelser av loven her eller av lov om Kredittilsynet.
 Kredittilsynet kan nedlegge forbud mot inkassovirksomheten dersom ett eller flere av vilkårene i § 4 første ledd ikke er oppfylt for inkassovirksomhet som drives i medhold av inkassobevilling etter § 5. Kredittilsynet kan i stedet gi inkassatoren en frist for å oppfylle vilkårene.
+[usikker: LOV-2002-12-20-106]
 
 § 26. Straff
 Med bøter eller fengsel inntil tre måneder, eller begge deler, straffes den som forsettlig overtrer eller medvirker til overtredelse av
   a) §§ 4, 5, 6, 22, forskrifter i medhold av §§ 6 eller 20, pålegg i medhold av § 24 tredje ledd eller forbud i medhold av § 24 fjerde ledd, eller
   b) §§ 8, 9, 10 eller 11, forutsatt at disse bestemmelsene er overtrådt gjentatte ganger eller at overtredelsen er grov.
 Den som uaktsomt overtrer eller medvirker til en overtredelse som nevnt i første ledd, straffes med bøter.
-[usikker: LOV-2004-06-25-51]
+[usikker: LOV-2002-12-20-106, LOV-2004-06-25-51]
 
 Kapittel VIII. Ikrafttredelse, overgangsbestemmelser og endring i andre lover
 
 § 27. Ikrafttredelse
 Loven trer i kraft fra den tid Kongen bestemmer.
+[usikker: LOV-2002-12-20-106]
 
 § 28. Taushetsplikt. Utlevering av opplysninger fra Folkeregisteret
 Loven gjelder inndriving av pengekrav som forfaller etter lovens ikrafttredelse. Loven gjelder også inndriving av pengekrav som en inkassator etter lovens ikrafttredelse får i oppdrag å drive inn.
-Første ledd hindrer ikke at opplysninger overlates til eller lovlig brukes i foretak som driver kredittopplysningsvirksomhet i samsvar med kredittopplysningsloven.
-Første ledd er ikke til hinder for å gi opplysninger til Økokrim om forhold som gir mistanke om at det foreligger hvitvasking eller terrorfinansiering. En oversendelse i god tro av opplysninger som nevnt i første punktum medfører ikke brudd på taushetsplikten og gir ikke grunnlag for straffansvar eller erstatningsansvar, med mindre det foreligger grov uaktsomhet.
-En inkassator kan begjære kontaktopplysninger for dødsbo utlevert fra Folkeregisteret. Folkeregistermyndigheten kan, uten hinder av taushetsplikt, utlevere opplysningen når det er nødvendig for utførelsen av inkassooppdrag etter denne loven.
+Inkassovirksomhet i medhold av kommunale inkassobevillinger etter lovene 21 juni 1913 eller 1 februar 1936 nr 3 om inkasso-, auksjons- og rettshjelpsvirksomhet som er tildelt før loven her trer i kraft, kan ikke utøves mer enn ett år etter at loven trer i kraft. En innehaver av en personlig, kommunal inkassobevilling skal uten ytterligere dokumentasjon gis inkassobevilling etter § 5 i loven her, dersom vedkommende søker om dette innen ett år etter at loven har trådt i kraft. Det samme gjelder for styremedlemmer i foreninger og selskaper som har hatt kommunal inkassobevilling.
 Auksjonsvirksomhet i medhold av kommunale auksjonsbevillinger etter de lovene som er nevnt i andre ledd og som er tildelt før loven her trer i kraft, kan fortsette uten særskilt polititillatelse etter lov 6 juni 1980 nr 21 om handelsvirksomhet § 4-1 i ett år etter at loven her trer i kraft.
+[usikker: LOV-2002-12-20-106, LOV-2018-06-01-23, LOV-2019-12-13-79, LOV-2019-12-20-109]
 
 § 29. Oppheving og endring i andre lover
 Fra den tiden loven tar til å gjelde, gjøres følgende endringer i andre lover:
@@ -242,6 +251,7 @@ Første ledd gjelder heller ikke for den som driver kredittopplysning eller hand
 (9) Lov 6 juni 1980 nr 21 om handelsvirksomhet
 § 4-2 skal lyde:
 Bestemmelsene i § 4-1 gjelder ikke for auksjonsvirksomhet som drives av lensmenn etter oppdrag fra offentlig myndighet eller av advokater.
+[usikker: LOV-2002-12-20-106]
 
 § 30 a. Klagebehandling av vedtak etter loven
 Departementet kan gi forskrift om at en klagenemnd skal avgjøre klager på Finanstilsynets vedtak etter denne loven.

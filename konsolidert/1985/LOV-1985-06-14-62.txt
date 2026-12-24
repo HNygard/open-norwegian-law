@@ -10,7 +10,7 @@ Lov om Verdipapirsentral.
 
 OPPHEVET ved LOV-2002-07-05-64
 
-IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
   LOV-1992-06-05-51: Lov om Norges Postbank. (listed as changed, but no change was read)
   LOV-1992-06-26-86: § 57 første ledd tredje punktum skal lyde: (no § 57)
   LOV-1992-06-26-86: § 77 nr 2 annet ledd annet punktum skal lyde: (no § 77)
@@ -18,6 +18,8 @@ IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
   LOV-1992-06-26-86: § 4-2 tredje ledd skal lyde: (1 places, 2 texts)
   LOV-1996-11-22-67: Lov om endringer i andre lover som følge av lov om statens postselskap og lov om statens jernbanetrafikkselskap m.m. (listed as changed, but no change was read)
   LOV-1997-06-19-79: § 3-1 annet ledd bokstav e) skal lyde: (1 places, 2 texts)
+  LOV-1999-06-18-42: I lov 14. juni 1985 nr. 62 om Verdipapirsentral skal § 3-1 annet ledd bokstav d oppheves. (an earlier change of § 3-1 was left out)
+  LOV-1999-09-03-72: I lov 14. juni 1985 nr. 62 om Verdipapirsentral skal § 4-2 fjerde ledd første punktum lyde: (an earlier change of § 4-2 was left out)
 
 Ot.prp.nr.83 (1984–1985), Innst.O.nr.101 (1984–1985) og Besl.O.nr.105 (1984–1985). Odels- og Lagtingsvedtak henholdsvis 30. mai og 6. juni 1985. Fremmet av Finans- og tolldepartementet.
 Endringer i andre lover:
@@ -129,12 +131,14 @@ Kontoførere kan være
   a) forretningsbanker
   b) sparebanker
   c) Norges Bank
+  d) Bank som eies av staten ved Postverket.
   e) Verdipapirforetak
   f) obligasjonsutstedende kredittforetak
   g) Forvaltningsselskap for verdipapirfond for så vidt gjelder fondsandeler i fond forvaltningsselskapet administrerer.
   h) Andre foretak eller grupper av foretak, herunder foretak med hovedsete i en annen stat som omfattes av Det europeiske økonomiske samarbeidsområde, etter nærmere bestemmelser av Kongen.
 En kontofører kan begrense sin virksomhet til bare å omfatte bestemte typer av fondsaktiver.
 En kontofører kan ikke nekte å åpne konto for registrering av fondsaktiver hvor vedkommende kontofører selv fører utstederkonto. I andre tilfelle kan kontoføring bare nektes, dersom særlige grunner foreligger. En nektelse kan bringes inn for Verdipapirsentralens klagenemnd.
+[usikker: LOV-1997-06-19-79, LOV-1999-06-18-42]
 
 § 3-2
 Verdipapirforetak kan registrere kjøp og salg av registrerte fondsaktiver direkte i Verdipapirsentralen, selv om de ikke er kontoførere. Det samme gjelder andre foretak som med hjemmel i lov er gitt adgang til å opptre som mellommann ved omsetning av fondsaktiver som er registrert i Verdipapirsentralen.
@@ -169,8 +173,9 @@ Kongen kan gi nærmere forskrifter om investors konti i Verdipapirsentralen.
 Den som etter registeret fremstår som berettiget, eller godtgjør at rådigheten er gått over til ham ved rettighetshavers død, kan disponere over innestående på en konto, med mindre annet følger av bestemmelser gitt i lov eller i medhold av lov. Tilsvarende gjelder for registrert innehaver av begrenset rettighet i en konto, for så vidt gjelder disponering av denne rettighet. Registrering kan skje ved fullmektig.
 Avtalt panterett kan registreres etter krav fra panthaver som avleder sin rett fra kontohaver. Kontofører kan kreve avtalen bekreftet.
 Utleggsforretning kan registreres selv om saksøkte ikke er registrert som rettighetshaver. Tilsvarende gjelder ved arrest og andre tvangsforretninger.
-Åpning av offentlig forhandling om tvangsakkord eller konkurs registreres i samsvar med reglene i konkursloven §§ 36 og 79. Slik registrering kan også omfatte konti hvor skyldneren ikke er registrert som rettighetshaver.
+Ved åpning av konkurs eller offentlige forhandlinger om tvangsakkord skal skifteretten sørge for registrering av dette i Verdipapirsentralen. Slik registrering kan også omfatte konti hvor skyldneren ikke er registrert som rettighetshaver.
 Umyndiggjørelse skal registreres sammen med opplysninger om oppnevnt verge.
+[usikker: LOV-1992-06-26-86, LOV-1999-09-03-72]
 
 § 4-3. Fullmakter
 Kontohaver kan registrere:

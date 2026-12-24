@@ -8,7 +8,7 @@ Endringslover: LOV-2005-12-09-115, LOV-2006-06-16-20, LOV-2006-12-15-85, LOV-200
 
 Lov om betaling og innkreving av skatte- og avgiftskrav (skattebetalingsloven).
 
-IKKE FULLSTENDIG: 100 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 134 endringer er ikke satt inn:
   LOV-2006-12-15-85: § 24-1 femte ledd skal lyde: (no § 24-1)
   LOV-2006-12-15-85: § 24-3 tredje ledd skal lyde: (no § 24-3)
   LOV-2006-12-15-85: § 5-14 fjerde ledd skal lyde: (§ 5-14 has text between its ledd)
@@ -49,11 +49,15 @@ IKKE FULLSTENDIG: 100 endringer er ikke satt inn:
   LOV-2008-12-12-100: § 19-3 nr. 16 fjerde avsnitt skal lyde: (not understood)
   LOV-2009-06-19-55: Ny § 11-4 femte ledd skal lyde: (§ 11-4 has no ledd 5)
   LOV-2009-06-19-55: Ny § 11-7 tredje ledd skal lyde: (§ 11-7 has no ledd 3)
-  LOV-2009-06-19-58: § 10-60 fjerde ledd skal lyde: (§ 10-60 has no ledd 4)
+  LOV-2009-06-19-58: § 10-60 fjerde ledd skal lyde: (an earlier change of § 10-60 was left out)
   LOV-2009-12-11-124: Ny § 16-50 og ny deloverskrift skal lyde: (not understood)
-  LOV-2010-06-25-40: § 10-60 fjerde ledd skal lyde: (§ 10-60 has no ledd 4)
+  LOV-2010-06-25-40: § 10-60 fjerde ledd skal lyde: (an earlier change of § 10-60 was left out)
+  LOV-2010-06-25-40: § 11-4 tredje ledd skal lyde: (an earlier change of § 11-4 was left out)
+  LOV-2010-06-25-40: § 16-20 andre ledd andre punktum skal lyde: (an earlier change of § 16-20 was left out)
   LOV-2010-12-10-69: § 5-1 første ledd nytt tredje punktum skal lyde: (§ 5-1 ledd 1 has no punktum 3)
-  LOV-2010-12-10-69: § 5-14 annet ledd nytt annet punktum skal lyde: (§ 5-14 has text between its ledd)
+  LOV-2010-12-10-69: § 5-14 annet ledd nytt annet punktum skal lyde: (an earlier change of § 5-14 was left out)
+  LOV-2010-12-10-69: § 10-60 tredje ledd skal lyde: (an earlier change of § 10-60 was left out)
+  LOV-2010-12-10-69: § 11-4 annet ledd skal lyde: (an earlier change of § 11-4 was left out)
   LOV-2013-06-21-72: Lov om endring i lov 22. juni 2012 nr. 41 om endringar i lov 17. juni 2005 nr. 67 om betaling og innkreving av skatte- og avgiftskrav (listed as changed, but no change was read)
   LOV-2015-06-19-54: § 2-4 til § 2-8 oppheves. (not understood)
   LOV-2015-06-19-65: § 18-1 første ledd skal lyde: (§ 18-1 has no ledd 3)
@@ -62,53 +66,83 @@ IKKE FULLSTENDIG: 100 endringer er ikke satt inn:
   LOV-2016-05-27-14: § 4-3 annet punktum skal lyde: (§ 4-3 has no punktum 2)
   LOV-2016-05-27-14: Nåværende § 1-1 annet ledd bokstav b til i blir bokstav c til ny bokstav j. (not understood)
   LOV-2016-12-20-114: § 5-1 tredje ledd tredje punktum skal lyde: (§ 5-1 ledd 3 has no punktum 3)
+  LOV-2016-12-20-114: § 10-60 annet ledd skal lyde: (an earlier change of § 10-60 was left out)
+  LOV-2016-12-20-114: § 11-4 annet ledd annet punktum oppheves. (an earlier change of § 11-4 was left out)
+  LOV-2016-12-20-114: § 11-4 tredje ledd skal lyde: (an earlier change of § 11-4 was left out)
+  LOV-2016-12-20-114: § 16-20 første ledd siste punktum oppheves. (an earlier change of § 16-20 was left out)
   LOV-2016-12-20-120: Lov om endringer i lov 27. mai 2016 nr. 14 om skatteforvaltning (skatteforvaltningsloven) (listed as changed, but no change was read)
   LOV-2017-06-21-81: § 11-2 fyrste og andre ledd skal lyde: (§ 11-2 has no ledd 8)
   LOV-2017-06-21-81: § 11-2 fyrste og andre ledd skal lyde: (§ 11-2 has no ledd 8)
   LOV-2017-06-21-81: § 11-2 åttende ledd skal lyde: (§ 11-2 has no ledd 8)
+  LOV-2017-06-21-81: § 11-4 fyrste ledd skal lyde: (an earlier change of § 11-4 was left out)
   LOV-2017-12-19-123: § 16-51 oppheves. (no § 16-51)
+  LOV-2018-06-22-65: § 1-1 andre ledd bokstav a skal lyde: (an earlier change of § 1-1 was left out)
+  LOV-2018-06-22-65: § 5-1 fyrste ledd skal lyde: (an earlier change of § 5-1 was left out)
   LOV-2018-06-22-65: § 5-4 fyrste ledd skal lyde: (two texts for ledd 1)
+  LOV-2018-06-22-65: § 16-20 fyrste ledd skal lyde: (an earlier change of § 16-20 was left out)
   LOV-2018-06-22-65: § 5-4 fyrste ledd skal lyde: (two texts for ledd 1)
-  LOV-2019-06-21-36: § 11-4 nytt sjette ledd skal lyde: (§ 11-4 has no ledd 6)
+  LOV-2019-06-21-36: § 11-4 nytt sjette ledd skal lyde: (an earlier change of § 11-4 was left out)
+  LOV-2019-12-20-97: § 16-20 tredje ledd oppheves. (an earlier change of § 16-20 was left out)
+  LOV-2019-12-20-97: Nåværende fjerde ledd blir tredje ledd. (an earlier change of § 16-20 was left out)
   LOV-2019-12-20-97: § 5-4a første ledd nåværende annet punktum blir nytt tredje punktum. (no § 5-4a)
   LOV-2019-12-20-97: § 5-4a første ledd annet punktum skal lyde: (no § 5-4a)
+  LOV-2020-06-23-105: § 1-1 tredje ledd bokstav d vert oppheva. (an earlier change of § 1-1 was left out)
   LOV-2020-06-23-105: § 2-2 andre ledd skal lyde: (no § 2-2)
   LOV-2020-12-18-149: § 10-3 skal lyde: (1 places, no text)
+  LOV-2020-12-21-166: § 1-1 annet ledd bokstav a skal lyde: (an earlier change of § 1-1 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2022-03-11-8: § 1-1 annet ledd bokstav j skal lyde: (§ 1-1 ledd 2 has no bokstav j)
+  LOV-2022-03-11-8: § 1-1 annet ledd bokstav j skal lyde: (an earlier change of § 1-1 was left out)
+  LOV-2022-03-11-8: § 1-1 tredje ledd skal lyde: (an earlier change of § 1-1 was left out)
   LOV-2022-03-11-8: § 10-51 annet og tredje ledd skal lyde: (§ 10-51 has no ledd 2)
   LOV-2022-03-11-8: § 10-51 annet og tredje ledd skal lyde: (§ 10-51 has no ledd 2)
   LOV-2022-03-11-8: Deloverskriften til §§ 10-40 og 10-41 skal lyde: (not understood)
   LOV-2022-03-11-8: § 10-41 overskriften og første ledd skal lyde: (2 places, no text)
   LOV-2022-03-11-9: § 14-10 skal lyde: (1 places, no text)
+  LOV-2022-12-20-107: § 1-1 tredje ledd bokstav b og c skal lyde: (an earlier change of § 1-1 was left out)
+  LOV-2022-12-20-107: § 1-1 tredje ledd bokstav b og c skal lyde: (an earlier change of § 1-1 was left out)
   LOV-2022-12-20-110: Lov om endringer i tollavgiftsloven (listed as changed, but no change was read)
-  LOV-2023-06-16-48: § 10-51 tredje ledd skal lyde: (§ 10-51 has no ledd 3)
+  LOV-2023-06-16-48: § 10-41 tredje ledd skal lyde: (an earlier change of § 10-41 was left out)
+  LOV-2023-06-16-48: § 10-51 tredje ledd skal lyde: (an earlier change of § 10-51 was left out)
+  LOV-2023-06-16-48: § 14-10 fyrste ledd skal lyde: (an earlier change of § 14-10 was left out)
+  LOV-2023-06-16-48: § 10-41 fyrste og andre ledd skal lyde: (an earlier change of § 10-41 was left out)
+  LOV-2023-06-16-48: § 10-41 fyrste og andre ledd skal lyde: (an earlier change of § 10-41 was left out)
   LOV-2023-06-16-49: Lov om oppheving av lov 15. desember 2006 nr. 85 om endringer i lov 17. juni 2005 nr. 67 om betaling og innkreving av skatte- og avgiftskrav (listed as changed, but no change was read)
-  LOV-2023-12-20-99: § 5-4 første ledd tredje punktum skal lyde: (§ 5-4 ledd 1 has no punktum 3)
+  LOV-2023-12-20-99: § 5-2 annet ledd skal lyde: (an earlier change of § 5-2 was left out)
+  LOV-2023-12-20-99: § 5-4 første ledd tredje punktum skal lyde: (an earlier change of § 5-4 was left out)
   LOV-2023-12-20-99: Deloverskriften til §§ 14-20 og 14-21 skal lyde: (not understood)
+  LOV-2024-01-12-5: § 1-1 andre ledd ny bokstav m skal lyde: (an earlier change of § 1-1 was left out)
+  LOV-2024-01-12-5: § 10-51 første ledd bokstav b skal lyde: (an earlier change of § 10-51 was left out)
   LOV-2024-01-12-5: § 10-53 nytt fjerde ledd skal lyde: (§ 10-53 has no ledd 4)
-  LOV-2024-01-12-5: § 10-60 femte ledd skal lyde: (§ 10-60 has no ledd 5)
+  LOV-2024-01-12-5: § 10-60 femte ledd skal lyde: (an earlier change of § 10-60 was left out)
   LOV-2024-01-12-5: Kapittel 10 annen deloverskrift skal lyde: (not understood)
   LOV-2025-04-25-12: § 3-6 første ledd skal lyde: (no § 3-6)
   LOV-2025-04-25-12: §§ 14-1 til 14-6 samt overskriften Utlegg oppheves. (not understood)
   LOV-2025-04-25-12: § 18-2 skal lyde: (1 places, no text)
+  LOV-2025-06-20-63: § 18-1 første ledd første punktum skal lyde: (an earlier change of § 18-1 was left out)
   LOV-2025-06-20-63: § 5-14 første ledd skal lyde: (1 places, 2 texts)
-  LOV-2025-12-22-120: § 11-7 tredje ledd skal lyde: (§ 11-7 has no ledd 3)
-  LOV-2025-12-22-120: § 10-51 nytt fjerde ledd skal lyde: (§ 10-51 has no ledd 4)
+  LOV-2025-12-22-120: § 11-7 tredje ledd skal lyde: (an earlier change of § 11-7 was left out)
+  LOV-2025-12-22-120: § 10-51 nytt fjerde ledd skal lyde: (an earlier change of § 10-51 was left out)
   LOV-2025-12-22-124: Lov om endringer i innkrevingsloven (listed as changed, but no change was read)
+  LOV-2026-06-19-41: § 1-1 andre ledd bokstav h skal lyde: (an earlier change of § 1-1 was left out)
   LOV-2026-06-19-41: Gjeldende §§ 10-31 og 10-32 blir nye §§ 10-40 og 10-41. (there is a § 10-40 already)
   LOV-2026-06-19-41: Gjeldende §§ 10-31 og 10-32 blir nye §§ 10-40 og 10-41. (there is a § 10-41 already)
   LOV-2026-06-19-41: § 1-1 andre ledd bokstav i oppheves. (not understood)
   LOV-2026-06-19-41: Overskriften til §§ 10-30, 10-31 og 10-32 skal lyde: (not understood)
-  LOV-2026-12-18-84: § 5-4 første ledd tredje punktum skal lyde: (§ 5-4 ledd 1 has no punktum 3)
-  LOV-2026-12-18-84: § 11-4 femte ledd skal lyde: (§ 11-4 has no ledd 5)
-  LOV-2026-12-18-84: § 11-7 tredje ledd skal lyde: (§ 11-7 has no ledd 3)
+  LOV-2026-12-18-84: § 1-1 annet ledd bokstav a skal lyde: (an earlier change of § 1-1 was left out)
+  LOV-2026-12-18-84: § 1-1 annet ledd bokstav d oppheves. (an earlier change of § 1-1 was left out)
+  LOV-2026-12-18-84: § 4-3 første punktum skal lyde: (an earlier change of § 4-3 was left out)
+  LOV-2026-12-18-84: § 4-5 første ledd skal lyde: (an earlier change of § 4-5 was left out)
+  LOV-2026-12-18-84: § 5-4 første ledd tredje punktum skal lyde: (an earlier change of § 5-4 was left out)
+  LOV-2026-12-18-84: § 11-2 fjerde ledd skal lyde: (an earlier change of § 11-2 was left out)
+  LOV-2026-12-18-84: § 11-4 femte ledd skal lyde: (an earlier change of § 11-4 was left out)
+  LOV-2026-12-18-84: § 11-7 tredje ledd skal lyde: (an earlier change of § 11-7 was left out)
   LOV-2026-12-18-84: Overskrift til nytt kapittel 6a skal lyde: (1 places, no text)
   LOV-2026-12-18-84: Ny § 6a-1 skal lyde: (§ 6a-1 wanted, § 6a given)
-  LOV-2026-12-21-98: § 10-53 tredje ledd skal lyde: (§ 10-53 has no ledd 3)
-  LOV-2026-12-21-98: § 10-60 femte ledd skal lyde: (§ 10-60 has no ledd 5)
-  LOV-2026-12-21-98: § 11-4 nytt syvende ledd skal lyde: (§ 11-4 has no ledd 7)
-  LOV-2026-12-21-98: § 10-53 fjerde ledd skal lyde: (§ 10-53 has no ledd 3)
+  LOV-2026-12-21-98: § 10-53 tredje ledd skal lyde: (an earlier change of § 10-53 was left out)
+  LOV-2026-12-21-98: § 10-60 femte ledd skal lyde: (an earlier change of § 10-60 was left out)
+  LOV-2026-12-21-98: § 11-2 sjette ledd skal lyde: (an earlier change of § 11-2 was left out)
+  LOV-2026-12-21-98: § 11-4 nytt syvende ledd skal lyde: (an earlier change of § 11-4 was left out)
+  LOV-2026-12-21-98: § 10-53 fjerde ledd skal lyde: (an earlier change of § 10-53 was left out)
 
 Ot.prp.nr.83 (2004–2005), Innst.O.nr.130 (2004–2005) og Besl.O.nr.118 (2004–2005). Odels- og lagtingsvedtak hhv. 14. og 17. juni 2005. Fremmet av Finansdepartementet.
 Følgende lov oppheves:
@@ -137,21 +171,22 @@ Kapittel 1 Lovens virkeområde
 § 1-1. Virkeområde
 Loven gjelder betaling og innkreving av skatte- og avgiftskrav.
 Med skatte- og avgiftskrav menes:
-  a) skatt på formue og inntekt og tonnasjeskatt etter skatteloven (formues- og inntektsskatt) og trygdeavgift etter folketrygdloven kapittel 23, herunder forskuddstrekk, skattetrekk etter §§ 5-4, 5-4a og 5-4b, forskuddsskatt, terminskatt og restskatt etter kapitlene 5 til 7 i loven her, samt krav på skatt fastsatt ved summarisk fellesoppgjør etter skatteforvaltningsloven § 12-4
+  a) skatt på formue og inntekt og tonnasjeskatt etter skatteloven (formues- og inntektsskatt) og trygdeavgift etter folketrygdloven kapittel 23, herunder forskuddstrekk, forskuddsskatt og restskatt etter kapitlene 5 til 7 i loven her, samt krav på skatt fastsatt ved summarisk fellesoppgjør etter skatteforvaltningsloven § 12-4
   b) skatt på formue og inntekt etter lov 29. november 1996 nr. 68 om skatt til Svalbard (svalbardskatt). For skatt fastsatt ved lønnstrekk gjelder særregler i svalbardskatteloven § 5-2.
   c) skatt på formue og inntekt etter lov 13. juni 1975 nr. 35 om skattlegging av undersjøiske petroleumsforekomster m.v. (petroleumsskatt), herunder terminskatt og restskatt etter nevnte lov
+  d) arbeidsgiveravgift etter folketrygdloven kapittel 23, herunder krav fastsatt ved summarisk fellesoppgjør etter ligningsloven § 9-5 nr. 8
   e) arveavgift etter lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver
   f) merverdiavgift etter merverdiavgiftsloven
   g) særavgifter omfattet av lov 19. mai 1933 nr. 11 om særavgifter
-  h) særavgifter etter særavgiftsloven, unntatt dokumentavgift
+  h) særavgifter omfattet av lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter
   i) Toll omfattet av tolloven.
   k) kompensasjon for merverdiavgift etter lov 12. desember 2003 nr. 108 om kompensasjon av merverdiavgift for kommuner, fylkeskommuner mv.
-  m) suppleringsskatt etter suppleringsskatteloven.
 Med mindre annet er særskilt bestemt gjelder reglene om skatte- og avgiftskrav tilsvarende så langt de passer for:
-  a) renter etter kapittel 11, omkostninger og gebyrer fastsatt i medhold av denne lov, lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver, tollavgiftsloven, vareførselsloven, skatteforvaltningsloven og kassasystemlova § 8,
-  b) tilleggsskatt fastsatt i medhold av skatteforvaltningsloven, tilleggsavgift fastsatt i medhold av lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver og tilleggstoll fastsatt i medhold av tolloven, og
-  c) tvangsmulkt etter § 5-16, lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 43, tolloven § 16-16, skatteforvaltningsloven § 14-1 og kassasystemlova § 7.
-[usikker: LOV-2022-03-11-8]
+  a) renter etter kapittel 11, omkostninger og gebyrer fastsatt i medhold av lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver, tolloven, skatteforvaltningsloven og kassasystemlova § 8,
+  b) tilleggsskatt fastsatt i medhold av skatteforvaltningsloven, tilleggsavgift fastsatt i medhold av lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver og tilleggstoll fastsatt i medhold av tolloven,
+  c) tvangsmulkt etter § 5-16, lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 43, tolloven § 16-16, skatteforvaltningsloven § 14-1 og kassasystemlova § 7, og
+  d) ansvarsbeløp etter § 16-51.
+[usikker: LOV-2016-05-27-14, LOV-2018-06-22-65, LOV-2020-06-23-105, LOV-2020-12-21-166, LOV-2022-03-11-8, LOV-2022-12-20-107, LOV-2024-01-12-5, LOV-2026-06-19-41, LOV-2026-12-18-84]
 
 § 1-2. Andre offentlige krav
 Departementet kan i forskrift bestemme at hele eller deler av loven skal gjelde for andre krav som tilkommer staten når kravet har tvangsgrunnlag.
@@ -215,8 +250,8 @@ Naturressursskatt etter skatteloven kapittel 18 skal for personlige skattytere u
 Terminskatt på inntekt som nevnt i skatteloven § 20-3 utskrives etter bestemmelsene i kapittel 6a.
 
 § 4-3. Særlige saksbehandlingsregler for forskuddsutskrivingen
-Forvaltningslovens regler gjelder ikke for utskriving av forskuddstrekk og forskuddsskatt etter kapitlene 4 til 6 og terminskatt etter kapittel 6a.
-[usikker: LOV-2016-05-27-14]
+Forvaltningslovens regler gjelder ikke for utskriving av forskuddstrekk og forskuddsskatt etter kapitlene 4 til 6. Ligningslovens saksbehandlingsregler gjelder tilsvarende så langt de passer.
+[usikker: LOV-2016-05-27-14, LOV-2026-12-18-84]
 
 § 4-4. Opplysningsplikt
 Skattyter plikter å sende de meldinger og å gi de opplysninger som er nødvendige for at skattekontoret skal få fastsatt og regulert forskuddstrekk, forskuddsskatt og skattetrekk etter § 5-4 i samsvar med bestemmelsene i denne del av loven. Det samme gjelder for terminskatt. Departementet gir nærmere regler om meldeplikten.
@@ -224,12 +259,13 @@ Første ledd gjelder tilsvarende for arbeidsgiver.
 Skattyter som ikke etterkommer plikten til å sende melding eller pålegg om å gi opplysninger, eller som gir uriktige eller ufullstendige opplysninger, har ikke krav på å få endret skattekontorets avgjørelse vedrørende forskuddstrekk eller forskuddsskatt.
 
 § 4-5. Stedet for forskuddsutskriving
-Forskuddsutskrivingen foretas av skattekontoret. Terminskatt utskrives av Oljeskattekontoret.
+Forskuddsutskrivingen foretas av skattekontoret.
 Skattedirektoratet kan uttøve de funksjoner som tilligger skattekontorene.
 Forskudd på skatt for skattytere som skal svare naturressursskatt til en annen kommune enn kontorkommunen, skrives ut særskilt av ligningskontoret for vedkommende kommune.
 For personlige skattytere som ikke er bosatt i riket, og upersonlige skattytere som ikke er hjemmehørende i riket, foretas forskuddsutskrivingen av ligningskontoret for den kommunen som er angitt i skatteloven § 3-4.
 For personlige skattytere som ikke er bosatt i riket, men som mottar lønn fra den norske stat, jf. skatteloven § 2-3 første ledd bokstav g, foretas forskuddsutskrivingen av Oslo likningskontor.
 Skattedirektoratet kan utøve de funksjoner som tilligger ligningskontoret eller bestemme at utskrivingen skal skje ved et annet ligningskontor enn det som følger av denne paragrafen.
+[usikker: LOV-2006-12-15-85, LOV-2026-12-18-84]
 
 § 4-6. Særregler for forskuddstrekk og forskuddsskatt
 Endres skattereglene etter at forskuddsutskrivingen er foretatt, og dette medfører at de beløp som trekkes eller betales i løpet av inntektsåret ikke kommer til å svare til den skatt som ventes fastsatt, kan departementet, for alle skattytere eller enkelte grupper, bestemme at forskuddstrekk eller forskuddsskatt skal skje etter andre satser eller med andre beløp enn som er fastsatt ved forskuddsutskrivingen.
@@ -246,21 +282,21 @@ De bestemmelser som blir gitt i medhold av første og annet ledd, kunngjøres p�
 Kapittel 5. Forskuddstrekk og skattetrekk
 
 § 5-1. Skattekort
-Før inntektsårets begynnelse skal skattekontoret utstede skattekort som angir trekkets størrelse og hvordan trekk skal gjennomføres, for alle skattytere som må forutsettes å få trekkpliktig inntekt av betydning. Skattekontoret kan når som helst i løpet av inntektsåret utstede nytt skattekort når det er gjort feil ved skattekortet, eller når andre særlige grunner gjør det urimelig å ikke utstede nytt skattekort. Skattekort gjøres tilgjengelig for arbeidsgiver elektronisk.
+Før inntektsårets begynnelse skal skattekontoret utstede skattekort som angir forskuddstrekkets størrelse og hvordan forskuddstrekk skal gjennomføres, for alle skattytere som må forutsettes å få trekkpliktig inntekt av betydning. Skattekontoret kan når som helst i løpet av inntektsåret utstede nytt skattekort når det er gjort feil ved skattekortet, eller når andre særlige grunner gjør det urimelig å ikke utstede nytt skattekort. Skattekort gjøres tilgjengelig for arbeidsgiver elektronisk.
 Arbeidsgiver plikter å innhente skattekort før inntektsårets begynnelse for de personlige skattyterne arbeidsgiver plikter å foreta forskuddstrekk for, og sørge for at skattekortopplysningene er oppdaterte før hver lønnskjøring, slik at forskuddstrekket blir foretatt etter siste beregnede skattekort. Arbeidsgiver kan ikke bruke opplysningene til andre formål enn det som fremgår av denne loven.
 Før inntektsårets begynnelse utarbeider skattekontoret en skattetrekksmelding for skattyter, som viser beregnet forskuddstrekk, beregningsgrunnlaget for skattetrekket, og opplysninger om hvem som har etterspurt skattekort for skattyteren i foregående inntektsår. Skattekontoret skal utarbeide nye skattetrekksmeldinger dersom det blir gjort endringer i skattekortet, eller når nye arbeidsgivere etterspør skattekortet.
 Skattedirektoratet registrerer hvem som har etterspurt skattekort for skattyter.
 Skattyter har rett til innsyn i egne skattekortopplysninger og i opplysninger om hvilke arbeidsgivere som har etterspurt og mottatt skattekort fra skatteetaten.
 Trekktabeller og skjema for skattekort fastsettes av Skattedirektoratet.
 Departementet kan i forskrift gi nærmere regler til utfylling av denne paragrafen.
-[usikker: LOV-2010-12-10-69, LOV-2016-12-20-114]
+[usikker: LOV-2010-12-10-69, LOV-2016-12-20-114, LOV-2018-06-22-65]
 
 § 5-2. Fastsetting av forskuddstrekkets størrelse
 Forskuddstrekket fastsettes slik at de beløp som trekkes i løpet av året, sammen med eventuell forskuddsskatt, så vidt mulig kommer til å svare til det beløp som skatten og trygdeavgiften ventes å ville utgjøre etter de satser og regler som gjelder for vedkommende år.
-Forskuddstrekket kan fastsettes slik at trekket alene skal svare til den forventede fastsatte skatt og trygdeavgift.
+Forskuddstrekket kan fastsettes slik at trekket alene skal svare til den forventede utlignede skatt og trygdeavgift.
 Ved fastsetting av forskuddstrekkets størrelse og ved andre avgjørelser som treffes på forskuddsstadiet, tas det ikke hensyn til et beløp som svarer til 12 prosent av minstefradraget etter skatteloven §§ 6-30 til 6-32.
 Departementet kan i forskrift gi nærmere regler til utfylling av denne paragrafen.
-[usikker: LOV-2008-12-12-100]
+[usikker: LOV-2008-12-12-100, LOV-2023-12-20-99]
 
 § 5-3. Fritak for forskuddstrekk og tilbakebetaling av innbetalt forskuddstrekk
 Skattyter som åpenbart ikke vil få utlignet skatt, kan fritas for forskuddstrekk.
@@ -364,7 +400,7 @@ plikt til å gi opplysninger om innskudds- og gjeldskonti som navngitt person, b
 Enhver som utfører eller har utført arbeid eller oppdrag for arbeidsgiveren, plikter på samme vilkår som i første ledd første punktum å gi opplysninger om sitt tjenesteforhold eller oppdrag knyttet til arbeidsgiveren. Dersom arbeidsgiver skal utstyre en arbeidstaker med id-kort etter regler gitt i medhold av arbeidsmiljøloven § 4-1 syvende ledd, kan skattekontoret kreve at arbeidstakeren framviser id-kortet.
 Næringsdrivende plikter på samme vilkår som i første ledd første punktum å gi opplysninger om ethvert økonomisk mellomværende som vedkommende har eller har hatt med arbeidsgiveren, når opplysningene knytter seg til begge parters virksomhet. Det kan kreves opplysning om og spesifisert oppgave over varelevering og -kjøp, tjenester, vederlag og andre forhold som knytter seg til mellomværendet og oppgjøret for dette. Dette gjelder også omsetning som er skjedd gjennom mellommann.
 Også den som har fått fullmakt fra skattekontoret til å foreta bokettersyn etter § 5-13, kan kreve opplysninger etter første til tredje ledd.
-[usikker: LOV-2006-12-15-85, LOV-2010-12-10-69]
+[usikker: LOV-2006-12-15-85, LOV-2010-12-10-69, LOV-2015-12-18-116, LOV-2025-06-20-63]
 
 § 5-15. Klage over pålegg
 Den som får pålegg etter §§ 5-13a, 5-13c eller 5-14, kan klage over pålegget dersom vedkommende mener at han ikke har plikt eller lovlig adgang til å etterkomme pålegget. Klagen kan være muntlig.
@@ -513,6 +549,7 @@ Utløper betalingsfristen på en lørdag, søndag eller helligdag eller lovfeste
 
 § 10-3. Proklama i dødsbo
 Proklama som utstedes i dødsbo etter lov 21. februar 1930 om skifte kapittel 12, har ingen virkning for skatte- og avgiftskrav.
+[usikker: LOV-2020-12-18-149]
 
 § 10-4. Forskrifter
 Departementet kan i forskrift gi regler til utfylling og gjennomføring av bestemmelsene i dette kapitlet, og herunder bestemme at skatte- og avgiftskrav som er lavere enn en nærmere fastsatt beløpsgrense, ikke skal betales eller tilbakebetales.
@@ -563,6 +600,7 @@ Innenlands merverdiavgift og arveavgift
 Innenlands merverdiavgift for en periode forfaller til betaling samme dag som det skal leveres omsetningsoppgave til avgiftsmyndighetene etter merverdiavgiftsloven § 15-8.
 Beløp som nevnt i merverdiavgiftsloven § 11-4 annet ledd forfaller til betaling samme dag som det skal leveres melding etter merverdiavgiftsloven § 15-11 annet ledd.
 Departementet kan i forskrift gi regler om avvikende forfallstidspunkt for enkelte situasjoner.
+[usikker: LOV-2026-06-19-41]
 
 § 10-31. Arveavgift
 Med de unntak som følger av annet til fjerde ledd, forfaller arveavgift til betaling med følgende frister, regnet fra det tidspunkt da rådigheten over midlene i henhold til lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver §§ 9 og 10 anses ervervet:
@@ -593,26 +631,26 @@ Innenlands særavgifter forfaller til betaling samtidig med at avgiftsplikten op
   d) avgift ved urettmessig bruk av merket olje etter særavgiftsloven § 1, som forfaller til betaling tre uker etter at melding om kravet er sendt.
 For virksomheter som er registrert som særavgiftspliktige hos skattekontoret, forfaller særavgiften for en periode til betaling samme dag som det skal leveres skattemelding.
 Departementet kan i forskrift gi nærmere regler om forfallstidspunktene for krav som omhandlet i første ledd og avvikende forfallstidspunkt i enkelte situasjoner for krav som omhandlet i annet ledd.
-[usikker: LOV-2026-06-19-41]
+[usikker: LOV-2022-03-11-8, LOV-2026-06-19-41]
 
 § 10-41. Toll, merverdiavgift og særavgifter som oppstår ved innførsel
-Tollavgift og andre avgifter som oppstår ved innførsel, og som ikke belastes tollkreditten, dags- eller månedsoppgjørsordning, jf. § 14-20, forfaller til betaling samtidig med at plikten til å beregne avgiftene oppstår.
-Krav som belastes tollkreditten eller månedsoppgjørsordning en kalendermåned, forfaller til betaling den 18. i neste måned.
-Skatte- og avgiftskrav belastet dagsoppgjørsordningen forfaller til betaling første virkedag etter frigjøring for prosedyren overgang til fri disponering. Skattekontoret kan fastsette en nærmere frist for når på forfallsdagen betaling må ha skjedd.
+Toll og avgifter som oppstår ved innførsel, og som ikke belastes tollkreditten eller dagsoppgjørsordningen, jf. § 14-20, forfaller til betaling samtidig med at tollplikten oppstår.
+Krav som belastes tollkreditten en kalendermåned, forfaller til betaling den 18. i neste måned.
+Skatte- og avgiftskrav belastet dagsoppgjørsordningen forfaller til betaling første virkedag etter fortolling. Skattekontoret kan fastsette en nærmere frist for når på forfallsdagen betaling må ha skjedd.
 Departementet kan i forskrift gi nærmere regler om forfall for krav som belastes dagsoppgjørsordningen, og om forfall for krav hvor det er gitt midlertidig toll- og avgiftsfritak.
-[usikker: LOV-2026-06-19-41]
+[usikker: LOV-2022-03-11-8, LOV-2023-06-16-48, LOV-2026-06-19-41]
 
 Andre krav
 
 § 10-51. Andre skatte- og avgiftskrav
 Følgende skatte- og avgiftskrav forfaller til betaling tre uker etter at melding om kravet er sendt:
   a) Tvangsmulkt etter § 1-1 tredje ledd bokstav c
-  b) skatt fastsatt tidlig etter bestemmelser gitt i medhold av skatteforvaltningsloven § 8-16, jf. § 8-2
+  b) ansvarskrav etter ligningsloven § 10-7
   c) forsinkelsesavgift etter ligningsloven § 10-1 og gebyr etter ligningsloven §§ 10-8, 10-9 og 10-10, merverdiavgiftsloven § 21-1a og kassasystemlova § 8
   d) skatt fastsatt ved forhåndsligning etter ligningsloven § 8-10
   e) krav fastsatt ved summarisk fellesoppgjør etter ligningsloven § 9-5 nr. 8
   f) tilleggsskatt etter ligningsloven §§ 10-2 til 10-5, tilleggsavgift etter merverdiavgiftsloven § 21-3, folketrygdloven § 24-4 tredje ledd, lov 19. juni 1964 nr. 14 om avgift på arv og visse gaver § 44, lov 19. mai 1933 nr. 11 om særavgifter § 3, lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter § 3, og tilleggstoll etter tolloven § 16-10.
-[usikker: LOV-2022-03-11-8, LOV-2023-06-16-48, LOV-2025-12-22-120]
+[usikker: LOV-2022-03-11-8, LOV-2023-06-16-48, LOV-2024-01-12-5, LOV-2025-12-22-120]
 
 § 10-52
 Ansvarskrav etter kapittel 16, ansvarskrav etter § 4-1 annet ledd og ansvarskrav etter lov 13. desember 1996 nr. 87 om skatt på honorar til utenlandske artister m.v. § 7 skal betales senest to uker etter at melding om kravet er sendt, jf. tvangsfullbyrdelsesloven § 4-18.
@@ -626,9 +664,9 @@ Tilgodebeløp
 
 § 10-60. Tilgodebeløp
 Når det er betalt for mye skatt eller avgift, skal beløpet og renter etter § 11-4 tilbakebetales den skatte- eller avgiftspliktige så snart som mulig, og senest tre uker etter at vedtaket som medførte tilbakebetaling ble truffet, når ikke annet er bestemt i lov eller forskrift. Tilbakebetalingen skal også omfatte renter som er betalt av refusjonsbeløpet. Renter som er påløpt, men ikke betalt, bortfaller.
-For tilgodebeløp som oppstår ved egenretting av tidligere levert skattemelding, regnes fristen fra skatte- og avgiftsmyndighetene har godkjent beløpet til utbetaling.
-For tilgodebeløp som oppstår etter ordinær avregning, jf. § 7-1, regnes fristen fra skatteoppgjøret ble sendt skattyter. I andre tilfeller regnes fristen fra det tidspunktet avregningen ble foretatt.
-[usikker: LOV-2007-12-14-110, LOV-2009-06-19-58, LOV-2010-06-25-40, LOV-2024-01-12-5, LOV-2026-12-21-98]
+For tilgodebeløp som oppstår etter ordinær avregning, jf. § 7-1, regnes fristen fra skatteoppgjøret er ferdig eller utlegging av skattelistene er kunngjort. I andre tilfeller regnes fristen fra det tidspunktet avregningen ble foretatt.
+For krav på tilbakebetaling av merverdiavgift til registrerte næringsdrivende etter lov 19. juni 1969 nr. 66 om merverdiavgift § 24 regnes fristen fra omsetningsoppgaven er mottatt av avgiftsmyndigheten.
+[usikker: LOV-2007-12-14-110, LOV-2009-06-19-58, LOV-2010-06-25-40, LOV-2010-12-10-69, LOV-2016-12-20-114, LOV-2024-01-12-5, LOV-2026-12-21-98]
 
 § 11
 På bakgrunn av meldepliktiges opplysninger mv. utsteder skattekontoret en oppgjørsblankett for den som er trekkpliktig etter § 7. Den trekkpliktige skal gi opplysninger om samtlige skattepliktige ytelser som er utbetalt til artisten i forbindelse med arrangementet, og eventuelle fradragsberettigede utgifter, samt beregne skattetrekkets størrelse.
@@ -646,22 +684,22 @@ Reglene om fremskyndet forfall i § 10-20 fjerde ledd og § 10-21 annet ledd er 
 Det skal beregnes rente av økning i skatt og avgift som fastsettes ved vedtak om endring mv. eller som skyldes at den skatte- og avgiftspliktige selv endrer en tidligere levert oppgave. Det skal ikke beregnes rente ved summarisk endring etter ligningsloven § 9-9.
 Renten er beregnet fra forfallstidspunktet for kravene etter §§ 10-1 til 10-41, fram til det treffes vedtak om endring mv. eller ny endret oppgave kom fram til skatte- og avgiftsmyndighetene, med de unntak som følger av tredje til syvende ledd.
 Av økning i skatt etter ny avregning, jf. § 7-2, beregnes renten fra 1. januar i året etter skattefastsettingsåret.
-Av skatt som nevnt i skatteloven § 20-3 etter ny avregning, jf. § 7-2, beregnes renten fra 1. januar i året etter inntektsåret.
+Av petroleumsskatt etter ny avregning, jf. § 7-2, beregnes renten fra 1. januar i året etter inntektsåret.
 Av for mye utbetalt refusjon etter merverdiavgiftsloven § 10-1 og for mye utbetalt avgift etter merverdiavgiftsloven § 11-5, beregnes renten fra beløpet ble utbetalt og fram til det treffes vedtak om endring mv.
-Av for mye utbetalt kompensasjon for merverdiavgift beregnes renten fra beløpet ble utbetalt og fram til det treffes vedtak om endring mv., eller ny endret melding kommer fram til skatte- og avgiftsmyndighetene.
+Dersom arveavgift i medhold av § 10-31 fjerde ledd blir betalt senere enn den forfallstid som følger av § 10-31 første og annet ledd, skal det betales rente av avgiftsbeløpet for tiden fra ordinært forfall og fram til endelig avgiftsfastsettelse skjer.
 Er det foretatt innbetalinger til dekning av skatte- og avgiftskravet før det er truffet vedtak om endring mv. eller før melding om egenretting av tidligere levert oppgave er kommet fram til skatte- og avgiftsmyndighetene, beregnes renten fram til betalingstidspunktet.
-[usikker: LOV-2017-06-21-81]
+[usikker: LOV-2017-06-21-81, LOV-2026-12-18-84, LOV-2026-12-21-98]
 
 § 11-3. Rentegodtgjørelse ved forsinket utbetaling
 Ved utbetaling av skatt eller avgift senere enn forfallstidspunktet i § 10-60, skal det ytes rentegodtgjørelse for tiden fra forfallstidspunktet fram til utbetaling skjer. Det ytes ikke rentegodtgjørelse så lenge manglende utbetaling skyldes at Skatteetaten ikke har mottatt opplysninger om konto, og det heller ikke er besluttet å utbetale tilgodebeløpet på annen måte. Det samme gjelder hvis utbetaling av tilgodebeløp ikke lar seg gjennomføre på grunn av forhold ved kontoen utenfor Skatteetatens kontroll.
 Lov 17. desember 1976 nr. 100 om renter ved forsinket betaling m.m. § 2 annet ledd gjelder tilsvarende.
 
 § 11-4. Rentegodtgjørelse ved utbetaling etter vedtak om endring mv. og egenretting
-Ved utbetaling av for mye betalt skatt eller avgift som følge av vedtak om endring mv. eller ved egenretting av tidligere levert melding, skal det ytes rentegodtgjørelse fra betaling fant sted fram til forfallstidspunktet i § 10-60.
-Ved tilbakebetaling etter ny avregning beregnes renten fra det ferdige skatteoppgjøret etter ordinær avregning ble sendt skattyter.
-Ved utbetaling av merverdiavgift som tidligere ikke er innbetalt, ytes renter fra tre uker etter fristen for innlevering av skattemelding for vedkommende skattleggingsperiode.
+Ved utbetaling av for mye betalt skatt eller avgift som følge av vedtak om endring mv. eller ved egenretting av tidligere levert oppgave, skal det ytes rentegodtgjørelse fra betaling fant sted fram til forfallstidspunktet i § 10-60.
+Ved tilbakebetaling etter ny avregning beregnes renten fra det ferdige skatteoppgjøret eller utlegg av skattelisten er kunngjort.
+Ved utbetaling av merverdiavgift som tidligere ikke er innbetalt, ytes renter fra tre uker etter fristen for innlevering av oppgave for vedkommende termin, jf. lov 19. juni 1969 nr. 66 om merverdiavgift §§ 31, 31a, 33 og 40.
 Ved utbetaling i andre tilfeller enn omhandlet i første ledd kan det ytes rentegodtgjørelse når særlige forhold tilsier det. Departementet kan i forskrift bestemme at rentegodtgjørelse skal ytes i andre tilfeller selv om det ikke foreligger særlige forhold.
-[usikker: LOV-2009-06-19-55, LOV-2019-06-21-36, LOV-2026-12-18-84, LOV-2026-12-21-98]
+[usikker: LOV-2009-06-19-55, LOV-2010-06-25-40, LOV-2010-12-10-69, LOV-2016-12-20-114, LOV-2017-06-21-81, LOV-2019-06-21-36, LOV-2026-12-18-84, LOV-2026-12-21-98]
 
 § 11-5. Rentetillegg og rentegodtgjørelse ved skatteavregningen
 Restskatt tillegges rentetillegg. Rentetillegget beregnes med rentesats etter § 11-6 annet ledd annet punktum, redusert med 22 prosent. Rentetillegget beregnes fra 1. juli i inntektsåret for personlige skattytere og fra 15. mars i året etter inntektsåret for upersonlige skattytere, og fram til forfallsfristen for første termin av restskatten. Det skal ikke beregnes rentetillegg av restskatt som betales innen 31. mai i skattefastsettingsåret.
@@ -672,6 +710,7 @@ Upersonlige skattytere som får utbetalt overskytende forskudd på skatt etter k
   a) Når samlet forskuddsskatt innbetalt senest 31. mai i året etter inntektsåret overstiger fastsatt skatt, gis rentegodtgjørelse for det overstigende beløpet med rentesats etter § 11-6 annet ledd annet punktum redusert med 22 prosent, beregnet fra 15. mars i året etter inntektsåret og fram til skatteoppgjøret blir sendt skattyter.
   b) Ved avregning etter tidlig fastsetting, gis rentegodtgjørelse etter tredje ledd bokstav a bare når avregning skjer senere enn 31. mai i året etter inntektsåret.
 Departementet kan i forskrift gi nærmere regler om rentetillegg og rentegodtgjørelse ved skatteavregningen.
+[usikker: LOV-2006-12-15-85]
 
 § 11-6. Rentesatser
 Rentesatsen for rente etter §§ 11-1 og 11-3 skal tilsvare satsen fastsatt i medhold av lov 17. desember 1976 nr. 100 om renter ved forsinket betaling m.m. § 3 første ledd første punktum. Er det innvilget betalingsordning for arveavgift fordi arven eller gaven vesentlig omfatter næringsvirksomhet, skal renten være halvparten av satsen etter første punktum.
@@ -701,12 +740,15 @@ Utlegg
 
 § 14-1. Tvangsgrunnlag for utlegg
 Skatte- og avgiftskrav er tvangsgrunnlag for utlegg.
+[usikker: LOV-2025-04-25-12]
 
 § 14-2. Forholdet til tvangsfullbyrdelsesloven
 Tvangsfullbyrdelsesloven gjelder tilsvarende så langt den passer ved innkrevingsmyndighetenes gjennomføring av utleggsforretninger. Dette gjelder likevel ikke §§ 5-1 til 5-5 og §§ 7-1 til 7-8.
+[usikker: LOV-2025-04-25-12]
 
 § 14-3. Forretning for utleggspant
 Skattekontoret kan holde forretning for utleggspant for krav som nevnt i denne loven eller forskrift gitt i medhold av loven.
+[usikker: LOV-2025-04-25-12]
 
 § 14-4. Utleggstrekk
 Skattekontoret kan nedlegge utleggstrekk for krav som nevnt i denne loven eller forskrift gitt i medhold av loven.
@@ -714,28 +756,32 @@ Det kan tas utleggstrekk i følgende ytelser:
   a) lønn mv. etter dekningsloven § 2-7. Dette gjelder også der lønnstakeren selv innkrever lønnen. Lønnstakeren plikter da å innbetale trekkbeløpet til arbeidsgiveren,
   b) godtgjørelse for arbeid eller oppdrag utført som ledd i selvstendig næringsvirksomhet. Hvis ikke skyldneren samtykker i en høyere trekkprosent, kan innkrevingsmyndighetene bare ta utleggstrekk i inntil 20 prosent av godtgjørelsen. Begrensningene i adgangen til å ta utleggstrekk i dekningsloven § 2-7 første ledd første punktum gjelder tilsvarende.
 Departementet kan i forskrift gi nærmere regler om beregning av trekkgrunnlaget.
+[usikker: LOV-2025-04-25-12]
 
 § 14-5. Gjennomføring av utleggstrekk
 Utleggstrekk nedlagt av skattekontoret gjelder også for det organet som utbetaler dagpenger under arbeidsløshet etter folketrygdloven kapittel 4 og sykepenger etter folketrygdloven kapittel 8. Bestemmelsen i § 5-10 annet ledd gjelder tilsvarende for utleggstrekk.
 Ved utleggstrekk nedlagt av skattekontoret skal arbeidsgivere som har plikt til å ha skattetrekkskonto, følge de reglene som gjelder for oppgjør mv. for forskuddstrekk, jf. kapitlene 5 og 10. Arbeidsgiver skal ukrevet levere opplysninger om utleggstrekk for hver kalendermåned etter reglene i a-opplysningsloven.
 Det beløpet som er trukket går ikke inn i arbeidsgiverens konkursbo, og er heller ikke gjenstand for utlegg eller andre tvangsforføyninger fra enkeltforfølgende fordringshaveres side.
 Departementet kan i forskrift gi nærmere regler om gjennomføringen av utleggstrekk etter denne paragrafen, herunder bestemme at reglene i annet ledd ikke skal gjelde for enkelte kravstyper eller trekkpliktige.
+[usikker: LOV-2025-04-25-12]
 
 § 14-6. Begrensninger i utleggsadgangen for skatt og trygdeavgift
 Skattyter som har fått utskrevet eller fastsatt skatt og trygdeavgift av samme formue og inntekt for flere kommuner, kan unngå tvangsinnfordring ved å innbetale den høyeste utskrevne skatt og trygdeavgift etter hvert som den forfaller. Er deler av kravet betalt, kommer det betalte beløpet til fradrag.
 Første ledd fritar ikke for plikten til å betale naturressursskatt som ikke er medregnet ved fastsetting av den skatt som blir betalt. Skattyteren kan kreve at skattekontoret beregner størrelsen på det beløpet som skal betales.
 Personlige skattytere kan i tilfeller som nevnt i første ledd, kreve at skatteberegningen foretas på nytt. Den nye beregningen skal foretas som om formue og inntekt bare blir skattlagt i én kommune, og formue og inntekt fastsettes til det høyeste beløp.
 Første til tredje ledd gjelder også for den som er ansvarlig etter kapittel 16.
+[usikker: LOV-2025-04-25-12]
 
 Annen tvangsfullbyrdelse
 
 § 14-10
-Salg av varer mv. etter vareførselsloven § 4-4 andre ledd og § 11-6 skal skje gjennom namsmyndighetene etter reglene om tvangssalg i tvangsfullbyrdelsesloven kapittel 8 så langt de passer.
+Salg av varer mv. etter tolloven §§ 4-2, 4-31, 16-12 og 16-14 skal skje gjennom namsmyndighetene etter reglene om tvangssalg i tvangsfullbyrdelsesloven kapittel 8 så langt de passer.
 Skattekontoret kan begjære varen solgt 14 dager etter at skriftlig varsel er sendt tollskyldneren. Ved salg etter tolloven § 4-2 tredje ledd og § 16-14 skal tollskyldneren om mulig varsles. Har tollskyldneren ukjent adresse, kan salget skje 14 dager etter at varene er hentet inn eller tilbakeholdt etter tolloven §§ 4-2 og 16-12, eller når fristen tollmyndighetene har satt for tollekspedisjon av varene er utløpt.
 Skattekontoret kan angi om varene skal selges i fortollet eller ufortollet stand.
 Salget avsluttes ved at salgssummen utbetales til de berettigede. Kostnadene ved tvangssalget dekkes forlodds av salgssummen. Deretter dekkes kravet på toll, særavgifter og merverdiavgift før omkostningene ved lagerholdet. Panthavere og andre innehavere av begrensede rettigheter skal deretter ha dekning etter prioritet. Ved salg etter tolloven § 16-12 skal inndragningsbeløpet eller boten dekkes før krav etter tredje og fjerde punktum. Rettigheter som er rettsgyldig sikret i varen, skal likevel dekkes før de beløp tilbakeholdelsen gjelder, hvis ikke rettighetshaveren forsto eller burde forstått at varen skulle brukes til en overtredelse som nevnt i tolloven kapittel 16.
 Etter at samtlige krav er dekket, skal tollskyldneren ha et eventuelt overskytende beløp dersom han melder seg innen tre måneder etter at salget fant sted. Etter utløpet av denne fristen tilfaller beløpet statskassen.
 Departementet kan i forskrift gi nærmere regler til utfylling og gjennomføring av denne paragrafen, herunder om skattekontorets adgang til å kreve dekket omkostninger.
+[usikker: LOV-2022-03-11-9, LOV-2023-06-16-48]
 
 § 14-11. Stansning av kjøretøy
 Dersom krav på årsavgift, vektårsavgift, engangsavgift, omregistreringsavgift eller avgift for urettmessig bruk av merket mineralolje eller merket biodiesel ikke betales til rett tid, kan skattekontoret bestemme at bruken av det motorkjøretøyet som kravene knytter seg til, skal stanses inntil avgiftene er betalt. Det samme gjelder dersom påbud eller bestemmelser gitt i medhold av lov 19. juni 1959 nr. 2 om avgifter vedrørende motorkjøretøyer og båter § 1, ikke etterkommes.
@@ -752,11 +798,13 @@ Speditører som deklarerer varer for prosedyren overgang til fri disponering på
 Skattekontoret kan stille vilkår om sikkerhet før kreditt innvilges, eller senere.
 For bruk av tollkreditt skal det betales en særskilt godtgjørelse til statskassen. Departementet gir forskrift om gebyrets størrelse.
 Departementet kan i forskrift gi nærmere regler til utfylling og gjennomføring av denne paragrafen, herunder om vilkår for kreditt, opphør av kreditt og vilkår for sikkerhetsstillelse.
+[usikker: LOV-2023-12-20-99]
 
 § 14-21. Sikkerhetsstillelse for særavgiftene
 Skattekontoret skal ved registrering av avgiftspliktige kreve at det stilles sikkerhet for skyldig engangsavgift på motorvogn. De nærmere kravene til sikkerheten, herunder sikkerhetens omfang, fastsettes av skattekontoret ved registreringen, og kan senere endres.
 Skattekontoret kan kreve at virksomheter som er registrert som avgiftspliktige etter særavgiftsloven, stiller sikkerhet for fremtidig skyldig avgift. Krav om sikkerhetsstillelse kan stilles ved registrering av virksomheten eller senere. De nærmere kravene til sikkerhet, herunder sikkerhetens omfang, fastsettes av skattekontoret i det enkelte tilfellet.
 Departementet kan i forskrift sette nærmere vilkår for sikkerhetsstillelsen og angi hvilke momenter som skal vektlegges ved vurderingen av om sikkerhet skal kreves.
+[usikker: LOV-2023-12-20-99]
 
 Kapittel 15 Betalingsutsettelse og betalingsnedsettelse – lempning (opphevet)
 
@@ -793,7 +841,7 @@ Ansvar for forskuddstrekk og utleggstrekk
 § 16-20. Ansvar for forskuddstrekk og skattetrekk etter § 5-4 første ledd (kildeskatteordning)
 Dersom forskuddstrekk eller skattetrekk etter § 5-4 første ledd (kildeskatteordning) ikke blir foretatt i samsvar med reglene i kapittel 5 eller trukket beløp ikke blir betalt i samsvar med § 10-10, er de som har plikt til å foreta forskuddstrekk eller skattetrekk ansvarlig for beløpet. Unnlatelse av å foreta trekk medfører likevel ikke ansvar når det godtgjøres at forholdet ikke skyldes forsømmelse eller mangel på tilbørlig aktsomhet fra arbeidsgiver eller noen i hans tjeneste.
 Foreldelsesloven §§ 9 og 11 gjelder tilsvarende for ansvarskravet.
-[usikker: LOV-2008-12-12-100]
+[usikker: LOV-2008-12-12-100, LOV-2010-06-25-40, LOV-2016-12-20-114, LOV-2018-06-22-65, LOV-2019-12-20-97]
 
 § 16-22. Ansvar for skatt på renter og vederlag for bruk av eller retten til å bruke immaterielle rettigheter og visse fysiske eiendeler
 Dersom skattetrekk i renter og vederlag for bruk av eller retten til å bruke immaterielle rettigheter eller skip, fartøy, rigger mv., fly og helikopter ikke blir foretatt i samsvar med § 5-4b eller trukket beløp ikke blir betalt i samsvar med § 10-14, er den betaleren som har plikt til å foreta skattetrekk, ansvarlig for beløpet. Unnlatelse av å foreta trekk medfører likevel ikke ansvar når det godtgjøres at forholdet ikke skyldes forsømmelse eller mangel på tilbørlig aktsomhet fra selskapet eller noen i dets tjeneste.
@@ -832,14 +880,15 @@ Endelig rettsavgjørelse og forlik er bindende for alle skattekreditorene.
 Kapittel 18 Straff
 
 § 18-1. Straff ved unnlatt gjennomføring av forskuddstrekk
-Den som er pliktig til å foreta forskuddstrekk eller skattetrekk etter kapittel 5, og som unnlater å foreta eller sørge for at det blir foretatt beregning og trekk, herunder betaling etter § 10-10 første ledd, straffes med bot eller fengsel inntil 2 år. For gjentakelse av forsettlig handling som nevnt i første punktum, er straffen bøter eller fengsel inntil ett år.
+Den som er pliktig til å foreta forskuddstrekk etter kapittel 5, og som forsettlig eller grovt uaktsomt unnlater å foreta eller sørge for at det blir foretatt beregning og trekk, herunder separering etter § 5-12, straffes med bøter eller fengsel inntil seks måneder. For gjentakelse av forsettlig handling som nevnt i første punktum, er straffen bøter eller fengsel inntil ett år.
 Straff kommer ikke til anvendelse på handling som nevnt i første ledd hvis de beløp som er eller skulle vært trukket, likevel blir innbetalt til rett tid.
-[usikker: LOV-2015-06-19-65]
+[usikker: LOV-2015-06-19-65, LOV-2025-06-20-63]
 
 § 18-2. Straff ved brudd på opplysningsplikten mv.
 Den som bevirker eller søker å bevirke at innkrevingen av skatte- og avgiftskrav blir hindret eller vesentlig vanskeliggjort, ved å unnlate å gi opplysninger eller ved å gi uriktige opplysninger til fastsettings- eller innkrevingsmyndighetene, straffes med bot eller fengsel inntil 2 år. Med bot eller fengsel inntil 1 år straffes grovt uaktsom overtredelse av første punktum.
 Den som på annen måte enn nevnt i § 18-1 eller denne paragrafs første ledd gir uriktige opplysninger til fastsettings- eller innkrevingsmyndighetene, straffes med bot eller fengsel inntil 2 år. Med bot eller fengsel inntil 1 år straffes grovt uaktsom overtredelse av første punktum.
 Med bot eller fengsel inntil 2 år straffes den som unnlater å medvirke til kontrollundersøkelse etter §§ 5-13 og 5-14.
+[usikker: LOV-2025-04-25-12]
 
 Kapittel 19 Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
 
@@ -1008,3 +1057,4 @@ Det gis ikke fradrag for
 Kommunestyrer og fylkesting skal i forbindelse med budsjettet vedta satser for inntektsskatt til kommune og fylkeskommune. Disse satsene skal gjelde ved utskriving av forskuddstrekk og forskuddsskatt for personlige skattytere for det kommende inntektsåret for skattytere som plikter å betale forskudd på skatt etter skattebetalingsloven kapitlene 4 til 6. Vedtak må gjøres senest 1. november i året før inntektsåret. Departementet kan i forskrift forlenge denne fristen og gi nærmere regler om gjennomføringen av fristforlengelsen.
 § 15-5 fjerde ledd skal lyde:
 Ved beregningen av skatter får reglene om personfradrag tilsvarende anvendelse for fradrag etter denne paragraf, jf. likevel skattebetalingsloven § 8-2 tredje ledd.
+[usikker: LOV-2006-12-15-85, LOV-2007-12-14-110, LOV-2008-12-12-100]

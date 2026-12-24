@@ -8,7 +8,7 @@ Endringslover: LOV-1991-07-04-47, LOV-1992-11-27-113, LOV-1993-06-11-83, LOV-199
 
 Lov om forsikringsavtaler (forsikringsavtaleloven)
 
-IKKE FULLSTENDIG: 16 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
   LOV-1992-11-27-113: Ny § 10-4 skal lyde: (1 places, no text)
   LOV-1994-06-24-40: § 10-4 skal lyde: (no § 10-4)
   LOV-1998-07-17-56: Lov 16. juni 1989 nr. 69 om forsikringsavtaler § 1-3 annet ledd bokstav a nr. 2 skal lyde: (§ 1-3 ledd 2 bokstav a has no nr 2)
@@ -17,14 +17,17 @@ IKKE FULLSTENDIG: 16 endringer er ikke satt inn:
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
   LOV-2005-04-29-22: § 12-5 annet ledd blir nytt tredje punktum i første ledd. Nytt annet og tredje ledd skal lyde: (moves to another place)
   LOV-2005-04-29-22: § 3-2 til § 3-6 skal lyde: (not understood)
+  LOV-2008-06-27-65: § 1-3 nytt tredje ledd skal lyde: (an earlier change of § 1-3 was left out)
   LOV-2013-04-05-12: § 17-1 femte ledd tredje punktum skal lyde: (§ 17-1 ledd 5 has no punktum 3)
   LOV-2016-06-17-29: § 3-5 annet ledd skal lyde: (no § 3-5)
+  LOV-2020-12-18-149: § 17-1 femte ledd første punktum skal lyde: (an earlier change of § 17-1 was left out)
   LOV-2022-02-18-5: Ny første del skal lyde: (not understood)
   LOV-2022-06-17-59: Lov om endringer i naturskadeforsikringsloven mv. (etablering av naturskadekapital i Norsk Naturskadepool mv.) (listed as changed, but no change was read)
   LOV-2023-06-16-38: I lov 16. juni 1989 nr. 69 om forsikringsavtaler skal § 22-3 annet ledd lyde: (no § 22-3)
   LOV-2023-12-20-110: § 2-5 første ledd skal lyde: (no § 2-5)
   LOV-2023-12-20-110: § 3-1 andre ledd bokstav e skal lyde: (§ 3-1 ledd 2 has no bokstav e)
   LOV-2024-06-21-41: 1. I lov 16. juni 1989 nr. 69 om forsikringsavtaler skal § 22-3 tredje ledd lyde: (no § 22-3)
+  LOV-2026-06-19-48: § 17-1 femte ledd annet punktum skal lyde: (an earlier change of § 17-1 was left out)
 
 Ot.prp.nr.49 (1988–1989), Innst.O.nr.98 (1988–1989), Besl.O.nr.126 (1988–1989), Odels- og Lagtingsvedtak hhv. 6. og 12. juni 1989. Fremmet av Justis- og politidepartementet.
 Oppheving:
@@ -66,8 +69,7 @@ Med unntak for ansvarsforsikring etter § 7-8 kan bestemmelsene likevel fravikes
   c) når forsikringen knytter seg til registreringspliktig skip, jf sjøloven § 11, eller til innretninger som nevnt i sjøloven § 33 første ledd og §§ 39 og 507,
   d) når forsikringen knytter seg til luftfartøy, eller
   e) når forsikringen gjelder varer under internasjonal transport, herunder transport til og fra norsk kontinentalsokkel.
-For forsikringssøkere som er omfattet av annet ledd, gjelder ikke bestemmelsene i § 3-10.
-[usikker: LOV-1998-07-17-56]
+[usikker: LOV-1998-07-17-56, LOV-2008-06-27-65]
 
 § 1-4
 Når det er nødvendig som følge av avtale med fremmed stat, kan Kongen gi supplerende bestemmelser til del A.
@@ -106,11 +108,13 @@ Skal selskapets ansvar begynne å løpe en bestemt dag uten at tidspunktet er an
 Vil forsikringstakeren si opp forsikringen fra utløpet av forsikringstiden, må han eller hun varsle selskapet om dette senest en måned fra den dag selskapet har sendt ordinært premievarsel for den nye perioden til forsikringstakeren.
 Forsikringstakeren kan i forsikringstiden si opp et løpende forsikringsforhold dersom forsikringsbehovet faller bort eller det foreligger andre særlige grunner.
 Ved kollektiv forsikring kan bestemmelsen i annet ledd fravikes i forsikringavtalen.
+[usikker: LOV-2005-04-29-22]
 
 § 3-6. (fornyelse og endring av vilkårene i forbindelse med fornyelse)
 Gjelder en forsikring for et bestemt tidsrom på ett år eller mer, og ønsker selskapet ikke å forlenge forsikringen ut over den avtalte perioden, må det varsle forsikringstakeren om dette senest to måneder før utløpet av forsikringstiden. I motsatt fall fornyes forsikringsforholdet for ett år.
 Selskapet kan bare unnlate å fornye en forsikring som nevnt i første ledd når det foreligger særlige grunner som gjør det rimelig å gå til oppsigelse. Når fornyelse nektes, gjelder § 3-3 annet ledd annet og fjerde punktum tilsvarende. Det som er bestemt i leddet her, gjelder ikke dersom det er uttrykkelig avtalt at forsikringen skal opphøre ved utløpet av forsikringstiden.
 Vil selskapet endre vilkårene i forbindelse med fornyelse, skal det sammen med premievarslet for den nye forsikringsperioden gi forsikringstakeren de nye vilkår med en redegjørelse for de endringer som er gjort. Innføres det nye sikkerhetsforskrifter, skal selskapet gi forsikringstakeren et eksemplar av forskriften med en redegjørelse for hovedinnholdet. Det kan henvise til forskriften hvis det er rimelig å kreve at forsikringstakeren kjenner til innholdet. I tilfelle skal det opplyses at selskapet på forespørsel vil gi forsikringstakeren et eksemplar av den forskrift det er henvist til. En vilkårsendring som det ikke er redegjort for på denne måten, kan selskapet ikke påberope.
+[usikker: LOV-2005-04-29-22]
 
 § 3-7. (selskapets rett til å avbryte forsikringsforholdet i forsikringstiden)
 Selskapet kan si opp en løpende forsikring i samsvar med reglene i §§ 4-3 og 8-1 femte ledd. For øvrig kan det bare si opp en løpende forsikring når det foreligger et særlig forhold som er bestemt angitt i vilkårene, og oppsigelse er rimelig.
@@ -629,9 +633,9 @@ Et livsforsikringselskap skal registrere de livsforsikringsavtaler som det inng�
 Har noen ervervet en rett til forsikringen, skal selskapet på begjæring registrere ervervet. Bygger ervervet på en frivillig disposisjon, er det et vilkår for registrering at disposisjonen er foretatt av den som ifølge registeret er forsikringstaker. Selskapet skal gi melding om registreringen til forsikringstakeren og rettighetshaveren.
 Et tidligere registrert rettserverv kan kreves slettet dersom det legges fram bevis for at rettigheten er falt bort, eller at rettighetshaveren samtykker i slettingen.
 En gjenkallelig oppnevnelse av en begunstiget kan registreres eller slettes bare etter begjæring fra den som ifølge registeret er forsikringstaker. Melding fra forsikringstakeren etter § 15-3 første ledd anses som begjæring om registrering eller sletting.
-Er det åpnet offentlig skifte av forsikringstakerens bo, skal dette registreres dersom det begjæres av tingretten, jf arveloven § 91 annet ledd. Er det åpnet rekonstruksjonsforhandling, eller er konkurs åpnet i forsikringstakerens bo, skal dette registreres på begjæring av rekonstruktøren, eventuelt bostyreren eller tingretten, jf konkursloven §§ 6 og 79.
+Er det åpnet offentlig skifte av forsikringstakerens bo, skal dette registreres dersom det begjæres av skifteretten, jf skifteloven § 14 annet ledd. Er det åpnet offentlige forhandlinger om tvangsakkord, eller er konkurs åpnet i forsikringstakerens bo, skal dette registreres på begjæring av gjeldsnemnda, eventuelt bostyreren eller skifteretten, jf konkursloven §§ 36 og 79. Tilsvarende gjelder dersom forsikringstakeren blir umyndiggjort, jf umyndiggjørelsesloven § 14 annet ledd nr 2.
 En begjæring om registrering skal føres inn i en journal samme dag som den kommer inn til selskap, og innføres i registeret snarest mulig.
-[usikker: LOV-2013-04-05-12]
+[usikker: LOV-2013-04-05-12, LOV-2020-12-18-149, LOV-2026-06-19-48]
 
 § 17-2. (utskrift)
 Utskrift av registeret kan kreves av forsikringstakeren, forsikringstakerens ektefelle, den forsikrede, en endelig begunstiget, en panthaver i forsikringen eller i en panterett i forsikringen eller av skifteretten. En utskrift skal bygge på det som er innført i registeret på det tidspunkt den blir utlevert fra selskapet.

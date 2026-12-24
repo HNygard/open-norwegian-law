@@ -8,7 +8,7 @@ Endringslover: LOV-2012-06-22-58, LOV-2013-05-31-25, LOV-2014-05-09-16, LOV-2015
 
 Lov om beskyttelse av varemerker (varemerkeloven)
 
-IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2012-06-22-58: Lov om Patentstyret og Klagenemnda for industrielle rettar (patentstyrelova) (listed as changed, but no change was read)
   LOV-2019-06-21-49: § 12 tredje ledd andre punktum skal lyde: (§ 12 has text between its ledd)
   LOV-2019-06-21-49: § 50 fjerde punktum skal lyde: (§ 50 has 2 ledd)
@@ -17,9 +17,11 @@ IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
   LOV-2019-06-21-49: § 82 andre punktum bokstav h skal lyde: (§ 82 punktum 2 has no bokstav c)
   LOV-2019-06-21-49: § 21 første ledd andre punktum og § 28 andre punktum skal lyde: (2 places, 1 sentences)
   LOV-2019-06-21-49: § 34 første ledd andre punktum, § 40 første ledd fjerde punktum, § 42 andre punktum, § 43 første ledd tredje punktum og § 80 første ledd tredje punktum skal lyde: (5 places, 1 sentences)
-  LOV-2020-06-12-67: § 12 andre ledd første punktum bokstav b skal lyde: (§ 12 has text between its ledd)
-  LOV-2020-06-12-67: § 12 andre ledd andre punktum skal lyde: (§ 12 has text between its ledd)
-  LOV-2020-06-12-67: § 40 tredje ledd andre punktum skal lyde: (§ 40 has text between its ledd)
+  LOV-2020-06-12-67: § 12 andre ledd første punktum bokstav b skal lyde: (an earlier change of § 12 was left out)
+  LOV-2020-06-12-67: § 12 andre ledd andre punktum skal lyde: (an earlier change of § 12 was left out)
+  LOV-2020-06-12-67: § 40 tredje ledd andre punktum skal lyde: (an earlier change of § 40 was left out)
+  LOV-2020-06-12-67: § 80 første ledd skal lyde: (an earlier change of § 80 was left out)
+  LOV-2020-06-12-67: § 82 bokstav e skal lyde: (an earlier change of § 82 was left out)
 
 Prop.6 L (2009–2010) og Ot.prp.nr.98 (2008–2009), Innst.101 L (2009–2010), Lovvedtak 37 (2009–2010). Stortingets første og andre gangs behandling hhv. 4. og 11. mars 2010. Fremmet av Justis- og politidepartementet. Jf. EØS-avtalen vedlegg XVII nr. 9h (direktiv 2008/95/EF).
 Følgende lover oppheves:
@@ -184,6 +186,7 @@ Er det tvil om rettighetsforholdet, kan Patentstyret oppfordre vedkommende som k
 Pågår sak om overføring for Patentstyret, kan søknaden ikke endres, henlegges, avslås eller innvilges før spørsmålet om overføring er endelig avgjort.
 Er det reist søksmål om retten til varemerket, skal Patentstyret utsette behandlingen av sak om registrering eller overføring inntil søksmålet er rettskraftig avgjort.
 Patentstyret skal gi melding om avgjørelse i overføringssaken til søkeren og den som har krevd søknaden overført til seg. Endelig avgjørelse om at søknaden overføres, skal innføres i varemerkeregistret og kunngjøres.
+[usikker: LOV-2019-06-21-49]
 
 § 22. Registrering og kunngjøring
 Hvis søknaden oppfyller vilkårene i § 20, skal varemerket registreres og registreringsbrev sendes til søkeren. Registreringen skal kunngjøres.
@@ -223,6 +226,7 @@ Patentstyret kan bare ta hensyn til forhold som er berørt i innsigelsen. Er en 
 
 § 28. Retten til varemerket
 Hvis en innsiger krever registreringen av varemerket overført til seg, skal Patentstyret overføre registreringen hvis retten til varemerket blir godtgjort. Vedkommende skal i så fall betale ny søknadsavgift. § 21 annet til femte ledd gjelder tilsvarende.
+[usikker: LOV-2019-06-21-49]
 
 § 29. Avgjørelse i innsigelsessaker
 Patentstyret skal oppheve registreringen av et varemerke helt eller delvis hvis den er skjedd i strid med §§ 14 til 16, og registreringshindringen fortsatt foreligger, med mindre registreringen kan bestå etter § 29 a eller § 35 b. Registreringen av et fellesmerke eller garanti- eller kontrollmerke skal også oppheves hvis søknaden ikke inneholdt bestemmelser om bruken av merket, og mangelen ikke ble rettet under søknadsbehandlingen, eller hvis registreringen er skjedd i strid med § 12 a, § 15 tredje ledd eller § 20 tredje ledd, og merkehaveren ikke retter mangelen ved å endre bestemmelsene for bruken av merket. Registreringen av et varemerke skal likevel ikke oppheves av den grunn at den er skjedd i strid med § 14 første ledd annet punktum eller § 14 annet ledd hvis disse vilkårene var oppfylt da innsigelsen ble fremsatt.
@@ -251,6 +255,7 @@ Fornyelsen av en registrering skal innføres i varemerkeregistret og kunngjøres
 § 34. Endring av registrert varemerke
 Merkehaveren kan kreve at Patentstyret gjør endringer i et registrert varemerke hvis endringene er uvesentlige og ikke påvirker helhetsinntrykket av merket. Det skal betales fastsatt avgift.
 En endring av et registrert merke skal innføres i varemerkeregistret og kunngjøres. Nytt registreringsbrev skal sendes til merkehaveren.
+[usikker: LOV-2019-06-21-49]
 
 Kapittel 5 Overprøving, ugyldighet og sletting
 
@@ -289,7 +294,7 @@ Hvis kravet ikke oppfyller vilkårene i første ledd og § 39, skal Patentstyret
 Er kravet fremmet av andre enn innehaveren av registreringen, skal Patentstyret snarest mulig gi denne melding om kravet med en rimelig frist for uttalelse. Den som krever administrativ overprøving, skal gi melding om dette i rekommandert brev til alle lisenshavere som er registrert i varemerkeregistret med adresse. Dokumenteres det ikke at det er gitt slik melding, kan Patentstyret fastsette en frist for å gi melding. Oversittes fristen, skal kravet avvises.
 Er det innlevert to eller flere krav om overprøving av den samme varemerkeregistreringen, kan Patentstyret forene sakene hvis det ikke fremsettes en saklig begrunnet innvending mot dette.
 Patentstyret kan bare ta hensyn til forhold som er berørt i kravet.
-[usikker: LOV-2020-06-12-67]
+[usikker: LOV-2019-06-21-49, LOV-2020-06-12-67]
 
 § 41. Forholdet mellom saker for Patentstyret og domstolene
 Krav om administrativ overprøving kan ikke fremsettes så lenge et søksmål om ugyldighet eller sletting ikke er rettskraftig avgjort. Hvis det reises søksmål om ugyldighet eller sletting før det er truffet endelig avgjørelse i sak om administrativ overprøving, skal Patentstyret stanse behandlingen inntil søksmålet er rettskraftig avgjort hvis kravet om administrativ overprøving er fremsatt av andre enn merkehaveren.
@@ -298,11 +303,13 @@ Krav om administrativ overprøving kan ikke fremsettes av en part som tidligere 
 
 § 42. Ugyldighet og sletting i visse særlige tilfeller
 Hvis merkehaveren og den som angriper registreringen av varemerket er enige om det, kan spørsmålet om registreringens gyldighet eller om sletting kreves endelig avgjort av Patentstyrets annen avdeling. Det skal betales fastsatt avgift.
+[usikker: LOV-2019-06-21-49]
 
 § 43. Sletting ved ukjent adresse mv.
 Er det begrunnet tvil om en merkehaver finnes, kan enhver fremsette skriftlig krav overfor Patentstyret om at registreringen slettes. Det samme gjelder hvis merkehaverens adresse er ukjent. Det skal betales fastsatt avgift.
 Før sletting etter første ledd kan skje, skal Patentstyret oppfordre merkehaveren til å melde seg innen en rimelig frist. Oppfordringen skal gis i rekommandert brev eller på annen betryggende måte. Er merkehaverens adresse ukjent, gis oppfordringen ved kunngjøring i Norsk Varemerketidende.
 Har merkehaveren ikke meldt seg innen fristen, skal Patentstyret treffe avgjørelse om å slette registreringen av varemerket.
+[usikker: LOV-2019-06-21-49]
 
 § 44. Virkningen av avgjørelser om ugyldighet eller sletting
 En rettskraftig dom eller endelig avgjørelse fra Patentstyret om å sette en registrering helt eller delvis til side som ugyldig, har virkning allerede fra den dag søknaden om registrering ble innlevert.
@@ -516,8 +523,9 @@ Kongen kan i forskrift bestemme at et varemerke som er registrert i en fremmed s
 Hvis det etter første ledd registreres et varemerke som ellers ikke kunne ha oppnådd beskyttelse ved registrering her i riket, gjelder registreringsbeskyttelsen ikke i videre omfang eller for lengre tid enn i den fremmede staten.
 
 § 80. Virkning av fristoversittelse
-Den som overfor Patentstyret har oversittet en frist fastsatt i eller i medhold av bestemmelsene i kapittel 2, 4, 6 eller § 68 tredje ledd, og som følge av dette har lidt rettstap, skal, når vedkommende krever det, likevel få en sak tatt under behandling hvis det godtgjøres at fristoversittelsen var utilsiktet. Kravet må være innlevert skriftlig til Patentstyret innen to måneder etter at hindringen som førte til fristoversittelsen opphørte, og senest seks måneder etter fristens utløp. Innen samme frist skal den unnlatte handlingen være foretatt. Det skal betales fastsatt gebyr, ellers anses kravet som ikke innkommet.
+Den som overfor Patentstyret har oversittet en frist fastsatt i eller i medhold av bestemmelsene i kapittel 2, 4, 6 eller § 68 tredje ledd, og som følge av dette har lidt rettstap, skal når denne krever det, likevel få en sak tatt under behandling hvis det godtgjøres at fristoversittelsen var utilsiktet. Kravet må være innlevert skriftlig til Patentstyret innen to måneder etter at hindringen som førte til fristoversittelsen opphørte, og senest fire måneder etter fristens utløp. Innen samme frist skal den unnlatte handlingen være foretatt. Det skal betales fastsatt avgift.
 Første ledd gjelder ikke frister etter § 19 om prioritet, fristen for å klage på avgjørelser som nevnt i § 49 annet og tredje ledd eller søksmålsfristen etter § 52 annet ledd annet punktum.
+[usikker: LOV-2019-06-21-49, LOV-2020-06-12-67]
 
 § 81. Om varemerkeregistret mv.
 Patentstyret fører varemerkeregistret og utgir en tidende der registreringer mv. kunngjøres.
@@ -530,11 +538,11 @@ Kongen kan i forskrift gi nærmere bestemmelser til utfylling og gjennomføring 
   b) internasjonale søknader og registreringer
   c) deling og sammenslåing av søknader og registreringer og om avgifter for dette
   d) lengden på frister etter loven
-  e) føring av og innsyn i varemerkeregisteret, herunder om krav om anmerkninger i registeret og behandlingen av dem
+  e) føring av og innsyn i varemerkeregistret
   f) kunngjøringer etter loven
   g) den tidende Patentstyret utgir
   h) avgiftssatser og betaling av avgifter.
-[usikker: LOV-2019-06-21-49]
+[usikker: LOV-2019-06-21-49, LOV-2020-06-12-67]
 
 Kapittel 12 Sluttbestemmelser
 

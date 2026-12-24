@@ -21,7 +21,7 @@ IKKE FULLSTENDIG: 62 endringer er ikke satt inn:
   LOV-1998-10-30-66: § 10-22 annet til syvende ledd blir tredje til åttende ledd. (§ 10-22 has no ledd 7)
   LOV-1998-10-30-66: § 10-22 annet til syvende ledd blir tredje til åttende ledd. (§ 10-22 has no ledd 7)
   LOV-2000-06-23-54: Lov om edb-baserte reservasjonssystemer for passasjertransport m.v. (listed as changed, but no change was read)
-  LOV-2001-05-04-18: § 3-2 Overskriften og første ledd første punktum skal lyde: (§ 3-2 has text between its ledd)
+  LOV-2001-05-04-18: § 3-2 Overskriften og første ledd første punktum skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2001-05-04-18: § 13-2 fjerde ledd skal lyde: (§ 13-2 has text between its ledd)
   LOV-2001-05-04-18: § 14-31 annet punktum skal lyde: (§ 14-31 has no punktum 2)
   LOV-2001-05-04-18: § 1 første ledd bokstav e) oppheves. (no § 1)
@@ -29,7 +29,7 @@ IKKE FULLSTENDIG: 62 endringer er ikke satt inn:
   LOV-2001-05-04-18: § 3-7 første ledd pkt. 2 skal lyde: (not understood)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
-  LOV-2002-12-13-83: § 13-2 fjerde ledd skal lyde: (§ 13-2 has text between its ledd)
+  LOV-2002-12-13-83: § 13-2 fjerde ledd skal lyde: (an earlier change of § 13-2 was left out)
   LOV-2002-12-13-83: § 14-23a første ledd nr. 1 skal lyde: (§ 14-23a ledd 1 has no nr 1)
   LOV-2002-12-13-83: Ny § 16-2 skal lyde: (there is a § 16-2 already)
   LOV-2002-12-13-85: 4. I lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) skal § 13-2 første og annet ledd lyde: (2 places, 3 texts)
@@ -44,10 +44,10 @@ IKKE FULLSTENDIG: 62 endringer er ikke satt inn:
   LOV-2004-01-16-4: Nåværende tredje ledd blir annet ledd og skal lyde: (ledd 3 became 3, not 2)
   LOV-2004-01-16-4: Nåværende fjerde ledd blir tredje ledd. (ledd 3 became 3, not 2)
   LOV-2007-01-26-3: § 10-28 annet ledd nr. 2 skal lyde: (§ 10-28 ledd 2 has no nr 2)
-  LOV-2007-01-26-3: § 13-2 fjerde ledd skal lyde: (§ 13-2 has text between its ledd)
+  LOV-2007-01-26-3: § 13-2 fjerde ledd skal lyde: (an earlier change of § 13-2 was left out)
   LOV-2007-04-20-15: Ny § 13-4 skal lyde: (there is a § 13-4 already)
   LOV-2007-04-20-15: Nytt underkapittel G i kapittel X skal lyde: (not understood)
-  LOV-2007-06-29-81: 29. I lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) skal § 3-2 første ledd nr. 5 lyde: (§ 3-2 has text between its ledd)
+  LOV-2007-06-29-81: 29. I lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) skal § 3-2 første ledd nr. 5 lyde: (an earlier change of § 3-2 was left out)
   LOV-2007-06-29-95: Kapittel XVI overskriften skal lyde: (no chapter XVI)
   LOV-2007-06-29-95: Ny § 16-3 skal lyde: (there is a § 16-3 already)
   LOV-2010-11-12-58: 2. I lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) tilføyes det et nytt avsnitt G i lovens kapittel III som skal lyde: (the chapter's text does not start with its heading)
@@ -164,6 +164,7 @@ Fartøyet skal slettes i registeret:
   5) når fartøyet er forsvunnet.
 Et fartøy ansees i alle fall som forsvunnet når det er gått 3 måneder etter at siste flyging ble påbegynt, og det ikke foreligger opplysninger om at det fremdeles er i behold.
 Har det inntrådt noe forhold som nevnt foran under første ledd nr. 2-4, skal eieren uten opphold melde det til registreringsmyndigheten, om det ikke allerede er gjort etter § 3-6.
+[usikker: LOV-2001-05-04-18]
 
 § 3-8. Anmerkning istedenfor slettelse av beheftet luftfartøy
 Hviler det registrert heftelse på fartøyet, skal det ikke slettes i registeret uten at rettighetshaveren samtykker. I stedet gjøres anmerkning om det forhold som skulle ha medført slettelse. Slik anmerkning berører ikke heftelsen, men har ellers samme virkning som slettelse.
@@ -1130,7 +1131,7 @@ Luftfartsmyndigheten kan i tillegg;
 inntil avgiften er betalt eller tilstrekkelig sikkerhet stilt.
 Departementet kan gi nærmere retningslinjer for gjennomføringen av denne bestemmelsen.
 Reglene i første og andre ledd får anvendelse i den grad de ikke kommer i konflikt med lov av 20. mai 1939 nr. 2 om arrestfrihet m.v. for luftfartøyer og Overenskomst om innføring av visse ensartede regler om arrest i luftfartøyer av 29. mai 1933.
-[usikker: LOV-2001-05-04-18, LOV-2002-12-13-83, LOV-2007-01-26-3]
+[usikker: LOV-2001-05-04-18, LOV-2002-12-13-83, LOV-2002-12-13-85, LOV-2007-01-26-3]
 
 § 13-3. Om oppbevaring av drivstoff m.v.
 Departementet kan av hensyn til luftfartens sikkerhet gi forskrifter om behandling, oppbevaring og levering av drivstoff og annet som brukes til utrusting av luftfartøyer, og om tilsyn med at bestemmelsene blir overholdt.
@@ -1138,6 +1139,7 @@ Departementet kan av hensyn til luftfartens sikkerhet gi forskrifter om behandli
 § 13-8. Forskrifter om gebyr
 Departementet kan gi forskrifter om at flyselskaper eller andre operatører skal betale gebyr for finansiering av luftfartsmyndighetens arbeid med sikkerhet innen luftfarten.
 Departementet kan gi forskrifter om at det skal betales gebyr også for andre forretninger enn de som omfattes av § 3-1 annet ledd.
+[usikker: LOV-2003-06-20-52]
 
 § 13-9. Beredskap
 For å sikre nødvendig nasjonal beredskap i krig, ved krise, og i andre ekstraordinære situasjoner, kan departementet pålegge aktører innen luftfarten å yte bistand i form av

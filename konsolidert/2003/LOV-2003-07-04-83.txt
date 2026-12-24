@@ -10,7 +10,7 @@ Lov om elektronisk kommunikasjon (ekomloven).
 
 OPPHEVET ved LOV-2024-12-13-76
 
-IKKE FULLSTENDIG: 17 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
   LOV-2004-03-05-12: 5. I lov 4. juli 2003 nr. 83 om elektronisk kommunikasjon (ekomloven) skal § 9-6 annet ledd annet punktum lyde: (§ 9-6 ledd 2 has no punktum 2)
   LOV-2008-01-11-2: § 3-4 annet ledd annet punktum skal lyde: (§ 3-4 ledd 2 has no punktum 2)
   LOV-2008-01-11-2: Nåværende annet til fjerde punktum blir nytt fjerde ledd første til tredje punktum. (moves to another place)
@@ -21,11 +21,17 @@ IKKE FULLSTENDIG: 17 endringer er ikke satt inn:
   LOV-2008-01-11-2: I artikkel 1 i direktiv 2002/21/EF (rammedirektivet) skal nytt nr. 5 lyde: (not understood)
   LOV-2011-04-15-11: § 2-7 annet ledd skal lyde: (1 places, 2 texts)
   LOV-2013-06-14-54: § 4-1 annet ledd tredje punktum skal lyde: (the sentence has a list)
-  LOV-2013-06-14-54: § 9-3 nytt annet ledd skal lyde: (§ 9-3 has text between its ledd)
-  LOV-2013-06-14-54: Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd. (§ 9-3 has text between its ledd)
-  LOV-2013-06-14-54: Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd. (§ 9-3 has text between its ledd)
+  LOV-2013-06-14-54: § 9-3 nytt annet ledd skal lyde: (an earlier change of § 9-3 was left out)
+  LOV-2013-06-14-54: Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd. (an earlier change of § 9-3 was left out)
+  LOV-2013-06-14-54: Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd. (an earlier change of § 9-3 was left out)
+  LOV-2013-06-14-54: § 9-6 annet ledd første punktum skal lyde: (an earlier change of § 9-6 was left out)
+  LOV-2013-06-14-54: § 11-7 tredje ledd skal lyde: (an earlier change of § 11-7 was left out)
+  LOV-2013-06-14-54: Fjerde ledd oppheves. (an earlier change of § 11-7 was left out)
   LOV-2015-06-19-65: § 12-4 tredje ledd oppheves. (§ 12-4 has no ledd 3)
-  LOV-2017-03-17-9: § 9-3 første ledd skal lyde: (§ 9-3 has text between its ledd)
+  LOV-2017-03-17-9: § 3-4 første og annet ledd skal lyde: (an earlier change of § 3-4 was left out)
+  LOV-2017-03-17-9: § 3-4 første og annet ledd skal lyde: (an earlier change of § 3-4 was left out)
+  LOV-2017-03-17-9: § 9-3 første ledd skal lyde: (an earlier change of § 9-3 was left out)
+  LOV-2017-03-17-9: § 12-4 første ledd nr. 2 skal lyde: (an earlier change of § 12-4 was left out)
   LOV-2019-06-21-56: Ny 11-8 skal lyde: (not understood)
   LOV-2021-06-18-131: § 2-7 femte ledd skal lyde: (1 places, 2 texts)
 
@@ -150,6 +156,7 @@ Trafikkdata, lokaliseringsdata og data nødvendige for å identifisere abonnente
   3) for å oppfylle andre krav fastsatt i medhold av lov.
 Annen behandling av slike data krever samtykke fra bruker.
 Myndigheten kan gi forskrifter om vern av kommunikasjon og data.
+[usikker: LOV-2011-04-15-11, LOV-2021-06-18-131]
 
 § 2-7 a. Plikt til lagring av data
 Tilbyder av elektronisk kommunikasjonsnett som anvendes til offentlig elektronisk kommunikasjonstjeneste og tilbyder av slik tjeneste skal lagre trafikkdata, lokaliseringsdata og data nødvendig for å identifisere abonnenten eller brukeren i 6 måneder til bruk for etterforskning, oppklaring og straffeforfølgning av alvorlige straffbare forhold. Plikten etter første punktum gjelder data som genereres eller behandles i tilbyders elektroniske kommunikasjonsnett ved bruk av fasttelefon, mobiltelefon, internettelefoni, internettaksess og e-post.
@@ -197,6 +204,7 @@ Myndigheten kan treffe enkeltvedtak eller inngå avtale om at tilbyder skal gjen
 Tilbyder kan nektes tilgang til markedet dersom dette er nødvendig av hensyn til offentlig sikkerhet, helse eller andre særlige forhold.
 Myndigheten kan pålegge tilbyder å inngå samarbeid med annen nasjonal eller internasjonal virksomhet når dette følger av internasjonal avtale.
 Myndigheten kan gi forskrifter om oppfyllelsen av pliktene etter paragrafen her, herunder om finansiering. Myndigheten kan i forskrift fastsette at bestemmelsen gjelder andre enn tilbydere.
+[usikker: LOV-2008-01-11-2]
 
 § 2-11. Sikring av fortsatt levering ved konkurs hos tilbyder mv.
 Tilbyder skal legge planer som sikrer fortsatt levering til egne kunder i minimum to uker i tilfelle konkurs, åpning av gjeldsforhandling eller som følge av betalingsinnstilling. Slike planer kan omfatte forsikringsordning, avtale om samarbeid mellom tilbydere, privat fondsordning eller lignende.
@@ -242,11 +250,11 @@ Myndigheten skal notifisere markedsanalyser i henhold til frister angitt i § 9-
 Myndigheten kan gi forskrifter om markedsanalyser.
 
 § 3-4. Plikter for tilbyder med sterk markedsstilling
-Tilbyder som har sterk markedsstilling skal pålegges en eller flere særlige plikter som følger av §§ 4-1, 4-4, 4-5, 4-6, 4-7, 4-8, 4-9, 4-9 a og 4-10.
-Myndigheten kan i særlige tilfeller pålegge tilbyder som har sterk markedsstilling plikter utover det som følger av §§ 4-1, 4-4, 4-5, 4-6, 4-7, 4-8, 4-9, 4-9 a og 4-10. I slike tilfeller skal EFTAs overvåkningsorgan konsulteres.
+Tilbyder som har sterk markedsstilling skal pålegges en eller flere særlige plikter som følger av §§ 4-1, 4-4, 4-5, 4-6, 4-7, 4-8, 4-9 og 4-10.
+Myndigheten kan i særlige tilfeller pålegge tilbyder som har sterk markedsstilling plikter utover det som følger av §§ 4-1, 4-4, 4-5, 4-6, 4-7, 4-8, 4-9 og 4-10. I slike tilfeller skal konsultasjonsprosedyren i § 9-3 følges.
 Plikter etter første og annet ledd som pålegges i det enkelte tilfelle skal være egnet til å fremme bærekraftig konkurranse, samt legge forholdene til rette for nasjonal og internasjonal utvikling i markedet. Myndigheten kan endre pålagte plikter.
 Myndigheten kan gi forskrifter om plikter som pålegges tilbyder med sterk markedsstilling.
-[usikker: LOV-2008-01-11-2]
+[usikker: LOV-2008-01-11-2, LOV-2017-03-17-9]
 
 § 3-5. Frivillig utskillelse av aksessnett
 Tilbyder med sterk markedsstilling skal informere myndigheten dersom tilbyder planlegger å overføre rådigheten over hele eller vesentlige deler av sitt aksessnett til annet eierskap eller til forretningsenhet organisert på tilsvarende måte som ved funksjonelt skille etter § 4-9 a. Tilbyder skal også informere myndigheten om endringer i slike planer og om det endelige resultatet av prosessen.
@@ -505,7 +513,7 @@ Når forslag til enkeltvedtak definerer nye markeder eller utpeker eller trekker
   3) EFTAs overvåkningsorgan er i alvorlig tvil om forslaget til vedtak er i samsvar med EØS-retten
 kan EFTAs overvåkningsorgan innen tre måneder etter konsultasjonsprosedyrens start, kreve at forslaget trekkes tilbake.
 Når det av hensyn til å sikre konkurransen eller ivareta brukernes interesser er behov for en rask avklaring, kan det treffes vedtak uten forutgående konsultasjon. Slike vedtak skal, etter at de er truffet, følge prosedyren i første og annet ledd. Myndigheten kan omgjøre eller trekke vedtaket tilbake på bakgrunn av resultatene fra konsultasjonsprosedyren.
-[usikker: LOV-2013-06-14-54, LOV-2017-03-17-9]
+[usikker: LOV-2008-01-11-2, LOV-2013-06-14-54, LOV-2017-03-17-9]
 
 § 9-4. Saksbehandlingstid ved søknad om frekvenstillatelse
 Søknad om tillatelse til bruk av frekvenser i det elektromagnetiske frekvensspekteret skal avgjøres uten ugrunnet opphold og senest seks uker fra søknaden er mottatt. Saksbehandlingstiden kan i særlige tilfeller forlenges til åtte måneder.
@@ -516,8 +524,8 @@ Søknad om tillatelse til bruk av nummer som er reservert til særlige formål s
 
 § 9-6. Utveksling av taushetsbelagt informasjon mellom myndigheten og konkurransemyndighetene
 Uten hinder av lovbestemt taushetsplikt skal myndigheten og konkurransemyndighetene gjensidig og etter forespørsel utveksle den informasjon som er nødvendig etter artikkel 3(5) i direktiv 2002/21/EF om et felles rammeverk for elektroniske kommunikasjonsnett og -tjenester.
-Organet som mottar informasjon etter første ledd skal ikke uten skriftlig samtykke fra avsenderorganet gi innsyn i informasjon som på tidspunktet for utveksling var unntatt offentlighet av avsenderorganet etter offentleglova §§ 12, 14, 15 eller §§ 20 til 26.
-[usikker: LOV-2004-03-05-12]
+Organet som mottar informasjon etter første ledd, skal ikke uten skriftlig samtykke fra avsenderorganet gi innsyn i informasjon som av avsenderorganet på tidspunktet for utveksling var unntatt offentlighet etter offentlighetsloven §§ 5 og 6. Myndigheten skal ikke, uten samtykke fra konkurransemyndighetene, gi innsyn i informasjon som nevnt i konkurranseloven § 6-3.
+[usikker: LOV-2004-03-05-12, LOV-2013-06-14-54]
 
 § 9-7. Utlevering av informasjon underlagt taushetsplikt til annen myndighet
 Uten hinder av lovbestemt taushetsplikt skal myndigheten utlevere informasjon til EFTAs overvåkningsorgan når det er fremmet en begrunnet forespørsel og informasjonen er nødvendig og forholdsmessig for gjennomføringen av oppgaver pålagt gjennom EØS-avtalen. Den opplysningene gjelder skal underrettes om videreformidling av taushetsbelagt informasjon dersom opplysningene opprinnelig er innhentet fra vedkommende.
@@ -648,8 +656,9 @@ Vedtak som departementet fatter som klageinstans kan ikke påklages til Kongen m
 § 11-7. Omgjøring
 Departementet kan omgjøre vedtak fattet av Post- og teletilsynet i samsvar med forvaltningsloven § 35 første ledd.
 Departementet kan, med unntak for saker av prinsipiell eller stor samfunnsmessig betydning, jf. tredje ledd, omgjøre vedtak i samsvar med forvaltningsloven § 35 tredje og femte ledd.
-I saker av prinsipiell eller stor samfunnsmessig betydning kan Kongen i statsråd omgjøre vedtak i samsvar med forvaltningsloven § 35 tredje og femte ledd.
-[usikker: LOV-2008-01-11-2]
+I saker av prinsipiell eller stor samfunnsmessig betydning kan Kongen i statsråd omgjøre vedtak i samsvar med forvaltningsloven tredje og femte ledd.
+Kongen kan omgjøre eller oppheve Post- og teletilsynets vedtak i saker etter § 10-2 når de er av prinsipiell eller stor samfunnsmessig betydning. Underretning om at departementet har tatt opp et vedtak til vurdering må sendes partene innen fire uker. Underretning om at et vedtak er endret eller opphevet må sendes partene innen tre måneder. Fristene etter dette ledd løper fra Post- og teletilsynets vedtak.
+[usikker: LOV-2008-01-11-2, LOV-2013-06-14-54]
 
 Kapittel 12 Gebyr, vederlag, ekspropriasjon og straff
 
@@ -676,11 +685,11 @@ Det kreves særskilt tillatelse etter veglova for å anbringe elektronisk kommun
 § 12-4. Straff
 Med bøter eller fengsel inntil seks måneder straffes den som forsettlig eller uaktsomt:
   1) overtrer § 2-5 annet ledd jf. åttende ledd, eller syvende ledd, § 2-6 første eller annet ledd, §§ 2-7 til 2-9, § 2-13, § 4-7 tredje ledd, § 4-8 sjette ledd eller § 6-2, § 7-1 eller § 8-1
-  2) overtrer forskrift gitt med hjemmel i § 2-3, §§ 2-7 til 2-9, § 2-10 annet og femte ledd, eller § 2-13, § 6-2, § 7-1 eller § 8-1
+  2) overtrer forskrift gitt med hjemmel i § 2-3, §§ 2-7 til 2-9, § 2-10 annet og sjette ledd, eller § 2-13, § 6-2, § 7-1 eller § 8-1
   3) overtrer enkeltvedtak fastsatt med hjemmel i § 2-3, § 2-5 første ledd, § 2-10 annet ledd, § 3-4, § 4-1, § 4-2 annet ledd, § 4-4 første til fjerde ledd, § 4-5 første ledd, § 4-6 første, annet eller fjerde ledd, § 4-7 første eller annet ledd, § 4-8 første, eller tredje til femte ledd, § 4-9 første til tredje ledd, § 4-10, § 6-2, § 7-1, § 7-2, § 8-1 eller § 10-6 eller
   4) gir uriktige eller ufullstendige opplysninger til myndigheten, jf. § 10-3.
 Hvis hensikten med å overtre § 2-9 er å skaffe seg eller andre en uberettiget vinning, eller gjerningspersonen i slik hensikt på annen måte utnytter opplysninger som er omfattet av taushetsplikten, kan fengsel i inntil tre år anvendes.
-[usikker: LOV-2015-06-19-65]
+[usikker: LOV-2015-06-19-65, LOV-2017-03-17-9]
 
 Kapittel 13 Avsluttende bestemmelser
 

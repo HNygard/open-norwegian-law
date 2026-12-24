@@ -8,7 +8,7 @@ Endringslover: LOV-1999-12-22-102, LOV-2000-07-07-71, LOV-2002-08-30-67, LOV-200
 
 Lov 29. januar 1999 nr. 6 om interkommunale selskaper (IKS-loven)
 
-IKKE FULLSTENDIG: 17 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 18 endringer er ikke satt inn:
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-12-114: § 40 andre ledd oppheves. (ledd 4 became 4, not 3)
@@ -26,6 +26,7 @@ IKKE FULLSTENDIG: 17 endringer er ikke satt inn:
   LOV-2023-06-02-22: § 8 andre til femte ledd skal lyde: (§ 8 has no ledd 4)
   LOV-2023-06-02-22: § 8 andre til femte ledd skal lyde: (§ 8 has no ledd 4)
   LOV-2023-06-02-22: § 8 andre til femte ledd skal lyde: (§ 8 has no ledd 4)
+  LOV-2023-06-02-22: § 12 tredje ledd skal lyde: (an earlier change of § 12 was left out)
 
 Ot.prp.nr.53 (1997–1998), Innst.O.nr.14 (1998–1999), Besl.O.nr.7, Besl.L.nr.1 (1998–1999), Besl.O.nr.26 (1998–1999). Odels- og lagtingsvedtak hhv. 23. november og 3. desember og 14. og 17. desember 1998. Fremmet av Kommunal- og regionaldepartementet.
 § 1. Lovens virkeområde
@@ -88,6 +89,7 @@ Ved valg eller ansettelse anses den eller de valgt eller ansatt som får flest s
 Om ikke representantskapet for den enkelte sak bestemmer noe annet, har styrets medlemmer og daglig leder rett til å være til stede i representantskapets møter og til å uttale seg. Styrets leder og daglig leder har plikt til å være til stede med mindre det er åpenbart unødvendig eller det foreligger gyldig forfall. I sistnevnte tilfelle skal det utpekes en stedfortreder.
 Møtelederen skal sørge for at det føres protokoll fra møtet. Protokollen underskrives av møtelederen og to av representantskapets medlemmer som velges ved møtets begynnelse. Medlemmene kan benytte elektronisk signatur for å signere protokollen. Styrets medlemmer og daglig leder har rett til å få sitt syn på en sak innført i protokollen.
 Møtelederen skal sørge for at det føres protokoll fra møtet. Protokollen underskrives av møtelederen og to av representantskapets medlemmer som velges ved møtets begynnelse. Styrets medlemmer og daglig leder har rett til å få sitt syn på en sak innført i protokollen.
+[usikker: LOV-2021-05-28-47]
 
 § 9 a. Protokoll
 Møtelederen skal sørge for at det føres protokoll fra møtet. Protokollen skal underskrives av møtelederen og to av representantskapets medlemmer som velges ved møtets begynnelse. Medlemmene kan benytte elektronisk signatur for å signere protokollen. Styrets medlemmer og daglig leder har rett til å få sitt syn på en sak innført i protokollen.
@@ -114,9 +116,9 @@ Styrets leder innkaller til styremøte. Innkallingen skal skje med rimelig varse
 § 12. Saksbehandlingen i styret
 Styret er beslutningsdyktig når minst halvparten av medlemmene er tilstede.
 Styremøtet ledes av leder eller, i dennes fravær, av nestleder. Dersom ingen av disse er til stede, velges en møteleder.
-Styret kan treffe vedtak om at møter kan gjennomføres som fjernmøter i samsvar med reglene i § 8 a andre ledd. Kravene som ellers gjelder for styremøter, gjelder også for fjernmøter.
+Som styrets beslutning gjelder det som flertallet av de møtende har stemt for dersom ikke annet er fastsatt i selskapsavtalen. De som stemmer for et forslag, må likevel utgjøre mer enn en tredel av samtlige styremedlemmer for at forslaget skal anses som vedtatt. Ved stemmelikhet er møtelederens stemme avgjørende.
 Det skal føres protokoll fra møtet. Protokollen skal underskrives av samtlige tilstedeværende styremedlemmer. Styremedlem eller daglig leder som er uenig i styrets beslutning, kan kreve å få sin oppfatning innført i protokollen.
-[usikker: LOV-2021-05-28-47]
+[usikker: LOV-2021-05-28-47, LOV-2023-06-02-22]
 
 § 13. Styrets myndighet
 Forvaltningen av selskapet hører under styret. Styret skal

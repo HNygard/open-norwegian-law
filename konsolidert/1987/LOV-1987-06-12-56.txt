@@ -8,10 +8,15 @@ Endringslover: LOV-1990-12-21-78, LOV-1997-02-28-18, LOV-1998-07-17-61, LOV-2001
 
 Lov om sametinget og andre samiske rettsforhold (sameloven).
 
-IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 10 endringer er ikke satt inn:
   LOV-1997-02-28-18: § 2-7 nytt tredje ledd skal lyde: (1 places, 2 texts)
   LOV-1997-02-28-18: Nytt tredje og fjerde ledd skal lyde: (2 places, 3 texts)
   LOV-2003-06-20-45: 93. I lov 12. juni 1987 nr. 56 om Sametinget og andre samiske rettsforhold skal § 3-4 tredje ledd lyde: (1 places, 2 texts)
+  LOV-2007-01-26-3: § 3-4 første ledd nr. 1 skal lyde: (an earlier change of § 3-4 was left out)
+  LOV-2007-01-26-3: § 3-4 første ledd nr. 4 og 5 skal lyde: (an earlier change of § 3-4 was left out)
+  LOV-2007-01-26-3: § 3-4 første ledd nr. 4 og 5 skal lyde: (an earlier change of § 3-4 was left out)
+  LOV-2008-06-27-51: § 2-7 første og annet ledd skal lyde: (an earlier change of § 2-7 was left out)
+  LOV-2008-06-27-51: § 2-7 første og annet ledd skal lyde: (an earlier change of § 2-7 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2023-06-09-28: Overskriften til § 2-15 skal lyde: (more text than the heading)
 
@@ -83,12 +88,13 @@ Når en person er innført i Sametingets valgmanntall, kan dette registreres i f
 Sametingets valgmanntall kan føres ved hjelp av EDB.
 
 § 2-7. Sametingets administrasjon, organisering og saksbehandling.
-Valgbar til Sametinget er alle som er innført i Sametingets valgmanntall i kretsen. De som skal velges, må dessuten være innført i folkeregisteret som bosatt i kretsen på valgdagen. Personale ved Sametingets administrasjon er likevel ikke valgbare.
-Forslagsrett i valgkretsene har alle som er innført i Sametingets valgmanntall i kretsen. Et forslag til valgliste må være underskrevet av minst 30 samer med forslagsrett.
+Valgbar til Sametinget er alle som er innført i samemanntall i kretsen. De som skal velges, må dessuten være innført i folkeregisteret som bosatt i kretsen på valgdagen. Personale ved Sametingets administrasjon er likevel ikke valgbare.
+Sametingets ansatte personell skal være underlagt den lovgivning som gjelder for statens tjenestemenn så langt det passer.
 Sametinget kan opprette de styrer, råd eller utvalg som Sametinget finner hensiktsmessig og, såfremt ikke annet fremgår, delegere myndighet til disse.
 Beslutningsmyndighet i henhold til §§ 2-9, 2-10 og 2-14 kan ikke delegeres.
 Enkeltvedtak fattet av styre, råd eller utvalg oppnevnt av Sametinget, kan i samsvar med forvaltningslovens bestemmelser påklages til Sametinget eller særskilt klagenemnd oppnevnt av Sametinget.
 Forslagsrett i valgkretsene har alle som er innført i samemanntall i kretsen. Et forslag til valgliste må være underskrevet av minst femten samer med forslagsrett.
+[usikker: LOV-1997-02-28-18, LOV-2008-06-27-51]
 
 § 2-7 a. Adgang til elektronisk underskrift på listeforslag
 Departementet kan gi forskrift om adgang til elektronisk underskrift på listeforslag etter sameloven § 2-7 andre ledd ved sametingsvalget i 2021.
@@ -122,6 +128,7 @@ Sametinget gir bestemmelser om sammenkalling og arbeidsordningen i Sametinget.
 § 2-15
 Medlemmer av Sametinget som utøver sitt verv på fulltid, har rett til pensjon etter en egen pensjonsordning. Kongen kan i forskrift bestemme at også andre medlemmer av Sametinget skal ha rett til pensjon.
 Kongen gir nærmere forskrift om beregningen av pensjonsrettighetene og om gjennomføringen av pensjonsordningen.
+[usikker: LOV-2023-06-09-28]
 
 Kapittel 3. Overgangsregler og ikrafttredelse.
 
@@ -154,6 +161,7 @@ For domstoler med embetskrets som helt eller delvis omfatter forvaltningsområde
   4) Når en part begjærer det, kan rettens leder bestemme at forhandlingsspråket skal være samisk. Nr. 3 andre punktum gjelder tilsvarende.
   5) Er forhandlingsspråket samisk, kan rettens leder bestemme at også rettsboken skal føres på samisk. Domstolen sørger for oversettelse til norsk.
   6) Domstolen sørger for at rettsbøker som er skrevet på norsk, oversettes til samisk når en part krever det. Et slikt krav bryter ingen frist.
+[usikker: LOV-2003-06-20-45, LOV-2007-01-26-3]
 
 § 3-4 a. Husleietvistutvalget
 Reglene i § 3-4 første ledd nr. 1 og nr. 2 gjelder også i Husleietvistutvalget. Reglene i § 3-4 første ledd nr. 3 og nr. 4 gjelder så langt de passer for saker som er gjenstand for muntlig behandling eller mekling i Husleietvistutvalget. Husleietvistutvalget skal sørge for at vedtak eller forlik skrevet på norsk, oversettes til samisk når en part krever det. For kostnader til oversettelser gjelder rettsgebyrloven § 2 andre ledd tredje punktum.

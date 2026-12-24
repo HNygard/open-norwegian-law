@@ -8,15 +8,21 @@ Endringslover: LOV-2019-03-15-6, LOV-2021-06-18-127, LOV-2022-03-11-8, LOV-2022-
 
 Lov om tiltak mot hvitvasking og terrorfinansiering (hvitvaskingsloven)
 
-IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
   LOV-2019-03-15-6: § 22 første ledd bokstav h skal lyde: (§ 22 has text between its ledd)
   LOV-2022-12-16-90: § 4 annet ledd bokstav b første punktum skal lyde: (a list in the middle of § 4 ledd 2 bokstav b)
-  LOV-2022-12-16-90: § 22 første ledd bokstav k skal lyde: (§ 22 has text between its ledd)
-  LOV-2024-06-25-60: § 22 første ledd bokstav g skal lyde: (§ 22 has text between its ledd)
-  LOV-2024-06-25-60: § 22 første ledd annet punktum skal lyde: (§ 22 has text between its ledd)
+  LOV-2022-12-16-90: § 22 første ledd bokstav k skal lyde: (an earlier change of § 22 was left out)
+  LOV-2022-12-16-91: 2. I lov 1. juni 2018 nr. 23 om tiltak mot hvitvasking og terrorfinansiering § 4 skal første ledd bokstav o lyde: (an earlier change of § 4 was left out)
+  LOV-2024-06-25-60: § 22 første ledd bokstav g skal lyde: (an earlier change of § 22 was left out)
+  LOV-2024-06-25-60: § 22 første ledd annet punktum skal lyde: (an earlier change of § 22 was left out)
   LOV-2024-06-25-60: § 4 annet ledd ny bokstav h og i skal lyde: (h wanted, h, i given)
+  LOV-2025-05-27-19: § 4 første ledd ny bokstav p skal lyde: (an earlier change of § 4 was left out)
+  LOV-2025-05-27-19: § 4 femte ledd skal lyde: (an earlier change of § 4 was left out)
   LOV-2025-05-27-19: § 2 bokstav i nr. 2 skal lyde: (not understood)
-  LOV-2025-06-20-47: § 22 første ledd bokstav l skal lyde: (§ 22 has text between its ledd)
+  LOV-2025-06-20-47: § 4 annet ledd bokstav c skal lyde: (an earlier change of § 4 was left out)
+  LOV-2025-06-20-47: § 4 fjerde ledd nytt annet punktum skal lyde: (an earlier change of § 4 was left out)
+  LOV-2025-06-20-47: § 22 første ledd bokstav l skal lyde: (an earlier change of § 22 was left out)
+  LOV-2026-02-06-2: § 4 første ledd ny bokstav q skal lyde: (an earlier change of § 4 was left out)
 
 Prop.40 L (2017–2018), Innst.271 L (2017–2018), Lovvedtak 52 (2017–2018). Stortingets første og andre gangs behandling hhv. 14. og 22. mai 2018. Fremmet av Finansdepartementet.
 Følgende lov oppheves:
@@ -69,6 +75,7 @@ I denne loven forstås med:
   l) kryptoeiendeler: eiendeler som nevnt i forordning (EU) 2023/1114 artikkel 3 nr. 1 punkt 5, med unntak av eiendeler som nevnt i artikkel 2 nr. 2 til 4 og eiendeler som nevnt i forordning (EU) 2023/1113 artikkel 3 punkt 8.
   m) kryptoeiendelstjenesteyter: person som nevnt i forordning (EU) 2023/1114 artikkel 3 nr. 1 punkt 15, når vedkommende yter tjenester som nevnt i artikkel 3 nr. 1 punkt 16, unntatt når vedkommende yter rådgivning som nevnt i artikkel 3 nr. 1 punkt 16 bokstav h.
   n) frittstående adresse: frittstående adresse som nevnt i forordning (EU) 2023/1113 artikkel 3 punkt 20.
+[usikker: LOV-2025-05-27-19]
 
 § 3. Geografisk virkeområde
 Loven gjelder for rapporteringspliktige som er etablert i Norge, herunder filialer av utenlandske foretak.
@@ -90,28 +97,26 @@ Loven gjelder for følgende juridiske personer:
   l) verdipapirsentraler, i tilfeller der verdipapirsentralen ikke benytter ekstern kontofører som er rapporteringspliktig. For kontohavere og utstedere som har ekstern kontofører som er rapporteringspliktig, er det kontoføreren som er rapporteringspliktig.
   m) foretak som driver depotvirksomhet
   n) forvalter av alternative investeringsfond
-  o) finansmeglerforetak
-  p) kryptoeiendelstjenesteytere
-  q) folkefinansieringsforetak
+  o) låneformidlingsforetak
 Loven gjelder også for følgende juridiske og fysiske personer i utøvelsen av deres yrke:
   a) statsautoriserte og registrerte revisorer, godkjente revisjonsselskaper og revisorer som er ansvarlig for revisjon av regnskap for kommune, fylkeskommune eller kommunalt eller fylkeskommunalt foretak. Tilbyr personer eller foretak som nevnt i første punktum virksomhetstjenester, er de uansett underlagt loven på dette grunnlaget.
   b) autoriserte regnskapsførere og autoriserte regnskapsførerselskaper. Tilbyr personer eller foretak som nevnt i første punktum virksomhetstjenester, er de uansett underlagt loven på dette grunnlaget.
-  c) advokater, advokatforetak og andre som ervervsmessig eller stadig yter selvstendig rettshjelp, når de på klientens vegne utfører finansiell transaksjon eller en transaksjon som gjelder fast eiendom, eller når de bistår ved planlegging eller utføring av transaksjon for klient i forbindelse med
+  c) advokater og andre som ervervsmessig eller stadig yter selvstendig rettshjelp, når de på klientens vegne utfører finansiell transaksjon eller en transaksjon som gjelder fast eiendom, eller når de bistår ved planlegging eller utføring av transaksjon for klient i forbindelse med
        1) kjøp og salg av fast eiendom eller virksomhet
        2) forvaltning av en klients penger, verdipapir eller andre aktiva
        3) åpning eller forvaltning av bank- eller verdipapirkonto
        4) fremskaffelse av nødvendig kapital til opprettelse, drift eller ledelse av selskap
-       5) opprettelse, drift eller ledelse av selskap, fond eller en lignende juridisk person eller formuesmasse, herunder utenlandsk trust eller tilsvarende juridisk arrangement.
+       5) opprettelse, drift eller ledelse av selskap, fond eller en lignende juridisk person eller formuesmasse, herunder utenlandsk trust eller tilsvarende juridisk arrangement
   d) eiendomsmeglere og eiendomsmeglingsforetak
   e) tilbydere av virksomhetstjenester
   f) personer med begrenset tillatelse til å yte betalingstjenester
   g) tilbydere av spilltjeneste
 § 5 gjelder for forhandlere av gjenstander.
-Når rapporteringspliktige fysiske personer etter annet ledd er ansatt i rapporteringspliktige juridiske personer etter samme ledd, er det bare den juridiske personen som er underlagt reglene i loven om risikovurdering, rutiner, internkontroll, opplæring og varsling. Dette gjelder likevel ikke rapporteringspliktige advokater når de driver eiendomsmegling i medhold av norsk advokatbevilling etter eiendomsmeglingsloven § 2-1 første ledd nr. 2.
-Departementet kan i forskrift gi regler som gir loven anvendelse for foretak som formidler finansiering ved donasjon.
+Når rapporteringspliktige fysiske personer etter annet ledd er ansatt i rapporteringspliktige juridiske personer etter samme ledd, er det bare den juridiske personen som er underlagt reglene i loven om risikovurdering, rutiner, internkontroll, opplæring og varsling.
+Departementet kan i forskrift gi regler som gir loven anvendelse for foretak som formidler finansiering ved donasjon, og for vekslingsplattformer og oppbevaringstjenester for virtuell valuta.
 Departementet kan i forskrift gi regler om lovens anvendelse for agenter av utenlandske betalingsforetak, herunder gjennomføring av tilsyn og ileggelse av sanksjoner.
 Departementet kan i forskrift gjøre unntak fra bestemmelsene i loven for rapporteringspliktige som driver sporadisk eller svært begrenset finansiell aktivitet og for tilbydere av spilltjenester.
-[usikker: LOV-2022-12-16-90]
+[usikker: LOV-2022-12-16-90, LOV-2022-12-16-91, LOV-2024-06-25-60, LOV-2025-05-27-19, LOV-2025-06-20-47, LOV-2026-02-06-2]
 
 Kapittel 2. Beløpsgrense for kontantvederlag
 

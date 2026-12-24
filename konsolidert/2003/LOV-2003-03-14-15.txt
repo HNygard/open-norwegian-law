@@ -14,7 +14,7 @@ IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
   LOV-2012-06-22-58: Lov om Patentstyret og Klagenemnda for industrielle rettar (patentstyrelova) (listed as changed, but no change was read)
   LOV-2013-05-31-25: § 45 annet ledd oppheves. (§ 45 has no ledd 2)
   LOV-2013-05-31-25: § 412 ny nr. 269 skal lyde: (1 places, no text)
-  LOV-2015-06-19-65: § 45 annet ledd oppheves. (§ 45 has no ledd 2)
+  LOV-2015-06-19-65: § 45 annet ledd oppheves. (an earlier change of § 45 was left out)
   LOV-2019-06-21-49: § 37 fjerde punktum skal lyde: (§ 37 has 2 ledd)
   LOV-2019-06-21-49: § 52 andre punktum nr. 6 skal lyde: (§ 52 punktum 2 has no nr 6)
   LOV-2019-06-21-49: § 27 første ledd tredje punktum og § 50 første ledd fjerde punktum skal lyde: (2 places, 1 sentences)
@@ -192,6 +192,7 @@ Er kravet om overprøving fremmet av andre enn designhaveren, skal Patentstyret 
 Er det innlevert to eller flere krav om overprøving av samme registrering, kan Patentstyret slå sakene sammen til én sak hvis det ikke fremsettes en saklig begrunnet innvending mot dette.
 Patentstyret kan ta hensyn til forhold som ikke er berørt i kravet om overprøving. Er et krav om overprøving trukket tilbake, kan Patentstyret fortsette behandlingen av saken hvis det foreligger særlige grunner. Leddet her gjelder bare så langt det er forenlig med § 26 annet ledd.
 Enhver kan kreve innsyn i dokumentene i sak om administrativ overprøving. Bestemmelsene i § 21 fjerde og femte ledd gjelder tilsvarende.
+[usikker: LOV-2019-06-21-49]
 
 § 28. Endring av en registrert design
 Registreringen av en design kan oppheves delvis av Patentstyret hvis designen i endret form beholder sin identitet og oppfyller vilkårene for registrering, og designhaveren har bedt om eller samtykket til endringen.
@@ -241,6 +242,7 @@ Avgjørelsen om å avvise eller avslå et krav om
   4) fornyelse av en designregistrering etter § 24, eller
   5) oppreisning etter § 50, kan påklages til Patentstyrets annen avdeling av den som har fremsatt kravet.
 Andre avgjørelser i Patentstyrets første avdeling kan ikke påklages.
+[usikker: LOV-2007-01-26-3]
 
 § 37. Innlevering av klage
 En klage må være innlevert skriftlig til Patentstyret innen to måneder etter den dagen da melding om avgjørelsen ble sendt vedkommende part. Klagen skal oppgi
@@ -338,6 +340,7 @@ Hvis en søker eller designhaver ellers har utpekt en fullmektig til å represen
 § 50. Fristoversitting
 Den som overfor Patentstyret har oversittet en frist fastsatt i eller i medhold av bestemmelsene i kapittel 2, 4 eller 6, og som følge av dette har lidt rettstap, skal når denne krever det, likevel få en sak tatt under behandling hvis det godtgjøres at fristoversittelsen var utilsiktet. Kravet må være innlevert skriftlig til Patentstyret innen to måneder etter at hindringen som førte til fristoversittelsen opphørte, og senest fire måneder etter fristens utløp. Innen samme frist skal den unnlatte handlingen være foretatt. Det skal betales fastsatt avgift.
 Første ledd gjelder ikke frister etter § 16 om prioritet eller søksmålsfristen etter § 39 annet ledd annet punktum. Heller ikke kan klage på avgjørelser som nevnt i § 36 annet ledd, tas til behandling dersom fristen i § 37 er oversittet.
+[usikker: LOV-2019-06-21-49]
 
 § 51. Om designregistret mv.
 Patentstyret fører designregistret og utgir en tidende der registreringer mv. kunngjøres.

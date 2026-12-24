@@ -8,13 +8,17 @@ Endringslover: LOV-2015-06-19-61, LOV-2015-06-19-65, LOV-2016-06-17-47, LOV-2016
 
 Lov om helseregistre og behandling av helseopplysninger (helseregisterloven)
 
-IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 12 endringer er ikke satt inn:
   LOV-2016-06-17-47: Lov om endringer i helseregisterloven m.m. (kommunalt pasient- og brukerregister m.m.) (listed as changed, but no change was read)
   LOV-2016-12-09-88: § 19 første ledd tredje punktum skal lyde: (§ 19 ledd 1 has no punktum 3)
+  LOV-2018-06-15-38: § 19 annet og tredje ledd skal lyde: (an earlier change of § 19 was left out)
+  LOV-2018-06-15-38: § 19 annet og tredje ledd skal lyde: (an earlier change of § 19 was left out)
+  LOV-2018-06-15-38: § 19 tredje ledd oppheves. (an earlier change of § 19 was left out)
   LOV-2018-06-15-38: Någjeldende § 3 tredje og fjerde ledd blir nytt fjerde og femte ledd. (not understood)
   LOV-2020-12-04-133: § 11 andre ledd bokstav j og ny bokstav k skal lyde: (§ 11 ledd 2 has no bokstav j)
   LOV-2020-12-04-133: § 11 andre ledd bokstav j og ny bokstav k skal lyde: (§ 11 ledd 2 has no bokstav j)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
+  LOV-2022-06-10-37: § 11 første ledd skal lyde: (an earlier change of § 11 was left out)
   LOV-2022-06-10-37: § 21 første ledd tredje punktum skal lyde: (§ 21 ledd 1 has no punktum 3)
   LOV-2025-06-20-96: Lov om dokumentasjon og arkiv (arkivlova) (listed as changed, but no change was read)
 
@@ -48,6 +52,7 @@ Loven gjelder også tilsvarende for behandling av opplysninger i Helsearkivregis
 Loven gjelder også behandling av helseopplysninger i Helsearkivregisteret i Norsk helsearkiv.
 Loven gjelder ikke for behandling av helseopplysninger som reguleres av helseforskningsloven eller pasientjournalloven.
 Kongen i statsråd kan i forskrift bestemme at loven helt eller delvis skal gjelde for behandling av helseopplysninger utenfor helse- og omsorgsforvaltningen eller helse- og omsorgstjenesten.
+[usikker: LOV-2018-06-15-38]
 
 § 4. Geografisk virkeområde
 Loven gjelder for dataansvarlige som er etablert i Norge. Kongen kan i forskrift bestemme at loven helt eller delvis skal gjelde for Svalbard og Jan Mayen, og kan fastsette særlige regler om behandling av helseopplysninger for disse områdene.
@@ -84,7 +89,7 @@ Kongen i statsråd kan i samsvar med vilkårene i § 8 gi forskrift om behandlin
   b) den registrerte har rett til å motsette seg at helseopplysninger behandles i registeret.
 
 § 11. Lovbestemte helseregistre
-Kongen i statsråd kan i samsvar med vilkårene i § 8 gi forskrift om behandling av opplysninger i helseregistre der navn, fødselsnummer eller andre personidentifiserende kjennetegn skal kunne behandles uten samtykke fra den registrerte i den utstrekning det er nødvendig for å nå formålet med registeret.
+Kongen i statsråd kan i samsvar med vilkårene i § 8 gi forskrift om behandling av opplysninger i helseregistre der navn, fødselsnummer og andre direkte personidentifiserende kjennetegn skal kunne behandles uten samtykke fra den registrerte i den utstrekning det er nødvendig for å nå formålet med registeret.
 Det kan gis forskrifter om følgende registre:
   a) Dødsårsaksregisteret
   b) Kreftregisteret
@@ -96,7 +101,7 @@ Det kan gis forskrifter om følgende registre:
   h) Nasjonalt register over hjerte- og karlidelser
   i) System for bivirkningsrapportering.
 Kreftregisteret kan inneholde helseopplysninger om personer som har deltatt i undersøkelsesprogram for tidlig diagnose og kontroll for kreftsykdom. Ved negativt funn kan opplysninger om navn, fødselsnummer, adresse, bostedskommune og sivilstand registreres permanent, med mindre den registrerte motsetter seg det. Dersom den registrerte har motsatt seg permanent registrering, skal opplysningene slettes etter at de er kvalitetssikret og senest seks måneder etter innsamlingen. Dette leddet gjelder også funn som er innsamlet før 1. januar 2014.
-[usikker: LOV-2020-12-04-133]
+[usikker: LOV-2020-12-04-133, LOV-2022-06-10-37]
 
 § 12. Helsearkivregisteret
 Kongen i statsråd kan i forskrift gi bestemmelser om etablering av Helsearkivregisteret.
@@ -138,7 +143,7 @@ Dataansvarlige for helseregistre som er etablert med hjemmel i § 11 skal utarbe
 Dataansvarlige for helseregistre skal på forespørsel utarbeide og tilgjengeliggjøre statistikk basert på opplysninger i registeret og opplysninger som er sammenstilt etter § 19 c, dersom statistikken skal brukes for å fremme helse, forebygge sykdom og skade eller gi bedre helse- og omsorgstjenester og statistikken skal brukes innenfor registerets formål, til forskning, til statistikk eller til bruk eller utvikling av beslutningsstøtteverktøy.
 Utarbeidet statistikk skal være anonym.
 Plikten til å utarbeide statistikk etter andre og tredje ledd gjelder ikke dersom tilgjengeliggjøring av opplysningene kan true samfunnets evne til å verne grunnleggende verdier og funksjoner og sette liv og helse i fare.
-[usikker: LOV-2016-12-09-88]
+[usikker: LOV-2016-12-09-88, LOV-2018-06-15-38]
 
 § 19 a. Tilgjengeliggjøring av helseopplysninger
 Den dataansvarlige skal etter søknad tilgjengeliggjøre helseopplysninger i helseregistre, inkludert opplysninger som er sammenstilt etter § 19 c, når
