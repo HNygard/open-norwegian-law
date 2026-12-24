@@ -10,14 +10,9 @@ Lov om inkassovirksomhet og annen inndriving av forfalte pengekrav (inkassoloven
 
 OPPHEVET ved LOV-2026-05-22-19
 
-IKKE FULLSTENDIG: 32 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 25 endringer er ikke satt inn:
   LOV-1993-06-11-83: § 4 første ledd nytt annet og tredje punktum skal lyde: (the sentence has a list)
   LOV-1993-06-11-83: § 4 første ledd nytt annet og tredje punktum skal lyde: (the sentence has a list)
-  LOV-1993-06-11-83: § 19 nytt annet ledd skal lyde: (ledd 2 became 5, not 3)
-  LOV-1993-06-11-83: § 19 nåværende annet ledd blir nytt tredje ledd og skal lyde: (ledd 2 became 5, not 3)
-  LOV-1993-06-11-83: § 19 nåværende annet ledd blir nytt tredje ledd og skal lyde: (ledd 2 became 5, not 3)
-  LOV-1993-06-11-83: § 19 nåværende tredje ledd blir nytt fjerde ledd og skal lyde: (ledd 2 became 5, not 3)
-  LOV-1993-06-11-83: § 19 nåværende tredje ledd blir nytt fjerde ledd og skal lyde: (ledd 2 became 5, not 3)
   LOV-2002-12-20-106: Kapittel VII med nye §§ 22-27 skal lyde: (no chapter VII)
   LOV-2002-12-20-106: § 10 andre ledd skal lyde: (1 places, 2 texts)
   LOV-2002-12-20-106: § 22 blir ny § 28. Første ledd første punktum vert endra slik: (not understood)
@@ -41,8 +36,6 @@ IKKE FULLSTENDIG: 32 endringer er ikke satt inn:
   LOV-2018-06-01-23: 5. Lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav § 28 nytt tredje ledd skal lyde: (an earlier change of § 28 was left out)
   LOV-2019-12-13-79: § 28 nytt fjerde ledd skal lyde: (an earlier change of § 28 was left out)
   LOV-2019-12-20-109: 2. I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav skal § 28 andre ledd lyde: (an earlier change of § 28 was left out)
-  LOV-2022-05-12-28: 4. I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav skal § 19 andre ledd lyde: (an earlier change of § 19 was left out)
-  LOV-2024-06-21-46: 4. I lov 13. mai 1988 nr. 26 om inkassovirksomhet og annen inndriving av forfalte pengekrav skal § 19 andre ledd lyde: (an earlier change of § 19 was left out)
 
 Ot.prp.nr.2 (1987–1988), Innst.O.nr.53 (1987–1988), Besl.O.nr.67 (1987–1988). Odels- og Lagtingsvedtak henholdsvis 26. april og 3. mai 1988. Fremmet av Justis- og politidepartementet.
 Endringer i andre lover:
@@ -172,9 +165,9 @@ I forbrukerforhold kan gebyr eller annen godtgjørelse for utstedelse og sending
 Kongen kan ved forskrift fastsette beløp som fordringshavere kan kreve av en erstatningsansvarlig skyldner
   a) når det etter kravets forfall er sendt skriftlig purring, eller inkassovarsel etter § 9, og
   b) når fordringshaveren selv har sendt en betalingsoppfordring som tilfredsstiller kravene i § 10.
-Beløpene som fastsettes kan variere etter størrelsen av pengekravene.
-Med de begrensninger som følger av § 20 kan en fordringshaver som har hatt større kostnader ved å drive inn kravet selv, kreve disse erstattet istedenfor beløp fastsatt i medhold av første ledd.
-[usikker: LOV-1993-06-11-83, LOV-2022-05-12-28, LOV-2024-06-21-46]
+Kongen kan gi forskrift om høyere beløp som en fordringshaver kan kreve av en erstatningsansvarlig skyldner som erstatning for kostnader ved å drive inn kravet selv, når en advokat som har stilt sikkerhet etter advokatloven § 5, har den faglige ledelse av inndrivingen.
+Beløpene som fastsettes etter første og annet ledd kan variere etter størrelsen av pengekravene.
+Med de begrensninger som følger av § 20 kan en fordringshaver som har hatt større kostnader ved å drive inn kravet selv, kreve disse erstattet i stedet for beløp fastsatt i medhold av første og annet ledd.
 
 § 20. Forskrift om maksimal erstatningsplikt
 Kongen kan ved forskrift fastsette maksimalsatser for den erstatning fordringshavere kan kreve av en skyldner for kostnader ved å ha engasjert en inkassator eller for andre kostnader ved utenrettslig inndriving. Satsene kan variere etter størrelsen av pengekravene.
