@@ -170,8 +170,8 @@ public class ConsolidateAllTest {
     void summaryHasTableOfReasons() throws IOException {
         ConsolidateAll.run(new String[]{cache.toString(), out.toString()});
         String summary = read("SUMMARY.md");
-        assertTrue(summary.contains("| Grunn | Antall |"), summary);
-        assertTrue(summary.contains("there is a § 14 already"), summary);
+        assertTrue(summary.contains("| Grunn | Antall | Eksempler"), summary);
+        assertTrue(summary.contains("there is a § X already | 2 | LOV-2001-01-05-1"), summary);
     }
 
     @Test
@@ -252,5 +252,34 @@ public class ConsolidateAllTest {
                 "stale file in endringslover should be removed");
         assertFalse(Files.exists(out.resolve("endringslover/1700")), "empty endringslover year folder should be removed");
         assertFalse(Files.exists(out.resolve("LOV-1800-01-01-1.txt")), "stale file at top level should be removed");
+    }
+
+    @Test
+    void countsPatternsUsingTheBodyForMissingInstructions() {
+        Omissions groups = new Omissions();
+        for (String why : List.of("ledd 4 became 6, not 5", "1 places, 2 texts", "§ 9a-3 has no ledd 4",
+                "not understood", "listed as changed, but no change was read")) {
+            groups.add("LOV-2001-01-05-1", new Consolidated.Change("LOV-2021-05-07-34",
+                    "§ 1-2 første ledd ny bokstav i til l skal lyde:", null, why),
+                    "<div id=documentBody>Endringar i følgjande lover:</div>");
+        }
+        for (String key : List.of("ledd N became M, not K", "N places, M texts", "§ X has no ledd N",
+                "Bokstav", "Felles lovliste")) {
+            assertTrue(groups.toString().contains("| " + key + " | 1 |"), groups.toString());
+        }
+    }
+
+    @Test
+    void preservesBareSectionSignsAndPrefersSpecificReferences() {
+        Omissions groups = new Omissions();
+        String source = "<div id=documentBody><p><a data-id='lov/2000-03-24-16'>Lov av 24. mars 2000 nr. 16</a></p>"
+                + "<p><a data-id='lov/2000-03-24-16'>lov 24. mars 2000 nr. 16</a> § 1-2 andre ledd bokstav a</p></div>";
+        for (String why : List.of("text before the first § of the chapter", "no § 5 A", "no chapter 5B",
+                "listed as changed, but no change was read")) {
+            groups.add("LOV-2000-03-24-16", new Consolidated.Change("LOV-2003-09-05-91", "", null, why), source);
+        }
+        for (String key : List.of("text before the first § of the chapter", "no § X", "no chapter X", "Bokstav")) {
+            assertTrue(groups.toString().contains("| " + key + " | 1 |"), groups.toString());
+        }
     }
 }
