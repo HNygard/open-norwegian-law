@@ -118,6 +118,11 @@ public class InstructionReader {
             }
             tokens = tokens.subList(1, tokens.size());
         }
+        int letter = Token.is(tokens, 0, Type.NEW) ? 1 : 0;
+        if (Token.is(tokens, letter, Type.LETTER) && from.stream().allMatch(t -> last(t.place).kind == Place.Kind.BOKSTAV)) {
+            tokens = new ArrayList<>(tokens);
+            tokens.add(letter, Token.bokstav()); // "bokstav g og h blir f og g"
+        }
         int end = Token.is(tokens, tokens.size() - 1, Type.AND) ? tokens.size() - 1 : tokens.size();
         List<List<Place>> to = TargetReader.read(tokens.subList(0, end), context).stream()
                 .map(t -> t.place).collect(Collectors.toList());
