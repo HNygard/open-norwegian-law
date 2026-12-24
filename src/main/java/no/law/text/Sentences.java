@@ -14,9 +14,13 @@ public class Sentences {
             + "|mill|mrd|kr|ca|pr|inkl|ekskl|etc|osv|o|a|d|m|t|s|b|c|kgl|res|avd|bokst|litra|par|tlf|red|jan|feb|mar|apr|jun|jul"
             + "|aug|sep|sept|okt|nov|des|no|vol|ibid|maks|min|alm|ass|adm)|\\d+|[A-ZÆØÅ])\\.$", FLAGS);
     private static final Pattern AND_SO_ON = Pattern.compile("(?:mv|m\\.v|osv|mm|m\\.m|etc|o\\.l)\\.?", FLAGS);
-    /** "§ 5. Departementet ..." and "i 2020. Kongen ...": a year or a § number does end it. */
-    private static final Pattern ENDS_ANYWAY = Pattern.compile("(?:\\b(?:19|20)\\d\\d|§ ?[\\d-]+(?: ?[a-z])?|\\bledd"
-            + "|\\b(?:bokstav|litra) [a-z]|\\bnr\\. \\d+)\\.$", Pattern.UNICODE_CHARACTER_CLASS);
+    /** "5", "5 a", "5-1", "2a-3", "44 A-7" */
+    private static final String NUMBER = "\\d+(?: ?[A-Za-zæøå](?=-\\d))?(?:-\\d+)*(?: ?[a-zæøå](?!\\w))?";
+    private static final String AND = "(?:, | og | til | eller | – |–|-)";
+    /** "§ 5. Departementet ...", "§§ 9 og 18. Hvis ..." and "i 2020. Kongen ...": a year or a § number does end it. */
+    private static final Pattern ENDS_ANYWAY = Pattern.compile("(?:\\b(?:19|20)\\d\\d|\\bledd"
+            + "|(?:§|\\b(?:nr\\.?|[Kk]apittel|[Kk]apitlet)) ?" + NUMBER + "(?:" + AND + NUMBER + ")*"
+            + "|\\b(?:bokstav(?:ene|er|ane|ar)?|litra) [a-zæøå](?:" + AND + "[a-zæøå])*)\\.$", Pattern.UNICODE_CHARACTER_CLASS);
     private static final Pattern MONTH = Pattern.compile("(?:januar|februar|mars|april|mai|juni|juli|august|september|oktober|november|desember)\\b", FLAGS);
     private static final Pattern LAST_WORD = Pattern.compile("[\\w.]+$", Pattern.UNICODE_CHARACTER_CLASS);
     private static final Pattern LAST_NUMBER = Pattern.compile("\\b\\d+\\.$");
@@ -47,7 +51,7 @@ public class Sentences {
         char follows = rest.charAt(0);
         Matcher word = LAST_WORD.matcher(before);
         if (word.find() && AND_SO_ON.matcher(word.group()).matches()) {
-            if (follows == '(') {
+            if (follows == '(' || follows == '§') {
                 return false;
             }
         } else if (ABBREVIATION.matcher(before).find()) {

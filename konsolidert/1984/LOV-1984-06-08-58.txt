@@ -8,7 +8,7 @@ Endringslover: LOV-1985-06-14-69, LOV-1985-06-21-78, LOV-1985-06-21-83, LOV-1990
 
 Lov om rekonstruksjonsforhandling og konkurs (konkursloven)
 
-IKKE FULLSTENDIG: 79 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 74 endringer er ikke satt inn:
   LOV-1985-06-14-69: § 67, overskriften skal lyde: (1 places, no text)
   LOV-1990-03-30-8: § 100 annet ledd oppheves. (ledd 3 became 4, not 2)
   LOV-1990-03-30-8: § 100 nåværende tredje, fjerde, og femte ledd blir nytt annet, tredje og fjerde ledd. (ledd 3 became 4, not 2)
@@ -44,14 +44,10 @@ IKKE FULLSTENDIG: 79 endringer er ikke satt inn:
   LOV-2005-02-18-10: § 79 andre ledd nr. 2 skal lyde: (§ 79 ledd 2 has no nr 2)
   LOV-2005-02-18-10: § 79 andre ledd noverande nr. 2 og 3 blir nr. 3 og 4. (§ 79 ledd 2 has no nr 2)
   LOV-2005-02-18-10: § 79 andre ledd noverande nr. 2 og 3 blir nr. 3 og 4. (§ 79 ledd 2 has no nr 2)
-  LOV-2005-02-18-10: § 138 andre ledd første punktum skal lyde: (§ 138 ledd 2 has no punktum 3)
-  LOV-2005-02-18-10: § 138 andre ledd tredje punktum skal lyde: (§ 138 ledd 2 has no punktum 3)
   LOV-2005-06-17-84: I nr. 32 skal endringen i lov 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs § 80 fjerde ledd lyde: (an earlier change of § 80 was left out)
   LOV-2006-01-27-4: § 24 andre ledd skal lyde: (an earlier change of § 24 was left out)
   LOV-2006-01-27-4: § 78 første ledd nr. 4 og 5 skal lyde: (§ 78 ledd 1 has no nr 5)
   LOV-2006-01-27-4: § 78 første ledd nr. 4 og 5 skal lyde: (§ 78 ledd 1 has no nr 5)
-  LOV-2006-01-27-4: § 138 første ledd tredje og fjerde punktum skal lyde: (an earlier change of § 138 was left out)
-  LOV-2006-01-27-4: § 138 første ledd tredje og fjerde punktum skal lyde: (an earlier change of § 138 was left out)
   LOV-2006-01-27-4: § 144 første ledd skal lyde: (an earlier change of § 144 was left out)
   LOV-2006-01-27-4: § 144 tredje ledd skal lyde: (an earlier change of § 144 was left out)
   LOV-2007-01-26-3: § 31 annet ledd femte punktum skal lyde: (§ 31 ledd 2 has no punktum 5)
@@ -60,7 +56,6 @@ IKKE FULLSTENDIG: 79 endringer er ikke satt inn:
   LOV-2007-01-26-3: § 124 første ledd tredje og fjerde punktum skal lyde: (§ 124 ledd 1 has no punktum 3)
   LOV-2007-01-26-3: § 124 første ledd tredje og fjerde punktum skal lyde: (§ 124 ledd 1 has no punktum 3)
   LOV-2009-06-19-48: Lov om endringer i lov 12. juni 1981 nr. 52 om verdipapirfond og enkelte andre lover (listed as changed, but no change was read)
-  LOV-2009-06-19-58: § 138 første ledd fjerde punktum skal lyde: (an earlier change of § 138 was left out)
   LOV-2009-06-19-74: § 143 første ledd annet punktum oppheves. (§ 143 ledd 1 has no punktum 2)
   LOV-2011-06-24-39: § 7-20 nytt tiende ledd skal lyde: (no § 7-20)
   LOV-2011-06-24-39: § 7-20 nåværende tiende og ellevte ledd blir nye ellevte og tolvte ledd. (no § 7-20)
@@ -958,7 +953,7 @@ Bobehandlingen anses som endelig avsluttet når kjennelse om innstilling i henho
 § 138. Sletting av tidligere meldinger mv.
 Når konkursen er endelig avsluttet, skal retten sørge for at dette anmerkes i Konkursregisteret. Er konkursen endelig avsluttet ved sluttutlodning etter § 128, er det likevel bostyreren som skal sørge for slik anmerkning. Føreren av Konkursregisteret skal sørge for sletting av meldinger og registreringer etter § 79 annet ledd. Videre skal føreren av Konkursregisteret gi melding til skattekontoret i samsvar med skatteforvaltningsloven § 8-13 tredje ledd. Er skyldneren en stiftelse eller en sammenslutning med begrenset ansvar, og bobehandlingen er endelig avsluttet i henhold til §§ 128 og 135, skal føreren av Konkursregisteret samtidig anmode om sletting av sammenslutningen i Enhetsregisteret og Foretaksregisteret. Oppgavene etter tredje og fjerde punktum kan i stedet utføres av bostyreren eller retten.
 § 79 tredje ledd første punktum gjelder tilsvarende. Departementet kan i forskrift gi nærmere regler om slettinger og meldinger etter første ledd og om det er føreren av Konkursregisteret, bostyreren eller retten som skal utføre oppgavene.
-[usikker: LOV-1999-09-03-72, LOV-2005-02-18-10, LOV-2006-01-27-4, LOV-2009-06-19-58]
+[usikker: LOV-1999-09-03-72]
 
 § 139. Fortsettelse av bobehandlingen
 Skifteretten kan ved kjennelse bestemme at en avsluttet bobehandling skal fortsette når det viser seg at krav eller eiendeler som skulle ha gått inn i boet, er holdt utenfor bobehandlingen uten at det kan bebreides boets vedkommende. Om ikke annet bestemmes av skifteretten, har fortsettelsen av bobehandlingen ikke andre virkninger for skyldneren enn de som er nødvendige for at boet skal kunne gjøre gjeldende sine rettigheter. Skifteretten bestemmer om og i tilfelle i hvilken utstrekning fortsettelsen av bobehandlingen skal kunngjøres.

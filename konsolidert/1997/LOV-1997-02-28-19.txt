@@ -8,7 +8,7 @@ Endringslover: LOV-1997-02-28-20, LOV-1997-06-06-35, LOV-1997-06-06-36, LOV-1997
 
 Lov om folketrygd (folketrygdloven).
 
-IKKE FULLSTENDIG: 989 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 987 endringer er ikke satt inn:
   LOV-1997-02-28-20: § 17-9 overskrift og første ledd skal lyde: (1 places, 2 texts)
   LOV-1997-06-06-35: Lov om Oppgaveregisteret. (listed as changed, but no change was read)
   LOV-1997-06-06-36: Innholdsoversikten innledningsvis i kapittel 13 siste strekpunkt skal lyde: (not understood)
@@ -81,7 +81,6 @@ IKKE FULLSTENDIG: 989 endringer er ikke satt inn:
   LOV-2002-12-20-100: Tredje strekpunkt i innholdsfortegnelsen i kapittel 5 skal lyde: (not understood)
   LOV-2003-06-20-40: Fjerde strekpunkt i innledningen av kapittel 18 skal lyde: (not understood)
   LOV-2003-06-20-45: Lov om retting av feil m.m. i lovverket. (listed as changed, but no change was read)
-  LOV-2003-06-20-53: § 21-2 første ledd andre punktum skal lyde: (§ 21-2 ledd 1 has no punktum 2)
   LOV-2003-06-20-54: I § 3-26 femte ledd bokstav a skal tallet «25» endres til «15». (an earlier change of § 3-26 was left out)
   LOV-2003-06-20-55: I § 2-6 andre ledd, § 2-9 første ledd bokstav b, § 4-24 andre ledd bokstav d og § 4-25 første ledd bokstav d skal ordet «uførepensjon» endres til «tidsbegrenset uførestønad eller uførepensjon». (no § 4-24)
   LOV-2003-06-20-55: I § 2-6 andre ledd, § 2-9 første ledd bokstav b, § 4-24 andre ledd bokstav d og § 4-25 første ledd bokstav d skal ordet «uførepensjon» endres til «tidsbegrenset uførestønad eller uførepensjon». (no § 4-25)
@@ -885,7 +884,6 @@ IKKE FULLSTENDIG: 989 endringer er ikke satt inn:
   LOV-2023-03-03-2: § 21-11 a sjette ledd skal lyde: (an earlier change of § 21-11a was left out)
   LOV-2023-03-03-2: Nåværende § 21-11 a sjette til åttende ledd blir syvende til nytt niende ledd. (not understood)
   LOV-2023-06-02-17: Lov om endringer i lov om midlertidige endringer i lovverket som følge av ankomst av fordrevne fra Ukraina (videreføring mv.) (listed as changed, but no change was read)
-  LOV-2023-06-16-36: § 2-6 andre ledd andre punktum skal lyde: (§ 2-6 ledd 2 has no punktum 2)
   LOV-2023-06-16-36: § 3-5 første ledd første punktum skal lyde: (an earlier change of § 3-5 was left out)
   LOV-2023-06-16-36: § 3-5 fjerde ledd bokstav a skal lyde: (an earlier change of § 3-5 was left out)
   LOV-2023-06-16-36: § 3-5 åttende ledd første punktum skal lyde: (an earlier change of § 3-5 was left out)
@@ -1203,9 +1201,8 @@ En utenlandsk statsborger som ikke er bosatt i Norge, er pliktig medlem i trygde
   a) er arbeidstaker på et norsk skip i utenriksfart som er registrert i det ordinære norske skipsregisteret, unntatt når vedkommende er arbeidstaker hos en utenlandsk arbeidsgiver som driver næringsvirksomhet om bord
   b) arbeider på et norsk fiskefartøy, eller
   c) er arbeidstaker i et norsk sivilt luftfartsselskap.
-Ved yrkesskade (kapittel 13) har et medlem som nevnt i første ledd rett til stønad ved helsetjenester etter kapittel 5, sykepenger etter kapittel 8, arbeidsavklaringspenger etter kapittel 11, tilleggsstønader etter kapittel 11 A og uføretrygd etter kapittel 12.
+Ved yrkesskade (kapittel 13) har et medlem som nevnt i første ledd rett til stønad ved helsetjenester etter kapittel 5, sykepenger etter kapittel 8, arbeidsavklaringspenger etter kapittel 11, tilleggsstønader etter kapittel 11 A og uføretrygd etter kapittel 12. Ved dødsfall ytes det gravferdsstønad etter kapittel 7 og omstillingsstønad til gjenlevende ektefelle etter kapittel 17 eller etterlattepensjon etter kapittel 17 A.
 En utenlandsk statsborger som nevnt i første ledd er medlem i trygden under hjemreise som rederen bekoster etter at tjenesten er slutt.
-[usikker: LOV-2023-06-16-36]
 
 § 2-7. Frivillig medlemskap for personer i Norge
 En person som oppholder seg i Norge, men som ikke er pliktig medlem i trygden, kan etter søknad bli tatt opp som frivillig medlem dersom dette etter en samlet vurdering er rimelig.
@@ -3643,7 +3640,7 @@ Innholdsfortegnelsens nåværende andre til tjueførste strekpunkt blir tredje t
 
 § 21-2. Hvor kravet skal settes fram
 Krav om ytelser etter denne loven skal settes fram for det felles lokale kontoret i arbeids- og velferdsforvaltningen der vedkommende bor, med mindre Arbeids- og velferdsdirektoratet bestemmer noe annet.
-[usikker: LOV-2003-06-20-53, LOV-2008-12-19-109]
+[usikker: LOV-2008-12-19-109]
 
 § 21-3. Medlemmets opplysningsplikt
 En person som krever en ytelse, plikter å gi de opplysninger og levere de dokumenter som er nødvendige for at Arbeids- og velferdsetaten, Helsedirektoratet eller det organ Helsedirektoratet bestemmer, eller Nasjonalt klageorgan for helsetjenesten skal kunne vurdere om vedkommende har rett til ytelsen. Den som mottar en ytelse, plikter å underrette etaten om endringer i forhold som kan være avgjørende for om vedkommende fortsatt har rett til ytelsen eller for å kunne kontrollere ytelsens størrelse.

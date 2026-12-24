@@ -8,14 +8,9 @@ Endringslover: LOV-2010-12-17-80, LOV-2012-12-14-80, LOV-2014-06-20-24, LOV-2015
 
 Lov 18. desember 2009 nr. 131 om sosiale tjenester i arbeids- og velferdsforvaltningen (sosialtjenesteloven)
 
-IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
-  LOV-2015-06-19-65: 238. I lov 18. desember 2009 nr. 131 om lov om sosiale tjenester i arbeids- og velferdsforvaltningen skal § 44 første ledd annet punktum lyde: (§ 44 ledd 1 has no punktum 2)
-  LOV-2017-06-16-45: § 44 fjerde ledd skal lyde: (an earlier change of § 44 was left out)
-  LOV-2017-06-16-45: § 44 nåværende fjerde ledd blir nytt femte ledd. (an earlier change of § 44 was left out)
+IKKE FULLSTENDIG: 4 endringer er ikke satt inn:
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-06-18-97: 22. I lov 18. desember 2009 nr. 131 om sosiale tjenester i arbeids- og velferdsforvaltningen skal § 45 lyde: (1 places, no text)
-  LOV-2021-06-18-127: § 44 første ledd første punktum skal lyde: (an earlier change of § 44 was left out)
-  LOV-2021-06-18-127: § 44 tredje ledd skal lyde: (an earlier change of § 44 was left out)
   LOV-2022-12-20-121: 1. I lov 18. desember 2009 nr. 131 om sosiale tjenester i arbeids- og velferdsforvaltningen skal § 15 lyde: (1 places, no text)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
 
@@ -233,11 +228,11 @@ Kommunen, statsforvalteren, Statens helsetilsyn og Arbeids- og velferdsdirektora
 Departementet kan gi forskrift om behandlingen, blant annet om formålet med behandlingen, behandlingsansvar, hvilke typer personopplysninger som kan behandles, hvem det kan behandles personopplysninger om, registerføring og tilgang til registre.
 
 § 44. Taushetsplikt
-Enhver som utfører tjeneste eller arbeid for kommunen etter denne loven, har taushetsplikt etter forvaltningsloven §§ 13 til 13 e. Overtredelse straffes etter straffeloven § 121.
+Enhver som utfører tjeneste eller arbeid for kommunen etter denne loven, har taushetsplikt etter forvaltningsloven §§ 13 til 13 e og 13 g. Overtredelse straffes etter straffeloven § 209.
 Taushetsplikten gjelder også fødested, fødselsdato, personnummer, statsborgerforhold, sivilstand, yrke, bopel og arbeidssted. Opplysning om en tjenestemottakers oppholdssted kan likevel gis når det er klart at det ikke vil skade tilliten til kommunen.
-Opplysninger til andre forvaltningsorganer, jf. forvaltningsloven § 13 b nr. 5 og 6, kan bare gis når dette er nødvendig for å fremme kommunen i arbeids- og velferdsforvaltningens oppgaver, eller for å forebygge vesentlig fare for liv eller alvorlig skade for noens helse.
+Det kan bare gis opplysninger til andre forvaltningsorganer etter forvaltningsloven § 13 b nr. 6 når dette er nødvendig for å fremme kommunen i arbeids- og velferdsforvaltningens oppgaver.
+Uten hinder av taushetsplikten kan kommunen etter forespørsel utlevere tjenestemottakerens kontaktopplysninger og opplysninger om mulig oppholdssted til politiet og kriminalomsorgen til bruk i deres tjeneste.
 Dersom et barns interesser tilsier det, kan fylkesmannen eller departementet bestemme at opplysninger skal være undergitt taushetsplikt, selv om foreldrene har samtykket i at de gjøres kjent.
-[usikker: LOV-2015-06-19-65, LOV-2017-06-16-45, LOV-2021-06-18-127]
 
 § 45. Opplysningsplikt til barnevernet
 Enhver som utfører tjeneste eller arbeid etter denne loven, skal i sitt arbeid være oppmerksom på forhold som kan føre til tiltak fra barneverntjenesten.

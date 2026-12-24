@@ -10,7 +10,7 @@ Lov om særregler for beskatning av selskaper og selskapsdeltakere (selskapsskat
 
 OPPHEVET ved LOV-1999-03-26-14
 
-IKKE FULLSTENDIG: 70 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 69 endringer er ikke satt inn:
   LOV-1992-01-24-12: § 8-2 nr. 4 annet ledd tredje punktum skal lyde: (§ 8-2 has 0 lists)
   LOV-1992-01-24-12: § 8-2 nytt nr. 7 skal lyde: (§ 8-2 has 0 lists)
   LOV-1992-01-24-17: § 2-2 nr. 2 første punktum skal lyde: (a list in the middle of § 2-2 nr 2)
@@ -72,7 +72,6 @@ IKKE FULLSTENDIG: 70 endringer er ikke satt inn:
   LOV-1997-12-19-96: § 1-1 ny nr. 3 skal lyde: (an earlier change of § 1-1 was left out)
   LOV-1997-12-19-96: § 2-2 nr. 1 skal lyde: (an earlier change of § 2-2 was left out)
   LOV-1997-12-19-96: § 2-2 nr. 2 skal lyde: (an earlier change of § 2-2 was left out)
-  LOV-1998-12-18-79: § 1-6 nr. 7 annet punktum skal lyde: (§ 1-6 nr 7 has no punktum 2)
   LOV-1999-03-19-12: § 2-2 nr. 2 første punktum skal lyde: (an earlier change of § 2-2 was left out)
   LOV-1999-06-18-42: I lov 20. juli 1991 nr. 65 om særregler for beskatning av selskaper og selskapsdeltakere (selskapsskatteloven) skal § 1-1 tredje punktum lyde: (an earlier change of § 1-1 was left out)
   LOV-1999-12-17-90: § 2-2 nr. 3 første punktum skal lyde: (an earlier change of § 2-2 was left out)
@@ -117,8 +116,7 @@ Inntektsføring skal bare foretas så langt underdekningen skyldes at
 Korreksjonsinntekt settes til et bruttobeløp som, etter at beregnet skatt av bruttobeløpet er trukket fra, tilsvarer det utbytte eller konsernbidrag som er avsatt eller utdelt ut over grensen etter nr. 2, jf. nr. 3.
 Korreksjonsinntekt skal ikke samordnes med andre fradrag selskapet måtte ha for samme inntektsår.
 Skattepliktig inntekt etter nr. 1 til 4 kan kreves fradratt i neste års inntekt, dog ikke så lenge selskapet har underdekning etter nr. 2.
-Selskap som er særskattepliktige etter lov om skattlegging av undersjøiske petroleumsforekomster m.v. (petroleumsskatteloven) av 13. juni 1975 nr. 35 § 5 omfattes ikke av bestemmelsene i nr. 1 til 6. Når slike selskaper anvender et regnskapsmessig oppskrivingsbeløp eller oppskrivingsfond til fondsemisjon, skal selskapet inntektsføre beløpet i det året omdisponeringen foretas.
-[usikker: LOV-1998-12-18-79]
+Selskap som er særskattepliktige etter lov om skattlegging av undersjøiske petroleumsforekomster m.v. (petroleumsskatteloven) av 13. juni 1975 nr. 35 § 5 omfattes ikke av bestemmelsene i nr. 1 til 6. Når slike selskaper anvender den del av overkursfondet som kommer fra oppskrivningsfond til fondsemisjon, skal selskapet inntektsføre beløpet i det året omdisponeringen foretas.
 
 § 1-7. Fradrag i norsk skatt for utenlandsk skatt på utbytte mottatt fra utenlandsk datterselskap
 I riket hjemmehørende aksjeselskap og allmennaksjeselskap samt likestilt selskap og sammenslutning (morselskap) som eier minst 10 pst. av kapitalen og har en tilsvarende del av stemmene som kan avgis på generalforsamlingen i tilsvarende selskap eller sammenslutning som ikke er skattepliktig til Norge (datterselskap), kan kreve fradrag i norsk skatt etter denne paragraf. Eier- og stemmekravet må være oppfylt ved utgangen av det inntektsåret morselskapet mottar utbyttet fra datterselskapet.

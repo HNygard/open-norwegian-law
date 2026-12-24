@@ -8,7 +8,7 @@ Endringslover: LOV-2022-03-25-13, LOV-2022-06-10-35, LOV-2022-06-10-39, LOV-2022
 
 Lov om barnevern (barnevernsloven)
 
-IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 22 endringer er ikke satt inn:
   LOV-2022-06-10-35: § 3-3 nytt tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2022-06-10-39: Lov om endringer i friskolelova (nytt navn på loven og oppheving av to godkjenningsgrunnlag) (listed as changed, but no change was read)
   LOV-2022-06-17-45: § 12-11 nytt tredje ledd skal lyde: (a move in § 12-11 was not understood)
@@ -26,8 +26,6 @@ IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
   LOV-2025-06-20-40: § 3-4 tredje ledd skal lyde: (§ 3-4 has text between its ledd)
   LOV-2026-06-12-22: § 12-11 sjette ledd fjerde punktum skal lyde: (an earlier change of § 12-11 was left out)
   LOV-2026-06-12-22: § 3-3 tredje ledd skal lyde: (1 places, 2 texts)
-  LOV-2026-06-19-35: § 3-2 nytt fjerde punktum skal lyde: (§ 3-2 has no punktum 4)
-  LOV-2026-06-19-35: Nåværende fjerde punktum blir nytt femte punktum. (§ 3-2 has no punktum 4)
   LOV-2026-06-19-35: § 10-19 andre ledd skal lyde: (§ 10-19 has no ledd 2)
   LOV-2026-06-19-35: § 13-4 første ledd bokstav e skal lyde: (§ 13-4 ledd 1 has no bokstav o)
   LOV-2026-06-19-35: § 13-4 første ledd bokstav f skal lyde: (§ 13-4 ledd 1 has no bokstav o)
@@ -161,8 +159,7 @@ Barnevernstjenesten skal tilby og iverksette hjelpetiltak for barnet og foreldre
 Departementet kan i forskrift fastsette hvilke krav til kvalitet som skal stilles til hjelpetiltak. Forskriften kan fastsette utfyllende krav til oppfølging, jf. § 8-1 og § 8-5, av barn og unge som har bolig som hjelpetiltak.
 
 § 3-2. Fosterhjem, kommunale botiltak med døgnbemanning og barnevernsinstitusjon som frivillig hjelpetiltak
-Barnevernstjenesten kan tilby fosterhjem, kommunale botiltak med døgnbemanning eller institusjon som hjelpetiltak når vilkårene i § 3-1 første ledd er til stede og barnets behov ikke kan ivaretas på annen måte. Barnevernstjenesten kan også tilby opphold i omsorgssenter, jf. kapittel 11. Dersom det må antas at foreldrene i lengre tid ikke vil kunne gi barnet forsvarlig omsorg, må barnevernstjenesten vurdere om det med én gang skal reises sak om omsorgsovertakelse, jf. § 5-1. Bestemmelsen i § 5-3 tredje ledd gjelder så langt den passer.
-[usikker: LOV-2026-06-19-35]
+Barnevernstjenesten kan tilby fosterhjem, kommunale botiltak med døgnbemanning eller institusjon som hjelpetiltak når vilkårene i § 3-1 første ledd er til stede og barnets behov ikke kan ivaretas på annen måte. Barnevernstjenesten kan også tilby opphold i omsorgssenter, jf. kapittel 11. Dersom det må antas at foreldrene i lengre tid ikke vil kunne gi barnet forsvarlig omsorg, må barnevernstjenesten vurdere om det med én gang skal reises sak om omsorgsovertakelse, jf. § 5-1. Dersom barnet utsetter sin utvikling for alvorlig fare, må barnevernstjenesten vurdere om det med én gang skal vedtas institusjonstiltak etter § 6-1 eller reises sak om institusjonstiltak etter § 6-2. Bestemmelsen i § 5-3 tredje ledd gjelder så langt den passer.
 
 § 3-3. Frivillig opphold i fosterhjem eller barnevernsinstitusjon i en annen stat enn der barnet har sitt vanlige bosted
 Barnevernstjenesten kan tilby et konkret fosterhjem eller en institusjon som hjelpetiltak i en stat som har sluttet seg til konvensjon 19. oktober 1996 om jurisdiksjon, lovvalg, anerkjennelse, fullbyrdelse og samarbeid vedrørende foreldremyndighet og tiltak for beskyttelse av barn dersom følgende vilkår er oppfylt:

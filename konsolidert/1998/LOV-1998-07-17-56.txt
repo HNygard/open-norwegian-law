@@ -8,8 +8,7 @@ Endringslover: LOV-1999-06-18-41, LOV-1999-12-17-93, LOV-2000-03-10-15, LOV-2000
 
 Lov om årsregnskap m.v. (regnskapsloven).
 
-IKKE FULLSTENDIG: 90 endringer er ikke satt inn:
-  LOV-2000-12-21-108: § 9-2 første ledd annet og tredje punktum skal lyde: (2 places, 1 sentences)
+IKKE FULLSTENDIG: 87 endringer er ikke satt inn:
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-19-122: § 3-3 nytt åttende ledd skal lyde: (a move in § 3-3 was not understood)
   LOV-2003-12-19-122: Nåværende åttende og niende ledd blir nye niende og tiende ledd, der tiende ledd skal lyde: (not understood)
@@ -53,7 +52,6 @@ IKKE FULLSTENDIG: 90 endringer er ikke satt inn:
   LOV-2014-05-09-16: 18. I lov 17. juli 1998 nr. 56 om årsregnskap mv. skal § 3-3 syvende ledd lyde: (1 places, 2 texts)
   LOV-2017-06-16-51: Lov om likestilling og forbud mot diskriminering (likestillings- og diskrimineringsloven) (listed as changed, but no change was read)
   LOV-2017-06-16-65: 6. I lov 17. juli 1998 nr. 56 om årsregnskap m.v. skal § 1-2 første ledd nr. 8 lyde: (an earlier change of § 1-2 was left out)
-  LOV-2017-12-15-105: § 7-1 første ledd annet punktum skal lyde: (§ 7-1 ledd 1 has no punktum 2)
   LOV-2017-12-15-105: § 7-42 fjerde og femte ledd skal lyde: (an earlier change of § 7-42 was left out)
   LOV-2017-12-15-105: § 7-42 fjerde og femte ledd skal lyde: (an earlier change of § 7-42 was left out)
   LOV-2018-06-22-83: Lov om kommuner og fylkeskommuner (kommuneloven) (listed as changed, but no change was read)
@@ -94,7 +92,6 @@ IKKE FULLSTENDIG: 90 endringer er ikke satt inn:
   LOV-2026-12-18-79: § 3-2 første og annet ledd skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2026-12-18-79: § 3-2 første og annet ledd skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2026-12-18-79: § 3-2 fjerde ledd skal lyde: (an earlier change of § 3-2 was left out)
-  LOV-2026-12-18-79: § 7-1 første ledd skal lyde: (an earlier change of § 7-1 was left out)
   LOV-2026-12-18-79: Nåværende niende til tolvte ledd blir sjette til niende ledd, og syvende ledd skal lyde: (not understood)
   LOV-2026-12-18-79: § 2-5 fjerde ledd skal lyde: (1 places, 2 texts)
   LOV-2026-12-18-79: Nåværende fjerde til sjette ledd blir femte til nytt syvende ledd, og sjette ledd skal lyde: (3 places, 1 texts)
@@ -782,13 +779,12 @@ Små foretak kan unnlate å omarbeide sammenligningstallene.
 Kapittel 7 Noteopplysninger
 
 § 7-1. Opplysningsplikt
-I noter til årsregnskapet skal det gis opplysninger som nevnt i §§ 7-2 til 7-34. Små foretak kan i stedet gi opplysninger som nevnt i §§ 7-35 til 7-45.
+I noter til årsregnskapet skal det gis opplysninger som nevnt i § 7-1 b og i §§ 7-2 til 7-34. Små foretak kan i stedet gi opplysninger som nevnt i §§ 7-35 til 7-46, men må likevel gi opplysninger som nevnt i § 7-1 b.
 I tillegg til opplysninger som nevnt i første ledd skal det gis opplysninger som er nødvendige for å bedømme den regnskapspliktiges eller konsernets stilling og resultat og som ikke fremgår av årsregnskapet for øvrig. Små foretak som ikke utarbeider konsernregnskap kan unnlate å gi slike tilleggsopplysninger om forhold knyttet til konsernets stilling og resultat.
 Opplysninger kan utelates når de ikke er av betydning for å bedømme den regnskapspliktiges eller i tilfelle, konsernets stilling og resultat. Det skal likevel alltid gis opplysninger som nevnt i §§ 7-26, 7-27 og 7-30 til 7-32. Små foretak skal alltid gi opplysninger som nevnt i §§ 7-42 til 7-45.
 Hvis anvendelsen av bestemmelsene i denne lov ikke er tilstrekkelig for å gi et rettvisende bilde som nevnt i § 3-2a første ledd, skal det gis tilleggsopplysninger.
 Dersom foretak som ikke er små er engasjert i aktiviteter med vesentlig risiko eller vesentlige fordeler som ikke er innregnet i balansen, skal tilleggsopplysningene etter fjerde ledd omfatte en beskrivelse av aktivitetenes finansielle virkning og formålet med dem.
 Ethvert fravik som nevnt i § 3-2 a annet ledd skal angis. Fraviket skal begrunnes konkret og fullstendig med opplysning om betydningen fraviket har for den regnskapspliktiges og konsernets eiendeler og gjeld, finansielle stilling og resultat.
-[usikker: LOV-2017-12-15-105, LOV-2026-12-18-79]
 
 § 7-1 a. Rekkefølge
 Noteopplysninger for poster i balanse og resultatregnskap skal ha samme rekkefølge som postene i oppstillingen for balanse og resultatregnskap.
@@ -1126,8 +1122,7 @@ For regnskapspliktige som nevnt i § 1-2 første ledd nr. 5, 6 , 7, 8, 10, 11, 1
 [usikker: LOV-2005-04-29-22, LOV-2005-06-10-46]
 
 § 10-2. Ikrafttredelse
-Loven trer i kraft 1. januar 1999. Frem til 1. januar 2001 kan regnskapspliktige velge å benytte reglene om registrering og dokumentasjon av regnskapsopplysninger (bokføring) i lov 13. mai 1977 nr. 35 med forskrifter i stedet for reglene i lovens kapittel 2. Departementet kan i forskrift gi nærmere regler om anvendelsen av lov 13. mai 1977 nr. 35.
-[usikker: LOV-2000-12-21-108]
+Loven trer i kraft 1. januar 1999. Regnskapspliktige kan velge å benytte reglene om registrering og dokumentasjon av regnskapsopplysninger (bokføring) i lov 13. mai 1977 nr. 35 med forskrifter i stedet for reglene i lovens kapittel 2. Departementet kan i forskrift gi nærmere regler om anvendelsen av lov 13. mai 1977 nr. 35 og om gjennomføringen av bestemmelsen i foregående punktum.
 
 § 10-3. Overgangsbestemmelser
 For selskaper som har reservefond ved lovens ikrafttredelse, skal det overføres til overkursfondet et beløp lik summen av overkursavsetninger de siste ti år, jf. aksjeloven § 12-1 annet ledd nr. 3. Gjenværende reservefond anses som annen egenkapital.
