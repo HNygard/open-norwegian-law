@@ -279,6 +279,18 @@ final class Siblings {
      */
     private List<Numbered> byPosition(Map<String, Unit> old, Map<String, String> moved, Set<String> gone, Map<String, Unit> texts, Set<String> replaced) {
         List<String> stays = old.keySet().stream().filter(at -> !gone.contains(at)).collect(Collectors.toList());
+        if (kind == Kind.LEDD && moved.size() == 2 && gone.isEmpty() && texts.isEmpty()
+                && moved.keySet().containsAll(moved.values())) {
+            stays.replaceAll(at -> moved.getOrDefault(at, at));
+            moved.forEach((from, to) -> {
+                Unit source = old.get(from);
+                if (!replaced.contains(to) && source.text.startsWith("(" + from + ") ")) {
+                    Unit renamed = source.copy();
+                    renamed.text = "(" + to + ")" + source.text.substring(from.length() + 2);
+                    old.put(from, renamed);
+                }
+            });
+        }
         moved.forEach((at, to) -> {
             if (texts.containsKey(to) && !to.equals(at) && replaced.contains(to) && !old.containsKey(to)) {
                 stays.remove(at); // "blir tredje ledd og skal lyde:"

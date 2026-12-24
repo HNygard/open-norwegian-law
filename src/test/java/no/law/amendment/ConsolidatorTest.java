@@ -718,4 +718,15 @@ public class ConsolidatorTest {
                 "Ved utlegg i andre formuesgoder", "10");
         assertNotApplied(result);
     }
+
+    @Test
+    void reciprocalMovesSwapOnlyTheNamedParagraphs() {
+        StructuredLaw original = law(new Chapter(null, 0), provision("§ 4-12", null,
+                new Unit("En."), new Unit("(2) To."), new Unit("Tre."), new Unit("Fire.")));
+        String text = "Foretaket kan likevel beslutte at ved medregning av tjenestetid";
+        Consolidated result = change(original, "! § 4-12 nåværende tredje ledd blir annet ledd og skal lyde:",
+                text, "! Nåværende annet ledd blir tredje ledd.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 4-12", "En.", text, "(3) To.", "Fire.");
+    }
 }
