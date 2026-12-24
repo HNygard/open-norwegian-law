@@ -474,4 +474,20 @@ public class ConsolidatorTest {
         assertEquals(Arrays.asList(expected), result.law.chapters.stream()
                 .map(c -> c.name + ": " + c.provisions.stream().map(p -> p.name).collect(Collectors.joining(", "))).collect(Collectors.toList()));
     }
+
+    @Test
+    void headingWithoutNumberRetainsChapterAddress() {
+        StructuredLaw original = law(new Chapter("Kapittel 12 Statens helsepersonellnemnd og Apotekklagenemnd", 1),
+                provision("§ 68", null, new Unit("Nemnda.")));
+        Consolidated result = change(original, "! Overskrifta til kapittel 12 skal lyde:",
+                "Statens helsepersonellnemnd og Apotekklagenemnda");
+        assertOutline(result, "Kapittel 12 Statens helsepersonellnemnd og Apotekklagenemnda: § 68");
+    }
+
+    @Test
+    void ambiguousChapterSuffixIsNotApplied() {
+        StructuredLaw original = law(new Chapter("Kapittel 12 Tittel", 1), provision("§ 68", null, new Unit("Tekst.")));
+        assertNotApplied(change(original, "! Overskrifta til kapittel 12 skal lyde:", "E-signatur"),
+                "ambiguous chapter number");
+    }
 }
