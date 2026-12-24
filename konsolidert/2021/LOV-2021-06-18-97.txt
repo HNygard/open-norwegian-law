@@ -8,7 +8,7 @@ Endringslover: LOV-2022-03-25-13, LOV-2022-06-10-35, LOV-2022-06-10-39, LOV-2022
 
 Lov om barnevern (barnevernsloven)
 
-IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 22 endringer er ikke satt inn:
   LOV-2022-06-10-35: § 3-3 nytt tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2022-06-10-39: Lov om endringer i friskolelova (nytt navn på loven og oppheving av to godkjenningsgrunnlag) (listed as changed, but no change was read)
   LOV-2022-06-17-45: § 12-11 nåværende tredje til åttende ledd blir fjerde til nytt niende ledd. (not understood)
@@ -21,9 +21,7 @@ IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
   LOV-2024-06-25-53: § 12-11 sjette ledd fjerde punktum skal lyde: (§ 12-11 ledd 6 has no punktum 4)
   LOV-2024-06-25-53: § 3-3 tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2025-06-20-39: § 3-3 tredje ledd skal lyde: (§ 3-3 has no ledd 3)
-  LOV-2025-06-20-39: Kapittel 6 overskriften skal lyde: (1 places, no text)
   LOV-2025-06-20-40: § 3-4 tredje ledd skal lyde: (§ 3-4 has text between its ledd)
-  LOV-2025-12-22-115: Overskriften til kapittel 5 skal lyde: (1 places, no text)
   LOV-2026-06-12-22: § 12-11 sjette ledd fjerde punktum skal lyde: (§ 12-11 ledd 6 has no punktum 4)
   LOV-2026-06-12-22: § 3-3 tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2026-06-19-35: § 3-2 nytt fjerde punktum skal lyde: (§ 3-2 has no punktum 4)
@@ -235,7 +233,7 @@ Bestemmelsen i § 6-6 annet, fjerde og sjette ledd gjelder tilsvarende.
 Barnevernstjenestens leder, lederens stedfortreder eller påtalemyndigheten kan treffe akuttvedtak om utreiseforbud dersom det er en nærliggende fare for at barnet umiddelbart blir sendt eller tatt med ut av landet til forhold som nevnt i § 5-13 første ledd.
 Dersom det er behov for videre tiltak, skal barnevernstjenesten snarest følge opp akuttvedtaket med en begjæring om utreiseforbud til barneverns- og helsenemnda. Dersom slik begjæring ikke foreligger innen seks uker fra vedtakstidspunktet, faller akuttvedtaket bort.
 
-Kapittel 5. Omsorgsovertakelse, fratakelse av foreldreansvar og adopsjon
+Kapittel 5. Omsorgsovertakelse, fratakelse av foreldreansvar, adopsjon og utreiseforbud
 
 § 5-1. Vedtak om omsorgsovertakelse
 Dersom mindre inngripende tiltak ikke kan skape tilfredsstillende forhold for barnet og det er nødvendig ut fra barnets situasjon, kan barneverns- og helsenemnda treffe vedtak om omsorgsovertakelse for et barn i ett eller flere av følgende tilfeller:
@@ -306,7 +304,7 @@ De private partene kan bare kreve at nemnda behandler en sak om endring av samv�
 De private partene kan bare kreve at nemnda behandler en sak om opphevelse av vedtaket om varig opphold i fosterhjem dersom det foreligger særlige grunner. Barneverns- og helsenemnda skal oppheve vedtaket om varig opphold i fosterhjem dersom det åpenbart er til barnets beste.
 Barnevernstjenesten og fosterforeldrene må avtale omfanget av oppfølging etter § 9-6 annet ledd. § 8-3 tredje ledd gjelder ikke når nemnda fatter vedtak om varig opphold i fosterhjem.
 
-Kapittel 6. Atferdstiltak m.m.
+Kapittel 6 Tiltak for barn som utsetter sin utvikling for alvorlig fare m.m.
 
 § 6-1. Vedtak om opphold i atferdsinstitusjon etter samtykke
 Et barn som har vist alvorlige atferdsvansker, kan på samme vilkår som etter § 6-2 gis opphold i institusjon dersom barnet selv og de som har foreldreansvar, samtykker til det. Dersom barnet har fylt 15 år, er samtykke fra barnet tilstrekkelig. Barnets samtykke skal være skriftlig og skal gis til institusjonsledelsen senest når oppholdet begynner. Før samtykke gis, skal barnet gjøres kjent med at samtykket kan trekkes tilbake med de begrensninger som følger av annet ledd.

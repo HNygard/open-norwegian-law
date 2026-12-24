@@ -72,6 +72,8 @@ public class AnnouncementReader {
             Pattern.UNICODE_CHARACTER_CLASS);
     private static final Pattern PROVISION_HEADER = Pattern.compile("^§\\s*(\\d[\\d-]*(?:\\s?[a-zæøå](?!\\w))?)\\.?\\s+([A-ZÆØÅ(].*)$",
             Pattern.UNICODE_CHARACTER_CLASS);
+    private static final Pattern CHAPTER_HEADING = Pattern.compile(
+            "(?iu)kap(?:ittel|itel|[.]?)\\s+(?:[0-9]+[a-zæøå]?|[ivxlc]+)[.]?\\s+.+");
     private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+\\b");
 
     private static final Pattern IN_FORCE = pattern("\\b(?:tre[r]?|sett?es|tek|tar|ta)\\b.{0,60}?\\b(?:i\\s+kraft|til\\s+å\\s+gjelde?)"
@@ -277,6 +279,15 @@ public class AnnouncementReader {
 
     /** A part ends the one before, unless it is a heading inside a chapter that is quoted. */
     private void readPart(String name) {
+        if (awaitsText() && open.operations.size() == 1 && CHAPTER_HEADING.matcher(name).matches()) {
+            Operation operation = open.operations.get(0);
+            List<Place> place = operation.place;
+            if (operation.action == Action.REPLACE && place.size() == 2
+                    && place.get(0).kind == Kind.KAPITTEL && last(place).kind == Kind.OVERSKRIFT
+                    && Provision.number(place.get(0).value).equals(NewTexts.chapterNumber(name))) {
+                open.blocks.add(Block.heading(new Unit(name)));
+            }
+        }
         if (takesText() && !PART_NUMBER.matcher(name).find() && open.isAbout(Kind.KAPITTEL, Kind.AVSNITT)) {
             open.blocks.add(Block.heading(new Unit(name)));
             return;
@@ -308,6 +319,31 @@ public class AnnouncementReader {
         String text = oneLine(block.text());
         boolean isShort = text.length() < 600;
         boolean hasList = !block.items().isEmpty();
+        if (awaitsText() && open.line.equals("Følgende lov oppheves:")) {
+            String target = text;
+            if (hasList) {
+                target = text.isEmpty() && block.items().size() == 1 && !block.items().get(0).hasMore()
+                        ? oneLine(block.items().get(0).text) : "";
+            }
+            Matcher law = LawIds.LAW.matcher(target);
+            if (law.lookingAt() && law.group(4) != null
+                    && target.substring(law.end()).matches("(?iu) om [^§:]+")
+                    && !LawIds.DAY.matcher(target.substring(law.end())).find()
+                    && !PART_REPEALED.matcher(target).find() && !REPEALED.matcher(target).find()
+                    && !OPENING.matcher(target).find()
+                    && (open.lawId == null || open.lawId.equals(LawIds.id(law)))) {
+                String id = LawIds.id(law);
+                open = null;
+                repealLaws(target, Collections.singletonList(id));
+                return;
+            }
+            if (law.lookingAt() || hasList) {
+                open.blocks.add(block);
+                close();
+                return;
+            }
+            close();
+        }
         if (block.lawText && awaitsText()) {
             open.blocks.add(block);
             return;

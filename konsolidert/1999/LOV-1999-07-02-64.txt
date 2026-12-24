@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-21-127, LOV-2001-05-18-24, LOV-2001-06-15-93, LOV-200
 
 Lov om helsepersonell m.v. (helsepersonelloven).
 
-IKKE FULLSTENDIG: 30 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 29 endringer er ikke satt inn:
   LOV-2000-12-21-127: § 77 andre ledd nr. 5 oppheves. (§ 77 has text between its ledd)
   LOV-2000-12-21-127: § 77 andre ledd nr. 6 skal lyde: (§ 77 has text between its ledd)
   LOV-2000-12-21-127: § 42 nr. 2 andre punktum skal lyde: (§ 42 has 0 lists)
@@ -38,7 +38,6 @@ IKKE FULLSTENDIG: 30 endringer er ikke satt inn:
   LOV-2023-03-03-2: § 20 a første ledd skal lyde: (no § 20a)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
   LOV-2025-06-20-96: Lov om dokumentasjon og arkiv (arkivlova) (listed as changed, but no change was read)
-  LOV-2026-01-23-1: Kapittel 5 overskriften skal lyde: (1 places, no text)
 
 Ot.prp.nr.13 (1998–1999), Innst.O.nr.58 (1998–1999), Besl.O.nr.64 (1998–1999). Odels- og lagtingsvedtak hhv. 22. og 27. april 1999. Fremmet av Sosial- og helsedepartementet.
 Opphevelse av følgende lover:
@@ -197,7 +196,7 @@ Denne bestemmelsen begrenser ikke plikten til å opplyse om bierverv som følger
 § 20. Plikter etter pasientskadeloven
 Den som utenfor den offentlige helse- og omsorgstjenesten yter helsehjelp som nevnt i pasientskadeloven § 1, skal melde fra og yte tilskudd til Norsk Pasientskadeerstatning etter pasientskadeloven § 8.
 
-Kapittel 5. Taushetsplikt og opplysningsrett
+Kapittel 5. Taushetsplikt og tilgjengeliggjøring av opplysninger
 
 § 21. Hovedregel om taushetsplikt
 Helsepersonell skal hindre at andre får adgang eller kjennskap til opplysninger om folks legems- eller sykdomsforhold eller andre personlige forhold som de får vite om i egenskap av å være helsepersonell.

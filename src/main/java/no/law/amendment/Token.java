@@ -41,10 +41,10 @@ final class Token {
         PARAGRAF("§{1,3}|paragraf(?:en|ene)?" + END),
         KAPITTEL("kap(?:ittel|itlet|ittelet|itla|itlene|\\.)?" + END),
         HEADING("(?:(?:paragraf|kapittel|kapitel)?overskrift(?:en|a|ene)?|lovens\\s+(?:tittel|navn)"
-                + "|lova\\s+sin\\s+tittel|tittelen)" + END),
+                + "|lova\\s+sin\\s+tittel|tittel(?:en)?\\s+(?:på|til)\\s+lov(?:a|en)|tittelen)" + END),
         INTRO("(?:innledning(?:en|a)?|innleiing(?:a|en)?)" + END),
         NUMBER(NUMBER_PART + "(?:[-–‑]" + NUMBER_PART + ")*"),
-        LEDD("(?:ledd(?:et|a|ene)?|lede[nt])" + END),
+        LEDD("(?:ledd(?:et|a|ene)?|lede[nt]|stykke)" + END),
         AVSNITT("avsnitt(?:et)?" + END),
         PUNKTUM("(?:punktum(?:et|a|ene)?|pkt\\.?|setning(?:en|a)?)" + END),
         BOKSTAV("(?:bokstav(?:en|ene|ane|a)?|bokst\\.|litra)" + END),
@@ -58,7 +58,8 @@ final class Token {
                 + "(?:\\s+(?:slik|som\\s+følger|som\\s+følgjer))?" + END + "|:"),
         NEW("(?:ny|nytt|nye)" + END),
         NEW_AFTER("\\((?:ny|nytt|nye)\\)"),
-        NOW("(?:nåværende|noverande|nåverende|gjeldende|gjeldande)" + END),
+        NOW("(?:nåværende|noverande|nåverende|gjeldende|gjeldande)" + END
+                + "|någjeldende(?=\\s+(?:§\\s*\\d+(?:-\\d+)*\\s+)?" + ANY_ORDINAL + "\\s+ledd\\s+blir\\s+)"),
         TIL("til(?:\\s+og\\s+med)?" + END + "|[–-]"),
         AND("(?:og|samt)" + END + "|,"),
         NOISE("(?:i|skal|som|følgende|følgjande)" + END),
@@ -112,6 +113,9 @@ final class Token {
                 throw new NotUnderstood(line.substring(at));
             }
             if (found != Type.SPACE) {
+                if (found == Type.NOW && matcher.group().equalsIgnoreCase("någjeldende") && !line.contains("§")) {
+                    throw new NotUnderstood(line);
+                }
                 if (found == Type.NOISE && matcher.group().equals("i")
                         && is(tokens, tokens.size() - 1, Type.BOKSTAV)
                         && line.endsWith("bokstav i skal lyde:")

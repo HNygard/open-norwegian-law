@@ -8,7 +8,7 @@ Endringslover: LOV-1992-06-19-61, LOV-1992-06-26-86, LOV-2000-11-24-82, LOV-2003
 
 Lov om laksefisk og innlandsfisk m.v.
 
-IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 30 endringer er ikke satt inn:
   LOV-1992-06-19-61: Lov om opphevelse av og endringer i gjeldende lovgivning om allmenninger m.v. (listed as changed, but no change was read)
   LOV-2003-06-20-45: § 8-4 skal lyde: (no § 8-4)
   LOV-2003-06-20-45: § 8-6 fjerde ledd skal lyde: (no § 8-6)
@@ -25,7 +25,6 @@ IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
   LOV-2012-12-14-94: Ny § 3 skal lyde: (there is a § 3 already)
   LOV-2012-12-14-94: Lovens overskrift skal lyde: (not understood)
   LOV-2012-12-14-94: § 2 første og annet ledd skal lyde: (2 places, 3 texts)
-  LOV-2012-12-14-94: Overskriften til kapittel V skal lyde: (1 places, no text)
   LOV-2013-06-14-48: Lov om endringer i friluftsloven mv. (listed as changed, but no change was read)
   LOV-2013-06-21-100: 12. I lov 15. mai 1992 nr. 47 om laksefisk og innlandsfisk m.v. skal § 25 åttande ledd lyde: (§ 25 has no ledd 8)
   LOV-2017-05-11-26: 15. I lov 19. juni 1992 nr. 59 om bygdeallmenninger skal § 6-11. (skjønn) lyde: (not understood)
@@ -38,10 +37,8 @@ IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
   LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (§ 25 has no ledd 6)
   LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (§ 25 has no ledd 6)
   LOV-2020-06-19-84: § 37 sjette ledd skal lyde: (§ 37 has no ledd 6)
-  LOV-2020-06-19-84: Kapittel XI overskriften skal lyde: (1 places, no text)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2025-06-20-88: I følgende paragrafer oppheves punktumet i paragrafoverskriften: (not understood)
-  LOV-2025-06-20-88: Kapittel VI overskriften skal lyde: (1 places, no text)
 
 Ot.prp.nr.29 (1991–1992), Innst.O.nr.48 (1991–1992), Besl.O.nr.72 (1991–1992). Odels- og Lagtingsvedtak hhv. 28. april og 12. mai 1992. Fremmet av Miljøverndepartementet.
 Oppheving i følgende lover:
@@ -183,7 +180,7 @@ Bestemmelsene i første og annet ledd gjelder for all kommunal og fylkeskommunal
 § 24. Særlige rettigheter i Finnmark
 Denne lov medfører ingen endringer i de særlige regler som gjelder for den lokale befolknings rett til fiske i Finnmark etter kgl. res. av 27. mai 1775 angående Jorddelingen i Finnmarken samt Bopladses Udvisning og Skyldlægning sammesteds, finnmarksloven kapittel 4 og Tanaloven.
 
-Kapittel V. Organisering og drift av vassdrag. Driftsplaner. Pålegg om salg av fiskekort
+Kapittel V Organisering av fiskeforvaltningen i vassdrag. Driftsplaner. Pålegg om salg av fiskekort
 
 § 25. Organisering og drift av vassdrag, driftsplaner
 For å fremme en forsvarlig og rasjonell forvaltning av fiskeressursene skal fiskeforvaltningen arbeide for felles organisering.
@@ -209,7 +206,7 @@ Om pålegget ikke blir etterkommet, kan departementet overlate driften av vassdr
 Spørsmål om rettighetshaverne etter alminnelige rettsgrunnsetninger har krav på erstatning for økonomisk tap som følge av vedtak etter denne paragraf, avgjøres ved rettslig skjønn om ikke annet blir avtalt. Begjæring om skjønn må fremmes innen ett år etter at vedtaket er kunngjort. Departementet kan forlenge fristen. Reglene i tvisteloven §§ 16-12 til 16-14 gjelder så langt de passer.
 Lov av 23. oktober 1959 om oreigning av fast eiendom gjelder ikke for pålegg eller vedtak etter denne paragraf.
 
-Kapittel VI. Fiskefondet. Fiskeravgift. Finansieringsmåter
+Kapittel VI. Statens fiskefond, statlig fiskeravgift og finansieringsmåter.
 
 § 29. Statens fiskefond
 For å finansiere tiltak som skal sikre og utvikle bestander av vill anadrom laksefisk og legge til rette for fiske etter anadrome laksefisk, skal den statlige fiskeravgiften gå inn i et statlig fiskefond. I fondet inngår de inntektene som er nevnt i §§ 30 og 47.
@@ -318,7 +315,7 @@ Kapittel X. Erstatningsansvar
 Den som volder skade på redskaper eller innretninger som lovlig er satt ut for fangst eller for fremme av fiskebestanden, plikter uten hensyn til skyld å erstatte skaden, herunder tap av fangst og tap som følge av avbrekk i fisket.
 Erstatningsplikten etter første ledd kan reduseres eller falle bort dersom skadevolder godtgjør at han er uten skyld i skaden.
 
-Kapittel XI. Inndragning. Forbud mot omsetning. Straff
+Kapittel XI. Administrative reaksjoner og straff mv.
 
 § 47. Utkasting og inndragning
 Anadrome laksefisk som er fanget med redskap som er ulovlig til fangst av slik fisk eller utenfor lovlig fisketid for denne, skal straks kastes ut igjen.

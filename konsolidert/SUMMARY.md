@@ -9,16 +9,16 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 ## Tall
 
 - Lover konsolidert: 5031
-- Endringslover: 4133 (i endringslover/)
-- Andre lover: 898
-- Fullstendige: 4374
-- Ikke fullstendige: 657
+- Endringslover: 4132 (i endringslover/)
+- Andre lover: 899
+- Fullstendige: 4393
+- Ikke fullstendige: 638
 - Med endringer: 849
-  - Fullstendige: 192
-  - Ikke fullstendige: 657
+  - Fullstendige: 211
+  - Ikke fullstendige: 638
 - Uten endringer funnet: 4182
-- Endringer satt inn: 24644
-- Endringer utelatt: 8554
+- Endringer satt inn: 24760
+- Endringer utelatt: 8403
 
 ## Per år
 
@@ -26,58 +26,58 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 |---|---:|---:|---:|
 | 1982 | 96 | 86 | 10 |
 | 1983 | 54 | 52 | 2 |
-| 1984 | 101 | 91 | 10 |
+| 1984 | 101 | 92 | 9 |
 | 1985 | 103 | 80 | 23 |
 | 1986 | 79 | 71 | 8 |
 | 1987 | 103 | 94 | 9 |
-| 1988 | 110 | 91 | 19 |
-| 1989 | 108 | 95 | 13 |
+| 1988 | 110 | 92 | 18 |
+| 1989 | 108 | 96 | 12 |
 | 1990 | 81 | 74 | 7 |
 | 1991 | 91 | 78 | 13 |
 | 1992 | 144 | 115 | 29 |
-| 1993 | 141 | 122 | 19 |
+| 1993 | 141 | 124 | 17 |
 | 1994 | 80 | 70 | 10 |
 | 1995 | 88 | 73 | 15 |
-| 1996 | 110 | 96 | 14 |
+| 1996 | 110 | 98 | 12 |
 | 1997 | 99 | 78 | 21 |
-| 1998 | 88 | 78 | 10 |
+| 1998 | 88 | 79 | 9 |
 | 1999 | 108 | 85 | 23 |
-| 2000 | 127 | 106 | 21 |
+| 2000 | 127 | 108 | 19 |
 | 2001 | 119 | 98 | 21 |
-| 2002 | 112 | 93 | 19 |
+| 2002 | 112 | 94 | 18 |
 | 2003 | 135 | 112 | 23 |
 | 2004 | 101 | 84 | 17 |
-| 2005 | 136 | 104 | 32 |
+| 2005 | 136 | 105 | 31 |
 | 2006 | 105 | 91 | 14 |
 | 2007 | 133 | 112 | 21 |
-| 2008 | 123 | 112 | 11 |
+| 2008 | 123 | 114 | 9 |
 | 2009 | 139 | 120 | 19 |
 | 2010 | 91 | 76 | 15 |
 | 2011 | 65 | 55 | 10 |
 | 2012 | 94 | 76 | 18 |
-| 2013 | 133 | 119 | 14 |
+| 2013 | 133 | 120 | 13 |
 | 2014 | 94 | 82 | 12 |
 | 2015 | 133 | 117 | 16 |
 | 2016 | 124 | 113 | 11 |
-| 2017 | 129 | 110 | 19 |
+| 2017 | 129 | 111 | 18 |
 | 2018 | 121 | 108 | 13 |
 | 2019 | 111 | 102 | 9 |
-| 2020 | 175 | 155 | 20 |
+| 2020 | 175 | 157 | 18 |
 | 2021 | 171 | 155 | 16 |
 | 2022 | 122 | 110 | 12 |
 | 2023 | 116 | 110 | 6 |
 | 2024 | 100 | 95 | 5 |
-| 2025 | 130 | 122 | 8 |
+| 2025 | 130 | 123 | 7 |
 | 2026 | 108 | 108 | 0 |
 
 ## Utelatte endringer, gruppert etter grunn
 
 | Grunn | Antall |
 |---|---:|
-| not understood | 1245 |
-| listed as changed, but no change was read | 783 |
-| 1 places, no text | 233 |
-| 1 places, 2 texts | 145 |
+| not understood | 1193 |
+| listed as changed, but no change was read | 767 |
+| 1 places, 2 texts | 144 |
+| 1 places, no text | 139 |
 | § 8-1 has text between its ledd | 62 |
 | ledd 4 became 6, not 5 | 56 |
 | ledd 4 became 4, not 3 | 54 |
@@ -545,6 +545,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | no chapter 12 | 3 |
 | no chapter 2 | 3 |
 | no chapter 20 | 3 |
+| no chapter 5 | 3 |
+| no chapter 5A | 3 |
 | no § 1-1a | 3 |
 | no § 10-3 | 3 |
 | no § 10-47 | 3 |
@@ -666,6 +668,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § 15-4 has text between its ledd | 3 |
 | § 15-9 has text between its ledd | 3 |
 | § 16-8 has text between its ledd | 3 |
+| § 18a ledd 2 has no punktum 2 | 3 |
 | § 19-8 has no ledd 9 | 3 |
 | § 2 has no ledd 4 | 3 |
 | § 2 ledd 1 has no nr 3 | 3 |
@@ -755,8 +758,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | ledd 8 became 8, not 7 | 2 |
 | ledd in § 27-2 nr 3 | 2 |
 | no chapter 3A | 2 |
-| no chapter 5 | 2 |
-| no chapter 5A | 2 |
+| no chapter 6A | 2 |
+| no chapter 8 | 2 |
 | no chapter III | 2 |
 | no chapter V | 2 |
 | no chapter VA | 2 |
@@ -1213,21 +1216,24 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | ledd in § 27-2 nr 2 | 1 |
 | no chapter 1 | 1 |
 | no chapter 10a | 1 |
+| no chapter 11A | 1 |
 | no chapter 17 | 1 |
 | no chapter 19 | 1 |
+| no chapter 1a | 1 |
 | no chapter 21 | 1 |
+| no chapter 22 | 1 |
 | no chapter 2A | 1 |
 | no chapter 3 | 1 |
 | no chapter 4A | 1 |
 | no chapter 5B | 1 |
-| no chapter 6A | 1 |
+| no chapter 6 | 1 |
 | no chapter 7 | 1 |
-| no chapter 8 | 1 |
 | no chapter 9a | 1 |
 | no chapter I | 1 |
 | no chapter II | 1 |
 | no chapter VII | 1 |
 | no chapter XIX | 1 |
+| no chapter XVI | 1 |
 | no heading in the text | 1 |
 | no § 1 | 1 |
 | no § 1-1 | 1 |
@@ -1599,6 +1605,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | no § 9a-9 | 1 |
 | punktum 3 became 3, not 5 | 1 |
 | several chapter 6 | 1 |
+| several chapter II | 1 |
 | several § 1-1 | 1 |
 | several § 12-1 | 1 |
 | several § 14-4 | 1 |
@@ -1869,7 +1876,6 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § 18-10 ledd 7 has no bokstav b | 1 |
 | § 18-5 has no ledd 5 | 1 |
 | § 18-6 ledd 1 has no punktum 2 | 1 |
-| § 18a ledd 2 has no punktum 2 | 1 |
 | § 18a wanted, § 18a, 18b, 18c given | 1 |
 | § 19 has no ledd 3 | 1 |
 | § 19 has no ledd 4 | 1 |

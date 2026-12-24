@@ -20,6 +20,27 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class AnnouncementReaderTest {
+    @Test
+    void singleRepeal() {
+        assertAmendments(read("LOV-2025-06-20-99", "! Følgende lov oppheves:",
+                "! Lov 6. desember 2002 nr. 72 kapittel II oppheves."));
+        assertAmendments(read("LOV-2025-06-20-99", "! Følgende lov oppheves:",
+                "! Lov 6. desember 2002 nr. 72 og lov 19. juni 2020 nr. 80."));
+        assertAmendments(read("LOV-2025-06-20-99", "! Følgende lov oppheves:",
+                "! Lov 6. desember 2002 nr. 72 om folkehøyskoler (folkehøyskoleloven).",
+                "! Lov 19. juni 2020 nr. 80 om Eldreombudet."), "LOV-2002-12-06-72: repeal_law ");
+    }
+
+    @Test
+    void quotedChapterHeading() {
+        assertTexts(changes("! Kapittel 3 overskriften skal lyde:", "# Kapittel 3.1 Innledning"));
+        assertTexts(changes("! Kapittel 3 overskriften skal lyde:", "# Kapittel 3AB Innledning"));
+        assertTexts(changes("! Kapittel II overskriften skal lyde:", "# II. Ikrafttredelse"));
+        assertTexts(changes("! Kapittel 3 overskriften skal lyde:", "# Kapittel 3. Utvidet barnetrygd"),
+                "replace kapittel 3/overskrift = Kapittel 3. Utvidet barnetrygd");
+        assertTexts(changes("! Kapittel 3 overskriften skal lyde:", "# Kapittel 4. Samtykke til deltakelse i forskning"));
+    }
+
     // ---- Real announcements
 
     @Test

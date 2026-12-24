@@ -10,20 +10,15 @@ Lov om forebyggende sikkerhetstjeneste (sikkerhetsloven).
 
 OPPHEVET ved LOV-2018-06-01-24
 
-IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-2005-06-17-81: § 21 tredje ledd andre og tredje punktum skal lyde: (§ 21 ledd 3 has no punktum 3)
   LOV-2005-06-17-81: § 21 tredje ledd andre og tredje punktum skal lyde: (§ 21 ledd 3 has no punktum 3)
-  LOV-2008-03-07-4: Overskriften til kapittel 5 skal lyde: (1 places, no text)
   LOV-2008-04-11-9: Hjemmelsfeltets annet punktum skal lyde: (not understood)
-  LOV-2009-06-19-74: Overskriften til kapittel 5 skal lyde: (1 places, no text)
-  LOV-2015-06-19-65: Kapittel 5 overskriften skal lyde: (1 places, no text)
   LOV-2016-08-12-78: § 2 fjerde til åttende ledd skal lyde: (§ 2 has no ledd 7)
   LOV-2016-08-12-78: § 2 fjerde til åttende ledd skal lyde: (§ 2 has no ledd 7)
   LOV-2016-08-12-78: § 2 fjerde til åttende ledd skal lyde: (§ 2 has no ledd 7)
   LOV-2016-08-12-78: § 2 fjerde til åttende ledd skal lyde: (§ 2 has no ledd 7)
   LOV-2016-08-12-78: § 2 fjerde til åttende ledd skal lyde: (§ 2 has no ledd 7)
-  LOV-2016-08-12-78: Kapittel 7 overskriften skal lyde: (1 places, no text)
-  LOV-2018-06-01-24: Følgende lov oppheves: (not understood)
 
 Ot.prp.nr.12 (1997–1998), Innst.O.nr.20 (1997–1998), Besl.O.nr.24 (1997–1998). Odels- og lagtingsvedtak hhv. 10. og 19. februar 1998. Fremmet av Forsvarsdepartementet.
 Endringer i følgende andre lover:
@@ -179,7 +174,7 @@ Kongen gir nærmere bestemmelser, herunder om varsling og gjennomføring av moni
 Nasjonal sikkerhetsmyndighet, eller den Nasjonal sikkerhetsmyndighet bemyndiger, kan foreta undersøkelser av lokaler, bygninger og andre objekter som eies, brukes eller på annen måte kontrolleres av en virksomhet, i den hensikt å fastslå hvorvidt uvedkommende med eller uten tekniske hjelpemidler kan skaffe seg tilgang til skjermingsverdig informasjon gjennom avtitting, avlytting av tale eller avlesing av elektroniske signaler.
 Kongen gir nærmere forskrifter om gjennomføring av tekniske sikkerhetsundersøkelser.
 
-Kapittel 5. Objektsikkerhet
+Kapittel 5. Objektsikkerhet mv.
 
 § 17. Utvelgelse av skjermingsverdige objekter
 Hvert enkelt departement utpeker skjermingsverdige objekter innen sitt myndighetsområde. Objekteier plikter overfor departementet å foreslå hvilke objekter som er skjermingsverdige. Utvelgelse av skjermingsverdig objekt skal skje på grunnlag av en skadevurdering, hvor det innenfor lovens formål særlig tas hensyn til objektets:
@@ -302,7 +297,7 @@ Nasjonal sikkerhetsmyndighet fastsetter utfyllende bestemmelser om personellsikk
   b) arkivering, oppbevaring og forsendelse av dokumenter i klarerings- og personkontrollsaker, og
   c) avholdelse av sikkerhetssamtaler.
 
-Kapittel 7. Sikkerhetsgraderte anskaffelser
+Kapittel 7. Sikkerhetsgraderte anskaffelser og anskaffelser til kritisk infrastruktur
 
 § 27. Inngåelse av sikkerhetsavtale
 Ved sikkerhetsgraderte anskaffelser skal det inngås en sikkerhetsavtale mellom anskaffelsesmyndigheten og leverandøren. Sikkerhetsavtale skal være inngått før leverandøren kan få tilgang til skjermingsverdig informasjon. Sikkerhetsavtale med utenlandske leverandører kan bare inngås etter godkjenning av Nasjonal sikkerhetsmyndighet. Nasjonal sikkerhetsmyndighet kan bestemme at sikkerhetsavtale også skal inngås dersom leverandøren vil kunne få tilgang til skjermingsverdig objekt eller dersom det av andre grunner er nødvendig å sikkerhetsgradere anskaffelsen.
