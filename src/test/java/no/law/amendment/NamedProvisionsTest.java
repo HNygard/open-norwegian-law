@@ -20,6 +20,14 @@ public class NamedProvisionsTest {
         assertNamed("§ 5 bokstav a og b tabell", "5");
     }
 
+    /** LOV-2018-04-20-12 and others. */
+    @Test
+    void placesBetweenTheNumbers() {
+        assertNamed("I §§ 3 femte ledd, 5 a tredje ledd bokstav a og b, 9 og 42 første og annet ledd erstattes «x» med «y».", "3", "5a", "9", "42");
+        assertNamed("I §§ 5 nr. 2 og 42 annet ledd annet punktum utgår ordet «x».", "5", "42");
+        assertNamed("§ 5 annet ledd og 9 personer", "5");
+    }
+
     @Test
     void ranges() {
         assertNamed("§§ 10-40 til 10-48 med deloverskrift skal lyde:", "10-40", "10-41", "10-41a", "10-48");

@@ -15,6 +15,10 @@ final class NamedProvisions {
     private static final Pattern NEXT = Pattern.compile("\\G\\s*(til(?:\\s+og\\s+med)?|[–-]|og|,)\\s*(?:nye?\\s+)?§*\\s*("
             + NUMBER + "|(?<=\\s)[a-zæøå](?!\\w))", FLAGS);
 
+    /** What may stand after a number in "§§ 7 femte ledd, 14 tredje ledd bokstav a og b og 48". */
+    private static final Pattern INSIDE = Pattern.compile("\\G(?:\\s+[a-zæøå]+(?:(?:,\\s*|\\s+(?:og|til)\\s+)[a-zæøå]+)*\\s+(?:ledd|punktum)"
+            + "|\\s+nr\\.?\\s*\\d+|\\s+bokstav(?:ene|er)?\\s+[a-zæøå](?:(?:,\\s*|\\s+(?:og|til)\\s+)[a-zæøå](?!\\w))*)*", FLAGS);
+
     /** "§§ 5-9" may be the §§ from 5 to 9 or the one called 5-9. */
     private static final Pattern OPEN_RANGE = Pattern.compile("§§\\s*(\\d+)-(\\d+)");
 
@@ -53,6 +57,8 @@ final class NamedProvisions {
             if (openRange.matches() && !next.find(at)) {
                 out.spans.add(new Span(openRange.group(1), openRange.group(2)));
             }
+            boolean several = first.group().startsWith("§§");
+            at = several ? afterPlaces(text, at) : at;
             while (next.find(at)) {
                 String to = Provision.number(next.group(2));
                 if (!Character.isDigit(to.charAt(0))) {
@@ -63,10 +69,15 @@ final class NamedProvisions {
                 }
                 out.spans.add(new Span(next.group(1).matches("(?iu)til.*|[–-]") ? number : to, to));
                 number = to;
-                at = next.end();
+                at = several ? afterPlaces(text, next.end()) : next.end();
             }
         }
         return out;
+    }
+
+    private static int afterPlaces(String text, int at) {
+        Matcher inside = INSIDE.matcher(text);
+        return inside.find(at) ? inside.end() : at;
     }
 
     void add(String number) {
