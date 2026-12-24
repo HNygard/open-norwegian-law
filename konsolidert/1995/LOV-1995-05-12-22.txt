@@ -29,7 +29,7 @@ IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
   LOV-2002-06-28-62: § 52 nr. 4, 5 og 6 skal lyde: (§ 52 has no nr 6)
   LOV-2002-06-28-62: § 52 nr. 4, 5 og 6 skal lyde: (§ 52 has no nr 6)
   LOV-2002-12-13-78: I § 42 nr. 2 endres «Statens helsetilsyn» til «Sosial- og helsedirektoratet». («Statens helsetilsyn» is not there)
-  LOV-2003-06-20-45: Lov om retting av feil m.m. i lovverket. (listed as changed, but no change was read)
+  LOV-2003-06-20-45: § 50 nr. 4 skal lyde: (an earlier change of § 50 was left out)
   LOV-2003-06-27-70: § 14 nr. 2 skal lyde: (no § 14)
   LOV-2003-06-27-70: § 44 nr. 3 skal lyde: (§ 44 has 2 lists)
   LOV-2003-06-27-70: § 44 nytt nr. 6 skal lyde: (§ 44 has 2 lists)
@@ -369,7 +369,7 @@ Fritak for eksamen eller prøve skal gis når det godtgjøres at tilsvarende eks
   5) Ved ny sensurering etter § 51 nr. 2 og § 52 nr. 4 benyttes nye sensorer. Endring kan gjøres både til gunst og til ugunst for klager. Hvis den endelige karakter er fastsatt på grunnlag av både skriftlig og muntlig prøve, og klager får medhold i klage på sensuren over den skriftlige del av eksamenen, holdes ny muntlig prøve til fastsetting av endelig karakter.
   6) Styret selv gir forskrift om avleggelse av og gjennomføring av eksamener og prøver, herunder vilkår for å gå opp til eksamen eller prøve på nytt eller for adgang til ny praksisperiode, og bestemmelser om oppmelding og vilkår for oppmelding. For yrkesutdanninger med nasjonale rammeplaner fastsatt etter § 46 nr. 2 må forskriften ta utgangspunkt i de generelle bestemmelser om eksamen og sensur som gis i rammeplanen. Styret kan delegere til den enkelte avdeling selv å gi utfyllende regler om forhold som er særegne for den enkelte eksamen.
   7) Departementet kan fastsette alternative evalueringsformer til eksamen ved kunstutdanninger når faglige hensyn tilsier det.
-[usikker: LOV-2002-06-28-62]
+[usikker: LOV-2002-06-28-62, LOV-2003-06-20-45]
 
 § 51. Klage over formelle feil ved eksamen
   1) Den som har vært oppe til eksamen eller prøve, kan klage over formelle feil innen tre uker etter at han eller hun er eller burde være kjent med det forhold som begrunner klagen. Slik klage avgjøres av styret selv eller av styrets klagenemnd på vegne av styret.
@@ -451,7 +451,7 @@ Kapittel 12. Forskjellige bestemmelser
 § 57. Enerett til bruk av visse stillingstitler
   1) Stillingsbetegnelsen professor kan bare benyttes om stillinger på høyeste vitenskapelige eller kunstneriske nivå ved institusjoner som går inn under denne lov.
   2) Kongen kan i forskrift bestemme at regelen i nr. 1 skal gjelde tilsvarende for visse andre titler på undervisnings- og forskerstillinger.
-  3) Departementet kan gi institusjoner som driver høgre utdanning og forskning/kunstnerisk utviklingsarbeid, løyve til å bruke tittel som er vernet etter nr. 1 og 2. Ikke-statlig institusjon som er godkjent etter reglene i lov av 11. juni 1986 nr. 53 kan bruke tittel som er nevnt etter nr. 1. Bedømmelsen av kvalifikasjonene skal i det vesentlige være den samme som ved institusjon som går inn under denne lov.
+  3) Departementet kan gi institusjoner som driver høgre utdanning og forskning/kunstnerisk utviklingsarbeid, løyve til å bruke tittel som er vernet etter nr. 1 og 2. Ikke-statlig institusjon som er godkjent etter reglene i lov 11. juni 1986 nr. 53 om private høyskoler kan bruke tittel som er vernet etter nr. 1. Bedømmelsen av kvalifikasjonene skal i det vesentlige være den samme som ved institusjon som går inn under denne lov.
 
 § 57 a. Bevilling som statsautorisert translatør
 Departementet gir bevilling som statsautorisert translatør. Departementet kan gi forskrifter om vilkårene knyttet til slik bevilling. Tittelen statsautorisert translatør kan bare benyttes av den som er gitt bevilling i henhold til denne bestemmelse.

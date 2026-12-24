@@ -8,7 +8,7 @@ Endringslover: LOV-1997-02-28-20, LOV-1997-06-06-35, LOV-1997-06-06-36, LOV-1997
 
 Lov om folketrygd (folketrygdloven).
 
-IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 987 endringer er ikke satt inn:
   LOV-1997-02-28-20: § 17-9 overskrift og første ledd skal lyde: (1 places, 2 texts)
   LOV-1997-06-06-35: Lov om Oppgaveregisteret. (listed as changed, but no change was read)
   LOV-1997-06-06-36: Innholdsoversikten innledningsvis i kapittel 13 siste strekpunkt skal lyde: (not understood)
@@ -79,7 +79,11 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2002-12-20-90: § 4-15 første ledd skal lyde: (no § 4-15)
   LOV-2002-12-20-100: Tredje strekpunkt i innholdsfortegnelsen i kapittel 5 skal lyde: (not understood)
   LOV-2003-06-20-40: Fjerde strekpunkt i innledningen av kapittel 18 skal lyde: (not understood)
-  LOV-2003-06-20-45: Lov om retting av feil m.m. i lovverket. (listed as changed, but no change was read)
+  LOV-2003-06-20-45: I innhaldslista i kapittel 4 skal tiande strekpunkt lyde: (not understood)
+  LOV-2003-06-20-45: I innhaldslista i kapittel 5 skal niande strekpunkt lyde: (not understood)
+  LOV-2003-06-20-45: I innhaldslista i kapittel 14 skal sjuande strekpunkt lyde: (not understood)
+  LOV-2003-06-20-45: I innhaldslista i kapittel 22 skal nytt attande og nittande strekpunkt lyde: (not understood)
+  LOV-2003-06-20-45: I innhaldslista i kapittel 25 skal femtande og nytt sekstande strekpunkt lyde: (not understood)
   LOV-2003-06-20-53: § 21-2 første ledd andre punktum skal lyde: (§ 21-2 ledd 1 has no punktum 2)
   LOV-2003-06-20-54: I § 3-26 femte ledd bokstav a skal tallet «25» endres til «15». (an earlier change of § 3-26 was left out)
   LOV-2003-06-20-55: I § 2-6 andre ledd, § 2-9 første ledd bokstav b, § 4-24 andre ledd bokstav d og § 4-25 første ledd bokstav d skal ordet «uførepensjon» endres til «tidsbegrenset uførestønad eller uførepensjon». (no § 4-24)
@@ -2182,7 +2186,7 @@ Når institusjonsoppholdet er slutt, ytes det sykepenger etter lovens vanlige be
 
 § 8-54. Opphold i fengsel
 Et medlem som sitter i varetekt, soner straff eller utholder særreaksjon i en av kriminalomsorgens anstalter eller tilsvarende anstalt i utlandet, har ikke rett til sykepenger. Det samme gjelder dersom medlemmets formue er satt under forvaltning etter straffeprosessloven § 220.
-Det ytes likevel sykepenger etter bestemmelsene i dette kapitlet hvis vedkommende arbeider for en arbeidsgiver utenfor anstalten (se lov av 12. desember 1958 nr. 7 om fengselsvesenet § 17 femte ledd). Sykepengene reduseres etter bestemmelsene i § 8-53 i loven her. Bestemmelsene om arbeidsgiverperioden i §§ 8-18 og 8-19 gjelder ikke.
+Det ytes likevel sykepenger etter bestemmelsene i dette kapitlet hvis vedkommende arbeider for en arbeidsgiver utenfor anstalten i medhold av straffegjennomføringsloven § 20. Sykepengene reduseres etter bestemmelsene i § 8-53 i loven her. Bestemmelsene om arbeidsgiverperioden i §§ 8-18 og 8-19 gjelder ikke.
 Dersom medlemmet er arbeidsufør ved løslatelsen eller når forvaltningen heves, skal arbeids- og inntektsforholdene på innsettelsestidspunktet eller tidspunktet forvaltningen ble besluttet legges til grunn. Dette gjelder likevel ikke dersom vedkommende under fengselsoppholdet har hatt arbeids- og inntektsforhold som gir et bedre resultat.
 
 IX Yrkesskade

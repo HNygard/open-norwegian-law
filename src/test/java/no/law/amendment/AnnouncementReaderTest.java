@@ -368,4 +368,12 @@ public class AnnouncementReaderTest {
                 "! § 36 skal lyde:", "§ 36 Klage over avgjørelse i Patentstyret", "Avgjørelsen i Patentstyret av en designsøknad"),
                 "LOV-2003-03-14-15: replace § 36");
     }
+
+    @Test
+    void desseEndringaneOpensHealthPersonnelAct() {
+        assertAmendments(read("LOV-2003-06-20-45", Pages.TEST_LAW,
+                "122. I lov 2. juli 1999 nr. 64 om helsepersonell m.v. blir desse endringane gjort:",
+                "! § 12 andre ledd andre punktum skal lyde:", "Videre skal"),
+                "LOV-1999-07-02-64: replace § 12/ledd 2/punktum 2");
+    }
 }

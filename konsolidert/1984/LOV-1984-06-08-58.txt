@@ -8,7 +8,7 @@ Endringslover: LOV-1985-06-14-69, LOV-1985-06-21-78, LOV-1985-06-21-83, LOV-1990
 
 Lov om rekonstruksjonsforhandling og konkurs (konkursloven)
 
-IKKE FULLSTENDIG: 79 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 78 endringer er ikke satt inn:
   LOV-1985-06-14-69: § 67, overskriften skal lyde: (1 places, no text)
   LOV-1990-03-30-8: § 100 annet ledd oppheves. (ledd 3 became 4, not 2)
   LOV-1990-03-30-8: § 100 nåværende tredje, fjerde, og femte ledd blir nytt annet, tredje og fjerde ledd. (ledd 3 became 4, not 2)
@@ -38,7 +38,6 @@ IKKE FULLSTENDIG: 79 endringer er ikke satt inn:
   LOV-1999-09-03-72: I følgende bestemmelser skal ordet «tredjemann» endres til «tredjeperson»: (not understood)
   LOV-1999-09-03-72: I følgende bestemmelser skal ordet «tredjemanns» endres til «tredjepersons»: (not understood)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
-  LOV-2003-06-20-45: Lov om retting av feil m.m. i lovverket. (listed as changed, but no change was read)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2004-06-25-53: I lov 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs skal § 80 fjerde ledd lyde: (an earlier change of § 80 was left out)
   LOV-2005-02-18-10: § 79 andre ledd nr. 2 skal lyde: (§ 79 ledd 2 has no nr 2)
@@ -611,7 +610,7 @@ Skifterettens avgjørelser etter første ledd kan ikke angripes ved kjæremål.
 
 § 84. Underretning til de ansatte. Deltakelse i kreditorutvalg.
 Bostyreren skal så tidlig som mulig informere de ansatte i skyldnerens næringsvirksomhet om deres rettigheter og holde dem orientert om bobehandlingen så langt deres interesser berøres. Dette kan skje gjennom et møte med de ansatte eller deres representanter, i brev eller på annen hensiktsmessig måte.
-Når det i medhold av §§ 77 eller 83 er besluttet at det skal oppnevnes et kreditorutvalg, skal skifteretten etter krav fra et flertall av de ansatte i skyldnerens næringsvirksomhet oppnevne en representant for de ansatte som medlem av kreditorutvalget. Det samme gjelder når et slikt krav fremsettes av en lokal fagforening som organiserer et flertall av de ansatte i virksomheten eller av flere lokale fagforeninger som til sammen organiserer et flertall av de ansatte.
+Når det i medhold av §§ 77 eller 83 er besluttet at det skal oppnevnes et kreditorutvalg, skal retten etter krav fra et flertall av de ansatte i skyldnerens næringsvirksomhet oppnevne en representant for de ansatte som medlem av kreditorutvalget. Det samme gjelder når et slikt krav fremsettes av en lokal fagforening som organiserer et flertall av de ansatte i virksomheten eller av flere lokale fagforeninger som til sammen organiserer et flertall av de ansatte.
 Skifteretten kan likevel etter en vurdering av boets stilling, utsiktene for videre drift og omstendighetene for øvrig unnlate å oppnevne slik representant. Skifteretten skal i så fall på forhånd innhente uttalelse fra bostyreren.
 Kongen kan ved forskrift eller vedtak i det enkelte tilfelle gjøre unntak fra disse reglene, og gi utfyllende regler, herunder om reglenes anvendelse i konserner og konsernlignende forhold.
 
@@ -764,7 +763,7 @@ Fristen for anmeldelse må være minst tre og høyst seks uker regnet fra den da
 § 110. Anmeldelseslisten. Bostyrerens innstilling
 Bostyreren skal føre liste over de fordringer som blir anmeldt i boet med angivelse av den prioritet fordringshaveren mener å ha krav på.
 Bostyreren skal snarest mulig angi i listen det beløp og den prioritet det innstilles på at den enkelte fordring skal godkjennes med. Bostyreren skal også gi et anslag over de massefordringer og dermed likestilte fordringer som antas å ville bli gjort gjeldende mot boet.
-Bostyreren skal ikke innstille fordringer som åpenbart ikke vil oppnå dekning eller eventuell minimumsdekning fastsatt etter § 130 annet ledd selv om anmeldelsen legges til grunn. Fordringshavere som etter dette ikke får innstilt sine fordringer, skal underrettes om at deres fordringer ikke vil bli innstilt og prøvd.
+Bostyreren skal ikke innstille fordringer som åpenbart ikke vil oppnå dekning eller eventuell minimumsdekning fastsatt etter § 128 tredje ledd selv om anmeldelsen legges til grunn. Fordringshavere som etter dette ikke får innstilt sine fordringer, skal underrettes om at deres fordringer ikke vil bli innstilt og prøvd.
 Alle som har en rettslig interesse i konkursbehandlingen, har rett til å gjøre seg kjent med listen og fordringsanmeldelsene.
 
 § 111

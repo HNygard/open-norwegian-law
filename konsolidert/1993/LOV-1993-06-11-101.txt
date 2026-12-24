@@ -8,7 +8,7 @@ Endringslover: LOV-1994-03-11-3, LOV-1994-06-24-39, LOV-1996-11-22-67, LOV-1997-
 
 Lov av 11. juni 1993 nr. 101 om luftfart (luftfartsloven)
 
-IKKE FULLSTENDIG: 62 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 61 endringer er ikke satt inn:
   LOV-1994-03-11-3: I kapittel III skal nytt avsnitt F med §§ 3-50, 3-51 og 3-52 lyde: (not understood)
   LOV-1996-11-22-67: I følgende bestemmelser skal «bank som eies av staten ved Postverket» endres til «Postbanken BA»: (not understood)
   LOV-1997-06-13-44: 62. I lov 11 juni 1993 nr 101 om luftfart (luftfartsloven) skal § 3-2 første ledd nr 6 lyde: (§ 3-2 has text between its ledd)
@@ -33,7 +33,6 @@ IKKE FULLSTENDIG: 62 endringer er ikke satt inn:
   LOV-2002-12-13-83: § 14-23a første ledd nr. 1 skal lyde: (§ 14-23a ledd 1 has no nr 1)
   LOV-2002-12-13-83: Ny § 16-2 skal lyde: (there is a § 16-2 already)
   LOV-2002-12-13-85: 4. I lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) skal § 13-2 første og annet ledd lyde: (2 places, 3 texts)
-  LOV-2003-06-20-45: Lov om retting av feil m.m. i lovverket. (listed as changed, but no change was read)
   LOV-2003-06-20-52: Nåværende første ledd i § 13-8 blir nytt annet ledd. (not understood)
   LOV-2004-01-16-4: Første punktum skal lyde: (§ 10-17a has 2 ledd)
   LOV-2004-01-16-4: Annet punktum oppheves. (§ 10-17a has 2 ledd)
@@ -252,7 +251,7 @@ Når en rettighet omfatter et luftfartøy med motorer og annet som er nevnt i an
 § 3-24. Registerhjemmel som vilkår for registrering
 Dokument som gir uttrykk for frivillig rettsstiftelse, kan ikke registreres med mindre utstederen har registerhjemmel ved dagbokføringen eller samtykke fra den som da er hjemmelshaver. Dersom utstederen eller den som har samtykket er død, kan dokumentet likevel registreres, hvis han ved dagbokføringen står som hjemmelshaver. Dette gjelder selv om det er registrert attest eller melding etter annet eller tredje ledd.
 Dokument utstedt av arvingene som har overtatt boet til privat skifte mens privat skifte av hjemmelshaverens dødsbo pågår, kan registreres når det senest samtidig registreres attest fra tingretten om at boet er overtatt til privat skifte. Dette gjelder bare i inntil 2 år fra hjemmelshaverens død, med mindre skifteretten forlenger fristen.
-Dokument utstedt av skifteretten mens offentlig skifte av hjemmelshaverens bo pågår, kan registreres når det senest samtidig registreres melding om at skifteretten har overtatt boet som dødsbo eller til skifte av felleseie eller har åpnet konkurs.
+Dokument utstedt av tingretten mens offentlig skifte av hjemmelshaverens bo pågår, kan registreres når det senest samtidig registreres melding om at tingretten har overtatt boet som dødsbo eller til skifte av felleseie eller har åpnet konkurs.
 Tvangssalgsskjøte kan ikke registreres med mindre tvangssalget etter norsk rett er bindende for hjemmelshaveren. Dom, kjennelse eller voldgiftsdom kan ikke registreres med mindre de etter norsk rett er bindende for hjemmelshaveren.
 
 § 3-25. Overføring av registerhjemmel
@@ -315,7 +314,7 @@ Det som er sagt i første ledd, gjelder ikke hvor hjemmelen skyldes et dokument 
 
 § 3-34. Foreldelse av rettsvern
 Dersom en registrert heftelse skal hvile på luftfartøyet i en klart bestemt tid eller frem til et klart angitt tidspunkt, faller virkningen av registreringen bort 5 år deretter. At hovedstol og avdragenes størrelse er angitt i et pantedokument, er ikke tilstrekkelig til at dette ledd får anvendelse.
-For panterett stiftet ved utleggs-, utpantnings- eller avsetningsforretning faller virkningen av registreringen bort 5 år etter at dokumentet ble dagbokført. For arrestforretning og annen midlertidig forføyning under tvangsfullbyrdelse er fristen 2 år.
+For panterett stiftet ved utleggsforretning faller virkningen av registreringen bort 5 år etter at dokumentet ble dagbokført. For arrestforretning og annen midlertidig forføyning under tvangsfullbyrdelse er fristen 2 år.
 Skal en heftelse ikke hvile på luftfartøyet for alltid, uten at reglene i første eller annet ledd kommer til anvendelse, faller virkningene av registreringen bort 10 år etter at dokumentet ble dagbokført, men ikke før 5 år etter minstetidens utløp dersom dokumentet angir en minstetid.
 Virkningen av registreringen faller ikke bort dersom ny registrering skjer før fristens utløp. Registrering av påtegning på et tidligere registrert dokument avbryter ikke fristen, med mindre påtegningen inneholder en uttrykkelig gjentagelse av rettsstiftelsen. Som sådan regnes forhøyelse av beløpet i pantedokument. Fra ny registrering løper en ny frist av samme lengde som den opprinnelige.
 
