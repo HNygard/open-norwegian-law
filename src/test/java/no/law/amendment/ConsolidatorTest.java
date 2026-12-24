@@ -709,6 +709,29 @@ public class ConsolidatorTest {
         assertNotApplied(result, "there is a § 1 already", "an earlier change of § 9 was left out", "an earlier change of § 1 was left out");
     }
 
+    /** Other words, or another heading, do not move a ledd: later changes still find their place. */
+    @Test
+    void editAfterWordsThatWereLeftOut() {
+        Consolidated result = Consolidator.consolidate(threeLedd(), Arrays.asList(
+                read("LOV-2010-12-10-72", Pages.TEST_LAW, "! I § 5 annet ledd endres «finnes ikke» til «Neste».", "! § 6 overskriften oppheves.",
+                        "! I § 5 endres ordet «Andre» her og der til «Neste»."),
+                read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 5 tredje ledd skal lyde:", "Ny.", "! § 6 første ledd skal lyde:", "Ny.")), null);
+        assertNotApplied(result, "«finnes ikke» is not there", "repeal of a heading", "not understood");
+        assertLedd(result, "§ 5", "En. To. Tre.", "Andre.", "Ny.");
+        assertEquals(Collections.singletonList("LOV-2010-12-10-72"), result.law.provision("5").uncertain);
+    }
+
+    /** Words with a full stop can make one sentence two. */
+    @Test
+    void editAfterSentencesThatWereLeftOut() {
+        Consolidated result = Consolidator.consolidate(threeLedd(), Arrays.asList(
+                read("LOV-2010-12-10-72", Pages.TEST_LAW, "! I § 5 første ledd endres «finnes ikke» til «Neste. Og neste».",
+                        "! I § 6 endres ordet «To.» her og der til «Neste»."),
+                read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 5 første ledd tredje punktum skal lyde:", "Ny.", "! § 6 første ledd skal lyde:", "Ny.")), null);
+        assertNotApplied(result, "«finnes ikke» is not there", "not understood",
+                "an earlier change of § 5 was left out", "an earlier change of § 6 was left out");
+    }
+
     /** LOV-2010-02-19-5 gave §§ 19-18 and 19-20 other words in LOV-2009-06-05-32, before that took effect. */
     @Test
     void amendingLawThatWasChangedItself() {
