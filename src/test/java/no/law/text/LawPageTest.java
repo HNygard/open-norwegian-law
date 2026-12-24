@@ -36,6 +36,16 @@ public class LawPageTest {
         assertEquals("OWN_PROVISION ", blocks(quoted + change + "</div>").get(0));
     }
 
+    /** § 7-5 in LOV-2022-03-11-8: the repeals after it were printed as its last ledd. */
+    @Test
+    void repealsAndMovesAfterTheTextOfAQuotedProvision() {
+        String quoted = "<div class='display-only paragraf'><h3 class='paragrafHeader'>§ 7-5. <em>Fritak</em></h3><p class='morTag_a avsnitt'>En.</p>";
+        for (String line : Arrays.asList("Nåværende § 7-8 oppheves.", "Nåværende § 7-9 blir § 7-8.", "§ 7-10 oppheves.", "§ 12 annet og tredje ledd oppheves.",
+                "§ 7-11 blir oppheva.", "Nåværende §§ 11 og 12 blir nye §§ 12 og 13.")) {
+            assertEquals(Arrays.asList("PROVISION § 7-5. Fritak", "TEXT " + line), blocks(quoted + "<p class='morTag_am avsnitt'>" + line + "</p></div>"));
+        }
+    }
+
     private static List<String> blocks(String body) {
         return LawPage.read("<div id='documentMeta'><h1>Lov</h1></div><div id='documentBody'>" + body + "</div>")
                 .blocks(line -> line.endsWith("opphevast.")).stream().map(Block::toString).collect(Collectors.toList());
