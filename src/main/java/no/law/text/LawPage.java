@@ -327,6 +327,13 @@ public class LawPage {
 
     /** A quoted §: "§ 5. Title", with its ledd inside it or after it. */
     private static Node quotedProvision(Node div) {
+        if (!div.children.isEmpty() && div.children.get(0) instanceof Node) {
+            Node header = (Node) div.children.get(0);
+            if (header.has("paragrafHeader") && header.walk().stream().anyMatch(n -> n.has("paragrafValue")
+                    && n.line().matches("§ *[0-9]+ *[a-zA-Z]-[0-9]+[.]?"))) {
+                return provision(div);
+            }
+        }
         int at = 0;
         while (at < div.children.size() && !(div.children.get(at) instanceof Node
                 && ((Node) div.children.get(at)).is("p", "table", "div", Node.LIST))) {

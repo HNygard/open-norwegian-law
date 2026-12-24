@@ -8,7 +8,7 @@ Endringslover: LOV-2005-12-09-115, LOV-2006-06-16-20, LOV-2006-12-15-85, LOV-200
 
 Lov om betaling og innkreving av skatte- og avgiftskrav (skattebetalingsloven).
 
-IKKE FULLSTENDIG: 141 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 140 endringer er ikke satt inn:
   LOV-2006-12-15-85: § 11-5 første ledd første punktum skal lyde: (a move in § 11-5 was not understood)
   LOV-2006-12-15-85: § 11-5 annet ledd oppheves. (a move in § 11-5 was not understood)
   LOV-2006-12-15-85: § 24-1 femte ledd skal lyde: (no § 24-1)
@@ -144,7 +144,6 @@ IKKE FULLSTENDIG: 141 endringer er ikke satt inn:
   LOV-2026-12-18-84: § 11-4 femte ledd skal lyde: (an earlier change of § 11-4 was left out)
   LOV-2026-12-18-84: § 11-7 tredje ledd skal lyde: (an earlier change of § 11-7 was left out)
   LOV-2026-12-18-84: Overskrift til nytt kapittel 6a skal lyde: (1 places, no text)
-  LOV-2026-12-18-84: Ny § 6a-1 skal lyde: (§ 6a-1 wanted, § 6a given)
   LOV-2026-12-21-98: § 10-53 tredje ledd skal lyde: (an earlier change of § 10-53 was left out)
   LOV-2026-12-21-98: § 10-60 femte ledd skal lyde: (an earlier change of § 10-60 was left out)
   LOV-2026-12-21-98: § 11-2 sjette ledd skal lyde: (an earlier change of § 11-2 was left out)
@@ -473,6 +472,14 @@ Skattekontoret kan beslutte at beregningsgrunnlaget for forskuddsskatten skal fo
 For personlige skattytere utskrives forskuddsskatten før inntektsårets begynnelse. For nye skattepliktige skal forskuddsskatten utskrives snarest mulig etter det tidspunktet da plikten til å svare forskuddsskatt er inntrådt, jf. § 6-1 annet ledd.
 For upersonlige skattytere utskrives forskuddsskatten før utgangen av inntektsåret.
 Skattekort med utskrevet forskuddsskatt kan gjøres tilgjengelig for skattyter ved elektronisk kommunikasjon.
+
+§ 6a-1. Terminskatt
+Det skal betales terminskatt på inntekt som nevnt i skatteloven § 20-3 etter reglene i annet til femte ledd nedenfor.
+Terminskatt etter første ledd skal skrives ut til det beløp som fastsatt skatt ventes å utgjøre for vedkommende inntektsår. Ved utskrivningen fordeles terminskatten i ti deler, jf. § 10-22 første ledd. Hvis særlige forhold tilsier det, kan det i enkelte tilfelle fattes vedtak om at terminene ikke skal være like store. Den skattepliktige skal ha adgang til å uttale seg før utskrivningen finner sted.
+Terminskatt kan forhøyes eller nedsettes fram til forfallstid for sjette termin med virkning for de fem siste terminene når det er overveiende sannsynlig at den skattepliktige med den utskrevne terminskatten vil få en resterende skatt eller en tilgodesum ved skattefastsettingen for vedkommende år. Den skattepliktige skal ha adgang til å uttale seg før forhøyelse eller nedsettelse finner sted. Endringer i utskrevet terminskatt betales sammen med eller kommer til fradrag ved betaling av de fem siste terminene.
+Skattyteren kan ved forfall for andre termin, med virkning for de fem første terminene, innbetale tillegg til utskrevet terminskatt når denne antas utilstrekkelig til å dekke den skatt som ventes fastsatt. Tillegget betales med tre like store beløp sammen med andre, tredje og fjerde termin. Tilsvarende kan skattyteren ved forfall for sjuende termin, med virkning for de fem siste terminene, innbetale tillegg til utskrevet terminskatt. Tillegget betales med tre like store beløp sammen med sjuende, åttende og niende termin.
+Den skattepliktige skal ha melding om utskrevet terminskatt og senere endringer i slik skatt.
+Departementet kan gjøre vedtak om ansvar for og gjennomføring av betaling av skatt etter denne paragrafen, samt gi utfyllende forskrifter om utskrivning av terminskatt.
 
 Kapittel 7 Avregning
 
