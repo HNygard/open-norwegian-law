@@ -275,6 +275,16 @@ public class ConsolidatorTest {
         assertLedd(result, "§ 7-1", "En.");
     }
 
+    /** LOV-2010-02-19-5 changes an instruction in LOV-2009-06-05-32. The § 19-9 that moves is the one in folketrygdloven. */
+    @Test
+    void moveInALawThatChangesOthers() {
+        StructuredLaw law = law(new Chapter("I", 1), provision("§ 19-9", null, new Unit("Ny tekst.")));
+        law.name = "Lov om endringer i testloven";
+        assertNotApplied(change(law, "! Någjeldende § 19-9 blir ny § 19-18."), "the law quotes a new § 19-9, and the move may be about the old one");
+        law.name = "Lov om testing og om endringer i andre lover";
+        assertNotApplied(change(law, "! Någjeldende § 19-9 blir ny § 19-18."));
+    }
+
     /** LOV-2020-05-26-53: § 6 should have become § 10, so a later "§ 6 blir § 7" is about another §. */
     @Test
     void moveOfAProvisionThatShouldHaveMovedBefore() {

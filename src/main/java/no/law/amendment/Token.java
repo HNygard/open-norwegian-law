@@ -59,8 +59,7 @@ final class Token {
                 + "(?:\\s+(?:slik|som\\s+følger|som\\s+følgjer))?" + END + "|:"),
         NEW("(?:ny|nytt|nye)" + END),
         NEW_AFTER("\\((?:ny|nytt|nye)\\)"),
-        NOW("(?:nåværende|noverande|nåverende|gjeldende|gjeldande)" + END
-                + "|någjeldende(?=\\s+(?:§\\s*\\d+(?:-\\d+)*\\s+)?" + ANY_ORDINAL + "\\s+ledd\\s+blir\\s+)"),
+        NOW("(?:nåværende|noverande|nåverende|nåverande|någjeldende|någjeldande|gjeldende|gjeldande)" + END),
         TIL("til(?:\\s+og\\s+med)?" + END + "|[–-]"),
         AND("(?:og|samt)" + END + "|,"),
         NOISE("(?:i|skal|som|følgende|følgjande)" + END),
@@ -114,9 +113,6 @@ final class Token {
                 throw new NotUnderstood(line.substring(at));
             }
             if (found != Type.SPACE) {
-                if (found == Type.NOW && matcher.group().equalsIgnoreCase("någjeldende") && !line.contains("§")) {
-                    throw new NotUnderstood(line);
-                }
                 if (found == Type.NOISE && matcher.group().equals("i") && isLetterI(tokens, line.substring(matcher.end()))) {
                     found = Type.LETTER;
                 }

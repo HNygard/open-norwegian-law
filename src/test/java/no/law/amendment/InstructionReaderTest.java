@@ -55,10 +55,10 @@ public class InstructionReaderTest {
 
     @Test
     void currentLedd() {
-        assertUnknown("Någjeldende § 19-9 blir ny § 19-18 og skal lyde:");
-        assertUnknown("Någjeldende § 3 tredje og fjerde ledd blir nytt fjerde og femte ledd.");
-        Assertions.assertFalse(InstructionReader.read("Någjeldende tredje ledd blir nytt fjerde ledd.",
-                Collections.singletonList(new Place(Place.Kind.PARAGRAF, "10-1"))).isPresent());
+        assertReads("Någjeldende § 19-9 blir ny § 19-18 og skal lyde:", "renumber § 19-9 -> § 19-18", "replace § 19-18");
+        assertReads("Någjeldende § 3 tredje og fjerde ledd blir nytt fjerde og femte ledd.", "renumber § 3/ledd 3 -> § 3/ledd 4", "renumber § 3/ledd 4 -> § 3/ledd 5");
+        assertReads("Någjeldende tredje ledd blir nytt fjerde ledd.",
+                Collections.singletonList(new Place(Place.Kind.PARAGRAF, "10-1")), "renumber § 10-1/ledd 3 -> § 10-1/ledd 4");
         assertReads("§ 3 annet ledd oppheves. Någjeldende tredje ledd blir nytt annet ledd.", "repeal § 3/ledd 2", "renumber § 3/ledd 3 -> § 3/ledd 2");
     }
 
