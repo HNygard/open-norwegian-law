@@ -8,10 +8,8 @@ Endringslover: LOV-2003-04-30-27, LOV-2003-06-20-45, LOV-2009-06-19-103, LOV-200
 
 Lov om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven).
 
-IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
-  LOV-2009-06-19-84: I kapittel 7 skal ny § 31 a lyde: (no chapter 7)
+IKKE FULLSTENDIG: 6 endringer er ikke satt inn:
   LOV-2009-06-19-84: § 4 bokstav c tredje og nytt fjerde strekpunkt skal lyde: (2 places, 1 texts)
-  LOV-2018-06-22-83: 16. I lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver skal § 31 a andre ledd lyde: (no § 31a)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2023-01-27-1: § 9 tredje ledd oppheves. (ledd 5 became 5, not 4)
   LOV-2023-01-27-1: § 9 fjerde ledd blir tredje ledd. (ledd 5 became 5, not 4)
@@ -283,13 +281,17 @@ Omfatter en brann, eksplosjon eller annen ulykke områder i to eller flere kommu
 Fylkesmannen fastsetter kompensasjon og utgiftsfordeling mellom kommuner for ethvert mellomværende med grunnlag i denne loven dersom kommunene ikke selv kommer til enighet.
 Departementet fastsetter kompensasjonen eller utgiftsfordelingen dersom kommunene ligger i forskjellige fylker og fylkesmennene ikke kommer til enighet.
 
-Tilsyn, håndheving, sanksjoner, opplysningsplikt m.m.
+Kapittel 7. Tilsyn, håndheving, sanksjoner, opplysningsplikt m.m.
 
 § 31. Sentral tilsynsmyndighet
 Kongen kan bestemme hvem som på sentralt nivå skal føre tilsyn med at bestemmelsene gitt i eller i medhold av denne loven blir overholdt.
 Tilsynsmyndigheten kan etter anmodning fra kommunen bistå kommunen ved gjennomføringen av pliktig tilsyn etter § 32.
 Tilsynsmyndigheten kan la andre offentlige eller private sakkyndige føre tilsyn på sine vegne.
 Kongen kan bestemme at én tilsynsmyndighet skal koordinere de offentlige tilsynsaktivitetene vedrørende helse, miljø og sikkerhet ved store industriutbyggingsprosjekter og ved eksisterende anlegg som omfattes av denne loven.
+
+§ 31 a. Særlig om tilsyn med kommunenes oppfyllelse av plikter
+Departementet bestemmer hvem som skal føre tilsyn med kommunenes gjennomføring av plikter pålagt etter §§ 9 til 16.
+For tilsyn med lovligheten av kommunenes gjennomføring av plikter etter §§ 9 til 16 gjelder kommuneloven kapittel 30.
 
 § 32. Lokal tilsynsmyndighet
 Kommunen skal føre tilsyn på de områder som går frem av denne loven eller av forskrifter gitt i medhold av denne.

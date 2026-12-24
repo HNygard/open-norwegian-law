@@ -8,7 +8,7 @@ Endringslover: LOV-1999-12-03-81, LOV-1999-12-17-94, LOV-1999-12-22-103, LOV-200
 
 Lov om skatt av formue og inntekt (skatteloven).
 
-IKKE FULLSTENDIG: 1187 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 1186 endringer er ikke satt inn:
   LOV-1999-12-17-94: § 6-32 første ledd første punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
@@ -758,7 +758,6 @@ IKKE FULLSTENDIG: 1187 endringer er ikke satt inn:
   LOV-2018-06-22-57: § 10-33 tredje ledd skal lyde: (an earlier change of § 10-33 was left out)
   LOV-2018-06-22-57: § 6-70 fyrste ledd skal lyde: (an earlier change of § 6-70 was left out)
   LOV-2018-06-22-57: Nytt kapittel 19 skal lyde: (there is a § 19-1 already)
-  LOV-2018-06-22-57: Noverande kapittel 19 blir nytt kapittel 20. (no chapter 19)
   LOV-2018-06-22-57: § 5-43 fyrste ledd d nr. fem skal lyde: (not understood)
   LOV-2018-06-22-73: Lov om endringar i lov 20. desember 2016 nr. 111 om endring i lov 26. mars 1999 nr. 14 om skatt på formue og inntekt (skatteloven) (listed as changed, but no change was read)
   LOV-2018-12-14-93: § 8-13 nye femte til tiende ledd skal lyde: (6 places, 8 texts)
@@ -1161,8 +1160,8 @@ IKKE FULLSTENDIG: 1187 endringer er ikke satt inn:
   LOV-2026-12-18-87: § 14-60 første ledd skal lyde: (an earlier change of § 14-60 was left out)
   LOV-2026-12-18-87: § 15-4 femte ledd annet punktum skal lyde: (an earlier change of § 15-4 was left out)
   LOV-2026-12-18-87: § 16-60 annet ledd skal lyde: (an earlier change of § 16-60 was left out)
-  LOV-2026-12-18-87: Kapittel 20 skal lyde: (no chapter 20)
-  LOV-2026-12-18-87: Nåværende kapittel 20 og kapittel 21 blir kapittel 21 og nytt kapittel 22. (no chapter 20)
+  LOV-2026-12-18-87: Kapittel 20 skal lyde: (a move of chapter 20 was left out)
+  LOV-2026-12-18-87: Nåværende kapittel 20 og kapittel 21 blir kapittel 21 og nytt kapittel 22. (no chapter 21)
   LOV-2026-12-18-87: Nåværende kapittel 20 og kapittel 21 blir kapittel 21 og nytt kapittel 22. (no chapter 21)
   LOV-2026-12-18-87: § 21-3 skal lyde: (no § 21-3)
   LOV-2026-12-18-87: § 21-4 første ledd første punktum skal lyde: (no § 21-4)
@@ -3920,11 +3919,11 @@ Avgift etter Stortingets vedtak om avgift på landbasert vindkraft, kan kreves f
 Avgift etter Stortingets vedtak om avgift på landbasert vindkraft, kan ikke fradras i alminnelig inntekt. Forrige punktum gjelder ikke avgift for vindkraftanlegg som den avgiftspliktige ikke eier.
 [usikker: LOV-2024-01-12-2]
 
-Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
+Kapittel 20. Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
 
 § 19-1. Ikrafttredelse
 Denne lov trer i kraft 1. januar 2000. Fra samme dato blir lov av 18. august 1911 nr. 8 om skatt av formue og inntekt opphevet.
-[usikker: LOV-2018-06-22-57, LOV-2023-06-16-44]
+[usikker: LOV-2018-06-22-57, LOV-2023-06-16-44, LOV-2026-12-18-87]
 
 § 19-2. Overgangsbestemmelser
 Til bestemmelsene i kapittel 9 Særregler om gevinst og tap ved realisasjon mv., gjelder følgende overgangsbestemmelser:
@@ -3955,7 +3954,7 @@ Til bestemmelsen i § 5-14 tredje ledd bokstav a, gjelder følgende overgangsreg
   b) Ved salg av retten settes fordelen til den del av differansen mellom salgssum og kostpris som overstiger skattlagt fordel ved ervervet av retten.
   c) Beløp som er skattlagt ved ervervet, kan fradras i inntekt ved senere bortfall av retten. Ved utnyttelse av retten i form av innløsning til lavere verdi enn ervervsbeløpet gis slikt fradrag for differansen mellom ervervsbeløpet og innløsningsverdien. Med innløsningsverdi menes her omsetningsverdien av den underliggende aksjen eller grunnfondsbeviset på innløsningstidspunktet, fratrukket innløsningsprisen. Ved utnyttelse av retten i form av salg til lavere pris enn ervervsbeløpet, gis slikt fradrag for differansen mellom ervervsbeløpet og salgssummen.
 Til bestemmelsen i § 5-14 tredje ledd bokstav a, gjelder følgende overgangsregler for rett til erverv eller salg av opsjoner ervervet i inntektsårene 1996–2001:
-[usikker: LOV-2018-06-22-57, LOV-2023-06-16-44]
+[usikker: LOV-2018-06-22-57, LOV-2023-06-16-44, LOV-2026-12-18-87]
 
 § 19-3. Endringer i andre lover
 Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover:
@@ -4202,4 +4201,4 @@ Selskapet kan utdele konsernbidrag til annet konsernselskap, jf. skatteloven §�
   26) I lov av 13. juni 1997 nr. 45 om allmennaksjeselskaper (allmennaksjeloven) gjøres følgende endring:
 § 8-5 første ledd skal lyde:
 Selskapet kan utdele konsernbidrag til annet konsernselskap, jf. skatteloven §§ 10-2 til 10-4.
-[usikker: LOV-2018-06-22-57, LOV-2023-06-16-44]
+[usikker: LOV-2018-06-22-57, LOV-2023-06-16-44, LOV-2026-12-18-87]
