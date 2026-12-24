@@ -490,4 +490,14 @@ public class ConsolidatorTest {
         assertNotApplied(change(original, "! Overskrifta til kapittel 12 skal lyde:", "E-signatur"),
                 "ambiguous chapter number");
     }
+
+    @Test
+    void dottedChapterStillAcceptsLaterInsertions() {
+        StructuredLaw original = law(new Chapter("Kapittel 9. Andre bestemmelser", 1),
+                provision("§ 27", null, new Unit("Avskrifter.")));
+        Consolidated result = change(original, "! Overskriften til kapittel 9 skal lyde:", "Forskjellige bestemmelser",
+                "! I kapittel 9 skal ny § 27 b lyde:",
+                "For klage til namsretten i saker etter gjeldsordningsloven betales rettsgebyret.");
+        assertOutline(result, "Kapittel 9. Forskjellige bestemmelser: § 27, § 27 b");
+    }
 }
