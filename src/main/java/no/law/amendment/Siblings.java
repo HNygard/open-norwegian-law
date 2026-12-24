@@ -17,6 +17,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.TreeMap;
 import java.util.function.Consumer;
+import java.util.function.UnaryOperator;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
@@ -72,6 +73,10 @@ final class Siblings {
         }
         List<Numbered> sentences = counted(Sentences.split(unit.text).stream().map(Unit::new).collect(Collectors.toList()));
         Unit lastBefore = sentences.isEmpty() ? null : sentences.get(sentences.size() - 1).unit;
+        if (lastBefore != null) { // the list is part of the sentence before it
+            lastBefore.items = unit.items;
+            lastBefore.table = unit.table;
+        }
         return new Siblings(Kind.PUNKTUM, where, sentences, changed -> {
             if (changed.isEmpty()) {
                 throw new CannotApply(where + " would be empty");
@@ -141,6 +146,12 @@ final class Siblings {
             throw new CannotApply(where + " has several " + kind.text + " " + value);
         }
         return found.get(0);
+    }
+
+    boolean changeTexts(String value, UnaryOperator<String> change) {
+        boolean changed = get(value).changeTexts(change);
+        store.accept(list);
+        return changed;
     }
 
     /** All the changes of one announcement to this list, read together. */

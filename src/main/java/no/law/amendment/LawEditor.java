@@ -256,8 +256,10 @@ final class LawEditor {
 
     private boolean replaceWords(Amendment amendment) {
         Operation operation = amendment.operation;
-        UnaryOperator<String> replace = text -> replaced(replaced(text, operation.oldWords, operation.newWords),
-                capital(operation.oldWords), capital(operation.newWords));
+        String first = capital(operation.oldWords);
+        UnaryOperator<String> asWritten = text -> replaced(text, operation.oldWords, operation.newWords);
+        UnaryOperator<String> replace = first.equals(operation.oldWords) ? asWritten
+                : text -> replaced(asWritten.apply(text), first, capital(operation.newWords));
         boolean changed = false;
         if (kind(amendment) == Kind.PARAGRAF) {
             Provision provision = provision(value(amendment));
@@ -272,7 +274,7 @@ final class LawEditor {
         } else if (kind(amendment).isWithoutValue()) {
             changed = replaceWordsInHeading(operation.place, replace);
         } else {
-            changed = siblings(operation.place).get(value(amendment)).changeTexts(replace);
+            changed = siblings(operation.place).changeTexts(value(amendment), replace);
         }
         return changed;
     }

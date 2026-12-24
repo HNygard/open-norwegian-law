@@ -355,6 +355,20 @@ public class ConsolidatorTest {
         assertOutline(result, "null: § 5, § 6, § 7");
     }
 
+    @Test
+    void wordsInOneSentence() {
+        assertLedd(change(threeLedd(), "! I § 5 første ledd annet punktum endres «To» til «Neste»."), "§ 5", "En. Neste. Tre.", "Andre.", "Tredje.");
+        StructuredLaw law = withList();
+        law.provision("5").ledd.get(0).text = "Ah og be. Dette er:";
+        assertLedd(change(law, "! I § 5 første ledd annet punktum endres «be» til «bok»."), "§ 5", "Ah og be. Dette er:\na) ah\nb) bok\nc) se", "Andre.");
+    }
+
+    /** LOV-2019-12-20-108 made "Finnmark fylkesting" to "Troms og Finnmark fylkesting", not to "Troms og Troms og Finnmark fylkesting". */
+    @Test
+    void newWordsWithTheOldOnesInThem() {
+        assertLedd(change(threeLedd(), "! I § 5 annet ledd endres «Andre» til «Den Andre»."), "§ 5", "En. To. Tre.", "Den Andre.", "Tredje.");
+    }
+
     /** "endres ordene «namsmann» og «namsmannen»" is for the §§ that have one of them, also first in a sentence. */
     @Test
     void severalWordsInOnePlace() {
