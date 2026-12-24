@@ -47,7 +47,7 @@ final class Token {
         LEDD("(?:ledd(?:et|a|ene)?|lede[nt]|stykke)" + END),
         AVSNITT("avsnitt(?:et)?" + END),
         PUNKTUM("(?:punktum(?:et|a|ene)?|pkt\\.?|setning(?:en|a)?)" + END),
-        BOKSTAV("(?:bokstav(?:en|ene|ane|a)?|bokst\\.|litra)" + END),
+        BOKSTAV("(?:bokstav(?:en|er|ene|ane|a)?|bokst\\.|litra)" + END),
         NR("(?:nr\\.?|nummer)" + END),
         STREKPUNKT("strekpunkt(?:et)?" + END),
         OPEN("(?:gjøres|gjerast|(?:blir|vert)\\s+(?:det\\s+)?gjort)"
@@ -126,6 +126,10 @@ final class Token {
                 tokens.add(new Token(found, matcher.group()));
             }
             at = matcher.end();
+        }
+        if (tokens.stream().anyMatch(t -> t.text.equalsIgnoreCase("bokstaver"))
+                && tokens.stream().anyMatch(t -> t.type == Type.TIL || t.type == Type.NOISE && t.text.equalsIgnoreCase("i"))) {
+            throw new NotUnderstood(line);
         }
         return tokens;
     }

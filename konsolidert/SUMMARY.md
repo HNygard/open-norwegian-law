@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 211
   - Ikke fullstendige: 638
 - Uten endringer funnet: 4182
-- Endringer satt inn: 24770
-- Endringer utelatt: 8399
+- Endringer satt inn: 24786
+- Endringer utelatt: 8391
 
 ## Per år
 
@@ -74,7 +74,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall |
 |---|---:|
-| not understood | 1188 |
+| not understood | 1184 |
 | listed as changed, but no change was read | 767 |
 | 1 places, 2 texts | 144 |
 | 1 places, no text | 139 |
@@ -103,7 +103,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | no § 2a-1 | 17 |
 | the chapter's text does not start with its heading | 17 |
 | § 7-2 has text between its ledd | 17 |
-| § 8 ledd 1 has no bokstav q | 17 |
+| § 8 ledd 1 has no bokstav s | 17 |
 | ledd 3 became 4, not 2 | 16 |
 | ledd 7 became 10, not 8 | 16 |
 | no § 2a-6 | 16 |
@@ -677,7 +677,6 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § 2-1 has no ledd 5 | 3 |
 | § 2-1 ledd 2 punktum 4 has no nr 3 | 3 |
 | § 2-2 has no ledd 13 | 3 |
-| § 2-3 ledd 1 has no bokstav l | 3 |
 | § 21-4 ledd 1 has no punktum 4 | 3 |
 | § 22-6 has text between its ledd | 3 |
 | § 23 has no ledd 5 | 3 |
@@ -1903,7 +1902,6 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § 2-2 ledd 2 has no nr 9 | 1 |
 | § 2-2 nr 2 goes on after its list | 1 |
 | § 2-3 has no ledd 1 | 1 |
-| § 2-3 ledd 1 has no bokstav k | 1 |
 | § 2-3 ledd 1 has no punktum 2 | 1 |
 | § 2-3 ledd 4 has no punktum 3 | 1 |
 | § 2-3a has no ledd 6 | 1 |
