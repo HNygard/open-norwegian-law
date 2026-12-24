@@ -240,7 +240,7 @@ public class LawPage {
             } else if (node.is("div") && node.has("tabell")) {
                 out.add(new Node(Node.PARAGRAPH, null, node.children));
             } else if (node.is("p")) {
-                out.add(new Node(node.has("morTag_a") ? Node.LEDD : Node.PARAGRAPH, null, inline(node.children)));
+                out.add(new Node(node.has("morTag_a") ? Node.LEDD : Node.PARAGRAPH, node.classes, null, inline(node.children)));
             } else if (node.is("div") && !node.has("fotnote", "fotnoter")
                     && node.nodes().stream().anyMatch(n -> n.is("p", "table", "div") || n.isHeading())) {
                 out.addAll(structure(node.children));
@@ -414,18 +414,38 @@ public class LawPage {
         name = Texts.oneLine(name).replaceAll("^(§+)\\s*", "$1 ").replaceAll("[. ]+$", "");
         Provision provision = new Provision(name, title.isEmpty() ? null : title);
         List<Unit> headings = new ArrayList<>();
+        List<Unit> continuations = new ArrayList<>();
         for (Node child : node.nodes()) {
             if (child != header) {
                 Unit added = addLedd(provision, child);
+                if (added != null && child.has("morTag_m")) continuations.add(added);
                 if (added != null && child.isHeading()) {
                     headings.add(added);
                 }
             }
         }
+        if (!continuations.isEmpty()) joinContinuations(provision.ledd, continuations);
         if (provision.ledd.stream().allMatch(l -> l.outsideLedd)) { // no ledd marked as such: then the texts are the ledd
             provision.ledd.stream().filter(l -> !headings.contains(l)).forEach(l -> l.outsideLedd = false);
         }
         return provision;
+    }
+
+    private static void joinContinuations(List<Unit> paragraphs, List<Unit> continuations) {
+        int expected = 1;
+        for (int i = 0; i < paragraphs.size(); i++) {
+            Unit unit = paragraphs.get(i);
+            if (continuations.contains(unit)) {
+                if (i == 0 || i + 1 == paragraphs.size() || unit.hasMore()
+                        || paragraphs.get(i - 1).items.isEmpty() || paragraphs.get(i - 1).after != null) return;
+            } else if (!String.valueOf(expected++).equals(unit.marker)) {
+                return;
+            }
+        }
+        for (Unit continuation : continuations) {
+            paragraphs.get(paragraphs.indexOf(continuation) - 1).after = continuation;
+            paragraphs.remove(continuation);
+        }
     }
 
     private static Unit addLedd(Provision provision, Node node) {

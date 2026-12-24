@@ -8,27 +8,20 @@ Endringslover: LOV-2009-12-11-129, LOV-2010-03-26-7, LOV-2010-06-25-32, LOV-2010
 
 Lov om merverdiavgift (merverdiavgiftsloven)
 
-IKKE FULLSTENDIG: 68 endringer er ikke satt inn:
-  LOV-2009-12-11-129: § 15-1 åttende ledd skal lyde: (§ 15-1 has text between its ledd)
-  LOV-2009-12-11-129: Nåværende åttende ledd blir nytt niende ledd. (§ 15-1 has text between its ledd)
-  LOV-2010-06-25-32: § 15-1 sjette ledd skal lyde: (an earlier change of § 15-1 was left out)
-  LOV-2010-06-25-44: § 15-1 åttande ledd skal lyde: (an earlier change of § 15-1 was left out)
+IKKE FULLSTENDIG: 59 endringer er ikke satt inn:
   LOV-2010-12-10-71: § 18-4 første ledd første punktum skal lyde: (no § 18-4)
   LOV-2010-12-10-71: Overskriften til kapittel 18 i loven skal lyde: (not understood)
   LOV-2011-04-15-10: § 15-12a skal lyde: (no § 15-12a)
   LOV-2011-12-09-53: Nåværende § 6-34 blir ny § 6-35. Deloverskriften «IV Forskriftsfullmakt» foran nåværende § 6-34 flyttes foran ny § 6-35. (not understood)
-  LOV-2012-12-07-78: § 2-3 femte ledd skal lyde: (§ 2-3 has text between its ledd)
-  LOV-2012-12-07-78: Nåværende femte ledd blir nytt sjette ledd. (§ 2-3 has text between its ledd)
   LOV-2013-04-26-16: Kapittel 15 avsnitt II overskriften skal lyde: (1 places, no text)
   LOV-2013-06-21-73: Lov om endringar i lov 26. april 2013 nr. 16 om endringer i ligningsloven og merverdiavgiftsloven mv. (kontrollbestemmelser og personalliste) (listed as changed, but no change was read)
-  LOV-2014-06-20-36: § 2-3 tredje ledd skal lyde: (an earlier change of § 2-3 was left out)
   LOV-2014-06-20-36: § 14-1 tredje, fjerde og femte ledd skal lyde: (§ 14-1 has no ledd 5)
   LOV-2014-06-20-36: § 14-1 tredje, fjerde og femte ledd skal lyde: (§ 14-1 has no ledd 5)
   LOV-2014-06-20-36: § 14-1 tredje, fjerde og femte ledd skal lyde: (§ 14-1 has no ledd 5)
   LOV-2014-06-20-36: Noverande fjerde ledd blir nytt sjette ledd. (§ 14-1 has no ledd 5)
   LOV-2014-06-20-36: Noverande tredje til sjette ledd blir fjerde til nytt sjuande ledd (not understood)
   LOV-2014-06-20-49: § 16-3 annet ledd bokstav d skal lyde: (§ 16-3 has no ledd 2)
-  LOV-2014-12-19-84: § 16-2 sjette ledd annet punktum skal lyde: (§ 16-2 has text between its ledd)
+  LOV-2014-12-19-84: § 16-2 sjette ledd annet punktum skal lyde: (§ 16-2 has no ledd 6)
   LOV-2014-12-19-84: § 16-8 første ledd innledningen skal lyde: (no list to introduce)
   LOV-2014-12-19-84: § 15-10 fjerde ledd fjerde punktum skal lyde: (§ 15-10 ledd 4 has no punktum 4)
   LOV-2016-05-27-14: Overskriften til § 14-4 skal lyde: (no § 14-4)
@@ -42,8 +35,6 @@ IKKE FULLSTENDIG: 68 endringer er ikke satt inn:
   LOV-2017-06-21-84: § 14-7 tredje og fjerde ledd skal lyde: (no § 14-7)
   LOV-2017-06-21-84: § 14-7 tredje og fjerde ledd skal lyde: (no § 14-7)
   LOV-2017-06-21-84: § 15-10 fjerde ledd andre punktum skal lyde: (an earlier change of § 15-10 was left out)
-  LOV-2017-12-19-125: § 6-9 første ledd bokstav a skal lyde: (§ 6-9 has text between its ledd)
-  LOV-2017-12-19-125: § 6-9 første ledd ny bokstav g skal lyde: (§ 6-9 has text between its ledd)
   LOV-2019-12-20-98: § 3-1 annet ledd skal lyde: (§ 3-1 has no ledd 6)
   LOV-2019-12-20-98: § 3-1 nytt sjette ledd skal lyde: (§ 3-1 has no ledd 6)
   LOV-2019-12-20-98: § 11-2 skal lyde: (no § 11-2)
@@ -147,10 +138,11 @@ Næringsdrivende og offentlig virksomhet som leier ut bygg eller anlegg, kan fri
   c) av interkommunale og interfylkeskommunale sammenslutninger organisert etter kommuneloven eller kommunal særlovgivning.
 Beløpsgrensene i § 2-1 gjelder tilsvarende.
 Bortforpaktere av landbrukseiendom på minst fem dekar og utleiere av jordbruksarealer uten bygninger, kan frivillig registreres.
-Foreninger som har til formål å bygge og vedlikeholde skogsvei, kan frivillig registreres.
+Næringsdrivende og offentlig virksomhet som driver utleie som nevnt i første eller annet ledd og er registrert i Merverdiavgiftsregisteret, anses som frivillig registrerte dersom leieforholdet behandles som merverdiavgiftspliktig.
 Utbyggere som utenfor næring oppfører vann- og avløpsanlegg i privat regi, kan frivillig registreres. Det er et vilkår at anlegget etter ferdigstillelsen overtas av noen som er registrert etter § 2-1 for virksomhet i vann- eller avløpssektoren.
+Næringsdrivende og offentlig virksomhet som mot vederlag stiller baneanlegg til disposisjon for virksomhet som er registrert etter denne loven, kan frivillig registreres. Beløpsgrensene i § 2-1 gjelder tilsvarende.
 Departementet kan gi forskrift om utfylling og gjennomføring av denne paragrafen, herunder om vilkår for registrering.
-[usikker: LOV-2012-12-07-78, LOV-2014-06-20-36]
+[usikker: LOV-2014-06-20-36]
 
 § 2-4. Forhåndsregistrering
 Den som ikke har nådd beløpsgrensen for registrering, kan forhåndsregistreres i Merverdiavgiftsregisteret dersom
@@ -494,12 +486,13 @@ Departementet kan gi forskrift om at fritaket i første ledd omfatter andre vare
 
 § 6-9. Fartøy mv.
 Omsetning av følgende fartøy er fritatt for merverdiavgift:
-  a) fartøy på minst 15 meter til bruk for persontransport mot vederlag, varetransport, sleping, berging eller redning, isbryting eller fangstvirksomhet
+  a) fartøy på minst 15 meter til bruk for persontransport mot vederlag, varetransport, sleping, isbryting eller fangstvirksomhet
   b) spesialfartøy til bruk i petroleumsvirksomhet til havs
   c) skolefartøy
   d) fartøy på minst ti meter som anskaffes til Forsvaret
   e) fartøy til bruk for forsking og værvarsling
   f) fartøy på minst seks meter til bruk for yrkesmessig fiske
+  g) fartøy til bruk for berging eller redning
 Fritaket omfatter også driftsutstyr som leveres sammen med slike fartøy.
 Omsetning av tjenester som står i direkte forbindelse med bygging, ombygging, reparasjon og vedlikehold av fartøy som nevnt i første ledd eller driftsutstyr for slike fartøy, er fritatt for merverdiavgift i siste omsetningsledd. Fritaket omfatter også varer som leveres i forbindelse med slike tjenester.
 Omsetning av tjenester fra fartøy i form av berging av fartøy, er fritatt for merverdiavgift.
@@ -509,7 +502,6 @@ Utleie av følgende fartøy, er fritatt for merverdiavgift:
   c) spesialfartøy til bruk i petroleumsvirksomhet til havs
   d) fartøy på minst ti meter som anskaffes til Forsvaret
 Departementet kan gi forskrift om hva som menes med fartøy til yrkesmessig fiske etter første ledd bokstav f.
-[usikker: LOV-2017-12-19-125]
 
 § 6-10. Luftfartøy mv.
 Omsetning og utleie av luftfartøy til yrkesmessig luftfartsvirksomhet og militære luftfartøy, er fritatt for merverdiavgift. Fritaket omfatter også driftsutstyr som leveres sammen med slike luftfartøy.
@@ -930,10 +922,10 @@ Alle beløp avrundes nedover til nærmeste hele krone.
 I omsetningsoppgaven for primærnæringene kan det tas med omsetning fra annen næringsvirksomhet dersom merverdiavgiftspliktig omsetning og uttak i denne virksomheten ikke overstiger 30 000 kroner, merverdiavgift ikke medregnet.
 Merverdiavgift som skal beregnes ved kjøp av fjernleverbare tjenester, skal innberettes som utgående merverdiavgift.
 Beløpet for utgående merverdiavgift skal også omfatte beløp uriktig betegnet som merverdiavgift som nevnt i § 11-4 første ledd. Dette kan unnlates dersom feilen rettes overfor kjøperen.
-Avgiftssubjektet skal levere omsetningsoppgave selv om merverdiavgiftspliktig omsetning og uttak er falt under beløpsgrensen i § 2-1 første og annet ledd.
+Avgiftssubjektet skal levere omsetningsoppgave selv om merverdiavgiftspliktig omsetning og uttak er falt under beløpsgrensen i § 2-1 første til tredje ledd.
 Departementet kan fastsette skjema for omsetningsoppgave.
+Den som har plikt til å gi opplysninger etter dette kapittel, skal opptre aktsomt og lojalt. Avgiftssubjektet skal bidra til at avgiftsplikten i rett tid blir klarlagt og oppfylt, og også gjøre avgiftsmyndighetene oppmerksom på feil ved avgiftsberegningen.
 Departementet kan treffe enkeltvedtak om at merverdiavgift som beregnes ved omsetning av elektroniske kommunikasjonstjenester i forbindelse med en humanitær innsamlingsaksjon, ikke skal føres i omsetningsoppgaven, eller at beregnet merverdiavgift kan tilbakeføres.
-[usikker: LOV-2009-12-11-129, LOV-2010-06-25-32, LOV-2010-06-25-44]
 
 § 15-2. Alminnelig oppgavetermin
 Omsetningsoppgave skal leveres seks ganger i året. Første termin er januar og februar, annen termin er mars og april, tredje termin er mai og juni, fjerde termin er juli og august, femte termin er september og oktober og sjette termin er november og desember.

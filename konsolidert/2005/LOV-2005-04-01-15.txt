@@ -10,8 +10,7 @@ Lov 1. april 2005 nr. 15 om universiteter og høyskoler (universitets- og høysk
 
 OPPHEVET ved LOV-2024-03-08-9
 
-IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
-  LOV-2005-12-21-121: § 4-3 sjette ledd skal lyde: (§ 4-3 has text between its ledd)
+IKKE FULLSTENDIG: 60 endringer er ikke satt inn:
   LOV-2008-12-12-105: § 1-4 Særlig ansvar for enkelte institusjoner annet ledd skal lyde: (not understood)
   LOV-2008-12-12-105: § 3-2 Grader, yrkesutdanninger og titler første ledd skal lyde: (not understood)
   LOV-2008-12-12-105: § 3-7 Studentopptak mv. sjette, syvende og åttende ledd skal lyde: (not understood)
@@ -44,7 +43,6 @@ IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
   LOV-2016-04-22-5: § 9-4 sjette ledd annet punktum oppheves. Nåværende tredje til femte punktum blir andre til fjerde punktum. (an earlier change of § 9-4 was left out)
   LOV-2016-04-22-5: § 9-4 sjette ledd annet punktum oppheves. Nåværende tredje til femte punktum blir andre til fjerde punktum. (an earlier change of § 9-4 was left out)
   LOV-2016-04-22-5: § 9-4 sjette ledd annet punktum oppheves. Nåværende tredje til femte punktum blir andre til fjerde punktum. (an earlier change of § 9-4 was left out)
-  LOV-2016-04-22-5: § 10-2 overskriften og første ledd skal lyde: (§ 10-2 has text between its ledd)
   LOV-2016-04-22-5: § 11-1 sjette ledd skal lyde: (an earlier change of § 11-1 was left out)
   LOV-2016-06-17-69: § 3-2 nytt tredje ledd skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2016-06-17-69: Nåværende tredje til femte ledd blir fjerde til sjette ledd. (an earlier change of § 3-2 was left out)
@@ -56,8 +54,6 @@ IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
   LOV-2018-06-15-43: § 9-4 niende ledd skal lyde: (an earlier change of § 9-4 was left out)
   LOV-2018-06-15-43: § 7-6 annet og tredje skal lyde: (not understood)
   LOV-2018-06-22-85: I lov 1. april 2005 nr. 15 om universiteter og høyskoler skal ny § 7-8 lyde: (there is a § 7-8 already)
-  LOV-2019-06-21-61: § 4-3 første ledd skal lyde: (an earlier change of § 4-3 was left out)
-  LOV-2019-06-21-61: § 4-3 femte ledd skal lyde: (an earlier change of § 4-3 was left out)
   LOV-2019-06-21-61: § 7-9 skal lyde: (no § 7-9)
   LOV-2021-06-11-81: § 4-9 første ledd skal lyde: (ledd 4 became 4, not 3)
   LOV-2021-06-11-81: § 4-9 andre ledd oppheves. (ledd 4 became 4, not 3)
@@ -68,7 +64,6 @@ IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
   LOV-2021-06-11-81: § 4-9 femte til åttende ledd blir nye fjerde til sjuende ledd. (ledd 4 became 4, not 3)
   LOV-2021-06-11-81: § 4-9 femte til åttende ledd blir nye fjerde til sjuende ledd. (ledd 4 became 4, not 3)
   LOV-2021-06-11-81: § 4-9 femte til åttende ledd blir nye fjerde til sjuende ledd. (ledd 4 became 4, not 3)
-  LOV-2021-06-11-81: § 10-2 fjerde ledd skal lyde: (an earlier change of § 10-2 was left out)
   LOV-2021-06-11-81: § 3-5 skal lyde: (§ 3-5 wanted, § 3-5, 3-5a, 3-5b, 3-5c, 3-5d, 3-5e, 3-5f, 3-5g, 3-5h given)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
   LOV-2022-06-17-68: § 3-5 h skal lyde: (no § 3-5h)
@@ -272,7 +267,6 @@ Styret skal sørge for at institusjonens alminnelige funksjoner er universelt ut
 Styret skal, i samarbeid med studentsamskipnadene, legge forholdene til rette for et godt studiemiljø og arbeide for å bedre studentvelferden på lærestedet.
 Læringsmiljøet er de forholdene som virker inn på studentenes muligheter til å tilegne seg kunnskap, og som er av betydning for studentenes fysiske og psykososiale helse. I et helhetlig læringsmiljø inngår fysiske, digitale, organisatoriske, pedagogiske og psykososiale forhold som del av det helhetlige læringsmiljøet. Departementet kan i forskrift gi utfyllende bestemmelser om krav til læringsmiljøet.
 Institusjonens arbeid med læringsmiljøet skal dokumenteres og inngå som en del av institusjonens interne system for kvalitetssikring etter § 1-6.
-[usikker: LOV-2005-12-21-121, LOV-2019-06-21-61]
 
 § 4-3 a. Styrets plikt til å forebygge og forhindre trakassering
 Styret skal innenfor sitt ansvarsområde arbeide for å forebygge og forhindre trakassering og seksuell trakassering, jf. likestillings- og diskrimineringsloven § 13 sjette ledd.
@@ -691,16 +685,13 @@ Rektor skal på styrets vegne påse at den samlede økonomi- og formuesforvaltni
 Rektor utarbeider og legger frem for styret budsjettforslag og årsregnskap og holder styret løpende orientert om regnskapets stilling i forhold til budsjettet og andre forhold av betydning for institusjonens virksomhet.
 
 § 10-2. Valgt rektor
-Med mindre styret har truffet vedtak i medhold av § 10-4, utpekes rektor ved valg. Både institusjonens ansatte og eksterne kandidater er valgbare som rektor. Styret kan fastsette nærmere regler om nominasjon av eksterne kandidater.
+Rektor kan utpekes ved valg dersom styret fatter vedtak om dette. Slikt vedtak må treffes med tilslutning av minst halvparten av styrets medlemmer. Både institusjonens ansatte og eksterne kandidater er valgbare som rektor. Styret kan fastsette nærmere regler om nominasjon av eksterne kandidater. Hvis rektor er valgt, gjelder følgende om rektor:
+  a) Rektor er styrets leder. Rektor har på styrets vegne det overordnede ansvar for og ledelse av institusjonens virksomhet og fører tilsyn med denne. Rektor, og i dennes sted prorektor, har rett til å delta i møter i alle institusjonens styrer og utvalg.
+  b) Rektor avgjør saker i det omfang disse ikke kan utsettes til styret kan komme sammen i møte. Rektor kan også gis fullmakt til å avgjøre løpende saker som bør avgjøres før det neste styremøte, og som ikke kan anses som viktige nok til at ekstraordinært møte innkalles. I sak om avskjed eller suspensjon kan rektor bare beslutte kortvarig suspensjon i tjenesten i påvente av styrets behandling.
 Valgperioden er normalt fire år. Ingen kan gjenvelges som rektor hvis vedkommende vil ha fungert i dette verv i et sammenhengende tidsrom på åtte år ved den nye valgperiodens begynnelse.
 Den som blir valgt som rektor, trer inn i en åremålsstilling hvis ikke hun eller han allerede er fast ansatt ved institusjonen.
-Ved opptelling skal stemmene vektes etter en fordelingsnøkkel fastsatt av styret, innenfor følgende rammer:
-  a) ansatte i undervisnings- og forskerstilling 51-71 prosent
-  b) teknisk og administrativt ansatte 5-25 prosent
-  c) studenter 15-30 prosent.
-Foretas valget i særskilt valgforsamling, skal denne ha en tilsvarende sammensetning.
+Hvis styret har bestemt at rektor skal velges, skal stemmene ved opptelling vektes slik at stemmene til de ansatte vektes 70–75 prosent og stemmene til studentene vektes 25–30 prosent. Foretas valget i særskilt valgforsamling, skal denne ha en tilsvarende sammensetning.
 Styret selv fastsetter nærmere regler om valget.
-[usikker: LOV-2016-04-22-5, LOV-2021-06-11-81]
 
 § 10-3. Institusjonens administrerende direktør
 Dersom styret har vedtatt at rektor skal velges etter § 10-2 første ledd, skal det ved hver institusjon være en administrerende direktør.

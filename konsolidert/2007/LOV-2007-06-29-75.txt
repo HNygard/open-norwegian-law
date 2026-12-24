@@ -8,7 +8,7 @@ Endringslover: LOV-2008-03-14-6, LOV-2008-06-27-63, LOV-2009-03-06-12, LOV-2009-
 
 Lov om verdipapirhandel (verdipapirhandelloven)
 
-IKKE FULLSTENDIG: 200 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 198 endringer er ikke satt inn:
   LOV-2009-03-06-12: I lov 29. juni 2007 nr. 75 om verdipapirhandel (verdipapirhandelloven) skal § 6-3 nytt annet ledd lyde: (1 places, 4 texts)
   LOV-2009-06-19-48: Lov om endringer i lov 12. juni 1981 nr. 52 om verdipapirfond og enkelte andre lover (listed as changed, but no change was read)
   LOV-2009-06-19-77: Lov om endringer i aksjeloven og allmennaksjeloven mv. (gjennomføring av aksjonærrettighetsdirektivet i norsk rett mv.) (listed as changed, but no change was read)
@@ -21,8 +21,6 @@ IKKE FULLSTENDIG: 200 endringer er ikke satt inn:
   LOV-2010-06-04-20: Nåværende femte og sjette ledd blir nytt sjette og syvende ledd. (ledd 4 became 6, not 5)
   LOV-2010-06-04-20: Nåværende femte og sjette ledd blir nytt sjette og syvende ledd. (ledd 4 became 6, not 5)
   LOV-2011-04-15-11: I lov 29. juni 2007 nr. 75 om verdipapirhandel (verdipapirhandelloven) skal § 15-3 annet ledd lyde: (1 places, 2 texts)
-  LOV-2011-11-18-42: § 8-1 første ledd nr. 6 oppheves. (§ 8-1 has text between its ledd)
-  LOV-2011-11-18-42: Nåværende nr. 7 blir nytt nr. 6. (§ 8-1 has text between its ledd)
   LOV-2011-11-18-42: § 17-4 nytt åttende ledd skal lyde: (an earlier change of § 17-4 was left out)
   LOV-2012-06-22-35: § 17-4 tredje ledd første punktum skal lyde: (an earlier change of § 17-4 was left out)
   LOV-2012-06-22-35: I ny § 4-3 oppheves første ledd. Nåværende annet til tiende ledd blir nye første til niende ledd. Nytt syvende ledd første punktum skal lyde: (not understood)
@@ -54,7 +52,7 @@ IKKE FULLSTENDIG: 200 endringer er ikke satt inn:
   LOV-2017-06-16-52: § 17-4 annet ledd første punktum skal lyde: (an earlier change of § 17-4 was left out)
   LOV-2018-06-15-35: Del 1. overskriften skal lyde: (not understood)
   LOV-2018-06-15-38: § 9-28 skal lyde: (no § 9-28)
-  LOV-2019-03-15-6: § 9-3 første ledd nr. 8 skal lyde: (§ 9-3 has text between its ledd)
+  LOV-2019-03-15-6: § 9-3 første ledd nr. 8 skal lyde: (§ 9-3 ledd 1 has no nr 8)
   LOV-2019-03-15-6: § 11-13 fjerde ledd skal lyde: (no § 11-13)
   LOV-2019-03-15-6: § 12-5 tredje ledd første punktum skal lyde: (no § 12-5)
   LOV-2019-03-15-6: § 19-2 fjerde ledd skal lyde: (no § 19-2)
@@ -826,12 +824,11 @@ Bestemmelsene i dette kapittel gjelder ansatte i:
   3) finansinstitusjoner,
   4) foretak som inngår i finanskonsern med unntak av eiendomsmeglingsselskaper og inkassoselskaper,
   5) pensjonskasser,
-  6) e-pengeforetak som ikke er unntatt fra lov om e-pengeforetak § 5-3, og
-  7) Innovasjon Norge, Statens nærings- og distriktsutviklingsfond, Husbanken, Folketrygdfondet og Norges Bank,
+  6) Innovasjon Norge, Statens nærings- og distriktsutviklingsfond, Husbanken, Folketrygdfondet og Norges Bank,
 som normalt har innsyn i eller arbeider med investeringstjenester eller forvaltning av finansielle instrumenter for foretaket eller foretakets kunders regning.
 Departementet kan i forskrift bestemme at bestemmelsen i dette kapittel skal gjelde for andre ansatte som arbeider med forvaltningen av offentlige midler og ansatte i offentlige institusjoner som driver finansieringsvirksomhet, enn de som er nevnt i første ledd nr. 7.
 Departementet kan gjøre unntak fra §§ 8-2 og 8-3 for ansatte i filial av norsk foretak. Det kan ikke gjøres unntak for handel med finansielle instrumenter som er notert på norsk regulert marked eller utstedt av et norsk foretak.
-[usikker: LOV-2011-11-18-42, LOV-2014-04-11-12, LOV-2025-05-27-18, LOV-2026-02-06-3, LOV-2026-12-18-81, LOV-2026-12-18-83]
+[usikker: LOV-2014-04-11-12, LOV-2025-05-27-18, LOV-2026-02-06-3, LOV-2026-12-18-81, LOV-2026-12-18-83]
 
 § 8-2. Generelle regler om ansattes egenhandel
 Ansatte kan ikke utstede eller handle for egen regning med finansielle instrumenter som nevnt i § 2-2 første ledd nr. 4 og § 2-2 annet ledd nr. 3. Dette gjelder likevel ikke erverv av opsjoner på aksjer eller egenkapitalbevis i arbeidsgiverforetaket når opsjonene er utstedt av foretaket. Andre finansielle instrumenter, med unntak av andeler i verdipapirfond, kan avhendes tidligst 12 måneder etter ervervet.

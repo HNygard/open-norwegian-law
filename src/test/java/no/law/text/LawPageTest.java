@@ -92,4 +92,21 @@ public class LawPageTest {
         assertEquals("Transaksjoner mellom foretakene i et finanskonsern mv.", p.title);
         assertEquals("2a-8", p.number());
     }
+
+    @Test
+    void continuationBetweenConsecutiveNumberedParagraphs() {
+        String first = "<table class='numeral'><tr><td><span class='avsnittNummer'>(3)</span>Bestemmelsene"
+                + "</td></tr></table><table class='listeItem' data-level='1'><tr><td class='listeitemNummer'>a)</td>"
+                + "<td>mellom arbeidsgiver og arbeidstaker</td></tr></table>"
+                + "<p class='morTag_m no-text-indent marg'>Slik avtale kan bare inngås dersom arbeidstaker sikres</p>";
+        String next = "<table class='numeral'><tr><td><span class='avsnittNummer'>(4)</span>Arbeidsfri</td></tr></table>";
+        assertEquals(3, law(provision(first + next)).provision("5").ledd.size());
+        first = first.replace("(3)", "(1)");
+        next = next.replace("(4)", "(2)");
+        Provision p = law(provision(first + next)).provision("5");
+        assertEquals(2, p.ledd.size());
+        assertEquals("Slik avtale kan bare inngås dersom arbeidstaker sikres", p.ledd.get(0).after.text);
+        assertEquals("2", p.ledd.get(1).marker);
+        assertEquals(3, law(provision(first + next.replace("(2)", "(5)"))).provision("5").ledd.size());
+    }
 }

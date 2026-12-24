@@ -8,7 +8,7 @@ Endringslover: LOV-2006-06-30-45, LOV-2006-12-01-65, LOV-2007-01-26-3, LOV-2007-
 
 Lov om mekling og rettergang i sivile tvister (tvisteloven).
 
-IKKE FULLSTENDIG: 30 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 29 endringer er ikke satt inn:
   LOV-2006-06-30-45: Lov om endringer i psykisk helsevernloven og pasientrettighetsloven m.v. (listed as changed, but no change was read)
   LOV-2006-12-01-65: Lov om endringer i barnevernloven og sosialtjenesteloven mv. (saksbehandlingsregler for fylkesnemndene for barnevern og sosiale saker mv.). (listed as changed, but no change was read)
   LOV-2007-01-26-3: § 37-3 skal lyde: (1 places, no text)
@@ -25,7 +25,6 @@ IKKE FULLSTENDIG: 30 endringer er ikke satt inn:
   LOV-2016-04-22-4: § 2-1 første ledd bokstav b skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2019-06-21-55: § 1-4 a første ledd bokstav c skal lyde: (§ 1-4a ledd 1 has no bokstav c)
   LOV-2019-06-21-55: § 1-4 a tredje ledd skal lyde: (§ 1-4a has no ledd 3)
-  LOV-2020-03-27-15: § 14-4 tredje ledd bokstav a skal lyde: (§ 14-4 has text between its ledd)
   LOV-2020-04-17-26: § 10-1 annet ledd innledningen og bokstav a og b skal lyde: (several kinds of places)
   LOV-2020-06-12-67: Lov om endringer i varemerkeloven og tolloven mv. (gjennomføring av nytt varemerkedirektiv mv.) (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
@@ -859,13 +858,12 @@ Innsyn i saksdokumentene kan avslås når
   d) i krigstid hensynet til militære operasjoner eller militære avdelingers sikkerhet eller andre særlige grunner krever det.
 Dersom det likevel gis innsyn, kan retten ved kjennelse helt eller delvis forby offentlig gjengivelse.
 Retten skal nekte innsyn i bevis som kan kreves ført for lukkede dører etter kapittel 22 om
-  a) drifts- eller forretningshemmeligheter,
+  a) forretningshemmeligheter,
   b) opplysninger av betydning for rikets sikkerhet eller forholdet til fremmed stat,
   c) forhold undergitt lovbestemt taushetsplikt,
   d) rettsforhandlinger hvor det er gitt pålegg om hemmelighold, eller
   e) betroelser til særlige yrkesutøvere.
 Innsyn i psykiatriske erklæringer kan bare gis i den utstrekning det er fastsatt av Kongen i forskrift.
-[usikker: LOV-2020-03-27-15]
 
 § 14-5. Tidspunktet for allmennhetens innsynsrett
 Retten til innsyn inntrer etter hvert som dokumentene mottas av retten. Det kan likevel ikke kreves innsyn i et bevis før det er påberopt på en måte som er nevnt i § 14-2 annet ledd bokstav c. Når saken behandles fullt ut skriftlig, inntrer ikke rett til innsyn i noen av dokumentene før saken er avgjort i instansen.
