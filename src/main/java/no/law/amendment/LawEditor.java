@@ -252,6 +252,12 @@ final class LawEditor {
                 throw new CannotApply("the heading is for a new chapter " + outer.value);
             }
             Chapter chapter = chapter(outer.value);
+            if (text.matches("«Kapittel [^«»]+»")) {
+                text = text.substring(1, text.length() - 1);
+                if (!outer.value.equals(NewTexts.chapterNumber(text))) {
+                    throw new CannotApply("ambiguous chapter number");
+                }
+            }
             Matcher prefix = Pattern.compile("(?iu)^kapittel\\s+\\d+\\.?\\s+").matcher(chapter.name);
             if (prefix.find() && NewTexts.chapterNumber(text) == null
                     && outer.value.equals(NewTexts.chapterNumber(prefix.group()))) {
