@@ -8,10 +8,9 @@ Endringslover: LOV-2003-05-23-33, LOV-2007-01-26-3, LOV-2009-06-19-74, LOV-2010-
 
 Lov om beskyttelse av design (designloven).
 
-IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-2003-05-23-33: Lov om endringer i lov 28. mai 1959 nr. 12 om kvalitetskontroll med fisk og fiskevarer o.a., i lov 13. juni 1997 nr. 42 om Kystvakten og i lov om beskyttelse av design. (listed as changed, but no change was read)
   LOV-2007-01-26-3: § 36 fjerde ledd skal lyde: (1 places, 2 texts)
-  LOV-2012-06-22-58: Lov om Patentstyret og Klagenemnda for industrielle rettar (patentstyrelova) (listed as changed, but no change was read)
   LOV-2013-05-31-25: § 45 annet ledd oppheves. (§ 45 has no ledd 2)
   LOV-2013-05-31-25: § 412 ny nr. 269 skal lyde: (1 places, no text)
   LOV-2015-06-19-65: § 45 annet ledd oppheves. (an earlier change of § 45 was left out)
@@ -231,17 +230,18 @@ Rett til fortsatt utnyttelse etter § 31 skal innføres i designregistret og kun
 
 Kapittel 6 Klage mv.
 
-§ 36. Klage over avgjørelse i Patentstyrets første avdeling
-Avgjørelsen i Patentstyrets første avdeling av en designsøknad eller et krav om at en internasjonal designregistrering skal ha virkning i Norge, kan påklages av søkeren til Patentstyrets annen avdeling hvis avgjørelsen har gått søkeren imot.
-Avgjørelsen av en sak om administrativ oppheving etter § 25 kan påklages til Patentstyrets annen avdeling av den parten som avgjørelsen har gått imot. Blir et krav etter § 29 om overføring av en søknad eller registrering innvilget, kan avgjørelsen påklages til Patentstyrets annen avdeling av søkeren eller designhaveren.
-Avgjørelsen om å oppheve en innføring etter § 33, kan påklages til Patentstyrets annen avdeling av innehaveren.
+§ 36. Klage over avgjørelse i Patentstyret
+Avgjørelsen i Patentstyret av en designsøknad eller et krav om at en internasjonal designregistrering skal ha virkning i Norge, kan påklages av søkeren til Klagenemnden for industrielle rettigheter (Klagenemnden) hvis avgjørelsen har gått søkeren imot.
+Avgjørelsen av en sak om administrativ oppheving etter § 25 kan påklages til Klagenemnden av den parten som avgjørelsen har gått imot. Blir et krav etter § 29 om overføring av en søknad eller registrering innvilget, kan avgjørelsen påklages til Klagenemnden av søkeren eller designhaveren.
+Avgjørelsen om å oppheve en innføring etter § 33, kan påklages til Klagenemnden av innehaveren.
 Avgjørelsen om å avvise eller avslå et krav om
   1) gjenopptakelse etter § 19 fjerde ledd,
   2) unntak fra offentlighet etter §§ 21 fjerde ledd, 27 sjette ledd og 38 femte ledd,
   3) innsyn i dokumenter i saker etter loven her,
   4) fornyelse av en designregistrering etter § 24, eller
-  5) oppreisning etter § 50, kan påklages til Patentstyrets annen avdeling av den som har fremsatt kravet.
-Andre avgjørelser i Patentstyrets første avdeling kan ikke påklages.
+  5) at en sak skal tas under behandling etter § 50,
+kan påklages til Klagenemnden av den som har fremsatt kravet.
+Andre avgjørelser i Patentstyret kan ikke påklages.
 [usikker: LOV-2007-01-26-3]
 
 § 37. Innlevering av klage
@@ -255,15 +255,15 @@ Klagen skal i tillegg oppfylle de vilkårene som er fastsatt av Kongen ved forsk
 
 § 38. Behandling av klage
 Andre parter i saken skal snarest mulig gis melding om klagen med en rimelig frist for uttalelse.
-Er vilkårene for å behandle klagen oppfylt, kan Patentstyrets første avdeling oppheve eller endre avgjørelsen hvis den finner det klart at klagen er begrunnet. Blir det ikke truffet slik avgjørelse, skal sakens dokumenter sendes til Patentstyrets annen avdeling. Gir Patentstyrets første avdeling en uttalelse til annen avdeling, skal en kopi sendes til partene.
-Hvis vilkårene for å behandle klagen ikke er oppfylt, skal klageren gis en rimelig frist for uttalelse og om mulig retting av manglene. Blir manglene ikke rettet innen utløpet av fristen, skal klagen avvises hvis ikke Patentstyrets annen avdeling finner at det bør gis en ny frist for retting.
-Tas klagen under behandling, skal Patentstyrets annen avdeling foreta de undersøkelser som klagen gir grunn til. Den kan ta hensyn til forhold som ikke er berørt i klagen. Er klagen trukket tilbake, kan Patentstyret fortsette behandlingen av saken hvis det foreligger særlige grunner. Leddet her gjelder bare så langt det er forenlig med § 26 annet ledd.
+Er vilkårene for å behandle klagen oppfylt, kan Patentstyret oppheve eller endre avgjørelsen hvis det finner det klart at klagen er begrunnet. Blir det ikke truffet slik avgjørelse, skal sakens dokumenter sendes til Klagenemnden. Gir Patentstyret en uttalelse til Klagenemnden, skal en kopi sendes til partene.
+Hvis vilkårene for å behandle klagen ikke er oppfylt, skal klageren gis en rimelig frist for uttalelse og om mulig retting av manglene. Blir manglene ikke rettet innen utløpet av fristen, skal klagen avvises hvis ikke Klagenemnden finner at det bør gis en ny frist for retting.
+Tas klagen under behandling, skal Klagenemnden foreta de undersøkelser som klagen gir grunn til. Den kan ta hensyn til forhold som ikke er berørt i klagen. Er klagen trukket tilbake, kan Klagenemnden fortsette behandlingen av saken hvis det foreligger særlige grunner. Leddet her gjelder bare så langt det er forenlig med § 26 annet ledd.
 Enhver kan kreve innsyn i dokumentene i klagesaken. Bestemmelsene i § 21 fjerde og femte ledd gjelder tilsvarende.
 
-§ 39. Domstolprøving av avgjørelser i Patentstyrets annen avdeling
-Avgjørelse fra Patentstyret kan bare bringes inn for domstolene hvis klageretten etter § 36 har blitt brukt, og Patentstyrets annen avdeling har avgjort klagen. Forrige punktum berører ikke retten til å reise søksmål om ugyldighet eller overføring etter §§ 25 og 30.
-Avgjørelsen i Patentstyrets annen avdeling av klagesak kan bringes inn for domstolene av den parten som avgjørelsen har gått imot, om ikke annet følger av tredje ledd. Søksmål må være reist innen to måneder etter den dagen da melding om avgjørelsen ble sendt vedkommende part. Opplysning om søksmålsfristen skal inntas i meldingen om avgjørelsen.
-Avgjørelsen i Patentstyrets annen avdeling av sak om administrativ overføring av en søknad eller registrering kan ikke bringes inn for domstolene. Det samme gjelder avgjørelse der Patentstyrets annen avdeling avviser eller avslår et krav om administrativ oppheving, eller opprettholder en avgjørelse i første avdeling om avvisning eller avslag.
+§ 39. Domstolsprøving av avgjørelser fra Klagenemnden for industrielle rettigheter
+En avgjørelse kan bare bringes inn for domstolene hvis klageretten etter § 36 har blitt brukt, og Klagenemnden har avgjort klagen. Forrige punktum berører ikke retten til å reise søksmål om ugyldighet eller overføring etter §§ 25 og 30.
+Avgjørelsen i Klagenemnden av klagesak kan bringes inn for domstolene av den parten som avgjørelsen har gått imot, om ikke annet følger av tredje ledd. Søksmål må være reist innen to måneder etter den dagen da melding om avgjørelsen ble sendt vedkommende part. Opplysning om søksmålsfristen skal inntas i meldingen om avgjørelsen. Søksmål rettes mot staten ved Klagenemnden.
+Avgjørelsen i Klagenemnden av sak om administrativ overføring av en søknad eller registrering kan ikke bringes inn for domstolene. Det samme gjelder avgjørelse der Klagenemnden avviser eller avslår et krav om administrativ oppheving, eller opprettholder en avgjørelse fra Patentstyret om avvisning eller avslag.
 
 § 39 a. Forbud mot inngrep
 Den som har gjort inngrep i en annens rett etter denne loven, eller medvirket til det, kan ved dom forbys å gjenta handlingen. Den som har gjort vesentlige forberedelsestiltak med sikte på å utføre en handling som vil utgjøre inngrep, eller på annen måte har opptrådt slik at det er særlig grunn til å frykte at vedkommende vil gjøre inngrep, kan ved dom forbys å gjennomføre handlingen.
@@ -383,7 +383,7 @@ Når en søknad om internasjonal designregistrering er innlevert til Patentstyre
 § 57. Krav om at en internasjonal designregistrering skal ha virkning i Norge
 Når Patentstyret får melding fra Det internasjonale byrået med krav fra innehaveren om at en internasjonal registrering skal ha virkning i Norge, skal Patentstyret undersøke om registreringen gjelder en design som nevnt i § 2 nr. 1, og om vilkårene i § 7 første ledd er oppfylt.
 Er vilkårene ikke oppfylt, skal Patentstyret helt eller delvis avslå å gi den internasjonale registreringen virkning i Norge. Avslag må meldes til Det internasjonale byrået innen fristen som er fastsatt ved forskrift.
-Ved avslag kan innehaveren av den internasjonale registreringen på de vilkårene som er fastsatt ved forskrift, kreve at Patentstyrets første avdeling foretar en fornyet vurdering av spørsmålet om den internasjonale registreringen skal ha virkning i Norge.
+Ved avslag kan innehaveren av den internasjonale registreringen på de vilkårene som er fastsatt ved forskrift, kreve at Patentstyret foretar en fornyet vurdering av spørsmålet om den internasjonale registreringen skal ha virkning i Norge.
 Er vilkårene oppfylt, skal Patentstyret innføre den internasjonale registreringen i designregistret og kunngjøre at den har virkning i Norge.
 For Patentstyrets behandling av krav om at en internasjonal registrering skal ha virkning i Norge, gjelder §§ 19 og 50 tilsvarende. Hvis den internasjonale designhaveren har påberopt prioritet, gjelder § 16.
 
