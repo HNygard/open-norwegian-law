@@ -119,9 +119,10 @@ final class Token {
                 }
                 if (found == Type.NOISE && matcher.group().equals("i")
                         && is(tokens, tokens.size() - 1, Type.BOKSTAV)
-                        && (line.endsWith("bokstav i skal lyde:")
-                        && matcher.end() == line.length() - " skal lyde:".length() || matcher.end() == line.length() && line.endsWith("bokstav i"))
-                        && tokens.stream().noneMatch(t -> t.type == Type.AND || t.type == Type.TIL)) {
+                        && (matcher.end() == line.length() && line.endsWith("bokstav i")
+                            || line.endsWith("bokstav i skal lyde:") && matcher.end() == line.length() - " skal lyde:".length())
+                        && (line.endsWith("bokstav h og ny bokstav i skal lyde:")
+                            || tokens.stream().noneMatch(t -> t.type == Type.AND || t.type == Type.TIL))) {
                     found = Type.LETTER;
                 }
                 tokens.add(new Token(found, matcher.group()));
