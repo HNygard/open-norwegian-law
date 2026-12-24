@@ -544,4 +544,12 @@ public class ConsolidatorTest {
                 "For klage til namsretten i saker etter gjeldsordningsloven betales rettsgebyret.");
         assertOutline(result, "Kapittel 9. Forskjellige bestemmelser: § 27, § 27 b");
     }
+
+    @Test
+    void quotedChapterNameCarriesItsOwnNumber() {
+        StructuredLaw original = law(new Chapter("Kapittel 7 Sanksjoner", 1),
+                provision("§ 29", null, new Unit("Gebyr.")));
+        Consolidated result = change(original, "! I kapittel 7 skal kapitteloverskriften lyde: «Kapittel 7 Sanksjoner og tvangsmulkt»");
+        assertOutline(result, "Kapittel 7 Sanksjoner og tvangsmulkt: § 29");
+    }
 }
