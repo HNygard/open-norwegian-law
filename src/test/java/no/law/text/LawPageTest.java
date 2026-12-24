@@ -41,7 +41,8 @@ public class LawPageTest {
     void repealsAndMovesAfterTheTextOfAQuotedProvision() {
         String quoted = "<div class='display-only paragraf'><h3 class='paragrafHeader'>§ 7-5. <em>Fritak</em></h3><p class='morTag_a avsnitt'>En.</p>";
         for (String line : Arrays.asList("Nåværende § 7-8 oppheves.", "Nåværende § 7-9 blir § 7-8.", "§ 7-10 oppheves.", "§ 12 annet og tredje ledd oppheves.",
-                "§ 7-11 blir oppheva.", "Nåværende §§ 11 og 12 blir nye §§ 12 og 13.")) {
+                "§ 7-11 blir oppheva.", "Nåværende §§ 11 og 12 blir nye §§ 12 og 13.",
+                "Kapittel 2 oppheves.", "Kapittel 2 kapitteloverskriften skal lyde:", "Nåværende kapittel 6 blir nytt kapittel 7.", "Overskriften til kapittel 4 skal lyde:")) {
             assertEquals(Arrays.asList("PROVISION § 7-5. Fritak", "TEXT " + line), blocks(quoted + "<p class='morTag_am avsnitt'>" + line + "</p></div>"));
         }
     }

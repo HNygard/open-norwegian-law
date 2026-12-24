@@ -198,6 +198,15 @@ public class ConsolidatorTest {
         assertOutline(result, "Kapittel 10. Tvist: § 10-1", "Kapittel 11 Reisegaranti: § 11-1");
     }
 
+    /** Kap. 7 of alkoholloven in LOV-1997-05-16-28: only the heading is quoted, and § 7-2 is not repealed. */
+    @Test
+    void chapterTextWithoutProvisions() {
+        StructuredLaw law = law(new Chapter("Kapittel 7. Gebyrer", 1), provision("§ 7-1", null, new Unit("En.")), provision("§ 7-2", null, new Unit("To.")));
+        Consolidated result = change(law, "! Kap. 7 skal lyde:", "! Kapittel 7. Avgifter", "! § 7-1 skal lyde:", "§ 7-1 Avgift", "Ny.");
+        assertNotApplied(result, "the text of chapter 7 has no §§");
+        assertOutline(result, "Kapittel 7. Gebyrer: § 7-1, § 7-2");
+    }
+
     @Test
     void insertItemInTheMiddle() {
         Consolidated result = change(withList(), "! § 5 første ledd ny bokstav b skal lyde:", "b) ny", "! Nåværende bokstav b og c blir bokstav c og d.");

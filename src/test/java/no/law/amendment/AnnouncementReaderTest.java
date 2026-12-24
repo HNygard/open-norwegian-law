@@ -472,4 +472,11 @@ public class AnnouncementReaderTest {
         assertAmendments(AnnouncementReader.read(LawPage.read(start + section + section.replace("2a-1", "3-1")
                 + end), "LOV-1991-12-06-79", Collections.emptyMap()));
     }
+
+    /** LOV-2020-12-18-139: "loven" is the law it changes, not a law with that name. */
+    @Test
+    void placeInTheLawItself() {
+        assertAmendments(changes("! I innledningen til loven gjøres følgende endringer:", "! «Kapittel 1. En» endres til «Kapittel 1. To»", "! § 5 oppheves."),
+                "LOV-1990-02-01-7: repeal § 5");
+    }
 }

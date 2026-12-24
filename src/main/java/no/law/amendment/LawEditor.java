@@ -523,6 +523,9 @@ final class LawEditor {
         mustBeChapter(amendment);
         List<Chapter> text = readChapter(amendment.blocks, value(amendment));
         List<Chapter> old = is(amendment, Action.REPLACE) ? withParts(chapter(value(amendment))) : Collections.emptyList();
+        if (numbers(text).isEmpty() && !numbers(old).isEmpty()) {
+            throw new CannotApply("the text of chapter " + value(amendment) + " has no §§");
+        }
         mustBeFree(text, law.chapters.stream().filter(c -> !old.contains(c)).collect(Collectors.toList()));
         if (old.isEmpty() && numbers(text).isEmpty()) {
             takeProvisions(text.get(0), Provision.number(value(amendment)) + "-");

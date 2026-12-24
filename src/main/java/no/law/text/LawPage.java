@@ -21,8 +21,9 @@ import java.util.stream.Collectors;
  */
 public class LawPage {
     private static final int FLAGS = Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS;
-    private static final Pattern NEXT_INSTRUCTION = Pattern.compile("(?:Nye? |Nytt |I |Nåværende |Noverande |Gjeldende |Någjeldende )?§§? ?\\d.{0,200}"
-            + "(?:\\bskal (?:lyde|lyda):?|\\b(?:oppheves|(?:blir|vert) oppheva)\\.?|\\b(?:blir|vert) (?:nye? )?§§? ?\\d[^.]{0,40}\\.?)");
+    private static final String PLACE = "(?:§§? ?\\d|[Kk]ap(?:ittel|\\.) ?(?:\\d|[IVXL]+\\b))";
+    private static final Pattern NEXT_INSTRUCTION = Pattern.compile("(?:Nye? |Nytt |I |Nåværende |Noverande |Gjeldende |Någjeldende |Overskrift(?:en|a) til )?"
+            + PLACE + ".{0,200}(?:\\bskal (?:lyde|lyda):?|\\b(?:oppheves|(?:blir|vert) oppheva)\\.?|\\b(?:blir|vert) (?:ny[et]* )?" + PLACE + "[^.]{0,40}\\.?)");
     private static final String[] BUTTONS_AND_ANCHORS = {"share-paragraf", "break", "namedAnchor", "documentPart_scrollMargin"};
 
     private final String title;

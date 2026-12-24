@@ -503,7 +503,7 @@ public class AnnouncementReader {
                 return false;
             }
             name = law.group(1).toLowerCase().replaceFirst("^i\\s+", "");
-            if (name.equals("loven") || name.equals("lova")) {
+            if (name.matches("(?:.*\\s)?(?:loven|lova)")) {
                 return false;
             }
         }
