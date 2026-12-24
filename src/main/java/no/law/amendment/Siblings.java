@@ -196,6 +196,7 @@ final class Siblings {
         });
         Set<String> repealed = new HashSet<>(gone);
         boolean isCounted = kind == Kind.LEDD || kind == Kind.PUNKTUM || kind == Kind.STREKPUNKT;
+        boolean onlyTexts = kind == Kind.LEDD && amendments.stream().allMatch(a -> a.operation.action == Action.REPLACE);
         Map<String, Unit> texts = new LinkedHashMap<>();
         Set<String> replaced = new HashSet<>();
         for (Amendment amendment : amendments) {
@@ -209,10 +210,13 @@ final class Siblings {
                 throw new CannotApply("two texts for " + kind.text + " " + at);
             }
             if (amendment.operation.action == Action.REPLACE) {
-                replaced.add(at);
                 if (!old.containsKey(at) && !moved.containsValue(at)) {
-                    throw missing(at);
+                    if (!onlyTexts || old.isEmpty() || isLikeOneThatStays(amendment.unit, old, amendments)) {
+                        throw missing(at);
+                    }
+                    continue; // "annet ledd skal lyde" in a § with one: byPosition checks that it is the next
                 }
+                replaced.add(at);
                 if (old.containsKey(at) && !moved.containsKey(at)) {
                     gone.add(at); // the new text takes its place
                 }
@@ -237,6 +241,21 @@ final class Siblings {
             checkPlaces(old.keySet(), moved, repealed, texts.keySet(), replaced);
         }
         store.accept(isCounted ? byPosition(old, moved, gone, texts, replaced) : byNumber(old, moved, gone, texts));
+    }
+
+    /** Then the act may count otherwise than we do, and mean that one. */
+    private boolean isLikeOneThatStays(Unit unit, Map<String, Unit> old, List<Amendment> amendments) {
+        Set<String> rewritten = amendments.stream().map(a -> resolve(LawEditor.last(a.operation.place).value)).collect(Collectors.toSet());
+        Set<String> words = words(unit);
+        return old.entrySet().stream().filter(e -> !rewritten.contains(e.getKey())).map(e -> words(e.getValue())).anyMatch(other -> {
+            long same = other.stream().filter(words::contains).count();
+            return same * 2 > Math.min(words.size(), other.size());
+        });
+    }
+
+    private static Set<String> words(Unit unit) {
+        return Pattern.compile("\\W+", Pattern.UNICODE_CHARACTER_CLASS).splitAsStream(unit.allText().toLowerCase())
+                .filter(word -> word.length() > 3).collect(Collectors.toSet());
     }
 
     /** A ledd with a new text, and no word about a move, must keep its number: else it may be the old or the new one. */
