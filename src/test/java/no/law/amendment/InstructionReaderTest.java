@@ -19,10 +19,15 @@ public class InstructionReaderTest {
 
     @Test
     void pairedMoves() {
-        Assertions.assertFalse(InstructionReader.read("Nåværende fjerde, femte og sjette ledd blir henholdsvis femte, sjette og sjuende ledd.",
-                Collections.singletonList(new Place(Place.Kind.PARAGRAF, "3-2"))).isPresent());
+        assertReads("Nåværende fjerde, femte og sjette ledd blir henholdsvis femte, sjette og sjuende ledd.",
+                Collections.singletonList(new Place(Place.Kind.PARAGRAF, "3-2")),
+                "renumber § 3-2/ledd 4 -> § 3-2/ledd 5", "renumber § 3-2/ledd 5 -> § 3-2/ledd 6", "renumber § 3-2/ledd 6 -> § 3-2/ledd 7");
+        assertReads("§ 5 nåværende bokstav e og f blir hhv. ny bokstav f og g.",
+                "renumber § 5/bokstav e -> § 5/bokstav f", "renumber § 5/bokstav f -> § 5/bokstav g");
         assertUnknown("§ 2 første ledd og § 3 annet ledd blir henholdsvis tredje og fjerde ledd.");
-        assertUnknown("§ 85 annet ledd oppheves. Nåværende tredje og fjerde ledd blir henholdsvis annet og tredje ledd.");
+        assertReads("§ 85 annet ledd oppheves. Nåværende tredje og fjerde ledd blir henholdsvis annet og tredje ledd.",
+                "repeal § 85/ledd 2", "renumber § 85/ledd 3 -> § 85/ledd 2", "renumber § 85/ledd 4 -> § 85/ledd 3");
+        assertUnknown("§ 2 annet, tredje og fjerde ledd blir henholdsvis tredje og fjerde ledd.");
         assertReads("Nåværende annet og tredje ledd blir henholdsvis tredje og fjerde ledd.",
                 Collections.singletonList(new Place(Place.Kind.PARAGRAF, "7")),
                 "renumber § 7/ledd 2 -> § 7/ledd 3", "renumber § 7/ledd 3 -> § 7/ledd 4");

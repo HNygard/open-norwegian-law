@@ -306,11 +306,40 @@ final class LawEditor {
         }
     }
 
-    /** Changes of the same list are one change. */
     private void applyInside(List<Amendment> amendments) {
+        amendments.stream().collect(Collectors.groupingBy(a -> insideLaw(a.operation.place).get(0), LinkedHashMap::new, Collectors.toList()))
+                .values().forEach(this::applyInsideProvision);
+    }
+
+    /** When a move of ledd is left out, "tredje ledd første punktum" next to it may be in another ledd, and is left out too. */
+    private void applyInsideProvision(List<Amendment> amendments) {
+        StructuredLaw before = law.copy();
+        applyLists(amendments);
+        List<Amendment> unsure = only(amendments, a -> !failed.containsKey(a) && amendments.stream()
+                .anyMatch(b -> failed.containsKey(b) && !is(b, Action.REPLACE) && isInside(a, listOf(b))));
+        if (unsure.isEmpty()) {
+            return;
+        }
+        law.name = before.name;
+        law.chapters = before.chapters;
+        unsure.forEach(a -> failed.put(a, "another change of " + insideLaw(a.operation.place).get(0) + " was left out"));
+        applyInsideProvision(only(amendments, a -> !failed.containsKey(a)));
+    }
+
+    private static List<Place> listOf(Amendment amendment) {
+        return parent(insideLaw(amendment.operation.place));
+    }
+
+    private static boolean isInside(Amendment amendment, List<Place> list) {
+        List<Place> in = listOf(amendment);
+        return in.size() >= list.size() && in.subList(0, list.size()).equals(list);
+    }
+
+    /** Changes of the same list are one change. */
+    private void applyLists(List<Amendment> amendments) {
         Map<List<Object>, List<Amendment>> lists = new LinkedHashMap<>();
         for (Amendment amendment : amendments) {
-            List<Place> in = parent(insideLaw(amendment.operation.place));
+            List<Place> in = listOf(amendment);
             if (is(amendment, Action.RENUMBER) && !in.equals(parent(insideLaw(amendment.operation.to)))) {
                 failed.put(amendment, "moves to another place");
                 continue;

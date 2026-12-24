@@ -285,6 +285,15 @@ public class ConsolidatorTest {
         assertNotApplied(change(law, "! Någjeldende § 19-9 blir ny § 19-18."));
     }
 
+    /** Kjøpsloven § 85 in LOV-2002-06-21-34: which ledd is the third when the move of the ledd is left out? */
+    @Test
+    void editNextToAMoveThatIsLeftOut() {
+        Consolidated result = change(threeLedd(), "! § 5 første ledd oppheves.", "! § 5 fjerde ledd oppheves.", "! § 5 tredje ledd første punktum skal lyde:", "Ny.");
+        assertNotApplied(result, "§ 5 has no ledd 4", "§ 5 has no ledd 4", "another change of § 5 was left out");
+        assertNotApplied(change(threeLedd(), "! § 5 første ledd femte punktum oppheves.", "! § 5 tredje ledd første punktum skal lyde:", "Ny."),
+                "§ 5 ledd 1 has no punktum 5");
+    }
+
     /** LOV-2020-05-26-53: § 6 should have become § 10, so a later "§ 6 blir § 7" is about another §. */
     @Test
     void moveOfAProvisionThatShouldHaveMovedBefore() {

@@ -100,11 +100,6 @@ public class InstructionReader {
                     operations.add(Operation.of(Action.CONTEXT, targets.get(0).place));
                     break;
                 default:
-                    if (Token.is(clause.after, 0, Type.RESPECTIVELY)
-                            && (!operations.isEmpty() || targets.size() != 2
-                            || targets.stream().anyMatch(t -> last(t.place).kind != Place.Kind.LEDD))) {
-                        throw new NotUnderstood("expected a pair of ledd");
-                    }
                     moved = readMoves(targets, clause.after, context);
                     for (int i = 0; i < targets.size(); i++) {
                         operations.add(Operation.renumber(targets.get(i).place, moved.get(i)));
