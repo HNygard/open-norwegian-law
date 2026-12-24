@@ -200,7 +200,8 @@ final class Siblings {
                 if (move.operation.action != Action.RENUMBER) continue;
                 String from = resolve(LawEditor.last(move.operation.place).value);
                 String to = moved.get(from);
-                if (!repealed.contains(to) || gone.contains(from) || !replaced.contains(to)) continue;
+                boolean vacated = repealed.contains(to) || moved.containsKey(to) && !to.equals(from);
+                if (!vacated || gone.contains(from) || !replaced.contains(to)) continue;
                 boolean rewritten = amendments.stream().anyMatch(a -> a.operation.action == Action.REPLACE
                         && a.instruction.equals(move.instruction) && a.operation.place.equals(move.operation.to));
                 if (rewritten && texts.containsKey(to)) {

@@ -8,7 +8,7 @@ Endringslover: LOV-1999-07-02-61, LOV-2000-06-23-56, LOV-2001-05-18-24, LOV-2001
 
 Lov om vern mot smittsomme sykdommer.
 
-IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2000-06-23-56: Lov om helsemessig og sosial beredskap. (listed as changed, but no change was read)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2011-06-24-29: § 4-10 tredje ledd oppheves. (a move in § 4-10 was not understood)
@@ -21,12 +21,6 @@ IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
   LOV-2020-03-27-17: Midlertidig lov om forskriftshjemmel for å avhjelpe konsekvenser av utbrudd av Covid-19 mv. (koronaloven) (listed as changed, but no change was read)
   LOV-2020-04-24-34: Lov om endringer i midlertidig lov om forskriftshjemmel for å avhjelpe konsekvenser av utbrudd av Covid-19 mv. (koronaloven) (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2023-12-20-106: § 3-8 nytt andre ledd skal lyde: (ledd 4 became 6, not 5)
-  LOV-2023-12-20-106: Noverande andre og tredje ledd blir tredje og fjerde ledd. (ledd 4 became 6, not 5)
-  LOV-2023-12-20-106: Noverande andre og tredje ledd blir tredje og fjerde ledd. (ledd 4 became 6, not 5)
-  LOV-2023-12-20-106: Noverande fjerde ledd blir femte ledd og skal lyde: (ledd 4 became 6, not 5)
-  LOV-2023-12-20-106: Noverande fjerde ledd blir femte ledd og skal lyde: (ledd 4 became 6, not 5)
-  LOV-2023-12-20-106: Noverande femte ledd blir nytt sjette ledd. (ledd 4 became 6, not 5)
   LOV-2024-01-12-3: I lov 5. august 1994 nr. 55 om vern mot smittsomme sykdommer skal ny § 4-3 a lyde: (there is a § 4-3a already)
 
 Ot.prp.nr.28 (1993–1994), Innst.O.nr.37 (1993–1994), Besl.O.nr.44 (1993–1994). Odels- og lagtingsvedtak hhv. 24. mai og 10. juni 1994. Fremmet av Sosial- og helsedepartementet.
@@ -158,14 +152,14 @@ Departementet kan i forskrift gi nærmere bestemmelser om gjennomføringen av un
 
 § 3-8. Vaksinering og immunisering av befolkningen
 Departementet skal fastlegge et nasjonalt program for vaksinering mot smittsomme sykdommer. Kommunen skal tilby befolkningen dette programmet.
+Departementet har ansvar for å sikre nødvendig vaksineforsyning og vaksineberedskap.
 Når det er avgjørende for å motvirke et alvorlig utbrudd av en allmennfarlig smittsom sykdom, kan departementet i forskrift fastsette at befolkningen eller deler av den skal ha plikt til å la seg vaksinere.
 Ved et alvorlig utbrudd av en allmennfarlig smittsom sykdom kan departementet i forskrift bestemme at personer som ikke er vaksinert
   a) må oppholde seg innenfor bestemte områder,
   b) skal nektes deltakelse i organisert samvær med andre, f.eks. i barnehage, skole, møter eller kommunikasjonsmidler,
   c) må ta nødvendige forholdsregler etter kommunelegens nærmere bestemmelse.
-Når det ved et alvorlig utbrudd av en allmennfarlig smittsom sykdom er nødvendig å vaksinere befolkningen eller deler av den med en gang for at folkehelsen ikke skal bli vesentlig skadelidende, kan Sosial- og helsedirektoratet påby vaksinering etter andre ledd og tiltak etter tredje ledd.
+Når det ved et alvorlig utbrudd av en allmennfarlig smittsom sykdom er nødvendig å vaksinere befolkningen eller deler av den med en gang for at folkehelsen ikke skal bli vesentlig skadelidende, kan Helsedirektoratet påby vaksinering etter tredje ledd og tiltak etter fjerde ledd.
 Kongen i Statsråd kan i forskrift fastsette at helsepersonell uten hinder av lovbestemt taushetsplikt skal gi nødvendige opplysninger for gjennomføring av et kontrollsystem basert på vaksinasjonsregistre, og gi regler for slike registre, jf. helseregisterloven.
-[usikker: LOV-2023-12-20-106]
 
 § 3-9. Forskrifter om undersøkelser og vaksinasjoner
 Departementet kan gi forskrifter om den nærmere gjennomføringen av smitteverntiltak etter §§ 3-1, 3-2, 3-3, 3-4 og 3-8 andre og tredje ledd, herunder om

@@ -11,14 +11,14 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 - Lover konsolidert: 5031
 - Endringslover: 4147 (i endringslover/)
 - Andre lover: 884
-- Fullstendige: 4404
-- Ikke fullstendige: 627
+- Fullstendige: 4405
+- Ikke fullstendige: 626
 - Med endringer: 849
-  - Fullstendige: 222
-  - Ikke fullstendige: 627
+  - Fullstendige: 223
+  - Ikke fullstendige: 626
 - Uten endringer funnet: 4182
-- Endringer satt inn: 24827
-- Endringer utelatt: 9664
+- Endringer satt inn: 25037
+- Endringer utelatt: 9454
 
 ## Per år
 
@@ -30,7 +30,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | 1985 | 103 | 80 | 23 |
 | 1986 | 79 | 71 | 8 |
 | 1987 | 103 | 94 | 9 |
-| 1988 | 110 | 92 | 18 |
+| 1988 | 110 | 93 | 17 |
 | 1989 | 108 | 96 | 12 |
 | 1990 | 81 | 74 | 7 |
 | 1991 | 91 | 78 | 13 |
@@ -74,13 +74,13 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall | Eksempler |
 |---|---:|---|
-| an earlier change of § X was left out | 3490 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
+| an earlier change of § X was left out | 3420 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | no § X | 1727 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1984-06-08-58 |
 | not understood | 1236 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | listed as changed, but no change was read | 709 | LOV-1982-03-26-3, LOV-1982-05-21-25, LOV-1982-05-21-29 |
 | § X has no ledd N | 490 | LOV-1984-06-08-58, LOV-1984-06-08-59, LOV-1985-05-24-28 |
-| ledd N became M, not K | 331 | LOV-1982-11-19-66, LOV-1984-06-08-58, LOV-1985-05-24-28 |
 | N places, M texts | 192 | LOV-1982-11-19-66, LOV-1982-11-19-68, LOV-1982-12-17-86 |
+| ledd N became M, not K | 191 | LOV-1982-11-19-66, LOV-1984-06-08-58, LOV-1985-05-24-28 |
 | a move in § X was not understood | 164 | LOV-1982-12-17-86, LOV-1984-06-08-51, LOV-1984-06-08-55 |
 | § X ledd N has no punktum N | 151 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
 | there is a § X already | 135 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-78 |

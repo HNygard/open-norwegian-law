@@ -8,7 +8,7 @@ Endringslover: LOV-1999-06-18-41, LOV-1999-12-17-93, LOV-2000-03-10-15, LOV-2000
 
 Lov om årsregnskap m.v. (regnskapsloven).
 
-IKKE FULLSTENDIG: 87 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 77 endringer er ikke satt inn:
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-19-122: § 3-3 nytt åttende ledd skal lyde: (a move in § 3-3 was not understood)
   LOV-2003-12-19-122: Nåværende åttende og niende ledd blir nye niende og tiende ledd, der tiende ledd skal lyde: (not understood)
@@ -75,13 +75,6 @@ IKKE FULLSTENDIG: 87 endringer er ikke satt inn:
   LOV-2024-06-21-42: § 3-1 annet ledd oppheves. Tredje og fjerde ledd blir annet og tredje, hvor nytt § 3-1 tredje ledd skal lyde: (not understood)
   LOV-2024-06-21-42: I følgende bestemmelser skal «store foretak» endres til «foretak av allmenn interesse»: (not understood)
   LOV-2025-04-10-11: § 3-1 tredje ledd skal lyde: (an earlier change of § 3-1 was left out)
-  LOV-2025-04-10-11: § 3-2 første ledd skal lyde: (ledd 4 became 4, not 3)
-  LOV-2025-04-10-11: § 3-2 annet ledd oppheves. (ledd 4 became 4, not 3)
-  LOV-2025-04-10-11: Nåværende tredje og fjerde ledd blir annet og tredje ledd og skal lyde: (ledd 4 became 4, not 3)
-  LOV-2025-04-10-11: Nåværende tredje og fjerde ledd blir annet og tredje ledd og skal lyde: (ledd 4 became 4, not 3)
-  LOV-2025-04-10-11: Nåværende tredje og fjerde ledd blir annet og tredje ledd og skal lyde: (ledd 4 became 4, not 3)
-  LOV-2025-04-10-11: Nåværende tredje og fjerde ledd blir annet og tredje ledd og skal lyde: (ledd 4 became 4, not 3)
-  LOV-2025-04-10-11: Nåværende femte ledd blir fjerde ledd. (ledd 4 became 4, not 3)
   LOV-2026-12-18-79: § 2-4 tredje ledd skal lyde: (a move in § 2-4 was not understood)
   LOV-2026-12-18-79: § 2-4 fjerde ledd skal lyde: (a move in § 2-4 was not understood)
   LOV-2026-12-18-79: Nåværende sjette til åttende ledd oppheves. (a move in § 2-4 was not understood)
@@ -89,9 +82,6 @@ IKKE FULLSTENDIG: 87 endringer er ikke satt inn:
   LOV-2026-12-18-79: Nåværende sjette til åttende ledd oppheves. (a move in § 2-4 was not understood)
   LOV-2026-12-18-79: § 2-5 første ledd første punktum skal lyde: (a move in § 2-5 was not understood)
   LOV-2026-12-18-79: § 3-1 annet ledd skal lyde: (an earlier change of § 3-1 was left out)
-  LOV-2026-12-18-79: § 3-2 første og annet ledd skal lyde: (an earlier change of § 3-2 was left out)
-  LOV-2026-12-18-79: § 3-2 første og annet ledd skal lyde: (an earlier change of § 3-2 was left out)
-  LOV-2026-12-18-79: § 3-2 fjerde ledd skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2026-12-18-79: Nåværende niende til tolvte ledd blir sjette til niende ledd, og syvende ledd skal lyde: (not understood)
   LOV-2026-12-18-79: § 2-5 fjerde ledd skal lyde: (1 places, 2 texts)
   LOV-2026-12-18-79: Nåværende fjerde til sjette ledd blir femte til nytt syvende ledd, og sjette ledd skal lyde: (3 places, 1 texts)
@@ -430,12 +420,10 @@ For konsernregnskap eller selskapsregnskap utarbeidet i samsvar med § 3-9, gjel
 [usikker: LOV-2024-06-21-42, LOV-2025-04-10-11, LOV-2026-12-18-79]
 
 § 3-2. Årsregnskapets innhold
-Årsregnskapet skal inneholde resultatregnskap, balanse, kontantstrømoppstilling og noteopplysninger. Årsregnskapet kan i tillegg inneholde en oppstilling av endringer i egenkapitalen.
-Små foretak kan unnlate å utarbeide kontantstrømoppstilling.
+Årsregnskapet skal inneholde resultatregnskap, balanse og noteopplysninger. Foretak som ikke er små foretak skal utarbeide kontantstrømoppstilling. Årsregnskapet kan i tillegg inneholde en oppstilling av endringer i egenkapitalen.
 For morselskap består årsregnskapet av selskapsregnskap og konsernregnskap. Konsernregnskapet skal omfatte morselskapet og alle datterselskapene. Konsernregnskapet skal vise disse foretakene som en enhet (konsolidering). Transaksjoner mellom konsoliderte foretak skal ikke regnskapsføres i konsernregnskapet.
-Små foretak kan unnlate å utarbeide konsernregnskap. Dette gjelder ikke dersom et av selskapene i konsernet har aksjer, andeler, grunnfondsbevis eller obligasjoner notert på børs, autorisert markedsplass eller tilsvarende regulert marked i utlandet, med mindre femte ledd kommer til anvendelse.
-Et morselskap kan unnlate å utarbeide konsernregnskap hvis samtlige av selskapets datterselskaper både hver for seg og samlet er av uvesentlig betydning, eller samtlige av foretakets datterforetak kan utelates fra konsolidering etter § 3-8.
-[usikker: LOV-2025-04-10-11, LOV-2026-12-18-79]
+Morselskap i små konsern kan unnlate å utarbeide konsernregnskap. Dette gjelder ikke dersom et av selskapene i konsernet er et foretak av allmenn interesse.
+Et morselskap kan unnlate å utarbeide konsernregnskap hvis samtlige av selskapets datterselskaper både hver for seg og samlet er av uvesentlig betydning, eller samtlige av foretakets datterselskaper kan utelates fra konsolidering etter § 3-8.
 
 § 3-2 a. Rettvisende bilde
 Årsregnskapet skal gi et rettvisende bilde av den regnskapspliktiges og konsernets eiendeler og gjeld, finansielle stilling og resultat.

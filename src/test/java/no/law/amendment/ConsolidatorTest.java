@@ -705,4 +705,17 @@ public class ConsolidatorTest {
         assertNotApplied(result);
         assertLedd(result, "§ 5", "Ny.", "Tredje.");
     }
+
+    @Test
+    void rewriteInsideAnExplicitMoveChain() {
+        StructuredLaw original = law(new Chapter(null, 0), provision("§ 7-20", null,
+                new Unit("1"), new Unit("2"), new Unit("3"), new Unit("4"), new Unit("5"),
+                new Unit("6"), new Unit("7"), new Unit("8"), new Unit("9"), new Unit("10")));
+        Consolidated result = change(original, "! § 7-20 nytt femte ledd skal lyde:", "Ved utlegg i aksjer",
+                "! § 7-20 nåværende niende ledd blir nytt tiende ledd og skal lyde:", "Ved utlegg i andre formuesgoder",
+                "! § 7-20 nåværende femte til tiende ledd blir nye sjette til ellevte ledd.");
+        assertLedd(result, "§ 7-20", "1", "2", "3", "4", "Ved utlegg i aksjer", "5", "6", "7", "8",
+                "Ved utlegg i andre formuesgoder", "10");
+        assertNotApplied(result);
+    }
 }
