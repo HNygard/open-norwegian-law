@@ -81,6 +81,7 @@ public class AnnouncementReader {
             "(?iu)kap(?:ittel|itel|[.]?)\\s+(?:[0-9]+[a-zæøå]?|[ivxlc]+)[.]?\\s+.+");
     private static final Pattern SAYS_SOMETHING = pattern("(?<!\\w)(?:gjelder|gjeld|får|kommer|kjem|skal|kan|er)(?!\\w)");
     private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+\\b");
+    private static final Pattern NAMED_PART = Pattern.compile("^[IVXL]+\\b\\W*\\w");
     private static final Pattern ENDS_OWN_PROVISION = Pattern.compile("[IVXL]*\\.?|(?i:rettelser?)\\b.*");
 
     private static final Pattern IN_FORCE = pattern("\\b(?:tre[r]?|sett?es|tek|tar|ta)\\b.{0,60}?\\b(?:i\\s+kraft|til\\s+å\\s+gjelde?)"
@@ -163,7 +164,7 @@ public class AnnouncementReader {
         List<Block> blocks = page.blocks(AnnouncementReader::changesLaw);
         for (int i = 0; i < blocks.size(); i++) {
             int end = reader.inlineChapter(blocks, i);
-            if (end == i) reader.readBlock(blocks.get(i));
+            if (end == i) reader.readBlock(blocks.get(i), nextIsQuotedProvision(blocks, i));
             i = end;
         }
         reader.close();
@@ -331,10 +332,19 @@ public class AnnouncementReader {
         return at;
     }
 
-    private void readBlock(Block block) {
+    /** After "II. Fond" in a quoted chapter. After "II" in the act comes a line that says what is changed. */
+    private static boolean nextIsQuotedProvision(List<Block> blocks, int at) {
+        int next = at + 1;
+        while (next < blocks.size() && (blocks.get(next).type == Block.Type.PART || blocks.get(next).type == Block.Type.HEADING)) {
+            next++;
+        }
+        return next < blocks.size() && blocks.get(next).type == Block.Type.PROVISION;
+    }
+
+    private void readBlock(Block block, boolean beforeProvision) {
         switch (block.type) {
             case PART:
-                readPart(block.name);
+                readPart(block.name, beforeProvision);
                 break;
             case OWN_PROVISION:
                 close();
@@ -350,7 +360,7 @@ public class AnnouncementReader {
     }
 
     /** A part ends the one before, unless it is a heading inside a chapter that is quoted. */
-    private void readPart(String name) {
+    private void readPart(String name, boolean beforeProvision) {
         if (awaitsText() && open.operations.size() == 1 && CHAPTER_HEADING.matcher(name).matches()) {
             Operation operation = open.operations.get(0);
             List<Place> place = operation.place;
@@ -362,7 +372,8 @@ public class AnnouncementReader {
                 return;
             }
         }
-        if (takesText() && !PART_NUMBER.matcher(name).find() && open.isAbout(Kind.KAPITTEL, Kind.AVSNITT)) {
+        boolean insideChapter = !PART_NUMBER.matcher(name).find() || beforeProvision && NAMED_PART.matcher(name).find();
+        if (takesText() && insideChapter && open.isAbout(Kind.KAPITTEL, Kind.AVSNITT)) {
             open.blocks.add(Block.heading(new Unit(name)));
             return;
         }

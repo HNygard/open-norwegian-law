@@ -466,6 +466,17 @@ public class AnnouncementReaderTest {
         assertUnknown(a, "LOV-1992-06-26-86: " + next + " (not understood)");
     }
 
+    /** Chapter 19 of finansforetaksloven in LOV-2018-03-23-2. */
+    @Test
+    void numberedHeadingsInsideTheTextOfAChapter() {
+        Announcement a = changes("! Kapittel 2 skal lyde:", "# Kapittel 2. Garanti", "# I. Innskudd", "§ 2-1 En", "x", "# II. Fond", "§ 2-2 To", "y",
+                "! § 5 oppheves.", "# II. Ikrafttredelse", "! Loven trer i kraft straks.");
+        assertAmendments(a, "LOV-1990-02-01-7: replace kapittel 2", "LOV-1990-02-01-7: repeal § 5");
+        assertEquals(Arrays.asList("Kapittel 2. Garanti", "I. Innskudd", "II. Fond"), a.amendments.get(0).blocks.stream()
+                .filter(b -> b.type == Block.Type.HEADING).map(Block::text).collect(Collectors.toList()));
+        assertEquals(1, a.inForce.size());
+    }
+
     @Test
     void chapterIntroducedByItsOwnHeading() {
         String start = "<div id='documentMeta'><h1>Lov om endringer</h1></div><div id='documentBody'>"
