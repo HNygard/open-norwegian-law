@@ -212,7 +212,10 @@ Folkeregistermyndigheten kan sammenstille innhentede personopplysninger når det
 Folkeregistermyndighetene kan treffe avgjørelser som utelukkende er basert på automatisert behandling. Behandlingen må sikre partens krav til forsvarlig saksbehandling og være forenlig med retten til vern av personopplysninger. Avgjørelsen kan ikke bygge på skjønnsmessige vilkår i lov eller forskrift, med mindre avgjørelsen er utvilsom. Den registrerte har rett til manuell overprøving av avgjørelsen.
 Folkeregistermyndigheten kan benytte særlige kategorier av personopplysninger som nevnt i personvernforordningen artikkel 9 og 10, ved sammenstilling, profilering og automatiserte avgjørelser.
 Departementet kan gi forskrift om sammenstilling, profilering og automatiserte avgjørelser, blant annet om formålet med behandlingen, hvilke personopplysninger som kan behandles og hvem det kan behandles personopplysninger om.
-Nåværende § 9-4 blir ny § 9-5.
+
+§ 9-5. Bruk av personopplysninger ved utvikling og testing av IT-systemer
+Folkeregistermyndigheten kan behandle innhentede personopplysninger for å utvikle og teste IT-systemer dersom det vil være umulig eller uforholdsmessig vanskelig å oppnå formålet ved å bruke anonyme eller fiktive opplysninger.
+Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
 
 Kapittel 10 Utlevering av opplysninger fra registeret
 

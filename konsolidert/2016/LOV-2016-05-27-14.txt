@@ -8,7 +8,7 @@ Endringslover: LOV-2016-12-09-88, LOV-2016-12-20-120, LOV-2017-05-11-26, LOV-201
 
 Lov om skatteforvaltning (skatteforvaltningsloven)
 
-IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 82 endringer er ikke satt inn:
   LOV-2016-12-09-88: § 10-5 annet ledd bokstav h og ny bokstav i skal lyde: (not understood)
   LOV-2016-12-20-120: § 7-10 bokstav e og ny bokstav f skal lyde: (several § 7-10)
   LOV-2016-12-20-120: § 7-10 bokstav e og ny bokstav f skal lyde: (several § 7-10)
@@ -54,7 +54,6 @@ IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
   LOV-2019-06-14-21: 11. I lov 27. mai 2016 nr. 14 om skatteforvaltning skal § 3-3 bokstav k lyde: (§ 3-3 has 0 lists)
   LOV-2019-06-21-38: § 7-10 fyrste ledd bokstav g skal lyde: (an earlier change of § 7-10 was left out)
   LOV-2019-06-21-38: § 12-1 tredje ledd bokstav a skal lyde: (several § 12-1)
-  LOV-2020-12-18-149: § 10-3 skal lyde: (1 places, no text)
   LOV-2020-12-21-171: § 7-10 første ledd bokstav g og ny bokstav h skal lyde: (an earlier change of § 7-10 was left out)
   LOV-2020-12-21-171: § 7-10 første ledd bokstav g og ny bokstav h skal lyde: (an earlier change of § 7-10 was left out)
   LOV-2021-12-22-158: § 7-10 første ledd bokstav h skal lyde: (an earlier change of § 7-10 was left out)
@@ -63,7 +62,6 @@ IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
   LOV-2022-03-11-8: § 10-5 annet ledd bokstav a skal lyde: (an earlier change of § 10-5 was left out)
   LOV-2023-12-20-105: Nåværende § 14-12 blir § 14-13, og nåværende § 14-13 blir ny § 14-14. (not understood)
   LOV-2024-01-12-7: § 1-1 ny bokstav l skal lyde: (an earlier change of § 1-1 was left out)
-  LOV-2024-06-21-46: 10. I lov 27. mai 2016 nr. 14 om skatteforvaltning skal § 3-9 lyde: (1 places, no text)
   LOV-2024-12-20-89: § 7-10 første ledd bokstav h og ny bokstav i skal lyde: (not understood)
   LOV-2025-04-25-12: § 2-10 første ledd bokstav c skal lyde: (an earlier change of § 2-10 was left out)
   LOV-2025-04-25-12: § 14-1 tredje ledd skal lyde: (several § 14-1)
@@ -259,9 +257,14 @@ Taushetsplikten etter § 3-1 er ikke til hinder for at
 § 3-8. Opplysninger til bruk for forskning
 Skattedirektoratet kan uten hinder av taushetsplikt etter § 3-1 godkjenne at opplysninger gis til forskningsformål i samsvar med forvaltningsloven § 13 d.
 
-§ 3-9. Utlevering av opplysninger til Tilsynsrådet for advokatvirksomhet
-Taushetsplikten etter § 3-1 er ikke til hinder for at opplysninger gis til Tilsynsrådet for advokatvirksomhet til bruk for tilsynsformål.
-[usikker: LOV-2024-06-21-46]
+§ 3-9. Utlevering av opplysninger til Advokattilsynet
+Taushetsplikten etter § 3-1 er ikke til hinder for at opplysninger gis til Advokattilsynet til bruk for tilsynsformål.
+
+§ 3-10. Utlevering av opplysninger til avdødes ektefelle, samboer og arving
+Taushetsplikten etter § 3-1 er ikke til hinder for at opplysninger gis til avdødes ektefelle, samboer og arving, jf. arveloven § 2 første og tredje ledd, når vedkommende kan vise til et saklig behov for innsyn, eller til den som har fullmakt som nevnt i arveloven § 92 første til tredje ledd. Når skifteformen er valgt, er det den eller de som representerer boet, jf. arveloven §§ 118 og 134, som har rett til innsyn.
+
+§ 3-11. Overført taushetsplikt
+Hvis opplysninger gis i tilfeller som nevnt i §§ 3-2, 3-3, 3-5, 3-6, 3-8 eller 3-9 til noen som ikke selv har taushetsplikt etter annen lov, eller til Finansdepartementet, gjelder taushetsplikten etter § 3-1 tilsvarende for den som får opplysningene. Den som gir opplysningene, skal samtidig gjøre oppmerksom på dette. Opplysningene kan likevel brukes til det formålet som begrunnet at de ble gitt.
 
 Kapittel 4 Habilitet
 
@@ -579,6 +582,39 @@ Opplysnings- og dokumentasjonsplikten etter første til fjerde ledd gjelder tils
 Stat, fylkeskommune og kommune regnes ikke som innretning etter denne paragrafen. Selskaper og innretninger har likevel opplysnings- og dokumentasjonsplikt etter første til fjerde ledd for transaksjoner og mellomværender med en fylkeskommune eller kommune som, direkte eller indirekte, eier eller kontrollerer selskapet eller innretningen med minst 50 prosent.
 [usikker: LOV-2017-06-21-86, LOV-2026-12-18-85]
 
+§ 8-12. Melding om flernasjonale konserns fordeling av inntekt, skatt mv.
+Morselskap som er hjemmehørende i Norge og har foretak i utlandet, skal levere melding for hvert regnskapsår med opplysninger om fordelingen av inntekt og skatt i de landene konsernet har foretak. Meldingen skal også inneholde en beskrivelse av konsernets økonomiske aktivitet i hvert enkelt land, samt opplysninger om hvert foretak i konsernet og den økonomiske aktiviteten foretakene driver.
+Opplysningsplikten etter første ledd gjelder tilsvarende for andre foretak i Norge enn morselskap som er hjemmehørende i Norge, dersom
+  a) det utenlandske morselskapet ikke har plikt til å levere melding i landet der det er hjemmehørende,
+  b) landet der morselskapet er hjemmehørende har inngått en folkerettslig overenskomst med Norge som gir grunnlag for utveksling av opplysninger, men ikke har en avtale om automatisk utveksling av meldinger med virkning ved utløpet av det året det skal leveres melding etter første ledd, eller
+  c) skattemyndighetene har varslet foretaket i Norge om at landet der morselskapet er hjemmehørende, ikke overholder avtale som nevnt i bokstav b eller av andre grunner ikke sender meldinger til Norge.
+Foretak som er hjemmehørende i Norge og som inngår i et konsern der ett eller flere foretak har plikt til å levere melding etter første og annet ledd, skal opplyse skattemyndighetene om hvilket foretak i konsernet som skal levere melding, og i hvilket land dette foretaket er hjemmehørende.
+Opplysningsplikten etter første, annet og tredje ledd gjelder ikke dersom konsernet hadde en samlet inntekt under 6 500 000 000 kroner i året før regnskapsåret.
+Meldingen skal utarbeides på engelsk.
+Skattemyndighetene kan bare utlevere meldingen til andre etter reglene i § 3-3 og til utenlandske myndigheter etter folkerettslig avtale.
+
+§ 8-13. Melding om registrering for merverdiavgift og særavgifter
+Den som skal registreres for merverdiavgift eller særavgifter, skal levere melding om registrering med opplysninger om virksomheten, dokumentasjon for at vilkårene for registrering er oppfylt og andre opplysninger som har betydning for registreringen.
+Den som er registrert for merverdiavgift eller særavgifter, skal levere melding med opplysninger om og dokumentasjon for endringer i tidligere gitte opplysninger, eller at virksomheten ikke lenger oppfyller vilkårene for å være registrert, og andre opplysninger med betydning for registreringen.
+Den som er utpekt etter regler i eller i medhold av konkursloven §§ 79 og 138, skal levere melding om åpning og avslutning av behandlingen av konkursboet til en registrert skattepliktig.
+Tingretten skal levere melding om åpning og avslutning av bobehandlingen ved offentlig skifte av dødsboet til en registrert skattepliktig hvor avdødes gjeld ikke er overtatt.
+
+§ 8-14. Skattemelding og melding for suppleringsskatt
+Skattepliktig som skal svare skatt etter suppleringsskatteloven skal levere skattemelding med opplysninger om beregning av skatten og andre opplysninger som har betydning for fastsetting av denne etter § 9-1 første ledd og § 9-2 første ledd.
+Konsernenheter som er lokalisert i Norge som er omfattet av suppleringsskatteloven, skal levere melding med opplysninger om og beregning av suppleringsskatt. Meldingen kan blant annet inneholde informasjon om samtlige enheter i konsernet og opplysninger som er nødvendige for å beregne suppleringsskatt i andre jurisdiksjoner. Meldingen skal utarbeides på engelsk.
+Plikten etter annet ledd gjelder ikke hvis opplysningene er gitt av øverste morselskap i konsernet, eller en rapporterende konsernenhet, og det er lokalisert i en jurisdiksjon Norge har informasjonsutvekslingsavtale med for den aktuelle skattleggingsperioden.
+Konsernenheter i Norge skal gi notifikasjon om hvilken konsernenhet som skal gi opplysningene som nevnt i tredje ledd, og i hvilken jurisdiksjon enheten er lokalisert. Denne opplysningsplikten gjelder ikke hvis notifikasjon er gitt av annen norsk konsernenhet, dersom det i notifikasjonen også opplyses om hvilke konsernenheter det gis notifikasjon på vegne av.
+
+§ 8-15. Levering av skattemelding mv.
+Myndig person skal levere meldinger etter dette kapitlet selv eller ved fullmektig.
+For skattepliktig som er mindreårig, eller som er satt under vergemål, skal vergen levere skattemelding når vergens mandat omfatter levering av slik melding. Dette gjelder ikke barn som etter skatteloven § 2-14 er selvstendig skattepliktig, og som fastsetter skattegrunnlaget selv.
+For selskap og innretning skal meldinger etter dette kapitlet leveres av den som etter alminnelige selskapsrettslige regler kan forplikte selskapet, eller andre som er registrert hos skattemyndighetene med signaturfullmakt.
+For bo skal skattemelding leveres av skifteforvalteren, bostyreren, testamentfullbyrderen eller de selvskiftende arvinger.
+
+§ 8-16. Forskrifter mv.
+Departementet kan gi forskrift om skattleggingsperioder, hvordan opplysninger skal gis, signatur, leveringsfrist og leveringssted, bekreftelse av opplysninger fra revisor, samt om fritak fra å levere melding etter dette kapitlet.
+Departementet kan utforme meldinger som skal brukes ved levering av opplysninger etter dette kapitlet.
+
 Kapittel 9 Fastsetting
 
 § 9-1. Fastsetting av skattegrunnlaget
@@ -649,8 +685,7 @@ I den utstrekning opplysningene ikke knytter seg til deres næringsvirksomhet, p
 Skattemyndighetene kan kreve at tredjepart dokumenterer opplysningene ved for eksempel å gi innsyn i, legge fram, sammenstille, utlevere eller sende inn regnskapsmateriale med bilag, kontrakter, korrespondanse, styreprotokoller, elektroniske programmer og programsystemer.
 
 § 10-3. Kontrollopplysninger ved skifte av dødsbo
-Utstedes det proklama ved skifte av dødsbo, plikter loddeier, tingrettsdommer, testamentsfullbyrder og andre som yter hjelp ved skifteoppgjøret, etter krav fra skattemyndighetene å gi opplysninger som er nødvendige for å avgjøre om boet skylder skatt.
-[usikker: LOV-2020-12-18-149]
+Utstedes det proklama ved skifte av dødsbo, plikter arving, tingrettsdommer, testamentsfullbyrder og andre som yter hjelp ved skifteoppgjøret, etter krav fra skattemyndighetene å gi opplysninger som er nødvendige for å avgjøre om boet skylder skatt.
 
 § 10-4. Kontroll hos den opplysningspliktige
 Skattemyndighetene kan foreta kontroll hos den som plikter å gi opplysninger etter denne loven. De opplysningspliktige plikter likevel ikke å gi adgang til kontroll i deres private hjem, med mindre næringsvirksomhet utøves fra den næringsdrivendes private hjem.
@@ -1554,6 +1589,16 @@ Dersom skattyter for noen del mottar utbytte i naturalytelser, skal selskapet gj
 Departementet kan i forskrift gi nærmere regler til utfylling av denne paragrafen, herunder om når selskapet kan foreta trekk med en lavere sats enn det som følger av Stortingets skattevedtak.
 Overskriften til § 5-13 skal lyde:
 
+§ 5-11. Sammenstilling, profilering og automatiserte avgjørelser
+Skattemyndighetene kan sammenstille innhentede personopplysninger når det er nødvendig for deres arbeid med fastsetting av skatt, herunder til kontroll-, veilednings-, analyse- og statistikkformål. Skattemyndighetene kan benytte innhentede personopplysninger til profilering til samme formål, når profileringen er nødvendig for å målrette tiltak som fremmer etterlevelse av loven. Graden av personidentifikasjon skal ikke være større enn det som er nødvendig for formålet.
+Skattemyndighetene kan treffe avgjørelser som utelukkende er basert på automatisert behandling. Behandlingen må sikre partens krav til forsvarlig saksbehandling og være forenlig med retten til vern av personopplysninger. Avgjørelsen kan ikke bygge på skjønnsmessige vilkår i lov eller forskrift, med mindre avgjørelsen er utvilsom. Den registrerte har rett til manuell overprøving av avgjørelsen.
+Skattemyndighetene kan benytte særlige kategorier av personopplysninger som nevnt i personvernforordningen artikkel 9 og 10, ved sammenstilling, profilering og automatiserte avgjørelser.
+Departementet kan gi forskrift om sammenstilling, profilering og automatiserte avgjørelser, blant annet om formålet med behandlingen, hvilke personopplysninger som kan behandles og hvem det kan behandles personopplysninger om.
+
+§ 5-12. Bruk av personopplysninger ved utvikling og testing av IT-systemer
+Skattemyndighetene kan behandle innhentede personopplysninger for å utvikle og teste IT-systemer dersom det vil være umulig eller uforholdsmessig vanskelig å oppnå formålet ved å bruke anonyme eller fiktive opplysninger.
+Departementet kan i forskrift gi nærmere regler om behandling etter første ledd.
+
 § 5-13. Kontroll av arbeidsgivere og andre trekkpliktige
 § 5-13 første ledd første punktum skal lyde:
 Skatteoppkreveren skal føre kontroll med at arbeidsgivere og andre som etter denne loven har plikt til å foreta trekk, leverer opplysninger og foretar forskuddstrekk, skattetrekk og utleggstrekk i samsvar med reglene og de pålegg som er gitt.
@@ -1654,6 +1699,16 @@ Personlige skattytere kan i tilfeller som nevnt i første ledd, kreve at skatteb
 Ved fastsetting av skatt for deltaker i selskap som nevnt i skatteloven § 2-2 annet ledd bokstavene a til e, er selskapet ansvarlig for formues- og inntektsskatt og trygdeavgift som ikke kan innkreves hos deltakeren. Fastsettes det for deltaker skatt også av formue og inntekt utenfor selskapet, omfatter ansvaret bare en så stor del av skatte- og avgiftskravet som etter en forholdsmessig fordeling faller på formue i og inntekt fra selskapet.
 § 16-12 skal lyde:
 
+§ 10-15. Bevissikring
+Når det er rimelig grunn til å anta at det foreligger overtredelse av § 14-3, kan skattemyndighetene kreve adgang til lokaler, eiendommer, transportmidler og andre oppbevaringssteder for å søke etter bevis. Skattemyndighetene kan kreve adgang til bolig og hos tredjepart når det er særlig grunn til å anta at bevis oppbevares der.
+Bevissikring kan bare foretas når det er tilstrekkelig grunn til det. Bevissikring kan ikke foretas når det etter sakens art og forholdene ellers ville være et uforholdsmessig inngrep.
+Skattemyndighetene kan forsegle forretningslokaler, bøker, forretningspapirer eller elektroniske lagringsmedier så lenge undersøkelsen varer og dette anses nødvendig. Skattemyndighetene kan ta med ting, herunder kopi av dokumenter og annen informasjon og elektronisk lagret informasjon, som kan ha betydning som bevis for nærmere undersøkelse. Originale dokumenter kan tas med når originalen i seg selv antas å ha særskilt bevisverdi, når bevisverdien vil reduseres ved kopiering, eller når dokumentet antas å være et særlig sentralt bevis for lovovertredelse. Når skattemyndighetene tar med originaldokumenter etter denne bestemmelsen, skal de kontrollerte få kopi av dokumentene, så fremt det kan skje uten skade eller fare for kontrollen.
+Begjæringer om adgang til bevissikring fremsettes av skattemyndighetene for tingretten på det stedet hvor det mest praktisk kan skje.
+Retten treffer avgjørelsen ved beslutning før bevissikring settes i verk. Rettens beslutning skal angi hvor bevissikringen skal gjennomføres, og hvilken type overtredelse som antas å foreligge. Dersom det er fare for bevisforspillelse, kan beslutningen treffes uten at den som avgjørelsen rammer, gis adgang til å uttale seg. En anke over en beslutning om bevissikring har ikke oppsettende virkning. Straffeprosessloven §§ 200, 201 første ledd, 204, 205 tredje ledd, 207, 208, 209, 213 og kapittel 26 gis tilsvarende anvendelse.
+Skattemyndighetene kan kreve bistand av politiet til å iverksette en beslutning om bevissikring. Ved bevissikring i bolig skal skattemyndighetene ha bistand fra politiet.
+Dersom det ikke er tid til å avvente rettens beslutning, kan skattemyndighetene kreve at politiet avstenger områder der bevisene kan være, inntil rettens beslutning foreligger.
+Departementet kan gi forskrift om gjennomføring av bevissikring.
+
 § 16-12. Fullmektigers ansvar
 Fullmektig for personer bosatt i utlandet eller for utenlandsk selskap eller innretning hjemmehørende i utlandet, er ansvarlig for fastsatt formues- og inntektsskatt og trygdeavgift av fullmaktsgiverens virksomhet i Norge.
 § 16-13 første ledd første punktum skal lyde:
@@ -1730,62 +1785,6 @@ Justeringsbeløpet skal tas med i skattemeldingen som en økning eller reduksjon
 § 11-1 første ledd første punktum skal lyde:
 Avgiftssubjektet skal beregne og betale merverdiavgift av merverdiavgiftspliktig omsetning, uttak og innførsel av varer, jf. skatteforvaltningsloven §§ 9-1 og 9-2.
 § 11-5 skal lyde:
-
-§ 3-10. Utlevering av opplysninger til avdødes ektefelle, samboer og arving
-Taushetsplikten etter § 3-1 er ikke til hinder for at opplysninger gis til avdødes ektefelle, samboer og arving, jf. arveloven § 2 første og tredje ledd, når vedkommende kan vise til et saklig behov for innsyn, eller til den som har fullmakt som nevnt i arveloven § 92 første til tredje ledd. Når skifteformen er valgt, er det den eller de som representerer boet, jf. arveloven §§ 118 og 134, som har rett til innsyn.
-
-§ 3-11. Overført taushetsplikt
-Hvis opplysninger gis i tilfeller som nevnt i §§ 3-2, 3-3, 3-5, 3-6, 3-8 eller 3-9 til noen som ikke selv har taushetsplikt etter annen lov, eller til Finansdepartementet, gjelder taushetsplikten etter § 3-1 tilsvarende for den som får opplysningene. Den som gir opplysningene, skal samtidig gjøre oppmerksom på dette. Opplysningene kan likevel brukes til det formålet som begrunnet at de ble gitt.
-
-§ 5-11. Sammenstilling, profilering og automatiserte avgjørelser
-Skattemyndighetene kan sammenstille innhentede personopplysninger når det er nødvendig for deres arbeid med fastsetting av skatt, herunder til kontroll-, veilednings-, analyse- og statistikkformål. Skattemyndighetene kan benytte innhentede personopplysninger til profilering til samme formål, når profileringen er nødvendig for å målrette tiltak som fremmer etterlevelse av loven. Graden av personidentifikasjon skal ikke være større enn det som er nødvendig for formålet.
-Skattemyndighetene kan treffe avgjørelser som utelukkende er basert på automatisert behandling. Behandlingen må sikre partens krav til forsvarlig saksbehandling og være forenlig med retten til vern av personopplysninger. Avgjørelsen kan ikke bygge på skjønnsmessige vilkår i lov eller forskrift, med mindre avgjørelsen er utvilsom. Den registrerte har rett til manuell overprøving av avgjørelsen.
-Skattemyndighetene kan benytte særlige kategorier av personopplysninger som nevnt i personvernforordningen artikkel 9 og 10, ved sammenstilling, profilering og automatiserte avgjørelser.
-Departementet kan gi forskrift om sammenstilling, profilering og automatiserte avgjørelser, blant annet om formålet med behandlingen, hvilke personopplysninger som kan behandles og hvem det kan behandles personopplysninger om.
-Nåværende § 5-11 blir ny § 5-12.
-
-§ 8-12. Melding om flernasjonale konserns fordeling av inntekt, skatt mv.
-Morselskap som er hjemmehørende i Norge og har foretak i utlandet, skal levere melding for hvert regnskapsår med opplysninger om fordelingen av inntekt og skatt i de landene konsernet har foretak. Meldingen skal også inneholde en beskrivelse av konsernets økonomiske aktivitet i hvert enkelt land, samt opplysninger om hvert foretak i konsernet og den økonomiske aktiviteten foretakene driver.
-Opplysningsplikten etter første ledd gjelder tilsvarende for andre foretak i Norge enn morselskap som er hjemmehørende i Norge, dersom
-  a) det utenlandske morselskapet ikke har plikt til å levere melding i landet der det er hjemmehørende,
-  b) landet der morselskapet er hjemmehørende har inngått en folkerettslig overenskomst med Norge som gir grunnlag for utveksling av opplysninger, men ikke har en avtale om automatisk utveksling av meldinger med virkning ved utløpet av det året det skal leveres melding etter første ledd, eller
-  c) skattemyndighetene har varslet foretaket i Norge om at landet der morselskapet er hjemmehørende, ikke overholder avtale som nevnt i bokstav b eller av andre grunner ikke sender meldinger til Norge.
-Foretak som er hjemmehørende i Norge og som inngår i et konsern der ett eller flere foretak har plikt til å levere melding etter første og annet ledd, skal opplyse skattemyndighetene om hvilket foretak i konsernet som skal levere melding, og i hvilket land dette foretaket er hjemmehørende.
-Opplysningsplikten etter første, annet og tredje ledd gjelder ikke dersom konsernet hadde en samlet inntekt under 6 500 000 000 kroner i året før regnskapsåret.
-Meldingen skal utarbeides på engelsk.
-Skattemyndighetene kan bare utlevere meldingen til andre etter reglene i § 3-3 og til utenlandske myndigheter etter folkerettslig avtale.
-
-§ 8-13. Melding om registrering for merverdiavgift og særavgifter
-Den som skal registreres for merverdiavgift eller særavgifter, skal levere melding om registrering med opplysninger om virksomheten, dokumentasjon for at vilkårene for registrering er oppfylt og andre opplysninger som har betydning for registreringen.
-Den som er registrert for merverdiavgift eller særavgifter, skal levere melding med opplysninger om og dokumentasjon for endringer i tidligere gitte opplysninger, eller at virksomheten ikke lenger oppfyller vilkårene for å være registrert, og andre opplysninger med betydning for registreringen.
-Den som er utpekt etter regler i eller i medhold av konkursloven §§ 79 og 138, skal levere melding om åpning og avslutning av behandlingen av konkursboet til en registrert skattepliktig.
-Tingretten skal levere melding om åpning og avslutning av bobehandlingen ved offentlig skifte av dødsboet til en registrert skattepliktig hvor avdødes gjeld ikke er overtatt.
-
-§ 8-14. Skattemelding og melding for suppleringsskatt
-Skattepliktig som skal svare skatt etter suppleringsskatteloven skal levere skattemelding med opplysninger om beregning av skatten og andre opplysninger som har betydning for fastsetting av denne etter § 9-1 første ledd og § 9-2 første ledd.
-Konsernenheter som er lokalisert i Norge som er omfattet av suppleringsskatteloven, skal levere melding med opplysninger om og beregning av suppleringsskatt. Meldingen kan blant annet inneholde informasjon om samtlige enheter i konsernet og opplysninger som er nødvendige for å beregne suppleringsskatt i andre jurisdiksjoner. Meldingen skal utarbeides på engelsk.
-Plikten etter annet ledd gjelder ikke hvis opplysningene er gitt av øverste morselskap i konsernet, eller en rapporterende konsernenhet, og det er lokalisert i en jurisdiksjon Norge har informasjonsutvekslingsavtale med for den aktuelle skattleggingsperioden.
-Konsernenheter i Norge skal gi notifikasjon om hvilken konsernenhet som skal gi opplysningene som nevnt i tredje ledd, og i hvilken jurisdiksjon enheten er lokalisert. Denne opplysningsplikten gjelder ikke hvis notifikasjon er gitt av annen norsk konsernenhet, dersom det i notifikasjonen også opplyses om hvilke konsernenheter det gis notifikasjon på vegne av.
-
-§ 8-15. Levering av skattemelding mv.
-Myndig person skal levere meldinger etter dette kapitlet selv eller ved fullmektig.
-For skattepliktig som er mindreårig, eller som er satt under vergemål, skal vergen levere skattemelding når vergens mandat omfatter levering av slik melding. Dette gjelder ikke barn som etter skatteloven § 2-14 er selvstendig skattepliktig, og som fastsetter skattegrunnlaget selv.
-For selskap og innretning skal meldinger etter dette kapitlet leveres av den som etter alminnelige selskapsrettslige regler kan forplikte selskapet, eller andre som er registrert hos skattemyndighetene med signaturfullmakt.
-For bo skal skattemelding leveres av skifteforvalteren, bostyreren, testamentfullbyrderen eller de selvskiftende arvinger.
-
-§ 8-16. Forskrifter mv.
-Departementet kan gi forskrift om skattleggingsperioder, hvordan opplysninger skal gis, signatur, leveringsfrist og leveringssted, bekreftelse av opplysninger fra revisor, samt om fritak fra å levere melding etter dette kapitlet.
-Departementet kan utforme meldinger som skal brukes ved levering av opplysninger etter dette kapitlet.
-
-§ 10-15. Bevissikring
-Når det er rimelig grunn til å anta at det foreligger overtredelse av § 14-3, kan skattemyndighetene kreve adgang til lokaler, eiendommer, transportmidler og andre oppbevaringssteder for å søke etter bevis. Skattemyndighetene kan kreve adgang til bolig og hos tredjepart når det er særlig grunn til å anta at bevis oppbevares der.
-Bevissikring kan bare foretas når det er tilstrekkelig grunn til det. Bevissikring kan ikke foretas når det etter sakens art og forholdene ellers ville være et uforholdsmessig inngrep.
-Skattemyndighetene kan forsegle forretningslokaler, bøker, forretningspapirer eller elektroniske lagringsmedier så lenge undersøkelsen varer og dette anses nødvendig. Skattemyndighetene kan ta med ting, herunder kopi av dokumenter og annen informasjon og elektronisk lagret informasjon, som kan ha betydning som bevis for nærmere undersøkelse. Originale dokumenter kan tas med når originalen i seg selv antas å ha særskilt bevisverdi, når bevisverdien vil reduseres ved kopiering, eller når dokumentet antas å være et særlig sentralt bevis for lovovertredelse. Når skattemyndighetene tar med originaldokumenter etter denne bestemmelsen, skal de kontrollerte få kopi av dokumentene, så fremt det kan skje uten skade eller fare for kontrollen.
-Begjæringer om adgang til bevissikring fremsettes av skattemyndighetene for tingretten på det stedet hvor det mest praktisk kan skje.
-Retten treffer avgjørelsen ved beslutning før bevissikring settes i verk. Rettens beslutning skal angi hvor bevissikringen skal gjennomføres, og hvilken type overtredelse som antas å foreligge. Dersom det er fare for bevisforspillelse, kan beslutningen treffes uten at den som avgjørelsen rammer, gis adgang til å uttale seg. En anke over en beslutning om bevissikring har ikke oppsettende virkning. Straffeprosessloven §§ 200, 201 første ledd, 204, 205 tredje ledd, 207, 208, 209, 213 og kapittel 26 gis tilsvarende anvendelse.
-Skattemyndighetene kan kreve bistand av politiet til å iverksette en beslutning om bevissikring. Ved bevissikring i bolig skal skattemyndighetene ha bistand fra politiet.
-Dersom det ikke er tid til å avvente rettens beslutning, kan skattemyndighetene kreve at politiet avstenger områder der bevisene kan være, inntil rettens beslutning foreligger.
-Departementet kan gi forskrift om gjennomføring av bevissikring.
 
 § 11-5. Utbetaling av inngående merverdiavgift
 Dersom inngående merverdiavgift overstiger utgående merverdiavgift i en termin, skal overskytende inngående merverdiavgift utbetales. Skattemeldinger må være levert for tidligere terminer.

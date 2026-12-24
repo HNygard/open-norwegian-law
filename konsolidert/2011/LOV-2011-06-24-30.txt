@@ -8,7 +8,7 @@ Endringslover: LOV-2012-06-22-46, LOV-2013-04-05-12, LOV-2013-06-07-29, LOV-2013
 
 Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)
 
-IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
   LOV-2016-05-20-10: § 12-4 fjerde ledd skal lyde: (1 places, 2 texts)
   LOV-2017-06-02-34: § 3-2 første ledd nr. 6 og andre ledd skal lyde: (several kinds of places)
   LOV-2017-06-16-55: § 1-1 nr. 5 skal lyde: (several § 1-1)
@@ -25,7 +25,6 @@ IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
   LOV-2019-06-21-45: Lov om endringar i helse- og omsorgstenestelova (dagaktivitetstilbod til heimebuande personar med demens) (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-06-11-78: § 7-3 første ledd andre punktum skal lyde: (several § 7-3)
-  LOV-2021-06-18-97: § 10-5 skal lyde: (1 places, no text)
   LOV-2022-11-25-86: Ny § 1-3 skal lyde: (there is a § 1-3 already)
   LOV-2022-12-20-121: Lov om kommunenes ansvar på det boligsosiale feltet (listed as changed, but no change was read)
   LOV-2023-06-02-17: Lov om endringer i lov om midlertidige endringer i lovverket som følge av ankomst av fordrevne fra Ukraina (videreføring mv.) (listed as changed, but no change was read)
@@ -189,6 +188,15 @@ Kongen i statsråd kan i forskrift gi nærmere bestemmelser om kommunens plikt e
 § 4-2. Kvalitetsforbedring og pasient- og brukersikkerhet
 Enhver som yter helse- og omsorgstjeneste etter loven her skal sørge for at virksomheten arbeider systematisk for kvalitetsforbedring og pasient- og brukersikkerhet.
 Departementet kan i forskrift gi nærmere bestemmelser om plikten etter første ledd, herunder krav til politisk behandling av kvalitetskrav i kommunestyret eller annet folkevalgt organ.
+
+§ 4-2 a. Om informasjon
+Kommunen skal sørge for at det gis slik informasjon som pasient og bruker har rett til å motta etter pasient- og brukerrettighetsloven § 3-2. Tilsvarende gjelder for informasjon til pasientens og brukerens nærmeste pårørende etter pasient- og brukerrettighetsloven § 3-3 tredje ledd.
+Kommunen eller andre som yter tjenester etter loven her, har plikt til å besvare henvendelser om kvalitet og pasientsikkerhet fra pasienter og brukere, eller den som opptrer på vegne av pasienten eller brukeren. Bestemmelsen gjelder også henvendelser om kvalitet og pasientsikkerhet fra nærmeste pårørende til en avdød pasient eller bruker eller fra nærmeste pårørende til en pasient eller bruker over 18 år som mangler beslutningskompetanse etter pasient- og brukerrettighetsloven § 4-3 annet ledd.
+Henvendelser om kvalitet og pasientsikkerhet skal besvares på egnet måte og oppfylle krav til informasjon etter pasient- og brukerrettighetsloven kapittel 3.
+Departementet kan gi forskrift om det nærmere innhold i informasjonsplikten etter første ledd.
+
+§ 4-2 b. Om medvirkning
+Kommunen eller andre som yter tjenester etter loven her, skal sørge for at pasienten eller brukeren får medvirke ved gjennomføring av helse- og omsorgstjenester etter pasient- og brukerrettighetsloven § 3-1.
 
 Kapittel 5 Særlige plikter og oppgaver
 
@@ -405,10 +413,9 @@ Ved opphold i en institusjon med sikte på behandling eller opplæring i minst t
 Samtykket skal være skriftlig og skal gis til institusjonsledelsen senest når oppholdet begynner. Slikt samtykke kan også gis ved direkte overgang fra opphold med hjemmel i §§ 10-2 og 10-3. Før den rusmiddelavhengige gir sitt samtykke, skal han eller hun gjøres kjent med eventuelle vilkår som nevnt i første og andre ledd.
 Et barn over 12 år med rusproblemer kan tas inn i institusjon på grunnlag av samtykke fra barnet selv og de som har foreldreansvaret. Har barnet fylt 16 år, er barnets samtykke tilstrekkelig.
 
-§ 10-5. Bruk av fylkesnemnda i saker etter §§ 10-2 og 10-3
-Barnevernloven §§ 7-1 til 7-8 og §§ 7-11 til 7-23 gjelder tilsvarende for saker etter §§ 10-2 og 10-3 i den utstrekning annet ikke fremgår av loven her.
-Forhandlingsmøte for saker etter §§ 10-2 og 10-3 skal holdes snarest og hvis mulig innen to uker etter at fylkesnemnda mottok saken, jf. barnevernloven § 7-14.
-[usikker: LOV-2021-06-18-97]
+§ 10-5. Bruk av barneverns- og helsenemnda i saker etter §§ 10-2 og 10-3
+Barnevernsloven §§ 14-1 til 14-7, §§ 14-9 til 14-12 og §§ 14-15 til 14-24 gjelder tilsvarende for saker etter §§ 10-2 og 10-3 i den utstrekning annet ikke fremgår av loven her.
+Forhandlingsmøte for saker etter §§ 10-2 og 10-3 skal holdes snarest og hvis mulig innen to uker etter at nemnda mottok saken, jf. barnevernsloven § 14-16.
 
 § 10-6. Innledning til sak etter §§ 10-2 og 10-3
 En sak etter §§ 10-2 og 10-3 innledes ved at kommunen utarbeider begjæring om tiltak etter vedkommende bestemmelse.
@@ -450,6 +457,9 @@ Departementet kan i forskrift gi nærmere bestemmelser om ordningens omfang og i
 Staten yter årlig rammetilskudd til delvis dekning av kommunens utgifter. Tilskuddene fordeles gjennom inntektssystemet for kommunene etter regler gitt av Kongen. Til de berørte kommuner yter dessuten staten årlig et særskilt tilskudd til fengselshelsetjenesten, jf. § 3-9.
 Folketrygden yter stønad til dekning av utgifter til helsetjenester etter de regler som er fastsatt i og i medhold av folketrygdloven.
 
+§ 11-6. Plikt til å utarbeide atskilte regnskaper mv. for tannhelsetjenester
+Departementet kan gi forskrift om krav til føring av atskilte regnskaper, krav til fordeling av inntekter og utgifter, regulering av overskudd, kontrollsystemer, informasjon og andre krav som er nødvendige for å unngå kryssubsidiering mellom tannhelsetjenester som kommunen tilbyr i områder av kommunen der det ikke foreligger annet tilstrekkelig tilbud, og tjenester som tilbys i konkurranse med private tjenesteytere.
+
 Kapittel 12 Forskjellige bestemmelser
 
 § 12-1. Taushetsplikt
@@ -467,6 +477,10 @@ Departementet kan i forskrift gi nærmere bestemmelser om innhold og gjennomfør
 Fylkesmannen skal føre tilsyn med lovligheten av kommunens oppfyllelse av plikter pålagt i kapitlene 3 til 10 og §§ 11-2, 11-3 og 11-4. Ved tiltak etter § 9-5 tredje ledd bokstavene b og c skal det også føres stedlig tilsyn. I forbindelse med tiltak etter kapittel 9 kan tilsynet gjennomføre tilsynsbesøk uten beboerens samtykke.
 Kommuneloven kapittel 30 gjelder tilsvarende for tilsynsvirksomheten etter første ledd, med unntak av § 30-4. Tilsynsmyndighetene kan gi pålegg om retting. Statens helsetilsyn kan gi pålegg om stenging etter helsetilsynsloven § 8.
 
+§ 12-3 a. Melding og rapport om alvorlige hendelser
+Virksomheter som er omfattet av loven her, skal snarest mulig og senest innen fem virkedager sende melding til statsforvalteren og Statens undersøkelseskommisjon for helse- og omsorgstjenesten om dødsfall eller svært alvorlig skade på pasient eller bruker som følge av tjenesteytelsen eller ved at en pasient eller bruker skader en annen, jf. helsetilsynsloven § 6 og lov om Statens undersøkelseskommisjon for helse- og omsorgstjenesten § 7. Meldeplikten gjelder dersom utfallet er uventet ut fra påregnelig risiko. En kopi av meldingen skal sendes til Statens helsetilsyn.
+Virksomheten skal i tillegg oversende en rapport om hendelsen til statsforvalteren innen tre måneder etter at melding er sendt. Rapporten skal blant annet inneholde en gjennomgang av hendelsen og mulige årsaker, hvilke tiltak virksomheten vil sette i verk for at lignende hendelser ikke skal skje igjen, og hvordan pasienten, brukeren, nærmeste pårørende og berørt helsepersonell er fulgt opp og involvert i forbedringsarbeidet.
+
 § 12-4. Særlige bestemmelser ved opphold i institusjon
 En institusjon skal drives slik at beboerne selv kan bestemme i personlige spørsmål og ha det samkvem med andre som de selv ønsker, så langt det er forenlig med formålet ved oppholdet og med institusjonens ansvar for driften.
 Beboerne skal gis adgang til å bevege seg både i og utenfor institusjonen med de begrensninger som institusjonen fastsetter av hensyn til behovet for trygghet og trivsel.
@@ -477,6 +491,23 @@ Kongen kan gi forskrift til utfylling av bestemmelsene i første til tredje ledd
 § 12-5. Nasjonale faglige retningslinjer, veiledere og kvalitetsindikatorer
 Helsedirektoratet skal utvikle, formidle og vedlikeholde nasjonale faglige retningslinjer og veiledere som understøtter de mål som er satt for helse- og omsorgstjenesten. Departementet kan bestemme på hvilke områder direktoratet skal utarbeide slike retningslinjer og veiledere. Retningslinjer og veiledere skal baseres på kunnskap om god praksis og skal bidra til kontinuerlig forbedring av virksomhet og tjenester.
 Helsedirektoratet skal utvikle, formidle og vedlikeholde nasjonale kvalitetsindikatorer som hjelpemiddel for ledelse og kvalitetsforbedring i den kommunale helse- og omsorgstjenesten, og som grunnlag for at pasienter og brukere kan ivareta sine rettigheter. Kvalitetsindikatorene skal gjøres offentlig tilgjengelig.
+
+§ 12-6. Oppfyllelse av enkeltvedtak som er kjent ugyldig
+En kommune må oppfylle et vedtak fra et statlig forvaltningsorgan som gir en privat part rett til tjenester etter loven her, selv om kommunen får vedtaket kjent ugyldig gjennom søksmål etter tvisteloven § 1-4 a. Vedtak kan i tilfeller som nevnt i første punktum bare omgjøres til skade for den private parten etter forvaltningsloven § 35 første ledd bokstav c dersom det er ugyldig fordi den private parten, eller noen som handlet på den private partens vegne, forsettlig eller grovt uaktsomt har gitt uriktige opplysninger eller holdt tilbake opplysninger.
+
+§ 12-7. Godkjenning av virksomheter og tjenesteytere
+Departementet kan gi forskrift om krav til og vilkår for godkjenning av private virksomheter og tjenester som omfattes av denne loven, for å ivareta ett eller flere av følgende hensyn:
+  a) tjenestetilbudets kvalitet
+  b) pasientsikkerhet
+  c) å sikre nødvendige helsepersonellressurser for et forsvarlig offentlig tilbud av spesialisthelsetjenester eller kommunale helse- og omsorgstjenester
+  d) samfunnssikkerhet
+  e) beredskap.
+Departementet kan tilbakekalle godkjenning når virksomheten som er tildelt godkjenningen, ikke fyller kravene som er satt i forskrift.
+Den som er tildelt godkjenning, plikter å gi departementet de opplysningene som departementet krever for å kunne utføre sine oppgaver. Departementet kan utføre gransking i form av stedlig undersøkelse (inspeksjon).
+
+§ 12-8. Beskyttelse av betegnelsen legevakt
+Departementet kan i forskrift stille vilkår for bruk av betegnelsen legevakt.
+Departementet kan fastsette regler om overtredelsesgebyr til den som forsettlig eller uaktsomt bruker en betegnelse i strid med vilkår fastsatt i forskrift etter første ledd.
 
 Kapittel 13 Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
 
@@ -1127,13 +1158,36 @@ Retten sørger for at saken blir tilstrekkelig opplyst. Retten har i den forbind
 § 3-2. Pasientens og brukerens rett til informasjon
 [usikker: LOV-2017-06-02-34, LOV-2017-06-16-55, LOV-2018-12-20-113]
 
+§ 3-2 a. Kommunens ansvar for tilbud om opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester
+Kommunen skal tilby opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester dersom dette etter en helse- og omsorgsfaglig vurdering er det eneste tilbudet som kan sikre pasienten eller brukeren nødvendige og forsvarlige helse- og omsorgstjenester.
+Kommunen skal gi forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester. Forskriften skal også omfatte pasienter og brukere som vil være best tjent med langtidsopphold, men hvor kommunen vurderer at vedkommende med forsvarlig hjelp kan bo hjemme i påvente av langtidsopphold. Forskriften skal videre regulere hvordan kommunen skal følge opp pasienter eller brukere som venter på langtidsopphold.
+Kongen gir forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester. Forskriften skal også omfatte pasienter og brukere som vil være best tjent med langtidsopphold, men hvor kommunen vurderer at vedkommende med forsvarlig hjelp kan bo hjemme i påvente av langtidsopphold.
+Kommunen skal treffe vedtak om kriteriene etter andre ledd er oppfylt. Kommunen skal føre ventelister over pasienter og brukere som venter på langtidsopphold etter andre ledd.
+
+§ 3-2 b. Kommunens ansvar for tannhelsetjenester til bestemte pasient- og brukergrupper
+For å oppfylle ansvaret etter § 3-1 skal kommunen gi et regelmessig og oppsøkende tannhelsetilbud til:
+  1) Barn og ungdom til og med det året de fyller 20 år
+  2) Personer med psykisk utviklingshemming
+  3) Personer som oppholder seg i helseinstitusjon, herunder institusjon i spesialisthelsetjenesten
+  4) Personer som mottar helsetjenester i hjemmet i form av sykepleie
+  5) Personer som på grunn av rusavhengighet mottar ett av følgende tilbud:
+       a) tjenester som nevnt i § 3-2 første ledd nr. 6 bokstav b til c
+       b) legemiddelassistert rehabilitering
+       c) annen tverrfaglig spesialisert behandling for rusavhengighet
+  6) Innsatte i fengsler i kriminalomsorgen, jf. § 3-9.
+Kommunen kan i tillegg gi et regelmessig og oppsøkende tannhelsetilbud til andre pasient- og brukergrupper enn dem som fremgår av første ledd.
+Kommunen kan yte tannhelsetjenester til voksne mot betaling etter nærmere bestemmelser fastsatt av kommunen. Departementet kan gi forskrift om at kommunen skal sørge for å tilby slike tjenester i områder av kommunen der det ikke foreligger annet tilstrekkelig tilbud, og om pliktens varighet og geografiske omfang.
+
 § 3-3. Informasjon til pasientens nærmeste pårørende
+
+§ 3-3 a. Kommunens ansvar for å forebygge, avdekke og avverge vold og seksuelle overgrep
+Kommunen skal ha særlig oppmerksomhet rettet mot at pasienter og brukere kan være utsatt for, eller kan stå i fare for å bli utsatt for, vold eller seksuelle overgrep. Kommunen skal legge til rette for at helse- og omsorgstjenesten blir i stand til å forebygge, avdekke og avverge vold og seksuelle overgrep.
 
 § 3-5. Informasjonens form
 
-§ 4A. -8. Overprøving og etterfølgende kontroll
+§ 4A-8. Overprøving og etterfølgende kontroll
 
-§ 4A. -10. Domstolsprøving
+§ 4A-10. Domstolsprøving
 
 § 5-1. Rett til innsyn i journal
 
@@ -1146,6 +1200,23 @@ Retten sørger for at saken blir tilstrekkelig opplyst. Retten har i den forbind
 § 6-5. Barns partsrettigheter
 
 § 7-2. Klage
+
+§ 7-2 a. Barnekoordinator
+For familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester, skal kommunen oppnevne en barnekoordinator dersom foreldrene eller den som samtykker på vegne av barnet, ønsker dette.
+Barnekoordinatoren skal sørge for
+  a) koordinering av det samlede tjenestetilbudet,
+  b) å ha oversikt over og bidra aktivt til å ivareta kommunens ansvar for nødvendig oppfølging og tilrettelegging for familien og barnet i form av tilbud om eller ytelse av helse- og omsorgstjenester og andre velferdstjenester,
+  c) at familien og barnet får nødvendig informasjon og helhetlig veiledning om helse- og omsorgstjenestetilbudet,
+  d) at familien og barnet får nødvendig informasjon og helhetlig veiledning om andre velferdstjenester og relevante pasient- og brukerorganisasjoner, at familien og barnet gis veiledning i deres kontakt med disse, og at det formidles kontakt eller henvisning videre til slike tjenester eller organisasjoner og
+  e) fremdrift i arbeidet med individuell plan.
+Kommunens plikt til å oppnevne barnekoordinator gjelder frem til barnet fyller 18 år.
+Kongen i statsråd kan i forskrift gi nærmere bestemmelser om hvilken kompetanse og hvilke oppgaver barnekoordinatoren skal ha.
+
+§ 7-2 b. Midlertidige unntak fra plikter
+Når det som følge av et høyt antall ankomster til Norge av personer fordrevet fra Ukraina er nødvendig å kunne foreta omstillinger eller prioriteringer for å bidra til å sikre at den kommunale helse- og omsorgstjenestens kapasitet ikke overskrides, kan departementet gi forskrift om helt eller delvis unntak fra følgende bestemmelser:
+  a) § 7-1 om individuell plan
+  b) § 7-2 om koordinator
+  c) § 7-2 a om barnekoordinator.
 
 § 7-3. Klagens form og innhold
 [usikker: LOV-2021-06-11-78]
@@ -1180,32 +1251,12 @@ Retten sørger for at saken blir tilstrekkelig opplyst. Retten har i den forbind
 
 § 5-1. Ansvars-, oppgave- og ressursfordeling
 
+§ 5-4 a. Konsekvenser av anmerkninger på en politiattest
+Den som har vedtatt forelegg eller er dømt for overtredelser av straffeloven 1902 §§ 192, 193, 194, 195, 196, 197, 199, 200 annet ledd, 201 første ledd bokstav c, 203 eller 204 a eller straffeloven 2005 §§ 291, 293, 294, 295, 296, 299, 301, 302, 303, 304, 305, 309, 310, 311, 312 og 314, er utelukket fra å yte helse- og omsorgstjenester til barn eller personer med utviklingshemming.
+
 § 1. Lovens formål
 
 § 3. Saklig virkeområde
-
-§ 3-2 a. Kommunens ansvar for tilbud om opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester
-Kommunen skal tilby opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester dersom dette etter en helse- og omsorgsfaglig vurdering er det eneste tilbudet som kan sikre pasienten eller brukeren nødvendige og forsvarlige helse- og omsorgstjenester.
-Kommunen skal gi forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester. Forskriften skal også omfatte pasienter og brukere som vil være best tjent med langtidsopphold, men hvor kommunen vurderer at vedkommende med forsvarlig hjelp kan bo hjemme i påvente av langtidsopphold. Forskriften skal videre regulere hvordan kommunen skal følge opp pasienter eller brukere som venter på langtidsopphold.
-Kongen gir forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester. Forskriften skal også omfatte pasienter og brukere som vil være best tjent med langtidsopphold, men hvor kommunen vurderer at vedkommende med forsvarlig hjelp kan bo hjemme i påvente av langtidsopphold.
-Kommunen skal treffe vedtak om kriteriene etter andre ledd er oppfylt. Kommunen skal føre ventelister over pasienter og brukere som venter på langtidsopphold etter andre ledd.
-
-§ 3-2 b. Kommunens ansvar for tannhelsetjenester til bestemte pasient- og brukergrupper
-For å oppfylle ansvaret etter § 3-1 skal kommunen gi et regelmessig og oppsøkende tannhelsetilbud til:
-  1) Barn og ungdom til og med det året de fyller 20 år
-  2) Personer med psykisk utviklingshemming
-  3) Personer som oppholder seg i helseinstitusjon, herunder institusjon i spesialisthelsetjenesten
-  4) Personer som mottar helsetjenester i hjemmet i form av sykepleie
-  5) Personer som på grunn av rusavhengighet mottar ett av følgende tilbud:
-       a) tjenester som nevnt i § 3-2 første ledd nr. 6 bokstav b til c
-       b) legemiddelassistert rehabilitering
-       c) annen tverrfaglig spesialisert behandling for rusavhengighet
-  6) Innsatte i fengsler i kriminalomsorgen, jf. § 3-9.
-Kommunen kan i tillegg gi et regelmessig og oppsøkende tannhelsetilbud til andre pasient- og brukergrupper enn dem som fremgår av første ledd.
-Kommunen kan yte tannhelsetjenester til voksne mot betaling etter nærmere bestemmelser fastsatt av kommunen. Departementet kan gi forskrift om at kommunen skal sørge for å tilby slike tjenester i områder av kommunen der det ikke foreligger annet tilstrekkelig tilbud, og om pliktens varighet og geografiske omfang.
-
-§ 3-3 a. Kommunens ansvar for å forebygge, avdekke og avverge vold og seksuelle overgrep
-Kommunen skal ha særlig oppmerksomhet rettet mot at pasienter og brukere kan være utsatt for, eller kan stå i fare for å bli utsatt for, vold eller seksuelle overgrep. Kommunen skal legge til rette for at helse- og omsorgstjenesten blir i stand til å forebygge, avdekke og avverge vold og seksuelle overgrep.
 
 § 6 a. Virksomhetsovergripende, behandlingsrettede helseregistre
 
@@ -1235,63 +1286,10 @@ Kommunen skal ha tilbud om nødvendige helse- og omsorgstjenester for barn som e
 Kommunen skal ha en rådgivende enhet for russaker. Denne enheten skal ha ansvaret for å møte personer når oppmøte for enheten er satt som vilkår for en bestemt strafferettslig reaksjon. Enheten skal også ha ansvar for å møte personer som er henvist til enheten etter politiloven § 9 a.
 Departementet kan gi nærmere forskrifter om den rådgivende enheten, blant annet om organisering og tjenestens innhold, inkludert formidling til og samhandling med andre tjenester og om kommunens behandling av opplysninger i slike saker.
 
-§ 4-2 a. Om informasjon
-Kommunen skal sørge for at det gis slik informasjon som pasient og bruker har rett til å motta etter pasient- og brukerrettighetsloven § 3-2. Tilsvarende gjelder for informasjon til pasientens og brukerens nærmeste pårørende etter pasient- og brukerrettighetsloven § 3-3 tredje ledd.
-Kommunen eller andre som yter tjenester etter loven her, har plikt til å besvare henvendelser om kvalitet og pasientsikkerhet fra pasienter og brukere, eller den som opptrer på vegne av pasienten eller brukeren. Bestemmelsen gjelder også henvendelser om kvalitet og pasientsikkerhet fra nærmeste pårørende til en avdød pasient eller bruker eller fra nærmeste pårørende til en pasient eller bruker over 18 år som mangler beslutningskompetanse etter pasient- og brukerrettighetsloven § 4-3 annet ledd.
-Henvendelser om kvalitet og pasientsikkerhet skal besvares på egnet måte og oppfylle krav til informasjon etter pasient- og brukerrettighetsloven kapittel 3.
-Departementet kan gi forskrift om det nærmere innhold i informasjonsplikten etter første ledd.
-
-§ 4-2 b. Om medvirkning
-Kommunen eller andre som yter tjenester etter loven her, skal sørge for at pasienten eller brukeren får medvirke ved gjennomføring av helse- og omsorgstjenester etter pasient- og brukerrettighetsloven § 3-1.
-
-§ 5-4 a. Konsekvenser av anmerkninger på en politiattest
-Den som har vedtatt forelegg eller er dømt for overtredelser av straffeloven 1902 §§ 192, 193, 194, 195, 196, 197, 199, 200 annet ledd, 201 første ledd bokstav c, 203 eller 204 a eller straffeloven 2005 §§ 291, 293, 294, 295, 296, 299, 301, 302, 303, 304, 305, 309, 310, 311, 312 og 314, er utelukket fra å yte helse- og omsorgstjenester til barn eller personer med utviklingshemming.
-
 § 5-8. Forbud mot bruk av genetiske opplysninger utenfor helse- og omsorgstjenesten
 
 § 5-11. Veiledningsplikt overfor spesialisthelsetjenesten
 Personell som yter tjenester omfattet av loven her, skal gi spesialisthelsetjenesten råd, veiledning og opplysninger om helsemessige forhold som er påkrevd for at spesialisthelsetjenesten skal kunne løse sine oppgaver etter lov og forskrift.
-
-§ 7-2 a. Barnekoordinator
-For familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester, skal kommunen oppnevne en barnekoordinator dersom foreldrene eller den som samtykker på vegne av barnet, ønsker dette.
-Barnekoordinatoren skal sørge for
-  a) koordinering av det samlede tjenestetilbudet,
-  b) å ha oversikt over og bidra aktivt til å ivareta kommunens ansvar for nødvendig oppfølging og tilrettelegging for familien og barnet i form av tilbud om eller ytelse av helse- og omsorgstjenester og andre velferdstjenester,
-  c) at familien og barnet får nødvendig informasjon og helhetlig veiledning om helse- og omsorgstjenestetilbudet,
-  d) at familien og barnet får nødvendig informasjon og helhetlig veiledning om andre velferdstjenester og relevante pasient- og brukerorganisasjoner, at familien og barnet gis veiledning i deres kontakt med disse, og at det formidles kontakt eller henvisning videre til slike tjenester eller organisasjoner og
-  e) fremdrift i arbeidet med individuell plan.
-Kommunens plikt til å oppnevne barnekoordinator gjelder frem til barnet fyller 18 år.
-Kongen i statsråd kan i forskrift gi nærmere bestemmelser om hvilken kompetanse og hvilke oppgaver barnekoordinatoren skal ha.
-
-§ 7-2 b. Midlertidige unntak fra plikter
-Når det som følge av et høyt antall ankomster til Norge av personer fordrevet fra Ukraina er nødvendig å kunne foreta omstillinger eller prioriteringer for å bidra til å sikre at den kommunale helse- og omsorgstjenestens kapasitet ikke overskrides, kan departementet gi forskrift om helt eller delvis unntak fra følgende bestemmelser:
-  a) § 7-1 om individuell plan
-  b) § 7-2 om koordinator
-  c) § 7-2 a om barnekoordinator.
-
-§ 11-6. Plikt til å utarbeide atskilte regnskaper mv. for tannhelsetjenester
-Departementet kan gi forskrift om krav til føring av atskilte regnskaper, krav til fordeling av inntekter og utgifter, regulering av overskudd, kontrollsystemer, informasjon og andre krav som er nødvendige for å unngå kryssubsidiering mellom tannhelsetjenester som kommunen tilbyr i områder av kommunen der det ikke foreligger annet tilstrekkelig tilbud, og tjenester som tilbys i konkurranse med private tjenesteytere.
-
-§ 12-3 a. Melding og rapport om alvorlige hendelser
-Virksomheter som er omfattet av loven her, skal snarest mulig og senest innen fem virkedager sende melding til statsforvalteren og Statens undersøkelseskommisjon for helse- og omsorgstjenesten om dødsfall eller svært alvorlig skade på pasient eller bruker som følge av tjenesteytelsen eller ved at en pasient eller bruker skader en annen, jf. helsetilsynsloven § 6 og lov om Statens undersøkelseskommisjon for helse- og omsorgstjenesten § 7. Meldeplikten gjelder dersom utfallet er uventet ut fra påregnelig risiko. En kopi av meldingen skal sendes til Statens helsetilsyn.
-Virksomheten skal i tillegg oversende en rapport om hendelsen til statsforvalteren innen tre måneder etter at melding er sendt. Rapporten skal blant annet inneholde en gjennomgang av hendelsen og mulige årsaker, hvilke tiltak virksomheten vil sette i verk for at lignende hendelser ikke skal skje igjen, og hvordan pasienten, brukeren, nærmeste pårørende og berørt helsepersonell er fulgt opp og involvert i forbedringsarbeidet.
-
-§ 12-6. Oppfyllelse av enkeltvedtak som er kjent ugyldig
-En kommune må oppfylle et vedtak fra et statlig forvaltningsorgan som gir en privat part rett til tjenester etter loven her, selv om kommunen får vedtaket kjent ugyldig gjennom søksmål etter tvisteloven § 1-4 a. Vedtak kan i tilfeller som nevnt i første punktum bare omgjøres til skade for den private parten etter forvaltningsloven § 35 første ledd bokstav c dersom det er ugyldig fordi den private parten, eller noen som handlet på den private partens vegne, forsettlig eller grovt uaktsomt har gitt uriktige opplysninger eller holdt tilbake opplysninger.
-
-§ 12-7. Godkjenning av virksomheter og tjenesteytere
-Departementet kan gi forskrift om krav til og vilkår for godkjenning av private virksomheter og tjenester som omfattes av denne loven, for å ivareta ett eller flere av følgende hensyn:
-  a) tjenestetilbudets kvalitet
-  b) pasientsikkerhet
-  c) å sikre nødvendige helsepersonellressurser for et forsvarlig offentlig tilbud av spesialisthelsetjenester eller kommunale helse- og omsorgstjenester
-  d) samfunnssikkerhet
-  e) beredskap.
-Departementet kan tilbakekalle godkjenning når virksomheten som er tildelt godkjenningen, ikke fyller kravene som er satt i forskrift.
-Den som er tildelt godkjenning, plikter å gi departementet de opplysningene som departementet krever for å kunne utføre sine oppgaver. Departementet kan utføre gransking i form av stedlig undersøkelse (inspeksjon).
-
-§ 12-8. Beskyttelse av betegnelsen legevakt
-Departementet kan i forskrift stille vilkår for bruk av betegnelsen legevakt.
-Departementet kan fastsette regler om overtredelsesgebyr til den som forsettlig eller uaktsomt bruker en betegnelse i strid med vilkår fastsatt i forskrift etter første ledd.
 
 § 21. Opplysningsplikt til sosialtjenesten og den kommunale helse- og omsorgstjenesten
 

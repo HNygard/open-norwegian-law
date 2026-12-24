@@ -8,7 +8,7 @@ Endringslover: LOV-1994-03-11-3, LOV-1994-06-24-39, LOV-1996-11-22-67, LOV-1997-
 
 Lov av 11. juni 1993 nr. 101 om luftfart (luftfartsloven)
 
-IKKE FULLSTENDIG: 54 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 51 endringer er ikke satt inn:
   LOV-1994-03-11-3: I kapittel III skal nytt avsnitt F med §§ 3-50, 3-51 og 3-52 lyde: (not understood)
   LOV-1996-11-22-67: I følgende bestemmelser skal «bank som eies av staten ved Postverket» endres til «Postbanken BA»: (not understood)
   LOV-1998-01-09-5: Lov om endringer i lov 29. november 1996 nr 73 om formidling av landsdekkende postsendinger (postloven) og i enkelte andre lover. (listed as changed, but no change was read)
@@ -19,14 +19,12 @@ IKKE FULLSTENDIG: 54 endringer er ikke satt inn:
   LOV-1998-10-30-66: § 10-22 annet til syvende ledd blir tredje til åttende ledd. (§ 10-22 has no ledd 7)
   LOV-1998-10-30-66: § 10-22 annet til syvende ledd blir tredje til åttende ledd. (§ 10-22 has no ledd 7)
   LOV-1998-10-30-66: § 10-22 annet til syvende ledd blir tredje til åttende ledd. (§ 10-22 has no ledd 7)
-  LOV-2000-06-23-54: Lov om edb-baserte reservasjonssystemer for passasjertransport m.v. (listed as changed, but no change was read)
   LOV-2001-05-04-18: § 14-31 annet punktum skal lyde: (§ 14-31 has no punktum 2)
   LOV-2001-05-04-18: § 1 første ledd bokstav e) oppheves. (no § 1)
   LOV-2001-05-04-18: § 9 skal lyde: (no § 9)
   LOV-2001-05-04-18: § 3-7 første ledd pkt. 2 skal lyde: (not understood)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
-  LOV-2002-12-13-83: Ny § 16-2 skal lyde: (there is a § 16-2 already)
   LOV-2002-12-13-85: 4. I lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) skal § 13-2 første og annet ledd lyde: (2 places, 3 texts)
   LOV-2003-06-20-52: § 13-8 nytt første ledd skal lyde: (a move in § 13-8 was not understood)
   LOV-2003-06-20-52: Nåværende første ledd i § 13-8 blir nytt annet ledd. (not understood)
@@ -40,7 +38,6 @@ IKKE FULLSTENDIG: 54 endringer er ikke satt inn:
   LOV-2007-04-20-15: Ny § 13-4 skal lyde: (there is a § 13-4 already)
   LOV-2007-04-20-15: Nytt underkapittel G i kapittel X skal lyde: (not understood)
   LOV-2007-06-29-95: Kapittel XVI overskriften skal lyde: (no chapter XVI)
-  LOV-2007-06-29-95: Ny § 16-3 skal lyde: (there is a § 16-3 already)
   LOV-2010-11-12-58: 2. I lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) tilføyes det et nytt avsnitt G i lovens kapittel III som skal lyde: (the chapter's text does not start with its heading)
   LOV-2012-08-10-63: Ny § 7-4 a skal lyde: (there is a § 7-4a already)
   LOV-2012-08-10-63: Mellom kapittel XIII og kapittel XIV skal et nytt kapittel XIII a lyde: (not understood)
@@ -1296,22 +1293,13 @@ Særlige regler om gjennomføring av EØS-avtalen og EFTA-konvensjonen
 Kongen kan gi forskrifter om gjennomføring av EØS-avtalen på luftfartens område, herunder regler om krav om lisens, markedsadgang (anbud for regional luftfart), tidsluker, takster og rater i lufttrafikk, erstatningsordning ved nektelse av ombordstigning i regelbundet luftfart, harmonisering av tekniske krav og administrative fremgangsmåter, fraktflygning og om deling av setekapasitet mellom luftfartsselskaper.
 Regler gitt i medhold av første ledd skal gå foran lovens alminnelige bestemmelser, herunder regler om konsesjon for ervervsmessig og regelbundet trafikk (rutefart).
 
-§ 16-2. Innhenting av opplysninger
-Enhver plikter uten hinder av taushetsplikt å gi EFTAs overvåkingsorgan og EFTA-domstolen de opplysninger organene kan kreve iht rettsakten omhandlet i EØS-avtalen om regler for bruk av EDB-baserte reservasjonssystemer eller forskrifter om gjennomføring av nevnte rettsakt. Det kan settes tidsfrist for når opplysninger skal gis.
-Konkurransetilsynet kan kreve tilsvarende opplysninger. Enhver skal uten hinder av taushetsplikt, innenfor de rammer rettsakten nevnt i første ledd gir, ha rett til å besvare henvendelser fra EF-kommisjonen og EF-domstolen.
-[usikker: LOV-2002-12-13-83]
+§ 16-2. Forskriftsfullmakt – EFTA-konvensjonen
+Departementet kan gi forskrifter om gjennomføring av EFTA-konvensjonen av 21. juni 2001, med senere endringer, på luftfartens område.
+Regler gitt i medhold av første ledd skal gå foran lovens alminnelige bestemmelser.
 
-§ 16-3
-Ved kontroll som foretas av EFTAs overvåkingsorgan eller Konkurransetilsynet i henhold til forskrifter gitt i medhold av rettsakten omhandlet i EØS-avtalen om regler for bruk av EDB-baserte reservasjonssystemer, gjelder Lov om konkurranse i ervervsvirksomhet av 11. juni 1993 nr. 65 §§ 6-1 og 6-2 tilsvarende.
-EFTAs overvåkingsorgan og EF-kommisjonen kan være til stede ved og delta i kontroll foretatt av Konkurransetilsynet innen de rammer rettsakten nevnt i første ledd gir.
-Konkurransetilsynet og EF-kommisjonen kan være tilstede og delta i kontroll foretatt av EFTAs overvåkingsorgan innen de rammer rettsakten nevnt i første ledd gir.
-[usikker: LOV-2007-06-29-95]
-
-§ 16-4. Unntak fra taushetsplikt
-Uten hinder av lovbestemt taushetsplikt kan norske myndigheter gi EFTAs overvåkingsorgan og EF-kommisjonen alle opplysninger som er nødvendige for å håndheve rettsakten omhandlet i EØS-avtalen om regler for bruk av EDB-baserte reservasjonssystemer.
-
-§ 16-5. Bøter og tvangsmulkt
-EFTAs overvåkingsorgan og EFTA-domstolen kan ilegge foretak, sammenslutninger av foretak eller fysiske personer bøter for forsettlig eller uaktsom overtredelse av rettsakten omhandlet i EØS-avtalen om regler for bruk av EDB-baserte reservasjonssystemer, samt vedtak fattet i medhold av bestemmelsene i nevnte rettsakt.
+§ 16-3. Forskriftsfullmakt – ECAA-avtalen
+Departementet kan gi forskrifter om gjennomføring av ECAA-avtalen (European Common Aviation Area) av 9. juni 2006 med senere endringer om etablering av et felles europeisk luftfartsmarked.
+Regler gitt i medhold av første ledd skal gå foran lovens alminnelige bestemmelser.
 
 Annen del. militær luftfart og annen statsluftfart med offentligrettslig formål
 

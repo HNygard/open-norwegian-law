@@ -213,6 +213,9 @@ Utstederen kan i alle tilfelle gjøre gjeldende innsigelser som nevnt i gjeldsbr
 § 7-4. Frigjørende betaling
 Utbetaling fra en skyldner til den som etter registeret er berettiget til å motta betaling på forfallstidspunktet i henhold til registerets innhold er frigjørende for skyldneren, selv om mottakeren ikke hadde rett til å ta imot betaling. Dette gjelder ikke dersom skyldneren var eller burde ha vært kjent med betalingsmottakerens manglende rett da utbetalingen fant sted.
 
+§ 7-5. Finansielle instrumenter innført i et verdipapirregister
+Disposisjoner over finansielle instrumenter registrert på forvalterkonto i et verdipapirregister med tillatelse etter § 3-1 får rettsvirkninger etter §§ 7-1 og 7-2 når forvalteren får melding om disposisjonen. Rettsvirkninger etter §§ 7-1 og 7-2 inntrer likevel bare når forvalter er godkjent etter § 6-3 første ledd.
+
 Kapittel 8. Taushetsplikt og innsynsrett mv.
 
 § 8-1. Taushetsplikt
@@ -226,6 +229,29 @@ Uten hinder av taushetsplikten etter § 8-1 gjelder følgende om rett til å få
   3) Tingretten og namsmannen har rett til å få opplyst hvilke registrerte finansielle instrumenter som tilhører en saksøkt, en skyldner eller en person som er fratatt rettslig handleevne, og om det er øvrige begrensede rettigheter i disse. Retten, bostyrer og leder av gjeldsnemnd som er oppnevnt av retten, har rett til å få alle opplysninger som er registrert om en konkursskyldner eller en skyldner som er under gjeldsforhandling, eller om en avdød ved skifte av insolvent dødsbo, herunder alle opplysninger om finansielle instrumenter som er innført i verdipapirregisteret. Tilsvarende gjelder for leder av administrasjonsstyret for finansinstitusjon oppnevnt av Finansdepartementet eller Kredittilsynet.
   4) Enhver har rett til å få opplysninger som er registrert om et finansielt instrument, med mindre noe annet følger av lov eller forskrift.
   5) Dersom noen med hjemmel i lov har krav på opplysninger og opplysningene finnes i et verdipapirregister, har vedkommende rett til å få disse opplysningene fra verdipapirregisteret.
+
+§ 8-3. Opplysninger til bruk for forskning
+Finanstilsynet kan bestemme at et verdipapirregister kan gi opplysninger til bruk for forskning uten hinder av taushetsplikt etter § 8-1, når det finnes rimelig og ikke medfører uforholdsmessig ulempe for andre interesser.
+Til vedtak som nevnt i første ledd kan det stilles vilkår om blant annet hvem som skal ha ansvar for opplysningene, og hvem som skal ha tilgang til dem, om oppbevaring og tilbakelevering av utlånt materiale, om sletting av avskrifter, om hvorvidt forskerne skal ha adgang til å henvende seg til eller innhente nærmere opplysninger om dem det er gitt opplysninger om, og om bruken av opplysninger for øvrig.
+Begjæring om dispensasjon fra taushetsplikten i medhold av første ledd skal sendes verdipapirregisteret, som skal gi en tilrådning i saken til Finanstilsynet.
+Kongen kan gi forskrift til utfylling og gjennomføring av bestemmelsene i paragrafen her.
+
+§ 8-4. Forskeres taushetsplikt
+Enhver som utfører tjeneste eller arbeid i forbindelse med forskning som et verdipapirregister i medhold av § 8-3 første ledd har gitt opplysninger underlagt taushetsplikt til, plikter å hindre at andre får adgang eller kjennskap til disse opplysningene.
+Opplysningene kan bare brukes til forskning og i samsvar med opplyst formål og de vilkår som måtte være fastsatt etter § 8-3 annet ledd.
+Taushetsplikten er ikke til hinder for
+  1) at opplysningene gjøres kjent for dem som opplysningene direkte gjelder, eller for andre i den utstrekning de som har krav på taushet samtykker,
+  2) at opplysningene brukes når behovet for beskyttelse må anses ivaretatt ved at de gis i statistisk form, eller ved at individualiserende kjennetegn utelates på annen måte.
+Verdipapirregisteret skal før utlevering av opplysningene gjøre mottakerne av opplysningene kjent med taushetsplikten og straffebestemmelsen i § 10-4 annet punktum. Verdipapirregisteret kan kreve skriftlig erklæring om at mottakerne av opplysningene kjenner og vil overholde reglene.
+Kongen kan gi forskrift til utfylling og gjennomføring av bestemmelsene i paragrafen her.
+
+§ 8-5. Vederlag
+Verdipapirregisteret kan kreve vederlag for utlevering av opplysninger til kontohavere, rettighetshavere og andre, herunder ved utlevering av endringsmeldinger og beholdningsoversikter. Dette gjelder likevel ikke for opplysninger offentlige myndigheter har krav på i medhold av lov eller forskrift.
+
+§ 8-6. Tilgang til opplysninger i registeret
+Politiet skal ha elektronisk tilgang til opplysninger i norske verdipapirregister. Søk i verdipapirregister skal kun skje ut fra politiets behov for opplysninger i forbindelse med forebygging og bekjempelse av kriminalitet.
+Finanstilsynet skal ha elektronisk tilgang til opplysninger i norske verdipapirregister. Søk i verdipapirregister skal kun skje ut fra Finanstilsynets behov for opplysninger i forbindelse med tilsynsoppgaver.
+Norsk regulert marked skal ha elektronisk tilgang til opplysninger i norske verdipapirregister. Søk i verdipapirregister skal kun skje ut fra norsk regulert markeds behov for å overvåke markedet i henhold til børsloven § 27.
 
 Kapittel 9. Erstatningsansvar, sikkerhetsstillelse, klage
 
@@ -489,32 +515,6 @@ Avtaler om avregning og oppgjør kan gjøres gjeldende etter sitt innhold selv o
 Tidspunktet for når et oppdrag skal anses lagt inn i systemet skal avtales mellom deltakerne i systemet. Det samme gjelder tidspunktet for når retten til å tilbakekalle ordrer er bortfalt. Norges Bank kan for interbanksystemer fastsette nærmere regler om når oppdrag skal anses lagt inn i systemet etter første ledd. Kredittilsynet kan fastsette slike regler for verdipapiroppgjørssystemer.
 Dersom et oppdrag blir lagt inn i systemet etter at det er innledet insolvensbehandling etter første ledd, og oppdraget gjennomføres samme dag som insolvensbehandling innledes, gjelder første ledd tilsvarende dersom avregningssentralen, sentral motpart eller oppgjørsbanken etter oppgjørstidspunktet kan godtgjøre at de ikke hadde eller burde hatt kunnskap om at insolvensbehandling var innledet da oppdraget ble lagt inn i systemet.
 § 4-2. Rettsvern for avtaler om avregning og oppgjør
-
-§ 7-5. Finansielle instrumenter innført i et verdipapirregister
-Disposisjoner over finansielle instrumenter registrert på forvalterkonto i et verdipapirregister med tillatelse etter § 3-1 får rettsvirkninger etter §§ 7-1 og 7-2 når forvalteren får melding om disposisjonen. Rettsvirkninger etter §§ 7-1 og 7-2 inntrer likevel bare når forvalter er godkjent etter § 6-3 første ledd.
-
-§ 8-3. Opplysninger til bruk for forskning
-Finanstilsynet kan bestemme at et verdipapirregister kan gi opplysninger til bruk for forskning uten hinder av taushetsplikt etter § 8-1, når det finnes rimelig og ikke medfører uforholdsmessig ulempe for andre interesser.
-Til vedtak som nevnt i første ledd kan det stilles vilkår om blant annet hvem som skal ha ansvar for opplysningene, og hvem som skal ha tilgang til dem, om oppbevaring og tilbakelevering av utlånt materiale, om sletting av avskrifter, om hvorvidt forskerne skal ha adgang til å henvende seg til eller innhente nærmere opplysninger om dem det er gitt opplysninger om, og om bruken av opplysninger for øvrig.
-Begjæring om dispensasjon fra taushetsplikten i medhold av første ledd skal sendes verdipapirregisteret, som skal gi en tilrådning i saken til Finanstilsynet.
-Kongen kan gi forskrift til utfylling og gjennomføring av bestemmelsene i paragrafen her.
-
-§ 8-4. Forskeres taushetsplikt
-Enhver som utfører tjeneste eller arbeid i forbindelse med forskning som et verdipapirregister i medhold av § 8-3 første ledd har gitt opplysninger underlagt taushetsplikt til, plikter å hindre at andre får adgang eller kjennskap til disse opplysningene.
-Opplysningene kan bare brukes til forskning og i samsvar med opplyst formål og de vilkår som måtte være fastsatt etter § 8-3 annet ledd.
-Taushetsplikten er ikke til hinder for
-  1) at opplysningene gjøres kjent for dem som opplysningene direkte gjelder, eller for andre i den utstrekning de som har krav på taushet samtykker,
-  2) at opplysningene brukes når behovet for beskyttelse må anses ivaretatt ved at de gis i statistisk form, eller ved at individualiserende kjennetegn utelates på annen måte.
-Verdipapirregisteret skal før utlevering av opplysningene gjøre mottakerne av opplysningene kjent med taushetsplikten og straffebestemmelsen i § 10-4 annet punktum. Verdipapirregisteret kan kreve skriftlig erklæring om at mottakerne av opplysningene kjenner og vil overholde reglene.
-Kongen kan gi forskrift til utfylling og gjennomføring av bestemmelsene i paragrafen her.
-
-§ 8-5. Vederlag
-Verdipapirregisteret kan kreve vederlag for utlevering av opplysninger til kontohavere, rettighetshavere og andre, herunder ved utlevering av endringsmeldinger og beholdningsoversikter. Dette gjelder likevel ikke for opplysninger offentlige myndigheter har krav på i medhold av lov eller forskrift.
-
-§ 8-6. Tilgang til opplysninger i registeret
-Politiet skal ha elektronisk tilgang til opplysninger i norske verdipapirregister. Søk i verdipapirregister skal kun skje ut fra politiets behov for opplysninger i forbindelse med forebygging og bekjempelse av kriminalitet.
-Finanstilsynet skal ha elektronisk tilgang til opplysninger i norske verdipapirregister. Søk i verdipapirregister skal kun skje ut fra Finanstilsynets behov for opplysninger i forbindelse med tilsynsoppgaver.
-Norsk regulert marked skal ha elektronisk tilgang til opplysninger i norske verdipapirregister. Søk i verdipapirregister skal kun skje ut fra norsk regulert markeds behov for å overvåke markedet i henhold til børsloven § 27.
 
 IV
 

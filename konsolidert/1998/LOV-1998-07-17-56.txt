@@ -8,7 +8,7 @@ Endringslover: LOV-1999-06-18-41, LOV-1999-12-17-93, LOV-2000-03-10-15, LOV-2000
 
 Lov om årsregnskap m.v. (regnskapsloven).
 
-IKKE FULLSTENDIG: 89 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 87 endringer er ikke satt inn:
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-19-122: § 3-3 nytt åttende ledd skal lyde: (a move in § 3-3 was not understood)
   LOV-2003-12-19-122: Nåværende åttende og niende ledd blir nye niende og tiende ledd, der tiende ledd skal lyde: (not understood)
@@ -71,7 +71,6 @@ IKKE FULLSTENDIG: 89 endringer er ikke satt inn:
   LOV-2021-04-30-26: § 6-2 første ledd post A. Anleggsmidler I. nr. 1 skal lyde: (not understood)
   LOV-2021-12-22-161: § 3-3 c tiende ledd skal lyde: (an earlier change of § 3-3c was left out)
   LOV-2021-12-22-161: Nåværende tiende ledd blir nytt ellevte ledd. (an earlier change of § 3-3c was left out)
-  LOV-2023-06-16-67: § 8-2 femte ledd skal lyde: (§ 8-2 has no ledd 5)
   LOV-2024-06-21-41: 2. I lov 17. juli 1998 nr. 56 om årsregnskap m.v. skal § 1-2 første ledd nr. 5 lyde: (an earlier change of § 1-2 was left out)
   LOV-2024-06-21-42: § 3-1 annet ledd oppheves. Tredje og fjerde ledd blir annet og tredje, hvor nytt § 3-1 tredje ledd skal lyde: (not understood)
   LOV-2024-06-21-42: I følgende bestemmelser skal «store foretak» endres til «foretak av allmenn interesse»: (not understood)
@@ -83,7 +82,6 @@ IKKE FULLSTENDIG: 89 endringer er ikke satt inn:
   LOV-2025-04-10-11: Nåværende tredje og fjerde ledd blir annet og tredje ledd og skal lyde: (ledd 3 became 4, not 2)
   LOV-2025-04-10-11: Nåværende tredje og fjerde ledd blir annet og tredje ledd og skal lyde: (ledd 3 became 4, not 2)
   LOV-2025-04-10-11: Nåværende femte ledd blir fjerde ledd. (ledd 3 became 4, not 2)
-  LOV-2025-04-25-12: § 8-4 skal lyde: (1 places, no text)
   LOV-2026-12-18-79: § 2-4 tredje ledd skal lyde: (a move in § 2-4 was not understood)
   LOV-2026-12-18-79: § 2-4 fjerde ledd skal lyde: (a move in § 2-4 was not understood)
   LOV-2026-12-18-79: Nåværende sjette til åttende ledd oppheves. (a move in § 2-4 was not understood)
@@ -1028,7 +1026,6 @@ Regnskapspliktig som er datterselskap eller filial som nevnt i § 2-8, skal send
 Regnskapsregisteret føres av den Kongen bestemmer. Innholdet av de innsendte dokumentene skal holdes tilgjengelig ved Regnskapsregisteret i 10 år.
 Departementet kan gi forskrifter om at visse regnskapspliktige skal være fritatt fra plikten etter første ledd. Departementet kan fastsette nærmere regler om innsending til Regnskapsregisteret og krav til innholdet i oversendelsesbrevet som nevnt i første ledd og kan gi regler som pålegger de regnskapspliktige elektronisk innsending. Departementet kan videre gi regler om at bestemmelser fastsatt i eller i medhold av § 8-1, skal gjelde tilsvarende for opplysninger den regnskapspliktige har sendt til Regnskapsregisteret i oversendelsesbrevet eller på annen måte.
 Foretaksregisterloven § 6-2 om registrering og kunngjøring av selskapsopplysninger og dokumenter på Unionens offisielle språk gjelder tilsvarende for innsending av oversettelser av årsregnskapet, årsberetningen og revisjonsberetningen. Foretaksregisterloven § 9-4 om utveksling av opplysninger etter direktiv (EU) 2017/1132 gjelder tilsvarende for opplysninger i Regnskapsregisteret.
-[usikker: LOV-2023-06-16-67]
 
 § 8-2 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
 Foretak som er omfattet av § 2-3 første og annet ledd eller § 2-8 første og annet ledd, skal sende dokumenter som nevnt i § 8-2 første til fjerde ledd til Regnskapsregisteret eller til en offisielt utpekt lagringsmekanisme i et datauttrekkbart eller maskinlesbart format. Regnskapsregisteret eller den offisielt utpekte lagringsmekanismen skal sørge for tilgjengeliggjøring gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
@@ -1041,14 +1038,13 @@ Informasjonen som sendes etter første ledd første punktum, skal inneholde føl
 Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
 
 § 8-3. Forsinkelsesgebyr
-Dersom årsregnskap, årsberetning og revisjonsberetning som skal sendes til Regnskapsregisteret ikke er avsendt før 1. august i året etter regnskapsåret, skal den regnskapspliktige betale forsinkelsesgebyr inntil innsendingsplikten er oppfylt, men ikke for mer enn 26 uker. Er regnskapsåret avsluttet på en dato fra 1. januar til 30. juni, er fristen etter første punktum 1. februar. Forsinkelsesgebyr ved innsendingsplikt etter § 8-2 annet ledd påløper ikke før tidligst en måned etter at det utenlandske foretaket skal offentliggjøre årsregnskapet i henhold til reglene for dette i hjemstaten. Departementet kan i forskrift utsette fristene etter første og annet punktum med inntil en måned, og gi andre regler om forsinkelsesgebyr.
+Dersom årsregnskap, årsberetning, revisjonsberetning eller oversendelsesbrev som skal sendes til Regnskapsregisteret, ikke er avsendt før 1. august i året etter regnskapsåret, eller dersom det etter denne fristen hefter mangler ved innsendte dokumenter som nevnt etter nærmere regler fastsatt av departementet, skal den regnskapspliktige betale forsinkelsesgebyr inntil innsendingsplikten er oppfylt eller mangler er rettet, men ikke for mer enn 26 uker. Er regnskapsåret avsluttet på en dato fra 1. januar til 30. juni, er fristen etter første punktum 1. februar. Forsinkelsesgebyr ved innsendingsplikt etter § 8-2 annet ledd påløper ikke før tidligst en måned etter at det utenlandske foretaket skal offentliggjøre årsregnskapet i henhold til reglene for dette i hjemstaten. Departementet kan i forskrift utsette fristene etter første og annet punktum med inntil en måned, og gi andre regler om forsinkelsesgebyr.
 Dersom påløpt forsinkelsesgebyr ikke betales innen tre uker etter påkrav fra Regnskapsregisteret, svarer den regnskapspliktiges styremedlemmer solidarisk for påløpt gebyr. Har ikke den regnskapspliktige styre, svarer deltakerne eller medlemmene og daglig leder solidarisk for gebyret. Solidarskyldners ansvar etter dette ledd er begrenset til gebyr påløpt fram til vedkommende fratrådte sitt verv.
 Regnskapsregisteret kan helt eller delvis ettergi forsinkelsesgebyret, dersom det blir gjort sannsynlig at innsendingsplikten ikke er overholdt som følge av forhold utenfor den regnskapspliktiges kontroll eller dersom særlige rimelighetsgrunner knyttet til ileggelsen tilsier det. Regnskapsregisteret kan helt eller delvis frita personer fra solidaransvar etter annet ledd i samsvar med reglene for ettergivelse av gebyr.
 Ilagt gebyr er tvangsgrunnlag for utlegg. Ileggelse av forsinkelsesgebyr regnes ikke som et enkeltvedtak etter forvaltningsloven.
 
-§ 8-4
-Krav som nevnt i § 8-3 innkreves av Statens innkrevingssentral med mindre departementet bestemmer annet.
-[usikker: LOV-2025-04-25-12]
+§ 8-4. Innkreving av gebyr
+Krav som nevnt i § 8-3 innkreves av Innkrevingsmyndigheten med mindre departementet bestemmer annet.
 
 § 8-5. Straff
 Den som overtrer bestemmelser om bokføring eller regnskap, straffes etter straffeloven §§ 392 til 394.

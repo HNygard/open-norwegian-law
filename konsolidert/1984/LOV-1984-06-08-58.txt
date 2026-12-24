@@ -8,7 +8,7 @@ Endringslover: LOV-1985-06-14-69, LOV-1985-06-21-78, LOV-1985-06-21-83, LOV-1990
 
 Lov om rekonstruksjonsforhandling og konkurs (konkursloven)
 
-IKKE FULLSTENDIG: 61 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 60 endringer er ikke satt inn:
   LOV-1985-06-14-69: § 67, overskriften skal lyde: (1 places, no text)
   LOV-1990-03-30-8: § 100 annet ledd oppheves. (ledd 3 became 4, not 2)
   LOV-1990-03-30-8: § 100 nåværende tredje, fjerde, og femte ledd blir nytt annet, tredje og fjerde ledd. (ledd 3 became 4, not 2)
@@ -64,7 +64,6 @@ IKKE FULLSTENDIG: 61 endringer er ikke satt inn:
   LOV-2017-05-11-26: 6. I lov 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs skal § 80 fjerde ledd lyde: (an earlier change of § 80 was left out)
   LOV-2019-03-15-6: § 36 første ledd nr. 3) skal lyde: (not understood)
   LOV-2019-03-15-6: § 79 fjerde ledd nr. 2) skal lyde: (not understood)
-  LOV-2020-12-18-149: § 59 skal lyde: (1 places, no text)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2024-06-21-46: § 85 første ledd nr. 9 og ny nr. 10 skal lyde: (there is a nr 10 already)
   LOV-2024-06-21-46: § 85 første ledd nr. 9 og ny nr. 10 skal lyde: (there is a nr 10 already)
@@ -445,9 +444,8 @@ Gjeldsforhandlingen anses for avsluttet:
   3) når det er avsagt kjennelse om innstilling av gjeldsforhandlingen etter § 56, og kjennelsen er blitt rettskraftig;
   4) når det er avsagt kjennelse om innstilling av gjeldsforhandlingen etter § 57 uten at konkurs er blitt åpnet, og kjennelsen er blitt rettskraftig.
 
-§ 59. Følgene av at skyldneren dør under gjeldsforhandlingen
-Dersom skyldneren dør før kjennelse om konkursåpning er avsagt i henhold til § 57 eller før gjeldsforhandlingen anses for avsluttet, jf § 58, skal gjeldsforhandlingen innstilles og skyldnerens bo behandles i samsvar med skiftelovgivningen.
-[usikker: LOV-2020-12-18-149]
+§ 59. Følgene av at skyldneren dør under gjeldsforhandlingen.
+Dersom skyldneren dør før kjennelse om konkursåpning er avsagt i henhold til § 57 eller før gjeldsforhandlingen anses for avsluttet, jf § 58, skal gjeldsforhandlingen innstilles og skyldnerens bo behandles i samsvar med arveloven.
 
 Annen del Konkurs
 

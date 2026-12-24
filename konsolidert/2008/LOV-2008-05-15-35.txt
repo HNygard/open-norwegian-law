@@ -68,6 +68,7 @@ IKKE FULLSTENDIG: 252 endringer er ikke satt inn:
   LOV-2013-06-21-92: § 90 nåværende åttende til ellevte ledd blir sjuende til tiende ledd. (an earlier change of § 90 was left out)
   LOV-2013-06-21-92: § 90 nåværende åttende til ellevte ledd blir sjuende til tiende ledd. (an earlier change of § 90 was left out)
   LOV-2013-06-21-92: § 108 annet ledd bokstav a skal lyde: (an earlier change of § 108 was left out)
+  LOV-2013-06-21-92: Kapittel 14 skal lyde: (the text of chapter 14 has no §§)
   LOV-2013-06-21-92: Nåværende § 90 femte ledd oppheves. Nåværende sjette ledd blir femte ledd, der bokstav c skal lyde: (not understood)
   LOV-2013-12-17-132: § 90 annet ledd nytt fjerde punktum skal lyde: (an earlier change of § 90 was left out)
   LOV-2013-12-17-132: § 98 annet ledd første punktum skal lyde: (an earlier change of § 98 was left out)
@@ -104,8 +105,8 @@ IKKE FULLSTENDIG: 252 endringer er ikke satt inn:
   LOV-2015-12-18-127: § 66 første ledd bokstav c skal lyde: (an earlier change of § 66 was left out)
   LOV-2015-12-18-127: § 66 annet ledd bokstav b skal lyde: (an earlier change of § 66 was left out)
   LOV-2016-04-22-3: 26. I lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her skal § 66 annet ledd bokstav b lyde: (an earlier change of § 66 was left out)
-  LOV-2016-05-20-11: § 126 første ledd annet punktum skal lyde: (no § 126)
-  LOV-2016-05-20-11: § 127 første ledd skal lyde: (no § 127)
+  LOV-2016-05-20-11: § 126 første ledd annet punktum skal lyde: (an earlier change of § 126 was left out)
+  LOV-2016-05-20-11: § 127 første ledd skal lyde: (an earlier change of § 127 was left out)
   LOV-2016-05-20-11: § 127 sjette ledd innledningen og bokstav c og d skal lyde: (several kinds of places)
   LOV-2016-06-17-56: § 106 a første ledd ny bokstav l skal lyde: (an earlier change of § 106a was left out)
   LOV-2016-06-17-58: § 28 femte ledd skal lyde: (an earlier change of § 28 was left out)
@@ -193,7 +194,6 @@ IKKE FULLSTENDIG: 252 endringer er ikke satt inn:
   LOV-2022-04-29-26: § 22 skal lyde: (no § 22)
   LOV-2022-04-29-26: § 66 første ledd bokstav a skal lyde: (an earlier change of § 66 was left out)
   LOV-2022-04-29-26: § 108 annet ledd bokstav a skal lyde: (an earlier change of § 108 was left out)
-  LOV-2022-06-17-60: 1. I lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her skal ny § 103 a lyde: (1 places, no text)
   LOV-2023-06-02-20: § 76 annet ledd annet punktum skal lyde: (an earlier change of § 76 was left out)
   LOV-2023-06-02-20: § 77 fjerde ledd første punktum skal lyde: (an earlier change of § 77 was left out)
   LOV-2023-06-02-20: § 77 sjette ledd skal lyde: (an earlier change of § 77 was left out)
@@ -203,8 +203,8 @@ IKKE FULLSTENDIG: 252 endringer er ikke satt inn:
   LOV-2023-06-02-20: Nåværende § 78 syvende ledd blir nytt åttende ledd og skal lyde: (ledd 7 became 10, not 8)
   LOV-2023-06-02-20: Nåværende § 78 åttende ledd blir nytt niende ledd og skal lyde: (ledd 7 became 10, not 8)
   LOV-2023-06-02-20: Nåværende § 78 åttende ledd blir nytt niende ledd og skal lyde: (ledd 7 became 10, not 8)
-  LOV-2023-06-16-58: § 126 nytt annet ledd skal lyde: (no § 126)
-  LOV-2023-06-16-58: § 126 nytt femte ledd skal lyde: (no § 126)
+  LOV-2023-06-16-58: § 126 nytt annet ledd skal lyde: (an earlier change of § 126 was left out)
+  LOV-2023-06-16-58: § 126 nytt femte ledd skal lyde: (an earlier change of § 126 was left out)
   LOV-2023-06-16-58: § 129 femte ledd annet punktum skal lyde: (no § 129)
   LOV-2024-04-19-19: § 66 første ledd bokstav f til h skal lyde: (an earlier change of § 66 was left out)
   LOV-2024-04-19-19: § 66 første ledd bokstav f til h skal lyde: (an earlier change of § 66 was left out)
@@ -1234,6 +1234,13 @@ Uten utlendingens skriftlige samtykke kan undersøkelser som nevnt i første led
 Beslutning om undersøkelse skal så vidt mulig være skriftlig og opplyse om hva saken gjelder, formålet med undersøkelsen og hva undersøkelsen omfatter. En muntlig beslutning skal snarest mulig nedtegnes. Før undersøkelsen foretas, skal beslutningen så vidt mulig leses opp eller forevises utlendingen. Foreligger det ingen skriftlig beslutning, skal det så vidt mulig muntlig opplyses hva saken gjelder og formålet med undersøkelsen.
 Ved gjennomføring av undersøkelser etter denne paragraf gjelder reglene i straffeprosessloven §§ 199 (vitne til ransaking), 199 a (pålegg om å gi politiet tilgang til datasystem ved ransaking), 200 annet ledd (tilkalling av medlem av husstand eller nabo ved ransaking, og om å åpne adgang med makt mv.) og 201 (skånsom ransaking) tilsvarende.
 
+§ 103 a. Test for sykdommen covid-19 utløst av SARS-CoV-2
+Dersom det er nødvendig for å kunne gjennomføre en uttransportering, kan politiet pålegge utlendingen å gjennomføre en godkjent test for avdekking av sykdommen covid-19 utløst av SARS-CoV-2. Dette skal skje gjennom bruk av PCR-test eller en tilsvarende testmetode som kan gjennomføres på medisinskfaglig forsvarlig måte uten å påføre fare.
+Dersom utlendingen ikke medvirker til å følge opp et pålegg etter første ledd om å teste seg, kan politimesteren eller den politimesteren gir fullmakt, avgjøre at testen skal tas med tvang når dette er nødvendig.
+En avgjørelse etter annet ledd om å gjennomføre en test med tvang kan bringes inn for retten med oppsettende virkning.
+Testen skal gjennomføres av lege eller annet kvalifisert helsepersonell og så skånsomt som mulig.
+Politiet kan innhente resultatet av testen uten hinder av taushetsplikten etter helsepersonelloven § 21 og uten hinder av taushetsplikt utlevere opplysninger om resultatet til fremmede stater og private aktører så langt det er nødvendig for iverksetting av vedtak etter § 90. Personopplysningsloven gjelder for behandlingen av opplysningene hvis ikke annet er bestemt i lov eller forskrift. Kongen kan gi forskrift om behandlingen av opplysningene.
+
 § 103 b. Visitasjon og undersøkelse i forbindelse med registrering av søknad om beskyttelse
 I forbindelse med registrering av en søknad om beskyttelse kan det rutinemessig foretas visitasjon av utlendingen og undersøkelse av gjenstander som utlendingen medbringer, med det formål å avdekke opplysninger om identitet, reiserute og andre opplysninger av betydning for søknaden, samt for å ivareta sikkerheten på registreringsstedet. Visitasjon eller undersøkelse skal ikke foretas dersom det er åpenbart unødvendig.
 For slike formål som nevnt i første ledd kan det også foretas undersøkelse av elektroniske enheter og brukerkontoer på nettverksbaserte kommunikasjons- og lagringstjenester som slike enheter gir tilgang til, med mindre
@@ -1655,4 +1662,12 @@ Ved utvidelse av EØS-avtalen til nye avtaleparter kan Kongen i forskrift fastse
 § 125 a. Rett til fortsatt opphold for britiske borgere og deres familiemedlemmer
 Kongen kan gi forskrift om rett til opphold for britiske borgere som har oppholdsrett eller varig oppholdsrett etter §§ 111, 112 eller 115 på det tidspunktet bestemmelsene i EØS-avtalen ikke lenger kommer til anvendelse overfor Storbritannia, og om rett til opphold for deres familiemedlemmer, jf. § 110. Kongen kan gi forskrift om søknadsfrister, klage, gebyr mv. for personer som nevnt i første punktum. Forskriftene kan avvike fra øvrige bestemmelser i loven.
 
-Kapittel 14. Særskilte regler for saker som berører grunnleggende nasjonale interesser eller utenrikspolitiske hensyn
+Kapittel 14 Avsluttende bestemmelser
+
+§ 126. Forskrifter i medhold av loven
+Foruten forskrifter som nevnt i de enkelte paragrafer, kan Kongen i forskrift gi nærmere regler til gjennomføring av loven.
+[usikker: LOV-2013-06-21-92, LOV-2016-05-20-11, LOV-2023-06-16-58]
+
+§ 127. Ikrafttreden og overgangsbestemmelser
+Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid. Fra den tiden loven trer i kraft oppheves lov 24. juni 1988 nr. 64 om utlendingers adgang til riket og deres opphold her. Kongen kan gi overgangsbestemmelser i forskrift.
+[usikker: LOV-2013-06-21-92, LOV-2016-05-20-11]

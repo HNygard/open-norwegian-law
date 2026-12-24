@@ -10,7 +10,7 @@ Lov 1. april 2005 nr. 15 om universiteter og høyskoler (universitets- og høysk
 
 OPPHEVET ved LOV-2024-03-08-9
 
-IKKE FULLSTENDIG: 61 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 59 endringer er ikke satt inn:
   LOV-2008-12-12-105: § 1-4 Særlig ansvar for enkelte institusjoner annet ledd skal lyde: (not understood)
   LOV-2008-12-12-105: § 3-2 Grader, yrkesutdanninger og titler første ledd skal lyde: (not understood)
   LOV-2008-12-12-105: § 3-7 Studentopptak mv. sjette, syvende og åttende ledd skal lyde: (not understood)
@@ -65,9 +65,7 @@ IKKE FULLSTENDIG: 61 endringer er ikke satt inn:
   LOV-2021-06-11-81: § 4-9 femte til åttende ledd blir nye fjerde til sjuende ledd. (ledd 4 became 4, not 3)
   LOV-2021-06-11-81: § 4-9 femte til åttende ledd blir nye fjerde til sjuende ledd. (ledd 4 became 4, not 3)
   LOV-2021-06-11-81: § 4-9 femte til åttende ledd blir nye fjerde til sjuende ledd. (ledd 4 became 4, not 3)
-  LOV-2021-06-11-81: § 3-5 skal lyde: (§ 3-5 wanted, § 3-5, 3-5a, 3-5b, 3-5c, 3-5d, 3-5e, 3-5f, 3-5g, 3-5h given)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
-  LOV-2022-06-17-68: § 3-5 h skal lyde: (no § 3-5h)
   LOV-2022-06-17-68: § 3-7 syvende og åttende ledd skal lyde: (an earlier change of § 3-7 was left out)
   LOV-2022-06-17-68: § 3-7 syvende og åttende ledd skal lyde: (an earlier change of § 3-7 was left out)
   LOV-2022-06-17-68: § 7-6 andre ledd skal lyde: (an earlier change of § 7-6 was left out)
@@ -191,15 +189,39 @@ Ved vurdering av søknader om godkjenning av utenlandsk høyere utdanning kan de
 Vedtak om godkjenning kan fattes ved helt eller delvis automatisert saksbehandling. Søkeren kan kreve at vedtaket overprøves manuelt.
 Fødselsnummer, D-nummer og informasjon om at en person har godkjenningsvedtak etter første ledd, kan deles automatisk med en portal for deling av vitnemål og dokumentasjon om oppnådd kompetanse, jf. § 4-14 første ledd. Vedtak kan bare deles når den registrerte har bestemt det.
 
-§ 3-5. Godskriving og faglig godkjenning
-Universiteter og høyskoler som tilbyr akkrediterte studier etter denne lov, skal godskrive beståtte emner, fag, eksamener eller prøver fra andre universiteter og høyskoler som tilbyr akkrediterte studier med samme antall studiepoeng i den utstrekning de oppfyller de faglige krav for en bestemt eksamen, grad eller utdanning ved institusjonen. Vedkommende institusjon skal påse at det ikke gis dobbel uttelling for samme faginnhold innenfor samme grad.
-Universiteter og høyskoler som tilbyr akkrediterte studier etter denne lov, kan gi fritak for deler av utdanning på grunnlag av annen velegnet eksamen eller prøve. Dokumentasjon av realkompetanse kan også gi grunnlag for fritak. Departementet kan pålegge institusjonene å samordne sin praksis.
-Universiteter og høyskoler som er akkrediterte etter denne lov avgjør selv søknader fra enkeltpersoner om godkjenning av annen høyere utdanning som faglig jevngod med utdanning som tilbys ved den enkelte institusjon. Godkjenning etter denne bestemmelsen gir rett til å bruke den tittel som er fastsatt for den utdanningen det er jevnført med.
-I særlige tilfeller kan godkjenning etter tredje ledd gis helt eller delvis på grunnlag av kunnskaper som er dokumentert på annen måte enn ved eksamen. Prøve til kontroll av de dokumenterte kunnskaper eller tilleggsprøve kan kreves avlagt.
-NOKUT har ansvar for å formidle informasjon om institusjonenes vedtak om godkjenning av høyere utdanning etter tredje ledd og skal legge til rette for en samordnet nasjonal praksis.
-For vurdering av utenlandsk doktorgrad i andre tilfeller enn ved søknad på utlyst stilling ved institusjonen, kan styret ved institusjonen fastsette at søkeren skal betale et vederlag som dekker institusjonens utgifter for vurderingen.
-Departementet kan gi forskrift om godskriving, saksbehandling og klageadgang etter denne bestemmelsen.
-[usikker: LOV-2021-06-11-81]
+§ 3-5. Faglig godkjenning av utenlandsk høyere utdanning
+Universiteter og høyskoler som tilbyr akkrediterte studier etter denne loven, kan, etter søknad fra enkeltpersoner, godkjenne bestått utenlandsk høyere utdanning som del av søkerens studium ved institusjonen.
+Godkjenningen er en faglig vurdering av om studenten har oppnådd et bestemt faglig nivå, det vil si et læringsutbytte tilsvarende det som er fastsatt for de aktuelle emnene ved studiet ved institusjonen. En slik godkjenning innebærer at studenten ikke må ta tilsvarende eksamen, emne eller utdanning på nytt, og at studenten skal få uttelling i studiepoeng tilsvarende dette faglige nivået.
+Ved godkjenning av utenlandsk høyere utdanning fra en stat som har ratifisert Lisboakonvensjonen, skal utdanningsinstitusjonen godkjenne den utenlandske høyere utdanningen, med mindre institusjonen kan påvise betydelige forskjeller mellom utdanningen som det er søkt om godkjenning for, og utdanningen den sammenlignes med.
+
+§ 3-5 a. Faglig jevngodhetsvurdering av fullført grad fra utenlandsk høyere utdanning
+Universiteter og høyskoler som er institusjonsakkrediterte, kan, etter søknad fra enkeltpersoner, avgjøre om en fullført grad tatt ved et utenlandsk universitet eller høyskole er faglig jevngod med et studium ved institusjonen.
+Godkjenning etter første ledd gir rett til å bruke tittelen som er fastsatt for studiet som utdanningen er jevnført med.
+
+§ 3-5 b. Faglig vurdering av udokumentert utenlandsk høyere utdanning
+Universiteter og høyskoler som er institusjonsakkrediterte, kan, etter søknad fra enkeltpersoner, godkjenne en utenlandsk høyere utdanning som helt eller delvis ikke kan dokumenteres. Det kan kreves at søkeren avlegger prøve til kontroll av kunnskap, ferdigheter og generell kompetanse.
+
+§ 3-5 c. Faglig vurdering av utenlandsk doktorgrad – rett til å kreve vederlag
+Styret ved institusjonen kan bestemme at søkere skal betale et vederlag som dekker institusjonens utgifter til faglig vurdering av utenlandsk doktorgrad. Det kan ikke kreves vederlag for faglig vurdering når personen søker en utlyst stilling ved institusjonen.
+
+§ 3-5 d. Utdanninger akkreditert etter privathøyskoleloven eller tidligere ordninger
+Utdanninger som er akkreditert etter den tidligere privathøyskoleloven eller tidligere ordninger for akkreditering av høyere utdanning, likestilles med akkreditert utdanning etter denne loven.
+
+§ 3-5 e. Faglig godkjenning av utdanning fra annen institusjon som er regulert av denne loven
+Universiteter og høyskoler som tilbyr akkrediterte studier etter denne loven, skal, etter søknad fra enkeltpersoner, godkjenne beståtte studier, emner, fag, eksamener eller prøver fra andre utdanningsinstitusjoner som er regulert av denne loven, som del av søkerens studium ved institusjonen, med samme antall studiepoeng. Dette skal skje i den utstrekning de oppfyller de faglige kravene til en bestemt eksamen, et bestemt emne, en bestemt utdanning eller en bestemt grad ved institusjonen.
+Godkjenningen er en faglig vurdering av om studenten har oppnådd et bestemt faglig nivå. Det innebærer at læringsutbyttet må tilsvare det som kreves for tilsvarende emner for det aktuelle studiet ved institusjonen. En slik godkjenning innebærer at studenten ikke må ta tilsvarende eksamen, emne, utdanning eller grad på nytt.
+Institusjonen som godkjenner, skal sikre at det ikke gis dobbel uttelling for samme faginnhold innenfor samme grad.
+
+§ 3-5 f. Faglig godkjenning av utdanning som ikke er regulert av denne loven, og av dokumentert realkompetanse
+Universiteter og høyskoler som tilbyr akkrediterte studier etter denne loven, kan, etter søknad fra enkeltpersoner, godkjenne bestått utdanning fra norske utdanningsinstitusjoner som ikke er regulert av denne loven, og utenlandsk utdanning som ikke er høyere utdanning, samt dokumentert realkompetanse, som del av søkerens studium ved institusjonen.
+Godkjenningen er en faglig vurdering av om studenten har oppnådd et bestemt faglig nivå, det vil si et læringsutbytte tilsvarende det som kreves for de aktuelle emnene. En slik godkjenning innebærer at det gis uttelling i studiepoeng tilsvarende dette faglige nivået.
+
+§ 3-5 g. Forskrifter om godkjenning
+Departementet kan gi forskrift om godkjenning av utenlandsk høyere utdanning, norsk høyere utdanning, annen utdanning og dokumentert realkompetanse. Departementet kan også gi forskrift om saksbehandling og klageadgang.
+
+§ 3-5 h. Samordning av vedtak om godkjenning av utenlandsk høyere utdanning
+Departementet kan pålegge universiteter og høyskoler å samordne sin praksis om godkjenning av utenlandsk høyere utdanning.
+Universiteter og høyskoler skal registrere vedtak om faglig godkjenning av utenlandsk høyere utdanning i et felles register for godkjenning. Departementet gir forskrift om nærmere regulering av registeret, herunder hvilke personopplysninger som kan registreres.
 
 § 3-6. Krav for opptak til høyere utdanning
 Det generelle grunnlag for opptak som student (generell studiekompetanse) er fullført og bestått norsk videregående opplæring med de krav til fagsammensetning og timefordeling som departementet fastsetter. Departementet kan fastsette at også annen høvelig utdanning eller kombinasjon av utdanning og yrkespraksis skal være generelt opptaksgrunnlag. Institusjonen skal vurdere om søkere har kvalifikasjoner likeverdig med de fastsatte krav for opptak.
@@ -301,16 +323,10 @@ Studentene og institusjonen skal ha like mange representanter i utvalget. Utvalg
 Arbeidstilsynet skal føre tilsyn med at kravene til det fysiske og psykososiale læringsmiljøet i § 4-3 første og andre ledd overholdes. Arbeidsmiljøloven kapittel 18 om tilsyn og tvangsmidler mv. gjelder så langt det passer.
 Digitaliseringsdirektoratet skal føre tilsyn med det digitale læringsmiljøet.
 Departementet kan gi forskrift om krav til og tilsyn med læringsmiljøet.
-§ 4-5 oppheves.
 
 § 4-4. Studentenes representasjon i institusjonens organer
 Studentene skal ha minst 20 prosent av medlemmene i alle kollegiale organ som tildeles beslutningsmyndighet. Der dette ikke utgjør mer enn ett medlem, skal studentene ha rett til å møte med ytterligere en student med tale- og forslagsrett.
 Bestemmelsen i første ledd kan fravikes dersom det delegerende organ enstemmig bestemmer noe annet.
-
-§ 4-5. Rett til foreldrepermisjon
-En student som får barn under studiene, skal gis rett til permisjon fra studiene under svangerskap og til omsorg for barn. Studenten skal ha rett til å gjenoppta sine studier på tilsvarende nivå som før permisjonen. Bestemmelsene i arbeidsmiljøloven §§ 12-1 til 12-5 og § 12-7 gjelder så langt de passer.
-Universiteter og høyskoler skal legge til rette for at studenter som er i permisjon etter første ledd, kan gjenoppta sine studier så raskt som mulig etter endt permisjon.
-[usikker: LOV-2008-12-12-105, LOV-2014-06-20-55]
 
 § 4-6. Studentenes taushetsplikt
 En student som i studiesammenheng får kjennskap til noens personlige forhold, har taushetsplikt etter de regler som gjelder for yrkesutøvere på vedkommende livsområde. Institusjonen skal utarbeide taushetsplikterklæring som må underskrives av de studenter dette er aktuelt for.

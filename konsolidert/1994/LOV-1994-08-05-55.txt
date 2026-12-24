@@ -8,10 +8,9 @@ Endringslover: LOV-1999-07-02-61, LOV-2000-06-23-56, LOV-2001-05-18-24, LOV-2001
 
 Lov om vern mot smittsomme sykdommer.
 
-IKKE FULLSTENDIG: 22 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
   LOV-2000-06-23-56: Lov om helsemessig og sosial beredskap. (listed as changed, but no change was read)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
-  LOV-2005-06-17-90: § 5-9 skal lyde: (1 places, no text)
   LOV-2011-06-24-29: § 4-10 tredje ledd oppheves. (a move in § 4-10 was not understood)
   LOV-2011-06-24-29: § 4-10 første til tredje ledd skal lyde: (3 places, 2 texts)
   LOV-2011-06-24-29: Nåværende fjerde ledd blir nytt tredje ledd og skal lyde: (1 places, 2 texts)
@@ -22,8 +21,6 @@ IKKE FULLSTENDIG: 22 endringer er ikke satt inn:
   LOV-2020-03-27-17: Midlertidig lov om forskriftshjemmel for å avhjelpe konsekvenser av utbrudd av Covid-19 mv. (koronaloven) (listed as changed, but no change was read)
   LOV-2020-04-24-34: Lov om endringer i midlertidig lov om forskriftshjemmel for å avhjelpe konsekvenser av utbrudd av Covid-19 mv. (koronaloven) (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2022-06-17-55: § 8-1 andre og tredje ledd skal lyde: (§ 8-1 has no ledd 3)
-  LOV-2022-06-17-55: § 8-1 andre og tredje ledd skal lyde: (§ 8-1 has no ledd 3)
   LOV-2023-12-20-106: § 3-8 nytt andre ledd skal lyde: (ledd 4 became 6, not 5)
   LOV-2023-12-20-106: Noverande andre og tredje ledd blir tredje og fjerde ledd. (ledd 4 became 6, not 5)
   LOV-2023-12-20-106: Noverande andre og tredje ledd blir tredje og fjerde ledd. (ledd 4 became 6, not 5)
@@ -302,7 +299,6 @@ Kopi av hastevedtak skal omgående sendes til smittevernnemnda.
 Smittevernnemndas vedtak kan bringes inn for tingretten etter reglene i tvisteloven kapittel 36. Dette gjelder også hastevedtak etter § 5-8.
 Vedtak om tvungen isolering i sykehus etter § 5-3 kan settes i verk dersom vedtaket bringes inn for tingretten. Vedtak om tvungen legemiddelbehandling etter § 5-3 skal ikke settes i verk dersom vedtaket bringes inn for tingretten.
 Søksmål kan reises av den vedtaket retter seg mot eller vedkommendes nærmeste, av fylkesmannen eller Statens helsetilsyn. En mindreårig kan opptre som part og gjøre partsrettigheter gjeldende dersom vedkommende er fylt 12 år og forstår hva saken gjelder.
-[usikker: LOV-2005-06-17-90]
 
 Kap. 6 Rett til smittevernhjelp m.m.
 
@@ -385,8 +381,8 @@ Kap. 8. Straff, erstatning, klage, ikrafttredelse og overgangsbestemmelser
 
 § 8-1. Straff
 Med unntak av overtredelse av plikter etter § 5-1 eller plikter som omfattes av helsepersonellovgivningen, straffes forsettlig eller uaktsom overtredelse av loven her eller vedtak gitt med hjemmel i loven med bot eller fengsel inntil 2 år. Dersom overtredelsen har tap av menneskeliv eller betydelig skade på kropp eller helse som følge, er straffen bot eller fengsel inntil 4 år.
+Forsettlig eller grovt uaktsom overtredelse av bestemmelser i forskrift som har til formål å hindre eller motvirke overføring av SARS-CoV-2, straffes med bot eller fengsel inntil 6 måneder når det i forskriften er bestemt at slik overtredelse er straffbar. Det kan for slike bestemmelser også fastsettes i forskrift lavere strafferammer og at overtredelse bare er straffbart på nærmere vilkår.
 Overtredelse av § 4A-2 første ledd straffes ikke.
-[usikker: LOV-2022-06-17-55]
 
 § 8-3. Klage over vedtak
 Fylkesmannen avgjør klage over kommunalt eller interkommunalt vedtak såfremt ikke noe annet er bestemt i loven.

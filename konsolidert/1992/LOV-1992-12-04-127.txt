@@ -8,10 +8,9 @@ Endringslover: LOV-1993-12-17-126, LOV-1994-06-16-18, LOV-1994-06-24-45, LOV-199
 
 Lov om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsloven)
 
-IKKE FULLSTENDIG: 38 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
   LOV-1993-12-17-126: § 5-4 første ledd tredje og fjerde punktum skal lyde: (§ 5-4 ledd 1 has no punktum 4)
   LOV-1993-12-17-126: § 5-4 første ledd tredje og fjerde punktum skal lyde: (§ 5-4 ledd 1 has no punktum 4)
-  LOV-1994-06-16-18: Ny § 10-2 skal lyde: (there is a § 10-2 already)
   LOV-1996-02-02-6: Kapittel 6 skal lyde: (the chapter's text does not start with its heading)
   LOV-1997-06-13-44: 59. I lov 4 desember 1992 nr 127 om kringkasting skal § 6-1 første ledd annet punktum lyde: (an earlier change of § 6-1 was left out)
   LOV-1998-05-22-32: § 5-1 til § 5-6 oppheves. (not understood)
@@ -19,7 +18,6 @@ IKKE FULLSTENDIG: 38 endringer er ikke satt inn:
   LOV-2000-01-14-5: § 3-1 første, tredje, femte og sjette ledd skal lyde: (§ 3-1 has no ledd 5)
   LOV-2000-01-14-5: § 3-1 første, tredje, femte og sjette ledd skal lyde: (§ 3-1 has no ledd 5)
   LOV-2000-01-14-5: § 3-1 første, tredje, femte og sjette ledd skal lyde: (§ 3-1 has no ledd 5)
-  LOV-2000-01-14-5: § 10-2 første ledd skal lyde: (an earlier change of § 10-2 was left out)
   LOV-2000-01-14-5: § 2-5 første ledd første punktum og andre ledd skal lyde: (several kinds of places)
   LOV-2000-01-14-6: § 6-1 tredje ledd skal lyde: (an earlier change of § 6-1 was left out)
   LOV-2003-01-31-8: § 2-1 første ledd skal lyde: (a move in § 2-1 was not understood)
@@ -32,9 +30,7 @@ IKKE FULLSTENDIG: 38 endringer er ikke satt inn:
   LOV-2003-01-31-8: Nåværende § 8-2 femte ledd blir § 8-2 fjerde ledd. (ledd 4 became 4, not 3)
   LOV-2003-01-31-8: Nåværende tredje til femte ledd blir fjerde til nytt sjette ledd. (not understood)
   LOV-2004-07-02-68: Lov om endringar i einskilde lover som følgje av etableringa av Medietilsynet. (listed as changed, but no change was read)
-  LOV-2005-06-17-98: Noverande §§ 10-4 og 10-5 blir §§ 10-5 og 10-6. (no § 10-5)
   LOV-2005-06-17-98: § 2-2 skal endrast slik: (not understood)
-  LOV-2007-02-16-6: § 10-5 tredje ledd skal lyde: (an earlier change of § 10-5 was left out)
   LOV-2011-06-17-17: § 2-1 sjette ledd blir oppheva. (an earlier change of § 2-1 was left out)
   LOV-2012-12-14-91: § 3-1 andre ledd skal lyde: (an earlier change of § 3-1 was left out)
   LOV-2015-02-06-7: § 3-1 andre ledd skal lyde: (an earlier change of § 3-1 was left out)
@@ -46,7 +42,6 @@ IKKE FULLSTENDIG: 38 endringer er ikke satt inn:
   LOV-2019-06-21-58: § 7-1 tredje ledd oppheves. Nåværende fjerde ledd blir nytt tredje ledd, som skal lyde: (ledd 4 became 4, not 3)
   LOV-2024-12-13-76: 2. I lov 4. desember 1992 nr. 127 om kringkasting og audiovisuelle bestillingstjenester skal § 2-2 første ledd lyde: (an earlier change of § 2-2 was left out)
   LOV-2025-02-28-2: § 2-1 tredje ledd skal lyde: (an earlier change of § 2-1 was left out)
-  LOV-2025-02-28-2: Nytt kapittel 5 A skal lyde: (there is a § 5 A already)
 
 Ot.prp.nr.78 (1991–1992), Innst.O.nr.7 (1992–1993), Besl.O.nr.3 (1992–1993). Odels- og lagtingsvedtak hhv. 26. oktober og 4. november 1992. Fremmet av Kulturdepartementet. Jf. EØS-avtalen vedlegg nr. X punkt 1 (Rdir 89/552/EØF).
 Opphevelse av følgende lover:
@@ -314,6 +309,47 @@ Enhver fysisk og juridisk person hvis rettmessige interesser er blitt krenket ve
 Retten etter første ledd gjelder overfor kringkastere underlagt norsk jurisdiksjon.
 [usikker: LOV-1998-05-22-32]
 
+Kap. 5 A. Videodelingsplattformtjenester
+
+§ 5 A-1. Jurisdiksjon
+Kongen kan gi forskrift om når en tilbyder av en videodelingsplattform er underlagt norsk jurisdiksjon.
+
+§ 5 A-2. Registreringsplikt
+Tilbydere av videodelingsplattformer under norsk jurisdiksjon plikter å registrere seg hos Medietilsynet. Kongen kan gi forskrift om registreringsplikten.
+
+§ 5 A-3. Beskyttelse av mindreårige mot skadelig og alvorlig skadelig innhold
+Tilbydere av videodelingsplattformer skal treffe hensiktsmessige tiltak for å beskytte mindreårige mot skadelig og alvorlig skadelig innhold i bildeprogrammer, brukergenererte videoer, reklame, sponsing og produktplassering i videodelingsplattformtjenesten.
+Kongen kan gi forskrift om beskyttelse av mindreårige mot skadelig og alvorlig skadelig innhold i videodelingsplattformtjenester, for eksempel om bruk av personopplysninger om mindreårige.
+
+§ 5 A-4. Beskyttelse av allmennheten mot ulovlig innhold
+Tilbydere av videodelingsplattformer skal treffe hensiktsmessige tiltak for å beskytte allmennheten mot bildeprogrammer, brukergenererte videoer og reklame, produktplassering og sponsing i tjenesten som har et innhold som strider mot straffeloven §§ 136 bokstav a, 183, 185, 263 og 311.
+
+§ 5 A-5. Reklame, sponsing og produktplassering som markedsføres, selges eller tilrettelegges av tilbydere av videodelingsplattformer
+§ 3-1 første ledd og §§ 3-3, 3-4, 3-6 og 3-7 gjelder tilsvarende for reklame, sponsing og produktplassering som markedsføres, selges eller tilrettelegges av tilbydere av videodelingsplattformer og som inngår i eller følger med bildeprogrammer eller brukergenererte videoer.
+Kongen kan gi forskrift om reklame, sponsing og produktplassering som markedsføres, selges eller tilrettelegges av tilbydere av videodelingsplattformer.
+
+§ 5 A-6. Reklame, sponsing og produktplassering som markedsføres, selges eller tilrettelegges av andre enn tilbydere av videodelingsplattformer
+Tilbydere av videodelingsplattformer skal treffe hensiktsmessige tiltak for å sikre at reklame, sponsing og produktplassering som markedsføres, selges eller tilrettelegges av andre enn tilbyderne, og som inngår i eller følger med bildeprogrammer eller brukergenererte videoer, oppfyller kravene i:
+  a) § 3-1 første ledd og §§ 3-3, 3-4, 3-6 og 3-7 i loven her
+  b) markedsføringsloven § 2
+  c) alkoholloven §§ 9-1 og 9-2 og forskrifter fastsatt i medhold av disse paragrafene
+  d) tobakksskadeloven §§ 22 og 23 og forskrifter fastsatt i medhold av disse paragrafene
+  e) pengespilloven § 6
+  f) forskrifter fastsatt i medhold av legemiddelloven § 19 andre ledd.
+Kongen kan gi forskrift om reklame, sponsing og produktplassering som markedsføres, selges eller tilrettelegges av andre enn tilbydere av videodelingsplattformer.
+
+§ 5 A-7. Hensiktsmessige tiltak
+Hensiktsmessige tiltak etter §§ 5 A-3, 5 A-4 og 5 A-6 skal være gjennomførbare og forholdsmessige og ta hensyn til videodelingsplattformtjenestens størrelse og art. Tiltakene skal ikke føre til forhåndskontroll eller opplastingsfiltrering av innhold i strid med ehandelsloven § 19.
+Kongen kan gi forskrift om hvilke hensiktsmessige tiltak tilbydere av videodelingsplattformer skal treffe etter §§ 5 A-3, 5 A-4 og 5 A-6.
+
+§ 5 A-8. Utenrettslig klagenemnd
+Medietilsynet kan gi forskrift om opprettelse av en klagenemnd for løsning av tvister mellom brukere og tilbydere av videodelingsplattformer om hensiktsmessige tiltak som tilbyderne er forpliktet til å treffe i eller i medhold av denne loven.
+Klagenemnda skal opptre uavhengig ved behandling av klager og kan ikke instrueres.
+Medietilsynet kan gi forskrift om klagenemnda, blant annet om nemndas sammensetning, kompetanse og organisering.
+
+§ 5 A-9. Tilsyn
+Kongen kan gi forskrift om tilsyn med etterlevelsen av bestemmelsene i kapittelet her.
+
 Kap. 6. Norsk rikskringkasting
 
 § 6-1. Norsk rikskringkastings organisasjon, aktiva m.v.
@@ -350,12 +386,6 @@ Kringkastingssjefen tilsettes av Kongen for åtte år. Ingen kan ha stillingen i
 
 § 6-4. Finansiering m.v.
 Virksomheten i Norsk rikskringkasting AS finansieres ved statlige tilskudd, salgsinntekter m.v. Virksomheten kan ikke finansieres ved reklame i NRKs allmennkanaler eller tekstfjernsyn.
-[usikker: LOV-1996-02-02-6]
-
-§ 6-5. Den tekniske virksomhet m.v.
-Norsk rikskringkasting leder den programtekniske virksomhet. Televerket leder den øvrige tekniske virksomhet i samsvar med avtale med Norsk rikskringkasting.
-Kongen kan bestemme grensen mellom de to områder og ta avgjerd i mangel av avtale.
-Kongen kan gi nærmere regler om bruken av sender- og linjetekniske anlegg.
 [usikker: LOV-1996-02-02-6]
 
 Kap. 7. Kringkastingsrådet og distriktsprogramrådene
@@ -426,7 +456,6 @@ Overtredelse av bestemmelser gitt i eller i medhold av kapittel 9, jf. § 10-1 f
 
 § 10-2. Advarsel
 Når bestemmelser eller vilkår fastsatt i eller i medhold av loven her er overtrådt, kan tilsynsmyndigheten gi den ansvarlige for overtredelsen advarsel.
-[usikker: LOV-1994-06-16-18, LOV-2000-01-14-5]
 
 § 10-3. Overtredelsesgebyr.
 Tilsynsmyndigheten kan ved overtredelse av bestemmelsene i §§ 2-1 til 2-11, §§ 2-13 til 2-19, kapittel 3, §§ 5 A-2, 5 A-5, 6-4, 8-1 og 8-2 eller forskrift eller enkeltvedtak fastsatt i medhold av disse bestemmelsene, ilegge den ansvarlige for overtredelsen overtredelsesgebyr beregnet etter regler fastsatt av Kongen.
@@ -442,6 +471,8 @@ Kongen kan gi forskrift om ileggelse av tvangsmulkt, herunder om vilkår for tva
 § 10-5. Tidsavgrenset forbud mot å sende reklame, inndragning av konsesjon m.v.
 Når bestemmelse i kapittel 3 eller forskrift gitt i medhold av kapittel 3 er overtrådt av noen som har handlet på vegne av en kringkaster, kan Statens medieforvaltning forby selskapet å sende reklame i en tidsavgrenset periode.
 Ved gjentatte eller grove overtredelser av denne lov eller bestemmelse eller vilkår fastsatt i medhold av loven foretatt av noen som har handlet på vegne av person eller foretak som er gitt konsesjon i medhold av §§ 2-1 eller 2-2, kan Statens medieforvaltning inndra konsesjonen. Inndragningen kan gjøres tidsavgrenset.
-Kongen kan gi nærmere regler om vedtak om forbud mot å sende reklame og inndragning av konsesjon, herunder om opplysningsplikt for kringkastere.
-Nåværende § 10-2 blir § 10-5.
-[usikker: LOV-2005-06-17-98, LOV-2007-02-16-6]
+Kongen kan gi nærmere regler om vedtak om forbud mot å sende reklame og inndragning av konsesjon.
+
+§ 10-6. Lovens ikrafttreden m.v.
+Denne lov trer helt eller delvis i kraft fra det tidspunkt Kongen bestemmer.
+Fra samme tidspunkt oppheves lov av 13. juni 1980 nr. 36 om kringkasting, lov av 27. november 1987 nr. 71 om nærkringkasting, lov av 10. juni 1988 nr. 46 om kabelsendingar og lov av 21. desember 1990 nr. 77 om reklame i kringkasting m.v.

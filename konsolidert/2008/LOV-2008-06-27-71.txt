@@ -8,7 +8,7 @@ Endringslover: LOV-2009-05-08-27, LOV-2009-06-19-100, LOV-2010-06-25-48, LOV-201
 
 Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)
 
-IKKE FULLSTENDIG: 125 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 126 endringer er ikke satt inn:
   LOV-2009-05-08-27: Kapitlene 16-18 skal lyde: (the chapter's text does not start with its heading)
   LOV-2009-05-08-27: Kapitlene 20-33 skal lyde: (the chapter's text does not start with its heading)
   LOV-2009-05-08-27: I kapitlene 34 og 35 skal følgende paragrafer lyde: (not understood)
@@ -88,6 +88,8 @@ IKKE FULLSTENDIG: 125 endringer er ikke satt inn:
   LOV-2021-05-11-37: § 21-4 andre ledd skal lyde: (a move in § 21-4 was not understood)
   LOV-2021-05-11-37: § 21-6 skal lyde: (no § 21-6)
   LOV-2021-05-11-37: § 29-2 nytt andre punktum skal lyde: (no § 29-2)
+  LOV-2021-05-11-37: Kapittel 31 med §§ 31-1 til 31-8 og nye §§ 31-9 til 31-13 skal lyde: (no chapter 31)
+  LOV-2021-05-11-37: § 33-2 tredje ledd første punktum skal lyde: (no § 33-2)
   LOV-2021-05-11-37: Nåværende andre til sjuende ledd blir tredje til nytt åttende ledd. (not understood)
   LOV-2021-05-28-48: I lov 27. juni 2008 nr. 71 om planlegging og byggesaksbehandling skal ny § 20-9 lyde: (there is a § 20-9 already)
   LOV-2022-06-10-35: Ny § 20-9 skal lyde: (there is a § 20-9 already)
@@ -110,7 +112,6 @@ IKKE FULLSTENDIG: 125 endringer er ikke satt inn:
   LOV-2025-06-20-93: § 11-8 tredje ledd bokstav a skal lyde: (an earlier change of § 11-8 was left out)
   LOV-2025-06-20-93: § 11-8 tredje ledd bokstav b skal lyde: (an earlier change of § 11-8 was left out)
   LOV-2025-06-20-93: § 11-8 tredje ledd bokstav e skal lyde: (an earlier change of § 11-8 was left out)
-  LOV-2025-06-20-93: Nytt kapittel 12 A skal lyde: (there is a § 12 A already)
   LOV-2025-06-20-93: § 17-1 skal lyde: (no § 17-1)
   LOV-2025-06-20-93: § 17-2 skal lyde: (no § 17-2)
   LOV-2025-06-20-93: § 17-3 skal lyde: (no § 17-3)
@@ -861,7 +862,6 @@ Kapitteloverskriften til kapittel 31 skal lyde:
 
 § 29-12. Ekspropriasjon som avslagsgrunn
 Dersom et tiltak kan fordyre en vedtatt ekspropriasjon, kan kommunen avslå en søknad om tillatelse.
-Kapittel 31 med §§ 31-1 til 31-8 og nye §§ 31-9 til 31-13 skal lyde:
 
 § 31-14. Pålegg om tiltak mot overvann på bebygd eiendom
 Der det er nødvendig for å avverge fare for skade eller vesentlig ulempe på person, eiendom eller miljø, kan kommunen pålegge en eier eller fester av bebygd eiendom å sørge for forsvarlig håndtering av overvann på egen eiendom, forsvarlig avledning av overvann fra eiendommen, eller å gjennomføre en kombinasjon av håndtering og avledning av overvann. Pålegget skal kunne gjennomføres uten uforholdsmessig stor kostnad.
@@ -1016,3 +1016,126 @@ Dette gjelder likevel ikke eiendommer og begrensede rettigheter i eiendommer som
 19. I lov 17. juni 2005 nr. 101 om eigedomsregistrering (matrikkellova) skal § 2 første ledd andre punktum lyde:
 For sjøområda gjeld lova ut til ei nautisk mil utanfor grunnlinjene.
 [usikker: LOV-2009-06-19-100]
+
+Kapittel 12 A. Krav om grunneierfinansiering av infrastruktur mv.
+
+§ 12 A-1. Bruk av hensynssoner med krav om grunneierfinansiering av infrastruktur i arealplaner
+Kommunen kan i arealplaner som nevnt i §§ 11-5, 12-2 og 12-3 fastsette hensynssoner med krav om grunneierfinansiering av infrastruktur. For slike hensynssoner gjelder følgende:
+  a) Tiltakshavere plikter å betale et kostnadsbidrag til kommunen samtidig med at det søkes om igangsettingstillatelse til bygge- og anleggstiltak som nevnt i § 20-1 første ledd bokstav a, d og n innenfor hensynssonen. Kostnadsbidraget skal finansiere infrastruktur kommunen har gitt bestemmelse om etter § 12 A-2 første ledd bokstav a. Infrastrukturen skal være kostnadsberegnet, og størrelsen på kostnadsbidraget skal være kunngjort, før det kan kreves kostnadsbidrag fra tiltakshavere, jf. § 12 A-4. En grunneier eller utbygger kan inngå avtale med kommunen om realopparbeidelse av infrastruktur, som helt eller delvis trer i stedet for å betale kostnadsbidrag.
+  b) Plikten til å betale kostnadsbidrag gjelder i 30 år fra hensynssonen ble kunngjort første gang, med mindre kommunen har gitt bestemmelse til hensynssonen om en kortere varighet, jf. § 12 A-2 første ledd bokstav e.
+  c) Plikten til å betale kostnadsbidrag bortfaller når all infrastruktur er sikret etablert gjennom innbetalte kostnadsbidrag eller avtaler om opparbeidelse etter § 12 A-9, eller når hensynssonen oppheves.
+  d) Krav om særskilt rekkefølge for kommunal, fylkeskommunal og statlig infrastruktur som er nødvendig for utbyggingen, og krav om at utbygging av et område krever at nærmere angitt infrastruktur er tilstrekkelig etablert, gjelder ikke for tiltakshavere som har betalt kostnadsbidrag etter bokstav a. Kommunen kan fastsette unntak fra dette i bestemmelser etter § 12 A-2 første ledd bokstav g.
+  e) Det kan ikke inngås utbyggingsavtaler etter kapittel 17 for utbygging innenfor hensynssoner etter paragrafen her, med mindre noe annet følger av forskrift fastsatt med hjemmel i § 12 A-12 bokstav l. Reglene om opparbeidelsesplikt og refusjon etter kapittel 18 gjelder ikke for infrastruktur som det er gitt bestemmelse om etter § 12 A-2 første ledd bokstav a.
+  f) Kommunen kan ikke fastsette nye forpliktelser etter dette kapittelet for tiltak som har fått rammetillatelse.
+I en overordnet plan kan kommunen gi bestemmelser etter § 12 A-2 første ledd bokstav a og b om infrastruktur ut fra hva det er rimelig grunn til å anta at blir nødvendig å etablere i området. Størrelsen på kostnadsbidraget per kvadratmeter bruksareal (BRA) som gjelder for utbyggingen, skal være lik i alle planer og for all utbygging som ligger innenfor hensynssonen i overordnet plan. Dersom kommunen gir bestemmelser til hensynssonen i overordnet plan, skal bestemmelsene gjelde for alle senere planer innenfor hensynssonen, med mindre kommunen gir avvikende bestemmelser i etterfølgende planer. Hensynssonen kan fastsettes i en detaljregulering selv om sonen ikke tidligere er fastsatt i en overordnet plan.
+Bestemmelsene i § 11-8 a andre til femte ledd gjelder tilsvarende for planarbeid etter dette kapittelet.
+
+§ 12 A-2. Bestemmelser til hensynssone med krav om grunneierfinansiering av infrastruktur m.m.
+Kommunen kan i nødvendig utstrekning gi bestemmelser til hensynssoner etter § 12 A-1, som følger:
+  a) Det kan gis bestemmelse om ny infrastruktur, eller utvidelse, oppgradering, ombygging, flytting eller riving av eksisterende infrastruktur, som helt eller delvis skal finansieres av grunneierne og utbyggerne innenfor hensynssonen, og som er nødvendig for utbyggingen innenfor hensynssonen.
+  b) Det kan gis bestemmelse til infrastruktur som nevnt i bokstav a om omfang, utforming, funksjons- og kvalitetskrav, standardnivå, avstand til midtlinje på veg, byggegrenser, krav om særskilt rekkefølge for infrastruktur eller at infrastrukturen skal være tilstrekkelig etablert før utbygging kan finne sted, samt forbud mot eller påbud om bestemte løsninger.
+  c) Det kan gis bestemmelse om at en nærmere angitt infrastruktur som nevnt i bestemmelse etter bokstav a helt eller delvis skal bekostes av grunneieren eller utbyggeren selv.
+  d) Det kan gis bestemmelse om tiltak etter § 20-1 første ledd bokstav a, d og n som det ikke skal betales kostnadsbidrag for.
+  e) Det kan gis bestemmelse om at plikten til grunneierfinansiering av infrastrukturen skal gjelde for kortere tid enn 30 år.
+  f) Det kan gis bestemmelse om justering av kostnadsbidraget med grunnlag i relevante byggekostnadsindekser fram til betaling skjer.
+  g) Det kan gis bestemmelse om at betaling av kostnadsbidrag fra grunneiere eller utbyggere ikke skal anses som en hel eller delvis oppfyllelse av rekkefølgekrav for kommunal, fylkeskommunal eller statlig infrastruktur som gjelder for utbygging av eiendommen, jf. § 12 A-1 første ledd bokstav d.
+  h) Det kan gis bestemmelse om merverdiavgift.
+Kommunen kan gi bestemmelse etter første ledd om fylkeskommunal eller statlig infrastruktur dersom vedkommende myndighet samtykker.
+Kommunen kan gi bestemmelser etter første ledd om sosial infrastruktur som nevnt i § 17-3 andre ledd dersom departementet, etter søknad fra kommunen, samtykker. Departementet kan bare gi slikt samtykke dersom vesentlige samfunnsmessige interesser tilsier det, berørte departementer eller fylkeskommuner har gitt sin tilslutning, og spørsmålet har vært forelagt berørte grunneiere eller festere for uttalelse. Departementet kan sette vilkår for samtykket for å ivareta samfunnsmessige interesser og andre interesser.
+Når det er gitt samtykke etter andre eller tredje ledd til statlig eller fylkeskommunal infrastruktur, eller sosial infrastruktur som nevnt i § 17-3 andre ledd, gjelder bestemmelsene i dette kapittelet tilsvarende. Kommunen skal ha ansvaret for å administrere finansieringsordningen i de tilfellene statlig eller fylkeskommunal infrastruktur er omfattet av ordningen.
+
+§ 12 A-3. Forskuttering av utgifter til etablering av infrastruktur, frivillige bidrag
+Kommunen og fylkeskommunen kan forskuttere kostnadsbidrag til etablering av infrastruktur når det er gitt bestemmelser til en hensynssone etter § 12 A-2 første ledd bokstav a.
+Grunneiere og utbyggere kan inngå avtaler med kommunen, fylkeskommunen eller statlig myndighet om forskuttering av kostnadsbidrag til etablering av infrastruktur når det er gitt bestemmelse som nevnt i første ledd. Slike avtaler kan omhandle rekkefølgen på etablering av infrastruktur og realopparbeidelse av infrastruktur. Avtalene skal inneholde en tilbakebetalingsplan som ikke kan strekke seg ut over ti år fra avtaletidspunktet.
+Den som forskutterer etter andre ledd, kan kreve å få dekket nødvendige finansieringskostnader og renteutgifter.
+Det kan forskutteres også for infrastruktur som ikke er forhåndsberegnet etter § 12 A-4.
+Innbetalte forskudd skal disponeres av kommunen i samsvar med § 12 A-8.
+Kommunen kan inngå avtaler med grunneiere og utbyggere som ønsker å betale et større kostnadsbidrag til kommunen enn det som ellers gjelder for utbyggingen innenfor hensynssonen. Slike avtaler kan kun gjelde infrastruktur som nevnt i bestemmelse etter § 12 A-2 første ledd bokstav a. Andre ledd andre punktum og fjerde og femte ledd gjelder tilsvarende. Slike avtaler krever samtykke fra departementet. Departementet kan stille vilkår for samtykke, og det kan bare gis samtykke når viktige samfunnsmessige interesser tilsier det.
+
+§ 12 A-4. Forhåndsberegning av de samlede estimerte kostnadene for infrastrukturen, utregning av kostnadsbidrag mv.
+Størrelsen på kostnadsbidraget skal settes til et beløp per kvadratmeter bruksareal (BRA). Kostnadsbidraget skal beregnes ut fra de samlede estimerte kostnadene for infrastrukturen, delt på forventet antall kvadratmeter bruksareal (BRA) som kommunen finner sannsynlig at vil bli utbygd i den perioden betalingsforpliktelsen skal vare. Det skal gjøres fradrag for kommunens, fylkeskommunens eller statlig myndighets eventuelle andel av kostnadene til infrastrukturen og for frivillige bidrag etter § 12 A-3 sjette ledd.
+For infrastruktur utenfor hensynssonen skal kostnadene som inngår i beregningsgrunnlaget etter tredje ledd, stå i forhold til den forventede bruken og nytten av tiltaket. Kommunen skal fastsette andelen i prosent av de estimerte kostnadene for hele eller deler av infrastrukturen, eller som et fast beløp.
+Følgende skal inngå i beregningen av de samlede estimerte kostnadene etter første og andre ledd:
+  a) kostnader til etablering av nødvendig infrastruktur innenfor og utenfor hensynssonen
+  b) kostnader til grunnerverv
+  c) kommunens kostnader til å planlegge og gjennomføre grunneierfinansiering av infrastruktur i et utbyggingsområde etter dette kapittelet, som ikke skal overskride selvkost
+  d) kostnader til sakkyndig bistand som nevnt i fjerde ledd
+  e) finansieringskostnader og renteutgifter som nevnt i § 12 A-3 tredje ledd og renteutgifter som nevnt i § 12 A-8 andre ledd
+  f) merverdiavgift som det ikke oppnås fradragsrett eller kompensasjon for.
+Kommunen skal engasjere en uavhengig sakkyndig til å utføre beregningen av de samlede estimerte kostnadene for infrastrukturen, med mindre de berørte grunneierne og utbyggerne samtykker i en annen fremgangsmåte. Det kan unnlates å bruke sakkyndig når det anses åpenbart unødvendig. Kommunen kan gjøre de endringene og tilpasningene i den sakkyndiges beregninger som den finner nødvendig for å unngå fare for fremtidig finansiell over- eller underdekning, jf. § 12 A-8 sjette og sjuende ledd.
+Beregningene etter første til fjerde ledd baseres på alminnelig aksepterte metoder for usikkerhetsanalyser. Kostnader til grunnerverv skal beregnes ut fra prinsippene i ekspropriasjonserstatningslova. Beregningene kan utsettes til etter at planforslaget har vært på høring.
+
+§ 12 A-5. Fastsettelse av kostnadsbidragets størrelse, begrensninger i kostnadsbidragets størrelse mv.
+Kostnadsbidragets størrelse skal fastsettes av kommunen og kunngjøres etter reglene som gjelder for vedkommende plantype, jf. § 11-15 andre ledd og § 12-12 femte ledd. Den fagkyndiges estimater, kommunens eventuelle endringer og tilpasninger i disse og utregningen av kostnadsbidraget skal være åpne for innsyn. Kostnadsbidragets størrelse skal framgå av et dokument som følger planen, og kommunen skal holde dette dokumentet oppdatert i samsvar med § 12 A-5 og gjøre det tilgjengelig på internett.
+Kommunen skal ha beregnet og godkjent de samlede estimerte kostnadene for infrastrukturen, samt utregnet og kunngjort kostnadsbidragets størrelse, senest tre år etter at hensynssonen med krav til grunneierfinansiering er fastsatt i overordnet arealplan. Oversittes fristen, kan ikke kommunen kreve kostnader til forskuttert infrastruktur dekket av grunneiere eller utbyggere lenger tilbake i tid enn tre år. For detaljregulering skal kostnadsbidragets størrelse kunngjøres samtidig med kunngjøringen av planen, jf. § 12-12 femte ledd.
+Kostnadsbidraget skal legges til grunn fra det tidspunktet det er kunngjort, med mindre kommunen bestemmer at det skal gjelde fra et senere tidspunkt. Kommunen skal på hensiktsmessig måte underrette berørte grunneiere, festere og offentlige organer om kostnadsbidragets størrelse.
+De samlede kostnadsbidragene som grunneierne og utbyggerne skal betale til finansiering av infrastrukturen, skal ikke være urimelig tyngende i forhold til den forventede bruken og nytten av infrastrukturen. Det skal ved vurderingen tas hensyn til bidragene fra kommunen, fylkeskommunen eller statlig myndighet til gjennomføringen av planen.
+
+§ 12 A-6. Periodevis oppdatering av de samlede estimerte kostnadene for infrastrukturen og av nytt kostnadsbidrag
+Kommunen skal hvert femte år oppdatere beregningsgrunnlaget for de samlede estimerte kostnadene for infrastruktur og utregne et nytt kostnadsbidrag, med mindre den finner det åpenbart unødvendig. Oppdateringen kan gjøres oftere dersom kommunen anser det nødvendig for å unngå fare for finansiell over- eller underdekning av kostnadene til gjenstående infrastruktur, jf. § 12 A-8 sjette og sjuende ledd. Femårsfristen skal regnes fra tidspunktet for kunngjøringen av kostnadsbidraget.
+Bestemmelsene i § 12 A-4 og § 12 A-5 gjelder tilsvarende ved oppdateringer etter første ledd. Dersom det ikke foreligger ny kunnskap som tilsier ny beregning av estimerte kostnader, kan oppdateringen avgrenses til indeksregulering.
+Ved beregning av kostnadsbidraget for den nye perioden skal det tas hensyn til innbetalte kostnadsbidrag og et eventuelt over- eller underskudd som skyldes at kostnadene til infrastrukturen som ble etablert i foregående periode, avviker fra det som ble lagt til grunn ved beregningen av kostnadsbidraget for perioden.
+
+§ 12 A-7. Forpliktelser som gjelder ved ramme- og igangsettingstillatelse mv.
+Før det sendes søknad om rammetillatelse, skal tiltakshaveren ha avklart med kommunen hvilke forpliktelser som gjelder for tiltaket etter bestemmelser gitt i eller i medhold av dette kapittelet. Beskrivelsen av forpliktelsene skal vedlegges tiltakshaverens søknad om rammetillatelse. Forpliktelsene skal framgå av rammetillatelsen.
+For varige bruksendringer, midlertidige bruksendringer ut over to år og hovedombygging skal det bare betales kostnadsbidrag så langt tiltaket kan føre til økt bruk eller nytte av infrastruktur som det er gitt bestemmelse om etter § 12 A-2 første ledd bokstav a.
+Tiltakshaveren kan ikke få igangsettingstillatelse før det dokumenteres at korrekt kostnadsbidrag er innbetalt. Det skal ikke betales kostnadsbidrag for igangsettingstillatelser som kun gjelder riving.
+Kommunen kan etter søknad gjøre unntak i rammetillatelse fra bestemmelser om særskilt rekkefølge på infrastruktur, eller at infrastrukturen skal være tilstrekkelig etablert før utbyggingen kan gjennomføres. Unntak fra krav som gjelder fylkeskommunal eller statlig infrastruktur, krever samtykke fra berørt myndighet.
+Faller en rammetillatelse bort, bortfaller også plikten til å betale kostnadsbidrag. Tilsvarende gjelder ved endring av rammetillatelse, så langt endringen får betydning for kostnadsbidragets størrelse.
+Dersom tiltaket innstilles, skal tiltakshaveren bare få tilbakebetalt innbetalte kostnadsbidrag dersom kommunen etter en samlet vurdering finner det ubetenkelig. Ved vurderingen skal kommunen legge vekt på om det er fare for fremtidig finansiell underdekning av infrastruktur tilknyttet hensynssonen. En avtalt plikt til realopparbeidelse av infrastruktur faller bare bort så langt det er regulert i avtalen, jf. § 12 A-9.
+
+§ 12 A-8. Kommunens bruk av innbetalte kostnadsbidrag mv.
+Kommunen kan bare bruke forskutterte midler og innbetalte kostnadsbidrag til å dekke kostnader til etablering av infrastruktur som det er gitt bestemmelse om etter § 12 A-2 første ledd bokstav a.
+Infrastrukturen som kostnadsbidragene skal dekke, kan opparbeides av kommunen selv eller etter avtale av en annen offentlig myndighet, grunneier, utbygger eller annen virksomhet, jf. § 12 A-9.
+Kommunen kan ved vurderingen av rekkefølgen på infrastrukturetableringer eller krav som gjelder tilstrekkelig etablering av infrastruktur før utbyggingen kan igangsettes, ta hensyn til grunneiere eller utbyggere som har bidratt med forskutterte midler til infrastruktur etter § 12 A-3, eller som inngår avtale om realopparbeidelse av infrastruktur etter § 12 A-9.
+Kommunen skal føre oversikt over innbetalte kostnadsbidrag, forskutterte bidrag, kostnader til opparbeidet infrastruktur, kostnader som gjelder kommunens eget arbeid med finansieringsordningen, påløpte finansierings- og rentekostnader samt refusjon av merverdiavgift som kommunen har mottatt etter opparbeidelsen av infrastruktur. Oversikten skal oppdateres minst en gang i året og gjøres tilgjengelig på internett.
+Kommunen skal sørge for at infrastruktur som er finansiert med kostnadsbidrag fra grunneiere og utbyggere, er etablert senest tre år etter at plikten til grunneierfinansiering av infrastruktur opphører, jf. § 12 A-1 første ledd bokstav b og § 12 A-2 første ledd bokstav e.
+Når en hensynssone med krav om grunneierfinansiering av infrastruktur opphører, skal kommunen dekke kostnadene til opparbeidelse av infrastruktur som ikke fullt ut er finansiert av kostnadsbidrag.
+Dersom det gjenstår innbetalte kostnadsbidrag som ikke er brukt på infrastrukturetablering når plikten til grunneierfinansiering av infrastruktur opphører, skal kommunen sørge for at midlene kommer området innenfor hensynssonen til gode.
+
+§ 12 A-9. Avtale om realopparbeidelse av infrastruktur mv.
+Kommunen, fylkeskommunen og statlige myndigheter kan inngå avtale med tiltakshaver om opparbeidelse av infrastruktur som det er gitt bestemmelse om etter § 12 A-2 første ledd bokstav a. For slike avtaler gjelder følgende:
+  a) Det kan avtales at grunneier eller utbygger skal oppfylle hele eller deler av egen betalingsforpliktelse etter § 12 A-1 første ledd bokstav a gjennom realopparbeidelse av infrastruktur.
+  b) Avtalen skal inngås til fastpris og bygge på beregningene som ligger til grunn for utregningen av kostnadsbidraget etter § 12 A-4, justert etter eventuelle byggekostnadsindekser, jf. § 12 A-2 første ledd bokstav f. Kommunen kan unnlate å inngå avtale om fastpris for hele eller deler av opparbeidelsen når tungtveiende grunner taler for det.
+  c) Den økonomiske verdien på opparbeidelsen skal, så langt den er kjent, framgå av avtalen.
+  d) Hvis den økonomiske verdien på opparbeidelsen overstiger betalingsforpliktelsen som framgår av rammetillatelsen, skal det overskytende beløpet anses som forskuttering av kostnader til infrastruktur og følge reglene i § 12 A-3, med mindre noe annet er avtalt om et eventuelt etteroppgjør etter bokstav b.
+  e) Avtalen kan også omhandle andre forhold av betydning for å besørge realopparbeidelse av infrastruktur.
+En tiltakshaver som oppfyller hele eller deler av sin forpliktelse til å betale kostnadsbidrag etter § 12 A-1 første ledd bokstav a gjennom realopparbeidelse av infrastruktur, kan kreve å få dekket nødvendige renteutgifter som skyldes at merverdiavgift refunderes over tid. Rentekostnadene skal beregnes ut fra summen av ikke-fradragsberettiget merverdiavgift på kostnadene til infrastrukturen, fratrukket beløpene som tiltakshaveren til enhver tid har mottatt fra mottakeren av infrastrukturen.
+Kommunen og tiltakshaver kan inngå avtale om forhold som nevnt i § 17-3 første ledd bokstav c og d.
+
+§ 12 A-10. Endring av hensynssoner med krav om grunneierfinansiering av infrastruktur mv.
+Kommunestyret kan endre hensynssoner med krav om grunneierfinansiering av infrastruktur og bestemmelser.
+Før kommunestyret treffer vedtak om endring, skal berørte myndigheter, grunneierne og festerne av eiendommer innenfor sonen og andre berørte på hensiktsmessig måte gis anledning til å uttale seg. Dette gjelder ikke for mindre endringer i bestemmelser som gjelder infrastruktur som nevnt i bestemmelser etter § 12 A-2 første ledd bokstav a og b, med mindre endringen fører til en vesentlig økning i kostnadsbidraget som gjelder for utbyggingen innenfor hensynssonen.
+Kommunestyret kan delegere myndigheten til å treffe vedtak om endring som nevnt i første ledd.
+Vedtak etter første ledd som gjelder infrastruktur som nevnt i § 12 A-2 andre og tredje ledd, krever samtykke fra berørt myndighet.
+Kommunen skal på hensiktsmessig måte underrette berørte grunneiere, festere og offentlige organer om vedtak etter første ledd.
+
+§ 12 A-11. Klage
+Følgende avgjørelser etter dette kapittelet kan påklages:
+  a) beregningen av kostnadsbidragets størrelse og senere oppdateringer av kostnadsbidraget og om dette er urimelig tyngende, jf. § 12 A-4, § 12 A-5 og § 12 A-6.
+  b) avslag på tilbakebetaling av kostnadsbidrag etter § 12 A-7 femte ledd.
+§ 1-9 andre ledd gjelder tilsvarende for klager etter første ledd. Forhold etter første ledd bokstav a kan ikke påklages dersom de er endelig fastsatt i en overordnet plan og senere videreføres til en ny reguleringsplan uten endringer. Kostnadsbidragets størrelse skal bare prøves av klageinstansen én gang, men kan prøves på nytt hver gang det blir endret, jf. § 12 A-6 første ledd.
+Avtaler kan ikke påklages.
+
+§ 12 A-12. Forskrifter
+Departementet kan gi forskrift om
+  a) utforming av hensynssoner med krav om grunneierfinansiering, jf. § 12 A-1
+  b) utforming av rekkefølgekrav for infrastruktur, krav om at infrastruktur skal være tilstrekkelig etablert før utbygging kan finne sted, og unntak fra slike krav, jf. §§ 12 A-1, 12 A-2 og 12 A-7
+  c) hvilken infrastruktur det kan gis bestemmelser om, og krav til beskrivelser, kvalitetsnivå, saksbehandlingsregler for samtykke fra fylkeskommune eller staten, bestemmelser om merverdiavgift som det ikke gis fradragsrett eller kompensasjon for, og rentekompensasjon mv.
+  d) forskuttering av kostnadsbidrag og infrastruktur, utforming av tilbakebetalingsplan for forskutterte midler og avtaler om rekkefølge på infrastruktur, dekning av finansieringskostnader, renteutgifter og -satser og frivillig bidrag, jf. § 12 A-3
+  e) forhåndberegningen av de samlede estimerte kostnadene for infrastruktur og utregningen av kostnadsbidrag, bruk av byggekostnadsindekser og sakkyndige, tidsfrister, beregning av kostnadsbidrag som gjelder bruksendring eller hovedombygging, kriterier som kan inngå i vurderingen av hva som er urimelig tyngende, og bruk og nytte av infrastrukturen, jf. § 12 A-5
+  f) periodevis oppdatering av de samlede estimerte kostnadene for infrastruktur, hva som kan regnes som fremtidig fare for finansiell over- eller underdekning av kostnader, og beregning av over- eller underskudd etter etablering av infrastruktur, jf. § 12 A-6 første ledd
+  g) hvilke forpliktelser som skal framgå av rammetillatelsen, andre tidspunkter for innbetaling av kostnadsbidrag enn når det gis igangsettingstillatelse, kommunens kontroll av dokumentasjon, adgang til å kreve sikkerhetsstillelse, endring og bortfall av forpliktelser, jf. § 12 A-7
+  h) begrensninger i kommunens disponering av innbetalte kostnadsbidrag og forskutterte midler, krav til dokumentasjon, tidsfrister, håndtering av manglende kostnadsdekning og anvendelse av innbetalte kostnadsbidrag som ikke blir brukt til infrastrukturetablering, jf. § 12 A-8
+  i) innholdet i avtaler mellom kommunen og tiltakshaver om opparbeidelse av infrastruktur, hva som kan regnes som fastpris og uforutsette utgifter, unntak fra bruk av fastpris, utregning av etteroppgjør og kompensasjon for rentekostnader tilknyttet merverdiavgift, jf. § 12 A-9
+  j) utfyllende regler om endring av hensynssone og bestemmelser med krav om grunneierfinansiering av infrastruktur og hva som kan regnes som mindre endring, jf. § 11-17, § 12-14 og § 12 A-10
+  k) frister for kommunens behandling av reguleringsplaner med krav om grunneierfinansiering av infrastruktur, jf. §§ 12-11
+  l) i hvilke situasjoner bruk av utbyggingsavtaler etter kapittel 17 er tillatt i stedet for, eller i kombinasjon med, hensynssone med krav om grunneierfinansiering etter dette kapittelet, jf. § 12-1 første ledd bokstav e.
+
+§ 12 A-13. Hensynssoner for flytting av infrastruktur, finansiering av flytting mv.
+Kommunen kan i arealplaner som nevnt i §§ 11-5, 12-2 og 12-3 fastsette hensynssoner med krav om flytting av infrastruktur for å frigjøre areal til utbyggingsformål. Det skal samtidig gis bestemmelser til hensynssonen om at grunneiere eller utbyggere innenfor hensynssonen kan betale til kommunen eller eieren av infrastrukturen et kostnadsbidrag som helt eller delvis skal finansiere flyttingen. Kommunen skal også gi nødvendige bestemmelser til sonen som nevnt i § 12 A-2 første ledd bokstav a og b.
+Eieren av infrastrukturen må gi samtykke til flytting og bestemmelser som nevnt i første ledd.
+Eieren av infrastrukturen skal ha ansvaret for flyttingen, med mindre det avtales at kommunen skal ha det. Den som har ansvaret for flyttingen, skal forhåndsberegne de samlede kostnadene for dette. Forhåndsberegningen skal omfatte alle kostnadene til flytting av infrastrukturen, som planlegging, gjennomføring og idriftsetting av anlegg. Eierens og kommunens administrative kostnader til arbeidet med flytting kan tas med. Kostnadene skal ikke overskride selvkost.
+Kommunen kan inngå avtaler med grunneiere, utbyggere og eieren av infrastrukturen om innbetaling av kostnadsbidrag, forskuttering og sikkerhetsstillelse, sluttoppgjør og andre forhold av betydning for flytting av infrastruktur.
+Bestemmelsene i § 12 A-2 andre ledd og § 12 A-10 gjelder tilsvarende for hensynssoner etter denne paragrafen.
+Departementet kan gi forskrift om flytting av infrastruktur etter denne paragrafen.

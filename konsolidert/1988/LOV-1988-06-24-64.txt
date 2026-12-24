@@ -40,7 +40,7 @@ IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
   LOV-1999-04-30-22: § 57 tredje ledd første punktum skal lyde: (no § 57)
   LOV-1999-04-30-22: § 58 skal lyde: (no § 58)
   LOV-1999-04-30-22: § 58 annet ledd annet punktum skal lyde: (no § 58)
-  LOV-1999-04-30-22: § 37 skal lyde: (§ 37 wanted, § 37, 37a, 37b, 37c, 37d given)
+  LOV-1999-04-30-22: Nye §§ 37 a, b, c og d skal lyde: (not understood)
   LOV-1999-04-30-22: § 47 første ledd første del av første punktum skal lyde: (not understood)
   LOV-1999-04-30-22: § 47 annet ledd første del av første punktum skal lyde: (not understood)
   LOV-1999-04-30-22: § 57 første ledd første del av første punktum og bokstav c skal lyde: (not understood)
@@ -413,13 +413,19 @@ Offentlig tjenestemann som har handlet i sak om straffeforfølgning mot vedkomme
 Utlending kan kreve at opplysninger som ikke kan fremlegges på annen tilfredsstillende måte i sak etter loven, innhentes ved rettslig avhør etter fremgangsmåten i tvisteloven kapittel 28 om bevissikring utenfor rettssak. Utlendingsmyndighetene har tilsvarende adgang. Retten avgjør om bevissikring er nødvendig.
 Adgangen til å kreve rettslig avhør gjelder ikke når det pågår sak om bortvisning mot utlendingen. Adgangen gjelder heller ikke dersom den som skal avhøres befinner seg i utlandet.
 
-§ 37. Identifisering
-Dersom det ved innreise til riket eller senere oppstår tvil om utlendings identitet, kan politiet beslaglegge reisedokument, billetter og andre dokumenter som kan bidra til å klarlegge identiteten. Tilsvarende gjelder ved tvil om tidligere oppholdssted, når dette har betydning for retten til opphold i riket. Politiet skal gjøre utlendingen kjent med at beslaget kan bringes inn for retten etter reglene i straffeprosessloven § 208.
-Dersom utlendingen på oppfordring ikke utleverer dokumenter som nevnt i første ledd, eller det for øvrig foreligger grunn til å anta at utlendingen tilbakeholder eller skjuler opplysninger av betydning om sin identitet eller tidligere oppholdssted, kan politiet foreta undersøkelse av utlendingens klær og andre eiendeler samt av transportmiddel og annet oppbevaringssted.
-Dersom utlending ikke kan dokumentere sin identitet, eller det er klare holdepunkter for å anta at den oppgitte identitet ikke er den riktige, kan det tas fotografi og fingeravtrykk av utlendingen.
-Er det grunn til mistanke om at utlending oppgir falsk identitet, kan politiet pålegge utlendingen meldeplikt eller bestemt oppholdssted i inntil to uker. Dersom slikt pålegg ikke overholdes eller anses åpenbart utilstrekkelig, kan utlendingen pågripes og fengsles i inntil to uker etter fremgangsmåten i straffeprosessloven § 175 flg. § 41 femte ledd gjelder tilsvarende.
-Kongen kan ved forskrift gi nærmere regler til gjennomføring av bestemmelsene i denne paragrafen.
-[usikker: LOV-1999-04-30-22, LOV-2001-06-15-72, LOV-2003-07-04-81, LOV-2006-06-30-37, LOV-2009-01-09-1]
+§ 37. Identifisering.
+Ved innreise, og frem til antatt korrekt identitet er registrert, har utlending plikt til å medvirke til å avklare sin identitet i den grad myndighet som nevnt i § 5 tredje ledd krever dette. Vedkommende myndighet kan også senere pålegge utlending slik plikt dersom det er grunn til å anta at den registrerte identiteten ikke er den riktige. Kongen gir nærmere regler ved forskrift om hva utlendinger kan pålegges å gjøre for å oppfylle plikten.
+Dersom det ved ankomst til riket eller etter innreise oppstår tvil om utlendings identitet, kan det foretas beslag av reisedokument, billetter og annet som kan bidra til å avklare identiteten. Tilsvarende gjelder ved tvil om tidligere oppholdssted, når dette har betydning for retten til opphold i riket.
+Dersom det foreligger skjellig grunn til mistanke om at utlending, i strid med pålegg som nevnt i første ledd, tilbakeholder eller skjuler opplysninger om sin identitet eller, i strid med pålegg som nevnt i § 44, tilbakeholder eller skjuler opplysninger om tidligere oppholdssted, kan det foretas undersøkelse av utlendingens person, bolig, rom eller annet oppbevaringssted.
+Det kan tas fotografi og fingeravtrykk av utlending som
+  a) ikke kan dokumentere sin identitet eller det er grunn til å anta at utlendingen oppgir falsk identitet,
+  b) søker asyl eller en tillatelse etter loven,
+  c) har fått avslag på søknad om asyl eller en tillatelse etter loven, eller
+  d) er bortvist eller utvist eller som antas å oppholde seg ulovlig i riket.
+Fingeravtrykk tatt i medhold av fjerde ledd kan registreres i et EDB-basert fingeravtrykkregister. Kongen kan ved forskrift gi nærmere regler for føring og bruk av registeret.
+Dersom utlending nekter å oppgi sin identitet, eller det er skjellig grunn til mistanke om at utlending oppgir falsk identitet, kan utlendingen pålegges meldeplikt eller bestemt oppholdssted. Dersom slikt pålegg ikke overholdes eller anses åpenbart utilstrekkelig, kan utlendingen pågripes og fengsles, jfr. § 37 d. Samlet fengslingstid kan ikke overstige 12 uker, med mindre det foreligger særlige grunner.
+Kongen kan gi nærmere regler ved forskrift.
+[usikker: LOV-2001-06-15-72, LOV-2003-07-04-81, LOV-2006-06-30-37, LOV-2009-01-09-1]
 
 § 37 e. Behandling av fingeravtrykk. Eurodac
 Som ledd i samarbeidet i henhold til avtalene mellom Norge, Island og Det europeiske fellesskap og mellom Norge, Island og Sveits om kriterier og mekanismer for å avgjøre hvilken stat som er ansvarlig for behandlingen av en asylsøknad som fremlegges i Norge, Island, Sveits eller en medlemsstat, kan fingeravtrykk tas av utlending som har fylt 14 år og som

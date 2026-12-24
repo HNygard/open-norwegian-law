@@ -8,7 +8,7 @@ Endringslover: LOV-2009-12-11-129, LOV-2010-03-26-7, LOV-2010-06-25-32, LOV-2010
 
 Lov om merverdiavgift (merverdiavgiftsloven)
 
-IKKE FULLSTENDIG: 63 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 62 endringer er ikke satt inn:
   LOV-2010-12-10-71: § 18-4 første ledd første punktum skal lyde: (no § 18-4)
   LOV-2010-12-10-71: Overskriften til kapittel 18 i loven skal lyde: (not understood)
   LOV-2011-04-15-10: § 15-12a skal lyde: (no § 15-12a)
@@ -31,12 +31,14 @@ IKKE FULLSTENDIG: 63 endringer er ikke satt inn:
   LOV-2016-05-27-14: § 14-4 nytt fjerde og femte ledd skal lyde: (no § 14-4)
   LOV-2016-05-27-14: § 14-5 skal lyde: (no § 14-5)
   LOV-2016-05-27-14: Overskriften til § 14-1 skal lyde: (more text than the heading)
+  LOV-2016-05-27-14: § 15-9 første ledd skal lyde: (1 places, 2 texts)
   LOV-2016-06-10-24: Lov om endringer i lov om offentlig støtte m.m. (opprettelse av nasjonalt register for offentlig støtte) (listed as changed, but no change was read)
   LOV-2016-12-20-116: Kapittel 3 ny del IV skal lyde: (not understood)
   LOV-2016-12-20-116: Kapittel 6 ny del V skal lyde: (not understood)
   LOV-2017-06-21-84: § 14-7 tredje og fjerde ledd skal lyde: (no § 14-7)
   LOV-2017-06-21-84: § 14-7 tredje og fjerde ledd skal lyde: (no § 14-7)
   LOV-2017-06-21-84: § 15-10 fjerde ledd andre punktum skal lyde: (an earlier change of § 15-10 was left out)
+  LOV-2019-06-21-37: § 21-1 a vert oppheva. (no § 21-1a)
   LOV-2019-12-20-98: § 3-1 annet ledd skal lyde: (a move in § 3-1 was not understood)
   LOV-2019-12-20-98: § 3-1 nytt sjette ledd skal lyde: (a move in § 3-1 was not understood)
   LOV-2019-12-20-98: § 11-2 skal lyde: (no § 11-2)
@@ -51,9 +53,6 @@ IKKE FULLSTENDIG: 63 endringer er ikke satt inn:
   LOV-2021-06-18-97: Lov om barnevern (barnevernsloven) (listed as changed, but no change was read)
   LOV-2021-06-18-114: Lov om endring i lov 21. desember 2020 nr. 168 om endringer i merverdiavgiftsloven (listed as changed, but no change was read)
   LOV-2021-12-22-160: Lov om endring i lov 21. desember 2020 nr. 168 om endringer i merverdiavgiftsloven (listed as changed, but no change was read)
-  LOV-2022-03-11-8: § 7-5 skal lyde: (1 places, no text)
-  LOV-2022-03-18-12: 5. I lov 19. juni 2009 nr. 58 om merverdiavgift skal § 3-14 lyde: (1 places, no text)
-  LOV-2022-06-10-36: 1. I lov 19. juni 2009 nr. 58 om merverdiavgift skal ny § 3-33 lyde: (1 places, no text)
   LOV-2022-06-22-77: Lov om endring i lov 21. desember 2020 nr. 168 om endringer i merverdiavgiftsloven (listed as changed, but no change was read)
   LOV-2022-12-20-108: § 6-8 skal lyde: (no § 6-8)
   LOV-2022-12-20-108: § 14-4 første ledd bokstav b skal lyde: (no § 14-4)
@@ -263,9 +262,8 @@ Omsetning av varer og tjenester fra ideelle organisasjoner og foreninger er unnt
 Omsetning av tjenester fra ideelle organisasjoner og foreninger til ledd innenfor samme organisasjon er unntatt fra loven. Det er et vilkår at tjenestene er direkte knyttet til organisasjonens ideelle virksomhet.
 Departementet kan gi forskrift om utfylling og gjennomføring av denne paragrafen, herunder om vilkår for unntak og registrerings- og dokumentasjonsplikt mv. av regnskapsopplysninger. Departementet kan også gi forskrift om at ideelle organisasjoner og foreninger likevel skal beregne og betale merverdiavgift dersom unntaket i første ledd medfører vesentlige konkurransevridninger i forhold til avgiftssubjekter som omsetter tilsvarende varer og tjenester. Skattekontoret kan treffe enkeltvedtak om at en eller flere enheter eller ledd innen en organisasjon ikke omfattes av unntaket i annet ledd.
 
-§ 3-14. Lotteritjenester
-Omsetning og formidling av lotteritjenester er unntatt fra loven.
-[usikker: LOV-2022-03-18-12]
+§ 3-14. Pengespilltjenester
+Omsetning og formidling av pengespilltjenester er unntatt fra loven.
 
 § 3-15. Seremonielle tjenester
 Omsetning av seremonielle tjenester i tilknytning til begravelser og bisettelser er unntatt fra loven.
@@ -331,7 +329,9 @@ Det skal beregnes merverdiavgift av fjernleverbare tjenester som er kjøpt utenf
 Dersom mottakeren av tjenesten er hjemmehørende utenfor merverdiavgiftsområdet, skal det beregnes merverdiavgift når tjenesten er til bruk i merverdiavgiftsområdet av det samme rettssubjektet som mottar tjenesten. Plikten til å beregne merverdiavgift forutsetter at tjenesten er til bruk av næringsdrivende eller offentlig virksomhet hjemmehørende i merverdiavgiftsområdet.
 Plikten til å beregne merverdiavgift etter annet ledd gjelder ikke dersom tjenesten fullt ut er til bruk som ville gitt fradragsrett for inngående merverdiavgift. Det samme gjelder dersom virksomheten kan dokumentere at det er beregnet merverdiavgift av tjenesten utenfor merverdiavgiftsområdet, og sannsynliggjøre at denne merverdiavgiften ikke kan fradragsføres.
 Skjer leveringen av elektroniske kommunikasjonstjenester gjennom en fast terminal i merverdiavgiftsområdet, skal det beregnes merverdiavgift selv om mottakeren ikke er hjemmehørende i merverdiavgiftsområdet. Skjer leveringen gjennom fast terminal utenfor merverdiavgiftsområdet, skal det ikke beregnes merverdiavgift selv om mottakeren er hjemmehørende i merverdiavgiftsområdet.
-§ 6-2 oppheves.
+
+§ 3-33. Leveranser til militære enheter fra USA
+Departementet kan treffe enkeltvedtak om unntak fra loven ved omsetning av varer og tjenester fra næringsdrivende som ikke har forretningssted eller hjemsted i merverdiavgiftsområdet til militære enheter fra USA.
 
 Kapittel 4 Grunnlaget for beregning av merverdiavgift
 
@@ -457,10 +457,6 @@ I Innenlands omsetning
 § 6-1. Aviser
 Omsetning av aviser, herunder elektroniske aviser, som inneholder en overveiende andel tekst og stillbilder, er fritatt for merverdiavgift.
 Departementet kan gi forskrift om hva som menes med aviser, herunder om vilkår for fritak.
-
-§ 6-2. Elektroniske nyhetstjenester
-Omsetning av elektroniske nyhetstjenester som ikke er omfattet av § 6-1, er fritatt for merverdiavgift.
-Departementet kan gi forskrift om hva som menes med elektroniske nyhetstjenester.
 
 § 6-3. Tidsskrift
 Omsetning av tidsskrift, herunder elektroniske tidsskrift, som hovedsakelig omsettes til faste abonnenter eller som hovedsakelig deles ut til eller på annen måte gjøres tilgjengelig for foreningsmedlemmer, er fritatt for merverdiavgift i siste omsetningsledd.
@@ -657,11 +653,14 @@ Det skal ikke beregnes merverdiavgift ved innførsel av
 Varer etter første ledd bokstav e kan bare benyttes av berettiget bruker og ikke overdras til andre.
 Departementet kan gi forskrift om omfanget av og vilkårene for fritak.
 
-§ 7-5. Plattformer mv.
-Det skal ikke beregnes merverdiavgift ved innførsel av plattformer og driftsutstyr som nevnt i § 6-11 første ledd eller ved gjeninnførsel av slike varer etter ombygging, reparasjon eller vedlikehold utenfor merverdiavgiftsområdet.
-Det skal ikke beregnes merverdiavgift når eierselskap innfører varer til bruk i forbindelse med bygging, ombygging, reparasjon og vedlikehold av rørledninger i petroleumsvirksomhet. § 6-11 fjerde ledd annet punktum gjelder tilsvarende.
-Det skal ikke beregnes merverdiavgift ved innførsel av deler av plattformer som nevnt i første ledd dersom delene innføres for destruksjon eller til bruk i undervisningsvirksomhet ved skoler og institusjoner.
-[usikker: LOV-2022-03-11-8]
+§ 7-5. Diverse fritak
+Det skal ikke beregnes merverdiavgift ved innførsel av
+  a) proviant som medbringes om bord i fartøy under reise til og fra merverdiavgiftsområdet og under opphold der,
+  b) varer til fremmede makters representasjoner og disses representanter, militære styrker og kommandoenheter, andre internasjonale organisasjoner og offentlig finansierte samarbeidsprosjekter med annen stat,
+  c) varer som innføres fra Svalbard eller Jan Mayen med tilhørende farvann, og som er fanget, utvunnet eller tilvirket der, og
+  d) føll av hoppe som er drektig ved utførsel fra merverdiavgiftsområdet, dersom føllet innføres sammen med hoppa etter følling.
+Varer etter første ledd bokstav b kan ikke overdras til andre.
+Departementet kan gi forskrift om omfanget av og vilkårene for fritak.
 
 § 7-6. Varer som mottas vederlagsfritt
 Departementet kan gi forskrift om at det ikke skal beregnes merverdiavgift ved innførsel av varer som mottas vederlagsfritt.
@@ -909,63 +908,21 @@ Avgiftssubjektet skal melde fra til skattekontoret eller Enhetsregisteret når d
 Den registrerte virksomheten skal slettes i Merverdiavgiftsregisteret dersom virksomheten er opphørt eller skattekontoret av særlige grunner finner å kunne slette registreringen.
 Solidaransvaret etter § 2-2 tredje ledd består fram til det er gitt melding om sletting av fellesregistrering.
 
-Kapittel 15 Opplysningsplikt om egne forhold mv.
+Kapittel 15. Dokumentasjon mv.
 
 I Omsetningsoppgaven
 
-§ 15-1. Omsetningsoppgave
-Avgiftssubjektet skal levere omsetningsoppgave.
-Omsetningsoppgaven skal vise
-  a) samlet omsetning og uttak
-  b) omsetning og uttak som det etter kapittel 6 ikke skal beregnes merverdiavgift av
-  c) utgående merverdiavgift, fradragsberettiget inngående merverdiavgift, og
-  d) avregning av utgående og inngående merverdiavgift
-Alle beløp avrundes nedover til nærmeste hele krone.
-I omsetningsoppgaven for primærnæringene kan det tas med omsetning fra annen næringsvirksomhet dersom merverdiavgiftspliktig omsetning og uttak i denne virksomheten ikke overstiger 30 000 kroner, merverdiavgift ikke medregnet.
+§ 15-1. Føring av skattemelding
+I skattemeldingen for primærnæringene kan det tas med omsetning fra annen næringsvirksomhet dersom merverdiavgiftspliktig omsetning og uttak i denne virksomheten ikke overstiger 30 000 kroner, merverdiavgift ikke medregnet.
 Merverdiavgift som skal beregnes ved kjøp av fjernleverbare tjenester, skal innberettes som utgående merverdiavgift.
 Beløpet for utgående merverdiavgift skal også omfatte beløp uriktig betegnet som merverdiavgift som nevnt i § 11-4 første ledd. Dette kan unnlates dersom feilen rettes overfor kjøperen.
-Avgiftssubjektet skal levere omsetningsoppgave selv om merverdiavgiftspliktig omsetning og uttak er falt under beløpsgrensen i § 2-1 første til tredje ledd.
-Departementet kan fastsette skjema for omsetningsoppgave.
-Den som har plikt til å gi opplysninger etter dette kapittel, skal opptre aktsomt og lojalt. Avgiftssubjektet skal bidra til at avgiftsplikten i rett tid blir klarlagt og oppfylt, og også gjøre avgiftsmyndighetene oppmerksom på feil ved avgiftsberegningen.
-Departementet kan treffe enkeltvedtak om at merverdiavgift som beregnes ved omsetning av elektroniske kommunikasjonstjenester i forbindelse med en humanitær innsamlingsaksjon, ikke skal føres i omsetningsoppgaven, eller at beregnet merverdiavgift kan tilbakeføres.
-
-§ 15-2. Alminnelig oppgavetermin
-Omsetningsoppgave skal leveres seks ganger i året. Første termin er januar og februar, annen termin er mars og april, tredje termin er mai og juni, fjerde termin er juli og august, femte termin er september og oktober og sjette termin er november og desember.
-
-§ 15-3. Oppgavetermin ved lav omsetning
-Dersom merverdiavgiftspliktig omsetning og uttak i løpet av et kalenderår ikke overstiger en million kroner, merverdiavgift ikke medregnet, kan skattekontoret samtykke i at omsetningsoppgave skal leveres en gang i året. Oppgaveterminen er kalenderåret.
-Departementet kan gi forskrift om utfylling og gjennomføring av denne paragrafen.
-
-§ 15-4. Oppgavetermin for primærnæringer mv.
-Avgiftssubjekt innen fiske, skogbruk eller jordbruk med binæringer, skal levere omsetningsoppgave en gang i året. Det samme gjelder avgiftssubjekt som er frivillig registrert etter § 2-3 annet og fjerde ledd. Oppgaveterminen er kalenderåret.
-Departementet kan gi forskrift om hvem som omfattes av denne paragrafen.
-
-§ 15-5. Kortere oppgaveterminer
-Dersom inngående merverdiavgift regelmessig overstiger utgående merverdiavgift med minst 25 prosent, kan skattekontoret samtykke i at omsetningsoppgaven leveres tolv ganger i året.
-Dersom inngående merverdiavgift regelmessig overstiger utgående merverdiavgift med minst 50 prosent, kan skattekontoret samtykke i kortere terminer enn det som følger av første ledd. Terminene kan likevel ikke settes kortere enn en uke.
-Når særlige forhold foreligger, kan skattekontoret samtykke i at avgiftssubjekt innen primærnæringene følger de alminnelige oppgaveterminene.
-Samtykke gis normalt for to år regnet fra første forkortede termin.
-
-§ 15-6. Særskilt omsetningsoppgave mv. for mottakere av fjernleverbare tjenester og mottakere av klimakvoter
-Mottakere av fjernleverbare tjenester som plikter å beregne merverdiavgift etter § 11-3 første ledd annet punktum, skal levere særskilt omsetningsoppgave som viser vederlaget for tjenesten, omregnet til norske kroner, og beregnet merverdiavgift. Beløpene avrundes nedover til nærmeste hele krone.
-Mottakere av klimakvoter som plikter å beregne merverdiavgift etter § 11-1 annet ledd annet punktum, skal levere særskilt omsetningsoppgave som viser vederlaget for tjenesten, omregnet til norske kroner, og beregnet merverdiavgift. Det samme gjelder mottakere av gull som plikter å beregne merverdiavgift etter § 11-1 tredje ledd annet punktum. Beløpene avrundes nedover til nærmeste hele krone.
-Den særskilte omsetningsoppgaven leveres terminvis. Første termin er januar, februar og mars, annen termin er april, mai og juni, tredje termin er juli, august og september og fjerde termin er oktober, november og desember.
-Departementet kan fastsette skjema for omsetningsoppgave.
-
-§ 15-7. Levering og signering
-Omsetningsoppgave skal leveres for hver termin selv om det ikke har vært merverdiavgiftspliktig omsetning eller uttak i terminen. Skattekontoret kan i enkelttilfeller frita fra leveringsplikten for en eller flere terminer. Mottakere omfattet av § 15-6 skal bare levere oppgave for de terminer det oppstår plikt til å beregne merverdiavgift.
-Ved lottfiske skal den reder, høvedsmann eller fisker som leverer fisken til kjøperen, eller som på fartøyets eller fiskerens vegne mottar oppgjøret for fisken, levere omsetningsoppgaven.
-Omsetningsoppgaven skal leveres elektronisk og sendes den mottakssentral Skattedirektoratet bestemmer. Oppgaver som er forhåndsutfylt med opplysninger om avgiftssubjektet, kan gjøres tilgjengelig for avgiftssubjektet ved elektronisk kommunikasjon.
-Departementet kan i forskrift gi nærmere regler om elektronisk levering av omsetningsoppgave.
-
-§ 15-8. Oppgavefrister
-Oppgavefristen er en måned og ti dager etter utløpet av hver oppgavetermin eller fra tidspunktet for virksomhetens opphør. Fristen for tredje termin etter § 15-2 er likevel 31. august. For avgiftssubjekt innen primærnæringene som har kalenderåret som oppgavetermin, er oppgavefristen tre måneder og ti dager. For avgiftssubjekt med lav omsetning og kalenderåret som oppgavetermin er oppgavefristen to måneder og ti dager.
-Oppgave som er levert elektronisk anses kommet fram når den er loggført som godkjent i mottakssentralen. Godkjenningen bekreftes ved elektronisk kvittering.
+Departementet kan treffe enkeltvedtak om at merverdiavgift som beregnes ved omsetning av elektroniske kommunikasjonstjenester i forbindelse med en humanitær innsamlingsaksjon, ikke skal føres i skattemeldingen, eller at beregnet merverdiavgift kan tilbakeføres.
 
 § 15-9. Tidfesting
 Beløp som nevnt i § 15-1 og § 15-6 oppgis i omsetningsoppgaven for den terminen dokumentasjonen er utstedt.
 Når særlige forhold foreligger, kan departementet treffe enkeltvedtak om at betalingstidspunktet legges til grunn for fordeling av omsetning og merverdiavgift på terminene.
 Departementet kan gi forskrift om unntak fra første ledd.
+[usikker: LOV-2016-05-27-14]
 
 II Dokumentasjons-, opplysnings- og bistandsplikt mv.
 
@@ -998,150 +955,17 @@ Bare den som er registrert avgiftssubjekt kan oppgi merverdiavgiftsbeløp i salg
 Den som i strid med første ledd har oppgitt beløp betegnet som merverdiavgift i salgsdokumentasjon, skal gi skattekontoret skriftlig melding om dette innen ti dager etter utløpet av den måneden salgsdokumentasjonen ble utstedt. Melding kan unnlates dersom feilen rettes overfor kjøperen.
 Departementet kan gi forskrift om at foreninger og samvirkeforetak som hovedsakelig omsetter produkter fra medlemmenes fiske, skogbruk eller jordbruk med binæringer, skal kunne oppgi merverdiavgift i sitt avregningsoppgjør med en leverandør som ikke er registrert i Merverdiavgiftsregisteret. Departementet fastsetter nærmere vilkår for gjennomføringen av ordningen og kan bestemme at ordningen skal gjelde tilsvarende for andre avtakere og produsenter. Departementet kan i forskrift bestemme at ordningen etter første punktum også skal gjelde for forhandlere av produkter fra hjemmeprodusenter av håndverks- og husflidsarbeid, selv om omsetningen ikke hovedsakelig gjelder slike produkter.
 
-Kapittel 16 Kontrollopplysninger og -oppgaver fra andre enn avgiftssubjektet
+Kapittel 16 Kontrollopplysninger og -oppgaver fra andre enn avgiftssubjektet (opphevet)
 
-§ 16-1. Plikt til å opplyse om forretningsforbindelser mv.
-Enhver som driver næringsvirksomhet skal når avgiftsmyndighetene krever det, gi opplysninger om ethvert økonomisk mellomværende som vedkommende har eller har hatt med andre navngitte næringsdrivende, når det knytter seg til begge parters virksomhet. Avgiftsmyndighetene kan kreve opplysninger om og spesifiserte kontrolloppgaver over varelevering og -kjøp, tjenester, vederlag og andre forhold som knytter seg til mellomværendet og oppgjøret for dette. Dette gjelder også når omsetning er skjedd gjennom mellommann.
-Avgiftsmyndighetene kan kreve oppgave over oppdragsgivere av enhver som driver næringsvirksomhet ved kjøp eller salg etter oppdrag fra andre. Hos oppdragsgiver kan avgiftsmyndighetene kreve oppgave over de mellommenn vedkommende har gitt oppdrag. Oppgave kan også kreves over størrelsen på omsetning som omfattes av oppdraget i et nærmere angitt tidsrom.
-Hos produksjons-, omsetnings- og transportorganisasjoner, herunder sammenslutninger og innretninger med virksomhet som gjelder fastsetting og kontroll av kvaliteter, kvoter eller priser, kan avgiftsmyndighetene kreve kontrolloppgave over mellomværender som er oppstått ved organisasjonens egen virksomhet, eller virksomhet som er foregått under organisasjonens medvirkning eller kontroll.
-§ 15-11 gjelder tilsvarende for den som har plikt til å gi opplysninger og oppgaver etter første, annet og tredje ledd.
-Departementet kan gi forskrift eller fatte enkeltvedtak om at opplysninger og kontrolloppgaver som nevnt i denne paragraf kan innhentes også for grupper av ikke navngitte næringsdrivende.
+Kapittel 17 Bindende forhåndsuttalelser (opphevet)
 
-§ 16-2. Opplysningsplikt for finansinstitusjoner mv.
-Etter krav fra avgiftsmyndighetene plikter
-  a) finansinstitusjoner, jf. finansieringsvirksomhetsloven § 1-3, og andre som driver utlånsvirksomhet eller låneformidling som næring,
-  b) verdipapirforetak, jf. verdipapirhandelloven § 1-4, og andre som har penger til forvaltning, og
-  c) pensjonskasser
-å gi opplysning om navngitt næringsdrivendes midler som forvaltes, og om avkastning av disse, om innskudds- og gjeldskontoer, deposita og andre økonomiske mellomværender med navngitt næringsdrivende. Opplysningsplikten etter første punktum omfatter også opplysninger i underbilag og annen dokumentasjon til transaksjoner, herunder om hvem som er parter i transaksjonene.
-Postoperatører plikter etter krav fra avgiftsmyndighetene å gi opplysninger om pengeforsendelse ved verdibrev for navngitt person, bo, selskap eller innretning.
-Avgiftsmyndighetene kan hos institusjon som nevnt i første og annet ledd foreta undersøkelser eller kreve opplysninger om et navngitt avgiftssubjekts midler som forvaltes, og om avkastning av midlene, om innskudds- og gjeldskontoer, deposita og andre økonomiske mellomværender med et navngitt avgiftssubjekt som nevnt. Skattedirektoratet, eller den direktoratet har gitt fullmakt, kan hos institusjoner som er nevnt i første ledd kreve opplysninger eller foreta undersøkelser om et ikke navngitt avgiftssubjekt.
-Den som undersøkelsen skjer hos, skal yte den bistand som er nødvendig for gjennomføringen av kontrollen, og plikter å legge fram dokumenter, registrerte regnskapsopplysninger og regnskapsmateriale som kan ha betydning for undersøkelsen.
-[usikker: LOV-2014-12-19-84]
+Kapittel 18 Fastsetting av merverdiavgift ved skjønn, endring av vedtak mv. (opphevet)
 
-§ 16-3. Opplysninger om abonnent til telefonnummer mv.
-Når særlige hensyn gjør det nødvendig, og det foreligger mistanke om overtredelse av bestemmelser gitt i eller i medhold av denne loven, kan Skattedirektoratet eller den direktoratet gir fullmakt pålegge tilbyder av tilgang til elektronisk kommunikasjonsnett eller -tjeneste å gi opplysninger om navn og adresse til en abonnent som ikke har offentlig telefonnummer eller telefaksnummer.
-[usikker: LOV-2014-06-20-49]
+Kapittel 19 Klage og avgiftslempning (opphevet)
 
-§ 16-4. Opplysningsplikt ved bygg- og anleggsarbeid
-Enhver som får utført arbeid på bygg eller anlegg plikter etter krav fra avgiftsmyndighetene å navngi entreprenør, håndverker, arkitekt, konsulent og andre som har medvirket i arbeidet for egen regning, samt å gi opplysninger som nevnt i § 16-2 første ledd annet punktum om arbeidet og sitt økonomiske mellomværende med slike personer.
-Den som har medvirket i arbeid som nevnt i første ledd, har tilsvarende opplysningsplikt om dette og sitt økonomiske mellomværende med byggherren og oppdragsgiveren.
+Kapittel 20 Søksmål (opphevet)
 
-§ 16-5. Offentlige myndigheters opplysningsplikt
-Offentlige myndigheter, innretninger mv. og tjenestemenn plikter etter krav fra avgiftsmyndighetene å gi de opplysninger som de er blitt kjent med i sitt arbeid, og skal i nødvendig utstrekning gi utskrift av protokoll, kopi av dokumenter mv.
-Uten hinder av den taushetsplikt som de ellers har, skal
-  a) myndigheter som fastsetter eller innkrever skatter, toll, avgifter eller utbetaler erstatninger, tilskudd, bidrag, trygder, stønader mv., etter krav fra avgiftsmyndighetene gi opplysninger om de fastsatte, innkrevde eller utbetalte beløp og om grunnlaget for dem,
-  b) myndigheter som er tillagt kontrollerende funksjoner etter verdipapirhandelloven, etter krav fra avgiftsmyndighetene gi opplysninger som de er blitt kjent med under dette arbeidet, dersom opplysningene er gitt kontrollorganet i medhold av lovbestemt opplysningsplikt,
-  c) myndigheter som er tillagt kontrollerende funksjoner etter eiendomsmeglingsloven, etter krav fra avgiftsmyndighetene gi opplysninger som de er blitt kjent med under dette arbeidet.
-Departementet kan gi forskrift om at opplysninger etter første og annet ledd også skal gis om ikke navngitt person, bo, selskap eller innretning. Departementet kan også gi forskrift om at opplysninger til bruk for direkte kontroll av oppgaver skal leveres elektronisk, herunder om vilkår for slik levering.
-
-§ 16-6. Opplysningsplikt ved skifte av dødsbo
-Utstedes det proklama ved skifte av dødsbo, plikter loddeiere, tingrettsdommer, testamentfullbyrder og andre som yter hjelp ved skifteoppgjøret, å gi de opplysninger som avgiftsmyndighetene finner nødvendig for å avgjøre om boet skylder merverdiavgift.
-
-§ 16-7. Plikt til å framvise id-kort
-Dersom arbeidsgiver skal utstyre en arbeidstaker med id-kort etter regler gitt i medhold av arbeidsmiljøloven § 4-1 syvende ledd, kan avgiftsmyndighetene kreve at arbeidstakeren framviser id-kortet.
-
-§ 16-8. Drosjesentralenes opplysningsplikt
-Drosjesentraler skal gi opplysninger fra skiftlappen for løyvehavere som er tilsluttet sentralen.
-Departementet kan gi forskrift om utfylling og gjennomføring av oppgave- og opplysningsplikten etter første ledd. Forskriften kan begrense og frita for oppgaveplikt.
-[usikker: LOV-2014-12-19-84]
-
-§ 16-8 a. Pålegg om oppbevaring av regnskapsmateriale
-Avgiftsmyndighetene kan i forbindelse med kontroll pålegge bokføringspliktige som plikter å sende oppgave over omsetning mv. etter denne lov eller i henhold til bestemmelser gitt med hjemmel i denne lov, å oppbevare regnskapsmateriale etter bokføringsloven § 13 første ledd nr. 1 til 4 i mer enn fem år etter regnskapsårets slutt.
-I enkeltpersonforetak rettes pålegg etter nr. 1 til foretakets innehaver. I selskap, samvirkeforetak, forening, institusjon eller innretning rettes pålegget til daglig leder av virksomheten, eller styrelederen dersom virksomheten ikke har daglig leder.
-Ligningsloven § 3-6 gjelder tilsvarende for klage over pålegg etter denne paragraf.
-
-Kapittel 17 Bindende forhåndsuttalelser
-
-§ 17-1. Bindende forhåndsuttalelser
-Skattedirektoratet og skattekontoret kan på anmodning gi forhåndsuttalelse om de avgiftsmessige virkningene av en konkret planlagt disposisjon før den igangsettes. Dette gjelder bare når det er av vesentlig betydning å få klarlagt virkningene før igangsetting eller spørsmålet er av allmenn interesse.
-Forhåndsuttalelse gitt etter dette kapitlet skal legges til grunn som bindende ved fastsettingen dersom den uttalelsen gjelder krever det, og den faktiske disposisjonen er gjennomført i samsvar med forutsetningene for uttalelsen.
-
-§ 17-2. Gebyr
-Det skal betales et gebyr for en bindende forhåndsuttalelse.
-
-§ 17-3. Klage og domstolsprøving
-Skattedirektoratets og skattekontorets avgjørelse om ikke å gi bindende forhåndsuttalelse kan ikke påklages.
-En bindende forhåndsuttalelse kan ikke påklages eller prøves i egen sak for domstol.
-Avgjørelse hvor bindende forhåndsuttalelse er lagt til grunn, kan påklages eller bringes inn for domstol.
-
-§ 17-4. Forskriftsfullmakt
-Departementet kan gi forskrift til utfylling og gjennomføring av dette kapitlet, herunder om gebyr.
-
-Kapittel 18 Fastsetting av merverdiavgift ved skjønn, endring av vedtak mv.
-
-§ 18-1. Fastsetting av merverdiavgift ved skjønn
-Avgiftsmyndighetene kan fastsette beregningsgrunnlaget for utgående merverdiavgift og beløpet for inngående merverdiavgift ved skjønn, herunder rette feil i et avgiftssubjekts avgiftsoppgjør, når
-  a) omsetningsoppgave ikke er kommet inn til avgiftsmyndighetene. Oppgave som kommer inn etter at vedtak om skjønn er truffet, anses ikke som innkommet etter denne bestemmelsen,
-  b) mottatt omsetningsoppgave er uriktig eller ufullstendig eller bygger på regnskap som ikke er ført i samsvar med gjeldende regnskapslovgivning, eller
-  c) noen er blitt registrert i Merverdiavgiftsregisteret eller blitt stående registrert uten å fylle vilkårene for registrering, og staten på grunn av dette er påført et avgiftstap.
-Fastsetting ved skjønn for mer enn en termin kan foretas samlet, men ikke for et lengre tidsrom enn ett kalenderår. Retting av konkrete poster i et avgiftssubjekts avgiftsoppgjør må knyttes til bestemte terminer.
-Fastsetting ved skjønn kan foretas inntil ti år etter utløpet av den aktuelle terminen.
-
-§ 18-2. Fastsetting av beløp uriktig oppgitt som merverdiavgift
-Dersom beløp uriktig betegnet som merverdiavgift ikke er oppgitt i omsetningsoppgave, jf. § 15-1 femte ledd, eller i melding, jf. § 15-14 annet ledd, kan avgiftsmyndighetene fastsette beløpet.
-Fastsetting kan foretas inntil ti år etter utløpet av den aktuelle terminen.
-
-§ 18-3. Endring av merverdiavgiftsoppgjør etter krav fra avgiftssubjektet mv.
-Registrerte avgiftssubjekter kan kreve endring av beregningsgrunnlaget for utgående merverdiavgift og beløpet for inngående merverdiavgift for tidligere terminer. Krav om endring til gunst for avgiftssubjektet må være kommet frem til avgiftsmyndighetene senest tre år etter utløpet av terminen.
-Når det er oppgitt for mye merverdiavgift i salgsdokumentasjon, kan beregningsgrunnlaget for utgående merverdiavgift endres bare dersom feilen er rettet overfor kjøperen. Avgiftsmyndighetene kan i særlige tilfeller bestemme at dette vilkåret ikke skal gjelde, og at tilbakebetalingskravet, når retting ikke kreves, skal begrenses til den delen av avgiften som avgiftssubjektet ikke har veltet over på andre.
-Kravet fremmes ved innsending av omsetningsoppgave med endringer i tidligere levert omsetningsoppgave etter kapittel 15. § 15-7 tredje og fjerde ledd og § 15-8 annet ledd gjelder tilsvarende.
-Dersom avgiftsmyndighetene helt eller delvis ikke tar til følge krav etter første ledd, skal det fattes vedtak om dette.
-Første til fjerde ledd gjelder tilsvarende for mottakere som skal levere omsetningsoppgave etter § 15-6.
-
-§ 18-4. Endring av vedtak uten klage
-Vedtak etter § 18-1, § 21-2 og § 21-3 kan endres av skattekontoret og Skattedirektoratet. Det samme gjelder vedtak om registrering eller sletting i Merverdiavgiftsregisteret når det samtidig er truffet vedtak etter § 18-1 som har direkte sammenheng med registrerings- eller slettingsvedtaket.
-Dersom det foreligger nye opplysninger som viser at det tidligere vedtaket er uriktig, kan vedtaket endres til ugunst for den som vedtaket retter seg mot. Slikt vedtak kan treffes inntil ti år etter utløpet av vedkommende termin. Dersom det ikke foreligger nye opplysninger, må varsel om endring til ugunst gis innen to år etter tidspunktet for vedtaket.
-Første og annet ledd gjelder tilsvarende for vedtak om refusjon etter § 10-1 og vedtak fastsatt etter § 18-2.
-Skattedirektoratets endringskompetanse etter første ledd er begrenset til vedtak hvor etterberegnet beløp er under 15 000 kroner, renter ikke medregnet.
-Avgiftsmyndighetene skal ta opp spørsmål om endring som følger av eller forutsettes i en domstolsavgjørelse. Slik endringssak må tas opp innen ett år etter at avgjørelsen ble rettskraftig.
-[usikker: LOV-2010-12-10-71]
-
-Kapittel 19 Klage og avgiftslempning
-
-§ 19-1. Klage
-Skatteklagenemnda avgjør klage over skattekontorets eller Skattedirektoratets vedtak etter § 18-1, § 18-3, § 18-4 første og annet ledd, § 21-2 og § 21-3. Det samme gjelder klage over vedtak om registrering eller sletting i Merverdiavgiftsregisteret når det samtidig klages over vedtak etter § 18-1 som har direkte sammenheng med registrerings- eller slettingsvedtaket.
-Klage over vedtak etter § 18-1 første ledd bokstav a behandles bare når klageren samtidig med klagen sender inn omsetningsoppgave for den eller de terminer vedtaket gjelder.
-Klage over skattekontorets vedtak om merverdiavgift leveres til skattekontoret.
-
-§ 19-2. Sakskostnader
-Dersom Skatteklagenemnda endrer et vedtak til gunst for klager, avgjør skattekontoret om det skal tilkjennes sakskostnader etter forvaltningsloven § 36.
-Skattekontorets vedtak etter første ledd kan påklages til Skatteklagenemnda.
-
-§ 19-3. Avgiftslempning
-Dersom det foreligger særlige forhold, kan departementet treffe enkeltvedtak om helt eller delvis unntak fra loven, fritak for merverdiavgift eller om at det ikke skal beregnes merverdiavgift ved innførselen.
-Skattedirektoratet og Toll- og avgiftsdirektoratet kan sette ned eller ettergi fastsatt merverdiavgift dersom det av særlige grunner knyttet til fastsettingen virker særlig urimelig å fastholde hele kravet. Det samme gjelder tilleggsavgift ilagt etter § 21-3 og tolloven § 16-10.
-
-Kapittel 20 Søksmål
-
-§ 20-1. Søksmål mot staten
-Søksmål mot staten anlegges etter vernetingsreglene i tvisteloven. Når skattekontoret er avgiftsmyndighet, utøves statens partsstilling av det skattekontoret som har truffet vedtak i første instans. Departementet kan gi instruks om utøvelsen av statens partsstilling generelt og i enkeltsaker. Departementet kan i enkeltsak eller i grupper av saker overta utøvelsen av partsstillingen eller overføre den til annen avgiftsmyndighet.
-Når domstolen i søksmål mot staten som gjelder rettigheter og plikter etter denne lov kommer til at et avgiftssubjekt bare skal betale en del av et omtvistet avgiftsbeløp eller bare skal ha tilbake en del av et tilbakebetalingskrav, og det ikke foreligger tilstrekkelige opplysninger til å fastslå det riktige beløpet, skal det i domsslutningen angis hvordan ny fastsetting skal utføres. Kommer domstolen til at et vedtak om grunnlaget for et merverdiavgiftskrav ikke kan opprettholdes på grunn av formelle mangler, skal den henvise vedtaket til ny behandling av vedkommende avgiftsmyndighet.
-Søksmål mot staten til prøving av avgiftsoppgjør må reises innen seks måneder etter utløpet av terminen avgiftsoppgjøret gjelder eller etter at melding om vedtak ble sendt avgiftssubjektet. Det kan gis oppfriskning for oversittelse av fristen etter reglene i tvisteloven §§ 16-12 til 16-14. Etter utløpet av søksmålsfristen gjelder likevel fristen i skattebetalingsloven § 17-1 femte ledd i sak om tvangsfullbyrdelse eller midlertidig sikring.
-
-§ 20-2. Søksmål fra staten
-Staten kan ved søksmål få prøve om vedtak fattet av Skatteklagenemnda skal oppheves helt eller delvis fordi det bygger på feil faktisk grunnlag eller uriktig oppfatning av et rettsspørsmål. Dette gjelder likevel ikke vedtak truffet på grunnlag av en bindende forhåndsuttalelse etter kapittel 17.
-Søksmål rettes mot Skatteklagenemnda ved lederen.
-Søksmål må være reist innen fire måneder etter at Skatteklagenemndas vedtak ble truffet. Avgiftssubjektet skal varsles om søksmålet.
-
-Kapittel 21 Administrative reaksjoner og straff
-
-§ 21-1. Tvangsmulkt
-Avgiftsmyndighetene kan pålegge den som ikke har etterkommet plikten til å gi opplysninger eller kontrolloppgaver etter §§ 16-1 til 16-6, å gi opplysningene under en daglig løpende tvangsmulkt.
-Avgiftsmyndighetene kan ilegge den som ikke har etterkommet pålegg om bokføring etter § 15-12 innen den fastsatte fristen, en daglig løpende tvangsmulkt fram til utbedring skjer. Tvangsmulkten skal normalt utgjøre ett rettsgebyr per dag, jf. rettsgebyrloven § 1 annet ledd. I særlige tilfeller kan tvangsmulkten settes lavere eller høyere, men oppad begrenset til ti rettsgebyr per dag. Samlet tvangsmulkt kan ikke overstige en million kroner.
-Vedtak om tvangsmulkt rettes til styret i selskap, samvirkeforetak, forening, innretning eller organisasjon og sendes hvert styremedlem i rekommandert brev. Tvangsmulkten kan inndrives så vel hos medlemmene av styret som hos selskapet, samvirkeforetaket, foreningen, innretningen eller organisasjonen.
-
-§ 21-2. Forhøyet utgående merverdiavgift
-Når omsetningsoppgave ikke er kommet inn i rett tid eller ikke er utfylt på riktig måte, kan avgiftsmyndighetene forhøye utgående merverdiavgift for vedkommende termin med minst 250 kroner eller med inntil tre prosent av avgiftsbeløpet. Avgiften kan ikke forhøyes med mer enn 5 000 kroner. Forhøyelsen kan foretas inntil tre år etter utløpet av vedkommende termin.
-Forvaltningsloven § 16 om forhåndsvarsling gjelder ikke for vedtak om forhøyet utgående merverdiavgift.
-
-§ 21-3. Tilleggsavgift
-Den som forsettlig eller uaktsomt overtrer denne loven eller forskrifter gitt i medhold av loven, og ved det har eller kunne ha påført staten tap, kan ilegges inntil 100 prosent avgift i tillegg til merverdiavgift fastsatt etter § 18-1 og § 18-4 første og annet ledd. Tilleggsavgift kan ilegges inntil ti år etter utløpet av den aktuelle terminen.
-For så vidt gjelder ansvar etter denne paragraf svarer et avgiftssubjekt også for medhjelperes, ektefelles og barns handlinger.
-
-§ 21-4. Straff
-Med bot eller fengsel inntil 2 år straffes opplysningspliktig tredjepart etter kapittel 16 med forskrifter som gir uriktige eller ufullstendige opplysninger til avgiftsmyndighetene.
-Med bot eller fengsel inntil 1 år straffes grovt uaktsom overtredelse av første ledd.
-Med bot eller fengsel inntil 2 år straffes den som unnlater å medvirke til kontrollundersøkelse etter § 16-6.
+Kapittel 21 Administrative reaksjoner og straff (opphevet)
 
 Kapittel 22 Sluttbestemmelser
 

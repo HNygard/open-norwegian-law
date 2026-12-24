@@ -220,6 +220,15 @@ public class AnnouncementReaderTest {
         assertAmendments(a, "LOV-1990-02-01-7: repeal § 6");
     }
 
+    /** LOV-2021-06-11-80, after a new bokstav q. */
+    @Test
+    void unknownRepealIsNotTakenAsText() {
+        String line = "I § 7-2 blir tredje ledd sletta. Noverande fjerde og femte ledd blir nye tredje og fjerde ledd.";
+        Announcement a = changes("! § 5 bokstav q skal lyde:", "q) ku", "! " + line);
+        assertTexts(a, "replace § 5/bokstav q = ku");
+        assertUnknown(a, "LOV-1990-02-01-7: " + line + " (not understood)");
+    }
+
     @Test
     void unknownMoveIsNotTakenAsText() {
         Announcement a = changes("! § 5 bokstav s skal lyde:", "s) es", "! Nåværende bokstav s flyttes og blir bokstav t.");
@@ -261,6 +270,15 @@ public class AnnouncementReaderTest {
                 "! 1. Lov 26 mai 1866 om Politivæsenet", "! § 4 oppheves.", "! 2. Lov 3. mai 1985 nr. 9 om annet", "! Loven oppheves."),
                 "LOV-2000-01-01-1", Collections.emptyMap()),
                 "LOV-1866-05-26: repeal § 4", "LOV-1985-05-03-9: repeal_law ");
+    }
+
+    /** Chapter 8b in LOV-2003-12-19-121 has such a ledd. */
+    @Test
+    void leddThatStartsWithALawIsNoHeading() {
+        Announcement a = changes("! § 5 skal lyde:", "§ 5 Premie", "Ett.", "Lov 24. mars 2000 nr. 16 om foretakspensjon § 9-3 gjelder tilsvarende.", "Tre.",
+                "! § 6 oppheves.");
+        assertAmendments(a, "LOV-1990-02-01-7: replace § 5", "LOV-1990-02-01-7: repeal § 6");
+        assertEquals(3, a.amendments.get(0).provision.ledd.size());
     }
 
     @Test
@@ -453,5 +471,12 @@ public class AnnouncementReaderTest {
         assertEquals(4, a.amendments.get(0).blocks.size());
         assertAmendments(AnnouncementReader.read(LawPage.read(start + section + section.replace("2a-1", "3-1")
                 + end), "LOV-1991-12-06-79", Collections.emptyMap()));
+    }
+
+    /** LOV-2020-12-18-139: "loven" is the law it changes, not a law with that name. */
+    @Test
+    void placeInTheLawItself() {
+        assertAmendments(changes("! I innledningen til loven gjøres følgende endringer:", "! «Kapittel 1. En» endres til «Kapittel 1. To»", "! § 5 oppheves."),
+                "LOV-1990-02-01-7: repeal § 5");
     }
 }

@@ -26,6 +26,32 @@ public class LawPageTest {
         assertEquals(Arrays.asList("En.", "To."), provision.ledd.stream().map(Unit::allText).collect(Collectors.toList()));
     }
 
+    /** § 4A-8 in LOV-2015-05-07-25: the change of another law stands right after the quoted ledd, in the same element. */
+    @Test
+    void changeAfterTheTextOfAQuotedProvision() {
+        String change = "<p class='morTag_a'>Lov 9. februar 1973 nr. 6 opphevast.</p>";
+        String quoted = "<div class='display-only paragraf'><h3 class='paragrafHeader'>§ 4A-8. <em>Reservasjonsrett</em></h3>";
+        assertEquals(Arrays.asList("PROVISION § 4A-8. Reservasjonsrett", "TEXT Lov 9. februar 1973 nr. 6 opphevast."),
+                blocks(quoted + "<p class='morTag_a'>Helsepersonell kan reservere seg.</p>" + change + "</div>"));
+        assertEquals("OWN_PROVISION ", blocks(quoted + change + "</div>").get(0));
+    }
+
+    /** § 7-5 in LOV-2022-03-11-8: the repeals after it were printed as its last ledd. */
+    @Test
+    void repealsAndMovesAfterTheTextOfAQuotedProvision() {
+        String quoted = "<div class='display-only paragraf'><h3 class='paragrafHeader'>§ 7-5. <em>Fritak</em></h3><p class='morTag_a avsnitt'>En.</p>";
+        for (String line : Arrays.asList("Nåværende § 7-8 oppheves.", "Nåværende § 7-9 blir § 7-8.", "§ 7-10 oppheves.", "§ 12 annet og tredje ledd oppheves.",
+                "§ 7-11 blir oppheva.", "Nåværende §§ 11 og 12 blir nye §§ 12 og 13.",
+                "Kapittel 2 oppheves.", "Kapittel 2 kapitteloverskriften skal lyde:", "Nåværende kapittel 6 blir nytt kapittel 7.", "Overskriften til kapittel 4 skal lyde:")) {
+            assertEquals(Arrays.asList("PROVISION § 7-5. Fritak", "TEXT " + line), blocks(quoted + "<p class='morTag_am avsnitt'>" + line + "</p></div>"));
+        }
+    }
+
+    private static List<String> blocks(String body) {
+        return LawPage.read("<div id='documentMeta'><h1>Lov</h1></div><div id='documentBody'>" + body + "</div>")
+                .blocks(line -> line.endsWith("opphevast.")).stream().map(Block::toString).collect(Collectors.toList());
+    }
+
     @Test
     void firstSentenceIsNotATitle() {
         Provision provision = law(provision("<p class='marg'>Dette gjelder.</p><p class='morTag_a'>En.</p>")).provision("5");
@@ -130,5 +156,15 @@ public class LawPageTest {
                 + "</h3></div></div>";
         Provision p = LawPage.read(html).blocks(s -> false).get(0).provision;
         assertEquals("10-23a", p.number());
+    }
+
+    @Test
+    void compoundAddressInLinkedHeading() {
+        String html = "<div id='documentMeta'><h1>Lov om endringer</h1></div><div id='documentBody'>"
+                + "<div class='morTag_pp display-only paragraf'><a data-id='lov/1988-06-10-40/§2a-8'>§ 2a-8</a>. "
+                + "<em>Transaksjoner mellom foretakene i et finanskonsern mv.</em></div></div>";
+        Provision p = LawPage.read(html).blocks(s -> false).get(0).provision;
+        assertEquals("Transaksjoner mellom foretakene i et finanskonsern mv.", p.title);
+        assertEquals("2a-8", p.number());
     }
 }

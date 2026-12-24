@@ -17,6 +17,8 @@ public class Provision {
     public final List<String> uncertain = new ArrayList<>();
     /** A change was left out since the whole § was last written: the numbers of its ledd may be others by now. */
     public boolean missesChange;
+    /** A move of the § was left out: a later line about this number may mean another §. */
+    public boolean missesMove;
 
     public Provision(String name, String title) {
         this.name = name;
@@ -30,6 +32,7 @@ public class Provision {
         copy.changedBy.addAll(changedBy);
         copy.uncertain.addAll(uncertain);
         copy.missesChange = missesChange;
+        copy.missesMove = missesMove;
         return copy;
     }
 

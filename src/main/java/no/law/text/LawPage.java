@@ -21,7 +21,9 @@ import java.util.stream.Collectors;
  */
 public class LawPage {
     private static final int FLAGS = Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS;
-    private static final Pattern NEXT_INSTRUCTION = Pattern.compile("(?:Nye? |Nytt |I |Nåværende )?§ ?\\d.{0,200}\\bskal (?:lyde|lyda):?");
+    private static final String PLACE = "(?:§§? ?\\d|[Kk]ap(?:ittel|\\.) ?(?:\\d|[IVXL]+\\b))";
+    private static final Pattern NEXT_INSTRUCTION = Pattern.compile("(?:Nye? |Nytt |I |Nåværende |Noverande |Gjeldende |Någjeldende |Overskrift(?:en|a) til )?"
+            + PLACE + ".{0,200}(?:\\bskal (?:lyde|lyda):?|\\b(?:oppheves|(?:blir|vert) oppheva)\\.?|\\b(?:blir|vert) (?:ny[et]* )?" + PLACE + "[^.]{0,40}\\.?)");
     private static final String[] BUTTONS_AND_ANCHORS = {"share-paragraf", "break", "namedAnchor", "documentPart_scrollMargin"};
 
     private final String title;
@@ -87,8 +89,11 @@ public class LawPage {
                 out.add(Block.part(named ? inside.get(0).line() : ""));
                 addBlocks(out, named ? inside.subList(1, inside.size()) : inside, changesLaw);
             } else if (node.is(Node.PROVISION)) {
-                if (node.walk().stream().filter(n -> n.is(Node.LEDD, Node.NUMBERED_LEDD, Node.PARAGRAPH, Node.ITEM, "p"))
-                        .map(Node::line).anyMatch(changesLaw)) {
+                int change = node.has("display-only") ? changeAfterLedd(node, changesLaw) : -1;
+                if (change > 0) {
+                    addBlocks(out, Collections.singletonList(new Node(node.tag, node.value, node.children.subList(0, change))), changesLaw);
+                    addBlocks(out, new Node(node.tag, node.value, node.children.subList(change, node.children.size())).nodes(), changesLaw);
+                } else if (hasChange(node, changesLaw)) {
                     out.add(Block.ownProvision());
                     addBlocks(out, node.nodes().stream().filter(n -> !n.is(Node.PROVISION_HEADER)).collect(Collectors.toList()), changesLaw);
                 } else {
@@ -155,6 +160,24 @@ public class LawPage {
             provision.title = first.text;
             provision.ledd.remove(0);
         }
+    }
+
+    private static boolean hasChange(Node node, Predicate<String> changesLaw) {
+        return node.walk().stream().filter(n -> n.is(Node.LEDD, Node.NUMBERED_LEDD, Node.PARAGRAPH, Node.ITEM, "p"))
+                .map(Node::line).anyMatch(changesLaw);
+    }
+
+    /** Where a change of another law starts after the ledd of a quoted §. -1 when it does not. */
+    private static int changeAfterLedd(Node provision, Predicate<String> changesLaw) {
+        boolean afterLedd = false;
+        for (int i = 0; i < provision.children.size(); i++) {
+            Node child = provision.children.get(i) instanceof Node ? (Node) provision.children.get(i) : null;
+            if (child != null && child.is(Node.LEDD, Node.PARAGRAPH) && changesLaw.test(child.line())) {
+                return afterLedd ? i : -1;
+            }
+            afterLedd |= child != null && child.is(Node.LEDD, Node.NUMBERED_LEDD);
+        }
+        return -1;
     }
 
     /** A § inside a quoted § is the next one, and the paragraph before it is its instruction. So is "§ 7 skal lyde:". */
@@ -232,7 +255,8 @@ public class LawPage {
             } else if (node.has("kapittel") || node.is("div") && node.has("vedlegg", "del", "avsnittDel")) {
                 out.add(new Node(Node.SECTION, null, structure(node.children)));
             } else if (node.has("paragraf")) {
-                out.add(node.has("display-only") ? quotedProvision(node) : provision(node));
+                Node provision = node.has("display-only") ? quotedProvision(node) : provision(node);
+                out.add(new Node(provision.tag, node.classes, provision.value, provision.children));
             } else if (node.isHeading()) {
                 out.add(new Node(node.tag, null, inline(node.children)));
             } else if (node.is("table")) {
@@ -382,7 +406,7 @@ public class LawPage {
     // ---- What each of them says
 
     private static final Pattern NAME_AND_TITLE = Pattern.compile(
-            "^(§+\\s*[\\d-]+(?:\\s?[a-zæøå]\\b)?(?:\\s*\\([^)]*\\))?|art(?:ikkel|\\.)?\\s*[\\divxlc]+)\\.?\\s*(.*)$", FLAGS);
+            "^(§+\\s*(?:\\d+\\s?[a-zæøå]-\\d+|[\\d-]+)(?:\\s?[a-zæøå]\\b)?(?:\\s*\\([^)]*\\))?|art(?:ikkel|\\.)?\\s*[\\divxlc]+)\\.?\\s*(.*)$", FLAGS);
 
     static Provision readProvision(Node node) {
         Node header = node.nodes().stream().filter(n -> n.is(Node.PROVISION_HEADER)).findFirst().orElse(null);

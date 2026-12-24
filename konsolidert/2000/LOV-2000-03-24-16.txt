@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-15-97, LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-200
 
 Lov om foretakspensjon.
 
-IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 81 endringer er ikke satt inn:
   LOV-2000-12-21-107: § 2-4 første ledd oppheves. (ledd 2 became 2, not 1)
   LOV-2000-12-21-107: § 2-4 nåværende annet ledd blir første ledd og skal lyde: (ledd 2 became 2, not 1)
   LOV-2000-12-21-107: § 2-4 nåværende annet ledd blir første ledd og skal lyde: (ledd 2 became 2, not 1)
@@ -41,7 +41,6 @@ IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
   LOV-2001-12-21-117: § 2-8 annet ledd nytt annet og tredje punktum skal lyde: (an earlier change of § 2-8 was left out)
   LOV-2003-06-20-43: § 11-4 annet ledd annet punktum skal lyde: (an earlier change of § 11-4 was left out)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
-  LOV-2003-12-19-121: Nytt kapittel 8c skal lyde: (there is a § 8c already)
   LOV-2003-12-19-121: § 4-12 tredje ledd oppheves. (an earlier change of § 4-12 was left out)
   LOV-2003-12-19-121: § 9-3 nytt femte ledd skal lyde: (an earlier change of § 9-3 was left out)
   LOV-2004-12-10-80: Tittelen skal lyde: (not understood)
@@ -82,7 +81,6 @@ IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
   LOV-2016-05-27-14: § 1-2 første ledd bokstav h skal lyde: (an earlier change of § 1-2 was left out)
   LOV-2016-05-27-14: § 2-6 første og annet ledd skal lyde: (an earlier change of § 2-6 was left out)
   LOV-2016-05-27-14: § 2-6 første og annet ledd skal lyde: (an earlier change of § 2-6 was left out)
-  LOV-2016-05-27-14: § 2-6 overskriften skal lyde: (1 places, no text)
   LOV-2019-12-13-79: I lov 24. mars 2000 nr. 16 om foretakspensjon skal § 2-8 nytt tredje ledd lyde: (an earlier change of § 2-8 was left out)
   LOV-2019-12-13-79: Nåværende tredje ledd blir nytt fjerde ledd. (an earlier change of § 2-8 was left out)
   LOV-2020-04-17-20: I lov 24. mars 2000 nr. 16 om foretakspensjon skal § 3-7 nytt fjerde og femte ledd lyde: (an earlier change of § 3-7 was left out)
@@ -173,7 +171,7 @@ Ytelser opptjent etter pensjonsplanen skal være garantert av forsikringsselskap
 (3) Bestemmelsene i første og annet ledd gjelder så langt de passer for pensjonskasser.
 [usikker: LOV-2001-06-15-41, LOV-2001-12-21-117]
 
-§ 2-6. Ligningsforhold
+§ 2-6. Skatteforhold
 (1) Det skal fremgå av regelverket for pensjonsordningen, premiekvitteringer og meldinger til ligningsmyndighetene at dokumentene gjelder foretakspensjonsordning etter loven her.
 (2) Premiekvitteringer og meldinger til ligningsmyndighetene skal inneholde spesifiserte opplysninger om de innbetalinger som foretaket har foretatt av årets premie, tilskudd til premiefond og tilskudd til pensjonistenes overskuddsfond.
 (3) Er årets premie betalt ved overføring fra premiefondet, skal dette angis særskilt. Tilsvarende gjelder ved tilbakeføring av premiefondsmidler til foretaket.
@@ -234,14 +232,8 @@ Forsikringsvirksomhetsloven kapittel 6 gjelder ved flytting til pensjonsordninge
 
 § 3-5. Arbeidstakere i deltidsstilling
 Opptjent pensjon for arbeidstaker i deltidsstilling skal utgjøre en forholdsmessig del av den pensjon som ville være opptjent dersom arbeidstakeren hadde hatt fulltidsstilling.
-§ 3-6 oppheves.
-Nåværende §§ 3-7 til 3-11 blir nye §§ 3-6 til 3-10.
 
-§ 3-6. Sesongarbeidere
-(1) Arbeidstaker som er sesongarbeider og som i løpet av et kalenderår utfører arbeid i foretaket som tilsvarer mindre enn en femdel av tilsvarende fulltidsstilling, skal ikke være medlem av pensjonsordningen, med mindre annet er fastsatt i regelverket.
-(2) I regelverket kan det fastsettes at en sesongarbeider bare skal opptas som medlem dersom det arbeid som er utført i løpet av de siste tre år, for hvert år minst utgjør en femdel av fulltidsstilling.
-
-§ 3-7. Arbeidstakere med permisjon
+§ 3-6. Arbeidstakere med permisjon
 (1) Arbeidstaker som har permisjon for et fastsatt tidsrom og som forutsettes å gjenoppta arbeid i foretaket etter endt permisjon, skal være medlem av pensjonsordningen i permisjonstiden.
 (2) Bestemmelsene i første ledd kan fravikes for permisjon i henhold til avtale ved at det i regelverket fastsettes:
   a) særlige regler om opptjening av pensjon mens permisjonen varer, eller
@@ -249,22 +241,22 @@ Nåværende §§ 3-7 til 3-11 blir nye §§ 3-6 til 3-10.
 (3) Regelverket kan fastsette at arbeidstakere som er permitterte som følge av driftsinnskrenkninger m.v. skal være medlemmer av pensjonsordningen.
 [usikker: LOV-2007-06-15-28, LOV-2020-04-17-20]
 
-§ 3-8. Arbeidstakere som ikke er arbeidsføre
+§ 3-7. Arbeidstakere som ikke er arbeidsføre
 En arbeidstaker skal tas opp som medlem av pensjonsordningen etter bestemmelsene i §§ 3-3 til 3-7 selv om arbeidstakeren ved ansettelsen har mindre enn 10 år igjen til opptjeningsalderen etter § 4-1.
 
 II Eldre og pensjonerte arbeidstakere
 
-§ 3-9. Eldre arbeidstakere
+§ 3-8. Eldre arbeidstakere
 En arbeidstaker skal tas opp som medlem av pensjonsordningen etter bestemmelsene i §§ 3-3 til 3-8 selv om arbeidstakeren ved ansettelsen har mindre enn 10 år igjen til opptjeningsalderen etter § 4-1.
 I regelverket kan det for slike arbeidstakere eller for bestemte grupper av slike arbeidstakere likevel bestemmes at de som har mindre enn et fastsatt antall år igjen til opptjeningsalderen etter § 4-1, ikke skal tas opp som medlemmer eller bare skal opptas på særskilte vilkår. Arbeidstakere som ikke opptas som medlemmer i foretakspensjonsordningen, skal sikres alderspensjon ved engangsbetalt alderspensjon eller etter innskuddspensjonsloven.
 Bestemmelser i regelverket om medregning av tidligere tjenestetid skal ikke gjelde for arbeidstakere som har mindre enn 10 år igjen til opptjeningsalderen etter § 4-1 når de opptas, med mindre annet er fastsatt i regelverket.
 Bestemmelsene i annet og tredje ledd gjelder ikke ordning med engangsbetalt alderspensjon.
 
-§ 3-10. Arbeidstakere som har nådd opptjeningsalderen
+§ 3-9. Arbeidstakere som har nådd opptjeningsalderen
 Arbeidstakere som blir ansatt i stilling i foretaket etter å ha nådd opptjeningsalderen etter § 4-1, har ikke rett til å bli medlem i pensjonsordning med ytelsesbasert alderspensjon.
 Slike arbeidstakere skal sikres alderspensjon ved engangsbetalt alderspensjon eller etter innskuddspensjonsloven, med mindre de tas opp som medlem på særlige vilkår.
 
-§ 3-11. Arbeidstakere som tar ut alderspensjon
+§ 3-10. Arbeidstakere som tar ut alderspensjon
 Arbeidstaker som etter uttak av alderspensjon fra pensjonsordningen fortsatt har fulltids- eller deltidsstilling i foretaket, har krav på at årlig premie innbetales til pensjonsordningen inntil arbeidstakeren når opptjeningsalderen etter § 4-1.
 Etter at arbeidstakeren har nådd opptjeningsalderen, gjelder reglene om opptjening av rett til pensjon i § 4-5.
 

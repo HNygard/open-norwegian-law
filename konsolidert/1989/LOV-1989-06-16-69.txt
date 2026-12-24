@@ -8,9 +8,7 @@ Endringslover: LOV-1991-07-04-47, LOV-1992-11-27-113, LOV-1993-06-11-83, LOV-199
 
 Lov om forsikringsavtaler (forsikringsavtaleloven)
 
-IKKE FULLSTENDIG: 16 endringer er ikke satt inn:
-  LOV-1992-11-27-113: Ny § 10-4 skal lyde: (1 places, no text)
-  LOV-1994-06-24-40: § 10-4 skal lyde: (no § 10-4)
+IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
   LOV-1998-07-17-56: Lov 16. juni 1989 nr. 69 om forsikringsavtaler § 1-3 annet ledd bokstav a nr. 2 skal lyde: (§ 1-3 ledd 2 bokstav a has no nr 2)
   LOV-2000-11-24-81: Lov om innskuddspensjon i arbeidsforhold (innskuddspensjonsloven). (listed as changed, but no change was read)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
@@ -370,6 +368,9 @@ I lovens Del B betyr:
 § 10-3. (bestemmelsenes tvingende karakter)
 Når ikke annet er sagt, kan bestemmelsene i del B ikke fravikes til skade for den som utleder rett mot selskapet av forsikringsavtalen.
 
+§ 10-4
+Når det er nødvendig som følge av avtale med fremmed stat, kan Kongen gi supplerende bestemmelser til del B.
+
 Kapittel 11 Selskapets informasjonsplikt
 
 § 11-1
@@ -462,6 +463,8 @@ Forsikringssøkeren skal uten ugrunnet opphold underrettes skriftlig om avslaget
 Underretningen om avslag skal inneholde opplysninger om reglene for å bringe tvister om forsikringsavtalen inn for utenrettslige tvisteløsningsordninger, samt opplysning om tidsfristen i sjette ledd.
 En forsikringssøker som vil påberope seg at det foreligger en ulovlig forsikringsnektelse, må gi selskapet skriftlig melding om dette eller bringe saken inn for en klagenemnd som nevnt i femte ledd innen seks måneder etter at forsikringssøkeren mottok skriftlig underretning om avslaget.
 
+Kapittel 13 Alminnelige forutsetninger for selskapets ansvar
+
 § 13-1. (selskapets informasjonsplikt)
 Selskapet skal informere om opplysningsplikten som følger av reglene i dette kapitlet. Selskapets skriftlige spørsmål skal vedlegges en kort og lettfattelig forklaring av hvorfor selskapet mener spørsmålene har betydning for risikovurderingen, og hvilken betydning svarene kan ha.
 
@@ -474,8 +477,6 @@ Selskapet kan ikke be om helseopplysninger som ligger mer enn ti år tilbake i t
 
 § 13-1 c. (opplysninger som ikke kan brukes)
 Helseopplysninger som er innsamlet eller unnlatt slettet i strid med lov, kan ikke påberopes av selskapet.
-
-Kapittel 13 Alminnelige forutsetninger for selskapets ansvar
 
 § 13-2. (nedsettelse av selskapets ansvar når opplysningsplikten er forsømt)
 Har forsikringstakeren eller den forsikrede svikaktig forsømt opplysningsplikten etter § 13-1 a, og er det inntruffet et forsikringstilfelle, er selskapet uten ansvar.

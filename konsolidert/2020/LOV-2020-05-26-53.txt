@@ -10,10 +10,10 @@ Midlertidig lov om tilpasninger i introduksjonsloven for å avhjelpe konsekvense
 
 OPPHEVET ved LOV-2025-06-20-35
 
-IKKE FULLSTENDIG: 34 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 39 endringer er ikke satt inn:
   LOV-2020-06-23-115: Nytt kapittel 1 skal lyde: (there is a § 1 already)
-  LOV-2020-06-23-115: Nåværende § 1 blir § 5 i kapittel 2 og skal lyde: (there is a § 5 already)
-  LOV-2020-06-23-115: Nåværende §§ 2 til 5 blir nye §§ 6 til 9 i kapittel 2. (there is a § 6 already)
+  LOV-2020-06-23-115: Nåværende § 1 blir § 5 i kapittel 2 og skal lyde: (no chapter 2)
+  LOV-2020-06-23-115: Nåværende §§ 2 til 5 blir nye §§ 6 til 9 i kapittel 2. (no chapter 2)
   LOV-2020-06-23-115: Nåværende §§ 2 til 5 blir nye §§ 6 til 9 i kapittel 2. (no chapter 2)
   LOV-2020-06-23-115: Nåværende §§ 2 til 5 blir nye §§ 6 til 9 i kapittel 2. (no chapter 2)
   LOV-2020-06-23-115: Nåværende §§ 2 til 5 blir nye §§ 6 til 9 i kapittel 2. (no chapter 2)
@@ -35,6 +35,11 @@ IKKE FULLSTENDIG: 34 endringer er ikke satt inn:
   LOV-2021-05-28-50: I midlertidig lov 26. mai 2020 nr. 53 om tilpasninger i introduksjonsloven for å avhjelpe konsekvenser av utbrudd av covid-19 skal § 10 andre ledd lyde: (no § 10)
   LOV-2021-06-18-133: § 2 andre ledd skal lyde: (an earlier change of § 2 was left out)
   LOV-2021-06-18-133: § 3 andre ledd skal lyde: (an earlier change of § 3 was left out)
+  LOV-2021-06-18-133: Nåværende §§ 5 til 9 blir §§ 6 til 10 i kapittel 2. (an earlier move of § 5 was left out)
+  LOV-2021-06-18-133: Nåværende §§ 5 til 9 blir §§ 6 til 10 i kapittel 2. (an earlier move of § 6 was left out)
+  LOV-2021-06-18-133: Nåværende §§ 5 til 9 blir §§ 6 til 10 i kapittel 2. (no § 7)
+  LOV-2021-06-18-133: Nåværende §§ 5 til 9 blir §§ 6 til 10 i kapittel 2. (no § 8)
+  LOV-2021-06-18-133: Nåværende §§ 5 til 9 blir §§ 6 til 10 i kapittel 2. (no § 9)
   LOV-2021-06-18-133: Nåværende § 10 blir ny § 11 og skal lyde: (no § 10)
   LOV-2021-06-18-133: Nåværende § 10 blir ny § 11 og skal lyde: (no § 11)
   LOV-2021-06-18-133: § 5 flyttes til kapittel 1 og skal lyde: (not understood)
@@ -71,7 +76,7 @@ Kapitlet gjelder kommuner og deltakere i opplæring i mottak, introduksjonsprogr
 § 6. Ikrafttredelse og opphevelse
 Loven trer i kraft straks.
 Loven oppheves 1. november 2020.
-[usikker: LOV-2020-06-23-115]
+[usikker: LOV-2020-06-23-115, LOV-2021-06-18-133]
 
 Kapittel 2. Tilpasninger i opplæring og introduksjonsprogram under utbrudd av covid-19
 

@@ -8,10 +8,8 @@ Endringslover: LOV-2021-06-18-127, LOV-2021-06-18-97, LOV-2022-06-17-44
 
 Lov om adopsjon (adopsjonsloven)
 
-IKKE FULLSTENDIG: 3 endringer er ikke satt inn:
-  LOV-2021-06-18-97: § 25 skal lyde: (1 places, no text)
+IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
-  LOV-2022-06-17-44: § 35 skal lyde: (1 places, no text)
 
 Prop.88 L (2016–2017), Innst.359 L (2016–2017), Lovvedtak 104 (2016–2017). Stortingets første og andre gangs behandling hhv. 7. og 12. juni 2017. Fremmet av Barne- og likestillingsdepartementet.
 Følgende lov oppheves:
@@ -147,8 +145,7 @@ Dersom en ektefelle eller samboer har adoptert den andre ektefellens eller sambo
 Et adoptivbarns rettslige stilling overfor den opprinnelige slekten faller bort ved adopsjonen dersom ikke noe annet følger av § 25, ekteskapsloven § 3 eller straffeloven §§ 312 og 313.
 
 § 25. Besøkskontakt mellom adoptivbarnet og dets opprinnelige foreldre
-Dersom en adopsjon er gjennomført etter barnevernloven § 4-20, og fylkesnemnda har truffet vedtak om besøkskontakt mellom barnet og de opprinnelige foreldrene etter barnevernloven § 4-20 a, gjelder § 24 med de begrensninger som måtte følge av vedtaket.
-[usikker: LOV-2021-06-18-97]
+Dersom en adopsjon er gjennomført etter barnevernsloven § 5-10, og barneverns- og helsenemnda har truffet vedtak om besøkskontakt mellom barnet og de opprinnelige foreldrene etter barnevernsloven § 5-11, gjelder § 24 med de begrensninger som måtte følge av vedtaket.
 
 § 26. Barnets rettslige stilling etter ny adopsjon
 Blir et adoptert barn adoptert på ny, faller barnets rettslige stilling overfor de første adoptivforeldrene og deres slekt bort.
@@ -193,10 +190,10 @@ Tillatelsene kan trekkes tilbake dersom lov, forskrift eller vilkår for tillate
 
 Kapittel 7. Regler om saksbehandling
 
-§ 35. Forholdet til forvaltningsloven
+§ 35. Forholdet til forvaltningsloven mv.
 Forvaltningsloven gjelder ved behandlingen av adopsjonssaker dersom ikke noe annet følger av denne loven.
-Enhver som utfører tjeneste eller arbeid for barne-, ungdoms- og familieetaten eller en adopsjonsorganisasjon med tillatelse etter §§ 31 og 32, har taushetsplikt etter forvaltningsloven §§ 13 til 13 e. Taushetsplikten omfatter også opplysninger om fødested, fødselsdato, personnummer, statsborgerforhold, sivilstand, yrke, bopel og arbeidssted.
-[usikker: LOV-2022-06-17-44]
+Enhver som utfører tjeneste eller arbeid for barne-, ungdoms- og familieetaten eller en adopsjonsorganisasjon med tillatelse etter §§ 31 og 32, har taushetsplikt etter forvaltningsloven §§ 13 til 13 e og 13 g. Taushetsplikten omfatter også opplysninger om fødested, fødselsdato, personnummer, statsborgerforhold, sivilstand, yrke, bopel og arbeidssted.
+Offentlige myndigheter kan, uten hinder av taushetsplikt, innhente opplysninger fra Folkeregisteret når det er nødvendig for å utføre oppgaver etter denne loven.
 
 § 36. Begrensninger i hvem som er part og har klagerett i sak om spedbarnsadopsjon
 En søker som er registrert etter § 14 om spedbarnsadopsjon, regnes ikke som part i sak om tildeling av et barn til en annen søker. En søker som mener seg forbigått, kan ikke klage over at en annen har fått adoptere.

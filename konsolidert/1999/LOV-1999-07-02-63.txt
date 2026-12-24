@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-21-127, LOV-2001-06-15-93, LOV-2003-08-29-87, LOV-200
 
 Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)
 
-IKKE FULLSTENDIG: 38 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 37 endringer er ikke satt inn:
   LOV-2006-12-22-99: Lov om endringar i pasientrettslova og biobanklova (helsehjelp og forsking – personar utan samtykkekompetanse). (listed as changed, but no change was read)
   LOV-2007-01-26-3: 122. I lov 2. juli 1999 nr. 63 om pasientrettigheter (pasientrettighetsloven) skal § 8-5 annet punktum lyde: (1 places, 2 texts)
   LOV-2009-12-18-131: Lov om sosiale tjenester i arbeids- og velferdsforvaltningen (listed as changed, but no change was read)
@@ -18,8 +18,8 @@ IKKE FULLSTENDIG: 38 endringer er ikke satt inn:
   LOV-2011-06-24-30: § 4-4 tredje ledd skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2011-06-24-30: § 4A-6 tredje ledd andre punktum skal lyde: (no § 4a-6)
   LOV-2011-06-24-30: § 4A-7 første ledd skal lyde: (no § 4a-7)
-  LOV-2011-06-24-30: § 4A-8 skal lyde: (§ 4a-8 wanted, § 4a given)
-  LOV-2011-06-24-30: § 4A-10 skal lyde: (§ 4a-10 wanted, § 4a given)
+  LOV-2011-06-24-30: § 4A-8 skal lyde: (no § 4A-8)
+  LOV-2011-06-24-30: § 4A-10 skal lyde: (no § 4A-10)
   LOV-2012-06-22-46: § 4A-7 tredje ledd skal lyde: (no § 4a-7)
   LOV-2012-12-14-86: Lov om endringer i helseforetaksloven mv. (listed as changed, but no change was read)
   LOV-2013-06-14-36: § 4A-4 tredje ledd skal lyde: (no § 4a-4)
@@ -28,7 +28,6 @@ IKKE FULLSTENDIG: 38 endringer er ikke satt inn:
   LOV-2016-06-17-48: § 2-4 femte ledd oppheves. Nåværende § 2-4 sjette ledd blir § 2-4 femte ledd. (an earlier change of § 2-4 was left out)
   LOV-2017-12-15-107: Nåværende § 7-6 blir ny § 7-7. (there is a § 7-7 already)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2021-06-18-97: § 6-2 skal lyde: (1 places, no text)
   LOV-2022-12-16-92: § 2-4 andre ledd skal lyde: (an earlier change of § 2-4 was left out)
   LOV-2023-04-28-9: § 2-4 første og andre ledd skal lyde: (an earlier change of § 2-4 was left out)
   LOV-2023-04-28-9: § 2-4 første og andre ledd skal lyde: (an earlier change of § 2-4 was left out)
@@ -41,12 +40,12 @@ IKKE FULLSTENDIG: 38 endringer er ikke satt inn:
   LOV-2023-12-20-106: Andre til fjerde ledd blir oppheva. Noverande femte ledd blir andre ledd. Noverande sjette ledd blir tredje ledd og skal lyde: (ledd 6 became 4, not 3)
   LOV-2023-12-20-106: I lov 2. juli 1999 nr. 63 om pasient- og brukerrettigheter blir det gjort følgjande endringar i § 7-2: (1 places, no text)
   LOV-2024-06-21-43: I lov 2. juli 1999 nr. 63 om pasient- og brukerrettigheter blir § 7-7 andre ledd oppheva. (an earlier change of § 7-7 was left out)
+  LOV-2025-04-25-13: § 4A-2 skal lyde: (no § 4A-2)
   LOV-2025-04-25-13: § 4A-3 tredje ledd andre punktum skal lyde: (no § 4a-3)
   LOV-2025-04-25-13: § 7-2 tredje ledd første punktum skal lyde: (an earlier change of § 7-2 was left out)
-  LOV-2025-04-25-13: § 4A-2 skal lyde: (§ 4a-2 wanted, § 4a given)
+  LOV-2025-06-20-67: § 4A-2 skal lyde: (no § 4A-2)
   LOV-2025-06-20-67: § 4A-3 tredje ledd andre punktum skal lyde: (no § 4a-3)
   LOV-2025-06-20-67: § 7-2 tredje ledd første punktum skal lyde: (an earlier change of § 7-2 was left out)
-  LOV-2025-06-20-67: § 4A-2 skal lyde: (§ 4a-2 wanted, § 4a given)
 
 Ot.prp.nr.12 (1998–1999), Innst.O.nr.91 (1998–1999), Besl.O.nr.91 (1998–1999). Odels- og lagtingsvedtak hhv. 10. og 15. juni 1999. Fremmet av Sosial- og helsedepartementet.
 Endring i følgende lov:
@@ -74,6 +73,8 @@ I loven her menes med
 Kongen kan i forskrift gjennomføre bilaterale avtaler med andre land om trygdekoordinering.
 Bestemmelsene som er gitt i eller i medhold av denne loven, skal fravikes i den utstrekning det er nødvendig for å overholde forpliktelser som følger av EØS-avtalens hoveddel, bilaterale avtaler som nevnt i første ledd og forordninger og avtaler som nevnt i folketrygdloven §§ 1-3 a og 1-3 b.
 
+Kapittel 2. Rett til helse- og omsorgstjenester og transport
+
 § 2-1. Rett til nødvendig hjelp fra kommunens helse- og omsorgstjeneste
 Pasient og bruker har rett til øyeblikkelig hjelp fra kommunen, jf. helse- og omsorgstjenesteloven § 3-5.
 Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen.
@@ -100,8 +101,6 @@ Pasient eller bruker som med forsvarlig hjelp kan bo hjemme i påvente av langti
 
 § 2-1 f. Rett til nødvendig tannhelsehjelp fra kommunens helse- og omsorgstjeneste
 Pasient og bruker som nevnt i helse- og omsorgstjenesteloven § 3-2 b, har rett til nødvendig tannhelsehjelp. Kommunen skal gi den som søker eller trenger tannhelsetjenester, de helse- og behandlingsmessige opplysninger vedkommende trenger for å ivareta sin rett.
-
-Kapittel 2. Rett til helse- og omsorgstjenester og transport
 
 § 2-2. Rett til nødvendig helsehjelp fra spesialisthelsetjenesten
 Pasienten har rett til øyeblikkelig helsehjelp fra spesialisthelsetjenesten, jf. spesialisthelsetjenesteloven § 3-1.
@@ -340,9 +339,8 @@ Kapittel 6. Barns særlige rettigheter
 Barn har rett til nødvendig helsehjelp også i form av helsekontroll, herunder tannhelsekontroll, i den kommunen barnet bor eller midlertidig oppholder seg, jf. helse- og omsorgstjenesteloven § 3-2.
 Foreldrene plikter å medvirke til at barnet deltar i helsekontroll.
 
-§ 6-2. Barns rett til samvær med foreldrene i helseinstitusjon
-Barn har rett til samvær med minst en av foreldrene eller andre med foreldreansvaret under hele oppholdet i helseinstitusjon, med mindre dette er utilrådelig av hensyn til barnet, eller samværsretten er bortfalt etter reglene i barneloven eller barnevernloven.
-[usikker: LOV-2021-06-18-97]
+§ 6-2. Barnas rett til samvær med foreldrene i helseinstitusjon
+Barn har rett til samvær med minst en av foreldrene eller andre med foreldreansvaret under hele oppholdet i helseinstitusjon, med mindre dette er utilrådelig av hensyn til barnet, eller samværsretten er bortfalt etter reglene i barneloven eller barnevernsloven.
 
 § 6-3. Barns rett til aktivitet i helseinstitusjon
 Barn har rett til å bli aktivisert og stimulert under opphold i helseinstitusjon, så langt dette er forsvarlig ut fra barnets helsetilstand.

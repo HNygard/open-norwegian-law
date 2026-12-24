@@ -10,7 +10,7 @@ Lov om revisjon og revisorer (revisorloven).
 
 OPPHEVET ved LOV-2020-11-20-128
 
-IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 31 endringer er ikke satt inn:
   LOV-2001-06-15-59: 10. I lov 15. januar 1999 nr. 2 om revisjon og revisorer (revisorloven) skal § 2-1 annet ledd fjerde punktum nr. 3, 4 og nytt nr. 5 lyde: (§ 2-1 ledd 2 punktum 4 has no nr 3)
   LOV-2001-06-15-59: 10. I lov 15. januar 1999 nr. 2 om revisjon og revisorer (revisorloven) skal § 2-1 annet ledd fjerde punktum nr. 3, 4 og nytt nr. 5 lyde: (§ 2-1 ledd 2 punktum 4 has no nr 3)
   LOV-2001-06-15-59: 10. I lov 15. januar 1999 nr. 2 om revisjon og revisorer (revisorloven) skal § 2-1 annet ledd fjerde punktum nr. 3, 4 og nytt nr. 5 lyde: (§ 2-1 ledd 2 punktum 4 has no nr 3)
@@ -33,8 +33,6 @@ IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
   LOV-2009-06-19-60: § 2-1 nytt femte ledd skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2009-06-19-60: § 5-6 første ledd femte punktum skal lyde: (an earlier change of § 5-6 was left out)
   LOV-2009-06-19-60: § 5-6 åttende ledd skal lyde: (an earlier change of § 5-6 was left out)
-  LOV-2009-06-19-60: Nytt kapittel 5a skal lyde: (there is a § 5a already)
-  LOV-2009-06-19-60: Nytt kapittel 5b skal lyde: (there is a § 5b already)
   LOV-2009-06-19-60: Gjeldende § 10-4 om sletting av opplysninger blir § 10-5. (not understood)
   LOV-2009-06-19-60: Annet ledd i ny § 10-6 skal lyde: (several kinds of places)
   LOV-2010-06-25-33: § 5-6 fjerde ledd nr. 4 skal lyde: (an earlier change of § 5-6 was left out)
@@ -262,6 +260,54 @@ Revisor som er utpekt av revisjonsselskapet i samsvar med § 2-2 skal ved revisj
 Med sikte på konsernrevisjonen, skal revisor som nevnt i første ledd gjennomgå revisjonsarbeid utført av revisor i datterselskap av betydning for konsernregnskapet. Gjennomgangen skal dokumenteres på en måte som er tilstrekkelig til å kunne etterprøve arbeidet.
 Ved revisjon av konsern hvor datterselskap revideres av revisor eller revisjonsselskap fra land utenfor EØS-området som ikke har gjensidig samarbeidsavtale om tilsyn med revisorer og revisjonsselskaper, skal revisor som nevnt i første ledd oppbevare kopi av dokumentasjon av revisjonsarbeid utført av datterselskapets revisor. Oppbevaringsplikt som nevnt gjelder ikke dersom betryggende tilgang til dokumentasjonen er sikret gjennom avtale revisor har inngått med datterselskapets revisor eller på annet vis. Dersom det er nødvendig for å sikre offentlige myndigheters tilgang til dokumentasjon, kan Kredittilsynet pålegge revisor å treffe andre hensiktsmessige foranstaltninger.
 Revisor som nevnt i første ledd skal på forespørsel fremlegge dokumentasjon som nevnt i annet og tredje ledd, herunder dokumentasjon utarbeidet for konsernrevisjonen, for Kredittilsynet. Dette gjelder likevel ikke dokumentasjon som nevnt i tredje ledd dersom revisor hadde truffet betryggende foranstaltninger som der nevnt, og forhold utenfor revisors kontroll likevel gjør det umulig å fremlegge slik dokumentasjon.
+
+Kapittel 5a Særlige plikter ved revisjon av foretak av allmenn interesse
+
+§ 5a-1. Virkeområde
+Bestemmelsene i dette kapittelet gjelder for revisorer som reviderer årsregnskap for følgende revisjonspliktige foretak:
+  1) foretak som har utstedt omsettelige verdipapirer som er opptatt til handel på et regulert marked i EØS-land,
+  2) bank eller annen kredittinstitusjon,
+  3) forsikringsselskap.
+Kredittilsynet kan gjøre unntak fra kravet i dette kapittel dersom revisor er underlagt krav etter andre lands lovgivning.
+
+§ 5a-2. Åpenhetsrapport
+Revisorer omfattet av § 5a-1 skal årlig avgi en rapport som minst beskriver:
+  1) organisasjonsform og eierskap,
+  2) eventuelt samarbeid som nevnt i § 4-7 første ledd, herunder grunnlaget for samarbeidet,
+  3) styringsstrukturen,
+  4) interne kvalitetskontrollsystemer og retningslinjer for uavhengighet sammen med en erklæring fra styret om hvordan kvalitetskontrollsystemene har fungert og at retningslinjene har blitt overholdt,
+  5) tidspunktet for siste periodiske kvalitetskontroll etter § 5b-2,
+  6) hvilke foretak eller konsern som nevnt i § 5a-1 som er blitt revidert av revisor siste regnskapsår,
+  7) revisjonsselskapets etterutdanningspolitikk,
+  8) regnskapsopplysninger som viser omfanget av revisjonsvirksomheten, herunder samlet omsetning fordelt på honorar for revisjon og andre tjenester,
+  9) godtgjørelser til eierne.
+Rapporten skal være underskrevet og gjøres tilgjengelig på revisors nettsted senest tre måneder etter regnskapsårets slutt. Kredittilsynet kan i særlige tilfeller gjøre unntak fra første ledd.
+
+§ 5a-3. Kontakt med revisjonsutvalget
+Har den revisjonspliktige revisjonsutvalg, skal revisor gi revisjonsutvalget en beskrivelse av hovedelementene i revisjonen foregående regnskapsår, herunder særlig om vesentlige svakheter som er avdekket ved den interne kontroll knyttet til regnskapsrapporteringsprosessen. Revisor skal dessuten overfor revisjonsutvalget:
+  1) hvert år skriftlig bekrefte sin uavhengighet,
+  2) opplyse om hvilke andre tjenester enn lovpliktig revisjon som er levert til foretaket i løpet av regnskapsåret,
+  3) opplyse om eventuelle trusler mot uavhengigheten og dokumentere tiltak som er iverksatt for å redusere disse.
+Opplysninger som nevnt i første ledd skal gis til styret dersom det samlede styret ivaretar revisjonsutvalgets oppgaver i henhold til særskilt hjemmel.
+
+§ 5a-4. Rotasjon
+Revisor kan ikke revidere årsregnskap for den samme revisjonspliktige i mer enn syv år sammenhengende. Revisor som omfattes av første punktum kan ikke på nytt påta seg revisjonsoppdrag for den samme revisjonspliktige før det har gått minst to år. For revisjonsselskap gjelder dette for den som er utpekt som ansvarlig revisor. Departementet kan i forskrift gi nærmere regler om rotasjon.
+I tilfeller der revisjonsplikten gjelder konsernregnskap, kan det ikke avgis revisjonsberetning for konsernet dersom ett eller flere vesentlige datterselskap har revisor som etter bestemmelsens første ledd ikke kunne ha påtatt seg revisjonsoppdrag for et konsernselskap.
+Kredittilsynet kan i særlige tilfeller samtykke til at revisjonsselskapet ikke utpeker ny ansvarlig revisor selv om det har gått syv år.
+
+§ 5a-5. Forbud mot å tiltre i ledende stilling hos den revisjonspliktige
+Revisor kan ikke tiltre ledende stilling i det foretaket som revideres innen en periode på minst to år fra revisjonsoppdraget ble avsluttet. For revisjonsselskap gjelder dette for den som er utpekt som ansvarlig revisor.
+
+Kapittel 5b Kvalitetskontroll mv.
+
+§ 5b-1. Intern kvalitetskontroll i revisjonsselskap
+Revisjonsselskap skal etablere forsvarlige systemer for intern kvalitetskontroll av revisjonsvirksomheten.
+
+§ 5b-2. Periodisk kvalitetskontroll
+Revisor som reviderer revisjonspliktiges årsregnskap skal underlegges kvalitetskontroll minst hvert sjette år. Revisor som omfattes av § 5a-1 skal likevel kontrolleres minst hvert tredje år.
+Kvalitetskontrollen skal minst omfatte en vurdering av uavhengighet, ressursanvendelse, revisjonshonorarer og revisjonsutførelsen. For revisjonsselskaper skal kvalitetskontrollen dessuten omfatte en vurdering av selskapets interne systemer for kvalitetskontroll, jf. § 5b-1. Resultatene av kvalitetskontrollen skal beskrives i en skriftlig rapport.
+Merknader på grunnlag av kvalitetskontrollen skal følges opp av revisor uten ugrunnet opphold.
+Kvalitetskontrollen utføres av den Kredittilsynet utpeker. Departementet kan fastsette forskrift om gjennomføring av kvalitetskontroll som utføres av andre enn Kredittilsynet. Departementet kan videre fastsette forskrift om kvalitetskontroll av revisorer som omfattes av § 5a-1.
 
 Kapittel 6. Revisors taushetsplikt og opplysningsplikt
 

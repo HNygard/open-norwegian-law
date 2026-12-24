@@ -8,14 +8,10 @@ Endringslover: LOV-2021-05-07-34, LOV-2021-06-11-78, LOV-2021-06-11-79, LOV-2021
 
 Lov om integrering gjennom opplæring, utdanning og arbeid (integreringsloven)
 
-IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2021-06-11-78: Ny § 50 skal lyde: (there is a § 50 already)
   LOV-2021-06-11-79: I lov 6. november 2020 nr. 127 om integrering gjennom opplæring, utdanning og arbeid oppheves §§ 45 og 46 andre ledd bokstav j. (not understood)
-  LOV-2021-06-18-97: 29. I lov 6. november 2020 nr. 127 om integrering gjennom opplæring, utdanning og arbeid skal § 49 lyde: (1 places, no text)
   LOV-2023-06-02-17: Ny del X a skal lyde: (not understood)
-  LOV-2023-06-09-24: I § 50 første ledd første punktum og tredje ledd skal «deltakere» endres til «deltagere». (an earlier change of § 50 was left out)
-  LOV-2023-06-09-24: I § 50 første ledd første punktum og tredje ledd skal «deltakere» endres til «deltagere». (an earlier change of § 50 was left out)
   LOV-2023-06-09-24: I følgende bestemmelser skal «deltakeren» endres til «deltageren»: (not understood)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
 
@@ -382,25 +378,30 @@ Statsforvalteren kan føre tilsyn med fylkeskommunens oppfyllelse av plikter ett
 Kommuneloven kapittel 30 gjelder for tilsyn etter første og andre ledd.
 
 § 49. Opplysningsplikt til barnevernet
-Personell som arbeider innenfor rammen av denne loven, skal i sitt arbeid være oppmerksom på forhold som kan føre til tiltak fra barneverntjenesten.
-Personell som arbeider innenfor rammen av denne loven, skal uten hinder av taushetsplikt melde fra til barneverntjenesten uten ugrunnet opphold:
+Personell som arbeider innenfor rammen av denne loven, skal i sitt arbeid være oppmerksom på forhold som kan føre til tiltak fra barnevernstjenesten.
+Personell som arbeider innenfor rammen av denne loven, skal uten hinder av taushetsplikt melde fra til barnevernstjenesten uten ugrunnet opphold
   a) når det er grunn til å tro at et barn blir eller vil bli mishandlet, utsatt for alvorlige mangler ved den daglige omsorgen eller annen alvorlig omsorgssvikt,
-  b) når det er grunn til å tro at et barn har en livstruende eller annen alvorlig sykdom eller skade og ikke kommer til undersøkelse eller behandling, eller at et barn med nedsatt funksjonsevne eller et spesielt hjelpetrengende barn ikke får dekket sitt særlige behov for behandling eller opplæring,
-  c) når et barn viser alvorlige atferdsvansker i form av alvorlig eller gjentatt kriminalitet, misbruk av rusmidler eller en annen form for utpreget normløs atferd,
-  d) når det er grunn til å tro at et barn blir eller vil bli utnyttet til menneskehandel.
-Personell som arbeider innenfor rammen av denne loven, plikter også å gi opplysninger etter pålegg i samsvar med barnevernloven § 6-4.
-[usikker: LOV-2021-06-18-97]
+  b) når det er grunn til å tro at et barn har en livstruende eller annen alvorlig sykdom eller skade og ikke kommer til undersøkelse eller behandling,
+  c) når det er grunn til å tro at et barn med nedsatt funksjonsevne eller et spesielt hjelpetrengende barn ikke får dekket sitt særlige behov for behandling eller opplæring,
+  d) når et barn har vist alvorlige atferdsvansker ved å begå alvorlige eller gjentatte lovbrudd, ved problematisk bruk av rusmidler, eller ved å ha vist annen form for utpreget normløs atferd,
+  e) når det er grunn til å tro at et barn blir eller vil bli utnyttet til menneskehandel.
+Personell som arbeider innenfor rammen av denne loven, plikter også å gi opplysninger etter pålegg i samsvar med barnevernsloven § 13-4.
+
+§ 50. Samarbeid og samordning
+Kommunen skal samarbeide med andre tjenesteytere dersom samarbeid er nødvendig for å gi deltakere i introduksjonsprogram et helhetlig og samordnet tjenestetilbud. Dersom deltakeren har individuell plan etter annen lov og forskrift, skal kommunen delta i samarbeid om utarbeidelse og oppfølging av tiltak og mål i den individuelle planen.
+Kommunen skal samordne tjenestetilbudet etter første ledd. Ved behov skal kommunen bestemme hvilken kommunal tjenesteyter som skal ivareta samordningen. Dersom det er oppnevnt barnekoordinator etter helse- og omsorgstjenesteloven § 7-2 a, skal koordinatoren sørge for samordning av tjenestetilbudet.
+Kommunen skal, i tillegg til å følge opp enkelte deltagere, samarbeide med andre tjenesteytere slik at kommunen og de andre tjenesteyterne kan ivareta sine oppgaver etter lov og forskrift.
+Med tjenesteytere menes kommunale, fylkeskommunale og statlige tjenesteytere, private tjenesteytere som utfører oppgaver på vegne av slike tjenesteytere, barnehager som får tilskudd etter barnehageloven § 19 og skoler som får statstilskudd etter friskolelova § 6-1.
 
 Kapittel 9 Sluttbestemmelser
 
-§ 50. Ikrafttredelse
+§ 51. Ikrafttredelse
 Loven trer i kraft fra den tid Kongen bestemmer. Fra samme tidspunkt oppheves lov 4. juli 2003 nr. 80 om introduksjonsordning og norskopplæring for nyankomne innvandrere.
-[usikker: LOV-2021-06-11-78, LOV-2023-06-09-24]
 
-§ 51. Overgangsregler
+§ 52. Overgangsregler
 Loven gjelder for de som får innvilget oppholdstillatelse etter lovens ikrafttredelse. Departementet kan gi forskrift om overgangsreglene. I forskrift kan det gjøres unntak fra reglene i første punktum.
 
-§ 52. Endringer i andre lover
+§ 53. Endringer i andre lover
 Fra den tid loven trer i kraft gjøres følgende endringer i andre lover:
 1. I lov 28. februar 1997 nr. 19 om folketrygd skal § 3-15 annet ledd bokstav d lyde:
   d) introduksjonsstønad beregnet etter integreringsloven kapittel 5.
