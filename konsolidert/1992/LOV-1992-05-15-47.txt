@@ -8,14 +8,8 @@ Endringslover: LOV-1992-06-19-61, LOV-1992-06-26-86, LOV-2000-11-24-82, LOV-2003
 
 Lov om laksefisk og innlandsfisk m.v.
 
-IKKE FULLSTENDIG: 35 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 28 endringer er ikke satt inn:
   LOV-1992-06-19-61: Lov om opphevelse av og endringer i gjeldende lovgivning om allmenninger m.v. (listed as changed, but no change was read)
-  LOV-2003-06-20-45: § 8-4 skal lyde: (no § 8-4)
-  LOV-2003-06-20-45: § 8-6 fjerde ledd skal lyde: (no § 8-6)
-  LOV-2003-06-20-45: § 8-7 skal lyde: (no § 8-7)
-  LOV-2003-06-20-45: § 11-50 tredje ledd andre punktum skal lyde: (no § 11-50)
-  LOV-2003-06-20-45: § 15-13 andre ledd første punktum skal lyde: (no § 15-13)
-  LOV-2003-06-20-45: 103. I lov 15. mai 1992 nr. 47 om laksefisk og innlandsfisk m.v. skal § 42 fjerde ledd lyde: (1 places, 2 texts)
   LOV-2005-06-17-79: § 5 første ledd bokstav a annet ledd skal lyde: (§ 5 has text between its ledd)
   LOV-2009-06-19-100: § 7 annet ledd oppheves. Tredje og fjerde ledd blir nytt annet og tredje ledd. (ledd 5 became 5, not 4)
   LOV-2009-06-19-100: § 7 annet ledd oppheves. Tredje og fjerde ledd blir nytt annet og tredje ledd. (ledd 5 became 5, not 4)
@@ -41,7 +35,6 @@ IKKE FULLSTENDIG: 35 endringer er ikke satt inn:
   LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (an earlier change of § 25 was left out)
   LOV-2020-06-19-84: Nåværende § 25 tredje til åttende ledd blir fjerde til niende ledd. (an earlier change of § 25 was left out)
   LOV-2020-06-19-84: § 37 sjette ledd skal lyde: (§ 37 has no ledd 6)
-  LOV-2020-06-19-84: § 42 annet ledd skal lyde: (an earlier change of § 42 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2025-06-20-88: I følgende paragrafer oppheves punktumet i paragrafoverskriften: (not understood)
 
@@ -294,10 +287,9 @@ Kapittel IX. Kontroll og oppsyn. Registrering. Oppgaveplikt
 
 § 42. Kontroll og oppsyn
 Departementet skal føre kontroll med at bestemmelsene gitt i eller i medhold av denne lov blir overholdt og påse at nødvendig oppsyn blir etablert.
-Departementets oppsyn skal under sin kontrollvirksomhet gis uhindret adgang til båt eller fartøy og til områder der virksomheten drives fra. Under denne virksomhet kan båt eller fartøy stanses for undersøkelse. Den ansvarlige for virksomheten skal gi departementet nødvendig bistand og opplysninger. Oppsynet kan om nødvendig kreve hjelp av politiet for å utføre kontrollen.
+Departementets oppsyn skal under sin kontrollvirksomhet gis uhindret adgang til båt eller fartøy og til områder der virksomheten drives fra. Under kontrollvirksomheten kan båt eller fartøy stanses for undersøkelse, og oppsynet kan trekke redskaper og forankring for slike, eller gi den ansvarlige pålegg om dette. Oppsynet kan videre kreve å få vist fram redskaper som kan benyttes til fiske, samt fangst som er tatt om bord i båt eller fartøy. Den ansvarlige for virksomheten skal gi oppsynet nødvendig bistand og opplysninger. Oppsynet kan om nødvendig kreve hjelp av politiet for å utføre kontrollen.
 Departementet kan gi forskrifter om kontroll som utøves etter første ledd og instruks for oppsynsmenn.
-Fiskeforvaltningen kan utenom statsallmenning tilsette oppsyn. Oppsynet bør gis politimyndighet etter § 15 i lov av 13. mars 1936 nr. 3 om politiet.
-[usikker: LOV-2003-06-20-45, LOV-2020-06-19-84]
+Fiskeforvaltningen kan utenom statsallmenning tilsette oppsyn. Oppsynet bør gis politimyndighet etter lov 4. august 1995 nr. 53 om politiet § 20.
 
 § 43. Registrering
 Den som i sjø eller vassdrag fisker anadrome laksefisk med andre redskap enn stang, håndsnøre, dorg og oter, plikter å registrere redskapet før fisket tar til. Er fisket bortleid er såvel eier som leier ansvarlig for at registrering skjer.

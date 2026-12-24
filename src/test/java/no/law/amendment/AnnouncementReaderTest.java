@@ -116,6 +116,21 @@ public class AnnouncementReaderTest {
         assertEquals(Arrays.asList("Ett ledd.", "Ett til."), list(a.provision.ledd, Unit::allText));
     }
 
+    /** § 15-13 in LOV-1996-12-20-104: the title is a line of its own. */
+    @Test
+    void titleOfProvisionWithoutHeader() {
+        for (String title : Arrays.asList("! Særregler om immaterialrettigheter", "! § 5. Særregler om immaterialrettigheter")) {
+            Amendment a = changes("! § 5 skal lyde:", title, "Ett ledd.", "Ett til.").amendments.get(0);
+            assertEquals("§ 5. Særregler om immaterialrettigheter", a.provision.toString());
+            assertEquals(Arrays.asList("Ett ledd.", "Ett til."), list(a.provision.ledd, Unit::allText));
+        }
+        assertEquals("§ 5. Avtale om leie.", changes("! § 5 skal lyde:", "! § 5. Avtale om leie.", "Ett ledd.").amendments.get(0).provision.toString());
+        assertEquals("§ 5. Lån m.v.", changes("! § 5 skal lyde:", "! Lån m.v.", "Ett ledd.").amendments.get(0).provision.toString());
+        Amendment ownSentence = changes("! § 5 skal lyde:", "! Dette er en setning.", "Ett til.").amendments.get(0);
+        assertEquals("§ 5", ownSentence.provision.toString());
+        assertEquals(2, ownSentence.provision.ledd.size());
+    }
+
     @Test
     void oneTextForEachPlace() {
         assertTexts(changes("! § 5 annet og nytt tredje ledd skal lyde:", "To.", "Tre."),
@@ -378,5 +393,13 @@ public class AnnouncementReaderTest {
                 "5. I lov 14. mars 2003 nr. 15 om beskyttelse av design blir følgjande endringar gjorde:",
                 "! § 36 skal lyde:", "§ 36 Klage over avgjørelse i Patentstyret", "Avgjørelsen i Patentstyret av en designsøknad"),
                 "LOV-2003-03-14-15: replace § 36");
+    }
+
+    @Test
+    void desseEndringaneOpensHealthPersonnelAct() {
+        assertAmendments(read("LOV-2003-06-20-45", Pages.TEST_LAW,
+                "122. I lov 2. juli 1999 nr. 64 om helsepersonell m.v. blir desse endringane gjort:",
+                "! § 12 andre ledd andre punktum skal lyde:", "Videre skal"),
+                "LOV-1999-07-02-64: replace § 12/ledd 2/punktum 2");
     }
 }

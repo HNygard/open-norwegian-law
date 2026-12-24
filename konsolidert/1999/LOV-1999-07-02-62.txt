@@ -8,9 +8,8 @@ Endringslover: LOV-2001-06-15-64, LOV-2001-06-15-93, LOV-2001-12-14-98, LOV-2001
 
 Lov om etablering og gjennomføring av psykisk helsevern (psykisk helsevernloven).
 
-IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 32 endringer er ikke satt inn:
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
-  LOV-2003-06-20-45: Lov om retting av feil m.m. i lovverket. (listed as changed, but no change was read)
   LOV-2009-12-18-131: 3. I lov 2. juli 1999 nr. 62 om pasientrettigheter skal § 8-2 første ledd lyde: (1 places, 2 texts)
   LOV-2011-06-24-30: § 22 andre og tredje ledd skal lyde: (no § 22)
   LOV-2011-06-24-30: § 22 andre og tredje ledd skal lyde: (no § 22)
@@ -82,7 +81,6 @@ Ved klage til kontrollkommisjonen eller fylkesmannen over vedtak etter loven her
 Alle henvendelser i en klagesak kan gjøres ved fullmektig, og alle meddelelser og henvendelser fra forvaltningsorganet skal skje til pasientens fullmektig forsåvidt forholdet dekkes av fullmakten. Når det finnes hensiktsmessig, kan pasienten også underrettes direkte. Pasienten kan kreve å bli underrettet i tillegg til eller i stedet for fullmektigen.
 Ved saker om tvungen observasjon, etablering, opprettholdelse eller opphør av tvungent psykisk helsevern, saker om overføringer, saker som nevnt i §§ 2-1 annet ledd og 2-2 fjerde ledd og ved klage til fylkesmannen over vedtak om undersøkelse og behandling etter § 4-4, har pasienten rett til fri rettshjelp etter lov 13. juni 1980 nr. 35 om fri rettshjelp.
 
-§ 1-8
 § 1-8. Bruk av elektronisk kommunikasjon
 Bestemmelser i eller i medhold av loven her som krever eller forutsetter skriftlighet eller underskrift, er ikke til hinder for bruk av elektronisk kommunikasjon. Dette gjelder også meldinger, varsel og lignende til pasient eller dennes nærmeste, såfremt vedkommende uttrykkelig har godtatt bruk av elektronisk kommunikasjon.
 
@@ -188,9 +186,9 @@ Tvungent psykisk helsevern opphører etter ett år hvis ikke kontrollkommisjonen
 § 3-11. Klage til Sosial- og helsedirektoratet
 Sosial- og helsedirektoratet kan etter klage endre kontrollkommisjonens vedtak om ikke å innlegge en person som søkes overført fra annen institusjon eller anstalt. Klageordningen gjelder bare overføringer som søkes for pasienter under tvungent psykisk helsevern og bare for:
   a) pasienter i institusjoner for døgnopphold som er godkjent for tvungent psykisk helsevern. Overføring mellom institusjoner for døgnopphold under samme regionale helseforetak omfattes likevel ikke av klageordningen.
-  b) innsatte i fengselsvesenets anstalter.
+  b) innsatte i kriminalomsorgens anstalter.
 Kontrollkommisjonens vedtak kan ikke endres for så vidt det er begrunnet med at vedkommende ikke oppfyller vilkårene for tvungent psykisk helsevern etter § 3-3 første ledd.
-Klageretten til Sosial- og helsedirektoratet i saker som er nevnt i første ledd, utøves av pasienten eller vedkommende faglig ansvarlige, eller av den innsatte eller den ansvarlige fengselsmyndighet. De som kan klage, kan også be om overføring som nevnt i første ledd og kan klage vedtaket inn for kontrollkommisjonen.
+Klageretten til Sosial- og helsedirektoratet i saker som er nevnt i første ledd, utøves av pasienten eller vedkommende faglig ansvarlige, eller av den innsatte eller ansvarlig myndighet innen kriminalomsorgen. De som kan klage, kan også be om overføring som nevnt i første ledd og kan klage vedtaket inn for kontrollkommisjonen.
 
 § 3-12. Rett til å uttale seg
 Før vedtak fattes etter dette kapittel, skal den person saken direkte gjelder, gis anledning til å uttale seg. Retten til å uttale seg gjelder blant annet spørsmålet om etablering av tvungent psykisk helsevern samt hvilken institusjon som skal ha ansvaret for det tvungne vernet. Også vedkommendes nærmeste og offentlig myndighet som er direkte engasjert i saken, har rett til å uttale seg.
@@ -319,7 +317,6 @@ Kapittel 5. Dom på overføring til tvungent psykisk helsevern
 Ved dom på overføring til tvungent psykisk helsevern etter straffeloven § 62 gjelder bestemmelsene i loven her så langt de passer, med unntak av §§ 3-1 til 3-4 og §§ 3-7 til 3-9.
 Straffeloven § 65 gir regler om opphør av reaksjonen.
 
-§ 5-2
 § 5-2. Vedtak om behandlingsansvaret
 Det regionale helseforetaket i domfeltes bostedsregion avgjør hvilken institusjon som skal ha behandlingsansvaret for den domfelte. Kongen kan ved forskrift overføre kompetansen etter denne bestemmelsen til en annen myndighet.
 Det regionale helseforetaket har ansvaret for at det tvungne psykiske helsevernet settes i verk umiddelbart etter at dommen er rettskraftig.

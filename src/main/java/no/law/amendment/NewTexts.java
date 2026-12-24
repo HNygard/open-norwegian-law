@@ -106,8 +106,10 @@ final class NewTexts {
         }
         if (provisions.isEmpty() && amendments.size() == 1) {
             Amendment only = amendments.get(0);
-            only.provision = new Provision("§ " + last(only).value, null);
-            only.provision.ledd = units(blocks);
+            String number = last(only).value;
+            String title = titleOf(number, blocks);
+            only.provision = new Provision("§ " + number, title);
+            only.provision.ledd = units(title == null ? blocks : blocks.subList(1, blocks.size()));
             ClosingParagraphs.join(only.provision.ledd);
             return;
         }
@@ -123,6 +125,21 @@ final class NewTexts {
         for (int i = 0; i < amendments.size(); i++) {
             amendments.get(i).provision = provisions.get(i);
         }
+    }
+
+    private static final Pattern SENTENCE_END = Pattern.compile("(?<!\\bm\\.?v|\\bm\\.m|\\bm\\.fl)\\.$|[:;,]$", FLAGS);
+
+    /** A title on a line of its own before the ledd: "Særregler om ..." or "§ 5. Særregler om ...". Else null. */
+    private static String titleOf(String number, List<Block> blocks) {
+        Block first = blocks.get(0);
+        if (blocks.size() < 2 || first.lawText || !blocks.get(1).lawText || first.unit.hasMore() || first.text().length() >= 200) {
+            return null;
+        }
+        Matcher own = PROVISION_NUMBER.matcher(first.text());
+        if (own.find()) {
+            return Provision.number(own.group()).equals(Provision.number(number)) ? first.text().substring(own.end()) : null;
+        }
+        return SENTENCE_END.matcher(first.text()).find() ? null : first.text();
     }
 
     // ---- Ledd and smaller

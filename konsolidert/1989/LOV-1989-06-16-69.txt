@@ -786,7 +786,6 @@ Ved beregning av frister som er regnet i dager, telles ikke med den dag da frist
 Frister som er regnet i uker, måneder eller år, ender på den dag i den siste uke eller den siste måned som etter sitt navn eller tall svarer til den dag da fristen begynner å løpe. Har ikke måneden dette tallet, ender fristen på den siste dag i måneden.
 Ender en handlingsfrist på en lørdag, helgedag eller dag som etter lovgivningen er likestilt med helgedag, forlenges fristen til den nærmest følgende virkedag.
 
-§ 20-3
 § 20-3. Bruk av elektronisk kommunikasjon
 Krav om skriftlighet i eller i medhold av loven her er ikke til hinder for at selskapet gjør bruk av elektronisk kommunikasjon dersom den som skal motta dokumentet, uttrykkelig har godtatt dette. Det samme gjelder for andre bestemmelser i eller i medhold av loven her om at det skal gis eller sendes opplysninger, melding, varsel eller liknende.
 

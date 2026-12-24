@@ -10,7 +10,7 @@ Lov om helsetjenesten i kommunene.
 
 OPPHEVET ved LOV-2011-06-24-30
 
-IKKE FULLSTENDIG: 91 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
   LOV-1983-12-23-87: Lov om endring i lov av 19. november 1982 nr. 66 om helsetjenesten i kommunene og i andre lover. (listed as changed, but no change was read)
   LOV-1986-05-16-21: § 6 – 6 oppheves. (not understood)
   LOV-1986-05-16-21: § 6 – 4 oppheves. (not understood)
@@ -76,28 +76,20 @@ IKKE FULLSTENDIG: 91 endringer er ikke satt inn:
   LOV-2003-06-06-37: Nåværende andre til sjette ledd blir første til femte ledd. (an earlier change of § 1-4 was left out)
   LOV-2003-06-06-37: Nåværende andre til sjette ledd blir første til femte ledd. (an earlier change of § 1-4 was left out)
   LOV-2003-06-06-37: Nåværende andre til sjette ledd blir første til femte ledd. (an earlier change of § 1-4 was left out)
-  LOV-2003-06-06-37: § 2-4 første ledd tredje punktum skal lyde: (§ 2-4 ledd 1 has no punktum 3)
   LOV-2003-06-06-37: § 3-5 fjerde ledd skal lyde: (an earlier change of § 3-5 was left out)
   LOV-2003-06-06-37: Følgende lov oppheves: (not understood)
-  LOV-2003-06-20-45: Lov om retting av feil m.m. i lovverket. (listed as changed, but no change was read)
-  LOV-2003-08-29-87: § 2-4 andre ledd skal lyde: (an earlier change of § 2-4 was left out)
+  LOV-2003-06-20-45: § 3-6 skal lyde: (no § 3-6)
+  LOV-2003-06-20-45: § 6-2 a ny overskrift skal lyde: (no § 6-2a)
   LOV-2003-08-29-87: § 4a-12 andre punktum blir oppheva. (no § 4a-12)
   LOV-2003-08-29-87: § 6-3 første ledd andre punktum blir oppheva. (§ 6-3 ledd 1 has no punktum 2)
-  LOV-2003-11-28-96: § 1-3 andre ledd nr. 7 og nytt nr. 8 skal lyde: (§ 1-3 ledd 2 has no nr 7)
-  LOV-2003-11-28-96: § 1-3 andre ledd nr. 7 og nytt nr. 8 skal lyde: (§ 1-3 ledd 2 has no nr 7)
   LOV-2003-12-19-124: 3. I lov 19. november 1982 nr. 66 om helsetjenesten i kommunene § 4a-4 andre ledd, skal nytt sjette punktum lyde: (no § 4a-4)
   LOV-2004-06-25-48: § 4a-3 Overskriften skal lyde: (no § 4a-3)
   LOV-2004-06-25-48: § 4a-3 første og annet ledd skal lyde: (no § 4a-3)
   LOV-2004-06-25-48: § 4a-3 første og annet ledd skal lyde: (no § 4a-3)
   LOV-2004-06-25-48: § 4a-12 første ledd skal lyde: (no § 4a-12)
-  LOV-2004-12-17-91: § 1-3 fjerde ledd nytt annet og tredje punktum skal lyde: (an earlier change of § 1-3 was left out)
-  LOV-2004-12-17-91: § 1-3 fjerde ledd nytt annet og tredje punktum skal lyde: (an earlier change of § 1-3 was left out)
   LOV-2005-06-17-82: § 4a-4 annet ledd skal lyde: (no § 4a-4)
   LOV-2009-04-03-17: § 4a-4 skal lyde: (§ 4a-4 wanted, § 4a given)
   LOV-2009-04-03-17: § 4a-7 skal lyde: (§ 4a-7 wanted, § 4a given)
-  LOV-2009-06-19-69: § 1-3 fjerde ledd annet, tredje og nytt fjerde punktum skal lyde: (an earlier change of § 1-3 was left out)
-  LOV-2009-06-19-69: § 1-3 fjerde ledd annet, tredje og nytt fjerde punktum skal lyde: (an earlier change of § 1-3 was left out)
-  LOV-2009-06-19-69: § 1-3 fjerde ledd annet, tredje og nytt fjerde punktum skal lyde: (an earlier change of § 1-3 was left out)
   LOV-2009-06-19-74: § 4a-11 annet ledd oppheves. (no § 4a-11)
   LOV-2009-06-19-74: § 6-6 annet punktum skal lyde: (an earlier change of § 6-6 was left out)
   LOV-2009-06-19-103: 11. I lov 19. november 1982 nr. 66 om helsetjenesten i kommunene skal § 4a-4 lyde: (§ 4a-4 wanted, § 4a given)
@@ -134,7 +126,6 @@ Departementet kan gi nærmere forskrifter om innhold og gjennomføring av legefo
 § 1-2. (Helsetjenestens formål).
 Kommunen skal ved sin helsetjeneste fremme folkehelse og trivsel og gode sosiale og miljømessige forhold, og søke å forebygge og behandle sykdom, skade eller lyte. Den skal spre opplysning om og øke interessen for hva den enkelte selv og almenheten kan gjøre for å fremme sin egen trivsel og sunnhet og folkehelsen.
 
-§ 1-3
 § 1-3. (Oppgaver under helsetjenesten)
 Kommunens helsetjeneste skal omfatte følgende oppgaver:
   1) Fremme helse og forebygge sykdom, skade eller lyte. Tiltak med dette for øye organiseres som
@@ -142,7 +133,7 @@ Kommunens helsetjeneste skal omfatte følgende oppgaver:
        b) helsestasjonsvirksomhet
        c) helsetjenester i skoler
        d) opplysningsvirksomhet
-       e) helsetjenester for innsatte i de kommuner der det ligger anstalter under fengselsvesenet.
+       e) helsetjenester for innsatte i de kommuner der det ligger anstalter under kriminalomsorgen.
   2) Diagnose og behandling av sykdom, skade eller lyte
   3) Medisinsk habilitering og rehabilitering
   4) Pleie og omsorg.
@@ -153,13 +144,14 @@ For å løse de oppgaver som er nevnt foran, skal kommunen sørge for disse delt
   4) sykepleie, herunder helsesøstertjeneste og hjemmesykepleie
   5) jordmortjeneste
   6) sykehjem eller boform for heldøgns omsorg og pleie
-  7) medisinsk nødmeldetjeneste.
-Der forholdene ligger til rette og det finnes hensiktsmessig, kan kommunen også organisere ergoterapi og helsetjeneste ved bedrifter og ved primærnæring i kommunen.
+  7) medisinsk nødmeldetjeneste
+  8) transport av behandlingspersonell.
+Kommunen kan organisere disse tjenestene ved å ansette personell i kommunale stillinger eller ved å inngå avtaler med personell om privat helsevirksomhet som nevnt i § 4-1. Kommunen kan inngå avtale med andre kommuner, fylkeskommunen eller private om drift av sykehjem eller boform for heldøgns omsorg og pleie.
+Der forholdene ligger til rette og det finnes hensiktsmessig, kan kommunen også organisere ergoterapi og helsetjeneste ved bedrifter og ved primærnæring i kommunen. Sprøyteromsordninger som er etablert i medhold av lov 2. juli 2004 nr. 64 om ordning med lokaler for injeksjon av narkotika (sprøyteromsloven) er å anse som en kommunehelsetjeneste. Det er opp til den enkelte kommune å avgjøre om den ønsker å etablere en sprøyteromsordning. Kommunen kan ikke inngå avtale med private om drift av sprøyteromsordning.
 Departementet kan ved forskrift treffe nærmere bestemmelse om den virksomhet som hører under kommunens helsetjeneste, herunder forskrift om oppføring, innredning og drift av og tilsyn med sykehjem og boform for heldøgns omsorg og pleie.
 Fylkesmannen kan for en bestemt periode suspendere plikten til å ha fastlegeordning, jf. annet ledd nr. 1, dersom tungtveiende grunner tilsier det.
-Fylkeslegen kan for en bestemt periode suspendere plikten til å ha fastlegeordning, jf. annet ledd nr. 1, dersom tungtveiende grunner tilsier det.
 Departementet kan i forskrift gi nærmere regler om fastlegeordningen, herunder om adgangen til suspensjon.
-[usikker: LOV-1986-07-11-55, LOV-1987-06-12-67, LOV-1989-03-31-14, LOV-1991-12-13-81, LOV-1994-07-15-53, LOV-2003-11-28-96, LOV-2004-12-17-91, LOV-2009-06-19-69]
+[usikker: LOV-1986-07-11-55, LOV-1987-06-12-67, LOV-1989-03-31-14, LOV-1991-12-13-81, LOV-1994-07-15-53]
 
 § 1-3 a. (Tilrettelegging m.v.)
 Kommunen skal planlegge, organisere og legge til rette for at kommunen, helsetjenesten og helsepersonell kan oppfylle krav fastsatt i eller i medhold av lov eller forskrift. Departementet kan i forskrift gi nærmere regler om pliktens innhold.
@@ -190,15 +182,13 @@ Helsetjenesten skal gi den som søker eller trenger helsehjelp, de opplysninger 
 Forvaltningslovens regler gjelder ikke for vedtak etter paragrafen her.
 [usikker: LOV-1986-07-11-55, LOV-1991-12-13-81]
 
-§ 2-1 a
-§ 2-1a. (Pasientrettigheter i fastlegeordningen)
+§ 2-1 a. (Pasientrettigheter i fastlegeordningen)
 Enhver som er bosatt i en norsk kommune, har rett til å stå på liste hos lege med fastlegeavtale etter § 1-3 annet ledd nr. 1. Det samme gjelder asylsøkere og deres familie når de er medlem av folketrygden.
 Personer som står på fastleges liste har rett til å skifte fastlege inntil to ganger i året, og rett til å få en ny vurdering av sin helsetilstand hos en annen lege med fastlegeavtale.
 Rettigheter i første og annet ledd gjelder ikke i de kommuner der plikten til å ha fastlegeordning er suspendert etter § 1-3 sjette ledd.
 Departementet kan gi forskrift til gjennomføring og utfylling av pasientrettighetene i fastlegeordningen, herunder om barns plassering på liste og om rett til å bytte fastlege.
 
-§ 2-2
-(Barns rett til helsekontroll)
+§ 2-2. (Barns rett til helsekontroll)
 Barn har rett til nødvendig helsehjelp også i form av helsekontroll i den kommune barnet bor eller midlertidig oppholder seg.
 Foreldrene plikter å medvirke til at barnet deltar i helsekontroll.
 
@@ -207,12 +197,11 @@ For hjelp fra kommunens helsetjeneste, herunder også privatpraktiserende og ins
 Kongen kan gi nærmere forskrifter om vederlag.
 [usikker: LOV-1986-07-11-55, LOV-1988-12-16-78, LOV-1991-05-31-21, LOV-1998-12-18-86]
 
-§ 2-4
 § 2-4. (Klage)
-Den som søker helsehjelp, kan påklage avgjørelsen etter § 2-1 til det organ kommunestyret bestemmer. Det samme gjelder avgjørelser etter § 2-1a. Under behandling av klagen skal klageorganet ha 5 medlemmer.
-Fristen for klage er i alle tilfelle tre uker fra vedkommende fikk høve til å klage.
-Fristen for klage er i alle tilfelle fire uker fra vedkommende fikk høve til å klage. En klage som kommer etter fristen, kan likevel tas under behandling når det finnes rimelig at den blir prøvd. For øvrig gjelder forvaltningslovens regler om klage.
-[usikker: LOV-1994-07-15-53, LOV-2003-06-06-37, LOV-2003-08-29-87]
+Den som søker helsehjelp, kan påklage avgjørelsen etter § 2-1 til det organ kommunestyret bestemmer. Det samme gjelder avgjørelser etter § 2-1a. Under behandlingen av klagen skal klageorganet ha fra tre til fem medlemmer.
+Går avgjørelsen klager imot eller avvises klagen, kan det klages til Helsetilsynet i fylket.
+Fristen for klage er i alle tilfelle tre uker fra vedkommende fikk høve til å klage. En klage som kommer etter fristen, kan likevel tas under behandling når det finnes rimelig at den blir prøvd. For øvrig gjelder forvaltningslovens regler om klage.
+[usikker: LOV-1994-07-15-53]
 
 § 3-1. (Politiattest)
 Kommunen skal innhente politiattest fra helsepersonell i samsvar med helsepersonelloven § 20 a.
@@ -223,9 +212,11 @@ Kap. 3. Administrasjon
 Kommunestyret kan opprette styre, utvalg eller nemnd for bestemt saklig og/eller stedlig arbeidsområde innen helsetjenesten.
 Bestemmelsene om utvalg i lov om styret i herreds- og bykommunene gjelder tilsvarende.
 
-§ 3-5. (Medisinsk-faglig ansvar).
-En lege ansatt i kommunen skal ha det medisinsk-faglige ansvar for helsetjenesten.
-Har en kommune flere leger i helsetjenesten, kan det medisinskfaglige ansvar være delt mellom to eller flere leger.
+§ 3-5. (Medisinsk-faglig rådgivning)
+Kommunen ansetter en eller flere kommuneleger som skal utføre de oppgaver kommunelegen er tillagt i lov eller instruks. Kommunelege plikter på anmodning av departementet å delta i lokal redningssentral.
+Kommunelegen skal være medisinsk-faglig rådgiver for helsetjenesten.
+Kommunelegens tilråding og begrunnelse skal alltid følge saken når kommunen behandler saker om miljørettet helsevern, smittsomme sykdommer og helsemessig beredskap.
+Kommunelegen skal videresende dødsmeldinger mottatt fra leger i kommunen etter lov om helsepersonell § 36 til Dødsårsaksregisteret.
 [usikker: LOV-1994-07-15-53, LOV-1999-07-02-64, LOV-2003-06-06-37]
 
 Kap. 4. Privat virksomhet som dei av helsetjenesten i kommunen.
@@ -249,7 +240,6 @@ Departementet gir nærmere forskrifter om dekning av reiseutgifter for behandlin
 Departementet kan gi forskrift om at kommunen på nærmere fastsatte vilkår skal dekke utgifter for pasienter som er ferdigbehandlet, men som oppholder seg i sykehus eid av foretak etter lov 15. juni 2001 nr. 93 om helseforetak m.m. i påvente av et kommunalt tilbud.
 I den utstrekning helsetjenester som omhandlet i § 1-3 gir rett til stønad etter regler fastsatt i forskrift i medhold av folketrygdloven § 5-24 a, skal kommunen dekke utgifter til helsetjenester som personer bosatt i kommunen har mottatt i et annet EØS-land. Departementet kan i forskrift gi nærmere bestemmelser om utgiftsdekningen.
 
-§ 5-2
 § 5-2. (Tilskudd fra staten)
 Staten yter årlig rammetilskudd til delvis dekning av kommunenes utgifter. Tilskuddet fordeles gjennom inntektssystemet for kommunene og fylkeskommunene etter regler gitt av Kongen. Til de berørte kommuner yter dessuten staten årlig et særskilt tilskudd til fengselshelsetjenesten, jf § 1-3.
 Folketrygden yter stønad til dekning av utgifter til helsetjenester etter de regler som er fastsatt i og i medhold av lov om folketrygd.
@@ -266,10 +256,9 @@ Kommunen skal medvirke til at helsepersonell i privat virksomhet innen dens hels
 Helsepersonell innen kommunens helsetjeneste plikter å ta dei i videre- og etterutdanning som blir foreskrevet og som er nødvendig for å holde dets kvalifikasjoner vedlike.
 Departementet kan gi nærmere forskrifter om videre- og etterutdanning av helsepersonell.
 
-§ 6-3
-(Tilsyn og veiledning)
+§ 6-3. (Tilsyn og veiledning)
+Statens Helsetilsyn fører medisinsk-faglig tilsyn med at kommunene fremmer helsetjenestens formål på forsvarlig og hensiktsmessig måte, og ser til at lover og forskrifter for helsetjenesten blir kjent og overholdt.
 Uten hinder av taushetsplikt kan Statens Helsetilsyn eller den det gir myndighet kreve opplysning om helsetjenesten i kommunen og dens pasienter som er påkrevet for oversikt, kontroll og tilsyn. Statens Helsetilsyn eller den det gir myndighet kan foreta inspeksjon og undersøkelse også av journal og opptegnelser m.v. Statens helsetilsyn kan forelegge innhentede opplysninger for andre sakkyndige til uttalelse.
-Uten hinder av taushetsplikt kan Statens Helsetilsyn eller den det gir myndighet kreve opplysning om helsetjenesten i kommunen og dens pasienter som er påkrevet for oversikt, kontroll og tilsyn. Statens Helsetilsyn eller den det gir myndighet kan foreta inspeksjon og undersøkelse også av journal og opptegnelser m.v. Statens Helsetilsyn kan forelegge innhentede opplysninger for Statens legeråd eller andre sakkyndige til uttalelse.
 Hvis virksomhet innen helsetjenesten i kommunen drives på en måte som kan ha skadelige følger for pasienter eller andre, eller på annen måte er uheldig eller uforsvarlig, kan Statens Helsetilsyn gi pålegg om å rette på forholdene.
 [usikker: LOV-2003-08-29-87]
 
@@ -284,7 +273,7 @@ Hvis partene ikke blir enige om annen ordning, skal meglingsnemnd velges på sam
 Fører megling ikke til enighet, kan hver kommune eller departementet kreve at meglingsnemnda gir forslag til ordning.
 Departementet kan avgjøre at forslaget helt eller delvis skal legges til grunn for samarbeidet, jfr. § 1-5.
 
-§ 6-6. (Taushetsplikt).
+§ 6-6. (Taushetsplikt)
 Enhver som er tilknyttet helsetjenesten i kommunen som medlem av styre, utvalg eller administrasjon, som helsepersonell eller medhjelper, plikter å iaktta taushet og å hindre at andre får kjennskap til det som blir betrodd ham, eller som han får rede på om folks legems- eller helsetilstand, eller andre personlige forhold.
 Det samme gjelder den som uten slik tilknytning blir betrodd taushetsbelagte opplysninger, eller blir gitt adgang til å bli kjent med opplysninger helsetjenesten plikter å iaktta taushet om.
 Kommunen og de ansvarlige ledere innen helsetjenesten plikter å sørge for at enhver som har taushetsplikt blir gjort kjent med den.

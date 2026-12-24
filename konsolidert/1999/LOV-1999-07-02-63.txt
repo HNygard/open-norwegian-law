@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-21-127, LOV-2001-06-15-93, LOV-2003-08-29-87, LOV-200
 
 Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)
 
-IKKE FULLSTENDIG: 66 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 69 endringer er ikke satt inn:
   LOV-2006-12-22-99: Lov om endringar i pasientrettslova og biobanklova (helsehjelp og forsking – personar utan samtykkekompetanse). (listed as changed, but no change was read)
   LOV-2007-01-26-3: 122. I lov 2. juli 1999 nr. 63 om pasientrettigheter (pasientrettighetsloven) skal § 8-5 annet punktum lyde: (1 places, 2 texts)
   LOV-2009-12-18-131: Lov om sosiale tjenester i arbeids- og velferdsforvaltningen (listed as changed, but no change was read)
@@ -26,8 +26,10 @@ IKKE FULLSTENDIG: 66 endringer er ikke satt inn:
   LOV-2015-05-22-32: § 2-1 b nytt åttende og niende ledd skal lyde: (no § 2-1b)
   LOV-2015-05-22-32: § 2-1 b nytt åttende og niende ledd skal lyde: (no § 2-1b)
   LOV-2015-05-22-32: Ny § 2-4 skal lyde: (there is a § 2-4 already)
+  LOV-2016-06-17-45: § 2-7 andre ledd nytt andre punktum skal lyde: (§ 2-7 has no ledd 2)
   LOV-2016-06-17-48: § 2-4 femte ledd oppheves. Nåværende § 2-4 sjette ledd blir § 2-4 femte ledd. (an earlier change of § 2-4 was left out)
   LOV-2016-06-17-48: § 2-4 femte ledd oppheves. Nåværende § 2-4 sjette ledd blir § 2-4 femte ledd. (an earlier change of § 2-4 was left out)
+  LOV-2017-06-02-34: § 2-7 annet ledd skal lyde: (an earlier change of § 2-7 was left out)
   LOV-2017-06-16-55: § 2-1 a nytt tredje ledd skal lyde: (no § 2-1a)
   LOV-2017-06-16-55: Nåværende tredje til femte ledd blir fjerde til sjette ledd. (no § 2-1a)
   LOV-2017-06-16-55: Nåværende tredje til femte ledd blir fjerde til sjette ledd. (no § 2-1a)
@@ -38,6 +40,7 @@ IKKE FULLSTENDIG: 66 endringer er ikke satt inn:
   LOV-2017-12-15-107: Nåværende sjette og syvende ledd blir syvende og nytt åttende ledd. (an earlier change of § 3-2 was left out)
   LOV-2017-12-15-107: Nåværende § 7-6 blir ny § 7-7. (there is a § 7-7 already)
   LOV-2018-06-22-76: I lov 2. juli 1999 nr. 63 om pasient- og brukerrettigheter skal § 3-2 fjerde ledd andre punktum lyde: (an earlier change of § 3-2 was left out)
+  LOV-2019-06-21-43: § 2-7 andre ledd nytt andre punktum skal lyde: (an earlier change of § 2-7 was left out)
   LOV-2019-12-20-103: § 2-1 b andre ledd skal lyde: (no § 2-1b)
   LOV-2019-12-20-104: § 2-1 b fjerde ledd skal lyde: (no § 2-1b)
   LOV-2019-12-20-104: § 2-1 b femte ledd oppheves. Nåværende sjette til niende ledd blir femte til åttende ledd. (no § 2-1b)
@@ -212,9 +215,9 @@ Feilutbetalte beløp som er mottatt i aktsom god tro, kan kreves tilbake, begren
 Vedtak om tilbakekreving etter denne paragrafen er tvangsgrunnlag for utlegg. Kravet kan innkreves ved trekk i senere dekning av utgifter etter § 2-6 med forskrifter. Krav inndrives av Innkrevingsmyndigheten, med mindre departementet bestemmer noe annet.
 Ved tilbakekreving etter første og andre ledd på grunnlag av forsett eller grov uaktsomhet hos den som kravet retter seg mot, beregnes et rentetillegg på 10 prosent av det beløpet som kreves tilbake.
 
-§ 2-7
+§ 2-7. Forvaltningslovens anvendelse
 Forvaltningsloven kapittel IV og V gjelder for vedtak som treffes etter § 2-6 a, men ikke for andre vedtak etter kapitlet her.
-For vedtak om tjenester etter helse- og omsorgstjenesteloven §§ 3-2 første ledd nr. 6 bokstavene a til c, 3-6 og 3-8, som forventes å vare lenger enn to uker, gjelder likevel reglene i forvaltningsloven kapittel IV og V med de særlige bestemmelsene som følger av loven her. Tilsvarende gjelder for vedtak etter helse- og omsorgstjenesteloven § 3-2 a.
+[usikker: LOV-2016-06-17-45, LOV-2017-06-02-34, LOV-2019-06-21-43]
 
 Kapittel 3. Rett til medvirkning og informasjon
 
