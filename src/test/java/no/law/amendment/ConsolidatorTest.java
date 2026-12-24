@@ -52,6 +52,11 @@ public class ConsolidatorTest {
         return law;
     }
 
+    private static StructuredLaw chapters(StructuredLaw first, StructuredLaw next) {
+        first.chapters.addAll(next.chapters);
+        return first;
+    }
+
     private static Provision provision(String name, String title, Unit... ledd) {
         Provision provision = new Provision(name, title);
         provision.ledd.addAll(Arrays.asList(ledd));
@@ -205,6 +210,39 @@ public class ConsolidatorTest {
         Consolidated result = change(law, "! Kap. 7 skal lyde:", "! Kapittel 7. Avgifter", "! § 7-1 skal lyde:", "§ 7-1 Avgift", "Ny.");
         assertNotApplied(result, "the text of chapter 7 has no §§");
         assertOutline(result, "Kapittel 7. Gebyrer: § 7-1, § 7-2");
+    }
+
+    /** LOV-2021-06-11-78: § 51 is the first § of the last chapter, before and after. */
+    @Test
+    void movedProvisionKeepsItsHeading() {
+        StructuredLaw law = chapters(law(new Chapter("Kapittel 1. Straff", 1), provision("§ 1", null, new Unit("En."))),
+                law(new Chapter("Kapittel 2. Slutt", 1), provision("§ 2", null, new Unit("To.")), provision("§ 3", null, new Unit("Tre."))));
+        assertOutline(change(law, "! Nåværende §§ 2 og 3 blir §§ 3 og 4."), "Kapittel 1. Straff: § 1", "Kapittel 2. Slutt: § 3, § 4");
+    }
+
+    /** Sameloven in LOV-1990-12-21-78: the §§ go with their chapter, and the new chapter 3 comes before them. */
+    @Test
+    void movedProvisionsStayInTheMovedChapter() {
+        StructuredLaw law = chapters(law(new Chapter("Kapittel 2. Ting", 1), provision("§ 2-1", null, new Unit("En."))),
+                law(new Chapter("Kapittel 3. Slutt", 1), provision("§ 3-1", null, new Unit("To."))));
+        Consolidated result = change(law, "! Nåværende kapittel 3 blir nytt kapittel 4.", "! Nåværende § 3-1 blir ny § 4-1.");
+        assertOutline(result, "Kapittel 2. Ting: § 2-1", "Kapittel 4. Slutt: § 4-1");
+    }
+
+    @Test
+    void provisionMovedToAnotherChapter() {
+        StructuredLaw law = chapters(law(new Chapter("Kapittel 1. En", 1), provision("§ 1", null, new Unit("En.")), provision("§ 2", null, new Unit("To."))),
+                law(new Chapter("Kapittel 2. To", 1), provision("§ 4", null, new Unit("Fire."))));
+        assertOutline(change(law, "! § 2 blir § 3 i kapittel 2."), "Kapittel 1. En: § 1", "Kapittel 2. To: § 3, § 4");
+    }
+
+    /** LOV-2020-05-26-53: § 6 should have become § 10, so a later "§ 6 blir § 7" is about another §. */
+    @Test
+    void moveOfAProvisionThatShouldHaveMovedBefore() {
+        StructuredLaw law = law(new Chapter("Kapittel 1. En", 1), provision("§ 6", null, new Unit("Slutt.")), provision("§ 10", null, new Unit("Ti.")));
+        Consolidated result = Consolidator.consolidate(law, Arrays.asList(read("LOV-2010-12-10-72", Pages.TEST_LAW, "! § 6 blir § 10."),
+                read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 6 blir § 7.")), null);
+        assertNotApplied(result, "there is a § 10 already", "an earlier move of § 6 was left out");
     }
 
     @Test

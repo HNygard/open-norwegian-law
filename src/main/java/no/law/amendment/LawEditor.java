@@ -13,6 +13,7 @@ import no.law.text.Unit;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.IdentityHashMap;
 import java.util.LinkedHashMap;
@@ -38,6 +39,7 @@ import java.util.stream.Stream;
 final class LawEditor {
     private final StructuredLaw law;
     private final Map<Amendment, String> failed = new IdentityHashMap<>();
+    private final Map<String, String> chapterMoves = new HashMap<>();
 
     private static final Pattern MOVE_INSIDE = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+)\\b.*\\b(?:ledd|punktum|bokstav\\w*|nr|strekpunkt)\\b");
     private final List<Unknown> unreadMoves;
@@ -83,6 +85,8 @@ final class LawEditor {
         each(only(amendments, a -> is(a, Action.REPLACE_WORDS)), this::replaceWords);
         List<Amendment> others = only(amendments, a -> !is(a, Action.REPLACE_WORDS));
         each(only(others, a -> kind(a).isWithoutValue()), this::replaceHeading);
+        only(others, a -> is(a, Action.RENUMBER) && kind(a) == Kind.KAPITTEL)
+                .forEach(a -> chapterMoves.put(Provision.number(value(a)), newNumber(a)));
         applyInside(only(others, a -> !kind(a).isWithoutValue() && !kind(a).isOuter() && kind(a) != Kind.AVSNITT));
         applyProvisions(only(others, a -> kind(a) == Kind.PARAGRAF));
         applyChapters(only(others, a -> kind(a) == Kind.KAPITTEL || kind(a) == Kind.AVSNITT));
@@ -344,13 +348,47 @@ final class LawEditor {
 
     private void renumberProvision(Amendment amendment) {
         Provision provision = provision(value(amendment));
+        if (provision.missesMove) {
+            throw new CannotApply("an earlier move of § " + value(amendment) + " was left out");
+        }
         String to = last(amendment.operation.to).value;
+        if (staysInPlace(provision, amendment.operation.to)) {
+            provision.name = name(to);
+            return;
+        }
         remove(provision);
         if (numbers(law.chapters).contains(Provision.number(to))) {
             throw new CannotApply("there is a § " + to + " already");
         }
         provision.name = name(to);
         place(provision, amendment.operation.to);
+    }
+
+    /** With its new number it still fits between its neighbours, and in its chapter. */
+    private boolean staysInPlace(Provision provision, List<Place> place) {
+        String to = Provision.number(last(place).value);
+        Chapter chapter = law.chapters.stream().filter(c -> c.provisions.contains(provision)).findFirst().get();
+        if (place.size() > 1 && place.get(0).kind == Kind.KAPITTEL && !withParts(chapter(place.get(0).value)).contains(chapter)) {
+            return false;
+        }
+        String before = chapterPrefix(provision.number());
+        String after = chapterPrefix(to);
+        if (!before.equals(after) && !becomesChapter(chapter, after)) {
+            return false;
+        }
+        List<Provision> all = law.chapters.stream().flatMap(c -> c.provisions.stream()).collect(Collectors.toList());
+        int at = all.indexOf(provision);
+        return (at == 0 || NumberOrder.PLAIN.compare(all.get(at - 1).number(), to) < 0)
+                && (at == all.size() - 1 || NumberOrder.PLAIN.compare(to, all.get(at + 1).number()) < 0);
+    }
+
+    private boolean becomesChapter(Chapter chapter, String number) {
+        return chapter != null && (number.equals(chapterMoves.get(NewTexts.chapterNumber(chapter.name))) || becomesChapter(chapter.parent, number));
+    }
+
+    /** "11" of "11-1", and "" of "5". */
+    private static String chapterPrefix(String number) {
+        return number.substring(0, Math.max(0, number.indexOf('-')));
     }
 
     /** "5a" gives "§ 5 a", as the laws write it. */
@@ -422,17 +460,21 @@ final class LawEditor {
     /** A new § goes after the last one with a lower number. */
     private void place(Provision provision, List<Place> place) {
         if (place.size() > 1 && place.get(0).kind == Kind.KAPITTEL) {
-            Chapter chapter = chapter(place.get(0).value);
-            if (chapter.provisions.isEmpty()) {
-                chapter.provisions.add(provision);
-                return;
-            }
+            placeIn(withParts(chapter(place.get(0).value)), provision);
+            return;
         }
         if (placeInItsChapter(provision)) {
             return;
         }
-        for (int c = law.chapters.size() - 1; c >= 0; c--) {
-            List<Provision> provisions = law.chapters.get(c).provisions;
+        if (law.chapters.isEmpty()) {
+            law.chapters.add(new Chapter(null, 0));
+        }
+        placeIn(law.chapters, provision);
+    }
+
+    private static void placeIn(List<Chapter> chapters, Provision provision) {
+        for (int c = chapters.size() - 1; c >= 0; c--) {
+            List<Provision> provisions = chapters.get(c).provisions;
             for (int i = provisions.size() - 1; i >= 0; i--) {
                 if (NumberOrder.PLAIN.compare(provisions.get(i).number(), provision.number()) < 0) {
                     provisions.add(i + 1, provision);
@@ -440,10 +482,7 @@ final class LawEditor {
                 }
             }
         }
-        if (law.chapters.isEmpty()) {
-            law.chapters.add(new Chapter(null, 0));
-        }
-        law.chapters.stream().filter(c -> !c.provisions.isEmpty()).findFirst().orElse(law.chapters.get(0)).provisions.add(0, provision);
+        chapters.stream().filter(c -> !c.provisions.isEmpty()).findFirst().orElse(chapters.get(0)).provisions.add(0, provision);
     }
 
     // ---- Whole chapters

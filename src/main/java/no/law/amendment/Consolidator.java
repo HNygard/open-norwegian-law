@@ -98,6 +98,9 @@ public class Consolidator {
         }
         Set<String> numbers = places.stream().filter(p -> p.kind == Kind.PARAGRAF).map(p -> Provision.number(p.value)).collect(Collectors.toSet());
         mark(law, numbers::contains, by, applied);
+        if (operation.action == Action.RENUMBER && LawEditor.last(operation.place).kind == Kind.PARAGRAF && !applied) {
+            law.chapters.stream().flatMap(c -> c.provisions.stream()).filter(p -> numbers.contains(p.number())).forEach(p -> p.missesMove = true);
+        }
     }
 
     private static void mark(StructuredLaw law, Predicate<String> which, String by, boolean applied) {
