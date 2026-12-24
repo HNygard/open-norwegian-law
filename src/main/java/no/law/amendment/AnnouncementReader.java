@@ -52,6 +52,7 @@ public class AnnouncementReader {
                     + "(?:følgende|følgjande|følgande|disse|desse|denne|slike?)(?:\\s+(?:endring\\w*|føresegn\\w*|bestemmelse\\w*|paragraf\\w*))?"
                     + "(?:\\s+(?:lyde|lyda|gjøres|gjerast))?(?:\\s+slik)?"
                     + "|blir\\s+følgjande\\s+endringar\\s+gjorde"
+                    + "|blir\\s+desse\\s+endringane\\s+gjort"
                     + "|(?:endres|endrast|(?:blir|vert)\\s+endr[ae])\\s+(?:slik|som\\s+følg\\w+))\\s*:?\\s*$");
     private static final Pattern LISTS_PROVISIONS = pattern("lyd[ea]|føresegn|bestemmelse|paragraf");
     private static final Pattern REPEALED = pattern("(?<!\\w)(?:oppheves|opphevast|opph[ae]ves|(?:blir|vert|er)\\s+(?:\\w+\\s+)?opphev[ae]t?)(?!\\w)");
