@@ -181,7 +181,7 @@ final class TargetReader {
                 at += 2;
                 isNew = true;
             } else {
-                readNewEndOfRange(kind, isNew, out);
+                readNewEndOfRange(kind, out);
                 break;
             }
         }
@@ -208,7 +208,7 @@ final class TargetReader {
     }
 
     /** "t til ny bokstav w": only the last is new. */
-    private void readNewEndOfRange(Kind kind, boolean isNew, List<Value> out) {
+    private void readNewEndOfRange(Kind kind, List<Value> out) {
         if (!next(0, Type.TIL) || !next(1, Type.NEW)) {
             return;
         }
@@ -216,11 +216,17 @@ final class TargetReader {
         if (!isValueOf(kind, last)) {
             return;
         }
-        List<String> rest = between(out, tokens.get(at + last).value());
-        for (int i = 0; i < rest.size(); i++) {
-            out.add(new Value(rest.get(i), isNew || i == rest.size() - 1));
-        }
+        addUpToNew(out, tokens.get(at + last).value());
         at += last + 1;
+    }
+
+    /** "fjerde til nytt sjette": the last is new, the others are as the first. */
+    private static void addUpToNew(List<Value> out, String last) {
+        boolean firstIsNew = out.get(out.size() - 1).isNew;
+        List<String> rest = between(out, last);
+        for (int i = 0; i < rest.size(); i++) {
+            out.add(new Value(rest.get(i), firstIsNew || i == rest.size() - 1));
+        }
     }
 
     /** The number in "2. ledd". */
@@ -248,6 +254,8 @@ final class TargetReader {
                     for (String v : between(out, token.value())) {
                         out.add(new Value(v, isNew));
                     }
+                } else if (!out.isEmpty() && next(-1, Type.NEW) && next(-2, Type.TIL)) {
+                    addUpToNew(out, token.value());
                 } else {
                     out.add(new Value(token.value(), isNew));
                 }

@@ -8,7 +8,7 @@ Endringslover: LOV-1998-06-26-46, LOV-1999-01-15-2, LOV-1999-03-26-14, LOV-1999-
 
 Lov om allmennaksjeselskaper (allmennaksjeloven).
 
-IKKE FULLSTENDIG: 115 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 119 endringer er ikke satt inn:
   LOV-1999-01-15-2: Nåværende § 7-4 blir ny § 7-3. (there is a § 7-3 already)
   LOV-1999-01-15-2: Nåværende § 7-8 blir ny § 7-4. (there is a § 7-4 already)
   LOV-1999-01-15-2: Nåværende første og tredje ledd blir nye første og annet ledd i § 7-2. Paragrafoverskriften til ny § 7-2 skal lyde: (not understood)
@@ -80,13 +80,17 @@ IKKE FULLSTENDIG: 115 endringer er ikke satt inn:
   LOV-2021-05-28-51: § 5-8 a skal lyde: (no § 5-8a)
   LOV-2021-05-28-51: § 5-8 b første ledd skal lyde: (no § 5-8b)
   LOV-2021-05-28-51: § 5-10 nytt tredje ledd skal lyde: (an earlier change of § 5-10 was left out)
-  LOV-2021-05-28-51: § 5-16 andre ledd nytt første punktum skal lyde: (a move in § 5-16 was not understood)
-  LOV-2021-05-28-51: § 5-16 tredje ledd første punktum skal lyde: (a move in § 5-16 was not understood)
+  LOV-2021-05-28-51: Nåværende tredje til sjette ledd blir fjerde til nytt syvende ledd. (an earlier change of § 5-10 was left out)
+  LOV-2021-05-28-51: Nåværende tredje til sjette ledd blir fjerde til nytt syvende ledd. (an earlier change of § 5-10 was left out)
+  LOV-2021-05-28-51: Nåværende tredje til sjette ledd blir fjerde til nytt syvende ledd. (an earlier change of § 5-10 was left out)
+  LOV-2021-05-28-51: Nåværende tredje til sjette ledd blir fjerde til nytt syvende ledd. (an earlier change of § 5-10 was left out)
+  LOV-2021-05-28-51: Nytt femte ledd første punktum skal lyde: (an earlier change of § 5-10 was left out)
+  LOV-2021-05-28-51: § 5-16 andre ledd nytt første punktum skal lyde: (§ 5-16 ledd 2 has no punktum 3)
+  LOV-2021-05-28-51: Nåværende første til tredje punktum blir andre til nytt fjerde punktum. (§ 5-16 ledd 2 has no punktum 3)
+  LOV-2021-05-28-51: Nåværende første til tredje punktum blir andre til nytt fjerde punktum. (§ 5-16 ledd 2 has no punktum 3)
+  LOV-2021-05-28-51: Nåværende første til tredje punktum blir andre til nytt fjerde punktum. (§ 5-16 ledd 2 has no punktum 3)
+  LOV-2021-05-28-51: Nytt fjerde punktum skal lyde: (§ 5-16 ledd 2 has no punktum 3)
   LOV-2021-05-28-51: I avsnitt II i kapittel 1 skal ny § 1-5 a lyde: (not understood)
-  LOV-2021-05-28-51: Nåværende tredje til sjette ledd blir fjerde til nytt syvende ledd. (not understood)
-  LOV-2021-05-28-51: Nytt femte ledd første punktum skal lyde: (not understood)
-  LOV-2021-05-28-51: Nåværende første til tredje punktum blir andre til nytt fjerde punktum. (not understood)
-  LOV-2021-05-28-51: Nytt fjerde punktum skal lyde: (not understood)
   LOV-2021-05-28-51: § 6-11 første ledd skal lyde: (1 places, 2 texts)
   LOV-2021-05-28-51: § 6-36 andre ledd skal lyde: (1 places, 2 texts)
   LOV-2021-06-11-84: Overskriften til avsnitt III i kapittel 1 skal lyde: (not understood)
@@ -639,7 +643,7 @@ Den som åpner møtet, skal før første avstemning opprette en fortegnelse over
 § 5-16. Protokoll
 (1) Møtelederen skal sørge for at det føres protokoll for generalforsamlingen.
 (2) I protokollen skal generalforsamlingens beslutning inntas med angivelse av utfallet av avstemningene. Fortegnelsen over de møtende etter § 5-13 skal inntas i eller vedlegges protokollen.
-(3) Protokollen undertegnes av møtelederen og minst en annen person valgt av generalforsamlingen blant dem som er til stede. Protokollen skal holdes tilgjengelig for aksjeeierne hos selskapet og oppbevares på betryggende måte.
+Protokollen skal signeres av møtelederen og minst en annen person valgt av generalforsamlingen blant dem som deltar. Protokollen skal holdes tilgjengelig for aksjeeierne hos selskapet og oppbevares på betryggende måte.
 [usikker: LOV-2021-05-28-51]
 
 V. Flertallskrav mv

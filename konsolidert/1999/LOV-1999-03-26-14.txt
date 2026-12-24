@@ -8,7 +8,7 @@ Endringslover: LOV-1999-12-03-81, LOV-1999-12-17-94, LOV-1999-12-22-103, LOV-200
 
 Lov om skatt av formue og inntekt (skatteloven).
 
-IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 1149 endringer er ikke satt inn:
   LOV-1999-12-17-94: § 6-32 første ledd første punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
@@ -424,7 +424,6 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2011-12-09-52: Nåværende § 2-30 første ledd bokstav o blir bokstav m. (an earlier change of § 2-30 was left out)
   LOV-2011-12-09-52: § 2-35 annet ledd bokstav a siste punktum skal lyde: (an earlier change of § 2-35 was left out)
   LOV-2011-12-09-52: § 6-32 første ledd bokstav a første punktum skal lyde: (an earlier change of § 6-32 was left out)
-  LOV-2011-12-09-52: § 6-50 fjerde ledd skal lyde: (a move in § 6-50 was not understood)
   LOV-2011-12-09-52: § 8-1 femte ledd første punktum skal lyde: (an earlier change of § 8-1 was left out)
   LOV-2011-12-09-52: § 8-1 femte ledd tredje punktum skal lyde: (an earlier change of § 8-1 was left out)
   LOV-2011-12-09-52: § 8-1 sjette ledd første og annet punktum skal lyde: (an earlier change of § 8-1 was left out)
@@ -433,7 +432,6 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2011-12-09-52: § 14-41 første ledd bokstav g skal lyde: (an earlier change of § 14-41 was left out)
   LOV-2011-12-09-52: § 14-41 første ledd bokstav h skal lyde: (an earlier change of § 14-41 was left out)
   LOV-2011-12-09-52: § 5-15 første ledd bokstav a skal lyde: (an earlier change of § 5-15 was left out)
-  LOV-2011-12-09-52: Nåværende fjerde til syvende ledd blir femte til nytt åttende ledd. (not understood)
   LOV-2011-12-16-58: § 17-1 første ledd bokstav a skal lyde: (an earlier change of § 17-1 was left out)
   LOV-2012-01-20-6: § 5-15 første ledd bokstav k skal lyde: (an earlier change of § 5-15 was left out)
   LOV-2012-06-22-36: § 2-30 første ledd bokstav g nummer 6 skal lyde: (an earlier change of § 2-30 was left out)
@@ -502,7 +500,6 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2013-12-13-117: § 6-32 første ledd bokstav a annet punktum skal lyde: (an earlier change of § 6-32 was left out)
   LOV-2013-12-13-117: § 17-1 første ledd bokstav c skal lyde: (an earlier change of § 17-1 was left out)
   LOV-2013-12-13-117: § 6-32 første ledd bokstav a annet punktum skal lyde: (an earlier change of § 6-32 was left out)
-  LOV-2013-12-13-127: § 6-50 femte ledd annet punktum skal lyde: (an earlier change of § 6-50 was left out)
   LOV-2014-03-28-9: § 9-13 åttende ledd skal lyde: (no § 9-13)
   LOV-2014-06-20-23: Lov om endringer i folketrygdloven og i skattelovgivningen mv. (tilpasning til a-ordningen) (listed as changed, but no change was read)
   LOV-2014-06-20-33: § 8-15 andre ledd nytt fjerde og femte punktum skal lyde: (an earlier change of § 8-15 was left out)
@@ -520,7 +517,6 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2014-12-19-80: § 9-14 niende ledd sjette og syvende punktum skal lyde: (an earlier change of § 9-14 was left out)
   LOV-2014-12-19-80: § 9-14 niende ledd syvende punktum blir nytt åttende punktum. (an earlier change of § 9-14 was left out)
   LOV-2014-12-19-80: § 6-32 første ledd bokstav b skal lyde: (an earlier change of § 6-32 was left out)
-  LOV-2014-12-19-80: § 6-50 femte ledd annet punktum skal lyde: (an earlier change of § 6-50 was left out)
   LOV-2014-12-19-80: § 6-82 første punktum skal lyde: (a list in the middle of § 6-82)
   LOV-2014-12-19-80: § 10-42 sjette ledd annet punktum skal lyde: (an earlier change of § 10-42 was left out)
   LOV-2014-12-19-80: § 16-1 første ledd bokstav b, c og ny d skal lyde: (an earlier change of § 16-1 was left out)
@@ -544,11 +540,20 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2015-12-18-115: § 10-11 fjerde ledd skal lyde: (an earlier change of § 10-11 was left out)
   LOV-2015-12-18-115: § 10-11 femte ledd skal lyde: (an earlier change of § 10-11 was left out)
   LOV-2015-12-18-115: § 10-11 sjette ledd skal lyde: (an earlier change of § 10-11 was left out)
+  LOV-2015-12-18-115: Nåværende fjerde til åttende ledd blir syvende til nytt ellevte ledd. (an earlier change of § 10-11 was left out)
+  LOV-2015-12-18-115: Nåværende fjerde til åttende ledd blir syvende til nytt ellevte ledd. (an earlier change of § 10-11 was left out)
+  LOV-2015-12-18-115: Nåværende fjerde til åttende ledd blir syvende til nytt ellevte ledd. (an earlier change of § 10-11 was left out)
+  LOV-2015-12-18-115: Nåværende fjerde til åttende ledd blir syvende til nytt ellevte ledd. (an earlier change of § 10-11 was left out)
+  LOV-2015-12-18-115: Nåværende fjerde til åttende ledd blir syvende til nytt ellevte ledd. (an earlier change of § 10-11 was left out)
   LOV-2015-12-18-115: § 5-22 første ledd annet punktum skal lyde: (no § 5-22)
-  LOV-2015-12-18-115: § 6-50 femte ledd annet punktum skal lyde. (an earlier change of § 6-50 was left out)
   LOV-2015-12-18-115: § 10-11 første ledd nytt annet punktum skal lyde: (an earlier change of § 10-11 was left out)
   LOV-2015-12-18-115: § 10-11 annet ledd tredje punktum oppheves. (an earlier change of § 10-11 was left out)
-  LOV-2015-12-18-115: § 10-13 første ledd annet punktum skal lyde: (a move in § 10-13 was not understood)
+  LOV-2015-12-18-115: § 10-13 første ledd annet punktum skal lyde: (punktum 5 became 7, not 6)
+  LOV-2015-12-18-115: Nåværende annet til sjette punktum blir tredje til nytt syvende punktum. (punktum 5 became 7, not 6)
+  LOV-2015-12-18-115: Nåværende annet til sjette punktum blir tredje til nytt syvende punktum. (punktum 5 became 7, not 6)
+  LOV-2015-12-18-115: Nåværende annet til sjette punktum blir tredje til nytt syvende punktum. (punktum 5 became 7, not 6)
+  LOV-2015-12-18-115: Nåværende annet til sjette punktum blir tredje til nytt syvende punktum. (punktum 5 became 7, not 6)
+  LOV-2015-12-18-115: Nåværende annet til sjette punktum blir tredje til nytt syvende punktum. (punktum 5 became 7, not 6)
   LOV-2015-12-18-115: § 10-33 tredje ledd første og annet punktum skal lyde: (an earlier change of § 10-33 was left out)
   LOV-2015-12-18-115: § 10-33 tredje ledd første og annet punktum skal lyde: (an earlier change of § 10-33 was left out)
   LOV-2015-12-18-115: § 10-42 tredje ledd skal lyde: (an earlier change of § 10-42 was left out)
@@ -560,9 +565,7 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2015-12-18-115: § 16-40 annet ledd skal lyde: (an earlier change of § 16-40 was left out)
   LOV-2015-12-18-115: § 17-1 nytt sjette ledd skal lyde: (an earlier change of § 17-1 was left out)
   LOV-2015-12-18-115: § 5-15 første ledd bokstav a oppheves. (an earlier change of § 5-15 was left out)
-  LOV-2015-12-18-115: § 10-13 første ledd siste punktum skal lyde: (a move in § 10-13 was not understood)
-  LOV-2015-12-18-115: Nåværende fjerde til åttende ledd blir syvende til nytt ellevte ledd. (not understood)
-  LOV-2015-12-18-115: Nåværende annet til sjette punktum blir tredje til nytt syvende punktum. (not understood)
+  LOV-2015-12-18-115: § 10-13 første ledd siste punktum skal lyde: (punktum 5 became 7, not 6)
   LOV-2015-12-18-115: § 10-44 første ledd tredje og fjerde punktum skal lyde: (2 places, 1 sentences)
   LOV-2015-12-18-115: § 16-50 med deloverskrift oppheves. (not understood)
   LOV-2015-12-18-115: Ny § 10-20 med deloverskrift skal lyde: (not understood)
@@ -633,7 +636,6 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2016-12-20-111: § 5-14 første ledd bokstav a annet punktum skal lyde: (an earlier change of § 5-14 was left out)
   LOV-2016-12-20-111: § 5-15 første ledd bokstav a skal lyde: (an earlier change of § 5-15 was left out)
   LOV-2016-12-20-111: § 6-32 første ledd bokstav a første punktum skal lyde: (an earlier change of § 6-32 was left out)
-  LOV-2016-12-20-111: § 6-50 femte ledd skal lyde: (an earlier change of § 6-50 was left out)
   LOV-2016-12-20-111: § 8-2 annet ledd bokstav b annet punktum oppheves. Nåværende bokstav c blir bokstav b. (§ 8-2 ledd 2 bokstav b has no punktum 2)
   LOV-2016-12-20-111: § 8-2 annet ledd bokstav b annet punktum oppheves. Nåværende bokstav c blir bokstav b. (there is a bokstav b already)
   LOV-2016-12-20-111: § 10-48 skal lyde: (no § 10-48)
@@ -690,7 +692,6 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2017-12-19-121: § 4-40 fjerde punktum blir tredje punktum og skal lyde: (an earlier change of § 4-40 was left out)
   LOV-2017-12-19-121: § 5-15 første ledd bokstav e skal lyde: (an earlier change of § 5-15 was left out)
   LOV-2017-12-19-121: § 6-32 første ledd bokstav a første punktum skal lyde: (an earlier change of § 6-32 was left out)
-  LOV-2017-12-19-121: § 6-50 femte ledd skal lyde: (an earlier change of § 6-50 was left out)
   LOV-2017-12-19-121: § 9-13 åttende ledd skal lyde: (no § 9-13)
   LOV-2017-12-19-121: § 10-11 første ledd annet punktum skal lyde: (an earlier change of § 10-11 was left out)
   LOV-2017-12-19-121: § 10-42 tredje ledd bokstav b skal lyde: (an earlier change of § 10-42 was left out)
@@ -744,7 +745,6 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2018-12-20-102: Nåværende åttende og niende ledd blir tiende og nytt ellevte ledd. (ledd 6 became 6, not 7)
   LOV-2018-12-20-102: Nåværende åttende og niende ledd blir tiende og nytt ellevte ledd. (ledd 6 became 6, not 7)
   LOV-2018-12-20-102: § 6-41 nytt tolvte ledd skal lyde: (ledd 6 became 6, not 7)
-  LOV-2018-12-20-102: § 6-50 femte ledd skal lyde: (an earlier change of § 6-50 was left out)
   LOV-2018-12-20-102: § 10-11 første ledd annet punktum skal lyde: (an earlier change of § 10-11 was left out)
   LOV-2018-12-20-102: § 10-42 tredje ledd bokstav b skal lyde: (an earlier change of § 10-42 was left out)
   LOV-2018-12-20-102: § 10-44 første ledd tredje punktum skal lyde: (an earlier change of § 10-44 was left out)
@@ -870,7 +870,6 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2021-12-22-152: § 6-20 tredje ledd annet punktum skal lyde: (an earlier change of § 6-20 was left out)
   LOV-2021-12-22-152: § 6-32 første ledd bokstav b skal lyde: (an earlier change of § 6-32 was left out)
   LOV-2021-12-22-152: § 6-47 første ledd bokstav d annet punktum skal lyde: (an earlier change of § 6-47 was left out)
-  LOV-2021-12-22-152: § 6-50 femte ledd annet punktum skal lyde: (an earlier change of § 6-50 was left out)
   LOV-2021-12-22-152: § 7-3 tredje ledd bokstav a skal lyde: (an earlier change of § 7-3 was left out)
   LOV-2021-12-22-152: § 7-3 fjerde ledd skal lyde: (an earlier change of § 7-3 was left out)
   LOV-2021-12-22-152: § 7-3 nåværende fjerde og femte ledd blir femte og nytt sjette ledd. (an earlier change of § 7-3 was left out)
@@ -973,8 +972,12 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2023-12-20-102: § 10-42 første ledd annet punktum skal lyde: (an earlier change of § 10-42 was left out)
   LOV-2023-12-20-102: § 10-44 første ledd fjerde punktum skal lyde: (an earlier change of § 10-44 was left out)
   LOV-2023-12-20-102: § 12-2 bokstav b annet punktum skal lyde: (an earlier change of § 12-2 was left out)
+  LOV-2023-12-20-102: § 19-5 tredje ledd tredje til nytt syvende punktum skal lyde: (no § 19-5)
+  LOV-2023-12-20-102: § 19-5 tredje ledd tredje til nytt syvende punktum skal lyde: (no § 19-5)
+  LOV-2023-12-20-102: § 19-5 tredje ledd tredje til nytt syvende punktum skal lyde: (no § 19-5)
+  LOV-2023-12-20-102: § 19-5 tredje ledd tredje til nytt syvende punktum skal lyde: (no § 19-5)
+  LOV-2023-12-20-102: § 19-5 tredje ledd tredje til nytt syvende punktum skal lyde: (no § 19-5)
   LOV-2023-12-20-102: § 19-5 fjerde ledd skal lyde: (no § 19-5)
-  LOV-2023-12-20-102: § 19-5 tredje ledd tredje til nytt syvende punktum skal lyde: (2 places, 5 sentences)
   LOV-2024-01-12-2: § 18-10 fjerde ledd nytt tredje og fjerde punktum skal lyde: (no § 18-10)
   LOV-2024-01-12-2: § 18-10 fjerde ledd nytt tredje og fjerde punktum skal lyde: (no § 18-10)
   LOV-2024-01-12-2: Ny deloverskrift til §§ 18-2 til 18-8 skal lyde: (not understood)
@@ -1091,7 +1094,6 @@ IKKE FULLSTENDIG: 1147 endringer er ikke satt inn:
   LOV-2025-12-22-119: § 10-20 skal lyde: (no § 10-20)
   LOV-2025-12-22-119: § 14-82 første ledd fjerde og femte punktum skal lyde: (an earlier change of § 14-82 was left out)
   LOV-2025-12-22-119: § 14-82 første ledd fjerde og femte punktum skal lyde: (an earlier change of § 14-82 was left out)
-  LOV-2025-12-22-119: § 6-48 første til nytt tredje ledd skal lyde: (2 places, 3 texts)
   LOV-2026-06-19-48: § 16-61 annet ledd skal lyde: (no § 16-61)
   LOV-2026-06-23-66: § 5-15 fyrste ledd bokstav m skal lyde: (an earlier change of § 5-15 was left out)
   LOV-2026-06-23-66: § 16-1 tredje ledd tredje punktum skal lyde: (an earlier change of § 16-1 was left out)
@@ -2150,9 +2152,9 @@ Det gis fradrag for
 [usikker: LOV-2000-03-24-16, LOV-2000-11-24-81, LOV-2000-12-15-95, LOV-2000-12-21-107, LOV-2001-06-15-41, LOV-2004-06-25-42, LOV-2008-06-27-62, LOV-2008-12-12-99, LOV-2013-12-13-106, LOV-2017-06-21-78, LOV-2021-12-22-152, LOV-2025-12-22-119]
 
 § 6-48. Foreldrefradrag
-Det gis foreldrefradrag for legitimerte kostnader til pass og stell av hjemmeværende barn som er under 12 år i inntektsåret. Foreldrefradraget begrenses oppad til beløp som fastsettes av Stortinget for det enkelte inntektsår. Begrensningen er felles for ektefeller, og for samboere med felles barn. Fradrag gis med en halvpart hos hver av ektefellene eller samboerne, dersom de ikke er enige om en annen fordeling.
-For barn som på grunn av handikap e.l. har særskilt behov for omsorg og pleie, kan det gis foreldrefradrag for legitimerte kostnader, også om barnet er 12 år eller eldre.
-[usikker: LOV-2025-12-22-119]
+Det gis foreldrefradrag for legitimerte kostnader til pass og stell av hjemmeboende barn som er under 12 år i inntektsåret.
+For hjemmeboende barn som på grunn av handikap e.l. har særskilt behov for omsorg og pleie, kan det gis foreldrefradrag for legitimerte kostnader, også om barnet er 12 år eller eldre.
+Foreldrefradraget etter første og annet ledd begrenses oppad til beløp som fastsettes av Stortinget for det enkelte inntektsår. Begrensningen er felles for ektefeller, og for samboere med felles barn. Fradrag gis med en halvpart hos hver av ektefellene eller samboerne, dersom de ikke er enige om en annen fordeling.
 
 § 6-49. Særskilt fradrag i barnepensjon
 Det gis særskilt fradrag i barnepensjon fra folketrygden og i barnepensjon fra andre ordninger med inntil 33 900 kroner i året. Fradraget skal ikke overstige mottatt barnepensjon.
@@ -2167,11 +2169,11 @@ Det gis fradrag for pengegave til selskap, stiftelse eller sammenslutning som ha
   f) kulturvern, miljøvern, naturvern eller dyrevern. Departementet kan i forskrift gi nærmere regulering og begrensning av hvilke områder innenfor kulturvern som skal være omfattet.
 Selskapet eller sammenslutningen må ha nasjonalt omfang 1. januar i det år gaven gis. Stiftelser må i det år gaven gis motta offentlig støtte.
 Ved grove brudd på vilkårene kan skattekontoret for en periode på inntil tre år frata mottaker retten til å motta gaver med fradragsrett etter denne paragraf.
-Fradrag etter reglene i denne paragraf gis bare når gaven utgjør minst 500 kroner i det året da gaven er gitt. Det gis maksimalt fradrag for gaver etter denne paragraf med til sammen 12 000 kroner årlig.
+For å sikre norsk oppfølging av vedtak av FNs sikkerhetsråd, kan departementet bestemme at en organisasjon som oppfyller vilkårene i første og annet ledd ikke kan motta gaver med rett til fradrag for giver. Det gis ikke fradragsrett for giver for pengegaver ytet etter at departementet har truffet bestemmelse etter forrige punktum. Departementet kan i forskrift gi nærmere regler om innhenting av opplysninger fra organisasjonen til bruk for departementets vurdering etter første punktum, samt om anledning for organisasjonen til å kreve ny vurdering etter tre år.
+Fradrag etter reglene i denne paragraf gis bare når gaven utgjør minst 500 kroner i det året da gaven er gitt. Det gis maksimalt fradrag for gaver etter denne paragraf med til sammen 25 000 kroner årlig.
 En stats alminnelige statskirke likestilles i denne paragraf med sammenslutning etter første ledd.
 Skattedirektoratet utarbeider så langt som mulig en årlig liste over alle organisasjonene som har mottatt fradragsberettiget gave etter denne paragraf, med oversikt over samlet gavebeløp for den enkelte organisasjon. Listen skal være offentlig tilgjengelig.
 Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf, og kan herunder gi regler om krav til vedtekter, regnskap, revisjon, registrering i Enhetsregisteret, maskinell innberetning, forhåndsgodkjenning og særlige krav til utenlandske selskaper, sammenslutninger og stiftelser, herunder registrering i offentlig register i hjemstaten, nærmere regulering av stiftelser med sete innenfor EØS-området, krav til dokumentasjon, utstedelse av kvittering for mottatt gave og nærmere regulering av innberetning.
-[usikker: LOV-2011-12-09-52, LOV-2013-12-13-127, LOV-2014-12-19-80, LOV-2015-12-18-115, LOV-2016-12-20-111, LOV-2017-12-19-121, LOV-2018-12-20-102, LOV-2021-12-22-152]
 
 § 6-51. Betaling via bank som vilkår for fradragsrett
 Fradrag gis bare for kostnader etter dette kapittel når betaling skjer via bank eller foretak med rett til å drive betalingsformidling, med mindre betalingen samlet utgjør mindre enn 10 000 kroner. Flere betalinger som gjelder samme leveranse, tjeneste, kontrakt eller lignende skal vurderes som én betaling ved anvendelse av beløpsgrensen i forrige punktum. Ved løpende eller periodiske ytelser skal flere betalinger ses samlet for kostnader som kommer til fradrag samme år. Når det ikke foreligger rett til fradrag på grunn av betalingsmåten skal beløpet det ikke gis fradrag for, ikke inngå i en eiendels skattemessige avskrivningsgrunnlag, eller i dens skattemessige inngangsverdi ved senere realisasjon.
