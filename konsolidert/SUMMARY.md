@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 223
   - Ikke fullstendige: 626
 - Uten endringer funnet: 4182
-- Endringer satt inn: 25240
-- Endringer utelatt: 9216
+- Endringer satt inn: 25381
+- Endringer utelatt: 9197
 
 ## Per år
 
@@ -75,21 +75,21 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | Grunn | Antall | Eksempler |
 |---|---:|---|
 | an earlier change of § X was left out | 3365 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
-| no § X | 1624 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1984-06-08-58 |
-| not understood | 1227 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
+| no § X | 1669 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1984-06-08-58 |
+| not understood | 1187 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | listed as changed, but no change was read | 701 | LOV-1982-03-26-3, LOV-1982-05-21-25, LOV-1982-05-21-29 |
 | § X has no ledd N | 454 | LOV-1984-06-08-58, LOV-1984-06-08-59, LOV-1985-05-24-28 |
-| N places, M texts | 192 | LOV-1982-11-19-66, LOV-1982-11-19-68, LOV-1982-12-17-86 |
-| ledd N became M, not K | 182 | LOV-1982-11-19-66, LOV-1984-06-08-58, LOV-1985-05-24-28 |
-| a move in § X was not understood | 150 | LOV-1982-12-17-86, LOV-1984-06-08-51, LOV-1984-06-08-55 |
-| § X ledd N has no punktum N | 146 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
+| ledd N became M, not K | 196 | LOV-1982-11-19-66, LOV-1984-06-08-58, LOV-1985-05-24-28 |
+| N places, M texts | 190 | LOV-1982-11-19-66, LOV-1982-11-19-68, LOV-1982-12-17-86 |
+| § X ledd N has no punktum N | 156 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
 | there is a § X already | 136 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-78 |
 | § X has N lists | 101 | LOV-1982-12-17-86, LOV-1983-03-04-3, LOV-1983-03-04-7 |
+| a move in § X was not understood | 98 | LOV-1982-12-17-86, LOV-1984-06-08-51, LOV-1984-06-08-55 |
 | no chapter X | 81 | LOV-1985-06-21-79, LOV-1985-12-20-108, LOV-1986-07-11-53 |
 | § X has text between its ledd | 78 | LOV-1984-06-08-51, LOV-1985-06-14-77, LOV-1988-12-23-110 |
 | § X ledd N has no bokstav X | 71 | LOV-1985-06-14-61, LOV-1988-06-24-64, LOV-1989-06-16-69 |
 | N places, no text | 68 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
-| punktum N became M, not K | 52 | LOV-1985-06-14-77, LOV-1985-06-21-78, LOV-1991-07-04-47 |
+| punktum N became M, not K | 59 | LOV-1985-06-14-77, LOV-1985-06-21-78, LOV-1991-07-04-47 |
 | several kinds of places | 49 | LOV-1982-12-17-86, LOV-1984-06-08-58, LOV-1985-05-24-28 |
 | § X ledd N has no nr N | 40 | LOV-1984-06-08-58, LOV-1984-06-08-59, LOV-1985-06-21-78 |
 | not a place in a § | 34 | LOV-1992-12-04-132, LOV-1995-08-04-53, LOV-1997-02-28-19 |
@@ -110,8 +110,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | moves to another place | 13 | LOV-1985-05-24-28, LOV-1989-06-16-69, LOV-1992-06-26-86 |
 | strekpunkt N became M, not K | 12 | LOV-1997-02-28-19 |
 | two texts for ledd N | 12 | LOV-1999-03-26-14, LOV-2001-05-18-21, LOV-2005-06-17-67 |
-| N places, N sentences | 10 | LOV-1997-02-28-19, LOV-1997-06-13-45, LOV-1999-03-26-14 |
 | § X ledd N goes on after its list | 10 | LOV-1999-03-26-14, LOV-2005-06-17-62, LOV-2007-12-21-119 |
+| N places, N sentences | 9 | LOV-1997-02-28-19, LOV-1997-06-13-45, LOV-1999-03-26-14 |
 | § X nr N has no punktum N | 9 | LOV-1982-12-17-86, LOV-1985-06-21-78, LOV-1991-07-20-65 |
 | the heading is for a new chapter X | 8 | LOV-1984-06-08-58, LOV-1985-06-21-82, LOV-1991-03-15-3 |
 | the text of chapter X has no §§ | 8 | LOV-1989-06-02-27, LOV-1992-06-26-86, LOV-1994-06-24-39 |
@@ -163,7 +163,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall | Eksempler |
 |---|---:|---|
-| Omnummerering eller flytting | 214 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-51 |
+| Omnummerering eller flytting | 177 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-51 |
 | Paragraf | 154 | LOV-1982-11-19-66, LOV-1985-03-22-11, LOV-1985-05-24-28 |
 | Oppheving | 142 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-55 |
 | Endringsinnledning | 130 | LOV-1982-12-17-86, LOV-1984-06-08-58, LOV-1985-06-14-77 |
@@ -171,7 +171,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | Overskrift eller tittel | 110 | LOV-1982-05-21-25, LOV-1984-06-08-51, LOV-1988-06-10-40 |
 | Sitat eller ordbytte | 106 | LOV-1984-06-08-51, LOV-1984-06-08-58, LOV-1984-06-08-59 |
 | Kapittel | 91 | LOV-1985-06-14-77, LOV-1985-06-21-82, LOV-1988-06-10-40 |
-| Punktum | 58 | LOV-1985-04-26-21, LOV-1985-06-14-73, LOV-1985-06-21-78 |
+| Punktum | 55 | LOV-1985-04-26-21, LOV-1985-06-14-73, LOV-1985-06-21-78 |
 | Annet | 54 | LOV-1984-06-08-58, LOV-1985-06-21-78, LOV-1988-06-10-40 |
 | Bokstav | 38 | LOV-1985-06-14-61, LOV-1985-06-14-73, LOV-1985-06-21-78 |
 | Flere paragrafer | 3 | LOV-1988-06-24-64, LOV-1989-06-02-27, LOV-1999-06-25-46 |

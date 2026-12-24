@@ -8,7 +8,7 @@ Endringslover: LOV-1998-05-15-27, LOV-1998-06-26-46, LOV-1999-01-15-2, LOV-1999-
 
 Lov om aksjeselskaper (aksjeloven).
 
-IKKE FULLSTENDIG: 86 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 87 endringer er ikke satt inn:
   LOV-1998-05-15-27: I lov av 13. juni 1997 nr. 44 om aksjeselskaper skal § 21-3 nr. 30 lyde: (§ 21-3 has 2 lists)
   LOV-1998-06-26-46: § 4-15 femte ledd skal lyde: (§ 4-15 has no ledd 5)
   LOV-1998-06-26-46: § 21-2 nr. 4 første punktum skal lyde: (§ 21-2 has 2 lists)
@@ -72,11 +72,12 @@ IKKE FULLSTENDIG: 86 endringer er ikke satt inn:
   LOV-2021-05-28-51: Nåværende tredje og fjerde ledd blir fjerde og nytt femte ledd. (§ 5-10 has no ledd 4)
   LOV-2021-05-28-51: Nåværende tredje og fjerde ledd blir fjerde og nytt femte ledd. (§ 5-10 has no ledd 4)
   LOV-2021-05-28-51: § 5-11 b skal lyde: (no § 5-11b)
-  LOV-2021-05-28-51: § 5-16 andre ledd nytt første punktum skal lyde: (a move in § 5-16 was not understood)
-  LOV-2021-05-28-51: § 5-16 tredje ledd første punktum skal lyde: (a move in § 5-16 was not understood)
+  LOV-2021-05-28-51: § 5-16 andre ledd nytt første punktum skal lyde: (§ 5-16 ledd 2 has no punktum 3)
+  LOV-2021-05-28-51: Nåværende første til tredje punktum blir andre til nytt fjerde punktum. (§ 5-16 ledd 2 has no punktum 3)
+  LOV-2021-05-28-51: Nåværende første til tredje punktum blir andre til nytt fjerde punktum. (§ 5-16 ledd 2 has no punktum 3)
+  LOV-2021-05-28-51: Nåværende første til tredje punktum blir andre til nytt fjerde punktum. (§ 5-16 ledd 2 has no punktum 3)
+  LOV-2021-05-28-51: Nytt fjerde punktum skal lyde: (§ 5-16 ledd 2 has no punktum 3)
   LOV-2021-05-28-51: I avsnitt II i kapittel 1 skal ny § 1-5 a lyde: (not understood)
-  LOV-2021-05-28-51: Nåværende første til tredje punktum blir andre til nytt fjerde punktum. (not understood)
-  LOV-2021-05-28-51: Nytt fjerde punktum skal lyde: (not understood)
   LOV-2021-05-28-51: § 6-11 første ledd skal lyde: (1 places, 2 texts)
   LOV-2021-06-11-84: § 1-7 nytt tredje ledd skal lyde: (no § 1-7)
   LOV-2021-06-11-84: Nåværende tredje ledd blir nytt fjerde ledd. (no § 1-7)
@@ -647,7 +648,7 @@ Den som åpner møtet, skal før første avstemning opprette en fortegnelse over
 § 5-16. Protokoll
 (1) Møtelederen skal sørge for at det føres protokoll for generalforsamlingen.
 (2) I protokollen skal generalforsamlingens beslutning inntas med angivelse av utfallet av avstemningene. Fortegnelsen over de møtende etter § 5-13 skal inntas i eller vedlegges protokollen.
-(3) Protokollen undertegnes av møtelederen og minst en annen person valgt av generalforsamlingen blant dem som er til stede. Protokollen skal holdes tilgjengelig for aksjeeierne hos selskapet og oppbevares på betryggende måte.
+Protokollen skal signeres av møtelederen og minst en annen person valgt av generalforsamlingen blant dem som deltar. Protokollen skal holdes tilgjengelig for aksjeeierne hos selskapet og oppbevares på betryggende måte.
 [usikker: LOV-2021-05-28-51]
 
 V. Flertallskrav mv

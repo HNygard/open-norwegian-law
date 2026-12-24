@@ -34,9 +34,6 @@ IKKE FULLSTENDIG: 49 endringer er ikke satt inn:
   LOV-2016-04-15-2: Nåværende §§ 35-37 blir nye §§ 41-43 i nytt kapittel 9. (no chapter 9)
   LOV-2016-04-15-2: Nåværende §§ 35-37 blir nye §§ 41-43 i nytt kapittel 9. (no chapter 9)
   LOV-2016-04-15-2: § 13: Oppheves. (not understood)
-  LOV-2019-06-14-23: § 25 første og nytt annet ledd skal lyde: (a move in § 25 was not understood)
-  LOV-2019-06-14-23: § 25 første og nytt annet ledd skal lyde: (a move in § 25 was not understood)
-  LOV-2019-06-14-23: Nåværende annet til sjuende ledd blir tredje til nytt åttende ledd. (not understood)
   LOV-2020-04-17-30: Lov om unntak fra prosessuelle regler i konkurranseloven som følge av utbrudd av covid-19 (listed as changed, but no change was read)
   LOV-2021-06-18-122: § 33 oppheves. (no § 33)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
@@ -50,13 +47,16 @@ IKKE FULLSTENDIG: 49 endringer er ikke satt inn:
   LOV-2023-06-20-80: § 39 fjerde og nytt femte ledd skal lyde: (no § 39)
   LOV-2023-06-20-80: § 39 fjerde og nytt femte ledd skal lyde: (no § 39)
   LOV-2024-12-20-100: § 29 første ledd bokstav b skal lyde: (an earlier change of § 29 was left out)
-  LOV-2024-12-20-100: § 39 første ledd annet punktum skal lyde: (a move in § 39 was not understood)
-  LOV-2024-12-20-100: § 39 annet ledd skal lyde: (a move in § 39 was not understood)
+  LOV-2024-12-20-100: § 39 første ledd annet punktum skal lyde: (no § 39)
+  LOV-2024-12-20-100: § 39 annet ledd skal lyde: (no § 39)
+  LOV-2024-12-20-100: Nåværende § 39 annet til femte ledd blir tredje til nytt sjette ledd. (no § 39)
+  LOV-2024-12-20-100: Nåværende § 39 annet til femte ledd blir tredje til nytt sjette ledd. (no § 39)
+  LOV-2024-12-20-100: Nåværende § 39 annet til femte ledd blir tredje til nytt sjette ledd. (no § 39)
+  LOV-2024-12-20-100: Nåværende § 39 annet til femte ledd blir tredje til nytt sjette ledd. (no § 39)
   LOV-2024-12-20-100: Nåværende §§ 41 til 43 blir nye §§ 48 til 50. (no § 41)
   LOV-2024-12-20-100: Nåværende §§ 41 til 43 blir nye §§ 48 til 50. (no § 42)
   LOV-2024-12-20-100: Nåværende §§ 41 til 43 blir nye §§ 48 til 50. (no § 43)
   LOV-2024-12-20-100: § 9 første ledd skal lyde: (1 places, 2 texts)
-  LOV-2024-12-20-100: Nåværende § 39 annet til femte ledd blir tredje til nytt sjette ledd. (not understood)
   LOV-2024-12-20-100: I nytt kapittel 10 med §§ 48 til 50 skal overskriften lyde: (not understood)
 
 Ot.prp.nr.6 (2003–2004), Innst.O.nr.50 (2003–2004) og Besl.O.nr.56 (2003–2004). Odels- og lagtingsvedtak hhv. 26. februar og 2. mars 2004. Fremmet av Arbeids- og administrasjonsdepartementet.
@@ -249,7 +249,10 @@ Første og annet ledd gjelder selv om det er besluttet bevissikring etter § 25.
 Kongen kan ved forskrift fastsette nærmere regler for opplysningsplikt og gransking.
 
 § 25. Bevissikring
-For å søke etter bevis kan Konkurransetilsynet, når det er rimelig grunn til å anta at loven eller vedtak i medhold av loven er overtrådt, eller det er nødvendig for å kunne oppfylle Norges avtaleforpliktelser overfor en fremmed stat eller en internasjonal organisasjon, kreve
+Konkurransetilsynet kan foreta bevissikring etter annet ledd
+  a) når det er rimelig grunn til å anta at loven eller vedtak i medhold av loven er overtrådt, eller
+  b) for å oppfylle Norges folkerettslige avtaler med en fremmed stat eller en internasjonal organisasjon, der det er rimelig grunn til å anta at vedkommende stat eller organisasjons konkurranseregler er overtrådt, og forholdet som utredes er av en slik art at det kan innebære en overtredelse av denne lov dersom den hadde kommet til anvendelse på forholdet.
+Når vilkårene i første ledd er oppfylt, kan Konkurransetilsynet kreve
   a) å få adgang til lokaler, eiendommer, transportmidler og andre oppbevaringssteder hvor det kan finnes bevis for overtredelse,
   b) å få adgang til bolig dersom det er særlig grunn til å anta at bevis oppbevares der,
   c) å ta med ting som kan ha betydning som bevis for nærmere gransking og
@@ -260,7 +263,6 @@ Den kontrollerte skal motta en kopi av beslaglagt elektronisk materiale. Når Ko
 Konkurransetilsynet kan kreve bistand av politiet til å iverksette beslutningen om bevissikring.
 Dersom det ikke er tid til å avvente rettens beslutning, kan Konkurransetilsynet kreve at politiet avstenger områder der bevisene kan være inntil rettens beslutning foreligger.
 Kongen kan ved forskrift fastsette nærmere regler om bevissikring og behandling av overskuddsinformasjon.
-[usikker: LOV-2019-06-14-23]
 
 § 26. Innsyn i overtredelsessaker
 Før saken er avsluttet gjelder ikke offentleglova i saker om overtredelse av:

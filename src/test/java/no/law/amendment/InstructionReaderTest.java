@@ -40,6 +40,14 @@ public class InstructionReaderTest {
 
 
     @Test
+    void rangeThatEndsInANewOne() {
+        assertReads("§ 6-10 nåværende tredje til femte ledd blir fjerde til nytt sjette ledd.",
+                "renumber § 6-10/ledd 3 -> § 6-10/ledd 4", "renumber § 6-10/ledd 4 -> § 6-10/ledd 5", "renumber § 6-10/ledd 5 -> § 6-10/ledd 6");
+        assertReads("§ 3 annet til nytt fjerde punktum skal lyde:",
+                "replace § 3/punktum 2", "replace § 3/punktum 3", "insert § 3/punktum 4");
+    }
+
+    @Test
     void movesWithTil() {
         assertUnknown("§ 2 første ledd og § 3 annet ledd blir til tredje og fjerde ledd.");
         assertReads("Nåværende § 2 tredje ledd andre punktum blir til nytt fjerde punktum.", "renumber § 2/ledd 3/punktum 2 -> § 2/ledd 3/punktum 4");
