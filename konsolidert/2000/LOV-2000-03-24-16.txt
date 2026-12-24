@@ -8,12 +8,9 @@ Endringslover: LOV-2000-12-15-97, LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-200
 
 Lov om foretakspensjon.
 
-IKKE FULLSTENDIG: 76 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 72 endringer er ikke satt inn:
   LOV-2000-12-21-107: Nåværende § 4-3 blir § 4-2 og skal lyde: (the §§ change places)
   LOV-2000-12-21-107: Nåværende § 4-2 blir § 4-3. (the §§ change places)
-  LOV-2000-12-21-107: Nåværende tredje ledd blir annet ledd og skal lyde: (ledd 2 became 2, not 3)
-  LOV-2000-12-21-107: Nåværende tredje ledd blir annet ledd og skal lyde: (ledd 2 became 2, not 3)
-  LOV-2000-12-21-107: Nåværende annet ledd blir tredje ledd. (ledd 2 became 2, not 3)
   LOV-2000-12-21-107: Kapittel 11 skal lyde: (text before the first § of the chapter)
   LOV-2000-12-21-107: § 1-2 første ledd ny bokstav i til l skal lyde: (not understood)
   LOV-2000-12-21-107: Kapittel 4 ny nr. II skal omfatte §§ 4-3 til 4-5 og skal lyde: (not understood)
@@ -36,7 +33,6 @@ IKKE FULLSTENDIG: 76 endringer er ikke satt inn:
   LOV-2001-12-21-117: § 2-8 annet ledd nytt annet og tredje punktum skal lyde: (an earlier change of § 2-8 was left out)
   LOV-2003-06-20-43: § 11-4 annet ledd annet punktum skal lyde: (an earlier change of § 11-4 was left out)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
-  LOV-2003-12-19-121: § 4-12 tredje ledd oppheves. (an earlier change of § 4-12 was left out)
   LOV-2003-12-19-121: § 9-3 nytt femte ledd skal lyde: (an earlier change of § 9-3 was left out)
   LOV-2004-12-10-80: Tittelen skal lyde: (not understood)
   LOV-2005-06-10-44: § 2-2 annet ledd første punktum skal lyde: (an earlier change of § 2-2 was left out)
@@ -344,9 +340,7 @@ I regelverket for en pensjonsordning som har regler om medregning, skal det fast
 
 § 4-12. Regler for medregning
 (1) Ved medregning av tjenestetid for medlemskap i annen pensjonsordning skal tillegget i tjenestetid settes lik tjenestetiden i den tidligere ordningen dersom premiereserven for den pensjon som er opptjent der, er minst like stor som premiereserven ville være i den nye ordningen etter like lang opptjeningstid. Ved beregningen av premiereserven i den nye ordningen legges de ytelser som gjelder for arbeidstakeren ved opptaket i den nye ordningen til grunn. Er premiereserven fra den tidligere ordningen mindre, avkortes tillegget i tjenestetid slik at det svarer til den overførte premiereserve.
-(2) Fradraget i pensjonsytelsene settes lik de pensjonsytelser som vil tilsvare premiereserven fra den tidligere ordningen, men ikke mer enn de ytelser i den nye ordningen som svarer til den tidligere tjenestetid.
-(3) Foretaket kan likevel beslutte at ved medregning av tjenestetid for medlemskap i annen pensjonsordning skal tillegget i tjenestetid settes lik tjenestetiden i den tidligere ordningen, og fradraget i pensjonsytelsene lik de pensjonsytelser som vil tilsvare premiereserven fra den tidligere ordningen.
-[usikker: LOV-2000-12-21-107, LOV-2003-12-19-121]
+(2) Foretaket kan likevel beslutte at ved medregning av tjenestetid for medlemskap i annen pensjonsordning skal tillegget i tjenestetid settes lik tjenestetiden i den tidligere ordningen.
 
 § 4-13. Overføring av premiereserve
 (1) Midler som overstiger den premiereserve som etter § 4-12 medgår for å sikre full medregning av tidligere tjenestetid, herunder midler knyttet til rett til ytelser som ikke kan videreføres i pensjonsordningen, skal sikres ved fripolise etter § 5-9 annet ledd.
