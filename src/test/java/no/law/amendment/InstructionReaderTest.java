@@ -45,6 +45,14 @@ public class InstructionReaderTest {
 
 
     @Test
+    void rangeThatNamesTheKindTwice() {
+        assertReads("§ 5 nr. 4 oppheves. Nåværende nr. 5 til nr. 7 blir nr. 4 til nr. 6.",
+                "repeal § 5/nr 4", "renumber § 5/nr 5 -> § 5/nr 4", "renumber § 5/nr 6 -> § 5/nr 5", "renumber § 5/nr 7 -> § 5/nr 6");
+        assertReads("§ 3-2 til § 3-4 oppheves.", "repeal § 3-2", "repeal § 3-3", "repeal § 3-4");
+        assertUnknown("§ 16 til § 16-1 oppheves.");
+    }
+
+    @Test
     void rangeThatEndsInANewOne() {
         assertReads("§ 6-10 nåværende tredje til femte ledd blir fjerde til nytt sjette ledd.",
                 "renumber § 6-10/ledd 3 -> § 6-10/ledd 4", "renumber § 6-10/ledd 4 -> § 6-10/ledd 5", "renumber § 6-10/ledd 5 -> § 6-10/ledd 6");

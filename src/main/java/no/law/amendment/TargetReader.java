@@ -177,6 +177,9 @@ final class TargetReader {
             at++;
             if ((next(0, Type.AND) || next(0, Type.TIL)) && isValueOf(kind, 1) && !isOrdinal(1)) {
                 at++;
+            } else if (next(0, Type.TIL) && at + 1 < tokens.size() && valuedKind(tokens.get(at + 1).type) == kind && isValueOf(kind, 2)) { // "nr. 5 til nr. 7"
+                at++;
+                tokens.remove(at);
             } else if (next(0, Type.AND) && next(1, Type.NEW) && isValueOf(kind, 2)) {
                 at += 2;
                 isNew = true;
