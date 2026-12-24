@@ -8,7 +8,7 @@ Endringslover: LOV-1997-02-28-20, LOV-1997-06-06-35, LOV-1997-06-06-36, LOV-1997
 
 Lov om folketrygd (folketrygdloven).
 
-IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 973 endringer er ikke satt inn:
   LOV-1997-02-28-20: § 15-8 Refusjon i underholdsbidrag blir ny § 15-10 Refusjon i underholdsbidrag. (not understood)
   LOV-1997-02-28-20: § 15-10 Fødselsstønad til enslig mor oppheves. (not understood)
   LOV-1997-06-06-35: Lov om Oppgaveregisteret. (listed as changed, but no change was read)
@@ -280,7 +280,6 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2009-06-05-32: § 19-15 skal lyde: (no § 19-15)
   LOV-2009-06-05-32: Kapittel 20 skal lyde: (text before the first § of the chapter)
   LOV-2009-06-05-32: Etter kapitteloverskriften i kapittel 19 skal ny innholdsfortegnelse lyde: (not understood)
-  LOV-2009-06-05-32: Någjeldende §§ 19-7 til 19-11 blir nye §§ 19-16 til 19-20. (not understood)
   LOV-2009-06-05-32: Ved en inkurie ble to strekpunkter i innholdsfortegnelsen til kapittel 20 slått sammen. Kapittel 20 innholdsfortegnelsen skal lyde: (not understood)
   LOV-2009-06-05-33: § 12-9 første ledd skal lyde: (no § 12-9)
   LOV-2009-06-12-36: § 14-9 første og annet ledd skal lyde: (an earlier change of § 14-9 was left out)
@@ -410,8 +409,6 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2011-12-16-58: § 12-13 nytt sjuande ledd skal lyde: (an earlier change of § 12-13 was left out)
   LOV-2011-12-16-58: § 15-14 første punktum skal lyde: (an earlier change of § 15-14 was left out)
   LOV-2011-12-16-58: § 19-4 tredje punktum skal lyde: (an earlier change of § 19-4 was left out)
-  LOV-2011-12-16-58: § 19-8 tredje ledd skal lyde: (an earlier change of § 19-8 was left out)
-  LOV-2011-12-16-58: § 19-17 første ledd bokstav a skal lyde: (no § 19-17)
   LOV-2011-12-16-58: § 20-9 andre ledd bokstav a skal lyde: (no § 20-9)
   LOV-2011-12-16-58: § 22-10 tredje ledd bokstav b blir oppheva. (an earlier change of § 22-10 was left out)
   LOV-2011-12-16-58: § 22-10 fjerde ledd bokstav b skal lyde: (an earlier change of § 22-10 was left out)
@@ -440,7 +437,7 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2011-12-16-59: Nåværende § 12-16 blir ny § 12-19 og skal lyde: (no § 12-16)
   LOV-2011-12-16-59: Nåværende § 12-16 blir ny § 12-19 og skal lyde: (no § 12-19)
   LOV-2011-12-16-59: § 19-4 første ledd andre punktum skal lyde: (an earlier change of § 19-4 was left out)
-  LOV-2011-12-16-59: § 19-10 tredje ledd fjerde punktum skal lyde: (an earlier change of § 19-10 was left out)
+  LOV-2011-12-16-59: § 19-10 tredje ledd fjerde punktum skal lyde: (§ 19-10 ledd 3 has no punktum 4)
   LOV-2011-12-16-59: § 20-2 nytt tredje punktum skal lyde: (no § 20-2)
   LOV-2011-12-16-59: § 20-4 første ledd bokstav d skal lyde: (no § 20-4)
   LOV-2011-12-16-59: § 20-10 fjerde ledd nytt andre punktum skal lyde: (no § 20-10)
@@ -485,7 +482,6 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2013-05-31-22: § 14-9 femte ledd tredje punktum skal lyde: (an earlier change of § 14-9 was left out)
   LOV-2013-06-14-33: § 4-24 annet ledd bokstav b oppheves. (no § 4-24)
   LOV-2013-06-14-33: § 4-25 første ledd bokstav b oppheves. (no § 4-25)
-  LOV-2013-06-14-33: § 19-17 nytt tredje ledd skal lyde: (no § 19-17)
   LOV-2013-06-14-33: § 20-20 fjerde og femte ledd skal lyde: (no § 20-20)
   LOV-2013-06-14-33: § 20-20 fjerde og femte ledd skal lyde: (no § 20-20)
   LOV-2013-06-14-33: Nåværende femte ledd blir nytt sjette ledd. (no § 20-20)
@@ -528,7 +524,7 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2015-12-18-103: § 12-14 andre ledd andre punktum skal lyde: (an earlier change of § 12-14 was left out)
   LOV-2015-12-18-103: § 12-16 andre ledd skal lyde: (a move in § 12-16 was not understood)
   LOV-2015-12-18-103: § 12-16 nytt femte ledd skal lyde: (a move in § 12-16 was not understood)
-  LOV-2015-12-18-103: § 19-8 fjerde ledd bokstav a skal lyde: (an earlier change of § 19-8 was left out)
+  LOV-2015-12-18-103: § 19-8 fjerde ledd bokstav a skal lyde: (§ 19-8 ledd 4 has no bokstav a)
   LOV-2015-12-18-103: Tredje strekpunkt i innholdsfortegnelsen til kapittel 3 skal lyde: (not understood)
   LOV-2015-12-18-103: I § 3-15 andre ledd skal punktmarkøren «a.» endres til «a)». (not understood)
   LOV-2015-12-18-103: § 12-16 nåværende femte ledd blir fjerde ledd nytt tredje punktum. (not understood)
@@ -548,7 +544,6 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2016-06-17-25: § 12-16 tredje ledd andre punktum skal lyde: (no § 12-16)
   LOV-2016-06-17-25: § 19-8 femte ledd skal lyde: (an earlier change of § 19-8 was left out)
   LOV-2016-06-17-25: § 19-8 sjette ledd skal lyde: (an earlier change of § 19-8 was left out)
-  LOV-2016-06-17-25: § 19-11 første ledd andre punktum skal lyde: (an earlier change of § 19-11 was left out)
   LOV-2016-06-17-25: § 20-22 andre ledd tredje punktum skal lyde: (no § 20-22)
   LOV-2016-06-17-25: § 21-4 c andre ledd første punktum skal lyde: (an earlier change of § 21-4c was left out)
   LOV-2016-06-17-25: Innholdsfortegnelsen til kapittel 24 skal lyde: (not understood)
@@ -596,7 +591,6 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2017-06-16-55: 2. I lov 28. februar 1997 nr. 19 om folketrygd skal § 5-8 tredje ledd første og andre punktum oppheves. (an earlier change of § 5-8 was left out)
   LOV-2017-06-21-77: § 24-4 tredje ledd første punktum skal lyde: (an earlier change of § 24-4 was left out)
   LOV-2017-12-15-104: § 3-15 sjette ledd skal lyde: (an earlier change of § 3-15 was left out)
-  LOV-2017-12-15-104: § 19-11 første ledd skal lyde: (an earlier change of § 19-11 was left out)
   LOV-2017-12-19-113: § 2-5 andre leddet skal lyde: (an earlier change of § 2-5 was left out)
   LOV-2017-12-19-113: § 12-4 andre og tredje leddet skal lyde: (an earlier change of § 12-4 was left out)
   LOV-2017-12-19-113: § 12-4 andre og tredje leddet skal lyde: (an earlier change of § 12-4 was left out)
@@ -636,7 +630,8 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2018-06-15-33: § 14-9 fjerde ledd skal lyde: (an earlier change of § 14-9 was left out)
   LOV-2018-06-15-33: § 14-9 femte ledd tredje punktum skal lyde: (an earlier change of § 14-9 was left out)
   LOV-2018-06-15-38: § 21-11 a syvende ledd første punktum skal lyde: (an earlier change of § 21-11a was left out)
-  LOV-2018-06-15-38: § 21-11 a åttende ledd første punktum oppheves. Någjeldende annet punktum blir nytt første punktum. (not understood)
+  LOV-2018-06-15-38: § 21-11 a åttende ledd første punktum oppheves. Någjeldende annet punktum blir nytt første punktum. (an earlier change of § 21-11a was left out)
+  LOV-2018-06-15-38: § 21-11 a åttende ledd første punktum oppheves. Någjeldende annet punktum blir nytt første punktum. (an earlier change of § 21-11a was left out)
   LOV-2018-06-22-55: Lov om endring i folketrygdloven (listed as changed, but no change was read)
   LOV-2018-12-07-90: § 14-9 femte ledd skal lyde: (an earlier change of § 14-9 was left out)
   LOV-2018-12-07-90: § 14-9 nytt sjette ledd skal lyde: (an earlier change of § 14-9 was left out)
@@ -766,7 +761,6 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2020-12-18-138: I innholdsfortegnelsen i kapittel 25 skal første, tredje og tiende strekpunkt lyde: (not understood)
   LOV-2020-12-18-139: Kapittel 17 skal lyde: (text before the first § of the chapter)
   LOV-2020-12-18-139: Nytt kapittel 17 A skal lyde: (text before the first § of the chapter)
-  LOV-2020-12-18-139: § 19-16 skal lyde: (no § 19-16)
   LOV-2020-12-18-139: Nåværende § 18-11 blir ny § 18-10. Paragrafens bokstav d og e oppheves. (not understood)
   LOV-2020-12-18-140: Referansefeltet første punktum skal lyde: (not understood)
   LOV-2020-12-21-163: § 23-3 fjerde ledd skal lyde: (an earlier change of § 23-3 was left out)
@@ -826,9 +820,6 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2022-03-18-11: § 14-10 tredje ledd nye tredje, fjerde og femte punktum skal lyde: (an earlier change of § 14-10 was left out)
   LOV-2022-03-18-11: § 14-10 sjette ledd andre punktum skal lyde: (an earlier change of § 14-10 was left out)
   LOV-2022-03-18-11: § 14-14 tredje ledd skal lyde: (an earlier change of § 14-14 was left out)
-  LOV-2022-04-01-17: § 19-7 andre ledd tredje punktum skal lyde: (an earlier change of § 19-7 was left out)
-  LOV-2022-04-01-17: § 19-9 andre ledd skal lyde: (an earlier change of § 19-9 was left out)
-  LOV-2022-04-01-17: § 19-11 første ledd skal lyde: (an earlier change of § 19-11 was left out)
   LOV-2022-04-01-17: § 19-14 andre ledd skal lyde: (no § 19-14)
   LOV-2022-04-01-17: § 19-14 tredje ledd skal lyde: (no § 19-14)
   LOV-2022-04-01-17: § 19-14 sjette ledd skal lyde: (no § 19-14)
@@ -892,7 +883,6 @@ IKKE FULLSTENDIG: 983 endringer er ikke satt inn:
   LOV-2023-06-16-36: § 15-13 første ledd første punktum skal lyde: (an earlier change of § 15-13 was left out)
   LOV-2023-06-16-36: § 17-4 fjerde ledd bokstav a skal lyde: (an earlier change of § 17-4 was left out)
   LOV-2023-06-16-36: § 19-8 fjerde ledd tredje punktum bokstav a skal lyde: (an earlier change of § 19-8 was left out)
-  LOV-2023-06-16-36: § 19-20 andre ledd skal lyde: (no § 19-20)
   LOV-2023-06-16-36: § 22-10 tredje ledd bokstavene d, e og f skal lyde: (an earlier change of § 22-10 was left out)
   LOV-2023-06-16-36: § 22-10 tredje ledd bokstavene d, e og f skal lyde: (an earlier change of § 22-10 was left out)
   LOV-2023-06-16-36: § 22-10 tredje ledd bokstavene d, e og f skal lyde: (an earlier change of § 22-10 was left out)
@@ -3457,7 +3447,7 @@ Levealdersjusteringen skal fases gradvis inn, se § 19-7 tredje ledd.
 
 § 19-7. Fastsetting av forholdstall
 Forholdstallene fastsettes endelig det året et årskull fyller 61 år.
-Forholdstallene fastsettes på bakgrunn av forventet gjenstående levetid på uttakstidspunktet beregnet ut fra gjennomsnittet av observerte dødelighetsrater for eldre årskull de siste ti årene forut for fastsettingstidspunktet. Ved fastsettingen tas det hensyn til dødelighet mellom 62 år og uttakstidspunktet. Regulering etter § 19-14 inngår i beregningene. Som diskonteringsrente ved fastsetting av forholdstallene brukes lønnsvekst, se § 19-14. Forholdstallet normeres til 1 for 1943-kullet ved 67 år.
+Forholdstallene fastsettes på bakgrunn av forventet gjenstående levetid på uttakstidspunktet beregnet ut fra gjennomsnittet av observerte dødelighetsrater for eldre årskull de siste ti årene forut for fastsettingstidspunktet. Ved fastsettingen tas det hensyn til dødelighet mellom 62 år og uttakstidspunktet. Lønnsvekst fastsatt etter § 19-14 åttende ledd med deretter fratrekk av 0,75 prosent inngår i beregningene. Som diskonteringsrente ved fastsetting av forholdstallene brukes lønnsvekst, se § 19-14. Forholdstallet normeres til 1 for 1943-kullet ved 67 år.
 Dersom endringen i forholdstallet ved 67 år som følger av andre ledd er høyere enn 0,5 prosent fra ett årskull til det neste, skal forholdstall for årskullene 1944–1958 fastsettes slik:
   a) For årskullene 1944–1949 skal økningen i forholdstallet ved 67 år fra ett årskull til det neste være 0,5 prosent.
   b) For årskullene 1950–1958 skal økningen i forholdstallet ved 67 år fra ett årskull til det neste tilsvare en veid sum av 0,5 prosent og den prosentvise økningen i forholdstallet beregnet etter andre ledd. For 1950-kullet skal 0,5 prosent multipliseres med 0,9 og legges sammen med den prosentvise økningen i forholdstallet beregnet etter andre ledd multiplisert med 0,1. For 1951-kullet skal 0,5 prosent multipliseres med 0,8 og legges sammen med den prosentvise økningen i forholdstallet beregnet etter andre ledd multiplisert med 0,2. Vektingen endres tilsvarende for senere årskull til og med 1958-kullet der 0,5 prosent multipliseres med 0,1 og legges sammen med den prosentvise økningen i forholdstallet beregnet etter andre ledd multiplisert med 0,9.
@@ -3467,26 +3457,24 @@ Månedlige forholdstall fastsettes ved lineær interpolering mellom de to tilst�
 Forholdstallene fastsettes med tre desimaler.
 Departementet gir forskrifter med nærmere regler om fastsetting av forholdstall.
 Forholdstallene fastsettes av Arbeids- og velferdsdirektoratet.
-[usikker: LOV-2009-06-05-32, LOV-2022-04-01-17]
 
 § 19-8. Minste pensjonsnivå
 En person som har minst 40 års trygdetid, se § 3-5, har rett til et uavkortet minste pensjonsnivå ved 67 år. Er trygdetiden mellom 3 og 40 år, avkortes nivået forholdsmessig. Det kreves minst 3 års trygdetid for rett til et minste pensjonsnivå ved 67 år.
 Satsene for minste pensjonsnivå ved 67 år for ugradert pensjon fastsettes i forbindelse med den årlige reguleringen av alderspensjoner, se § 19-14 åttende ledd. Nivået fastsettes med flere satser som avhenger av sivilstatus og størrelsen på ektefellens inntekt og pensjon.
-Lav sats ytes til den som lever sammen med en ektefelle som mottar foreløpig uførepensjon, uførepensjon eller alderspensjon.
+Lav sats ytes til den som lever sammen med en ektefelle som mottar uførepensjon, alderspensjon eller avtalefestet pensjon som nevnt i § 3-19 sjette ledd.
 Ordinær sats ytes til samboere som har levd sammen i 12 av de siste 18 månedene, og til personer som har en ektefelle som ikke mottar foreløpig uførepensjon, uførepensjon eller alderspensjon.
 Høy sats ytes til personer som ikke omfattes av tredje eller fjerde ledd. Det kan likevel gis høy sats til personer som nevnt i fjerde ledd dersom ektefellen eller samboeren har en årlig inntekt, inkludert kapitalinntekt, som er mindre enn to ganger grunnbeløpet.
 En flyktning (§ 1-7) som er medlem i trygden har rett til et pensjonsnivå som nevnt i første til femte ledd uten hensyn til bestemmelsene om trygdetid.
 Dersom summen av grunnpensjon og tilleggspensjon er lavere enn pensjonsnivået vedkommende har rett til i henhold til denne bestemmelsen, skal differansen utbetales som et pensjonstillegg, se § 19-9.
 Departementet gir forskrifter om minste samlede pensjonsnivå til pensjonistektepar og kan herunder gjøre unntak fra reglene i tredje ledd.
-[usikker: LOV-2009-06-05-32, LOV-2011-12-16-58, LOV-2015-12-18-103, LOV-2016-06-17-25, LOV-2019-12-13-78, LOV-2019-12-20-84, LOV-2021-05-07-30, LOV-2023-06-16-36, LOV-2024-12-20-81]
+[usikker: LOV-2015-12-18-103, LOV-2016-06-17-25, LOV-2019-12-13-78, LOV-2019-12-20-84, LOV-2021-05-07-30, LOV-2023-06-16-36, LOV-2024-12-20-81]
 
 § 19-9. Pensjonstillegg
 Ved lav opptjening av tilleggspensjon utbetales et pensjonstillegg, som beregnes med utgangspunkt i basispensjonen, se § 19-5, og minste pensjonsnivå, se § 19-8.
-Dersom pensjonen tas ut ved 67 år, framgår minste pensjonsnivå av § 19-8. Ved annen uttaksalder skal vedkommendes minste pensjonsnivå ved 67 år beregnes. Dersom uttaket skjer før 67 år, framskrives gjeldende minste pensjonsnivå til 67 år ved hjelp av reguleringsprinsippene i § 19-14 tredje ledd. Beregningen gjøres i faste lønninger. Dersom uttaket skjer etter 67 år, oppreguleres minste pensjonsnivå som gjaldt da vedkommende fylte 67 år med lønnsveksten fram til uttakstidspunktet.
+Dersom pensjonen tas ut før eller ved 67 år, framgår minste pensjonsnivå av § 19-8. Dersom uttaket skjer etter 67 år, oppreguleres minste pensjonsnivå som gjaldt da vedkommende fylte 67 år med lønnsveksten fram til uttakstidspunktet.
 Minste pensjonsnivå etter andre ledd multipliseres med forholdstallet ved 67 år og avkortes mot basispensjonen. Gjenstående beløp utgjør vedkommendes basispensjonstillegg.
 Basispensjonstillegget divideres med forholdstallet på uttakstidspunktet og utgjør vedkommendes pensjonstillegg.
 Ved gradert pensjon, se § 19-10 tredje ledd, skal den delen av basispensjonstillegget som tilsvarer uttaksgraden, divideres med forholdstallet og utbetales.
-[usikker: LOV-2009-06-05-32, LOV-2022-04-01-17]
 
 § 19-9 a. Overgang fra uføretrygd til alderspensjon for personer født i perioden 1944 til 1962
 Personer som er født i perioden 1944 til 1962, og som mottok uføretrygd ved fylte 67 år, får et tillegg til alderspensjonen. Tillegget til personer som er født i perioden 1944 til 1953, skal skjerme vedkommende for 0,25 prosentpoeng av virkningen av levealdersjusteringen etter § 19-6. Prosentsatsen i tillegget for årskullene 1954 til 1962 settes lik satsen til 1953-kullet.
@@ -3499,13 +3487,46 @@ Basispensjon og basispensjonstillegg gjøres om til årlig pensjon ved å divide
 Alderspensjon kan tas ut helt eller delvis. Laveste uttaksgrad er 20 prosent. Pensjonen graderes med 20, 40, 50, 60, 80 eller 100 prosent.
 Pensjonsgraden kan endres eller oppdateres når det har gått ett år fra uttakstidspunktet. Tilsvarende gjelder for senere endringer. Den enkelte kan likevel ta ut full pensjon eller stanse pensjonen uten hensyn til bestemmelsene i første og andre punktum.
 Ved gradert uttak overføres verdien av basispensjonen og eventuelt basispensjonstillegg som ikke tas ut, til en restpensjon.
-[usikker: LOV-2009-06-05-32, LOV-2011-12-16-59]
+[usikker: LOV-2011-12-16-59]
 
 § 19-11. Vilkår for uttak av alderspensjon før 67 år
-For å ta ut alderspensjon før fylte 67 år må summen av grunnpensjon, tilleggspensjon og pensjonstillegg etter §§ 19-5 og 19-9 når vedkommende fyller 67 år, minst tilsvare minste pensjonsnivå med full trygdetid når vedkommende fyller 67 år. Se § 19-9 andre ledd om framskriving av minste pensjonsnivå til 67 år. I beregningene skal minste pensjonsnivå med høy sats benyttes, se § 19-8. Se også § 19-15 tredje ledd.
+For å ta ut alderspensjon før fylte 67 år må summen av grunnpensjon, tilleggspensjon og pensjonstillegg etter §§ 19-5 og 19-9 minst tilsvare minste pensjonsnivå med full trygdetid. I vurderingen skal minste pensjonsnivå med særskilt sats etter § 19-8 sjette ledd bokstav a benyttes. Grunnpensjonen i basispensjonen, se § 19-5, skal beregnes med satsen etter § 3-2 tredje ledd. Se også § 19-15 tredje ledd.
 Ved gradert pensjon skal restpensjonen, se § 19-10 femte ledd, forutsettes tatt ut ved 67 år og medregnes i beregningene etter første ledd.
 Dersom vedkommende mottar avtalefestet pensjon med statstilskott, skal den delen som er livsvarig og gjenstand for regulering medregnes i beregningene etter første ledd.
-[usikker: LOV-2009-06-05-32, LOV-2016-06-17-25, LOV-2017-12-15-104, LOV-2022-04-01-17]
+
+§ 19-16. Alderspensjon til gjenlevende ektefelle
+Alderspensjon til en gjenlevende ektefelle som fyller vilkårene i §§ 19-2 a og 19-3 a fastsettes etter fjerde til sjuende ledd i paragrafen her. Det er et vilkår at den gjenlevende
+  a) var gift med den avdøde i minst fem år,
+  b) har eller har hatt barn med den avdøde, eller
+  c) hadde omsorgen for avdødes barn (§ 1-6) på dødsfallstidspunktet. Ekteskapet og omsorgen for barnet etter dødsfallet må til sammen ha vart i minst fem år.
+Alderspensjon til gjenlevende skilt person som fyller vilkårene i §§ 19-2 a og 19-3 a, fastsettes etter fjerde til sjuende ledd i denne paragrafen, dersom den tidligere ektefellen døde innen fem år etter skilsmissen og
+  a) ekteskapet varte i minst 25 år eller
+  b) ekteskapet varte i minst 15 år og ektefellene hadde felles barn.
+Dersom den skilte personen var helt eller delvis forsørget av bidrag fra den avdøde, kan det gjøres unntak fra vilkåret om at det er gått mindre enn fem år mellom skilsmissen og dødsfallet. Ved avgjørelsen skal det legges vekt på varigheten av ekteskapet, og alderen til den skilte gjenlevende personen.
+Dersom pensjonisten gifter seg igjen, ytes det alderspensjon på grunnlag av vedkommendes egen opptjening.
+Grunnpensjonen etter § 19-5 beregnes på grunnlag av den avdødes trygdetid dersom den er lenger enn den gjenlevendes trygdetid, se §§ 3-2 og 3-7.
+Tilleggspensjonen etter § 19-5 beregnes etter bestemmelsene i § 3-23.
+Dersom den gjenlevende mottok alderspensjon på dødsfallstidspunktet, skal grunnpensjon og tilleggspensjon omregnes.
+For personer født fra og med 1944 og framover utgjør gjenlevendefordelene differansen mellom alderspensjon etter paragrafen her medregnet rettigheter som gjenlevende ektefelle, og alderpensjon etter kapittel 19 uten rettigheter som gjenlevende ektefelle. Personer født i 1944 og senere får ikke gjenlevendefordelen regulert etter § 19-14.
+Departementet kan gi forskrifter om pensjonsberegning etter paragrafen her. Det kan blant annet gis bestemmelser om beregning av minste pensjonsnivå etter § 19-14 femte ledd og omregning av pensjon ved endringer i pensjonsgrad.
+
+§ 19-17. Avkall på alderspensjon
+En alderspensjonist kan gi avkall på sin rett til alderspensjon dersom
+  a) ektefellen mottar alderspensjon, uførepensjon eller avtalefestet pensjon som det godskrives pensjonspoeng for, se § 3-19 sjette ledd, og
+  b) ektefellen har lengst trygdetid.
+Ektefellens ytelser fastsettes da etter reglene for pensjonister som forsørger den andre ektefellen.
+Dersom avkall på rett til alderspensjon senere trekkes tilbake, skal pensjonen beregnes som om vedkommende har mottatt hel alderspensjon fra det tidspunkt det ble gitt avkall på den.
+
+§ 19-18. Forholdet til avtalefestet pensjon med statstilskott
+For den som fram til fylte 67 år hadde avtalefestet pensjon med statstilskott, skal beregningsgrunnlaget for tilleggspensjonen mellom fylte 67 år og fylte 70 år være det samme som i perioden med avtalefestet pensjon. Tilleggspensjonen kan også beregnes på grunnlag av en avdød ektefelles opptjening, se § 3-23 andre ledd.
+Fra måneden etter at pensjonisten fyller 70 år, ytes det alderspensjon også på grunnlag av pensjonspoeng som vedkommende har opptjent eller fått godskrevet i perioden med avtalefestet pensjon.
+
+§ 19-19. Ventetillegg
+Til den som ikke tok ut full alderspensjon fra fylte 67 år til fylte 70 år i tiden mellom 1. januar 1973 og 1. april 1984, ytes det ventetillegg.
+
+§ 19-20. Alderspensjon ved yrkesskade
+Den som ved fylte 67 år mottok uførepensjon på grunn av yrkesskade, får alderspensjonen beregnet etter bestemmelsene for uførepensjon ved yrkesskade, se § 3-30.
+Den som har rett til pensjon som gjenlevende ektefelle etter dødsfall på grunn av yrkesskade, får alderspensjonen beregnet etter bestemmelsene for etterlattepensjon ved yrkesskade, se § 17-12 tredje ledd slik bestemmelsen lød før 1. januar 2024, med de tillempninger som følger av bestemmelsene i § 19-16. Det samme gjelder den som har rett til omstillingsstønad som gjenlevende ektefelle etter dødsfall på grunn av yrkesskade etter § 17-12.
 
 § 20-1 a. Forholdet til bestemmelser om internasjonal trygdekoordinering
 Alderspensjon er en ytelse ved alder etter trygdeforordningen. Bestemmelsene i dette kapitlet skal fravikes i den utstrekning det er nødvendig av hensyn til relevante bestemmelser i EØS-avtalens hoveddel, trygdeforordningen, gjennomføringsforordningen og bi- og multilaterale trygdeavtaler, se §§ 1-3 a og 1-3 b.

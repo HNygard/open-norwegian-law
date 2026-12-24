@@ -44,6 +44,7 @@ final class LawEditor {
     private final Set<String> written = new HashSet<>();
 
     private static final Pattern MOVE_INSIDE = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+)\\b.*\\b(?:ledd|punktum|bokstav\\w*|nr|strekpunkt)\\b");
+    private static final Pattern CHANGES_OTHER_LAWS = Pattern.compile("(?iu)^lov(?:\\s+(?:av\\s+)?\\d[\\w. ]*)?\\s+om\\s+(?:mellombelse?\\s+|midlertidige?\\s+)?endring");
     private final List<Unknown> unreadMoves;
 
     private LawEditor(StructuredLaw law, List<Unknown> unread) {
@@ -360,6 +361,9 @@ final class LawEditor {
     }
 
     private void renumberProvision(Amendment amendment) {
+        if (law.name != null && CHANGES_OTHER_LAWS.matcher(law.name).find()) {
+            throw new CannotApply("the law quotes a new § " + value(amendment) + ", and the move may be about the old one");
+        }
         Provision provision = provision(value(amendment));
         if (provision.missesMove) {
             throw new CannotApply("an earlier move of § " + value(amendment) + " was left out");

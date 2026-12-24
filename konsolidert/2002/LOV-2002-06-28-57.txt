@@ -10,7 +10,7 @@ Lov om valg til Stortinget, fylkesting og kommunestyrer (valgloven)
 
 OPPHEVET ved LOV-2023-06-16-62
 
-IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
   LOV-2003-01-10-4: § 7-2 andre og tredje ledd skal lyde: (§ 7-2 has no ledd 3)
   LOV-2003-01-10-4: § 7-2 andre og tredje ledd skal lyde: (§ 7-2 has no ledd 3)
   LOV-2003-06-20-46: § 7-2 nytt første ledd skal lyde: (an earlier change of § 7-2 was left out)
@@ -26,7 +26,6 @@ IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
   LOV-2015-06-19-71: § 3-3 tredje ledd skal lyde: (an earlier change of § 3-3 was left out)
   LOV-2015-06-19-71: § 9-3 første ledd andre punktum skal lyde: (§ 9-3 ledd 1 has no punktum 2)
   LOV-2018-06-15-39: § 9-3 fjerde ledd andre punktum skal lyde: (an earlier change of § 9-3 was left out)
-  LOV-2018-06-15-39: § 6-6 fjerde ledd skal lyde: (1 places, 2 texts)
   LOV-2018-06-22-83: § 3-3 tredje ledd skal lyde: (an earlier change of § 3-3 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2022-06-17-66: Ny § 6-3 a skal lyde: (there is a § 6-3a already)
@@ -243,8 +242,8 @@ Innlevert listeforslag kan kalles tilbake av tillitsutvalget. Erklæring om tilb
 Listeforslagene skal legges ut til ettersyn etter hvert som de kommer inn.
 Vedkommende valgmyndighet avgjør innen 1. juni i valgåret om forslag til valglister og tilbakekallinger av listeforslag kan godkjennes.
 Dersom et listeforslag ved innleveringen ikke oppfyller lovens krav, skal valgmyndighetene gjennom forhandlinger med listeforslagets tillitsvalgte forsøke å bringe forslaget i samsvar med loven. Det samme gjelder erklæring om tilbakekalling av listeforslag.
+Dersom det er uklart hvem som har rett til å representere et registrert politisk parti på lokalt nivå og dermed rett til å stille liste for dette partiet, skal valgmyndighetene innhente og legge til grunn uttalelse fra partiets utøvende organ, jf. partiloven § 3 annet ledd bokstav b.
 Valgmyndighetene skal underrette samtlige kandidater på listeforslagene om at de er satt opp på listeforslag og opplyse om adgangen til å søke om fritak. En underskriver eller en kandidat som står på flere listeforslag for samme valg, skal gis pålegg om å melde fra innen en bestemt frist hvilket forslag vedkommende vil stå på. Ellers settes vedkommende opp på det listeforslaget som ble innlevert først.
-[usikker: LOV-2018-06-15-39]
 
 § 6-7. Offentliggjøring av godkjente valglister
 Når listeforslagene er godkjent, skal valgmyndighetene legge de offisielle valglistene ut til gjennomsyn. Valgmyndighetene kunngjør overskriftene på de godkjente valglistene og opplyser om hvor de er lagt ut.

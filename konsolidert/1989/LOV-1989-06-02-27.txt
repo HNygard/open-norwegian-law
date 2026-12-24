@@ -8,11 +8,7 @@ Endringslover: LOV-1991-03-15-5, LOV-1991-05-31-22, LOV-1991-12-13-81, LOV-1992-
 
 Lov 2. juni 1989 nr. 27 om omsetning av alkoholholdig drikk m.v. (alkoholloven)
 
-IKKE FULLSTENDIG: 51 endringer er ikke satt inn:
-  LOV-1991-03-15-5: § 10-1 nytt tredje ledd skal lyde: (a move in § 10-1 was not understood)
-  LOV-1991-03-15-5: Någjeldende tredje ledd blir nytt fjerde ledd. (not understood)
-  LOV-1991-03-15-5: Någjeldende fjerde ledd blir nytt femte ledd og skal lyde: (not understood)
-  LOV-1991-03-15-5: Någjeldende femte ledd blir nytt sjette ledd. (not understood)
+IKKE FULLSTENDIG: 39 endringer er ikke satt inn:
   LOV-1991-12-13-81: I §§ 1-7 og 5-1 endres helse- og sosialstyret til sosialtjenesten. (not understood)
   LOV-1992-12-04-131: Lov om endring i lov av 2. juni 1989 nr. 27 om omsetning av alkoholholdig drikk m.v. (listed as changed, but no change was read)
   LOV-1993-01-08-23: Overskriften i kap. 3 II skal lyde: (not understood)
@@ -37,17 +33,9 @@ IKKE FULLSTENDIG: 51 endringer er ikke satt inn:
   LOV-2004-12-17-86: § 7-1 første og annet ledd skal lyde: (an earlier change of § 7-1 was left out)
   LOV-2004-12-17-86: § 7-2 første ledd skal lyde: (an earlier change of § 7-2 was left out)
   LOV-2004-12-17-86: Overskriften til punkt III i kapittel 3 skal lyde: (not understood)
-  LOV-2009-06-19-74: § 10-1 første ledd skal lyde: (an earlier change of § 10-1 was left out)
-  LOV-2009-06-19-74: § 10-1 tredje ledd skal lyde: (an earlier change of § 10-1 was left out)
-  LOV-2009-06-19-74: § 10-1 femte ledd skal lyde: (an earlier change of § 10-1 was left out)
   LOV-2011-05-06-13: § 1-3 nytt annet ledd skal lyde: (1 places, 2 texts)
   LOV-2011-05-06-13: Kapittel 3 del II overskriften skal lyde: (not understood)
-  LOV-2015-06-19-65: § 10-1 første ledd skal lyde: (an earlier change of § 10-1 was left out)
-  LOV-2015-06-19-65: § 10-1 tredje ledd skal lyde: (an earlier change of § 10-1 was left out)
-  LOV-2015-06-19-65: § 10-1 femte ledd skal lyde: (an earlier change of § 10-1 was left out)
-  LOV-2015-06-19-65: Nåværende sjette ledd oppheves. (an earlier change of § 10-1 was left out)
   LOV-2016-06-17-51: § 7-1 første ledd skal lyde: (an earlier change of § 7-1 was left out)
-  LOV-2016-06-17-51: § 10-1 tredje ledd skal lyde: (an earlier change of § 10-1 was left out)
   LOV-2018-06-22-76: Kapittel 10 skal lyde: (the text of chapter 10 has no §§)
   LOV-2020-05-20-42: § 9-4 tredje til sjette ledd skal lyde: (§ 9-4 has no ledd 6)
   LOV-2020-05-20-42: § 9-4 tredje til sjette ledd skal lyde: (§ 9-4 has no ledd 6)
@@ -566,12 +554,12 @@ Kongen kan ikke instruere Helsedirektoratet om behandlingen av enkeltsaker etter
 Kapittel 10. Straff
 
 § 10-1. Alminnelige bestemmelser om straff
-Den som forsettlig eller uaktsomt overtrer eller medvirker til overtredelse av bestemmelser gitt i eller i medhold av denne lov, straffes med bøter eller fengsel inntil 6 måneder.
+Den som forsettlig eller uaktsomt overtrer bestemmelser gitt i eller i medhold av denne lov, straffes med bøter eller fengsel inntil 6 måneder.
 Dersom overtredelsen er særlig grov, er straffen bøter eller fengsel inntil 2 år. Ved avgjørelsen legges vekt på om overtredelsen har stort omfang eller om det foreligger andre omstendigheter av særlig skjerpende art.
+Overtredelse av §§ 2-1, 3-1, 3-1b, 8-1, 8-2 og 8-3 som gjelder et meget betydelig kvantum alkoholholdig drikk, straffes etter straffeloven § 233.
 Gjelder overtredelsen tilvirking, omdestillering eller overdragelse mot vederlag, av brennevin eller væske som beskrevet i § 8-3, skal alltid fengselsstraff anvendes med mindre særlig formildende omstendigheter foreligger.
-Overtredelse etter denne lov er forseelse, uansett straffens størrelse.
-Forsøk på forseelse er også straffbart.
-[usikker: LOV-1991-03-15-5, LOV-2009-06-19-74, LOV-2015-06-19-65, LOV-2016-06-17-51, LOV-2018-06-22-76]
+Forsøk straffes på samme måte.
+[usikker: LOV-2018-06-22-76]
 
 § 10-2. Straff ved gjentatt overtredelse
 Dersom den skyldige tidligere er straffet etter bestemmelser gitt i eller i medhold av denne lov eller alkoholloven av 5. april 1927, kan bøter eller fengsel inntil 2 år anvendes.
