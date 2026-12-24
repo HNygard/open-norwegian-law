@@ -8,7 +8,7 @@ Endringslover: LOV-1999-12-03-81, LOV-1999-12-17-94, LOV-1999-12-22-103, LOV-200
 
 Lov om skatt av formue og inntekt (skatteloven).
 
-IKKE FULLSTENDIG: 762 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 759 endringer er ikke satt inn:
   LOV-1999-12-03-81: § 10-40 tredje ledd annet punktum skal lyde: (§ 10-40 has text between its ledd)
   LOV-1999-12-17-94: § 2-5 første ledd oppheves. Nåværende annet og tredje ledd blir nytt første og annet ledd. (§ 2-5 has text between its ledd)
   LOV-1999-12-17-94: § 2-5 første ledd oppheves. Nåværende annet og tredje ledd blir nytt første og annet ledd. (§ 2-5 has text between its ledd)
@@ -747,10 +747,7 @@ IKKE FULLSTENDIG: 762 endringer er ikke satt inn:
   LOV-2026-12-18-87: § 21-7 skal lyde: (no § 21-7)
   LOV-2026-12-18-87: § 22-2 sjette ledd skal lyde: (no § 22-2)
   LOV-2026-12-18-87: Nåværende § 21-2 sjette ledd blir nytt syvende ledd. (no § 21-2)
-  LOV-2026-12-18-87: § 6-40 femte ledd b og c skal lyde: (not understood)
   LOV-2026-12-18-87: § 9-14 annet ledd annet avsnitt skal lyde: (not understood)
-  LOV-2026-12-18-87: § 10-80 første ledd c og d skal lyde: (not understood)
-  LOV-2026-12-18-87: § 10-81 første ledd c og d skal lyde: (not understood)
   LOV-2026-12-18-87: § 14-60 tredje ledd annet avsnitt skal lyde: (not understood)
   LOV-2026-12-18-87: § 16-20 første ledd skal lyde: (1 places, 2 texts)
   LOV-2026-12-21-95: § 9-14 fjerde ledd bokstav b skal lyde: (§ 9-14 ledd 4 has no bokstav b)
@@ -1697,8 +1694,8 @@ Det gis fradrag for renter av fondsobligasjoner som kan likestilles med kjerneka
 I tilfelle skattyter skal gis begrenset eller fast fradrag for gjeld etter §§ 4-31 femte ledd og 4-53, gis det fradrag bare for rente av den gjeld som kommer til fradrag ved formuesfastsettelsen.
 Det gis ikke fradrag for
   a) renter som sparebank og gjensidige forsikringsselskap, samvirkeforetak av låntakere og selveiende finansieringsforetak har utbetalt på egenkapitalbevis, jf. finansforetaksloven §§ 10-9 flg.
-  b) rentetillegg som omfattes av skattebetalingsloven § 11-5, og tilsvarende rente beregnet etter andre lands lovgivning, ved for lite innbetalt skatt. Fradrag gis likevel for renter ved for lite innbetalt skatt på formue i og inntekt av virksomhet etter petroleumsskatteloven § 5,
-  c) renter som omfattes av skattebetalingsloven § 11-2, og tilsvarende rente beregnet etter andre lands lovgivning, ved for lite innbetalt skatt. Fradrag gis likevel for renter ved for lite innbetalt skatt på formue i og inntekt av virksomhet etter petroleumsskatteloven § 5.
+  b) rentetillegg som omfattes av skattebetalingsloven § 11-5, og tilsvarende rente beregnet etter andre lands lovgivning, ved for lite innbetalt skatt. Fradrag gis likevel for renter ved for lite innbetalt skatt på inntekt av virksomhet etter § 20-3,
+  c) renter som omfattes av skattebetalingsloven § 11-2, og tilsvarende rente beregnet etter andre lands lovgivning, ved for lite innbetalt skatt. Fradrag gis likevel for renter ved for lite innbetalt skatt på inntekt av virksomhet etter § 20-3.
 Ved fradrag for rente av gjeld til utenlandsk fordringshaver skal rentekostnaden dokumenteres på den måten departementet har bestemt.
 Rentekompensasjon etter avtale om verdipapirlån som nevnt i § 9-11, regnes som renter på gjeld. Som rentekompensasjon regnes et beløp som motsvarer den rente som i låneperioden er utdelt på et utlånt verdipapir. Bestemmelsen i § 10-11 tredje ledd tredje punktum gjelder tilsvarende.
 Renter og andre kostnader til finansiering ved egentilvirkning av driftsmidler kan behandles som del av kostprisen for vedkommende driftsmiddel.
@@ -2539,8 +2536,8 @@ Ved flytting av selskap mv. hjemmehørende i en annen EØS-stat gjelder fjerde l
 Selskap eller innretning hjemmehørende i et lavskatteland, jf. § 10-63, skal svare skatt til staten av renter av gjeld mottatt fra nærstående selskap eller innretning
   a) som nevnt i § 2-2 første ledd,
   b) som nevnt i § 10-40, eller tilsvarende utenlandsk selskap eller innretning, når minst en av deltakerne skattlegges i Norge etter reglene i §§ 10-40 til 10-49,
-  c) som er skattepliktig etter petroleumsskatteloven § 1, jf. § 2,
-  d) som er skattepliktig etter skatteloven § 2-3 første ledd bokstav b, når betalingen tilordnes virksomhet som er skattepliktig til Norge, eller
+  c) som er skattepliktig etter § 2-3 første ledd b, når betalingen tilordnes virksomhet som er skattepliktig til Norge, eller
+  d) som er skattepliktig etter § 2-3 første ledd k, l, m, n eller o, når betalingen tilordnes virksomhet som er skattepliktig til Norge.
 Nærstående etter denne bestemmelsen er regulert i § 10-82.
 Skatteplikt etter første ledd gjelder ikke for
   a) selskap eller innretning som er reelt etablert og driver reell økonomisk aktivitet i et EØS-land på tilsvarende vilkår som fastsatt i § 10-64 bokstav b,
@@ -2553,8 +2550,8 @@ Skatteplikt etter første ledd gjelder ikke for
 Selskap eller innretning hjemmehørende i et lavskatteland, jf. § 10-63, skal svare skatt til staten av vederlag for bruk av eller retten til å bruke immaterielle rettigheter, jf. § 5-20 første ledd, eller for bruk av eller retten til å bruke skip, fartøy, rigger mv., fly og helikopter, mottatt fra nærstående selskap eller innretning
   a) som nevnt i § 2-2 første ledd,
   b) som nevnt i § 10-40, eller tilsvarende utenlandsk selskap eller innretning, når minst en av deltakerne skattlegges i Norge etter reglene i §§ 10-40 til 10-49,
-  c) som er skattepliktig etter petroleumsskatteloven § 1, jf. § 2,
-  d) som er skattepliktig etter § 2-3 første ledd bokstav b, når betalingen tilordnes virksomhet som er skattepliktig til Norge, eller
+  c) som er skattepliktig etter § 2-3 første ledd b, når betalingen tilordnes virksomhet som er skattepliktig til Norge, eller
+  d) som er skattepliktig etter § 2-3 første ledd k, l, m, n eller o, når betalingen tilordnes virksomhet som er skattepliktig til Norge.
 Nærstående etter denne bestemmelsen er regulert i § 10-82.
 Skatteplikt etter første ledd gjelder ikke for
   a) selskap eller innretning som er reelt etablert og driver reell økonomisk aktivitet i et EØS-land på tilsvarende vilkår som fastsatt i § 10-64 bokstav b,
