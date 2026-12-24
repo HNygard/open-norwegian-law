@@ -178,6 +178,26 @@ public class ConsolidatorTest {
         assertLedd(result, "§ 15", "Som nær regnes:\na) ah\nBetydelig er minst ti prosent.");
     }
 
+    /** Chapter 11 of LOV-1995-08-25-57: its new §§ stood last in chapter 10, and went away when that was replaced. */
+    @Test
+    void provisionGoesToTheChapterInItsNumber() {
+        StructuredLaw law = law(new Chapter("Kapittel 10. Tvist", 1), provision("§ 10-1", null, new Unit("Ti.")));
+        law.chapters.add(new Chapter("Kapittel 11. Reisegaranti", 1));
+        law.chapters.add(new Chapter("Kapittel 12. Slutt", 1));
+        law.chapters.get(2).provisions.add(provision("§ 12-2", null, new Unit("Tolv.")));
+        Consolidated result = change(law, "! Ny § 11-1 skal lyde:", "§ 11-1 Garanti", "x", "! Ny § 12-1 skal lyde:", "§ 12-1 Før", "x", "! Ny § 11-2 skal lyde:", "§ 11-2 Krav", "x");
+        assertEquals(Arrays.asList("[§ 10-1]", "[§ 11-1. Garanti, § 11-2. Krav]", "[§ 12-1. Før, § 12-2]"),
+                result.law.chapters.stream().map(c -> c.provisions.toString()).collect(Collectors.toList()));
+    }
+
+    /** The same chapter in LOV-1995-12-22-84: its heading and its §§ are instructions of their own. */
+    @Test
+    void newChapterTakesTheProvisionsWithItsNumber() {
+        StructuredLaw law = law(new Chapter("Kapittel 10. Tvist", 1), provision("§ 10-1", null, new Unit("Ti.")));
+        Consolidated result = change(law, "! Nytt kapittel 11 skal lyde:", "! Kapittel 11 Reisegaranti", "! Ny § 11-1 skal lyde:", "§ 11-1 Garanti", "x");
+        assertOutline(result, "Kapittel 10. Tvist: § 10-1", "Kapittel 11 Reisegaranti: § 11-1");
+    }
+
     @Test
     void insertItemInTheMiddle() {
         Consolidated result = change(withList(), "! § 5 første ledd ny bokstav b skal lyde:", "b) ny", "! Nåværende bokstav b og c blir bokstav c og d.");
