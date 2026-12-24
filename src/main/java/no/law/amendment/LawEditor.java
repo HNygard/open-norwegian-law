@@ -23,6 +23,7 @@ import java.util.function.UnaryOperator;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
+import java.util.stream.Stream;
 
 /**
  * Puts the changes of one announcement into a law.
@@ -386,10 +387,15 @@ final class LawEditor {
     private void applyChapters(List<Amendment> amendments) {
         each(only(amendments, a -> is(a, Action.REPEAL)), this::repealChapter);
         List<Amendment> moves = only(amendments, a -> is(a, Action.RENUMBER));
-        Comparator<Amendment> byNumber = Comparator.comparing(a -> Provision.number(value(a)), NumberOrder.CHAPTERS);
-        moves.sort(byNumber.reversed()); // 3 to 4 before 2 to 3
-        each(moves, this::renumberChapter);
-        each(only(amendments, Amendment::hasNewText), this::putChapter);
+        renumberChapters(moves);
+        Set<String> notMoved = moves.stream().filter(failed::containsKey)
+                .flatMap(a -> Stream.of(Provision.number(value(a)), newNumber(a))).collect(Collectors.toSet());
+        each(only(amendments, Amendment::hasNewText), a -> {
+            if (kind(a) == Kind.KAPITTEL && notMoved.contains(Provision.number(value(a)))) {
+                throw new CannotApply("a move of chapter " + value(a) + " was left out");
+            }
+            putChapter(a);
+        });
     }
 
     private static void mustBeChapter(Amendment amendment) {
@@ -406,16 +412,35 @@ final class LawEditor {
         }
     }
 
-    private void renumberChapter(Amendment amendment) {
+    /** Each instruction whole or not at all, and all at once: the places are those before the change. */
+    private void renumberChapters(List<Amendment> moves) {
+        Map<Chapter, String> names = new IdentityHashMap<>();
+        moves.stream().collect(Collectors.groupingBy(a -> a.instruction, LinkedHashMap::new, Collectors.toList())).values().forEach(group -> {
+            Map<Chapter, String> renamed = new IdentityHashMap<>();
+            try {
+                group.forEach(a -> renamed.put(chapterToMove(a), nameAfterMove(a)));
+                names.putAll(renamed);
+            } catch (CannotApply e) {
+                group.forEach(a -> failed.put(a, e.getMessage()));
+            }
+        });
+        names.forEach((chapter, name) -> chapter.name = name);
+    }
+
+    private Chapter chapterToMove(Amendment amendment) {
         mustBeChapter(amendment);
-        Chapter chapter = chapter(value(amendment));
+        return chapter(value(amendment));
+    }
+
+    private String nameAfterMove(Amendment amendment) {
         String to = last(amendment.operation.to).value;
         String number = String.join("\\s?", Provision.number(value(amendment)).split(""));
-        chapter.name = Pattern.compile("(?<!\\w)" + number + "(?!\\w)", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS)
-                .matcher(chapter.name).replaceFirst(Matcher.quoteReplacement(to));
-        if (!Provision.number(to).equals(NewTexts.chapterNumber(chapter.name))) {
+        String name = Pattern.compile("(?<!\\w)" + number + "(?!\\w)", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS)
+                .matcher(chapterToMove(amendment).name).replaceFirst(Matcher.quoteReplacement(to));
+        if (!Provision.number(to).equals(NewTexts.chapterNumber(name))) {
             throw new CannotApply("the number is not in the chapter's name");
         }
+        return name;
     }
 
     /** The chapter and everything in it. */

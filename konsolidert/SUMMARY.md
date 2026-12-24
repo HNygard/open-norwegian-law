@@ -128,7 +128,6 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | a wanted, N given | 2 | LOV-1994-08-05-55, LOV-1997-02-28-19 |
 | h wanted, h, i given | 2 | LOV-2016-05-27-14, LOV-2018-06-01-23 |
 | ledd in § X nr N | 2 | LOV-1985-06-14-77 |
-| several chapter X | 2 | LOV-1991-03-15-3, LOV-2016-06-17-29 |
 | the §§ change places | 2 | LOV-2000-03-24-16 |
 | words in innledning | 2 | LOV-1997-02-28-19, LOV-2002-03-08-4 |
 | § X ledd N has no nr N-N | 2 | LOV-1985-06-21-78 |
@@ -140,11 +139,13 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | a heading of ledd | 1 | LOV-1992-06-26-86 |
 | a list in the middle of § X | 1 | LOV-1999-03-26-14 |
 | a list in the middle of § X nr N | 1 | LOV-1991-07-20-65 |
+| a move of chapter X was left out | 1 | LOV-1999-03-26-14 |
 | b wanted, a given | 1 | LOV-2003-05-23-35 |
 | e wanted, f given | 1 | LOV-1997-02-28-19 |
 | f wanted, f, i given | 1 | LOV-2001-05-18-21 |
 | g, h wanted, g, h, i given | 1 | LOV-1999-03-26-14 |
 | no heading in the text | 1 | LOV-1985-06-14-77 |
+| several chapter X | 1 | LOV-1991-03-15-3 |
 | which of them? | 1 | LOV-1992-06-26-86 |
 | § X has no text | 1 | LOV-2007-06-29-73 |
 | § X has the same nr twice | 1 | LOV-1985-06-14-77 |

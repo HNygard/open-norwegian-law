@@ -8,7 +8,7 @@ Endringslover: LOV-1999-12-03-81, LOV-1999-12-17-94, LOV-1999-12-22-103, LOV-200
 
 Lov om skatt av formue og inntekt (skatteloven).
 
-IKKE FULLSTENDIG: 1219 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 1220 endringer er ikke satt inn:
   LOV-1999-12-17-94: § 6-32 første ledd første punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
@@ -1194,7 +1194,8 @@ IKKE FULLSTENDIG: 1219 endringer er ikke satt inn:
   LOV-2026-12-18-87: § 14-60 første ledd skal lyde: (an earlier change of § 14-60 was left out)
   LOV-2026-12-18-87: § 15-4 femte ledd annet punktum skal lyde: (an earlier change of § 15-4 was left out)
   LOV-2026-12-18-87: § 16-60 annet ledd skal lyde: (an earlier change of § 16-60 was left out)
-  LOV-2026-12-18-87: Kapittel 20 skal lyde: (no chapter 20)
+  LOV-2026-12-18-87: Kapittel 20 skal lyde: (a move of chapter 20 was left out)
+  LOV-2026-12-18-87: Nåværende kapittel 20 og kapittel 21 blir kapittel 21 og nytt kapittel 22. (no chapter 21)
   LOV-2026-12-18-87: Nåværende kapittel 20 og kapittel 21 blir kapittel 21 og nytt kapittel 22. (no chapter 21)
   LOV-2026-12-18-87: § 21-3 skal lyde: (no § 21-3)
   LOV-2026-12-18-87: § 21-4 første ledd første punktum skal lyde: (no § 21-4)
@@ -3938,11 +3939,11 @@ Avgift etter Stortingets vedtak om avgift på landbasert vindkraft, kan kreves f
 Avgift etter Stortingets vedtak om avgift på landbasert vindkraft, kan ikke fradras i alminnelig inntekt. Forrige punktum gjelder ikke avgift for vindkraftanlegg som den avgiftspliktige ikke eier.
 [usikker: LOV-2024-01-12-2]
 
-Kapittel 21. Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
+Kapittel 20. Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
 
 § 19-1. Ikrafttredelse
 Denne lov trer i kraft 1. januar 2000. Fra samme dato blir lov av 18. august 1911 nr. 8 om skatt av formue og inntekt opphevet.
-[usikker: LOV-2018-06-22-57, LOV-2023-06-16-44]
+[usikker: LOV-2018-06-22-57, LOV-2023-06-16-44, LOV-2026-12-18-87]
 
 § 19-2
 § 19-2. Overgangsbestemmelser
@@ -3976,7 +3977,7 @@ Ved realisasjon av aksje, andel eller grunnfondsbevis som er ervervet etter de n
 Til bestemmelsene i kapittel 18 Særregler ved skattlegging av kraftverk, gjelder følgende overgangsbestemmelser:
   a) Ved fastsettelse av formue etter § 18-5 første og annet ledd i kraftverk som har vært prosentlignet før 1. januar 1997, settes brutto salgsinntekt i inntektsåret 2000 til gjennomsnittet av årlige brutto salgsinntekter for 1997, 1998, 1999 og 2000 fastsatt i henhold til bestemmelsene i § 18-3 annet ledd. Verdien av produksjonen for tidligere år enn inntektsåret justeres med den årlige gjennomsnittlige endringen i konsumprisindeksen til og med inntektsåret.
 Departementet kan gi forskrift til utfylling og gjennomføring av overgangsbestemmelsene.
-[usikker: LOV-2000-12-15-95, LOV-2001-06-15-46, LOV-2001-12-21-113, LOV-2016-05-27-14, LOV-2018-06-22-57, LOV-2023-06-16-44]
+[usikker: LOV-2000-12-15-95, LOV-2001-06-15-46, LOV-2001-12-21-113, LOV-2016-05-27-14, LOV-2018-06-22-57, LOV-2023-06-16-44, LOV-2026-12-18-87]
 
 § 19-3. Endringer i andre lover
 Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover:
@@ -4223,4 +4224,4 @@ Selskapet kan utdele konsernbidrag til annet konsernselskap, jf. skatteloven §�
   26) I lov av 13. juni 1997 nr. 45 om allmennaksjeselskaper (allmennaksjeloven) gjøres følgende endring:
 § 8-5 første ledd skal lyde:
 Selskapet kan utdele konsernbidrag til annet konsernselskap, jf. skatteloven §§ 10-2 til 10-4.
-[usikker: LOV-2018-06-22-57, LOV-2023-06-16-44]
+[usikker: LOV-2018-06-22-57, LOV-2023-06-16-44, LOV-2026-12-18-87]

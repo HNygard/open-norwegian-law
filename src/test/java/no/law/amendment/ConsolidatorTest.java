@@ -264,6 +264,38 @@ public class ConsolidatorTest {
         assertNotApplied(change(twoChapters(), "! Nytt kapittel 3 skal lyde:", "! Kapittel 3. Nytt", "§ 8 Åtte", "x"), "there is a § 8 already");
     }
 
+    /** Skatteloven in LOV-2026-12-18-87: an earlier move was not read, so there is no chapter 21 to move. */
+    @Test
+    void moveOfSeveralChaptersIsAppliedWholeOrNotAtAll() {
+        Consolidated result = change(twoChapters(), "! Nåværende kapittel 2 og kapittel 3 blir kapittel 3 og nytt kapittel 4.");
+        assertNotApplied(result, "no chapter 3", "no chapter 3");
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Slutt: § 8, § 9");
+        result = change(twoChapters(), "! Nåværende kapittel 1 og 2 blir kapittel 2 og nytt kapittel 3.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 2. Formål: § 1", "Kapittel 3. Slutt: § 8, § 9");
+    }
+
+    /** Seen in LOV-2020-06-23-98: the places are those before the change, also when the chapters move down. */
+    @Test
+    void chaptersMoveDown() {
+        for (String[] lines : new String[][]{
+                {"! Nåværende kapittel 1 og 2 blir kapittel 0 og 1."},
+                {"! Nåværende kapittel 1 blir kapittel 0.", "! Nåværende kapittel 2 blir kapittel 1."}}) {
+            Consolidated result = change(twoChapters(), lines);
+            assertNotApplied(result);
+            assertOutline(result, "Kapittel 0. Formål: § 1", "Kapittel 1. Slutt: § 8, § 9");
+        }
+    }
+
+    /** Skatteloven again: "Kapittel 20 skal lyde" must not replace the old chapter 20 that did not move away. */
+    @Test
+    void newTextForAChapterWhoseMoveWasLeftOut() {
+        Consolidated result = change(twoChapters(), "! Kapittel 2 skal lyde:", "! Kapittel 2. Nytt", "§ 5 Fem", "Fem.",
+                "! Nåværende kapittel 2 og kapittel 3 blir kapittel 3 og nytt kapittel 4.");
+        assertNotApplied(result, "a move of chapter 2 was left out", "no chapter 3", "no chapter 3");
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Slutt: § 8, § 9");
+    }
+
     // ---- Several announcements
 
     private static Announcement newSix(String lawId, String text, String law) {
