@@ -658,4 +658,41 @@ public class ConsolidatorTest {
         Consolidated result = change(original, "! I kapittel 7 skal kapitteloverskriften lyde: «Kapittel 7 Sanksjoner og tvangsmulkt»");
         assertOutline(result, "Kapittel 7 Sanksjoner og tvangsmulkt: § 29");
     }
+
+    @Test
+    void rewriteMovedParagraphInRepealedSlot() {
+        StructuredLaw original = law(new Chapter(null, 0), provision("§ 15-4", null,
+                new Unit("En."), new Unit("To."), new Unit("Tre."), new Unit("Fire."), new Unit("Fem."), new Unit("Seks.")));
+        String text = "Er en av ektefellene avgått ved døden i inntektsåret, og ektefellens inntekt skattlegges særskilt";
+        Consolidated result = change(original,
+                "! § 15-4 annet til fjerde ledd oppheves. Nåværende femte ledd blir annet ledd og skal lyde:",
+                text, "! § 15-4 nåværende sjette ledd blir tredje ledd.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 15-4", "En.", text, "Seks.");
+    }
+
+    @Test
+    void moveCannotDisplaceAnUnrepealedParagraph() {
+        Consolidated result = change(threeLedd(), "! § 5 nåværende annet ledd blir første ledd og skal lyde:", "Ny.");
+        assertLedd(result, "§ 5", "En. To. Tre.", "Andre.", "Tredje.");
+        assertTrue(result.applied.isEmpty());
+    }
+
+    @Test
+    void conflictingRewritesOfSameSourceAreOmitted() {
+        Consolidated result = change(threeLedd(), "! § 5 første og annet ledd oppheves.",
+                "! § 5 nåværende tredje ledd blir første ledd og skal lyde:", "Første.",
+                "! § 5 nåværende tredje ledd blir annet ledd og skal lyde:", "Andre.");
+        assertTrue(result.applied.isEmpty());
+        assertLedd(result, "§ 5", "En. To. Tre.", "Andre.", "Tredje.");
+    }
+
+    @Test
+    void repeatedIdenticalMoveIsNotAConflict() {
+        Consolidated result = change(threeLedd(), "! § 5 første ledd oppheves.",
+                "! § 5 nåværende annet ledd blir første ledd og skal lyde:", "Ny.",
+                "! § 5 nåværende annet og tredje ledd blir første og annet ledd.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Ny.", "Tredje.");
+    }
 }
