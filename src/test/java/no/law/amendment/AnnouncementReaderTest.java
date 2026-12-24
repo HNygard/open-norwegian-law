@@ -281,6 +281,17 @@ public class AnnouncementReaderTest {
         assertEquals(3, a.amendments.get(0).provision.ledd.size());
     }
 
+    /** LOV-2015-06-19-65: the changes of militær straffelov went into straffeloven, the law before. */
+    @Test
+    void lawNamedAfterTheOpening() {
+        for (String line : Arrays.asList(
+                "Med virkning fra den tid straffeloven 2005 trer i kraft gjøres følgende endringer i lov 22. mai 1902 nr. 13 militær straffelov:",
+                "Frå same tidspunkt blir det gjort følgjande endringar i lov 22. mai 1902 nr. 13 om noko:",
+                "Fra samme tid gjøres disse endringer i lov av 22. mai 1902 nr. 13 om noe annet:")) {
+            assertAmendments(changes("! § 5 oppheves.", "! " + line, "! § 1 oppheves."), "LOV-1990-02-01-7: repeal § 5", "LOV-1902-05-22-13: repeal § 1");
+        }
+    }
+
     @Test
     void lawByNameAndDate() {
         for (String law : Arrays.asList("I straffeloven 22. mai 1902 nr. 10", "I Almindelig borgerlig Straffelov av 22. mai 1902 nr. 10",
@@ -478,5 +489,18 @@ public class AnnouncementReaderTest {
     void placeInTheLawItself() {
         assertAmendments(changes("! I innledningen til loven gjøres følgende endringer:", "! «Kapittel 1. En» endres til «Kapittel 1. To»", "! § 5 oppheves."),
                 "LOV-1990-02-01-7: repeal § 5");
+    }
+
+    /** § 4 of LOV-2015-06-19-65: the line that opens the changes is a ledd of the announced law's own §. */
+    @Test
+    void lawNamedAfterTheOpeningInAnOwnProvision() {
+        String html = "<div id='documentMeta'><h1>Lov om ikraftsetting</h1></div><div id='documentBody'>"
+                + "<div class='paragraf'><h2 class='paragrafHeader'><span class='paragrafValue'>§ 3.</span></h2>"
+                + "<p class='avsnitt'>Fra samme tid gjøres følgende endringer i lov 1. februar 1990 nr. 7:</p><p class='marg'>§ 5 oppheves.</p></div>"
+                + "<div class='paragraf'><h2 class='paragrafHeader'><span class='paragrafValue'>§ 4.</span></h2>"
+                + "<p class='avsnitt'>Med virkning fra den tid straffeloven 2005 trer i kraft gjøres følgende endringer i lov 22. mai 1902 nr. 13 militær straffelov:</p>"
+                + "<p class='marg'>§ 1 oppheves.</p></div></div>";
+        assertAmendments(AnnouncementReader.read(LawPage.read(html), "LOV-2015-06-19-65", Collections.emptyMap()),
+                "LOV-1990-02-01-7: repeal § 5", "LOV-1902-05-22-13: repeal § 1");
     }
 }
