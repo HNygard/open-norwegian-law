@@ -8,7 +8,7 @@ Endringslover: LOV-1991-07-20-66, LOV-1992-06-26-86, LOV-1992-11-27-119, LOV-199
 
 Om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven)
 
-IKKE FULLSTENDIG: 66 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
   LOV-1993-06-11-98: § 6-2 første ledd første og annet punktum skal lyde: (a move in § 6-2 was not understood)
   LOV-1993-06-11-98: § 6-2 første ledd første og annet punktum skal lyde: (a move in § 6-2 was not understood)
   LOV-1993-06-11-98: Nåværende første ledd annet og tredje punktum blir nytt annet ledd. Nåværende annet og tredje ledd blir nytt tredje og fjerde ledd. (not understood)
@@ -60,7 +60,6 @@ IKKE FULLSTENDIG: 66 endringer er ikke satt inn:
   LOV-2021-06-18-138: § 10-7 annet ledd skal lyde: (an earlier change of § 10-7 was left out)
   LOV-2024-03-22-12: § 6-1 tredje ledd første punktum skal lyde: (no § 6-1)
   LOV-2024-03-22-12: § 6-2 fjerde ledd skal lyde: (no § 6-2)
-  LOV-2024-06-14-32: Nytt kapittel 4 A skal lyde: (there is a § 4 A already)
   LOV-2024-06-14-32: Nåværende § 10-2 annet ledd blir nytt fjerde ledd. (ledd 2 became 2, not 4)
   LOV-2024-06-14-32: § 10-2 annet og nytt tredje ledd skal lyde: (2 places, 3 texts)
   LOV-2025-06-20-46: § 10-2 første ledd skal lyde: (an earlier change of § 10-2 was left out)
@@ -327,6 +326,31 @@ Departementet kan gi forskrift om sertifisering, blant annet om utenlandsforbind
 § 4-11. (Reguleringsmyndighetens forskrifter)
 Departementet kan gi forskrift om at reguleringsmyndigheten kan gi forskrift om metoder for beregning av nettselskapenes tillatte og faktiske inntekter og håndtering av avvik mellom disse, samt nøytral opptreden av netteier.
 Vilkår som settes i konsesjoner, skal være i samsvar med fastsatt forskrift.
+
+Kapittel 4 A. Omsetning av elektrisk energi fra kraftleverandør til forbrukere
+
+§ 4 A-1. Virkeområde og definisjoner
+Bestemmelsene i dette kapittelet gjelder avtale om kjøp av elektrisk energi (kraftavtaler) som inngås mellom en kraftleverandør og en forbruker.
+Med kraftleverandør menes i dette kapittelet et foretak med omsetningskonsesjon etter § 4-1 som selger elektrisk energi til forbrukere. Med forbruker menes i dette kapittelet en fysisk person som ikke hovedsakelig handler som ledd i næringsvirksomhet.
+Bestemmelsene i dette kapittelet kan ikke ved avtale fravikes til ugunst for en forbruker.
+
+§ 4 A-2. Informasjon om kostnader ved forbrukerens oppsigelse av kraftavtale
+Dersom en kraftavtale inneholder vilkår om kostnader ved oppsigelse som kraftleverandøren eller forbrukeren skal betale ved oppsigelse, skal det gis et regneeksempel i avtalevilkårene som viser hvordan kostnadene beregnes.
+Kraftleverandøren skal på forbrukerens anmodning kostnadsfritt og senest innen fem virkedager angi hvilken eventuell kostnad en oppsigelse av kraftavtalen vil utgjøre. Beregningen av kostnaden skal gis forbrukeren skriftlig og på en slik måte at opplysningene er tilgjengelige i fremtiden i uendret form. Beregningen av kostnaden er bindende for kraftleverandøren i 48 timer. Retten til informasjon etter første og annet punktum skal fremgå av avtalevilkårene.
+Departementet kan gi forskrift om hvordan regneeksempelet etter første ledd og beregningen av kostnaden etter annet ledd skal gis.
+
+§ 4 A-3. Nedkjølingsperiode ved telefonsalg, dørsalg, standssalg og butikksalg
+Et tilbud om kraftavtale ved telefonsalg, dørsalg, standssalg og butikksalg skal gis skriftlig og på en slik måte at opplysningene er tilgjengelige i fremtiden i uendret form. Forbrukeren kan tidligst akseptere et slikt tilbud om kraftavtale 24 timer etter at tilbudet er mottatt og blir ikke bundet før tilbudet er akseptert skriftlig.
+Kraftleverandøren skal kunne dokumentere forbrukerens aksept og utlevere aksepten til myndighetene på forespørsel.
+
+§ 4 A-4. Oppsigelsesrett ved endringer i kraftavtalen
+Dersom en kraftavtale inneholder en adgang for kraftleverandøren til ensidig å gjøre endringer i avtalen, kan en endring til ugunst for forbrukeren tidligst tre i kraft 30 dager etter at forbrukeren har mottatt skriftlig varsel om endringen.
+En forbruker som har mottatt et varsel etter første ledd, kan si opp avtalen kostnadsfritt før endringen gjøres gjeldende. Oppsigelsesretten gjelder likevel ikke ved prisøkninger som skyldes økte offentlige avgifter knyttet til omsetning av energi, når avgiftsøkningen ikke var offentlig kjent på avtaletidspunktet.
+Departementet kan gi forskrift om hvordan endringer i kraftavtalen skal varsles overfor forbrukere.
+
+§ 4 A-5. Tilsyn
+Forbrukertilsynet og Markedsrådet skal føre tilsyn med at bestemmelsene i §§ 4 A-1 til 4 A-4 overholdes. Tilsynet med bestemmelsene skal utføres i samsvar med reglene i markedsføringsloven §§ 32 til 41, § 42 første ledd annet punktum og §§ 43 til 43 c. Bestemmelsene i kapittel 10 i denne loven gjelder ikke for tilsyn etter første og annet punktum.
+Ved forsettlig eller uaktsom overtredelse av regler nevnt i første ledd første punktum som anses som vesentlig eller har skjedd gjentatte ganger, kan den ansvarlige ilegges et overtredelsesgebyr. Departementet kan gi forskrift om utmålingen av slikt overtredelsesgebyr.
 
 Kap 5. Fjernvarmeanlegg mv.
 
