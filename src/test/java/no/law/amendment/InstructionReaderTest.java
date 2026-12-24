@@ -30,9 +30,11 @@ public class InstructionReaderTest {
 
     @Test
     void pluralLetters() {
-        assertUnknown("§ 2 bokstav h og i oppheves. Nye bokstaver k og l skal lyde:");
+        assertReads("§ 2 bokstav h og i oppheves. Nye bokstaver k og l skal lyde:",
+                "repeal § 2/bokstav h", "repeal § 2/bokstav i", "insert § 2/bokstav k", "insert § 2/bokstav l");
         assertUnknown("§ 2 bokstaver æ til ø oppheves.");
-        assertUnknown("§ 2a-2 nye bokstaver f, g, h og i skal lyde:");
+        assertReads("§ 2a-2 nye bokstaver f, g, h og i skal lyde:", "insert § 2a-2/bokstav f", "insert § 2a-2/bokstav g",
+                "insert § 2a-2/bokstav h", "insert § 2a-2/bokstav i");
         assertReads("§ 2-3 første ledd nye bokstaver k, l og m skal lyde:", "insert § 2-3/ledd 1/bokstav k", "insert § 2-3/ledd 1/bokstav l", "insert § 2-3/ledd 1/bokstav m");
     }
 
@@ -65,10 +67,26 @@ public class InstructionReaderTest {
     }
 
     @Test
+    void letterIInRanges() {
+        assertReads("§ 2 bokstav g til i skal lyde:", "replace § 2/bokstav g", "replace § 2/bokstav h", "replace § 2/bokstav i");
+        assertReads("§ 5 bokstav e oppheves. Nåværende bokstav h til i blir bokstav g til h.",
+                "repeal § 5/bokstav e", "renumber § 5/bokstav h -> § 5/bokstav g", "renumber § 5/bokstav i -> § 5/bokstav h");
+    }
+
+    @Test
+    void theWordI() {
+        assertReads("§ 5 bokstav a og i § 6 annet ledd skal lyde:", "replace § 5/bokstav a", "replace § 6/ledd 2");
+    }
+
+    @Test
     void letterI() {
         assertReads("§ 78 bokstav h og ny bokstav i skal lyde:",
                 "replace § 78/bokstav h", "insert § 78/bokstav i");
-        assertUnknown("§ 27 første ledd bokstav i og j skal lyde:");
+        assertReads("§ 27 første ledd bokstav i og j skal lyde:", "replace § 27/ledd 1/bokstav i", "replace § 27/ledd 1/bokstav j");
+        assertReads("§ 2-30 første ledd bokstav i nr. 2 skal lyde:", "replace § 2-30/ledd 1/bokstav i/nr 2");
+        assertReads("§ 5-43 første ledd ny bokstav i og j skal lyde:", "insert § 5-43/ledd 1/bokstav i", "insert § 5-43/ledd 1/bokstav j");
+        assertReads("Noverande § 2-38 første ledd bokstav i blir ny bokstav k.", "renumber § 2-38/ledd 1/bokstav i -> § 2-38/ledd 1/bokstav k");
+        assertReads("§ 1-1 andre ledd bokstav i oppheves.", "repeal § 1-1/ledd 2/bokstav i");
         assertReads("§ 37 første ledd bokstav i skal lyde:", "replace § 37/ledd 1/bokstav i");
     }
 

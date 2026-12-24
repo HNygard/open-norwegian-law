@@ -8,9 +8,8 @@ Endringslover: LOV-2000-04-14-31, LOV-2003-06-20-45, LOV-2006-04-28-11, LOV-2006
 
 Lov om Schengen informasjonssystem (SIS).
 
-IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
   LOV-2000-04-14-31: Lov om behandling av personopplysninger (personopplysningsloven). (listed as changed, but no change was read)
-  LOV-2006-04-28-11: § 6 første ledd ny bokstav i skal lyde: (there is a bokstav i already)
   LOV-2006-04-28-11: § 12 første ledd ny bokstav b og c skal lyde: (there is a bokstav b already)
   LOV-2006-04-28-11: § 12 første ledd ny bokstav b og c skal lyde: (there is a bokstav b already)
   LOV-2006-04-28-11: § 8 første punktum skal lyde slik frem til nr. 1: (not understood)
@@ -19,11 +18,6 @@ IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
   LOV-2006-06-30-47: § 13 første ledd ny bokstav c, d, e og f skal lyde: (there is a bokstav c already)
   LOV-2006-06-30-47: § 13 første ledd ny bokstav c, d, e og f skal lyde: (there is a bokstav c already)
   LOV-2006-06-30-47: § 13 første ledd ny bokstav c, d, e og f skal lyde: (there is a bokstav c already)
-  LOV-2008-06-27-66: § 6 første ledd skal lyde: (an earlier change of § 6 was left out)
-  LOV-2008-06-27-66: § 6 annet ledd bokstav a til c skal lyde: (an earlier change of § 6 was left out)
-  LOV-2008-06-27-66: § 6 annet ledd bokstav a til c skal lyde: (an earlier change of § 6 was left out)
-  LOV-2008-06-27-66: § 6 annet ledd bokstav a til c skal lyde: (an earlier change of § 6 was left out)
-  LOV-2008-06-27-66: § 6 annet ledd bokstav h skal lyde: (an earlier change of § 6 was left out)
   LOV-2008-06-27-66: § 8 første ledd nr. 1 bokstav a og b skal lyde: (an earlier change of § 8 was left out)
   LOV-2008-06-27-66: § 8 første ledd nr. 1 bokstav a og b skal lyde: (an earlier change of § 8 was left out)
   LOV-2008-06-27-66: § 12 første ledd bokstav d skal lyde: (an earlier change of § 12 was left out)
@@ -71,26 +65,29 @@ Ved registrering av melding med anmodning om pågripelse, jf. § 7 nr. 1, skal d
 
 § 6. Opplysninger som kan registreres
 Om personer kan det bare registreres
-  a) etternavn og fornavn, med henvisning til eventuelt særskilt registrert aliasnavn
-  b) særlige fysiske kjennetegn av objektiv og uforanderlig art
-  c) første bokstav i andre fornavn
-  d) fødselsdato og fødested
-  e) kjønn
-  f) statsborgerskap
-  g) angivelse av om vedkommende er bevæpnet
-  h) angivelse av om vedkommende anses som voldelig
+  a) etternavn og fornavn, navn ved fødselen og tidligere brukte navn samt eventuelt særskilt registrert aliasnavn
+  b) særlige objektive fysiske kjennetegn av uforanderlig art
+  c) fødested og fødselsdato
+  d) kjønn
+  e) fotografier
+  f) fingeravtrykk
+  g) statsborgerskap
+  h) angivelse av om vedkommende er bevæpnet, voldelig eller har rømt
   i) begrunnelse for meldingen
-  j) hvilke tiltak som skal iverksettes.
+  j) myndigheten som har registrert meldingen
+  k) en henvisning til beslutningen som ligger til grunn for meldingen
+  l) hvilke tiltak som skal settes i verk
+  m) koblinger til andre meldinger registrert i SIS i samsvar med § 9a
+  n) typen straffbar handling
 Det kan også registreres opplysninger om følgende gjenstander:
-  a) stjålne eller på annen måte forsvunne kjøretøyer med et sylindervolum på over 50 ccm, båter og luftfartøyer,
-  b) stjålne eller på annen måte forsvunne tilhengere med en egenvekt på over 750 kg, campingvogner, industriutstyr, utenbords båtmotorer og containere,
-  c) stjålne eller på annen måte forsvunne skytevåpen,
+  a) kjøretøyer med et sylindervolum på over 50 ccm, båter og luftfartøyer,
+  b) tilhengere med en egenvekt på over 750 kg, campingvogner, industriutstyr, utenbords båtmotorer og containere,
+  c) skytevåpen,
   d) stjålne eller på annen måte forsvunne blankodokumenter,
   e) stjålne eller på annen måte forsvunne eller ugyldiggjorte utstedte legitimasjonsdokumenter som f.eks. pass, identitetskort, førerkort, oppholdstillatelser og reisedokumenter,
   f) stjålne eller på annen måte forsvunne eller ugyldiggjorte registreringsbevis og nummerskilter for kjøretøyer,
   g) pengesedler (med registrerte nummer),
-  h) stjålne eller på annen måte forsvunne verdipapirer og betalingsmidler som f.eks. sjekker, kredittkort, obligasjoner og aksjer.
-[usikker: LOV-2006-04-28-11, LOV-2008-06-27-66]
+  h) stjålne eller på annen måte forsvunne eller ugyldiggjorte verdipapirer og betalingsmidler som f.eks. sjekker, kredittkort, obligasjoner og aksjer.
 
 § 7. Vilkår for å registrere opplysninger om personer
 Det er adgang til å registrere

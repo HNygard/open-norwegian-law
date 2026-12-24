@@ -8,7 +8,7 @@ Endringslover: LOV-2016-12-09-88, LOV-2016-12-20-120, LOV-2017-05-11-26, LOV-201
 
 Lov om skatteforvaltning (skatteforvaltningsloven)
 
-IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 82 endringer er ikke satt inn:
   LOV-2016-12-20-120: § 7-10 bokstav e og ny bokstav f skal lyde: (several § 7-10)
   LOV-2016-12-20-120: § 7-10 bokstav e og ny bokstav f skal lyde: (several § 7-10)
   LOV-2016-12-20-120: § 14-4 bokstav d skal lyde: (several § 14-4)
@@ -47,8 +47,8 @@ IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
   LOV-2017-12-19-128: § 7-3 annet ledd fjerde punktum skal lyde: (an earlier change of § 7-3 was left out)
   LOV-2017-12-19-128: Nåværende fjerde punktum blir nytt femte punktum. (an earlier change of § 7-3 was left out)
   LOV-2017-12-19-128: § 7-11 annet ledd første punktum skal lyde: (several § 7-11)
-  LOV-2018-06-22-71: § 10-5 andre ledd bokstav i vert oppheva. (not understood)
-  LOV-2019-03-15-6: 25. Lov 27. mai 2016 nr. 14 om skatteforvaltning § 7-3 første ledd bokstav h og i skal lyde: (h wanted, h, i given)
+  LOV-2019-03-15-6: 25. Lov 27. mai 2016 nr. 14 om skatteforvaltning § 7-3 første ledd bokstav h og i skal lyde: (an earlier change of § 7-3 was left out)
+  LOV-2019-03-15-6: 25. Lov 27. mai 2016 nr. 14 om skatteforvaltning § 7-3 første ledd bokstav h og i skal lyde: (an earlier change of § 7-3 was left out)
   LOV-2019-06-14-21: 11. I lov 27. mai 2016 nr. 14 om skatteforvaltning skal § 3-3 bokstav k lyde: (§ 3-3 has 0 lists)
   LOV-2019-06-21-38: § 7-10 fyrste ledd bokstav g skal lyde: (an earlier change of § 7-10 was left out)
   LOV-2019-06-21-38: § 12-1 tredje ledd bokstav a skal lyde: (several § 12-1)
@@ -57,7 +57,6 @@ IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
   LOV-2021-12-22-158: § 7-10 første ledd bokstav h skal lyde: (an earlier change of § 7-10 was left out)
   LOV-2021-12-22-158: § 15-1 første og annet ledd skal lyde: (several § 15-1)
   LOV-2021-12-22-158: § 15-1 første og annet ledd skal lyde: (several § 15-1)
-  LOV-2022-03-11-8: § 10-5 annet ledd bokstav a skal lyde: (an earlier change of § 10-5 was left out)
   LOV-2023-12-20-105: Nåværende § 14-12 blir § 14-13, og nåværende § 14-13 blir ny § 14-14. (not understood)
   LOV-2024-01-12-7: § 1-1 ny bokstav l skal lyde: (an earlier change of § 1-1 was left out)
   LOV-2024-12-20-89: § 7-10 første ledd bokstav h og ny bokstav i skal lyde: (an earlier change of § 7-10 was left out)
@@ -75,8 +74,8 @@ IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
   LOV-2025-06-20-64: Nåværende § 7-11 til § 7-13 blir § 7-13 og ny § 7-14 og § 7-15. (not understood)
   LOV-2025-12-22-122: § 7-13 første ledd skal lyde: (an earlier change of § 7-13 was left out)
   LOV-2026-06-19-41: § 1-1 bokstav h skal lyde: (an earlier change of § 1-1 was left out)
+  LOV-2026-06-19-41: § 1-1 bokstav i oppheves. (an earlier change of § 1-1 was left out)
   LOV-2026-06-19-41: § 2-6 oppheves. (several § 2-6)
-  LOV-2026-06-19-41: § 1-1 bokstav i oppheves. (not understood)
   LOV-2026-12-18-85: § 1-1 bokstav a skal lyde: (an earlier change of § 1-1 was left out)
   LOV-2026-12-18-85: § 1-1 bokstav e oppheves. (an earlier change of § 1-1 was left out)
   LOV-2026-12-18-85: § 1-1 nåværende bokstavene f til l blir § 1-1 bokstavene e til k. (an earlier change of § 1-1 was left out)
@@ -697,7 +696,7 @@ Departementet kan samtykke i at representant for skattemyndighetene i en annen s
 § 10-5. Kontrollopplysninger fra offentlige myndigheter
 Offentlige myndigheter, innretninger mv. og tjenestemenn plikter etter krav fra skattemyndighetene å gi de opplysninger som de er blitt kjent med i sitt arbeid, og skal i nødvendig utstrekning gi utskrift av protokoll, kopi av dokumenter mv.
 Uten hinder av taushetsplikt som de ellers har, skal
-  a) myndigheter som fastsetter eller innkrever skatt, toll eller avgifter, eller som utbetaler erstatninger, tilskudd, bidrag, trygder, stønader mv., etter krav fra skattemyndighetene gi opplysninger om de fastsatte, innkrevde eller utbetalte beløp, om grunnlaget for dem og om gjeld, beløp til gode og renter
+  a) myndigheter som fastsetter eller innkrever skatt, tollavgift eller andre avgifter, eller som utbetaler erstatninger, tilskudd, bidrag, trygder, stønader mv., etter krav fra skattemyndighetene gi opplysninger om de fastsatte, innkrevde eller utbetalte beløp, om grunnlaget for dem og om gjeld, beløp til gode og renter
   b) myndigheter som er tillagt kontrollerende funksjoner etter verdipapirhandelloven, etter krav fra skattemyndighetene gi opplysninger som de er blitt kjent med under dette arbeidet, såfremt opplysningene er gitt kontrollorganet i medhold av lovbestemt opplysningsplikt
   c) myndigheter som er tillagt kontrollerende funksjoner etter eiendomsmeglingsloven, etter krav fra skattemyndighetene gi opplysninger som de er blitt kjent med under dette arbeidet
   d) konfliktrådene etter krav fra skattemyndighetene gi opplysninger om innholdet i avtale inngått under megling i konfliktråd, jf. konfliktrådsloven
@@ -705,8 +704,6 @@ Uten hinder av taushetsplikt som de ellers har, skal
   f) utlendingsmyndighetene etter krav fra skattemyndighetene gi opplysninger om oppholds- og arbeidstillatelse i Norge for utenlandske artister
   g) politiet etter krav fra skattemyndighetene gi opplysninger om utenlandske artister som tar engasjement i politidistriktet, samt arrangørens navn og adresse
   h) tollmyndighetene gi opplysninger om vareførselen til og fra landet av betydning for skattemyndighetenes fastsetting av skatt ved innførsel.
-  i) folkeregistermyndigheten etter krav fra skattemyndighetene gi opplysninger som er nødvendige for skattemyndighetenes fastsetting av skatt.
-[usikker: LOV-2018-06-22-71, LOV-2022-03-11-8]
 
 § 10-6. Kontrollopplysninger fra tilbyder av tilgang til elektronisk kommunikasjonsnett eller -tjeneste
 Når særlige hensyn gjør det nødvendig, og det foreligger mistanke om overtredelse av bestemmelser gitt i eller i medhold av denne loven, kan Skattedirektoratet eller den direktoratet gir fullmakt pålegge tilbyder av tilgang til elektronisk kommunikasjonsnett eller -tjeneste å gi opplysninger om avtalebasert hemmelig telefonnummer eller andre abonnementsopplysninger samt elektronisk kommunikasjonsadresse.

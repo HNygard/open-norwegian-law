@@ -11,11 +11,11 @@ Lov om tiltak mot hvitvasking og terrorfinansiering (hvitvaskingsloven)
 IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
   LOV-2022-12-16-90: § 4 annet ledd bokstav b første punktum skal lyde: (a list in the middle of § 4 ledd 2 bokstav b)
   LOV-2022-12-16-91: 2. I lov 1. juni 2018 nr. 23 om tiltak mot hvitvasking og terrorfinansiering § 4 skal første ledd bokstav o lyde: (an earlier change of § 4 was left out)
+  LOV-2024-06-25-60: § 4 annet ledd ny bokstav h og i skal lyde: (an earlier change of § 4 was left out)
+  LOV-2024-06-25-60: § 4 annet ledd ny bokstav h og i skal lyde: (an earlier change of § 4 was left out)
   LOV-2024-06-25-60: § 22 første ledd annet punktum skal lyde: (§ 22 ledd 1 goes on after its list)
-  LOV-2024-06-25-60: § 4 annet ledd ny bokstav h og i skal lyde: (h wanted, h, i given)
   LOV-2025-05-27-19: § 4 første ledd ny bokstav p skal lyde: (an earlier change of § 4 was left out)
   LOV-2025-05-27-19: § 4 femte ledd skal lyde: (an earlier change of § 4 was left out)
-  LOV-2025-05-27-19: § 2 bokstav i nr. 2 skal lyde: (not understood)
   LOV-2025-06-20-47: § 4 annet ledd bokstav c skal lyde: (an earlier change of § 4 was left out)
   LOV-2025-06-20-47: § 4 fjerde ledd nytt annet punktum skal lyde: (an earlier change of § 4 was left out)
   LOV-2025-06-20-47: § 22 første ledd bokstav l skal lyde: (an earlier change of § 22 was left out)
@@ -60,7 +60,7 @@ I denne loven forstås med:
        3) være eneste reelle rettighetshaver i juridisk person, sammenslutning eller utenlandsk juridisk arrangement som i realiteten er etablert for å begunstige politisk eksponert person.
   i) korrespondentforbindelse:
        1) yting av banktjenester fra en bank som korrespondent til en annen bank som respondent, herunder opprettelse av en foliokonto eller annen trekkonto med tilknyttede tjenester, som likviditetsstyring, internasjonale pengeoverføringer, sjekkavregning, oppgjørskontoer og valutatjenester, og
-       2) forbindelsene mellom rapporteringspliktige som nevnt i § 4 første ledd bokstav b, c, e, g til l, n og o seg imellom, herunder der lignende tjenester ytes av en korrespondentinstitusjon til en respondentinstitusjon, samt forbindelsene som er opprettet med sikte på verdipapirtransaksjoner eller pengeoverføringer.
+       2) forbindelsene mellom rapporteringspliktige som nevnt i § 4 første ledd bokstav a til c, e, g til l og n til p seg imellom, herunder der lignende tjenester ytes av en korrespondentinstitusjon til en respondentinstitusjon, samt forbindelsene som er opprettet med sikte på verdipapirtransaksjoner, pengeoverføringer og overføringer av kryptoeiendeler.
   j) tilbyder av virksomhetstjeneste: fysisk og juridisk person som ervervsmessig tilbyr en eller flere av følgende tjenester til tredjeperson:
        1) å opprette selskap eller annen juridisk person
        2) å opptre som styremedlem, daglig leder eller deltaker i et selskap, eller å inneha en lignende funksjon i andre juridiske personer
@@ -72,7 +72,6 @@ I denne loven forstås med:
   l) kryptoeiendeler: eiendeler som nevnt i forordning (EU) 2023/1114 artikkel 3 nr. 1 punkt 5, med unntak av eiendeler som nevnt i artikkel 2 nr. 2 til 4 og eiendeler som nevnt i forordning (EU) 2023/1113 artikkel 3 punkt 8.
   m) kryptoeiendelstjenesteyter: person som nevnt i forordning (EU) 2023/1114 artikkel 3 nr. 1 punkt 15, når vedkommende yter tjenester som nevnt i artikkel 3 nr. 1 punkt 16, unntatt når vedkommende yter rådgivning som nevnt i artikkel 3 nr. 1 punkt 16 bokstav h.
   n) frittstående adresse: frittstående adresse som nevnt i forordning (EU) 2023/1113 artikkel 3 punkt 20.
-[usikker: LOV-2025-05-27-19]
 
 § 3. Geografisk virkeområde
 Loven gjelder for rapporteringspliktige som er etablert i Norge, herunder filialer av utenlandske foretak.
