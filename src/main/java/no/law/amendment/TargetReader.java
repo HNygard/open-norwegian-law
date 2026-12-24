@@ -45,6 +45,8 @@ final class TargetReader {
     private List<Value> values = new ArrayList<>();
     /** "overskriften til": comes before its place. */
     private Kind leaf;
+    /** The path is a chapter that is new: a heading in it is new too. */
+    private boolean inNewChapter = false;
     /** An "og" or a comma since the last level. */
     private boolean joined = false;
 
@@ -289,7 +291,7 @@ final class TargetReader {
     private void flush() {
         if (level != null) {
             for (Value v : values) {
-                done.add(new Target(with(path, new Place(level, v.value)), v.isNew));
+                done.add(new Target(with(path, new Place(level, v.value)), v.isNew || inNewChapter && level == Kind.OVERSKRIFT));
             }
         }
         level = null;
@@ -313,6 +315,7 @@ final class TargetReader {
                 path = kind == Kind.PARAGRAF && outerGiven
                         ? path.stream().filter(p -> p.kind == Kind.KAPITTEL).collect(Collectors.toList())
                         : new ArrayList<>();
+                inNewChapter = false;
             } else if (level != null) {
                 goInside();
             } else if (!outerGiven) {
@@ -341,6 +344,7 @@ final class TargetReader {
             throw new NotUnderstood("several places with one place inside");
         }
         path = with(path, new Place(level, values.get(0).value));
+        inNewChapter = level == Kind.KAPITTEL && values.get(0).isNew;
     }
 
     private List<Target> targets() {

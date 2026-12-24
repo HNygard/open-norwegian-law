@@ -302,7 +302,7 @@ public class AnnouncementReader {
         if (awaitsText() && open.operations.size() == 1 && CHAPTER_HEADING.matcher(name).matches()) {
             Operation operation = open.operations.get(0);
             List<Place> place = operation.place;
-            if (operation.action == Action.REPLACE && place.size() == 2
+            if (open.wantsText() && place.size() == 2
                     && place.get(0).kind == Kind.KAPITTEL && last(place).kind == Kind.OVERSKRIFT
                     && Provision.number(place.get(0).value).equals(NewTexts.chapterNumber(name))) {
                 open.blocks.add(Block.heading(new Unit(name)));
