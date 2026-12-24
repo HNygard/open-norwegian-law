@@ -499,8 +499,10 @@ public class AnnouncementReaderTest {
                 + "<p class='avsnitt'>Fra samme tid gjøres følgende endringer i lov 1. februar 1990 nr. 7:</p><p class='marg'>§ 5 oppheves.</p></div>"
                 + "<div class='paragraf'><h2 class='paragrafHeader'><span class='paragrafValue'>§ 4.</span></h2>"
                 + "<p class='avsnitt'>Med virkning fra den tid straffeloven 2005 trer i kraft gjøres følgende endringer i lov 22. mai 1902 nr. 13 militær straffelov:</p>"
-                + "<p class='marg'>§ 1 oppheves.</p></div></div>";
+                + "<p class='marg'>§ 1 oppheves.</p></div>"
+                + "<div class='kapittel'><h2>Anden Del. Militære Lovbrud.</h2><p class='marg'>§ 34 oppheves.</p></div>"
+                + "<div class='kapittel'><h2>II. Straff</h2><p class='marg'>§ 35 oppheves.</p></div></div>";
         assertAmendments(AnnouncementReader.read(LawPage.read(html), "LOV-2015-06-19-65", Collections.emptyMap()),
-                "LOV-1990-02-01-7: repeal § 5", "LOV-1902-05-22-13: repeal § 1");
+                "LOV-1990-02-01-7: repeal § 5", "LOV-1902-05-22-13: repeal § 1", "LOV-1902-05-22-13: repeal § 34", "LOV-1902-05-22-13: repeal § 35");
     }
 }

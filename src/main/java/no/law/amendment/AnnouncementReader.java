@@ -81,6 +81,7 @@ public class AnnouncementReader {
             "(?iu)kap(?:ittel|itel|[.]?)\\s+(?:[0-9]+[a-zæøå]?|[ivxlc]+)[.]?\\s+.+");
     private static final Pattern SAYS_SOMETHING = pattern("(?<!\\w)(?:gjelder|gjeld|får|kommer|kjem|skal|kan|er)(?!\\w)");
     private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+\\b");
+    private static final Pattern BARE_PART_NUMBER = Pattern.compile("[IVXL]*\\.?");
 
     private static final Pattern IN_FORCE = pattern("\\b(?:tre[r]?|sett?es|tek|tar|ta)\\b.{0,60}?\\b(?:i\\s+kraft|til\\s+å\\s+gjelde?)"
             + "|\\b(?:gjelder|gjeld)\\s+(?:fra|frå|straks)");
@@ -137,6 +138,8 @@ public class AnnouncementReader {
     /** The law every part is about, unless the part names another. */
     private String onlyLaw;
     private String lawId;
+    /** In a § of the announced law that changes another law: a heading there is a heading in that law. */
+    private boolean inOwnProvision;
     private String part;
     private List<Place> context = Collections.emptyList();
     /** The §§ of the line before, also when it was not understood. */
@@ -336,6 +339,7 @@ public class AnnouncementReader {
             case OWN_PROVISION:
                 close();
                 out.newLaw = true;
+                inOwnProvision = true;
                 break;
             case PROVISION:
                 readProvision(block);
@@ -367,7 +371,10 @@ public class AnnouncementReader {
         lastNamed = new NamedProvisions();
         context = Collections.emptyList();
         listing = Listing.NONE;
-        lawId = onlyLaw;
+        inOwnProvision &= !BARE_PART_NUMBER.matcher(name).matches();
+        if (!inOwnProvision) {
+            lawId = onlyLaw;
+        }
         if (!name.isEmpty()) {
             readLawLine(name.replaceFirst("^[IVXL]+\\.?\\s+", ""));
         }
@@ -382,6 +389,7 @@ public class AnnouncementReader {
             open.blocks.add(block);
         } else {
             close();
+            inOwnProvision = false;
             out.newLaw = true;
         }
     }
