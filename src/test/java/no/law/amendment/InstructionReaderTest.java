@@ -66,6 +66,8 @@ public class InstructionReaderTest {
 
     @Test
     void letterI() {
+        assertReads("§ 78 bokstav h og ny bokstav i skal lyde:",
+                "replace § 78/bokstav h", "insert § 78/bokstav i");
         assertUnknown("§ 27 første ledd bokstav i og j skal lyde:");
         assertReads("§ 37 første ledd bokstav i skal lyde:", "replace § 37/ledd 1/bokstav i");
     }

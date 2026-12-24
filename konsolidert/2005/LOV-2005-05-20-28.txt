@@ -8,7 +8,7 @@ Endringslover: LOV-2005-12-21-131, LOV-2006-06-30-45, LOV-2007-01-26-3, LOV-2007
 
 Lov om straff (straffeloven).
 
-IKKE FULLSTENDIG: 442 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 441 endringer er ikke satt inn:
   LOV-2005-12-21-131: § 28 a sjette ledd skal lyde: (no § 28a)
   LOV-2005-12-21-131: § 29 femte ledd skal lyde: (§ 29 has no ledd 5)
   LOV-2005-12-21-131: § 33 femte ledd skal lyde: (§ 33 has no ledd 5)
@@ -51,7 +51,6 @@ IKKE FULLSTENDIG: 442 endringer er ikke satt inn:
   LOV-2011-06-24-32: I lov 20. mai 2005 nr. 28 om straff skal § 282 bokstav a og b lyde: (no § 282)
   LOV-2011-09-16-41: I lov 20. mai 2005 nr. 28 om straff § 412 nr. 50 om endringer i lov 28. juni 1957 nr. 16 om friluftslivet oppheves ny § 10 a. (no § 10a)
   LOV-2012-01-20-6: § 29 første ledd skal lyde: (an earlier change of § 29 was left out)
-  LOV-2012-01-20-6: § 78 bokstav h og ny bokstav i skal lyde: (not understood)
   LOV-2012-05-11-26: I lov 20. mai 2005 nr. 28 om straff skal § 261 første ledd lyde: (no § 261)
   LOV-2012-06-22-35: I lov 20. mai 2005 nr. 28 om straff skal innledningen i § 412 nr. 47 lyde: (1 places, no text)
   LOV-2012-06-22-49: § 142 skal lyde: (no § 142)
@@ -120,8 +119,8 @@ IKKE FULLSTENDIG: 442 endringer er ikke satt inn:
   LOV-2015-06-19-65: § 56 første ledd første punktum skal lyde: (the sentence has a list)
   LOV-2015-06-19-65: § 74 første punktum skal lyde: (an earlier change of § 74 was left out)
   LOV-2015-06-19-65: § 77 annet ledd skal lyde: (an earlier change of § 77 was left out)
-  LOV-2015-06-19-65: § 78 første ledd skal lyde: (an earlier change of § 78 was left out)
-  LOV-2015-06-19-65: § 78 tredje ledd skal lyde: (an earlier change of § 78 was left out)
+  LOV-2015-06-19-65: § 78 første ledd skal lyde: (§ 78 has no ledd 3)
+  LOV-2015-06-19-65: § 78 tredje ledd skal lyde: (§ 78 has no ledd 3)
   LOV-2015-06-19-65: § 87 innledningen skal lyde: (§ 87 has 0 lists)
   LOV-2015-06-19-65: § 99 annet til femte ledd skal lyde: (§ 99 has no ledd 3)
   LOV-2015-06-19-65: § 99 annet til femte ledd skal lyde: (§ 99 has no ledd 3)
@@ -1013,8 +1012,9 @@ Ved straffutmålingen skal det i formildende retning især tas i betraktning at:
   e) det har gått lang tid siden lovbruddet, eller saksbehandlingen har tatt lengre tid enn rimelig ut fra lovbruddets art, uten at lovbryteren kan lastes for dette,
   f) lovbryteren har avgitt en uforbeholden tilståelse, eller i vesentlig grad bidratt til oppklaring av andre lovbrudd,
   g) lovbryteren selv er hardt rammet av lovbruddet, eller straffreaksjonen vil bli en sterk belastning på grunn av høy alder, sykdom eller andre omstendigheter,
-  h) det er gode utsikter til rehabilitering.
-[usikker: LOV-2012-01-20-6, LOV-2015-06-19-65, LOV-2019-06-21-48, LOV-2023-12-20-110]
+  h) det er gode utsikter til rehabilitering,
+  i) lovbryteren var under 18 år på handlingstidspunktet.
+[usikker: LOV-2015-06-19-65, LOV-2019-06-21-48, LOV-2023-12-20-110]
 
 § 79. Fastsetting av straff ut over lengstestraffen (flere lovbrudd, gjentakelse, organisert kriminalitet)
 Foreligger en eller flere av situasjonene i bokstav a til c, kan fengselsstraffen forhøyes inntil det dobbelte, men ikke i noe tilfelle med mer enn 6 år og aldri ut over 21 år, og for personer som var under 18 år på handlingstidspunktet, ikke ut over 15 år:
