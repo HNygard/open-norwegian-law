@@ -52,8 +52,8 @@ final class Token {
         STREKPUNKT("strekpunkt(?:et)?" + END),
         OPEN("(?:gjøres|gjerast|(?:blir|vert)\\s+(?:det\\s+)?gjort)"
                 + "\\s+(?:følgende|følgjande|disse|desse|denne)\\s+endring\\w*"),
-        RENUMBER("(?:blir|vert)(?=\\s+(?:henholdsvis|ny|nye|nytt|til|§+|kap\\w*|nr|bokstav|" + ANY_ORDINAL + ")" + END + ")"),
-        RESPECTIVELY("henholdsvis" + END),
+        RENUMBER("(?:blir|vert)(?=\\s+(?:henholdsvis|hhv|ny|nye|nytt|til|§+|kap\\w*|nr|bokstav|" + ANY_ORDINAL + ")" + END + ")"),
+        RESPECTIVELY("(?:hen?holdsvis|hhv\\.?)" + END),
         REPEAL("(?:(?:blir|vert|er)\\s+)?(?:oppheves|opph[ae]v(?:a|et|ast|es|de)|utgår|går\\s+ut|sløyfes|strykes|slettes)" + END),
         TEXT("(?:(?:skal|som|å)\\s+(?:(?:nå|no|heretter|herefter|for\\s+framtida)\\s+)?)?(?:lyde|lyda|lyder)"
                 + "(?:\\s+(?:slik|som\\s+følger|som\\s+følgjer))?" + END + "|:"),
