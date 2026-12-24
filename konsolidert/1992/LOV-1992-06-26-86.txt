@@ -8,7 +8,7 @@ Endringslover: LOV-1992-07-17-99, LOV-1992-11-27-110, LOV-1993-01-08-20, LOV-199
 
 Lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse (tvangsfullbyrdelsesloven)
 
-IKKE FULLSTENDIG: 70 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 71 endringer er ikke satt inn:
   LOV-1992-07-17-99: 4) I lov av 26. juni 1992 nr. 86 om tvangsfullbyrdelse og midlertidig sikring (tvangsfullbyrdelsesloven), § 16-3 nr. 98 oppheves endringen i lov av 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 4 første ledd. (not understood)
   LOV-1992-11-27-110: § 5-2 annet ledd nytt femte punktum skal lyde: (§ 5-2 has text between its ledd)
   LOV-1992-11-27-110: § 5-2 annet ledd nåværende femte punktum blir nytt sjette punktum. (§ 5-2 has text between its ledd)
@@ -31,6 +31,7 @@ IKKE FULLSTENDIG: 70 endringer er ikke satt inn:
   LOV-2005-06-17-89: § 7-3 annet ledd annet punktum skal lyde: (an earlier change of § 7-3 was left out)
   LOV-2005-06-17-89: Kapittel 7 avsnitt III overskrifta skal lyde: (a heading of avsnitt)
   LOV-2005-06-17-89: Ny § 7-29 skal lyde: (there is a § 7-29 already)
+  LOV-2005-06-17-90: § 3-4, § 3-5 og § 3-7 annet ledd oppheves. Nåværende §§ 3-6 og 3-7 blir nye §§ 3-4 og 3-5. Nåværende § 3-7 tredje ledd blir nytt § 3-5 annet ledd. (another change of § 3-7 was left out)
   LOV-2005-06-17-90: § 3-4, § 3-5 og § 3-7 annet ledd oppheves. Nåværende §§ 3-6 og 3-7 blir nye §§ 3-4 og 3-5. Nåværende § 3-7 tredje ledd blir nytt § 3-5 annet ledd. (moves to another place)
   LOV-2005-06-17-90: Lovens tittel skal lyde: (more text than the heading)
   LOV-2005-06-17-90: § 1-2 første ledd annet punktum oppheves. I annet ledd fjernes ordene «eller sikres etter kapittel 14». (not understood)
@@ -386,6 +387,7 @@ Er sikkerhetens størrelse ikke fastsatt ved rettslig beslutning eller ved overe
 
 § 3-5. Bortfall av stilt sikkerhet
 Dersom saksøkeren i en sak om tvangsfullbyrdelse hvor tvangsgrunnlaget er gitt foregrepet tvangskraft har stilt sikkerhet for mulig erstatning til saksøkte, kan sikkerheten kreves frigitt når tvangsgrunnlaget er blitt rettskraftig, eller når det er gått mer enn tre måneder etter at saksøkte fikk underretning om at tvangsgrunnlaget er endret eller opphevet uten at søksmål om erstatning er reist.
+Dersom saksøkeren i en sak om midlertidig sikring har stilt sikkerhet for mulig erstatning til saksøkte, kan sikkerheten på begjæring kreves frigitt når det er gått mer enn tre måneder etter at saksøkte fikk underretning om at sikringen er falt bort eller opphevet uten at søksmål om erstatning er reist.
 Dersom en saksøkt har stilt sikkerhet for å avverge tvangsfullbyrdelse eller midlertidig sikring, kan sikkerheten kreves tilbake når det krav som sikkerheten er stilt for, er falt bort eller når det er fastslått at kravet ikke er til.
 [usikker: LOV-2005-06-17-90, LOV-2007-01-26-3]
 

@@ -8,7 +8,7 @@ Endringslover: LOV-1997-02-28-20, LOV-1997-06-06-35, LOV-1997-06-06-36, LOV-1997
 
 Lov om folketrygd (folketrygdloven).
 
-IKKE FULLSTENDIG: 973 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 975 endringer er ikke satt inn:
   LOV-1997-02-28-20: § 15-8 Refusjon i underholdsbidrag blir ny § 15-10 Refusjon i underholdsbidrag. (not understood)
   LOV-1997-02-28-20: § 15-10 Fødselsstønad til enslig mor oppheves. (not understood)
   LOV-1997-06-06-35: Lov om Oppgaveregisteret. (listed as changed, but no change was read)
@@ -303,10 +303,12 @@ IKKE FULLSTENDIG: 973 endringer er ikke satt inn:
   LOV-2009-12-18-133: § 19-4 andre og tredje ledd oppheves. (§ 19-4 has no ledd 2)
   LOV-2009-12-18-133: § 19-4 andre og tredje ledd oppheves. (§ 19-4 has no ledd 2)
   LOV-2009-12-18-133: § 21-4 c femte ledd skal lyde: (an earlier change of § 21-4c was left out)
-  LOV-2009-12-18-137: § 21-11a tredje ledd skal lyde: (a move in § 21-11a was not understood)
-  LOV-2009-12-18-137: § 21-11a nytt fjerde ledd skal lyde: (a move in § 21-11a was not understood)
-  LOV-2009-12-18-137: § 21-11a nytt femte ledd skal lyde: (a move in § 21-11a was not understood)
-  LOV-2009-12-18-137: Nåværende fjerde, femte og sjette ledd blir henholdsvis femte, sjette og sjuende ledd. (not understood)
+  LOV-2009-12-18-137: § 21-11a tredje ledd skal lyde: (ledd 4 became 6, not 5)
+  LOV-2009-12-18-137: § 21-11a nytt fjerde ledd skal lyde: (ledd 4 became 6, not 5)
+  LOV-2009-12-18-137: Nåværende fjerde, femte og sjette ledd blir henholdsvis femte, sjette og sjuende ledd. (ledd 4 became 6, not 5)
+  LOV-2009-12-18-137: Nåværende fjerde, femte og sjette ledd blir henholdsvis femte, sjette og sjuende ledd. (ledd 4 became 6, not 5)
+  LOV-2009-12-18-137: Nåværende fjerde, femte og sjette ledd blir henholdsvis femte, sjette og sjuende ledd. (ledd 4 became 6, not 5)
+  LOV-2009-12-18-137: § 21-11a nytt femte ledd skal lyde: (ledd 4 became 6, not 5)
   LOV-2010-04-09-11: § 9-11 nytt fjerde ledd skal lyde: (an earlier change of § 9-11 was left out)
   LOV-2010-06-04-17: § 3-30 tredje ledd første punktum skal lyde: (an earlier change of § 3-30 was left out)
   LOV-2010-06-04-17: § 20-8 tredje ledd skal lyde: (no § 20-8)
