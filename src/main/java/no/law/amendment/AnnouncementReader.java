@@ -54,6 +54,9 @@ public class AnnouncementReader {
                     + "|blir\\s+følgjande\\s+endringar\\s+gjorde"
                     + "|blir\\s+desse\\s+endringane\\s+gjort"
                     + "|(?:endres|endrast|(?:blir|vert)\\s+endr[ae])\\s+(?:slik|som\\s+følg\\w+))\\s*:?\\s*$");
+    /** "... gjøres følgende endringer i" and then the law */
+    private static final Pattern OPENING_BEFORE_LAW = pattern("(?:følgende|følgjande|følgande|disse|desse|denne|slike?)\\s+endring\\w*\\s+"
+            + "(?:(?:blir\\s+|vert\\s+)?gjort\\s+)?i\\s+(?=lov\\s)");
     private static final Pattern LISTS_PROVISIONS = pattern("lyd[ea]|føresegn|bestemmelse|paragraf");
     private static final Pattern REPEALED = pattern("(?<!\\w)(?:oppheves|opphevast|opph[ae]ves|(?:blir|vert|er)\\s+(?:\\w+\\s+)?opphev[ae]t?)(?!\\w)");
     private static final Pattern NOT_THE_LAW_ITSELF = pattern("(?:endring\\w*|tillegg|opphevelse\\w*|oppheving\\w*|gjennomføring\\w*)\\s+(?:i|av|til)\\s+$"
@@ -78,6 +81,7 @@ public class AnnouncementReader {
             "(?iu)kap(?:ittel|itel|[.]?)\\s+(?:[0-9]+[a-zæøå]?|[ivxlc]+)[.]?\\s+.+");
     private static final Pattern SAYS_SOMETHING = pattern("(?<!\\w)(?:gjelder|gjeld|får|kommer|kjem|skal|kan|er)(?!\\w)");
     private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+\\b");
+    private static final Pattern ENDS_OWN_PROVISION = Pattern.compile("[IVXL]*\\.?|(?i:rettelser?)\\b.*");
 
     private static final Pattern IN_FORCE = pattern("\\b(?:tre[r]?|sett?es|tek|tar|ta)\\b.{0,60}?\\b(?:i\\s+kraft|til\\s+å\\s+gjelde?)"
             + "|\\b(?:gjelder|gjeld)\\s+(?:fra|frå|straks)");
@@ -134,6 +138,8 @@ public class AnnouncementReader {
     /** The law every part is about, unless the part names another. */
     private String onlyLaw;
     private String lawId;
+    /** In a § of the announced law that changes another law: a heading there is a heading in that law. */
+    private boolean inOwnProvision;
     private String part;
     private List<Place> context = Collections.emptyList();
     /** The §§ of the line before, also when it was not understood. */
@@ -182,6 +188,9 @@ public class AnnouncementReader {
     private static boolean changesLaw(String text) {
         String line = oneLine(text);
         line = line.length() > 500 ? line.substring(0, 500) : line;
+        if (OPENING_BEFORE_LAW.matcher(line).find()) {
+            return true;
+        }
         Matcher law = findLaw(line);
         return law != null && law.start() < 60
                 && (OPENING.matcher(line).find() || text.length() < 500 && LIKE_INSTRUCTION.matcher(line).find());
@@ -330,6 +339,7 @@ public class AnnouncementReader {
             case OWN_PROVISION:
                 close();
                 out.newLaw = true;
+                inOwnProvision = true;
                 break;
             case PROVISION:
                 readProvision(block);
@@ -361,7 +371,10 @@ public class AnnouncementReader {
         lastNamed = new NamedProvisions();
         context = Collections.emptyList();
         listing = Listing.NONE;
-        lawId = onlyLaw;
+        inOwnProvision &= !ENDS_OWN_PROVISION.matcher(name).matches();
+        if (!inOwnProvision) {
+            lawId = onlyLaw;
+        }
         if (!name.isEmpty()) {
             readLawLine(name.replaceFirst("^[IVXL]+\\.?\\s+", ""));
         }
@@ -376,6 +389,7 @@ public class AnnouncementReader {
             open.blocks.add(block);
         } else {
             close();
+            inOwnProvision = false;
             out.newLaw = true;
         }
     }
@@ -495,6 +509,9 @@ public class AnnouncementReader {
     /** A line that says which law, maybe with the instruction in it. */
     private boolean readLawLine(String text) {
         String bare = withoutNumber(text);
+        if (readOpeningBeforeLaw(bare)) {
+            return true;
+        }
         Matcher law = findLaw(bare);
         String name = null;
         if (law == null || law.start() > 60) {
@@ -528,6 +545,26 @@ public class AnnouncementReader {
         context = Collections.emptyList();
         if (!operations.isEmpty()) {
             start(text, operations, false, null);
+        }
+        return true;
+    }
+
+    /** "Fra samme tid gjøres følgende endringer i lov 22. mai 1902 nr. 13 militær straffelov:", maybe with the place in it. */
+    private boolean readOpeningBeforeLaw(String text) {
+        Matcher opening = OPENING_BEFORE_LAW.matcher(text);
+        Matcher law = opening.find() ? startsWithLaw(text.substring(opening.end())) : null;
+        if (law == null) {
+            return false;
+        }
+        String rest = text.substring(opening.end() + law.end());
+        int place = rest.indexOf('§');
+        if (place < 0 && !rest.matches(".*[.:]")) {
+            return false;
+        }
+        changeLaw(LawIds.id(law));
+        if (place >= 0) {
+            List<Operation> operations = operations(rest.substring(place), context);
+            start(text, operations, false, operations.isEmpty() ? "not understood" : null);
         }
         return true;
     }

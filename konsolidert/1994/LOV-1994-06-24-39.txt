@@ -8,7 +8,7 @@ Endringslover: LOV-1995-03-17-13, LOV-1995-04-07-15, LOV-1995-06-23-34, LOV-1995
 
 Lov om sjøfarten (sjøloven).
 
-IKKE FULLSTENDIG: 113 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 115 endringer er ikke satt inn:
   LOV-1995-03-17-13: Kapittel 10 skal lyde: (the text of chapter 10 has no §§)
   LOV-1995-12-08-65: § 1 fyrste ledd skal lyde: (1 places, 2 texts)
   LOV-1995-12-08-65: § 4 fyrste ledd skal lyde: (1 places, 2 texts)
@@ -54,6 +54,7 @@ IKKE FULLSTENDIG: 113 endringer er ikke satt inn:
   LOV-2007-01-26-3: § 481 første ledd første punktum skal lyde: (an earlier change of § 481 was left out)
   LOV-2007-01-26-3: § 481 annet ledd første punktum skal lyde: (an earlier change of § 481 was left out)
   LOV-2007-01-26-3: § 481 tredje ledd skal lyde: (an earlier change of § 481 was left out)
+  LOV-2007-02-16-9: § 475 fjerde ledd første punktum skal lyde: (an earlier change of § 475 was left out)
   LOV-2007-02-16-9: Overskriften i kapittel 18 skal lyde: (1 places, no text)
   LOV-2007-12-21-128: Første og annet ledd skal lyde: (an earlier change of § 191 was left out)
   LOV-2007-12-21-128: Første og annet ledd skal lyde: (an earlier change of § 191 was left out)
@@ -107,6 +108,7 @@ IKKE FULLSTENDIG: 113 endringer er ikke satt inn:
   LOV-2015-05-12-30: § 175 nr. 1 til 3 skal lyde: (3 places, 7 texts)
   LOV-2015-06-19-65: § 143 tredje ledd annet punktum oppheves. (no § 143)
   LOV-2015-06-19-65: § 144 tredje ledd annet punktum oppheves. (no § 144)
+  LOV-2015-06-19-65: Ny § 506 skal lyde: (there is a § 506 already)
   LOV-2015-06-19-65: Nytt avsnitt II i kapittel 20 skal lyde: (not understood)
   LOV-2016-05-27-16: § 418 a skal lyde: (no § 418a)
   LOV-2016-05-27-16: Noverande § 418 a vert ny § 418 d. (no § 418a)
@@ -1984,7 +1986,7 @@ Undersøkelsene skjer gjennom avhør av skipsføreren og de av mannskapet som an
 § 475. Meldeplikt
 Skipsføreren eller rederiet skal straks gi den myndighet Kongen bestemmer melding om sjøulykke.
 Meldeplikt etter første ledd har også enhver som blir vitne til en sjøulykke, eller som blir oppmerksom på vrakrester eller andre forhold som gir grunn til å frykte at det har inntruffet sjøulykke, dersom vedkommende ikke etter forholdene har grunn til å anta at slik melding er unødvendig.
-[usikker: LOV-2005-01-07-2]
+[usikker: LOV-2005-01-07-2, LOV-2007-02-16-9]
 
 § 476. Iverksetting av undersøkelse
 Når undersøkelsesmyndigheten har mottatt melding om en sjøulykke, skal den straks avgjøre om den skal foreta undersøkelser av ulykken, og skal i så fall iverksette undersøkelsene så snart som mulig og senest innen to måneder etter at ulykken fant sted. Undersøkelsen skal bringes til avslutning uten ugrunnet opphold. Undersøkelsesmyndigheten avgjør selv omfanget av undersøkelsen og hvordan den skal gjennomføres.
@@ -2076,7 +2078,7 @@ Skjønnsmedlemmene gis så vidt mulig en dags varsel.
 I særlige tilfelle kan lederen unnlate å delta i skjønnet og overlate til skjønnsmedlemmene å holde det alene med påfølgende avhjemling i rettsmøte.
 
 § 489. Berammelse og varsling
-Skjønnet holdes snarest mulig etter at begjæringen er mottatt. Skjønnsretten varsler saksøkeren og skipsføreren og så vidt mulig rederen samt befraktere, lasteiere, assurandører og andre interesserte om berammelsen. Er det skjellig grunn til mistanke om at reglene om sjødyktighet eller sikkerhet til sjøs er overtrådt, skal også vedkommende sjøfartsinspektør og politimester varsles. Skjønnet kan holdes selv om noen som er eller skulle ha vært varslet, ikke møter.
+Skjønnet holdes snarest mulig etter at begjæringen er mottatt. Skjønnsretten varsler saksøkeren og skipsføreren og så vidt mulig rederen samt befraktere, lasteiere, assurandører og andre interesserte om berammelsen. Er det skjellig grunn til mistanke om at reglene om skipssikkerhet eller sikkerhet til sjøs er overtrådt, skal også vedkommende politimester varsles. Skjønnet kan holdes selv om noen som er eller skulle ha vært varslet, ikke møter.
 Retten sørger for at vitnene blir innkalt på den måte den finner mest hensiktsmessig. Vitner som hører til skipets mannskap, kan alltid innkalles gjennom skipsføreren.
 
 § 490. Avhør, dokumentasjon, gransking
@@ -2148,6 +2150,7 @@ Med bøter eller fengsel inntil 3 år straffes en skipsfører eller vakthavende 
 Med bøter eller fengsel inntil 6 måneder straffes den som forsettlig eller grovt uaktsomt overtrer plikten i §§ 186 eller 197 eller forskrifter gitt i medhold av bestemmelsene, om å ha forsikring eller annen sikkerhet samt gyldige sertifikater.
 Med bøter eller fengsel inntil 3 måneder straffes den som unnlater å oppfylle meldeplikten i § 475 første ledd eller forskrifter gitt i medhold av bestemmelsen. På samme måte straffes den som på vesentlig måte unnlater å fremlegge dokumentasjon i samsvar med § 477 annet ledd, eller å etterkomme krav fra undersøkelsesmyndigheten etter § 479 første ledd, eller som fjerner gjenstander i strid med § 478.
 Ved vurderingen av om en overtredelse av første ledd er vesentlig, skal det særlig legges vekt på overtredelsens omfang og virkninger og graden av utvist skyld.
+[usikker: LOV-2015-06-19-65]
 
 Kapittel 21. Flyttbare plattformer m v
 
