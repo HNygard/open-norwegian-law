@@ -53,4 +53,12 @@ public class LawPageTest {
         assertEquals(Arrays.asList("Se nr. 5 og jf. § 3 bokstav a.", "Kongen gir forskrift 13. mai mv. (loven).", "I 2020.", "Slutt"),
                 Sentences.split("Se nr. 5 og jf. § 3 bokstav a. Kongen gir forskrift 13. mai mv. (loven). I 2020. Slutt"));
     }
+
+    @Test
+    void separateMarkedTitleBeforeFirstLedd() {
+        Provision p = law(provision("<span class=' paragrafTittel '><em>Lønnsopplysninger mv.</em></span>"
+                + "<p class='morTag_a avsnitt'>Den som selv eller gjennom andre</p>")).provision("5");
+        assertEquals("Lønnsopplysninger mv.", p.title);
+        assertEquals(1, p.ledd.size());
+    }
 }

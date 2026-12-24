@@ -354,8 +354,17 @@ public class LawPage {
         } else { // "§ 1. Med skytevåpen forstås ...": the number is in the text itself
             Node name = div.walk().stream().filter(n -> n.has("paragrafValue")).findFirst().orElse(null);
             if (name != null) {
-                children.add(new Node(Node.PROVISION_HEADER, null,
-                        Collections.singletonList(new Node(Node.PROVISION_NAME, null, name.children))));
+                List<Object> parts = new ArrayList<>();
+                parts.add(new Node(Node.PROVISION_NAME, null, name.children));
+                int next = div.children.indexOf(name) + 1;
+                if (next > 0 && next < div.children.size() && div.children.get(next) instanceof Node) {
+                    Node title = (Node) div.children.get(next);
+                    if (title.has("paragrafTittel")) {
+                        parts.add(new Node(Node.PROVISION_TITLE, null, inline(title.children)));
+                        div.children.remove(next);
+                    }
+                }
+                children.add(new Node(Node.PROVISION_HEADER, null, parts));
                 name.children.clear();
             }
         }

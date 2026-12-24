@@ -8,7 +8,7 @@ Endringslover: LOV-1992-07-17-99, LOV-1992-11-27-110, LOV-1993-01-08-20, LOV-199
 
 Lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse (tvangsfullbyrdelsesloven)
 
-IKKE FULLSTENDIG: 77 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 76 endringer er ikke satt inn:
   LOV-1992-07-17-99: Lov om frivillig og tvungen gjeldsordning for privatpersoner (gjeldsordningsloven). (listed as changed, but no change was read)
   LOV-1992-11-27-110: § 5-2 annet ledd nytt femte punktum skal lyde: (§ 5-2 has text between its ledd)
   LOV-1992-11-27-110: § 5-2 annet ledd nåværende femte punktum blir nytt sjette punktum. (§ 5-2 has text between its ledd)
@@ -33,7 +33,6 @@ IKKE FULLSTENDIG: 77 endringer er ikke satt inn:
   LOV-2000-04-28-34: § 13-2 andre leddet bokstav a skal lyde: (§ 13-2 has text between its ledd)
   LOV-2000-04-28-34: § 13-2 tredje leddet bokstav a skal lyde: (§ 13-2 has text between its ledd)
   LOV-2001-05-04-16: § 13-2 tredje ledd bokstav a skal lyde: (§ 13-2 has text between its ledd)
-  LOV-2001-06-01-28: § 8-1 annet ledd skal lyde: (§ 8-1 has text between its ledd)
   LOV-2001-06-01-28: § 11-18 annet ledd skal lyde: (ledd 2 became 5, not 3)
   LOV-2001-06-01-28: Nåværende annet og tredje ledd blir tredje og fjerde ledd og skal lyde: (ledd 2 became 5, not 3)
   LOV-2001-06-01-28: Nåværende annet og tredje ledd blir tredje og fjerde ledd og skal lyde: (ledd 2 became 5, not 3)
@@ -785,11 +784,9 @@ Kapittel 8 Tvangsdekning i løsøre
 
 I Begjæring om tvangssalg
 
-§ 8-1
-Innledning.
+§ 8-1. Innledning.
 Den som har panterett i løsøre som ikke er realregistrert, eller i en ideell del av slikt løsøre, kan begjære tvangssalg av pantet etter dette kapitlet når det foreligger tvangskraftig tvangsgrunnlag. For løsøre beheftet med salgspant kan tvangsdekning også skje ved tilbakelevering etter kapittel 9. Tvangsdekning på grunnlag av salgspant i forbrukerkjøp kan bare skje etter kapittel 9.
-Den som har pant i driftstilbehør som nevnt i panteloven § 3-4 eller i lagrede reservedeler som omfattes av rettigheter i luftfartøy, kan begjære særskilt tvangssalg av tilbehøret eller deler av det etter dette kapitlet. Salg kan bare begjæres når saksøkeren har tvangskraftig grunnlag for sitt krav og dessuten minst to uker før begjæringen har varslet samtlige kjente rettighetshavere i tilbehøret om at salg vil bli krevet dersom ikke kravet oppfylles eller utløsning finner sted. § 4-18 annet til fjerde ledd gjelder tilsvarende.
-[usikker: LOV-2001-06-01-28]
+Den som har pant i lagrede reservedeler som omfattes av rettigheter i luftfartøy, kan begjære særskilt tvangssalg av reservedelene eller deler av dem etter dette kapitlet. Salg kan bare begjæres når saksøkeren har tvangskraftig grunnlag for sitt krav og dessuten minst to uker før begjæringen har varslet samtlige kjente rettighetshavere i reservedelene om at salg vil bli krevet dersom ikke kravet oppfylles eller utløsning finner sted. § 4-18 annet til fjerde ledd gjelder tilsvarende.
 
 § 8-2. Tvangsgrunnlag
 Grunnlag for tvangssalg etter dette kapitlet er foruten de alminnelige tvangsgrunnlag:
