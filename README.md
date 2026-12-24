@@ -69,7 +69,6 @@ changed; a missed run is picked up by the next. A full run takes about 4 minutes
 Each law file starts with a header: "Egen konsolidering fra Norsk Lovtidend, ikke offisiell", the law id, when
 it was announced, the latest change applied, and which amending laws were put in. Then the law text, with
 `IKKE FULLSTENDIG` and the reasons for changes left out first, and `[usikker: ...]` on the §§ they concern.
-`mvn compile` is enough; `mvn package` stops on four old tests (see "Kjente hull" below).
 
 # Heroku
 
@@ -108,10 +107,6 @@ Hull:
   fant, er satt inn.
 - Ikke håndtert: rettelser, Kongens senere vedtak om ikrafttredelse (endringen står med `Kongen`, uten dato), og
   tekst som flyttes mellom paragrafer.
-- Fire gamle tester feiler på master, fra før konsolideringen: `NorwegianLawTextName_to_LawIdTest.lawName` og
-  `.lawDate`, `NorwegianText_to_LawReferenceTest.refTest` og `LawReferenceFinderTest.lovReferanse`. Oppslag på
-  «offentleglova» gir loven fra 1970 (LOV-1970-06-19-69), ikke LOV-2006-05-19-16. Kortnavnet i
-  `laws/2006/2006-05-19-16.json` ble endret til «offentleglova, offl», og `Law` bruker navnet helt, uten å dele på komma.
 - Lovene under «Aktuelle lover for ajourføring først»:
 
 | Lov | Satt inn | Utelatt |

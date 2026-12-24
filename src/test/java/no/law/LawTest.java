@@ -10,6 +10,11 @@ import java.util.Collections;
 import java.util.List;
 
 public class LawTest {
+    @Test
+    void offentleglovaAliases() {
+        Law law = LawRepository.getLaw("LOV-2006-05-19-16");
+        Assertions.assertTrue(law.getPossibleNamesForLaw().containsAll(Arrays.asList("offentleglova", "offl", "offentleglova, offl")));
+    }
 
     @Test
     public void toStringTest() {
