@@ -76,8 +76,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 |---|---:|---|
 | an earlier change of § X was left out | 3549 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | no § X | 1974 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1982-12-17-86 |
-| not understood | 1181 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
-| listed as changed, but no change was read | 741 | LOV-1982-03-26-3, LOV-1982-05-21-25, LOV-1982-05-21-29 |
+| not understood | 1182 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
+| listed as changed, but no change was read | 740 | LOV-1982-03-26-3, LOV-1982-05-21-25, LOV-1982-05-21-29 |
 | § X has no ledd N | 504 | LOV-1982-12-17-86, LOV-1984-06-08-58, LOV-1984-06-08-59 |
 | ledd N became M, not K | 395 | LOV-1982-11-19-66, LOV-1984-06-08-58, LOV-1985-05-24-28 |
 | N places, M texts | 207 | LOV-1982-11-19-66, LOV-1982-11-19-68, LOV-1982-12-17-86 |
@@ -159,7 +159,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 |---|---:|---|
 | Omnummerering eller flytting | 204 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-51 |
 | Paragraf | 153 | LOV-1982-11-19-66, LOV-1985-03-22-11, LOV-1985-05-24-28 |
-| Oppheving | 138 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-55 |
+| Oppheving | 139 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-55 |
 | Endringsinnledning | 114 | LOV-1982-12-17-86, LOV-1984-06-08-58, LOV-1985-06-14-77 |
 | Ledd | 108 | LOV-1982-11-19-66, LOV-1984-06-08-55, LOV-1984-06-08-58 |
 | Overskrift eller tittel | 106 | LOV-1982-05-21-25, LOV-1984-06-08-51, LOV-1988-06-10-40 |
@@ -178,7 +178,7 @@ Mønster i kunngjøringen, ikke en tolket endring.
 |---|---:|---|
 | Endringsinnledning | 197 | LOV-1982-11-19-66, LOV-1982-11-19-68, LOV-1982-12-17-86 |
 | Ledd | 109 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
-| Paragraf | 78 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
+| Paragraf | 77 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
 | Felles ordbytte | 68 | LOV-1984-06-08-58, LOV-1984-06-08-59, LOV-1987-06-12-56 |
 | Bokstav | 64 | LOV-1985-06-14-62, LOV-1985-06-21-78, LOV-1985-06-21-83 |
 | Punktum | 64 | LOV-1984-06-08-58, LOV-1985-06-07-51, LOV-1985-06-14-77 |

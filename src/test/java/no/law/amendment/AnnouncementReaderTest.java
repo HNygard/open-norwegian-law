@@ -376,4 +376,17 @@ public class AnnouncementReaderTest {
                 "! § 12 andre ledd andre punktum skal lyde:", "Videre skal"),
                 "LOV-1999-07-02-64: replace § 12/ledd 2/punktum 2");
     }
+
+    @Test
+    void repealOfAnAmendmentEndsPreviousProvision() {
+        String next = "4) I lov av 26. juni 1992 nr. 86 om tvangsfullbyrdelse og midlertidig sikring "
+                + "(tvangsfullbyrdelsesloven), § 16-3 nr. 98 oppheves endringen i lov av 10. februar 1967 "
+                + "om behandlingsmåten i forvaltningssaker (forvaltningsloven) § 4 første ledd.";
+        Announcement a = read("LOV-1992-07-17-99", Pages.TEST_LAW, "! I kapittel 9 skal ny § 27 b lyde:",
+                "For klage til namsretten i saker etter gjeldsordningsloven betales rettsgebyret.",
+                "For salg etter tvangsfullbyrdelseslovens regler i henhold til gjeldsordningsloven § 4-6 betales ikke gebyr.",
+                "! " + next);
+        assertEquals(2, a.amendments.get(0).provision.ledd.size());
+        assertUnknown(a, "LOV-1992-06-26-86: " + next + " (not understood)");
+    }
 }
