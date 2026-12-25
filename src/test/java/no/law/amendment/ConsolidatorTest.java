@@ -832,6 +832,26 @@ public class ConsolidatorTest {
         assertNotApplied(change(twoChapters(), "! Nytt kapittel 3 skal lyde:", "! Kapittel 3. Ansvar", "! § 10. Ansvaret", "! § 9. Klage", "Tre."), "§ 10 has no text");
     }
 
+    /** Folketrygdloven § 14-16: LOV-2006-06-16-21 still changes the old §, as the chapter from LOV-2006-04-21-10 is not in force yet. */
+    @Test
+    void changeOfTheTextFromBeforeTheNewOne() {
+        String old = "Adopsjonspenger kan ytes gradert dersom begge foreldrene arbeider deltid gjennom stønadsperioden";
+        StructuredLaw law = law(new Chapter("Kapittel 1. Stønad", 1), provision("§ 5", null, new Unit(old + "."), new Unit("Andre.")));
+        for (String[] whole : new String[][]{{"! § 5 skal lyde:"}, {"! Kapittel 1 skal lyde:", "! Kapittel 1. Stønad"}}) {
+            List<String> first = new ArrayList<>(Arrays.asList(whole));
+            first.add(0, Pages.TEST_LAW);
+            first.addAll(Arrays.asList("§ 5 Fem", "Foreldrepenger følger arbeidstakerens uttak.", "To."));
+            Announcement written = read("LOV-2010-12-10-72", first.toArray(new String[0]));
+            Consolidated result = Consolidator.consolidate(law.copy(), Arrays.asList(written,
+                    read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 5 første ledd skal lyde:", old + " samlet.", "! § 5 annet ledd skal lyde:", "Ny to.")), null);
+            assertNotApplied(result, "it changes the text § 5 had before it was written anew", "another change of § 5 was left out");
+            assertLedd(result, "§ 5", "Foreldrepenger følger arbeidstakerens uttak.", "To.");
+            assertNotApplied(Consolidator.consolidate(law.copy(), Arrays.asList(written,
+                    read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 5 første ledd skal lyde:", old + " samlet.", "! Nåværende første og annet ledd blir annet og tredje ledd.")), null));
+            assertNotApplied(Consolidator.consolidate(law.copy(), Arrays.asList(written, read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 5 første ledd skal lyde:", "Adopsjonspenger kan ytes.")), null));
+        }
+    }
+
     @Test
     void insertChapterAndRenumber() {
         Consolidated result = change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Nytt", "§ 5 Fem", "Fem.",

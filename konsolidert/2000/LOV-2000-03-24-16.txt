@@ -8,14 +8,13 @@ Endringslover: LOV-2000-12-15-97, LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-200
 
 Lov om foretakspensjon.
 
-IKKE FULLSTENDIG: 68 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 62 endringer er ikke satt inn:
   LOV-2000-12-21-107: § 1-2 første ledd ny bokstav i til l skal lyde: (§ 1-2 has text between its ledd)
   LOV-2000-12-21-107: § 1-2 første ledd ny bokstav i til l skal lyde: (§ 1-2 has text between its ledd)
   LOV-2000-12-21-107: § 1-2 første ledd ny bokstav i til l skal lyde: (§ 1-2 has text between its ledd)
   LOV-2000-12-21-107: § 1-2 første ledd ny bokstav i til l skal lyde: (§ 1-2 has text between its ledd)
   LOV-2000-12-21-107: Nåværende § 4-3 blir § 4-2 og skal lyde: (the §§ change places)
   LOV-2000-12-21-107: Nåværende § 4-2 blir § 4-3. (the §§ change places)
-  LOV-2000-12-21-107: Kapittel 11 skal lyde: (text before the first § of the chapter)
   LOV-2000-12-21-107: Kapittel 4 ny nr. II skal omfatte §§ 4-3 til 4-5 og skal lyde: (not understood)
   LOV-2000-12-21-107: Nåværende kapittel 4 nr. II, III og IV blir kapittel 4 nr. III, IV og V. (not understood)
   LOV-2000-12-21-107: Kapittel 5 nr. II skal omfatte §§ 5-3 til 5-7 og skal lyde: (not understood)
@@ -25,8 +24,6 @@ IKKE FULLSTENDIG: 68 endringer er ikke satt inn:
   LOV-2000-12-21-107: Kapittel 9 nytt nr. I skal omfatte §§ 9-2 til 9-5 og skal lyde: (not understood)
   LOV-2000-12-21-107: Kapittel 9 nytt nr. II skal omfatte §§ 9-6 til 9-8 og skal lyde: (not understood)
   LOV-2001-06-15-40: § 4-2 annet ledd tredje punktum skal lyde: (an earlier change of § 4-2 was left out)
-  LOV-2001-06-15-40: § 11-1 første og annet ledd skal lyde: (an earlier change of § 11-1 was left out)
-  LOV-2001-06-15-40: § 11-1 første og annet ledd skal lyde: (an earlier change of § 11-1 was left out)
   LOV-2001-06-15-41: Kapittel 2 avsnitt II skal lyde: (a change of a whole avsnitt)
   LOV-2001-06-15-41: Kapittel 2 avsnitt I skal omfatte §§ 2-1 til 2-8. Avsnittets tittel skal lyde: (not understood)
   LOV-2001-06-15-41: Ny tittel i § 15-5 skal lyde: (not understood)
@@ -34,7 +31,6 @@ IKKE FULLSTENDIG: 68 endringer er ikke satt inn:
   LOV-2001-12-21-117: Nåværende annet punktum blir nytt tredje punktum. (an earlier change of § 2-5 was left out)
   LOV-2001-12-21-117: § 2-8 annet ledd nytt annet og tredje punktum skal lyde: (an earlier change of § 2-8 was left out)
   LOV-2001-12-21-117: § 2-8 annet ledd nytt annet og tredje punktum skal lyde: (an earlier change of § 2-8 was left out)
-  LOV-2003-06-20-43: § 11-4 annet ledd annet punktum skal lyde: (an earlier change of § 11-4 was left out)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-19-121: § 9-3 nytt femte ledd skal lyde: (an earlier change of § 9-3 was left out)
   LOV-2004-12-10-80: Tittelen skal lyde: (not understood)
@@ -67,7 +63,6 @@ IKKE FULLSTENDIG: 68 endringer er ikke satt inn:
   LOV-2012-12-14-84: § 2-3 annet ledd nytt annet punktum skal lyde: (an earlier change of § 2-3 was left out)
   LOV-2012-12-14-84: § 5-6 annet ledd første punktum skal lyde: (an earlier change of § 5-6 was left out)
   LOV-2012-12-14-84: § 5-7 d tredje ledd nytt annet punktum skal lyde: (no § 5-7d)
-  LOV-2012-12-14-84: § 11-2 nytt femte ledd skal lyde: (an earlier change of § 11-2 was left out)
   LOV-2013-12-13-106: § 2-9 skal lyde: (no § 2-9)
   LOV-2013-12-13-106: § 2-11 første ledd skal lyde: (no § 2-11)
   LOV-2015-12-04-96: § 2-2 annet ledd første punktum skal lyde: (an earlier change of § 2-2 was left out)
@@ -76,7 +71,6 @@ IKKE FULLSTENDIG: 68 endringer er ikke satt inn:
   LOV-2016-05-27-14: § 2-6 første og annet ledd skal lyde: (an earlier change of § 2-6 was left out)
   LOV-2019-12-13-79: I lov 24. mars 2000 nr. 16 om foretakspensjon skal § 2-8 nytt tredje ledd lyde: (an earlier change of § 2-8 was left out)
   LOV-2019-12-13-79: Nåværende tredje ledd blir nytt fjerde ledd. (an earlier change of § 2-8 was left out)
-  LOV-2023-06-16-43: § 11-2 femte ledd skal lyde: (an earlier change of § 11-2 was left out)
 
 Ot.prp.nr.47 (1998–1999), Innst.O.nr.50 (1999–2000) og Besl.O.nr.55 (1999–2000). Odels- og lagtingsvedtak hhv. 24. februar og 7. mars 2000. Fremmet av Finansdepartementet.
 Endringer i følgende lover:
@@ -607,30 +601,41 @@ Foretaket kan ikke bruke midler i premiefondet til formål som nevnt i første l
 Er premiefondet ved årets utgang større enn seks ganger gjennomsnittet av årets premie og premiene for de to foregående år for den eller de pensjonsordninger foretaket har, skal foretaket sørge for at det overskytende beløp tilbakeføres til foretaket.
 (2) Foretaket kan bestemme at midler i premiefondet som overstiger halvparten av grensen etter første ledd, skal overføres til foretaket. Før beslutning om overføring treffes av foretaket, skal spørsmålet forelegges styringsgruppen for pensjonsordningen eller styret i pensjonskassen til uttalelse.
 
-Kapittel 11 Pensjonsregulering
+Kapittel 11. Pensjonsordning med investeringsvalg
 
-§ 11-1. Regulering av pensjonsytelsene
-(1) Regulering av pensjonsytelsene kan skje ved endring av pensjonsplanen. Ved endring av pensjonsplanen gjelder bestemmelsene i kapitlene 3 til 7 tilsvarende.
-[usikker: LOV-2000-12-21-107, LOV-2001-06-15-40]
+§ 11-1. Ytelsesbasert foretakspensjon med investeringsvalg
+Foretaket kan i samsvar med bestemmelser i regelverket avtale med institusjonen at midler tilsvarende pensjonsordningens premiereserve for alderspensjon eller for ytelser som nevnt i kapitlene 6 og 7, skal forvaltes som en investeringsportefølje tilordnet pensjonsordningen. Avtalen skal angi hvordan porteføljen skal sammensettes og hvilken adgang foretaket skal ha til å endre sammensetningen.
+Før foretaket inngår avtale etter første ledd eller endrer sammensetningen av investeringsporteføljen, skal styringsgruppen gis anledning til å uttale seg.
+(3) Avkastning ut over det som er lagt til grunn i ordningens beregningsgrunnlag overføres premiefondet. Er avkastningen på den del av investeringsporteføljen som motsvarer premiereserve knyttet til pensjoner under utbetaling høyere enn lagt til grunn i ordningens beregningsgrunnlag tilføres overskytende avkastning pensjonistenes overskuddsfond.
+(4) Er avkastningen på investeringsporteføljen i en regnskapsperiode ikke så stor som forutsatt i beregningsgrunnlaget for pensjonsordningen, skal institusjonen straks kreve at differansen blir dekket ved overføring fra premiefondet eller ved tilskudd fra foretaket, med mindre differansen dekkes under avkastningsgaranti som nevnt i § 11-5 tredje ledd. Institusjonen svarer overfor de forsikrede for at differansen blir dekket.
 
 § 11-1 a. Engangsbetalt foretakspensjon med kollektivt investeringsvalg
 Er det fastsatt i regelverket at midler tilsvarende pensjonsordningens premiereserve for alderspensjon skal forvaltes med kollektivt investeringsvalg, skal foretaket inngå avtale med institusjonen om hvordan investeringsporteføljen skal sammensettes og hvilken adgang foretaket skal ha til å endre sammensetningen. Før foretaket gjør dette, skal styringsgruppen gis anledning til å uttale seg.
 Avkastning og tap ved forvaltningen av investeringsporteføljen skal årlig tilordnes porteføljen og fordeles mellom medlemmene etter opptjent premiereserve.
 Det kan i regelverket fastsettes at medlemmenes premiereserve for alderspensjon skal forvaltes i ulike eller i samme investeringsportefølje. Utskillingen skal i tilfelle foretas på bakgrunn av medlemmets alder eller antall år igjen til pensjonsalder. Dersom annet ikke er fastsatt i regelverket, skal foretaket inngå avtale med institusjonen om at opptjent premiereserve for alle de medlemmer som har sju år eller færre igjen til pensjonsalder, skal utskilles fra pensjonsordningens øvrige kapital og forvaltes som en egen investeringsportefølje. Investeringsporteføljene skal settes sammen med henblikk på at premiereserven for medlemmer med få år igjen til pensjonsalder blir forvaltet på en særlig betryggende måte. Første og annet ledd gjelder tilsvarende for hver enkelt portefølje.
 
-§ 11-2. Regulering av løpende pensjoner
-(1) Midler tilført pensjonistenes overskuddsfond skal hvert år benyttes som engangspremie for tillegg til ytelsene til pensjonistene. Alle pensjoner skal gis samme prosentvise tillegg.
-(2) Omfatter pensjonsordningen uførepensjon eller etterlattepensjoner i tillegg til alderspensjon, skal slike pensjoner gis samme prosentvise tillegg som i tilfelle gis til alderspensjon under utbetaling.
-(3) Tillegg til pensjoner kan i et enkelt år prosentvis ikke overstige den prosentvise økning av folketrygdens grunnbeløp i året. Det kan likevel gis høyere tillegg for at reguleringen av pensjonene i året og de to foregående år til sammen skal svare til den prosentvise økning av grunnbeløpet i disse tre årene.
-[usikker: LOV-2000-12-21-107, LOV-2012-12-14-84, LOV-2023-06-16-43]
+§ 11-2. Individuell investeringsportefølje
+(1) Når pensjonsordningen har engangsbetalt alderspensjon, kan foretaket i samsvar med bestemmelse i regelverket avtale at det skal opprettes egen pensjonskonto for hvert medlem og at hver pensjonskonto skal tilordnes en investeringsportefølje tilsvarende premiereserven for den alderspensjon medlemmet har opptjent.
+(2) Kontohaveren skal ha adgang til å endre investeringsporteføljen. Kostnadene ved endring belastes pensjonskontoen eller dekkes av kontohaveren.
+(3) Avkastningen på investeringsporteføljen skal hvert år tilføres pensjonskontoen. Kontohaveren bærer risikoen for at verdien av investeringsporteføljen blir redusert, når annet ikke er fastsatt i regelverket eller ved avtale med institusjonen.
+(4) Midler knyttet til egen pensjonskonto kan bare flyttes til en annen institusjon etter reglene i § 8-7.
+Når medlemmet slutter i foretaket med rett til straks begynnende alderspensjon, skal rett til opptjent pensjon med tilhørende premiereserve og en forholdsmessig andel av bufferfond sikres ved fripolise etter reglene i §§ 4-7 til 4-10.
 
-§ 11-3. Tilskudd til pensjonistenes overskuddsfond
-(1) Er midlene i pensjonistenes overskuddsfond i et år ikke tilstrekkelige til å dekke engangspremien for tillegg etter § 11-2 i samsvar med den prosentvise økningen av folketrygdens grunnbeløp i året, kan foretaket bestemme at de nødvendige midler skal overføres fra premiefondet eller foretaket til overskuddsfondet.
-[usikker: LOV-2000-12-21-107]
+§ 11-3. Premiefond med investeringsportefølje
+(1) Foretaket kan avtale at midler i premiefondet skal forvaltes som en investeringsportefølje. Foretaket skal ha adgang til å endre investeringsporteføljen.
+(2) Avkastningen på investeringsporteføljen skal hvert år tilføres premiefondet. Foretaket bærer risikoen for at verdien av investeringsporteføljen blir redusert, når annet ikke er avtalt med institusjonen.
 
-§ 11-4. Overskudd i pensjonistenes overskuddsfond
-(1) Overstiger midlene i pensjonistenes overskuddsfond i et år det beløp som trengs til engangspremie for tillegg til pensjoner fastsatt etter § 11-2, skal resten av midlene tilføres premiefondet, senest ved utgangen av året.
-[usikker: LOV-2000-12-21-107, LOV-2003-06-20-43]
+§ 11-4. Krav til investeringsportefølje
+(1) En investeringsportefølje kan bestå av
+  a) andeler i verdipapirfond,
+  b) andeler i en særskilt investeringsportefølje, og
+  c) kontanter og tilsvarende likvider.
+(2) En særskilt investeringsportefølje sammensettes etter retningslinjer fastsatt av institusjonen. Verdipapirfondloven §§ 4-6 til 4-9 gjelder tilsvarende så langt de passer.
+
+§ 11-5. Registrering og endring av investeringsportefølje
+(1) Eiendeler tilordnet den enkelte investeringsportefølje skal registreres slik at det til enhver tid er klart hvilke eiendeler som inngår i porteføljen.
+(2) Ved endring av en investeringsporteføljes sammensetning skal markedsverdien av eiendelene legges til grunn ved avregningen.
+(3) Knytter institusjonen avkastningsgaranti til en investeringsportefølje, skal institusjonen kreve særskilt godtgjørelse for dekning av garantirisikoen.
 
 Del 4 Konsernforhold. Selskapsendringer. Opphør
 

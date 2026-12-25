@@ -440,7 +440,39 @@ final class LawEditor {
 
     private void applyInside(List<Amendment> amendments) {
         amendments.stream().collect(Collectors.groupingBy(a -> insideLaw(a.operation.place).get(0), LinkedHashMap::new, Collectors.toList()))
-                .values().forEach(this::applyInsideProvision);
+                .values().forEach(group -> {
+                    if (!changesOldText(group)) {
+                        applyInsideProvision(group);
+                    }
+                });
+    }
+
+    /** An act may change a § whose new text is passed, but not in force. Then its text is like the old one, and not like the new one. */
+    private boolean changesOldText(List<Amendment> amendments) {
+        Place place = insideLaw(amendments.get(0).operation.place).get(0);
+        Provision provision = law.provision(place.value);
+        if (place.kind != Kind.PARAGRAF || provision == null || provision.before.isEmpty()) {
+            return false;
+        }
+        Set<List<Place>> movesAway = amendments.stream().filter(a -> is(a, Action.RENUMBER)).map(a -> insideLaw(a.operation.place)).collect(Collectors.toSet());
+        List<Amendment> ofOldText = only(amendments, a -> is(a, Action.REPLACE) && a.unit != null && !movesAway.contains(insideLaw(a.operation.place))
+                && isOfOldText(Siblings.words(a.unit), words(provision.before), words(provision.ledd)));
+        if (ofOldText.isEmpty()) {
+            return false;
+        }
+        amendments.forEach(a -> failed.put(a, ofOldText.contains(a) ? "it changes the text " + place + " had before it was written anew"
+                : "another change of " + place + " was left out"));
+        return true;
+    }
+
+    private static boolean isOfOldText(Set<String> words, Set<String> before, Set<String> now) {
+        long inBefore = words.stream().filter(before::contains).count();
+        long inNow = words.stream().filter(now::contains).count();
+        return words.size() >= 8 && inBefore * 100 >= words.size() * 85 && (inBefore - inNow) * 100 >= words.size() * 30;
+    }
+
+    private static Set<String> words(List<Unit> ledd) {
+        return ledd.stream().flatMap(l -> Siblings.words(l).stream()).collect(Collectors.toSet());
     }
 
     /** When a move of ledd is left out, "tredje ledd første punktum" next to it may be in another ledd, and is left out too. */
@@ -665,6 +697,7 @@ final class LawEditor {
                         throw new CannotApply("there is a § " + value(amendment) + " already");
                     }
                     text.headingBefore = old.headingBefore;
+                    text.before = old.ledd;
                     text.changedBy.addAll(old.changedBy);
                     text.uncertain.addAll(old.uncertain);
                     chapter.provisions.set(i, text);
@@ -842,6 +875,8 @@ final class LawEditor {
             at = law.chapters.indexOf(old.get(0));
             text.get(0).parent = old.get(0).parent;
         }
+        text.stream().flatMap(c -> c.provisions.stream()).forEach(p -> old.stream().flatMap(c -> c.provisions.stream())
+                .filter(o -> o.number().equals(p.number())).forEach(o -> p.before = o.ledd));
         law.chapters.addAll(at, text);
         law.chapters.removeAll(old);
         Set<String> inText = numbers(text);
