@@ -881,6 +881,29 @@ public class ConsolidatorTest {
         assertEquals(Collections.emptyList(), result.law.provision("1").uncertain);
     }
 
+    /** Folketrygdloven has its chapters inside "Del I", "Del II" ...: "Kapittel 11 A" stood after chapter 26. */
+    @Test
+    void newChapterInALawWithParts() {
+        StructuredLaw law = new StructuredLaw("LOV-1990-02-01-7", "Testloven");
+        for (int part = 0; part < 2; part++) {
+            Chapter del = new Chapter(part == 0 ? "Del I Start" : "Del II Slutt", 1);
+            law.chapters.add(del);
+            for (int number = part * 2 + 1; number <= part * 2 + 2; number++) {
+                Chapter chapter = new Chapter("Kapittel " + number, 2);
+                chapter.parent = del;
+                chapter.provisions.add(provision("§ " + number + "-1", null, new Unit("x")));
+                law.chapters.add(chapter);
+            }
+        }
+        Consolidated result = change(law.copy(), "! Nytt kapittel 2 A skal lyde:", "! Kapittel 2 A. Nytt", "§ 2-7 Sju", "y", "! I. Mer", "§ 2-8 Åtte", "z");
+        assertNotApplied(result);
+        assertOutline(result, "Del I Start: ", "Kapittel 1: § 1-1", "Kapittel 2: § 2-1", "Kapittel 2 A. Nytt: § 2-7", "I. Mer: § 2-8", "Del II Slutt: ", "Kapittel 3: § 3-1", "Kapittel 4: § 4-1");
+        assertEquals(result.law.chapters.get(0), result.law.chapters.get(3).parent);
+        law.chapters.add(new Chapter("Kapittel 1 Endringer i andre lover", 1));
+        assertOutline(change(law, "! Nytt kapittel 2 A skal lyde:", "! Kapittel 2 A. Nytt", "§ 2-7 Sju", "y"), "Del I Start: ", "Kapittel 1: § 1-1", "Kapittel 2: § 2-1",
+                "Kapittel 2 A. Nytt: § 2-7", "Del II Slutt: ", "Kapittel 3: § 3-1", "Kapittel 4: § 4-1", "Kapittel 1 Endringer i andre lover: ");
+    }
+
     @Test
     void insertChapterAndRenumber() {
         Consolidated result = change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Nytt", "§ 5 Fem", "Fem.",

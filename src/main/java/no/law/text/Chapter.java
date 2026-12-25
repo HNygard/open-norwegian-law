@@ -8,7 +8,7 @@ public class Chapter {
     /** "Kapittel 2. Valg". Null for the §§ outside the chapters. */
     public String name;
     /** 0 outside the chapters, 1 for a chapter, 2 for a part of it ... */
-    public final int level;
+    public int level;
     /** The chapter this is a part of, or null. */
     public Chapter parent;
     public List<Provision> provisions = new ArrayList<>();
