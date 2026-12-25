@@ -491,7 +491,8 @@ public class AnnouncementReaderTest {
         for (String opening : new String[]{"blir følgjande endring gjort:", "blir følgjande endring gjord:", "blir desse endringane gjorde:",
                 "vert desse endringane gjort:", "blir endret slik at:", "endrast:", "vert det gjort føljande endringar:", "vert det gjort fylgjande endringar:",
                 "vert det elles gjort følgjande endringar:", "gjøres følgende forandringer:", "gjøres følgene endring:", "gjøres følge endringer:",
-                "gjøres følgende endinger:", "gjøres følgende endringer som trer i kraft samtidig med loven for øvrig:"}) {
+                "gjøres følgende endinger:", "gjøres følgende endringer som trer i kraft samtidig med loven for øvrig:",
+                "gjøres følgende endringer.", "blir det følgende endringer:", "skal"}) {
             assertAmendments(read("LOV-1993-06-11-90", "9. I lov av 3. juni 1983 nr. 54 om tannhelsetjenesten " + opening, "! § 5 første ledd skal lyde:", "Ny."),
                     "LOV-1983-06-03-54: replace § 5/ledd 1");
         }
@@ -512,7 +513,8 @@ public class AnnouncementReaderTest {
         String act = "I lov 5. juni 2009 nr. 32 om endringer i folketrygdloven (ny alderspensjon) ";
         for (String opening : new String[]{"gjøres følgende endringer i del I:", "gjøres i del II følgende endringer:", "vert gjort følgjande endringar i del I:",
                 "gjøres følgende endringer under lovens del IV:", "gjøres følgende endringer i overgangsreglene:", "gjøres disse endringene i loven del II:",
-                "gjøres i avsnitt I følgende endringer i endringene i lov 28. februar 1997 nr. 19 om folketrygd:"}) {
+                "gjøres i avsnitt I følgende endringer i endringene i lov 28. februar 1997 nr. 19 om folketrygd:",
+                "gjøres i avsnitt II om endringer i lov 2. juli 1999 nr. 64 om helsepersonell m.v. følgende endring:"}) {
             Announcement a = read("LOV-2009-12-11-112", act + opening, "! Endringen av § 19-8 skal lyde:", "Ny.", "! § 19-9 oppheves.");
             assertAmendments(a, "LOV-2009-06-05-32: repeal § 19-9");
             assertUnknown(a, "LOV-2009-06-05-32: Endringen av § 19-8 skal lyde: (not understood)");
@@ -581,6 +583,50 @@ public class AnnouncementReaderTest {
                 "! § 10 oppheves.", "# II", "1. I lov 15. juni 2001 nr. 63 om endringer i straffeprosessloven gjøres følgende endringer:", "! § 4 oppheves.",
                 "2. Lov 13. august 1915 nr. 5 om domstolene:", "! § 11 oppheves."),
                 "LOV-2001-06-15-62: repeal § 10", "LOV-2001-06-15-63: repeal § 4", "LOV-1915-08-13-5: repeal § 11");
+    }
+
+    /** LOV-1999-03-26-17: the page has the numbered names of the laws in lists, that look like a part of the text before them. */
+    @Test
+    void lawNameInAListAfterTheTextBeforeIt() {
+        Announcement a = read("LOV-1999-03-26-17", "Fra samme tidspunkt gjøres følgende endringer i andre lover:", "1) Lov av 13. august 1915 nr. 6 om rettergangsmåten i tvistemål",
+                "! § 23 første ledd skal lyde:", "Søksmål.", "2) Lov av 4. februar 1960 nr. 2 om borettslag", "! § 34 skal lyde:", "§ 34 Leie", "Husleieloven gjelder.",
+                "3) Lov av 7. juli 1967 nr. 13 om husleieregulering", "! § 3 første ledd nr. 4 skal lyde:", "4) leieavtale.", "5) Lov av 13. juni 1980 nr. 35 om fri rettshjelp",
+                "! § 5 oppheves.");
+        assertAmendments(a, "LOV-1915-08-13-6: replace § 23/ledd 1", "LOV-1960-02-04-2: replace § 34", "LOV-1967-07-07-13: replace § 3/ledd 1/nr 4",
+                "LOV-1980-06-13-35: repeal § 5");
+        assertEquals("[]", a.amendments.get(0).unit.items.toString());
+        assertEquals("[]", a.amendments.get(1).provision.ledd.get(0).items.toString());
+        assertUnknown(a);
+    }
+
+    /** LOV-2000-06-23-56: "§ 2-1 nytt fjerde ledd:" after the name, without "skal lyde". */
+    @Test
+    void lawNameInAListBeforeAPlaceOnly() {
+        assertAmendments(Pages.changes("! § 5 første ledd skal lyde:", "Søksmål.", "7) Lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m.",
+                "! § 2-1 nytt fjerde ledd:", "Fylkeskommunen plikter."), "LOV-1990-02-01-7: replace § 5/ledd 1", "LOV-1999-07-02-61: insert § 2-1/ledd 4");
+    }
+
+    @Test
+    void listOfLawsInANewText() {
+        Announcement a = Pages.changes("! § 5 første ledd skal lyde:", "Loven gjelder ikke for:", "1) Lov av 13. august 1915 nr. 6 om tvistemål", "2) Lov av 4. februar 1960 nr. 2 om borettslag",
+                "! § 6 oppheves.");
+        assertAmendments(a, "LOV-1990-02-01-7: replace § 5/ledd 1", "LOV-1990-02-01-7: repeal § 6");
+        assertEquals(2, a.amendments.get(0).unit.items.size());
+    }
+
+    @Test
+    void oneLawInAListInANewText() {
+        Announcement a = Pages.changes("! § 5 første ledd skal lyde:", "Loven gjelder ikke for:", "a) Lov av 13. august 1915 nr. 6 om tvistemål", "! § 6 oppheves.");
+        assertAmendments(a, "LOV-1990-02-01-7: replace § 5/ledd 1", "LOV-1990-02-01-7: repeal § 6");
+        assertEquals(1, a.amendments.get(0).unit.items.size());
+    }
+
+    /** LOV-1994-08-05-55, LOV-1984-06-08-60 */
+    @Test
+    void lawNameWithANumberWithoutADot() {
+        for (String number : new String[]{"II", "IV.", "3"}) {
+            assertAmendments(Pages.changes("! " + number + " Lov av 3. mai 1913 nr. 2 om likbrænding", "! § 5 oppheves."), "LOV-1913-05-03-2: repeal § 5");
+        }
     }
 
     /** A ledd may name a law and end with a colon. */
