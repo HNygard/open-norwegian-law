@@ -62,6 +62,9 @@ final class NewTexts {
             while (at < blocks.size() && !isHeadingOf(blocks.get(at), number)) {
                 at++;
             }
+            if (at > from && at < blocks.size() && isHeadingOfPart(blocks.get(at - 1))) {
+                at--;
+            }
             if (at == blocks.size() || starts.isEmpty() && at != 0) {
                 throw new NotUnderstood("several chapters in one instruction");
             }
@@ -73,10 +76,16 @@ final class NewTexts {
         }
     }
 
+    /** "Fjerde del: Byggsaksdel", which has chapters in it. */
+    static boolean isHeadingOfPart(Block block) {
+        return block.type != Block.Type.PROVISION && !block.lawText && LAW_PART.matcher(block.text()).find();
+    }
+
     private static boolean isHeadingOf(Block block, String number) {
         return block.type != Block.Type.PROVISION && !block.lawText && number.equals(chapterNumber(block.text()));
     }
 
+    private static final Pattern LAW_PART = Pattern.compile("^(?:del\\s+(?:\\d+|[ivx]+)|" + Token.ANY_ORDINAL + "\\s+del)(?!\\w)", FLAGS);
     private static final Pattern CHAPTER = Pattern.compile("^kap(?:ittel|itel|\\.)?\\s*(\\d+(?:[-–]\\d+)*\\s?(?:[a-zæøå](?!\\w))?|[ivxlc]+(?!\\w))", FLAGS);
     private static final Pattern NUMBER_FIRST = Pattern.compile("^(\\d+(?:\\s?[a-z])?)\\.?\\s*kap", FLAGS);
     private static final Pattern ROMAN_ONLY = Pattern.compile("^([IVXLC]+)\\b");

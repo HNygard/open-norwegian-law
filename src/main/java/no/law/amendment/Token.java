@@ -39,7 +39,7 @@ final class Token {
         SPACE("\\s+"),
         QUOTED(Token.QUOTED),
         PARAGRAF("§{1,3}|paragraf(?:en|ene)?" + END),
-        KAPITTEL("kap(?:ittel|itlet|ittelet|itla|itlene|\\.)?" + END),
+        KAPITTEL("kap(?:ittel|itlet|ittelet|itler|itla|itlene|\\.)?" + END),
         HEADING("(?:(?:paragraf|kapittel|kapitel)?overskrift(?:en|a|ene)?|lovens\\s+(?:tittel|navn)"
                 + "|lovas\\s+tittel|lova\\s+sin\\s+tittel|tittel(?:en)?\\s+(?:på|til)\\s+lov(?:a|en)|tittelen)" + END),
         INTRO("(?:innledning(?:en|a)?|innleiing(?:a|en)?)" + END),

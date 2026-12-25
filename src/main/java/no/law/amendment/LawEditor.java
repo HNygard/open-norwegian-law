@@ -20,6 +20,7 @@ import java.util.IdentityHashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 import java.util.Optional;
 import java.util.Set;
 import java.util.function.Consumer;
@@ -859,8 +860,10 @@ final class LawEditor {
             return;
         }
         mustBeChapter(amendment);
-        List<Chapter> text = readChapter(amendment.blocks, value(amendment));
-        List<Chapter> old = is(amendment, Action.REPLACE) ? withParts(chapter(value(amendment))) : rewritten(value(amendment), numbers(text));
+        boolean inPart = !amendment.blocks.isEmpty() && NewTexts.isHeadingOfPart(amendment.blocks.get(0));
+        List<Chapter> text = readChapter(amendment.blocks.subList(inPart ? 1 : 0, amendment.blocks.size()), value(amendment));
+        List<Chapter> old = !is(amendment, Action.REPLACE) ? rewritten(value(amendment), numbers(text))
+                : isLeftOpen(amendment) ? Collections.emptyList() : withParts(chapter(value(amendment)));
         if (numbers(text).isEmpty() && !numbers(old).isEmpty()) {
             throw new CannotApply("the text of chapter " + value(amendment) + " has no §§");
         }
@@ -874,6 +877,9 @@ final class LawEditor {
         if (beside != null) {
             text.get(0).parent = beside.parent;
             text.forEach(c -> c.level += beside.level - 1);
+        }
+        if (inPart) {
+            putInPart(amendment.blocks.get(0).text(), text, at);
         }
         text.stream().flatMap(c -> c.provisions.stream()).forEach(p -> old.stream().flatMap(c -> c.provisions.stream())
                 .filter(o -> o.number().equals(p.number())).forEach(o -> p.before = o.ledd));
@@ -922,6 +928,30 @@ final class LawEditor {
                 }
             }
         }
+    }
+
+    /** Plan- og bygningsloven had chapters 1-15, 19, 34 and 35 at first: a later act gave the others. */
+    private boolean isLeftOpen(Amendment amendment) {
+        String number = Provision.number(value(amendment));
+        List<String> numbers = law.chapters.stream().filter(LawEditor::isCalledChapter).map(c -> NewTexts.chapterNumber(c.name)).filter(Objects::nonNull).collect(Collectors.toList());
+        return !numbers.contains(number) && !amendment.instruction.toLowerCase().contains("midlertidig") && numbers.stream().anyMatch(n -> NumberOrder.CHAPTERS.compare(n, number) > 0)
+                && numbers.stream().anyMatch(n -> NumberOrder.CHAPTERS.compare(n, number) < 0);
+    }
+
+    /** The part of the law ("Fjerde del: Byggsaksdel") the text has before the chapter: the one it already stands in, or a new one that starts here. */
+    private void putInPart(String name, List<Chapter> text, int at) {
+        Chapter part = text.get(0).parent;
+        if (part != null && part.name.equalsIgnoreCase(name)) {
+            return;
+        }
+        boolean isThere = law.chapters.stream().anyMatch(c -> name.equalsIgnoreCase(c.name));
+        if (part == null || isThere || at < law.chapters.size() && law.chapters.get(at).level > part.level) {
+            throw new CannotApply("chapter " + NewTexts.chapterNumber(text.get(0).name) + " is not beside the others of " + name);
+        }
+        Chapter created = new Chapter(name, part.level);
+        created.parent = part.parent;
+        text.get(0).parent = created;
+        text.add(0, created);
     }
 
     /** The chapter with the highest lower number, or null. Chapters may stand inside "Del I", and have parts "I. ..." of their own. */
