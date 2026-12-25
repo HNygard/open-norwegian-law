@@ -520,4 +520,22 @@ public class InstructionReaderTest {
         assertReads("§ 5 Nytt tredje ledd skal lyde:", "insert § 5/ledd 3");
         assertUnknown("§ 20 Paragrafens overskrift skal lyde: kommunenes gjennomføring av loven.");
     }
+
+    /** LOV-1988-06-10-44, LOV-1991-08-30-71, LOV-1996-12-20-106, LOV-2009-04-17-19 */
+    @Test
+    void numberOrLetterInParentheses() {
+        assertReads("§ 2-9 (3) skal lyde:", "replace § 2-9/ledd 3");
+        assertReads("§ 4-4 (b) skal lyde:", "replace § 4-4/bokstav b");
+        assertReads("§ 4-4 (e) første punktum skal lyde:", "replace § 4-4/bokstav e/punktum 1");
+        assertReads("§ 8-1 (2) nytt andre punktum skal lyde:", "insert § 8-1/ledd 2/punktum 2");
+        assertReads("§ 7 (2) bokstav b lyde:", "replace § 7/ledd 2/bokstav b");
+        assertReads("§ 1-2 (1) nr. 2 skal lyde:", "replace § 1-2/ledd 1/nr 2");
+        assertReads("§ 7-1 (i) oppheves.", "repeal § 7-1/bokstav i");
+        assertReads("Nåværende § 2-13 (3) blir § 2-13 (5).", "renumber § 2-13/ledd 3 -> § 2-13/ledd 5");
+        assertReads("Nåværende § 4-4 bokstav (b), (c), (d) og (e) blir ny (c), (d), (e) og (f).", "renumber § 4-4/bokstav b -> § 4-4/bokstav c", "renumber § 4-4/bokstav c -> § 4-4/bokstav d",
+                "renumber § 4-4/bokstav d -> § 4-4/bokstav e", "renumber § 4-4/bokstav e -> § 4-4/bokstav f");
+        assertReads("I § 5 erstattes «§ 6 (2)» med «§ 7 (2)».", "replace_words § 5: «§ 6 (2)» -> «§ 7 (2)»");
+        assertUnknown("§ 3 (2) første ledd skal lyde:");
+        assertUnknown("§ 3 (2) nytt femte ledd skal lyde:");
+    }
 }

@@ -10,15 +10,10 @@ Lov om valg til Stortinget, fylkesting og kommunestyrer (valgloven)
 
 OPPHEVET ved LOV-2023-06-16-62
 
-IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
-  LOV-2003-12-12-113: § 3-3 (3) bokstav b, siste strekpunkt oppheves. (not understood)
-  LOV-2003-12-12-113: § 3-3 (3) ny bokstav c skal lyde: (not understood)
+IKKE FULLSTENDIG: 6 endringer er ikke satt inn:
   LOV-2005-06-17-102: Loven gjelder fra den tid Kongen bestemmer. Fra samme tid oppheves kapittel 5 i lov 28. juni 2002 nr. 57 om valg til Stortinget, fylkesting og kommunestyrer (valgloven). (which part is repealed?)
-  LOV-2011-05-13-14: § 2-7 (2) skal lyde: (not understood)
-  LOV-2015-06-19-71: § 3-3 tredje ledd skal lyde: (an earlier change of § 3-3 was left out)
   LOV-2015-06-19-71: § 9-3 første ledd andre punktum skal lyde: (§ 9-3 ledd 1 has no punktum 2)
   LOV-2018-06-15-39: § 9-3 fjerde ledd andre punktum skal lyde: (an earlier change of § 9-3 was left out)
-  LOV-2018-06-22-83: § 3-3 tredje ledd skal lyde: (an earlier change of § 3-3 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2022-06-17-66: Ny § 6-3 a skal lyde: (there is a § 6-3a already)
   LOV-2022-06-17-66: § 9-3 andre ledd skal lyde: (an earlier change of § 9-3 was left out)
@@ -82,7 +77,6 @@ Valgstyret kunngjør tid og sted for utleggingen og opplyser også om adgangen t
 Den som mener at vedkommende selv eller noen annen uriktig er blitt innført eller utelatt fra manntallet i kommunen, kan kreve at feilen rettes opp.
 Kravet skal være skriftlig og begrunnet, og sendes valgstyret i kommunen.
 Valgstyret skal sørge for at en stemmeberettiget som er bosatt i utlandet, og som ikke har vært folkeregisterført som bosatt i Norge noen gang i løpet av de siste ti årene før valgdagen, føres inn i manntallet i kommunen, dersom vedkommende søker om innføring innen kl. 17 dagen etter valgdagen.
-[usikker: LOV-2011-05-13-14]
 
 § 2-8. Underretning om endringer i manntallet
 Valgstyret skal snarest sende melding til den som berøres av oppdateringer i manntallet som er foretatt på grunnlag av søknad om innføring, krav om retting eller at valgstyret er blitt oppmerksom på feil.
@@ -117,14 +111,13 @@ Valgbar til kommunestyret og pliktig til å ta imot valg er alle som har stemmer
 Utelukket fra valg til fylkestinget eller kommunestyret er:
   a) fylkesmannen og assisterende fylkesmann og
   b) den som i vedkommende kommune eller fylkeskommune er
-       - administrasjonssjef eller dennes stedfortreder,
-       - leder av forvaltningsgren; dette gjelder likevel ikke leder av enkeltstående virksomheter,
+       - kommunedirektør eller dennes stedfortreder,
+       - kommunalsjefer, etatssjefer og ledere på tilsvarende nivå,
        - sekretær for kommunestyret eller fylkestinget,
-       - ansvarlig for regnskapsfunksjonen, eller
-       - ansvarlig for revisjonen.
+       - ansvarlig for regnskapsfunksjonen,
+       - den som foretar revisjon for kommunen eller fylkeskommunen.
 I fylkeskommuner eller kommuner som har parlamentarisk styreform, er ansatte i sekretariatet til rådet som har fått myndighet delegert fra rådet, ikke valgbare.
 Om en person skal utelukkes fra valg avhenger av om vedkommende innehar stillingen når fylkestinget eller kommunestyret trer i funksjon.
-[usikker: LOV-2003-12-12-113, LOV-2015-06-19-71, LOV-2018-06-22-83]
 
 § 3-4. Rett til å kreve fritak fra fylkestingsvalg og kommunestyrevalg
 Rett til å kreve seg fritatt fra valg til fylkesting og kommunestyre har den som avgir skriftlig erklæring om at vedkommende ikke ønsker å stille til valg på den aktuelle valglisten.
