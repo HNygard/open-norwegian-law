@@ -8,7 +8,7 @@ Endringslover: LOV-1985-06-21-78, LOV-1986-06-27-49, LOV-1988-06-10-44, LOV-1989
 
 Lov om ansvarlige selskaper og kommandittselskaper (Selskapsloven).
 
-IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 35 endringer er ikke satt inn:
   LOV-1985-06-21-78: § 3-5 femte ledd, «handelsregisteret» erstattes med «Foretaksregisteret» («handelsregisteret» is not there)
   LOV-1985-06-21-78: § 3-18 annet ledd, «handelsregisteret» erstattes med «Foretaksregisteret» («handelsregisteret» is not there)
   LOV-1988-06-10-44: § 1-1 (3) skal lyde: (not understood)
@@ -27,8 +27,6 @@ IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
   LOV-1988-06-10-44: § 3-10 (6) skal lyde: (not understood)
   LOV-1988-06-10-44: § 3-10 (7) skal lyde: (not understood)
   LOV-1988-06-10-44: Nåværende § 3-10 (6) blir § 3-10 (8). (not understood)
-  LOV-1989-06-16-71: I lov av 21. juni 1985 nr. 83 om ansvarlige selskaper og kommandittselskaper skal § 2-10 tredje og nytt fjerde ledd lyde: (§ 2-10 has no ledd 3)
-  LOV-1989-06-16-71: I lov av 21. juni 1985 nr. 83 om ansvarlige selskaper og kommandittselskaper skal § 2-10 tredje og nytt fjerde ledd lyde: (§ 2-10 has no ledd 3)
   LOV-1994-06-24-39: 19. I lov 21 juni 1985 nr 83 om ansvarlige selskaper og kommandittselskaper (selskapsloven) skal § 1-1 fjerde ledd første punktum lyde: (an earlier change of § 1-1 was left out)
   LOV-1994-12-09-64: Overskrifta til §§ 2-28 til 2-31 «Eierskifte, løsingsrett m m» vert endra til «Eierskifte, forkjøpsrett m m» (not understood)
   LOV-1996-11-29-72: Lov om petroleumsvirksomhet. (listed as changed, but no change was read)
@@ -40,11 +38,6 @@ IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2007-06-29-81: 23. I lov 21. juni 1985 nr. 83 om ansvarlige selskaper og kommandittselskaper (selskapsloven) skal § 2-13 første ledd fjerde punktum lyde: (an earlier change of § 2-13 was left out)
-  LOV-2014-06-20-25: § 2-10 nytt tredje ledd skal lyde: (an earlier change of § 2-10 was left out)
-  LOV-2014-06-20-25: Nåværende tredje og fjerde ledd blir fjerde og femte ledd og skal lyde: (an earlier change of § 2-10 was left out)
-  LOV-2014-06-20-25: Nåværende tredje og fjerde ledd blir fjerde og femte ledd og skal lyde: (an earlier change of § 2-10 was left out)
-  LOV-2014-06-20-25: Nåværende tredje og fjerde ledd blir fjerde og femte ledd og skal lyde: (an earlier change of § 2-10 was left out)
-  LOV-2014-06-20-25: Nåværende tredje og fjerde ledd blir fjerde og femte ledd og skal lyde: (an earlier change of § 2-10 was left out)
   LOV-2019-03-22-7: I lov 21. juni 1985 nr. 83 om ansvarlige selskaper og kommandittselskaper skal § 1-1 fjerde ledd lyde: (an earlier change of § 1-1 was left out)
   LOV-2020-05-26-54: Midlertidig lov om unntak fra krav til fysisk møte mv. i foretakslovgivningen for å avhjelpe konsekvenser av utbrudd av covid-19 (listed as changed, but no change was read)
   LOV-2020-11-20-128: 3. I lov 21. juni 1985 nr. 83 om ansvarlige selskaper og kommandittselskaper skal § 2-13 nytt sjette ledd lyde: (an earlier change of § 2-13 was left out)
@@ -155,10 +148,11 @@ Dersom selskapet har styre eller daglig leder, jf §§ 2-13 og 2-18, har disse p
 [usikker: LOV-1988-06-10-44]
 
 § 2-10
-  1) Kongen kan gi utfyllende forskrift til § 2-9 første, annet og tredje ledd, herunder om tjenestetid, om vilkår for stemmerett og valgbarhet, om valgmåten, om avgjørelse av tvister, om valg og bortfall av verv som selskapsmøtemedlem.
-  2) Kongen kan dessuten ved forskrift for nærmere angitte selskaper eller ved vedtak i det enkelte tilfelle bestemme at § 2-9 første, annet og tredje ledd ikke skal gjelde.
-  3) Tilhører selskapet et konsern eller annen gruppe foretak som er knyttet sammen gjennom eierinteresser eller felles ledelse, kan Kongen etter søknad fra konsernet (gruppen) eller fra et flertall av de ansatte i konsernet (gruppen), bestemme at de ansatte i konsernet (gruppen) ved anvendelse av § 2-9 annet og tredje ledd skal regnes som ansatt i selskapet, og at disse seg imellom foretar valg etter § 2-9 annet og tredje ledd.
-[usikker: LOV-1989-06-16-71, LOV-2014-06-20-25]
+Kongen kan gi utfyllende forskrift til § 2-9 første, annet og tredje ledd, herunder om tjenestetid, om vilkår for stemmerett og valgbarhet, om valgmåten, om avgjørelse av tvister, om valg og bortfall av verv som selskapsmøtemedlem.
+Kongen kan dessuten ved forskrift for nærmere angitte selskaper eller ved vedtak i det enkelte tilfelle bestemme at § 2-9 første, annet og tredje ledd ikke skal gjelde.
+Tilhører selskapet et konsern eller en annen gruppe foretak som er knyttet sammen gjennom eierinteresser eller felles ledelse, kan det inngås skriftlig avtale mellom konsernet eller gruppen og et flertall av de ansatte, eller mellom konsernet eller gruppen og én eller flere lokale fagforeninger som representerer et flertall av de ansatte i konsernet eller gruppen, om at de ansatte i konsernet eller gruppen ved anvendelse av § 2-9 annet og tredje ledd skal regnes som ansatt i selskapet, og at valg etter § 2-9 annet og tredje ledd skal foretas av og blant de ansatte i konsernet eller gruppen.
+Tilhører selskapet et konsern eller annen gruppe foretak som er knyttet sammen gjennom eierinteresser eller felles ledelse, og det ikke er inngått avtale etter tredje ledd, kan Kongen etter søknad fra konsernet eller gruppen, et flertall av de ansatte eller én eller flere lokale fagforeninger som representerer et flertall av de ansatte i konsernet eller gruppen, bestemme at de ansatte i konsernet eller gruppen ved anvendelse av § 2-9 annet og tredje ledd skal regnes som ansatt i selskapet, og at disse seg imellom foretar valg etter § 2-9 annet og tredje ledd.
+Kongen kan ved forskrift, eller ved vedtak i det enkelte tilfelle, bestemme at fjerde ledd skal anvendes overfor deler av konsernet eller gruppen. Kongen kan dessuten gi utfyllende forskrift til fjerde ledd, herunder om vilkår for stemmerett og valgbarhet, valgmåten, om avgjørelsen av tvister om valget og om bortfall av verv som selskapsmøtemedlem.
 
 § 2-11
 (1) Selskapsmøtet innkalles på hensiktsmessig måte og med nødvendig varsel. Innkallingen skal opplyse om hvilke spørsmål som skal behandles på møtet, møteform og om fremgangsmåten for å delta og stemme.

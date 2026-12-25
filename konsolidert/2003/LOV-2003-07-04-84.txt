@@ -8,18 +8,13 @@ Endringslover: LOV-2003-07-04-85, LOV-2004-07-02-69, LOV-2004-11-26-74, LOV-2005
 
 Lov om private skolar med rett til statstilskot (privatskolelova)
 
-IKKE FULLSTENDIG: 57 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 46 endringer er ikke satt inn:
+  LOV-2003-07-04-85: § 1-4 Verksemda til skolen skal lyde: (no § 1-4)
   LOV-2003-07-04-85: Overskriften til nytt kapittel 8 skal lyde: (the heading is for a new chapter 8)
-  LOV-2003-07-04-85: § 1-4 Verksemda til skolen skal lyde: (not understood)
-  LOV-2003-07-04-85: § 2-1 Godkjenning av grunnskolar fjerde og femte ledd skal lyde: (not understood)
-  LOV-2003-07-04-85: § 2-2 Godkjenning av vidaregåande skolar fjerde og femte ledd skal lyde: (not understood)
   LOV-2003-07-04-85: Kapittel 6 Offentlege tilskot og skolepengar skal lyde: (not understood)
   LOV-2003-07-04-85: Nåværende § 6-3 Offentleg tilskot til kompletterande undervisning og skolepengar, blir § 6-5. (not understood)
   LOV-2003-07-04-85: Nåværende § 6-4 Offentleg tilskot til skolar for funksjonshemma elevar, blir § 6-6. (not understood)
-  LOV-2003-07-04-85: § 7-1 Budsjett, regnskap og revisjon skal lyde: (not understood)
-  LOV-2003-07-04-85: § 7-2 Tilsyn m.m. skal lyde: (not understood)
   LOV-2004-11-26-74: § 1-4 nytt andre ledd skal lyde: (no § 1-4)
-  LOV-2004-11-26-74: § 2-1 nytt sjette ledd skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2004-11-26-74: § 4-2 andre ledd blir § 6A-4 første ledd. Nåværende tredje og fjerde ledd blir andre og tredje ledd. (moves to another place)
   LOV-2004-11-26-74: § 4-2 andre ledd blir § 6A-4 første ledd. Nåværende tredje og fjerde ledd blir andre og tredje ledd. (ledd 3 became 3, not 2)
   LOV-2004-11-26-74: § 4-2 andre ledd blir § 6A-4 første ledd. Nåværende tredje og fjerde ledd blir andre og tredje ledd. (ledd 3 became 3, not 2)
@@ -27,18 +22,12 @@ IKKE FULLSTENDIG: 57 endringer er ikke satt inn:
   LOV-2004-11-26-74: § 6-1 første ledd skal lyde: (an earlier change of § 6-1 was left out)
   LOV-2004-11-26-74: § 6-2 tredje ledd skal lyde: (an earlier change of § 6-2 was left out)
   LOV-2004-11-26-74: § 6-4 tredje ledd skal lyde: (an earlier change of § 6-4 was left out)
-  LOV-2004-11-26-74: Ny § 1-5 Forsøksverksemd skal lyde: (not understood)
   LOV-2004-11-26-74: § 4-2 endres slik: (not understood)
   LOV-2004-11-26-74: § 4-4 endres slik: (not understood)
   LOV-2005-06-17-62: § 4-2 fjerde ledd skal lyde: (an earlier change of § 4-2 was left out)
   LOV-2005-06-17-62: § 6A-4 tredje ledd skal lyde: (an earlier change of § 6a-4 was left out)
-  LOV-2006-06-09-17: § 1-5 skal lyde: (no § 1-5)
-  LOV-2006-06-09-17: § 2-1 første til tredje ledd skal lyde: (an earlier change of § 2-1 was left out)
-  LOV-2006-06-09-17: § 2-1 første til tredje ledd skal lyde: (an earlier change of § 2-1 was left out)
-  LOV-2006-06-09-17: § 2-1 første til tredje ledd skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2007-06-29-91: § 6-2 tredje ledd skal lyde: (an earlier change of § 6-2 was left out)
   LOV-2007-06-29-92: §§ 1-4 og 1-5 blir oppheva. (no § 1-4)
-  LOV-2007-06-29-92: §§ 1-4 og 1-5 blir oppheva. (no § 1-5)
   LOV-2007-06-29-92: § 4-2 tredje ledd skal lyde: (an earlier change of § 4-2 was left out)
   LOV-2007-06-29-92: § 6A-4 tredje ledd skal lyde: (an earlier change of § 6a-4 was left out)
   LOV-2009-06-19-94: § 6-2 andre ledd skal lyde: (§ 6-2 has no ledd 3)
@@ -459,7 +448,6 @@ Kapittel 7. Diverse
 § 7-1. Budsjett, rekneskap og rapportering
 Skolane skal følgje rekneskapsloven og bokføringsloven og ha revisjon i samsvar med revisorloven. Skolane må leggje fram budsjett og revidert rekneskap etter forskrift fastsett av departementet.
 Departementet kan gi forskrift om krav til rapportering av informasjon om ressursbruk og tenesteproduksjon til bruk i nasjonale informasjonssystem.
-[usikker: LOV-2003-07-04-85]
 
 § 7-1 a. Om reklame i skolen
 Skolen skal sørgje for at elevane ikkje blir utsette for reklame som er eigna til å skape kommersielt press, eller som i stor grad kan påverke holdningar, åtferd og verdiar, mellom anna på skolens område, i lærebøker eller andre læremiddel som blir nytta i opplæringa. Departementet kan gi nærmare forskrifter.
@@ -476,7 +464,7 @@ Ved opphør av skoledrifta kan departementet i alle tilfelle krevje tilbakeført
 Departementet kan gi forskrift som pålegg dei ansvarlege for opplæringsverksemda og dei som mottar opplæring, å gi opplysningar og delta i evalueringar og rapportere om forhold som er av betydning for evaluering av opplæringsverksemda.
 Departementet kan gi forskrift om meldeplikt ved sal, fusjon, fisjon og nedlegging av friskolar.
 Fylkesmannen fører tilsyn med at kommunane og fylkeskommunane oppfyller dei pliktene dei er pålagde i eller i medhold av §§ 3-3, 3-5, 3-6, 3-7, 3-8 og 3-10. Reglane i kommuneloven kapittel 30 gjeld for denne tilsynsverksemda.
-[usikker: LOV-2003-07-04-85, LOV-2021-06-11-80, LOV-2022-06-10-39, LOV-2023-06-09-31]
+[usikker: LOV-2021-06-11-80, LOV-2022-06-10-39, LOV-2023-06-09-31]
 
 § 7-2 a. Moglege reaksjonsformer
 Dersom det blir oppdaga forhold i strid med denne lova, i strid med forskrifter gitt med heimel i lova eller i strid med føresetnadene for godkjenninga, kan departementet gi pålegg om å rette på forholda.

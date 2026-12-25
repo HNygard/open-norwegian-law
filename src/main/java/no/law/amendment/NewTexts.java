@@ -118,6 +118,14 @@ final class NewTexts {
     }
 
     private static void assignProvisions(List<Amendment> amendments, List<Block> blocks) {
+        readProvisions(amendments, blocks);
+        Provision only = amendments.get(0).provision;
+        if (amendments.size() == 1 && only.title == null) {
+            only.title = InstructionReader.title(amendments.get(0).instruction);
+        }
+    }
+
+    private static void readProvisions(List<Amendment> amendments, List<Block> blocks) {
         List<Provision> provisions = new ArrayList<>();
         List<Block> before = new ArrayList<>();
         for (Block block : blocks) {
@@ -171,7 +179,7 @@ final class NewTexts {
 
     // ---- Ledd and smaller
 
-    private static final Pattern PROVISION_NUMBER = Pattern.compile("^§\\s*[\\d-]+(?:\\s?[a-zæøå])?\\.\\s*");
+    private static final Pattern PROVISION_NUMBER = Pattern.compile("^§\\s*[\\d-]+(?:\\s?[a-zæøå](?!\\w))?(?:\\.\\s*|\\s+)", Pattern.UNICODE_CHARACTER_CLASS);
 
     private static void assignUnits(List<Amendment> all, List<Block> blocks) {
         List<Amendment> amendments = all;

@@ -37,9 +37,16 @@ public class InstructionReader {
             + "(?:\\s+som\\s+ikke\\s+allerede\\s+er\\s+satt\\s+i\\s+kraft,)?(?=\\s+blir\\s+§)|\\s+som\\s+innleder\\s+\\w+\\s+del\\s+og(?=\\s+som\\s+skal)"
             + "|\\s+plasseres\\s+i\\s+\\w+\\s+del,\\s+og(?=\\s+skal)", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS);
     /** The title of the §: "§ 2-1 (Rett til helsehjelp) annet ledd skal lyde:", "§ 2-10 Høyeste engasjement med en enkelt kunde skal lyde:" */
-    private static final Pattern TITLE = Pattern.compile("^((?i:ny\\s+)?§\\s?\\d+(?:-\\d+)*(?:\\s?[a-zA-Z](?!\\w))?)\\.?\\s+(?!\\S*(?:regel|[Pp]aragraf|[Oo]verskrift|[Tt]ittel))"
-            + "(?:\\(\\p{L}{3}[^()§:]*\\)|\\p{Lu}\\p{Ll}{2}[^()§:]*?)[,\\s–-]*(?=\\s(?:(?i:nytt?|nye|nåværende)\\s+)?(?:" + Token.ANY_ORDINAL
+    private static final Pattern TITLE = Pattern.compile("^((?i:ny\\s+)?§\\s?\\d+(?:-\\d+)*(?:\\s?[a-zA-Z](?!\\w))?)\\.?\\s+(?![^()§:]*(?:regel|[Pp]aragraf|[Oo]verskrift|[Tt]ittel))"
+            + "(?!(?i:nytt?|nye|nåværende|bokstav|" + Token.ANY_ORDINAL + ")(?!\\w))(\\(\\p{L}{3}[^()§:]*\\)|\\p{Lu}\\p{Ll}{2}[^()§:]*?)[,\\s–-]*(?=\\s(?:(?i:nytt?|nye|nåværende)\\s+)?(?:" + Token.ANY_ORDINAL
             + "\\s*(?:,|og|til|ledd|punktum)(?!\\w)|bokstav|nr\\.|skal\\s+lyde|oppheves|(?:blir|vert)\\s+oppheva))", Pattern.UNICODE_CHARACTER_CLASS);
+
+    /** The title of the § in the line, or null. */
+    static String title(String line) {
+        Matcher title = TITLE.matcher(line);
+        return title.find() ? title.group(2) : null;
+    }
+
     private static final Pattern WITH_PARAGRAPHS = Pattern.compile(
             "^((?:I\\s+)?(?:nytt?\\s+|nåværende\\s+)?(?:kap|avsnitt)[^§]*?)\\s+med\\s+(?:nye?\\s+)?§§?\\s.*?"
                     + "(?=\\s+skal\\s+(?:lyde|lyda)\\s*:?$)",

@@ -988,10 +988,42 @@ public class ConsolidatorTest {
     void textOfAProvisionThatHasMoved() {
         StructuredLaw law = law(new Chapter("Kapittel 3", 1), provision("§ 3-4", "Medisinsk-faglig rådgivning", new Unit("Kommunen skal ha en eller flere leger til å utføre medisinsk-faglige oppgaver innen helsetjenesten, herunder miljørettet helsevern og beredskap")));
         Announcement moves = read("LOV-2010-12-10-72", Pages.TEST_LAW, "! Nåværende § 3-4 blir ny § 3-5.", "! Ny § 3-4 skal lyde:", "§ 3-4 Taushetsplikt", "Enhver som utfører tjeneste, har taushetsplikt etter forvaltningsloven.");
+        assertNotApplied(Consolidator.consolidate(law.copy(), Arrays.asList(moves, read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 3-4 skal lyde:", "! § 3-4 (Medisinsk-faglig rådgivning)",
+                "Kommunen ansetter leger.")), null), "the text is of § 3-5");
         Consolidated result = Consolidator.consolidate(law, Arrays.asList(moves, read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 3-4 skal lyde:", "§ 3-4 Medisinsk-faglig rådgivning",
                 "Kommunen skal ha en eller flere kommuneleger til å utføre medisinsk-faglige oppgaver innen helsetjenesten, herunder miljørettet helsevern og beredskap.")), null);
         assertNotApplied(result, "the text is of § 3-5");
         assertEquals("Taushetsplikt", result.law.provision("3-4").title);
+    }
+
+    /** LOV-1992-09-18-105: "§ 10 (Valg av tilflyttingskommune) skal lyde:", and then only the text. */
+    @Test
+    void titleInTheInstruction() {
+        Consolidated result = change(twoChapters(), "! § 8 (Valg av kommune) skal lyde:", "x", "! Ny § 10 Godkjenning av former skal lyde:", "y", "! § 9 skal lyde:", "z");
+        assertNotApplied(result);
+        assertEquals("(Valg av kommune)", result.law.provision("8").title);
+        assertEquals("Godkjenning av former", result.law.provision("10").title);
+    }
+
+    /** Eiendomsmeglingsloven 1989 § 2-5 has "(1) (2)" as one list, and "første ledd skal lyde:" took both ledd. */
+    @Test
+    void leddThatAreAList() {
+        Unit list = new Unit("");
+        list.items.add(new Unit("1", "Foretaket skal stille sikkerhet."));
+        list.items.add(new Unit("2", "Departementet kan godta annen sikkerhet."));
+        StructuredLaw law = law(new Chapter("Kapittel 2", 1), provision("§ 2-5", null, list));
+        Consolidated result = change(law.copy(), "! § 2-5 første ledd skal lyde:", "Ny.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 2-5", "Ny.", "Departementet kan godta annen sikkerhet.");
+        result = change(law.copy(), "! § 2-5 første ledd nr. 2 skal lyde:", "2) Ny.");
+        assertNotApplied(result);
+        assertEquals("Ny.", result.law.provision("2-5").ledd.get(0).items.get(1).text);
+        list.items.get(0).items.add(new Unit("1", "bank"));
+        list.items.get(0).items.add(new Unit("2", "advokat"));
+        result = change(law(new Chapter("Kapittel 2", 1), provision("§ 2-5", null, list)), "! § 2-5 første ledd nr. 2 skal lyde:", "2) Ny.");
+        assertNotApplied(result);
+        assertEquals("Ny.", result.law.provision("2-5").ledd.get(0).items.get(1).text);
+        assertEquals("Departementet kan godta annen sikkerhet.", result.law.provision("2-5").ledd.get(1).text);
     }
 
     /** In LOV-2008-03-07-4 the first line for § 102 comes after changes of other laws. */

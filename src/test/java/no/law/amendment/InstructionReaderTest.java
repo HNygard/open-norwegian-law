@@ -515,6 +515,9 @@ public class InstructionReaderTest {
         assertReads("Ny § 11 b Handel med terminer skal lyde:", "insert § 11b");
         assertUnknown("§ 2-38. Overgangsregel E annet ledd skal lyde:");
         assertUnknown("§ 26 Tilskotsregel nr. 4 skal lyde:");
+        assertUnknown("§ 2-3 Eiendomsmeglerbrev og tittelen eiendomsmegler Overskriften skal lyde:");
+        assertReads("§ 5 Første ledd skal lyde:", "replace § 5/ledd 1");
+        assertReads("§ 5 Nytt tredje ledd skal lyde:", "insert § 5/ledd 3");
         assertUnknown("§ 20 Paragrafens overskrift skal lyde: kommunenes gjennomføring av loven.");
     }
 }
