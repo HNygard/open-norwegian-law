@@ -102,7 +102,7 @@ final class NewTexts {
     }
 
     private static final Pattern LAW_PART = Pattern.compile("^(?:del\\s+(\\d+|[ivx]+)|(" + Token.ANY_ORDINAL + ")\\s+del)(?!\\w)", FLAGS);
-    private static final Pattern CHAPTER = Pattern.compile("^kap(?:ittel|itel|\\.)?\\s*(\\d+(?:[-–]\\d+)*\\s?(?:[a-zæøå](?!\\w))?|[ivxlc]+(?!\\w))", FLAGS);
+    private static final Pattern CHAPTER = Pattern.compile("^kap(?:ittel|itel|\\.)?\\s*(\\d+(?:[-–]\\d+)*\\s?(?:[a-zæøå](?!\\w))?|[ivxlc]+(?:\\s?[a-h])?(?!\\w))", FLAGS);
     private static final Pattern NUMBER_FIRST = Pattern.compile("^(\\d+(?:\\s?[a-z])?)\\.?\\s*kap", FLAGS);
     private static final Pattern ROMAN_ONLY = Pattern.compile("^([IVXLC]+)\\b");
 

@@ -40,7 +40,7 @@ public class AnnouncementReader {
     }
 
     private static final String INSTRUCTION = "\\b(?:skal lyde|skal lyda|skal heite|skal ha følgende|oppheves|vert oppheva|blir oppheva"
-            + "|(?:blir|vert) .{0,60}sletta|slettast|opphevast|utgår|går ut|endres|endrast|vert endra|blir endra|tilføyes|tilføyast|blir ny|vert ny|erstattes|føyes)\\b";
+            + "|(?:blir|vert) .{0,60}sletta|slettast|opphevast|utgår|går ut|endres|endrast|vert endra|blir endra|tilføyes|tilføyast|blir ny|vert ny|erstattes|føyes|samles i nytt)\\b";
     private static final Pattern LIKE_INSTRUCTION = pattern(INSTRUCTION + "|\\blyd[ea]\\b.{0,20}:$");
     private static final Pattern STARTS_LIKE_INSTRUCTION = Pattern.compile("^(?:I\\s|§|Ny|Nå|Gjeld|No|Tidl|Kap|Overskr|Endring)");
     private static final Pattern MOVE = pattern("^(?:§[^.]{1,60})?(?:nåværende|noverande|nåverende|noværande|någjeldende|någjeldande|gjeldende"
