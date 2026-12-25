@@ -294,6 +294,66 @@ public class ConsolidatorTest {
                 "§ 5 ledd 1 has no punktum 5");
     }
 
+    /** Kjøpsloven § 85 in LOV-2002-06-21-34: the act is read from the start, so after the moves "tredje ledd" is the new one. */
+    @Test
+    void editInALeddAfterItsMove() {
+        Consolidated result = change(threeLedd(), "! § 5 første ledd oppheves. Nåværende annet og tredje ledd blir første og annet ledd.", "! § 5 annet ledd første punktum skal lyde:", "Ny.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Andre.", "Ny.");
+    }
+
+    @Test
+    void editInALeddBeforeItsMove() {
+        Consolidated result = change(threeLedd(), "! § 5 annet ledd første punktum skal lyde:", "Ny.", "! § 5 første ledd oppheves. Nåværende annet og tredje ledd blir første og annet ledd.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Ny.", "Tredje.");
+    }
+
+    /** Finansavtaleloven § 5-6 in LOV-1999-01-15-2: the last ledd got a number that was not there before. */
+    @Test
+    void editInALeddThatIsNotThereBeforeTheMove() {
+        Consolidated result = change(threeLedd(), "! § 5 nytt første ledd skal lyde:", "Null.", "! § 5 fjerde ledd nytt annet punktum skal lyde:", "Mer.",
+                "! § 5 nåværende første til tredje ledd blir annet til fjerde ledd.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Null.", "En. To. Tre.", "Andre.", "Tredje. Mer.");
+    }
+
+    /** One move of the ledd stands before the change, and one after it. */
+    @Test
+    void editInALeddBetweenItsMoves() {
+        Consolidated result = change(threeLedd(), "! § 5 første ledd oppheves.", "! § 5 nåværende tredje ledd blir annet ledd.", "! § 5 annet ledd første punktum skal lyde:", "Ny.",
+                "! § 5 nåværende annet ledd blir første ledd.");
+        assertNotApplied(result, "the old or the new ledd 2 in § 5?");
+        assertLedd(result, "§ 5", "Andre.", "Tredje.");
+    }
+
+    /** The ledd has moved, and then the items in it move too. */
+    @Test
+    void editInAnItemAfterItsMoveInALeddThatMoved() {
+        Consolidated result = change(withList(), "! § 5 nytt første ledd skal lyde:", "Null.", "! § 5 nåværende første og annet ledd blir annet og tredje ledd.",
+                "! § 5 annet ledd bokstav a oppheves.", "! § 5 annet ledd nåværende bokstav b blir bokstav a.", "! § 5 annet ledd bokstav a første punktum skal lyde:", "Ny.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Null.", "Dette er:\na) Ny.\nc) se", "Andre.");
+    }
+
+    /** LOV-2022-02-18-5: read as "bokstav a bokstav b blir bokstav a", which is no move into bokstav a's own list. */
+    @Test
+    void itemsThatMoveOutOfAnItem() {
+        Consolidated result = change(law(new Chapter(null, 0), provision("§ 5", null, withList().provision("5").ledd.get(0))),
+                "! I ny § 5 oppheves bokstav a. Nåværende bokstav b og c blir ny bokstav a og b.");
+        assertEquals("moves to another place", result.notApplied.get(0).why);
+    }
+
+    /** "Nåværende tredje ledd" is the old one, but it stands after the moves. "Nytt" is the new one, also before them. */
+    @Test
+    void editThatSaysOldOrNewLedd() {
+        String[] moves = {"! § 5 nytt første ledd skal lyde:", "Null.", "! § 5 nåværende første til tredje ledd blir annet til fjerde ledd."};
+        assertNotApplied(change(threeLedd(), moves[0], moves[1], moves[2], "! § 5 nåværende tredje ledd første punktum skal lyde:", "Ny."), "the old or the new ledd 3 in § 5?");
+        Consolidated result = change(threeLedd(), moves[0], moves[1], "! § 5 nytt tredje ledd første punktum skal lyde:", "Ny.", moves[2]);
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Null.", "En. To. Tre.", "Ny.", "Tredje.");
+    }
+
     /** LOV-2020-05-26-53: § 6 should have become § 10, so a later "§ 6 blir § 7" is about another §. */
     @Test
     void moveOfAProvisionThatShouldHaveMovedBefore() {
