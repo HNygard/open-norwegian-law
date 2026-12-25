@@ -101,7 +101,7 @@ IKKE FULLSTENDIG: 104 endringer er ikke satt inn:
   LOV-2025-04-25-12: §§ 14-1 til 14-6 samt overskriften Utlegg oppheves. (not understood)
   LOV-2025-06-20-63: § 18-1 første ledd første punktum skal lyde: (an earlier change of § 18-1 was left out)
   LOV-2025-06-20-63: § 5-14 første ledd skal lyde: (1 places, 2 texts)
-  LOV-2025-12-22-124: Lov om endringer i innkrevingsloven (listed as changed, but no change was read)
+  LOV-2025-12-22-124: Deloverskriften til skattebetalingsloven §§ 16-20 til 16-22 skal lyde: (text before the first §)
   LOV-2026-06-19-41: Gjeldende §§ 10-31 og 10-32 blir nye §§ 10-40 og 10-41. (there is a § 10-40 already)
   LOV-2026-06-19-41: Gjeldende §§ 10-31 og 10-32 blir nye §§ 10-40 og 10-41. (there is a § 10-41 already)
   LOV-2026-06-19-41: § 14-20 første ledd skal lyde: (an earlier change of § 14-20 was left out)
@@ -838,15 +838,18 @@ Ansvar for forskuddstrekk og utleggstrekk
 § 16-20. Ansvar for forskuddstrekk og skattetrekk etter § 5-4 første ledd (kildeskatteordning)
 Dersom forskuddstrekk eller skattetrekk etter § 5-4 første ledd (kildeskatteordning) ikke blir foretatt i samsvar med reglene i kapittel 5 eller trukket beløp ikke blir betalt i samsvar med § 10-10, er de som har plikt til å foreta forskuddstrekk eller skattetrekk ansvarlig for beløpet. Unnlatelse av å foreta trekk medfører likevel ikke ansvar når det godtgjøres at forholdet ikke skyldes forsømmelse eller mangel på tilbørlig aktsomhet fra arbeidsgiver eller noen i hans tjeneste.
 Foreldelsesloven §§ 9 og 11 gjelder tilsvarende for ansvarskravet.
+[usikker: LOV-2025-12-22-124]
 
 § 16-21. Ansvar for skatt på aksjeutbytte til utenlandsk aksjonær
 Dersom skattetrekk i aksjeutbytte ikke blir foretatt i samsvar med reglene i § 5-4a eller trukket beløp ikke blir betalt i samsvar med § 10-13, er det selskapet som har plikt til å foreta skattetrekk, ansvarlig for beløpet. Unnlatelse av å foreta trekk medfører likevel ikke ansvar når det godtgjøres at forholdet ikke skyldes forsømmelse eller mangel på tilbørlig aktsomhet fra selskapet eller noen i dets tjeneste.
 Forvalter som opptrer på vegne av aksjonær, er ansvarlig for beløp som ikke har kommet til beskatning såfremt forvalteren har opptrådt på en slik måte at den trekkpliktige ikke har foretatt korrekt skattetrekk etter § 5-4a.
 Foreldelsesloven §§ 9 og 11 gjelder tilsvarende for ansvarskravet.
+[usikker: LOV-2025-12-22-124]
 
 § 16-22. Ansvar for skatt på renter og vederlag for bruk av eller retten til å bruke immaterielle rettigheter og visse fysiske eiendeler
 Dersom skattetrekk i renter og vederlag for bruk av eller retten til å bruke immaterielle rettigheter eller skip, fartøy, rigger mv., fly og helikopter ikke blir foretatt i samsvar med § 5-4b eller trukket beløp ikke blir betalt i samsvar med § 10-14, er den betaleren som har plikt til å foreta skattetrekk, ansvarlig for beløpet. Unnlatelse av å foreta trekk medfører likevel ikke ansvar når det godtgjøres at forholdet ikke skyldes forsømmelse eller mangel på tilbørlig aktsomhet fra selskapet eller noen i dets tjeneste.
 Foreldelsesloven §§ 9 og 11 gjelder tilsvarende for ansvarskravet.
+[usikker: LOV-2025-12-22-124]
 
 Ansvar for merverdiavgift og arveavgift
 

@@ -14,6 +14,7 @@ import no.law.text.Unit;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
@@ -91,6 +92,12 @@ public class AnnouncementReader {
     private static final Pattern THIS_LAW_REPEALED = Pattern.compile("^(?:Loven|Lova)\\s+(?:oppheves|(?:blir|vert)\\s+opph[ae]v[ae]t?)\\.?$");
     private static final Pattern LAW_BY_NAME = pattern("^(?:I\\s+)?((?:[\\w-]+\\s+){0,4}?[\\w-]*(?:loven|lova))"
             + "(?=\\s+(?:§|skal|gjøres|gjerast|blir|vert|kap))");
+    /** "Overgangsregler til skatteloven § 10-21" stand outside the § they are about. */
+    private static final Pattern TRANSITIONAL_RULE = pattern("^(?:[IVXL]+\\.?\\s+)?overgangsreg(?:el|l)");
+    /** "Endringen" and on the next line "«Nåværende § 12-14 blir § 12-18 og skal lyde:" */
+    private static final Pattern ONLY_THE_CHANGE = Pattern.compile("Endring(?:en|a|ene|ane)");
+    /** " om ligningsforvaltning (ligningsloven)" after the date and number of the law */
+    private static final Pattern NAME_AFTER_LAW = pattern("^\\s+(?:(?!\\bendring|\\blov\\s)[^()§:]){3,250}\\(([\\w-]*(?:loven|lova))\\)");
     private static final Pattern INSTRUCTION_START = pattern("(?<!\\w)(?:skal|oppheves|kapittel|nytt?|nye)(?!\\w)|§+");
     private static final Pattern SENTENCE = Pattern.compile("[a-zæøå]\\.\\s+[A-ZÆØÅ]");
     private static final Pattern TEXT_ON_SAME_LINE = Pattern.compile("^(.{3,200}?(?<!\\w)(?:lyde|lyda)(?:\\s+slik)?\\s*:)\\s+(\\S.*)$",
@@ -161,6 +168,8 @@ public class AnnouncementReader {
 
     private final Announcement out;
     private final Map<String, String> lawNames;
+    /** "ligningsloven" to the laws this act calls that */
+    private final Map<String, Set<String>> namedHere = new HashMap<>();
     /** The law every part is about, unless the part names another. */
     private String onlyLaw;
     private String lawId;
@@ -191,6 +200,7 @@ public class AnnouncementReader {
     public static Announcement read(LawPage page, String lawId, Map<String, String> lawNames) {
         AnnouncementReader reader = new AnnouncementReader(new Announcement(lawId, page.getTitle(), page.getChangedLaws()), lawNames);
         List<Block> blocks = withLawNamesApart(page.blocks(AnnouncementReader::changesLaw));
+        reader.readNamesOfLaws(blocks);
         for (int i = 0; i < blocks.size(); i++) {
             int end = reader.inlineChapter(blocks, i);
             end = end == i ? reader.wordsInFollowingPlaces(blocks, i) : end;
@@ -199,6 +209,33 @@ public class AnnouncementReader {
         }
         reader.close();
         return reader.out;
+    }
+
+    /** "lov 13. juni 1980 nr. 24 om ligningsforvaltning (ligningsloven)" anywhere in the act */
+    private void readNamesOfLaws(List<Block> blocks) {
+        for (Block block : blocks) {
+            String text = block.type == Block.Type.PART ? block.name : block.type == Block.Type.TEXT ? oneLine(block.unit.allText()) : "";
+            Matcher law = LawIds.LAW.matcher(text);
+            while (law.find()) {
+                Matcher name = NAME_AFTER_LAW.matcher(text.substring(law.end()));
+                if (name.find()) {
+                    namedHere.computeIfAbsent(sameSpelling(name.group(1)), n -> new HashSet<>()).add(LawIds.id(law));
+                }
+            }
+        }
+    }
+
+    private static String sameSpelling(String name) {
+        return name.toLowerCase().replaceFirst("lova$", "loven").replace("likning", "ligning").replace("meirverdi", "merverdi");
+    }
+
+    /** Null when the act has not said which law that is, or has two of them. */
+    private String lawNamed(String name) {
+        Set<String> ids = namedHere.getOrDefault(sameSpelling(name), Collections.emptySet());
+        if (inAmendingAct || ids.contains(lawId)) {
+            return lawId;
+        }
+        return ids.size() == 1 ? ids.iterator().next() : lawNames.get(name);
     }
 
     /**
@@ -335,6 +372,9 @@ public class AnnouncementReader {
     }
 
     private NamedProvisions provisionsOf(String line, List<Operation> operations) {
+        if (TRANSITIONAL_RULE.matcher(line).find()) {
+            return new NamedProvisions();
+        }
         NamedProvisions named = NamedProvisions.in(line);
         for (Operation operation : operations) {
             operation.provisions().forEach(named::add);
@@ -601,6 +641,10 @@ public class AnnouncementReader {
             open.blocks.add(block);
             return;
         }
+        if (ONLY_THE_CHANGE.matcher(text).matches()) {
+            close();
+            return;
+        }
         Matcher repealed = REPEALED_PROVISIONS.matcher(text);
         if (isShort && hasList && repealed.find()) {
             Matcher law = startsWithLaw(repealed.group(1));
@@ -720,7 +764,7 @@ public class AnnouncementReader {
                 return false;
             }
             name = law.group(1).toLowerCase().replaceFirst("^i\\s+|^\\w*(?:overskrift|tittel)\\w*\\s+(?:til|i|på)\\s+", "");
-            if (name.matches("(?:.*\\s)?(?:loven|lova)")) {
+            if (name.matches("(?:.*\\s)?(?:loven|lova)") || TRANSITIONAL_RULE.matcher(name).find()) {
                 return false;
             }
         }
@@ -736,9 +780,9 @@ public class AnnouncementReader {
             return false;
         }
         close();
-        lawId = name != null ? lawNames.get(name) : LawIds.id(law);
+        lawId = name != null ? lawNamed(name) : LawIds.id(law);
         madeInNumberOf(text);
-        inAmendingAct = opens && !NUMBERED.matcher(text).find() && ABOUT_CHANGES.matcher(rest).find();
+        inAmendingAct = name != null && inAmendingAct || opens && !NUMBERED.matcher(text).find() && ABOUT_CHANGES.matcher(rest).find();
         if (part == null) { // before part I: for every part that names no other
             onlyLaw = lawId;
         }
