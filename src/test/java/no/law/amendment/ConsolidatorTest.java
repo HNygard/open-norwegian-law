@@ -354,6 +354,58 @@ public class ConsolidatorTest {
         assertLedd(result, "§ 5", "Null.", "En. To. Tre.", "Ny.", "Tredje.");
     }
 
+    private static StructuredLaw threeRules() {
+        return law(new Chapter(null, 0), provision("§ 5", null, new Unit("Søknaden sendes kommunen."), new Unit("Departementet fastsetter gebyrer."),
+                new Unit("Vedtaket påklages innen fristen.")));
+    }
+
+    /** Skatteloven § 8-15 in LOV-2000-04-14-30: after the moves the number is the new one. */
+    @Test
+    void newTextForALeddThatMovedThere() {
+        Consolidated result = change(threeRules(), "! § 5 nytt første ledd skal lyde:", "Loven gjelder gårder.", "! Nåværende første til tredje ledd blir annet til fjerde ledd.",
+                "! § 5 tredje ledd skal lyde:", "Departementet fastsetter gebyrer og avgifter.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Loven gjelder gårder.", "Søknaden sendes kommunen.", "Departementet fastsetter gebyrer og avgifter.", "Vedtaket påklages innen fristen.");
+    }
+
+    @Test
+    void newTextForALeddBeforeItMoves() {
+        Consolidated result = change(threeRules(), "! § 5 nytt første ledd skal lyde:", "Loven gjelder gårder.", "! § 5 annet ledd skal lyde:", "Departementet fastsetter gebyrer og avgifter.",
+                "! Nåværende første til tredje ledd blir annet til fjerde ledd.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Loven gjelder gårder.", "Søknaden sendes kommunen.", "Departementet fastsetter gebyrer og avgifter.", "Vedtaket påklages innen fristen.");
+    }
+
+    /** LOV-1999-01-29-6 § 9 in LOV-2021-05-28-47: "nytt fjerde ledd" is the third one with its new number, as its text shows. */
+    @Test
+    void newTextForALeddWithANewNumber() {
+        String[] lines = {"! § 5 nytt første ledd skal lyde:", "Loven gjelder gårder.", "! Nåværende første til tredje ledd blir annet til nytt fjerde ledd.",
+                "! § 5 nytt fjerde ledd skal lyde:", "Vedtaket påklages innen fristen på tre uker."};
+        Consolidated result = change(threeRules(), lines);
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Loven gjelder gårder.", "Søknaden sendes kommunen.", "Departementet fastsetter gebyrer.", "Vedtaket påklages innen fristen på tre uker.");
+        lines[4] = "Kongen kan gi nærmere regler.";
+        String why = "ledd 3 became 5, not 4";
+        assertNotApplied(change(threeRules(), lines), why, why, why, why, why);
+    }
+
+    /** Straffeloven § 58 in LOV-2015-06-19-65: the line itself says which sentence it is, though another move comes after it. */
+    @Test
+    void sentenceThatMovesAndGetsANewText() {
+        Consolidated result = change(threeLedd(), "! § 5 første ledd nytt annet punktum skal lyde:", "Ny.", "! Nåværende annet punktum blir tredje punktum, og skal lyde:", "Omskrevet.",
+                "! Nåværende tredje punktum blir fjerde punktum.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "En. Ny. Omskrevet. Tre.", "Andre.", "Tredje.");
+    }
+
+    /** The order says the old annet ledd, and the text the one that comes there. */
+    @Test
+    void newTextThatIsLikeTheOtherLedd() {
+        String why = "the old or the new ledd 2?";
+        assertNotApplied(change(threeRules(), "! § 5 nytt første ledd skal lyde:", "Loven gjelder gårder.", "! § 5 annet ledd skal lyde:", "Søknaden sendes kommunen skriftlig.",
+                "! Nåværende første til tredje ledd blir annet til fjerde ledd."), why, why, why, why, why);
+    }
+
     /** LOV-2020-05-26-53: § 6 should have become § 10, so a later "§ 6 blir § 7" is about another §. */
     @Test
     void moveOfAProvisionThatShouldHaveMovedBefore() {

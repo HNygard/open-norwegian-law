@@ -7,6 +7,7 @@ import no.law.text.Sentences;
 import no.law.text.Unit;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collection;
 import java.util.Comparator;
 import java.util.HashSet;
@@ -245,11 +246,51 @@ final class Siblings {
                 }
             }
         }
+        if (isCounted) {
+            putTextsOnMoved(amendments, old, moved, texts);
+        }
         if (kind == Kind.LEDD) {
             replaced.retainAll(texts.keySet());
             checkPlaces(old.keySet(), moved, repealed, texts.keySet(), replaced);
         }
         store.accept(isCounted ? byPosition(old, moved, gone, texts, replaced) : byNumber(old, moved, gone, texts));
+    }
+
+    /** A new text for number 4, when what is there moves away and something else moves in: it is one of those two, and not a third. */
+    private void putTextsOnMoved(List<Amendment> amendments, Map<String, Unit> old, Map<String, String> moved, Map<String, Unit> texts) {
+        for (Amendment amendment : amendments) {
+            String to = amendment.hasNewText() ? resolve(LawEditor.last(amendment.operation.place).value) : null;
+            List<String> comes = moved.keySet().stream().filter(at -> moved.get(at).equals(to) && !at.equals(to)).collect(Collectors.toList());
+            if (comes.size() != 1 || !texts.containsKey(to)) {
+                continue;
+            }
+            String from = comes.get(0);
+            Unit text = texts.get(to);
+            boolean isLikeNew = isLike(words(text), words(old.get(from)));
+            if (amendment.operation.action == Action.INSERT) {
+                if (isLikeNew) {
+                    old.put(from, texts.remove(to));
+                }
+                continue;
+            }
+            if (!old.containsKey(to) || !moved.containsKey(to)) {
+                continue;
+            }
+            if (amendments.stream().anyMatch(m -> m.operation.action == Action.RENUMBER && m.instruction.equals(amendment.instruction)
+                    && resolve(LawEditor.last(m.operation.place).value).equals(from))) { // "blir tredje punktum, og skal lyde:"
+                old.put(from, texts.remove(to));
+                continue;
+            }
+            boolean isLikeOld = isLike(words(text), words(old.get(to)));
+            List<Boolean> before = amendments.stream().filter(m -> m.operation.action == Action.RENUMBER)
+                    .filter(m -> Arrays.asList(from, to).contains(resolve(LawEditor.last(m.operation.place).value)))
+                    .map(m -> amendments.indexOf(m) < amendments.indexOf(amendment)).distinct().collect(Collectors.toList());
+            boolean isNew = before.get(0);
+            if (before.size() > 1 || isLikeNew != isLikeOld && isLikeNew != isNew) {
+                throw new CannotApply("the old or the new " + kind.text + " " + to + "?");
+            }
+            old.put(isNew ? from : to, texts.remove(to));
+        }
     }
 
     /** What is added without the word "ny" must come right after what is there: 1, 2 and then 3, or a, b and then c. */
@@ -269,10 +310,11 @@ final class Siblings {
     private boolean isLikeOneThatStays(Unit unit, Map<String, Unit> old, List<Amendment> amendments) {
         Set<String> rewritten = amendments.stream().map(a -> resolve(LawEditor.last(a.operation.place).value)).collect(Collectors.toSet());
         Set<String> words = words(unit);
-        return old.entrySet().stream().filter(e -> !rewritten.contains(e.getKey())).map(e -> words(e.getValue())).anyMatch(other -> {
-            long same = other.stream().filter(words::contains).count();
-            return same * 2 > Math.min(words.size(), other.size());
-        });
+        return old.entrySet().stream().filter(e -> !rewritten.contains(e.getKey())).anyMatch(e -> isLike(words, words(e.getValue())));
+    }
+
+    private static boolean isLike(Set<String> words, Set<String> other) {
+        return other.stream().filter(words::contains).count() * 2 > Math.min(words.size(), other.size());
     }
 
     /** The new texts have nothing of the old ones: we may be in another § than the act means. */
