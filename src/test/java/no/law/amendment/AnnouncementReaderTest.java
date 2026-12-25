@@ -497,6 +497,15 @@ public class AnnouncementReaderTest {
         }
     }
 
+    /** LOV-2005-06-17-84: "24." is not part of the text of "23.", and what comes after it is about the law it names. */
+    @Test
+    void changesOfTheChangesInALaw() {
+        Announcement out = read("LOV-2005-06-17-84", "! 23. I nr. 33 skal endringen i plan- og bygningslov 14. juni 1985 nr. 77 § 59 annet ledd lyde:", "Ny.",
+                "24. I nr. 34 gjøres følgende endringer i endringene i lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse:", "! Endringen av § 2-2 første ledd skal lyde:", "Ny.");
+        assertAmendments(out, "LOV-1985-06-14-77: replace § 59/ledd 2");
+        assertEquals("LOV-1992-06-26-86", out.unknown.get(0).lawId);
+    }
+
     /** LOV-2014-06-20-24, LOV-2019-12-20-110, LOV-2009-12-11-112, LOV-1992-01-24-11: the changes are in the act, not in the law that act changes. */
     @Test
     void openingOfTheChangesInAPartOfAnAct() {

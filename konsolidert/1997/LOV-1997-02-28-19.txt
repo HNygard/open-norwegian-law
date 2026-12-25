@@ -8,7 +8,7 @@ Endringslover: LOV-1997-02-28-20, LOV-1997-06-06-35, LOV-1997-06-06-36, LOV-1997
 
 Lov om folketrygd (folketrygdloven).
 
-IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 1183 endringer er ikke satt inn:
   LOV-1997-02-28-20: Innholdsoversikten innledningsvis i kapittel 15 skal lyde: (not understood)
   LOV-1997-02-28-20: § 15-8 Refusjon i underholdsbidrag blir ny § 15-10 Refusjon i underholdsbidrag. (not understood)
   LOV-1997-02-28-20: § 15-10 Fødselsstønad til enslig mor oppheves. (not understood)
@@ -273,9 +273,11 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2006-12-22-94: § 4-9 første punktum skal lyde: (no § 4-9)
   LOV-2006-12-22-95: § 4-24 annet ledd bokstav e skal lyde: (no § 4-24)
   LOV-2006-12-22-95: § 4-25 første ledd bokstav e skal lyde: (no § 4-25)
+  LOV-2006-12-22-95: § 2-9 annet ledd skal lyde: (it changes LOV-2006-04-21-10, which changed the same §)
   LOV-2007-02-23-10: § 25-5 første ledd annet punktum skal lyde: (§ 25-5 ledd 1 has no punktum 2)
   LOV-2007-02-23-10: I kapittel 25 innholdsoversikten skal andre strekpunkt lyde: (not understood)
   LOV-2007-02-23-10: § 25-3 Tvangsmulkt tredje ledd tredje punktum skal lyde: (not understood)
+  LOV-2007-06-15-21: § 2-9 fjerde ledd andre punktum skal lyde: (an earlier change of § 2-9 was left out)
   LOV-2007-06-15-21: § 4-11 andre ledd tredje punktum skal lyde: (no § 4-11)
   LOV-2007-06-15-21: § 4-20 femte ledd skal lyde: (no § 4-20)
   LOV-2007-06-15-21: § 4-25 første ledd bokstav d skal lyde: (no § 4-25)
@@ -292,6 +294,7 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2008-06-27-52: § 14-6 første ledd nytt tredje punktum skal lyde: (an earlier change of § 14-6 was left out)
   LOV-2008-06-27-52: § 14-7 første ledd skal lyde: (an earlier change of § 14-7 was left out)
   LOV-2008-12-12-83: § 12-13 nr. 1 annet ledd skal lyde: (an earlier change of § 12-13 was left out)
+  LOV-2008-12-19-106: § 2-9 første ledd bokstav b skal lyde: (an earlier change of § 2-9 was left out)
   LOV-2008-12-19-106: § 3-26 tredje ledd bokstav e skal lyde: (an earlier change of § 3-26 was left out)
   LOV-2008-12-19-106: § 4-24 annet ledd skal lyde: (no § 4-24)
   LOV-2008-12-19-106: § 4-25 første ledd skal lyde: (no § 4-25)
@@ -337,6 +340,10 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2009-12-11-112: § 3-26 femte og sjette ledd skal lyde: (an earlier change of § 3-26 was left out)
   LOV-2009-12-11-112: Gjeldende sjette og sjuende ledd blir nye sjuende og åttende ledd. (an earlier change of § 3-26 was left out)
   LOV-2009-12-11-112: Gjeldende sjette og sjuende ledd blir nye sjuende og åttende ledd. (an earlier change of § 3-26 was left out)
+  LOV-2009-12-11-112: § 19-16 skal lyde: (it changes LOV-2009-06-05-32, which changed the same §)
+  LOV-2009-12-11-112: I endringen av § 19-8 skal nytt sjette ledd lyde: (it changes LOV-2009-06-05-32, which changed the same §)
+  LOV-2009-12-11-112: Nåværende sjette til åttende ledd blir sjuende til niende ledd. (it changes LOV-2009-06-05-32, which changed the same §)
+  LOV-2009-12-11-112: Etter endringen av § 19-15 tilføyes følgende endring: (it changes LOV-2009-06-05-32, which changed the same §)
   LOV-2009-12-11-121: § 23-3 annet ledd nr. 1 bokstav a skal lyde: (an earlier change of § 23-3 was left out)
   LOV-2009-12-11-121: § 24-3 fjerde ledd skal lyde: (an earlier change of § 24-3 was left out)
   LOV-2009-12-11-121: Nåværende fjerde ledd blir nytt femte ledd. (an earlier change of § 24-3 was left out)
@@ -400,6 +407,9 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2010-12-17-77: § 20-12 tredje og fjerde ledd skal lyde: (no § 20-12)
   LOV-2010-12-17-77: § 20-12 tredje og fjerde ledd skal lyde: (no § 20-12)
   LOV-2010-12-17-77: § 20-18 tredje ledd første punktum skal lyde: (no § 20-18)
+  LOV-2010-12-17-77: § 19-14 tredje ledd første punktum skal lyde: (it changes LOV-2009-06-05-32, which changed the same §)
+  LOV-2010-12-17-77: I endringen av § 19-6 skal tredje og fjerde ledd lyde: (it changes LOV-2009-06-05-32, which changed the same §)
+  LOV-2010-12-17-77: I endringen av § 19-8 skal første til femte, samt sjuende ledd lyde: (it changes LOV-2009-06-05-32, which changed the same §)
   LOV-2010-12-17-80: § 4-4 første og nytt andre ledd skal lyde: (no § 4-4)
   LOV-2010-12-17-80: § 4-4 første og nytt andre ledd skal lyde: (no § 4-4)
   LOV-2010-12-17-80: Gjeldande andre til fjerde ledd blir tredje til femte ledd. (no § 4-4)
@@ -459,6 +469,7 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2011-06-24-30: § 5-4 andre ledd skal lyde: (an earlier change of § 5-4 was left out)
   LOV-2011-06-24-30: § 23-3 andre ledd nr. 2 bokstav f skal lyde: (an earlier change of § 23-3 was left out)
   LOV-2011-06-24-30: Strekpunkt fem i innledningen til kapittel 21 om saksbehandling i trygdesaker skal lyde: (not understood)
+  LOV-2011-11-25-43: § 2-9 første ledd bokstav b skal lyde: (an earlier change of § 2-9 was left out)
   LOV-2011-11-25-43: § 3-30 tredje ledd andre punktum skal lyde: (an earlier change of § 3-30 was left out)
   LOV-2011-11-25-43: § 3-30 tredje ledd tredje punktum blir oppheva. (an earlier change of § 3-30 was left out)
   LOV-2011-11-25-43: § 4-4 femte ledd skal lyde: (no § 4-4)
@@ -546,12 +557,21 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2013-06-14-33: § 20-20 fjerde og femte ledd skal lyde: (no § 20-20)
   LOV-2013-06-14-33: § 20-20 fjerde og femte ledd skal lyde: (no § 20-20)
   LOV-2013-06-14-33: Nåværende femte ledd blir nytt sjette ledd. (no § 20-20)
+  LOV-2013-06-14-33: Endringen av § 3-2 fjerde ledd bokstav a skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2013-06-14-33: Endringen av § 3-5 skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2013-06-14-33: Endringen av § 3-26 tredje ledd bokstav a skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2013-06-14-33: Endringen «Nåværende § 12-16 blir ny § 12-19 og skal lyde:» oppheves. (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2013-06-14-33: Endringen «§ 19-4 første ledd andre punktum skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2013-06-14-33: skal lyde: «§ 19-4 tredje punktum skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2013-06-14-33: Endringen av § 20-2 nytt tredje punktum skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2013-06-14-33: Etter endringen av § 20-10 og foran endringen av § 20-14 skal ny endring lyde: (it changes LOV-2011-12-16-59, which changed the same §)
   LOV-2013-06-21-68: I lov 28. februar 1997 nr. 19 om folketrygd skal § 23-3 andre ledd nr. 2 ny bokstav f lyde: (an earlier change of § 23-3 was left out)
   LOV-2013-06-21-79: I lov 28. februar 1997 nr. 19 om folketrygd skal § 5-24 a andre ledd bokstav c ledd lyde: (not understood)
   LOV-2013-12-13-105: § 15-9 andre ledd skal lyde: (an earlier change of § 15-9 was left out)
   LOV-2013-12-13-115: § 23-3 annet ledd nr. 1 bokstav b skal lyde: (an earlier change of § 23-3 was left out)
   LOV-2013-12-13-115: § 23-3 annet ledd nr. 2 ny bokstav g skal lyde: (an earlier change of § 23-3 was left out)
   LOV-2014-06-06-20: § 14-9 femte ledd tredje punktum skal lyde: (an earlier change of § 14-9 was left out)
+  LOV-2014-06-20-24: I § 2-6 andre ledd første punktum og § 2-9 første ledd bokstav b skal ordet «uførepensjon» erstattes med ordet «uføretrygd». (an earlier change of § 2-9 was left out)
   LOV-2014-06-20-24: § 3-2 fjerde ledd bokstav b skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2014-06-20-24: I § 4-24 andre ledd bokstav c og § 4-25 første ledd bokstav c skal ordet «uførepensjon» erstattes med ordet «uføretrygd». (no § 4-24)
   LOV-2014-06-20-24: I § 4-24 andre ledd bokstav c og § 4-25 første ledd bokstav c skal ordet «uførepensjon» erstattes med ordet «uføretrygd». (no § 4-25)
@@ -561,6 +581,7 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2014-06-20-24: § 19-8 fjerde ledd første og andre punktum skal lyde: (an earlier change of § 19-8 was left out)
   LOV-2014-06-20-24: § 19-8 fjerde ledd første og andre punktum skal lyde: (an earlier change of § 19-8 was left out)
   LOV-2014-06-20-24: § 19-8 fjerde ledd nåværende andre punktum blir tredje punktum. (an earlier change of § 19-8 was left out)
+  LOV-2014-06-20-24: § 19-16 tredje ledd skal lyde: (an earlier change of § 19-16 was left out)
   LOV-2014-06-20-24: § 19-20 første ledd første punktum skal lyde: (an earlier change of § 19-20 was left out)
   LOV-2014-06-20-24: § 19-20 andre ledd skal lyde: (an earlier change of § 19-20 was left out)
   LOV-2014-06-20-24: Åttende strekpunkt skal lyde: (no § 19-22)
@@ -583,6 +604,14 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2014-06-20-24: Sjette strekpunkt i innholdsfortegnelsen til kapittel 18 skal lyde: (not understood)
   LOV-2014-06-20-24: Nytt strekpunkt sytten i innholdsfortegnelsen til kapittel 19 skal lyde: (not understood)
   LOV-2014-06-20-24: Nytt strekpunkt tyve skal lyde: (not understood)
+  LOV-2014-06-20-24: § 12-1 skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2014-06-20-24: § 12-5 tredje ledd skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2014-06-20-24: § 12-9 fjerde ledd skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2014-06-20-24: Endringen av § 12-1 skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2014-06-20-24: Endringen av § 12-2 første ledd første punktum skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2014-06-20-24: Endringen av § 12-5 tredje ledd skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2014-06-20-24: Endringen av § 12-7 skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
+  LOV-2014-06-20-24: Endringen av § 12-8 skal lyde: (it changes LOV-2011-12-16-59, which changed the same §)
   LOV-2014-06-20-32: § 23-2 nest siste ledd skal lyde: (not understood)
   LOV-2014-12-19-73: I følgende bestemmelser skal ordet «uførepensjon» erstattes med ordet «uføretrygd»: § 14-14 tredje ledd (an earlier change of § 14-14 was left out)
   LOV-2014-12-19-73: I følgende bestemmelser skal ordet «uførepensjon» erstattes med ordet «uføretrygd»: § 15-14 første punktum («uførepensjon» is not there)
@@ -635,6 +664,7 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2015-12-18-103: § 4-10 andre og tredje ledd skal lyde: (no § 4-10)
   LOV-2015-12-18-103: § 4-20 tredje ledd skal lyde: (no § 4-20)
   LOV-2015-12-18-103: § 4-20 femte ledd skal lyde: (no § 4-20)
+  LOV-2015-12-18-103: § 12-5 første ledd første punktum skal lyde: (an earlier change of § 12-5 was left out)
   LOV-2015-12-18-103: § 12-9 andre ledd bokstav a skal lyde: (an earlier change of § 12-9 was left out)
   LOV-2015-12-18-103: § 12-14 andre ledd andre punktum skal lyde: (an earlier change of § 12-14 was left out)
   LOV-2015-12-18-103: § 12-16 andre ledd skal lyde: (a move in § 12-16 was not understood)
@@ -743,6 +773,7 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2018-12-07-90: Noverande sjette ledd blir nytt sjuande ledd. (an earlier change of § 14-9 was left out)
   LOV-2018-12-07-90: § 14-14 første ledd andre punktum skal lyde: (an earlier change of § 14-14 was left out)
   LOV-2018-12-07-90: § 14-16 andre ledd skal lyde: (an earlier change of § 14-16 was left out)
+  LOV-2018-12-20-98: § 2-9 første ledd bokstav b skal lyde: (an earlier change of § 2-9 was left out)
   LOV-2018-12-20-98: § 3-2 første ledd skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2018-12-20-98: § 3-5 fjerde ledd bokstav b andre punktum skal lyde: (an earlier change of § 3-5 was left out)
   LOV-2018-12-20-98: § 3-15 første ledd andre punktum skal lyde: (an earlier change of § 3-15 was left out)
@@ -870,8 +901,17 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2020-12-18-138: § 4-25 første ledd bokstav b skal lyde: (no § 4-25)
   LOV-2020-12-18-138: § 4-25 annet ledd skal lyde: (no § 4-25)
   LOV-2020-12-18-138: I innholdsfortegnelsen i kapittel 25 skal første, tredje og tiende strekpunkt lyde: (not understood)
+  LOV-2020-12-18-138: Endringen av § 17-3 første ledd bokstav c skal lyde: (it changes LOV-2019-12-20-84, which changed the same §)
+  LOV-2020-12-18-138: Endringen av § 17-3 tredje ledd skal lyde: (it changes LOV-2019-12-20-84, which changed the same §)
+  LOV-2020-12-18-138: Endringen av § 17-4 fjerde ledd bokstav c andre punktum skal lyde: (it changes LOV-2019-12-20-84, which changed the same §)
+  LOV-2020-12-18-138: Endringen av § 17-7 andre og fjerde ledd oppheves. (it changes LOV-2019-12-20-84, which changed the same §)
+  LOV-2020-12-18-138: Endringen av § 18-2 tredje ledd skal lyde: (it changes LOV-2019-12-20-84, which changed the same §)
+  LOV-2020-12-18-138: Endringen av § 18-3 tredje ledd skal lyde: (it changes LOV-2019-12-20-84, which changed the same §)
+  LOV-2020-12-18-138: Endringen av § 18-5 første og andre ledd oppheves. (it changes LOV-2019-12-20-84, which changed the same §)
   LOV-2020-12-18-139: Kapittel 17 skal lyde: (text before the first § of the chapter)
   LOV-2020-12-18-139: Nytt kapittel 17 A skal lyde: (text before the first § of the chapter)
+  LOV-2020-12-18-139: § 18-3 første ledd skal lyde: (an earlier change of § 18-3 was left out)
+  LOV-2020-12-18-139: § 18-3 andre ledd bokstav b skal lyde: (an earlier change of § 18-3 was left out)
   LOV-2020-12-18-139: § 18-8 fjerde ledd skal lyde: (an earlier change of § 18-8 was left out)
   LOV-2020-12-18-139: I § 19-11 skal første ledd nytt sjette punktum lyde: (an earlier change of § 19-11 was left out)
   LOV-2020-12-18-139: Innholdsfortegnelsen til kapittel 18 fjerde, femte og sjuende strekpunkt skal lyde: (not understood)
@@ -884,6 +924,8 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2021-05-07-30: § 17-3 fjerde ledd skal lyde: (an earlier change of § 17-3 was left out)
   LOV-2021-05-07-30: § 17-4 fjerde ledd bokstav a skal lyde: (an earlier change of § 17-4 was left out)
   LOV-2021-05-07-30: § 17-7 femte ledd første punktum skal lyde: (an earlier change of § 17-7 was left out)
+  LOV-2021-05-07-30: § 18-2 fjerde ledd skal lyde: (an earlier change of § 18-2 was left out)
+  LOV-2021-05-07-30: § 18-3 tredje ledd skal lyde: (an earlier change of § 18-3 was left out)
   LOV-2021-05-07-30: § 19-8 sjette ledd bokstav b skal lyde: (an earlier change of § 19-8 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-05-21-38: § 8-8 andre og nytt tredje ledd skal lyde: (an earlier change of § 8-8 was left out)
@@ -1015,6 +1057,7 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2023-03-03-2: Nåværende § 21-11 a sjette til åttende ledd blir syvende til nytt niende ledd. (an earlier change of § 21-11a was left out)
   LOV-2023-03-03-2: I § 25-6 første, andre og tredje ledd skal «Helsedirektoratet» endres til «Helsedirektoratet eller det organ Helsedirektoratet bestemmer». («Helsedirektoratet» is not there)
   LOV-2023-06-02-17: Lov om endringer i lov om midlertidige endringer i lovverket som følge av ankomst av fordrevne fra Ukraina (videreføring mv.) (listed as changed, but no change was read)
+  LOV-2023-06-16-36: § 2-9 første ledd bokstav b skal lyde: (an earlier change of § 2-9 was left out)
   LOV-2023-06-16-36: § 3-2 femte ledd andre punktum skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2023-06-16-36: § 3-5 første ledd første punktum skal lyde: (an earlier change of § 3-5 was left out)
   LOV-2023-06-16-36: § 3-5 fjerde ledd bokstav a skal lyde: (an earlier change of § 3-5 was left out)
@@ -1027,6 +1070,7 @@ IKKE FULLSTENDIG: 1139 endringer er ikke satt inn:
   LOV-2023-06-16-36: § 13-2 andre ledd åttende strekpunkt skal lyde: (an earlier change of § 13-2 was left out)
   LOV-2023-06-16-36: § 15-13 første ledd første punktum skal lyde: (an earlier change of § 15-13 was left out)
   LOV-2023-06-16-36: § 17-4 fjerde ledd bokstav a skal lyde: (an earlier change of § 17-4 was left out)
+  LOV-2023-06-16-36: § 18-3 tredje ledd skal lyde: (an earlier change of § 18-3 was left out)
   LOV-2023-06-16-36: § 19-8 fjerde ledd tredje punktum bokstav a skal lyde: (an earlier change of § 19-8 was left out)
   LOV-2023-06-16-36: § 19-20 andre ledd skal lyde: (an earlier change of § 19-20 was left out)
   LOV-2023-06-16-36: § 22-10 tredje ledd bokstavene d, e og f skal lyde: (an earlier change of § 22-10 was left out)
@@ -1385,13 +1429,14 @@ Frivillig medlemskap gjelder tidligst fra det tidspunkt da Arbeids- og velferdse
 § 2-9. Trygdedekning ved frivillig medlemskap utenfor Norge
 En person som er frivillig medlem etter bestemmelsene i § 2-8, kan få følgende trygdedekning:
   a) stønad etter kapittel 5 (helsetjenester), kapittel 7 (gravferd) og § 14-17 (engangsstønad ved fødsel og adopsjon),
-  b) stønad og pensjon etter kapitlene 4 (arbeidsløshet), 6 (grunnstønad og hjelpestønad), 7 (gravferd), 11 (arbeidsavklaringspenger), 11 A (tilleggsstønader til arbeidsrettede tiltak), 12 (uføretrygd), 15 (enslig mor eller far), 17 (gjenlevende ektefelle og tidligere familiepleier), 17 A (gjenlevende ektefelle og tidligere familiepleier), 18 (barnepensjon), 19 (alderspensjon) og 20 (ny alderspensjon), eller
+  b) stønad og pensjon etter kapitlene 4 (arbeidsløshet), 6 (grunnstønad og hjelpestønad), 7 (gravferd), 10 (medisinsk rehabilitering), 11 (yrkesrettet attføring), 12 (tidsbegrenset uførestønad eller uførepensjon), 15 (enslig mor eller far), 16 (tidligere familiepleier), 17 (gjenlevende ektefelle), 18 (barnepensjon) og 19 (alderspensjon), eller
   c) alle ytelsene etter bokstavene a og b.
 Arbeids- og velferdsdirektoratet kan samtykke i at medlemskap med dekning etter bokstavene a og c også skal omfatte sykepenger etter kapittel 8 og foreldrepenger etter kapittel 14.
 Trygdedekningen etter første ledd bokstavene b og c kan omfatte særfordeler ved yrkesskade etter særskilt samtykke fra Arbeids- og velferdsdirektoratet, se kapittel 13.
-Sykepenger ytes etter bestemmelsene om sykepenger for arbeidstakere. Det ytes ikke sykepenger i de første 16 dagene etter at vedkommende ble arbeidsufør. Sykepengegrunnlaget skal svare til grunnlaget for avgiftsbetalingen. Dette gjelder også for sykepenger som ytes etter hjemkomst til Norge.
+Sykepenger ytes etter bestemmelsene om sykepenger for arbeidstakere. Det ytes ikke sykepenger i de første 14 dagene etter at vedkommende ble arbeidsufør. Sykepengegrunnlaget skal svare til grunnlaget for avgiftsbetalingen. Dette gjelder også for sykepenger som ytes etter hjemkomst til Norge.
 En person som mottar pensjon fra folketrygden, kan gis medlemskap med dekning etter første ledd bokstavene b eller c bare for tidsrom da vedkommende har avgiftspliktig inntekt som arbeidstaker eller selvstendig næringsdrivende.
 Departementet gir forskrifter om når det kan gis samtykke etter andre og tredje ledd.
+[usikker: LOV-2006-12-22-95, LOV-2007-06-15-21, LOV-2008-12-19-106, LOV-2011-11-25-43, LOV-2014-06-20-24, LOV-2018-12-20-98, LOV-2023-06-16-36]
 
 § 2-10. Opptjening av rettigheter for personer med begrenset medlemskap
 Tidsrom med begrenset medlemskap gir bare grunnlag for å opptjene, innvilge eller utbetale de ytelsene som medlemskapet omfatter. Dette gjelder likevel ikke dersom noe annet er bestemt i denne loven.
@@ -1457,7 +1502,7 @@ Full grunnpensjon utgjør likevel 75 prosent av grunnbeløpet dersom pensjoniste
 I tillegg til de personene som er likestilt med ektefeller etter § 1-5, skal bestemmelsene i fjerde ledd også gjelde for samboerpar som har levd sammen i 12 av de siste 18 månedene.
 Bestemmelsen i fjerde ledd gjelder ikke for en person som mottar rehabiliteringspenger eller attføringspenger.
 En flyktning (§ 1-7) som er medlem i trygden, får full grunnpensjon uten hensyn til bestemmelsene om trygdetid.
-[usikker: LOV-1997-06-13-60, LOV-1997-06-19-86, LOV-1998-11-27-69, LOV-2000-06-30-57, LOV-2003-06-20-54, LOV-2003-12-19-135, LOV-2011-12-16-58, LOV-2011-12-16-59, LOV-2014-06-20-24, LOV-2015-12-18-103, LOV-2018-12-20-98, LOV-2019-12-20-84, LOV-2023-06-16-36]
+[usikker: LOV-1997-06-13-60, LOV-1997-06-19-86, LOV-1998-11-27-69, LOV-2000-06-30-57, LOV-2003-06-20-54, LOV-2003-12-19-135, LOV-2011-12-16-58, LOV-2011-12-16-59, LOV-2013-06-14-33, LOV-2014-06-20-24, LOV-2015-12-18-103, LOV-2018-12-20-98, LOV-2019-12-20-84, LOV-2023-06-16-36]
 
 § 3-3. Særtillegg
 Særtillegg ytes til pensjonister som ikke har rett til tilleggspensjon eller har tilleggspensjon som er mindre enn særtillegget. Særtillegget faller bort i den utstrekning det ytes tilleggspensjon. Det ytes ikke særtillegg til alderspensjon gitt med virkning etter 2010 for personer født fra og med 1943, se §§ 19-8 og 19-9.
@@ -1481,7 +1526,7 @@ Når samlet trygdetid utgjør minst tre år, avrundes trygdetiden til nærmeste 
 Trygdetid i alderspensjoner medregnes fra utløpet av det året ligningen for det aktuelle året er ferdig.
 For en alderspensjonist som ved fylte 67 år hadde rett til uførepensjon etter kapittel 12, skal trygdetiden minst svare til trygdetiden for uførepensjonen.
 Trygdetid etter andre ledd regnes som botid, se §§ 12-3, 17-4, 18-3 og 19-3. Som botid regnes også tidsrom som medlem i trygden i år da vedkommende opptjente pensjonspoeng etter tredje ledd.
-[usikker: LOV-2011-12-16-59, LOV-2016-05-27-14, LOV-2016-06-17-25, LOV-2018-12-20-98, LOV-2019-12-20-84, LOV-2023-06-16-36]
+[usikker: LOV-2011-12-16-59, LOV-2013-06-14-33, LOV-2016-05-27-14, LOV-2016-06-17-25, LOV-2018-12-20-98, LOV-2019-12-20-84, LOV-2023-06-16-36]
 
 § 3-7. Trygdetid ved beregning av omstillingsstønad, pensjon og overgangsstønad til gjenlevende ektefelle
 Grunnpensjonen fastsettes ut fra den avdødes trygdetid etter følgende regler:
@@ -2639,6 +2684,7 @@ Bestemmelser om
   - uførepensjon ved yrkesskade står i § 12-18.
 § 12-1. Formål
 Formålet med uføretrygd er å sikre inntekt for personer som har fått sin inntektsevne eller arbeidsevne varig nedsatt på grunn av sykdom, skade eller lyte.
+[usikker: LOV-2014-06-20-24]
 
 § 12-1 a. Forholdet til bestemmelser om internasjonal trygdekoordinering
 Uføretrygd er en ytelse ved uførhet etter trygdeforordningen. Bestemmelsene i dette kapitlet skal fravikes i den utstrekning det er nødvendig av hensyn til relevante bestemmelser i EØS-avtalens hoveddel, trygdeforordningen, gjennomføringsforordningen og bi- og multilaterale trygdeavtaler, se §§ 1-3 a og 1-3 b.
@@ -2651,7 +2697,7 @@ Vilkåret om tre års forutgående medlemskap i første ledd gjelder ikke for en
   a) vedkommende ble ufør før fylte 26 år og da var medlem i trygden, eller
   b) vedkommende etter fylte 16 år har vært medlem i trygden med unntak av maksimum fem år.
 Vilkåret i første ledd gjelder ikke dersom vedkommende var medlem i folketrygden på uføretidspunktet og uføretrygd ved 100 prosent uføregrad, beregnet på grunnlag av trygdetiden fram til uføretidspunktet, minst svarer til halvparten av full minsteytelse for vedkommende etter § 12-13 andre ledd. Framtidig trygdetid skal da ikke regnes med, se § 12-12 femte ledd.
-[usikker: LOV-2011-12-16-59, LOV-2016-12-20-105, LOV-2019-12-20-84, LOV-2025-12-22-117, LOV-2026-06-23-65]
+[usikker: LOV-2011-12-16-59, LOV-2014-06-20-24, LOV-2016-12-20-105, LOV-2019-12-20-84, LOV-2025-12-22-117, LOV-2026-06-23-65]
 
 § 12-3. Fortsatt medlemskap
 Det er et vilkår for rett til uføretrygd at vedkommende fortsatt er medlem i folketrygden. Den som ikke er medlem i folketrygden, får likevel uføretrygd dersom vedkommende har minst 20 års trygdetid etter § 12-12 andre ledd (botid). Til den som har mindre enn 20 års botid, ytes det uføretrygd på grunnlag av beregningsgrunnlaget etter § 12-11, men slik at år før uføretidspunktet da vedkommende ikke har hatt pensjonsgivende inntekt over grunnbeløpet, ikke regnes som trygdetid ved beregningen av ytelsen.
@@ -2667,9 +2713,10 @@ Vilkåret i andre ledd første punktum skal likevel ikke gjelde dersom medlemmet
 [usikker: LOV-2011-12-16-59, LOV-2017-12-19-113, LOV-2023-06-16-36]
 
 § 12-5. Hensiktsmessig behandling og arbeidsrettede tiltak
-Det er et vilkår for rett til uføretrygd at vedkommende har gjennomgått hensiktsmessig behandling for å bedre inntektsevnen. Med mindre åpenbare grunner tilsier at arbeidsrettede tiltak ikke er hensiktsmessige, kan uføretrygd bare gis dersom vedkommende har gjennomført eller har forsøkt å gjennomføre individuelle og hensiktsmessige arbeidsrettede tiltak uten at inntektsevnen er bedret.
+Det er et vilkår for rett til uføretrygd at vedkommende har gjennomgått hensiktsmessig behandling for å bedre arbeidsevnen. Med mindre åpenbare grunner tilsier at arbeidsrettede tiltak ikke er hensiktsmessige, kan uføretrygd bare gis dersom vedkommende har gjennomført eller har forsøkt å gjennomføre individuelle og hensiktsmessige arbeidsrettede tiltak uten at inntektsevnen er bedret.
 Når det skal avgjøres om et behandlingstiltak eller et arbeidsrettet tiltak er hensiktsmessig, legges det vekt på alder, evner, utdanning, yrkesbakgrunn og arbeidsmuligheter. Det skal også legges vekt på om vedkommende kan få arbeid dersom han eller hun pendler eller flytter.
 En person som er under 35 år og som har rusmiddelproblemer eller psykososiale problemer, kan gis uføretrygd bare dersom vedkommende har gjennomført eller har forsøkt å gjennomføre et individuelt og hensiktsmessig attføringsopplegg uten at inntektsevnen er bedret. Dette gjelder likevel ikke når en basisgruppe eller en annen tverrfaglig arbeidsgruppe finner at attføring åpenbart er hensiktsløst, se § 20-9.
+[usikker: LOV-2014-06-20-24, LOV-2015-12-18-103]
 
 § 12-6. Sykdom, skade eller lyte – krav til årsakssammenheng
 Det er et vilkår for rett til uføretrygd at vedkommende har varig sykdom, skade eller lyte.
@@ -2681,7 +2728,7 @@ Det er et vilkår for rett til uføretrygd at evnen til å utføre inntektsgiven
 For personer som mottar arbeidsavklaringspenger når krav om uføretrygd settes fram, er det tilstrekkelig at inntektsevnen er varig nedsatt med 40 prosent.
 Uføretidspunktet er tidspunktet da inntektsevnen ble varig nedsatt med minst halvparten.
 Ved vurderingen av hvor mye inntektsevnen er nedsatt, legges det vekt på alder, evner, utdanning, yrkesbakgrunn, arbeidsmuligheter på hjemstedet eller andre steder der det er rimelig at vedkommende tar arbeid. Inntektsmulighetene i ethvert arbeid som vedkommende nå kan utføre (inntekt etter uførhet) sammenlignes med inntektsmulighetene som vedkommende hadde før uføretidspunktet (inntekt før uførhet). Dersom sykdommen, skaden eller lytet har redusert inntektsevnen gradvis over flere år, kan det tas utgangspunkt i inntektsevnen før sykdommen, skaden eller lytet oppstod.
-[usikker: LOV-2014-12-19-73]
+[usikker: LOV-2014-06-20-24, LOV-2014-12-19-73]
 
 § 12-8. Fastsetting av inntekt før og etter uførhet
 Inntekt før uførhet fastsettes til personens normale årsinntekt i full stilling før uføretidspunktet. For selvstendig næringsdrivende legges den gjennomsnittlige inntekten for de siste tre kalenderårene før uføretidspunktet til grunn.
@@ -2693,14 +2740,14 @@ Inntekt etter uførhet fastsettes til den inntekt han eller hun forutsettes å k
 Inntekt før og etter uførhet oppjusteres i samsvar med senere reguleringer av grunnbeløpet.
 Som inntekt etter paragrafen her regnes all pensjonsgivende inntekt, se § 3-15. Det kan gjøres unntak for inntekt som skriver seg fra en avsluttet aktivitet. Inntekt som ikke er uttrykk for reell inntektsevne, medregnes likevel ikke for arbeidstakere.
 Departementet kan i forskrift gi nærmere regler om fastsetting av inntekt før og etter uførhet, blant annet om stillingsandelens betydning og om at visse inntekter ikke skal medregnes.
-[usikker: LOV-2011-12-16-59]
+[usikker: LOV-2011-12-16-59, LOV-2014-06-20-24]
 
 § 12-9. Fastsetting og endring av uføregrad
 Det skal fastsettes en uføregrad ved å sammenligne inntektsevne før og etter uførhet, se § 12-7. Dersom personen har tapt hele inntektsevnen, skal uføregraden settes til 100 prosent. Dersom personen har tapt en del av inntektsevnen, skal uføregraden svare til den delen av inntektsevnen som er tapt. Uførheten graderes i trinn på fem prosentpoeng. Det skal alltid vurderes om uføregraden skal settes lavere enn 100 prosent.
 Den fastsatte uføregraden endres ikke selv om uføretrygden reduseres på grunn av inntekt, se § 12-14.
 Dersom uføretrygden faller bort etter § 12-14 tredje ledd, kan vedkommende beholde retten til uføretrygd med opprinnelig uføregrad i inntil fem år (hvilende rett) ved å melde fra til Arbeids- og velferdsetaten. Retten til ytelsen kan etter søknad beholdes i ytterligere fem år.
 Uføregraden kan økes dersom inntektsevnen blir ytterligere nedsatt og det settes fram krav om økt uføregrad. Det skal da fastsettes et nytt uføretidspunkt dersom dette er til fordel for vedkommende.
-[usikker: LOV-2014-12-19-73, LOV-2015-12-18-103, LOV-2025-12-22-117]
+[usikker: LOV-2014-06-20-24, LOV-2014-12-19-73, LOV-2015-12-18-103, LOV-2025-12-22-117]
 
 § 12-10. Uføretrygd til hjemmearbeidende ektefelle
 Det er et vilkår for at en hjemmearbeidende ektefelle skal få rett til uføretrygd, at evnen til å utføre arbeid i hjemmet (arbeidsevnen) er varig nedsatt med minst halvparten.
@@ -3294,7 +3341,7 @@ Vilkåret i første ledd gjelder ikke dersom den avdøde var medlem i trygden p�
 Den gjenlevende har rett til ytelser etter fjerde ledd tidligst fra det tidspunktet den avdøde ville ha vært medlem i ett år dersom dødsfallet ikke hadde skjedd.
 Tidsrom da avdøde hadde avtalefestet pensjon med statstilskott skal være likestilt med tidsrom med pensjon fra folketrygden ved anvendelsen av bestemmelsen i første ledd bokstav b. Det samme gjelder tidsrom med pensjon fra en lovfestet pensjonsordning som er tilpasset folketrygden ved at det ikke gis ordinær pensjon til gjenlevende ektefelle.
 Vilkåret i første ledd gjelder ikke når avdøde var medlem i folketrygden ved dødsfallet og kunne tilstås en ytelse på grunnlag av tidligere opptjening minst svarende til folketrygdens grunnbeløp. Med «ytelse på grunnlag av tidligere opptjening» menes en ytelse beregnet etter reglene for alderspensjon i kapittel 3 på grunnlag av poengår og perioder som medlem av folketrygden fram til uførheten inntrådte.
-[usikker: LOV-2019-12-20-84, LOV-2020-12-18-139, LOV-2021-05-07-30]
+[usikker: LOV-2019-12-20-84, LOV-2020-12-18-138, LOV-2020-12-18-139, LOV-2021-05-07-30]
 
 § 17-4. Fortsatt medlemskap
 Det er et vilkår for rett til ytelser etter dette kapitlet at vedkommende er medlem i trygden.
@@ -3303,7 +3350,7 @@ Den som ikke fyller vilkåret i første ledd, får likevel pensjon eller overgan
   b) grunnpensjon etter en trygdetid som svarer til det antall poengår tilleggspensjonen er beregnet etter.
 Det ytes særtillegg på grunnlag av samme trygdetid som grunnpensjonen ytes etter.
 Pensjon eller overgangsstønad etter unntaksbestemmelsene i § 17-3 fjerde, femte og sjuende ledd, tilleggspensjon etter bestemmelsene i § 3-21 om medregning av framtidige pensjonspoeng for unge uføre, og garantert tilleggspensjon etter bestemmelsene i § 3-22 beholdes bare så lenge den gjenlevende er medlem i trygden. Det samme gjelder pensjon eller overgangsstønad til en flyktning som får pensjonen beregnet på grunnlag av bestemmelsene i § 3-2 sjette ledd og § 3-9 tredje ledd.
-[usikker: LOV-2014-06-20-24, LOV-2019-12-20-84, LOV-2020-12-18-139, LOV-2021-05-07-30, LOV-2023-06-16-36]
+[usikker: LOV-2014-06-20-24, LOV-2019-12-20-84, LOV-2020-12-18-138, LOV-2020-12-18-139, LOV-2021-05-07-30, LOV-2023-06-16-36]
 
 § 17-5. Vilkår for pensjon
 Det er et vilkår for rett til pensjon at den gjenlevende
@@ -3326,7 +3373,7 @@ Grunnpensjonen fastsettes på grunnlag av den avdødes trygdetid etter bestemmel
 Tilleggspensjonen fastsettes etter bestemmelsene i § 3-23.
 Særtillegget fastsettes etter bestemmelsene i § 3-3. En person som har oppholdstillatelse etter utlendingsloven § 28 og er medlem i trygden, får fullt særtillegg uten hensyn til bestemmelsene om trygdetid.
 Pensjon eller overgangsstønad til gjenlevende ektefelle tilstått i medhold av § 17-3 sjuende ledd beregnes på grunnlag av trygdetid til og med kalendermåneden før dødsfallet og poengår til og med kalenderåret før dødsfallet. For øvrig gjelder reglene i første til fjerde ledd.
-[usikker: LOV-2020-12-18-139, LOV-2021-05-07-30]
+[usikker: LOV-2020-12-18-138, LOV-2020-12-18-139, LOV-2021-05-07-30]
 
 § 17-8. Arbeidsinntekt m.m.
 Pensjonen eller overgangsstønaden til den gjenlevende ektefellen reduseres på grunnlag av arbeidsinntekt som den gjenlevende har eller kan forventes å få. Ved fastsetting av forventet inntekt legges det blant annet vekt på alder, evner, utdanning, yrkesbakgrunn, arbeidsmuligheter på hjemstedet, og arbeidsmuligheter på andre steder der det er rimelig at vedkommende tar arbeid. Det legges også vekt på eventuelle barns tilsynsbehov.
@@ -3429,20 +3476,22 @@ Det er et vilkår for rett til barnepensjon
   b) at den avdøde faren eller moren mottok pensjon eller uføretrygd fra folketrygden de siste tre årene fram til dødsfallet.
 Ved vurderingen av om vilkåret i første ledd bokstav a er oppfylt, ses det bort fra perioder med tjeneste i internasjonale organisasjoner eller organer som staten Norge er medlem av, yter økonomisk bidrag til eller har ansvar for å bidra til bemanningen av. Vilkåret er ikke oppfylt dersom den avdøde faren eller moren var arbeidsufør, men ikke hadde rett til uføretrygd fordi vilkåret om forutgående medlemskap i § 12-2 første ledd ikke var oppfylt.
 Vilkåret i første ledd gjelder ikke når barnet eller en av foreldrene er innvilget oppholdstillatelse etter utlendingsloven § 28 og er medlem i trygden.
-Barnet har rett til barnepensjonen etter tredje ledd tidligst fra det tidspunktet den avdøde ville ha vært medlem i ett år dersom dødsfallet ikke hadde skjedd.
+Vilkåret i første ledd gjelder ikke dersom den avdøde ved dødsfallet var medlem i trygden og da
+  a) ikke hadde fylt 26 år, eller
+  b) hadde vært medlem etter fylte 16 år med unntak av maksimum 5 år.
 Barnet har rett til barnepensjonen etter fjerde ledd tidligst fra det tidspunktet den avdøde ville ha vært medlem i ett år dersom dødsfallet ikke hadde skjedd.
 Tidsrom da avdøde hadde avtalefestet pensjon med statstilskott, skal være likestilt med tidsrom med pensjon fra folketrygden ved anvendelsen av bestemmelsen i første ledd bokstav b. Det samme gjelder tidsrom med pensjon fra en lovfestet pensjonsordning som er tilpasset folketrygden ved at det ikke gis ordinær barnepensjon.
 Vilkåret i første ledd gjelder ikke når den avdøde faren eller moren var medlem i folketrygden ved dødsfallet og kunne tilstås en ytelse på grunnlag av tidligere opptjening minst svarende til halvparten av full minstepensjon. Med «ytelse på grunnlag av tidligere opptjening» menes en ytelse beregnet etter reglene for alderspensjon i kapittel 3 på grunnlag av poengår og perioder som medlem av folketrygden fram til uførheten inntrådte.
-[usikker: LOV-2019-12-20-84]
+[usikker: LOV-2019-12-20-84, LOV-2020-12-18-138, LOV-2021-05-07-30]
 
 § 18-3. Fortsatt medlemskap
-Det er et vilkår for at et barn skal ha rett til pensjon, at det er medlem i trygden.
+Det er et vilkår for at et barn skal ha rett til pensjon, at det fortsatt er medlem i trygden.
 Til et barn som ikke fyller vilkåret i første ledd, ytes det likevel barnepensjon dersom
   a) en av foreldrene har minst 20 års samlet botid etter § 3-5 åttende ledd,
-  b) den avdøde har mindre enn 20 års botid, men har minimum tre år med pensjonsgivende inntekt som overstiger grunnbeløpet, eller
+  b) den avdøde har mindre enn 20 års botid, men har opptjent rett til tilleggspensjon, eller
   c) minst ett av barna i et foreldreløst barnekull er medlem i trygden. Dette gjelder selv om det barnet som er medlem i trygden, har passert aldersgrensen for rett til barnepensjon.
-Barnepensjon etter unntaksbestemmelsene i § 18-2 tredje, fjerde og sjette ledd beholdes bare så lenge barnet er medlem i trygden.
-[usikker: LOV-2023-12-20-95]
+Barnepensjon etter unntaksbestemmelsene i § 18-2 fjerde, femte og sjuende ledd beholdes bare så lenge barnet er medlem i trygden. Det samme gjelder barnepensjon etter unntaksbestemmelsene for personer som er innvilget oppholdstillatelse etter utlendingsloven § 28, og tilleggspensjon som etter § 18-5 andre ledd gis til foreldreløse barn på grunnlag av bestemmelsene for unge uføre i §§ 3-22 og 12-3 tredje ledd.
+[usikker: LOV-2020-12-18-138, LOV-2020-12-18-139, LOV-2021-05-07-30, LOV-2023-06-16-36, LOV-2023-12-20-95]
 
 § 18-4. Stønadsperioden
 Barnepensjon gis inntil barnet fyller 20 år.
@@ -3453,6 +3502,7 @@ Dersom begge foreldrene er døde, skal den årlige pensjonen utgjøre 2,25 gange
 Dersom det er fastsatt juridisk foreldreskap for kun én forelder etter bestemmelsene i barneloven kapittel 2, og denne forelderen er død, fastsettes barnepensjonen etter andre ledd.
 Når det ytes barnepensjon på grunnlag av bestemmelsen i § 18-3 andre ledd bokstav b, skal trygdetiden i første og andre ledd svare til antall år med faktisk opptjent tilleggspensjon eller inntektspensjon.
 Når barnepensjon til barna i et barnekull beregnes, skal det ses bort fra søsken som mottar redusert barnepensjon på grunn av opphold i helseinstitusjon, eller som blir forpleid etter barnevernsloven.
+[usikker: LOV-2020-12-18-138]
 
 § 18-6. Bortfall og reduksjon av barnepensjon ved adopsjon
 Retten til barnepensjon faller bort dersom barnet blir adoptert av et ektepar, eller dersom en ektefelle adopterer den andre ektefellens barn. Ved adopsjon ellers beholder barnet retten til pensjon, men pensjonen beregnes etter bestemmelsene i § 18-5 første ledd.
@@ -3542,7 +3592,7 @@ Pensjon etter unntaksbestemmelsene i § 19-2 a andre og tredje ledd beholdes bar
 
 § 19-4. Alder
 En person kan tidligst ta ut alderspensjon fra fylte 62 år. Ved uttak av alderspensjon før fylte 67 år må visse vilkår være oppfylt, se § 19-11 om vilkår for uttak før 67 år.
-[usikker: LOV-2009-12-18-133, LOV-2010-06-04-17, LOV-2011-12-16-58, LOV-2011-12-16-59]
+[usikker: LOV-2009-12-18-133, LOV-2010-06-04-17, LOV-2011-12-16-58, LOV-2011-12-16-59, LOV-2013-06-14-33]
 
 § 19-5. Basispensjon
 Grunnpensjon og tilleggspensjon beregnet etter reglene i kapittel 3 utgjør basispensjonen.
@@ -3552,6 +3602,7 @@ Ved uttak av alderspensjon skal basispensjonen divideres med et forholdstall, se
 § 19-6. Levealdersjustering og nøytralt uttak
 Alderspensjon skal levealdersjusteres. Levealdersjustering vil si at den enkeltes pensjon justeres ved uttakstidspunktet for endringer i befolkningens levealder.
 Levealdersjusteringen skal fases gradvis inn, se § 19-7 tredje ledd.
+[usikker: LOV-2010-12-17-77]
 
 § 19-7. Fastsetting av forholdstall
 Forholdstallene fastsettes endelig det året et årskull fyller 61 år.
@@ -3575,7 +3626,7 @@ Høy sats ytes til personer som ikke omfattes av tredje eller fjerde ledd. Det k
 En flyktning (§ 1-7) som er medlem i trygden har rett til et pensjonsnivå som nevnt i første til femte ledd uten hensyn til bestemmelsene om trygdetid.
 Dersom summen av grunnpensjon og tilleggspensjon er lavere enn pensjonsnivået vedkommende har rett til i henhold til denne bestemmelsen, skal differansen utbetales som et pensjonstillegg, se § 19-9.
 Departementet gir forskrifter om minste samlede pensjonsnivå til pensjonistektepar og kan herunder gjøre unntak fra reglene i tredje ledd.
-[usikker: LOV-2010-11-26-59, LOV-2011-12-16-58, LOV-2014-06-20-24, LOV-2015-12-18-103, LOV-2016-06-17-25, LOV-2019-12-13-78, LOV-2019-12-20-84, LOV-2021-05-07-30, LOV-2023-06-16-36, LOV-2024-12-20-81]
+[usikker: LOV-2009-12-11-112, LOV-2010-11-26-59, LOV-2010-12-17-77, LOV-2011-12-16-58, LOV-2014-06-20-24, LOV-2015-12-18-103, LOV-2016-06-17-25, LOV-2019-12-13-78, LOV-2019-12-20-84, LOV-2021-05-07-30, LOV-2023-06-16-36, LOV-2024-12-20-81]
 
 § 19-9. Pensjonstillegg
 Ved lav opptjening av tilleggspensjon utbetales et pensjonstillegg, som beregnes med utgangspunkt i basispensjonen, se § 19-5, og minste pensjonsnivå, se § 19-8.
@@ -3619,7 +3670,7 @@ Tilleggspensjonen etter § 19-5 beregnes etter bestemmelsene i § 3-23.
 Dersom den gjenlevende mottok alderspensjon på dødsfallstidspunktet, skal grunnpensjon og tilleggspensjon omregnes.
 For personer født fra og med 1944 og framover utgjør gjenlevendefordelene differansen mellom alderspensjon etter paragrafen her medregnet rettigheter som gjenlevende ektefelle, og alderpensjon etter kapittel 19 uten rettigheter som gjenlevende ektefelle. Personer født i 1944 og senere får ikke gjenlevendefordelen regulert etter § 19-14.
 Departementet kan gi forskrifter om pensjonsberegning etter paragrafen her. Det kan blant annet gis bestemmelser om beregning av minste pensjonsnivå etter § 19-14 femte ledd og omregning av pensjon ved endringer i pensjonsgrad.
-[usikker: LOV-2023-06-16-36]
+[usikker: LOV-2009-12-11-112, LOV-2014-06-20-24, LOV-2023-06-16-36]
 
 § 19-17. Avkall på alderspensjon
 En alderspensjonist kan gi avkall på sin rett til alderspensjon dersom

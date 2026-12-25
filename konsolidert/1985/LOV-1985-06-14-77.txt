@@ -8,7 +8,7 @@ Endringslover: LOV-1986-06-20-37, LOV-1987-06-05-25, LOV-1987-06-12-70, LOV-1989
 
 Lov om plan- og bygningslov.
 
-IKKE FULLSTENDIG: 170 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 160 endringer er ikke satt inn:
   LOV-1986-06-20-37: § 11-1 nr. 3 skal lyde: (§ 11-1 has 2 lists)
   LOV-1986-06-20-37: § 25 første ledd nr. 1 skal lyde: (§ 25 has text between its ledd)
   LOV-1986-06-20-37: § 27-2 nr. 3 første ledd, nytt sjette og sjuende punktum skal lyde: (ledd in § 27-2 nr 3)
@@ -158,16 +158,6 @@ IKKE FULLSTENDIG: 170 endringer er ikke satt inn:
   LOV-2004-09-24-72: Kapittel VII-a skal lyde: (not understood)
   LOV-2005-05-27-30: Nytt kapittel XI-A skal lyde: (not understood)
   LOV-2005-06-17-62: 9. I lov 14. juni 1985 nr. 77 plan- og bygningslov skal § 74 nr. 1 andre ledd lyde: (an earlier change of § 74 was left out)
-  LOV-2005-06-17-84: § 29 skal lyde: (no § 29)
-  LOV-2005-06-17-84: Endringen av § 2-2 første ledd skal lyde: (not understood)
-  LOV-2005-06-17-84: Ny endring mellom endringen i § 2-2 og endringen i § 5-1 skal lyde: (not understood)
-  LOV-2005-06-17-84: Endringen av § 7 første punktum skal lyde: (not understood)
-  LOV-2005-06-17-84: Endringen av § 8 første ledd skal lyde: (not understood)
-  LOV-2005-06-17-84: Nr. 36 om endringer i lov 9. desember 1994 nr. 64 om løysingsrettar skal lyde: (not understood)
-  LOV-2005-06-17-84: Endringen av § 2 nr. 7 skal lyde: (not understood)
-  LOV-2005-06-17-84: Endringen av § 16 første ledd skal lyde: (not understood)
-  LOV-2005-06-17-84: Ny endring etter endringen i § 22 skal lyde: (not understood)
-  LOV-2005-06-17-84: Nr. 38 om endringer i lov 20. desember 1996 nr. 106 om tomtefeste skal lyde: (not understood)
   LOV-2005-06-17-101: § 93 bokstav h første punktum skal lyde: (a list in the middle of § 93 bokstav h)
   LOV-2005-06-17-101: § 93b nr. 1 nytt andre ledd skal lyde: (§ 93b has 0 lists)
   LOV-2005-06-17-101: § 94 nr. 1 tredje ledd skal lyde: (an earlier change of § 94 was left out)
@@ -214,7 +204,6 @@ Kongen kan bestemme at loven helt eller delvis skal gjelde for Svalbard.
 Planlegging etter loven skal legge til rette for samordning av statlig, fylkeskommunal og kommunal virksomhet og gi grunnnlag for vedtak om bruk og vern av ressurser, utbygging, samt å sikre estetiske hensyn.
 Gjennom planlegging og ved særskilte krav til det enkelte byggetiltak skal loven legge til rette for at arealbruk og bebyggelse blir til størst mulig gavn for den enkelte og samfunnet.
 Ved planlegging etter loven her skal det spesielt legges til rette for å sikre barn gode oppvekstvilkår.
-[usikker: LOV-2005-06-17-84]
 
 § 3. Vedtekt
 Ved vedtekt kan det for en kommune eller del av kommune fastsettes de lempinger, skjerpelser, tillegg eller unntak fra bestemmelsene i denne loven som finnes påkrevd under hensyn til forholdene på stedet, dersom loven ikke bestemmer noe annet.
@@ -230,7 +219,7 @@ Departementet kan gi forskrifter til gjennomføring og utfylling av bestemmelsen
 
 § 8. Delegasjon av kommunestyrets myndighet
 Kommunestyrets myndighet og oppgaver etter §§ 4, 9-1, 20-5, 27-1, 27-2, 27-3, 28-2, 30, 35 nr. 2, 36, 37, 64 a, 69 nr. 4, 109 og 118 kan ikke delegeres.
-[usikker: LOV-1993-06-11-85, LOV-2005-06-17-84]
+[usikker: LOV-1993-06-11-85]
 
 Kap. II Plan og bygningsmyndighetene
 
@@ -420,7 +409,6 @@ Kap. VII. Reguleringsplan
 § 22. Definisjon
 Med reguleringsplan forstås i loven her en detaljplan med tilhørende bestemmelser som regulerer utnytting og vern av grunn, vassdrag, sjøområder, bebyggelse og det ytre miljø i bestemte områder i en kommune innenfor den ramme §§ 25 og 26 angir.
 En reguleringsplan kan omfatte ett eller flere av de formål og bestemmelser som er nevnt i §§ 25 og 26.
-[usikker: LOV-2005-06-17-84]
 
 § 23. Plikt til å utarbeide reguleringsplan – forholdet til overordnede planer
   1) Det skal utarbeides reguleringsplan for de områder i kommunen hvor det er bestemt i arealdelen av kommuneplanen at utbygging m.v. bare kan skje etter slik plan og for områder hvor det skal gjennomføres større bygge- og anleggsarbeider. Reguleringsplaner skal ellers utarbeides i den utstrekning det er nødvendig for å trygge gjennomføringen av oversiktsplanleggingen etter loven. Reguleringsplaner skal ikke gis større omfang enn at de kan gjennomføres innen rimelig tid.
@@ -493,10 +481,10 @@ Bygningsrådets vedtak om bebyggelsesplan kan påklages til departementet.
 Ved endring av bebyggelsesplan gjelder bestemmelsene ovenfor tilsvarende.
 [usikker: LOV-1993-06-11-85, LOV-2003-05-09-32, LOV-2004-05-07-24]
 
-§ 2-9. Bemyndigelse av funksjonærer
-Tingrettene kan overlate utførelsen av sine gjøremål etter denne lov til sine funksjonærer. Tingretten kan likevel ikke overlate til funksjonærer å avsi dommer og kjennelser eller å treffe beslutning om tvangssalg etter § 11-9. Kongen gir nærmere regler om bemyndigelse av funksjonærer.
-For namsmennenes adgang til å overlate gjøremål til sine underordnede gjelder politiloven § 29 annet ledd.
-  25) I nr. 35 gjøres følgende endringer i endringene i lov 25. mars 1994 nr. 7 om sikring mot og erstatning for naturskader:
+§ 2-9. Samarbeid mellom kommuner og offentlige etater om regulering
+Når fylkeskommunale eller statlige myndigheter skal forberede tiltak som gjør det nødvendig eller ønskelig å foreta regulering eller omregulering, skal de tidlig under forberedelsen søke samråd med kommunen.
+Kommunen kan i tilfelle overlate til vedkommende myndighet å utarbeide forslag til reguleringsplan og foreta kunngjøringer i medhold av § 27-1 nr. 1 annet ledd og nr. 2.
+Tvistespørsmål mellom kommunen og fylkeskommunen om reguleringen avgjøres av departementet som i tilfelle kan gi de nødvendige pålegg om regulering, jf. § 18. Tvist om statlige tiltak tas opp etter § 18.
 
 § 5. Kart og stedfestet informasjon
 Kommunen skal sørge for at det foreligger et oppdatert offentlig kartgrunnlag for de formål som omhandles i loven, bl.a. for å utarbeide kommuneplanens arealdel, reguleringsplaner og situasjonsplaner. Staten skal stille til rådighet nasjonale kartdata for alle kommuner.
@@ -743,7 +731,6 @@ Kap. X. Skjønnsmyndighet
 § 59. Ordinær skjønnsmyndighet
 Skjønn behandles etter lov av 1. juni 1917 nr. 1 om skjønn og ekspropriasjonssaker når ikke annet følger av bestemmelsene i dette kapittel eller § 41.
 I saker som ikke gjelder § 32 eller kap. VIII, styres skjønnet av lensmannen, namsfogden eller politistasjonssjef med sivile rettspleieoppgaver.
-  24) I nr. 34 gjøres følgende endringer i endringene i lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse og midlertidig sikring:
 
 § 60. Særskilt skjønnsrett for bygningssaker
 Når særlige grunner taler for det, kan departementet etter søknad fra en kommune vedta at det i kommunen skal være en skjønnsrett på 5 medlemmer til å avgi skjønn etter denne lov, og i saker om frivillig erverv av grunn og rettigheter som kunne vært ekspropriert av erververen etter bestemmelser i denne lov. Når saksmengden tilsier det, kan departementet vedta at en rett skal ha flere avdelinger, sammensatt som nevnt i første punktum. Departementet kan gi regler om saksfordelingen.

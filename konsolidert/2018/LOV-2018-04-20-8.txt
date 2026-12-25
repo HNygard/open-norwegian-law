@@ -8,9 +8,14 @@ Endringslover: LOV-2019-06-21-70, LOV-2022-04-29-26, LOV-2023-12-20-110, LOV-202
 
 Lov om grensetilsyn og grensekontroll av personer (grenseloven)
 
-IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
   LOV-2019-06-21-70: 4. I lov 20. april 2018 nr. 8 om grensetilsyn og grensekontroll av personer skal § 28 andre ledd nr. 2 lyde: (1 places, no text)
   LOV-2022-04-29-26: § 28 annet ledd nr. 4 skal lyde: (1 places, no text)
+  LOV-2025-06-20-85: § 8 første ledd nr. 1 skal lyde: (it changes LOV-2024-06-21-47, which changed the same §)
+  LOV-2025-06-20-85: § 25 nr. 12 og 13 skal lyde: (it changes LOV-2024-06-21-47, which changed the same §)
+  LOV-2025-06-20-85: § 25 nr. 12 og 13 skal lyde: (it changes LOV-2024-06-21-47, which changed the same §)
+  LOV-2026-06-12-31: § 8 første ledd skal lyde: (an earlier change of § 8 was left out)
+  LOV-2026-06-19-46: § 25 nr. 10 skal lyde: (an earlier change of § 25 was left out)
 
 Prop.161 L (2016–2017), Innst.147 L (2017–2018), Lovvedtak 35 (2017–2018). Stortingets første og andre gangs behandling hhv. 8. og 15. mars 2018. Fremmet av Justis- og beredskapsdepartementet.
 Følgende lov oppheves:
@@ -53,30 +58,13 @@ Kongen gir forskrift om Tolletatens bistand til politiets inn- og utreisekontrol
 
 § 8. Gjennomføring av EU-rettsakter og bistand fra europeiske grensekontrollteam
 Følgende rettsakter gjelder som lov:
-  1) Forordning (EU) 2016/399 om bevegelsen av personer over grenser (grenseforordningen), som endret ved
-       - forordning (EU) 2017/458
-       - forordning (EU) 2017/2225
-       - forordning (EU) 2018/1240
-       - forordning (EU) 2019/817
-       - forordning (EU) 2021/1134
-       - forordning (EU) 2024/1717
-  2) Forordning (EU) 2017/2226 om etableringen av inn- og utreisesystemet (EES-forordningen), som endret ved
-       - forordning (EU) 2018/1240
-       - forordning (EU) 2019/817
-       - forordning (EU) 2021/1134
-       - forordning (EU) 2021/1152
-       - forordning (EU) 2024/1356
+  1) Forordning (EU) 2016/399 om bevegelsen av personer over grenser (grenseforordningen), som endret ved forordning (EU) 2017/2225, forordning (EU) 2017/458, forordning (EU) 2018/1240, forordning (EU) 2019/817 og forordning (EU) 2021/1134
+  2) Forordning (EU) 2017/2226 om etableringen av inn- og utreisesystemet (EES-forordningen), som endret ved forordning (EU) 2018/1240, forordning (EU) 2019/817, forordning (EU) 2021/1134 og forordning (EU) 2021/1152
   3) Rådsdirektiv 2004/82/EF om transportselskapers plikt til å fremsende opplysninger om passasjerer (API-direktivet)
-  4) Forordning (EU) 2019/817 om opprettelse av en ramme for interoperabilitet mellom EU-informasjonssystemer for grenser og visum, som endret ved
-       - forordning (EU) 2021/1134
-       - forordning (EU) 2021/1152
-       - forordning (EU) 2024/1356
-  5) Forordning (EU) 2019/818 om opprettelse av en ramme for interoperabilitet mellom EU-informasjonssystemer for politisamarbeid og rettslig samarbeid, asyl og migrasjon, som endret ved
-       - forordning (EU) 2021/1133
-       - forordning (EU) 2021/1150
-       - forordning (EU) 2024/1358
-  6) Forordning (EU) 2024/1356 om innføring av screening av tredjelandsborgere ved de ytre grensene (screeningforordningen).
+  4) Forordning (EU) 2019/817 om opprettelse av en ramme for interoperabilitet mellom EU-informasjonssystemer for grenser og visum, som endret ved forordning (EU) 2021/1134 og forordning (EU) 2021/1152
+  5) Forordning (EU) 2019/818 om opprettelse av en ramme for interoperabilitet mellom EU-informasjonssystemer for politisamarbeid og rettslig samarbeid, asyl og migrasjon, som endret ved forordning (EU) 2021/1133 og forordning (EU) 2021/1150.
 Europeiske grensekontrollteam kan etter anmodning bistå politiet med gjennomføring av grensekontroll. Politiloven § 20 a annet og tredje ledd får tilsvarende anvendelse for utenlandske tjenestemenn som deltar under utførelsen av slike bistandsoppgaver.
+[usikker: LOV-2025-06-20-85, LOV-2026-06-12-31]
 
 Kapittel 2. Riksgrensen og grensenære områder
 
@@ -207,11 +195,12 @@ Kongen kan gi forskrift om gjennomføring av loven, blant annet om
   7) plikt for transportør av sjøfartøy, luftfartøy eller yrkesmessig landtransport av personer til å kontrollere at de reisende har gyldige reise- eller legitimasjonsdokument og visum, samt plikt til å ta kopi av disse, jf. § 15,
   8) hvilke fartøy og opplysninger som omfattes av § 16, av hvem, når og hvordan opplysningene skal oversendes og om plikt for fører til å rette seg etter politiets anvisning om ankomst-, anløps- eller avreisested for gjennomføring av inn- og utreisekontroll,
   9) sjøfolks landlov og sjøfolks og blindpassasjerers adgang til å gå i land i riket, og om saksbehandling og klageadgang i slike saker, jf. § 17,
-  10) behandling av personopplysninger, herunder om innsyn, retting og sletting, behandling av opplysninger i forbindelse med testing og utvikling, samt behandling, herunder utveksling, av opplysninger i koordineringssenteret for Eurosur, jf. §§ 22 og 22 a,
+  10) behandling av personopplysninger, blant annet om innsyn, retting og sletting og om behandling, herunder utveksling, av opplysninger i koordineringssenteret for Eurosur, jf. § 22,
   11) bruk av teknisk overvåkingsutstyr, jf. § 23,
   12) gjennomføringen av rettsakter som nevnt i § 8 første ledd, blant annet om behandling av opplysninger,
   13) gjennomføringen av forordning (EU) 2019/817 artikkel 20 og forordning (EU) 2019/818 artikkel 20.
   14) gjennomføring av endringer i vedlegg III, IV, VIII og XI til forordning (EU) 2016/399 (grenseforordningen) med senere endringer vedtatt av Europakommisjonen i medhold av grenseforordningen artikkel 36, jf. § 8 første ledd nr. 1.
+[usikker: LOV-2025-06-20-85, LOV-2026-06-19-46]
 
 § 26. Straff
 Med bot eller fengsel inntil seks måneder eller begge deler straffes den som forsettlig eller uaktsomt overtrer bestemmelser, påbud, forbud eller vilkår gitt i eller i medhold av § 9 første ledd annet punktum, § 10 annet ledd annet punktum, §§ 11, 12 eller 13, § 14 tredje ledd, § 16, § 16 a, § 17 eller § 25 nr. 1, 2, 7 eller 8. Forsøk straffes på samme måte.

@@ -64,6 +64,8 @@ public class AnnouncementReader {
     /** "... gjøres følgende endringer i" and then the law */
     private static final Pattern OPENING_BEFORE_LAW = pattern("(?:følgende|følgjande|følgande|disse|desse|denne|slike?)\\s+endring\\w*\\s+"
             + "(?:(?:blir\\s+|vert\\s+)?gjort\\s+)?i\\s+(?=lov\\s)");
+    /** "I nr. 34 gjøres følgende endringer i endringene i lov ...:" */
+    private static final Pattern CHANGES_OF_CHANGES = pattern("^I\\s+nr\\.?\\s+\\d+\\s+gjøres\\s+(?:det\\s+)?følgende\\s+endringer\\s+i\\s+endringene\\s+i\\s+(?=lov\\s)");
     private static final Pattern LISTS_PROVISIONS = pattern("lyd[ea]|føresegn|bestemmelse|paragraf");
     private static final Pattern REPEALED = pattern("(?<!\\w)(?:oppheves|opphevast|opph[ae]ves|(?:blir|vert|er)\\s+(?:\\w+\\s+)?opphev[ae]t?)(?!\\w)");
     /** "I lov ... oppheves følgende bestemmelser:" and then a list */
@@ -637,6 +639,12 @@ public class AnnouncementReader {
     private boolean readLawLine(String text) {
         String bare = withoutNumber(text);
         if (readOpeningBeforeLaw(bare)) {
+            return true;
+        }
+        Matcher changes = CHANGES_OF_CHANGES.matcher(bare);
+        Matcher changed = changes.find() ? startsWithLaw(bare.substring(changes.end())) : null;
+        if (changed != null) {
+            changeLaw(LawIds.id(changed));
             return true;
         }
         Matcher law = findLaw(bare);

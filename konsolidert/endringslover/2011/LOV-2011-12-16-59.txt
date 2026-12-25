@@ -8,9 +8,26 @@ Endringslover: LOV-2013-06-14-33, LOV-2014-06-20-24, LOV-2014-12-19-73, LOV-2014
 
 Lov om endringer i folketrygdloven (ny uføretrygd og alderspensjon til uføre)
 
-IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
-  LOV-2013-06-14-33: Lov om endringer i folketrygdloven og i enkelte andre lover (listed as changed, but no change was read)
-  LOV-2014-06-20-24: Lov om endringer i folketrygdloven, lov om Statens pensjonskasse og enkelte andre lover (tilpasninger til ny uføretrygd i folketrygden og ny uførepensjonsordning for offentlig tjenestepensjon) (listed as changed, but no change was read)
+IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
+  LOV-2013-06-14-33: Endringen av § 3-2 fjerde ledd bokstav a skal lyde: (not understood)
+  LOV-2013-06-14-33: Endringen av § 3-5 skal lyde: (not understood)
+  LOV-2013-06-14-33: Endringen av § 3-26 tredje ledd bokstav a skal lyde: (not understood)
+  LOV-2013-06-14-33: I endringen «Innledningen til kapittel 12 skal lyde:» oppheves siste strekpunkt. (not understood)
+  LOV-2013-06-14-33: Endringen «Nåværende § 12-16 blir ny § 12-19 og skal lyde:» oppheves. (not understood)
+  LOV-2013-06-14-33: Endringen «§ 19-4 første ledd andre punktum skal lyde: (not understood)
+  LOV-2013-06-14-33: skal lyde: «§ 19-4 tredje punktum skal lyde: (not understood)
+  LOV-2013-06-14-33: Endringen av § 20-2 nytt tredje punktum skal lyde: (not understood)
+  LOV-2013-06-14-33: Etter endringen av § 20-10 og foran endringen av § 20-14 skal ny endring lyde: (not understood)
+  LOV-2014-06-20-24: § 12-1 skal lyde: (no § 12-1)
+  LOV-2014-06-20-24: § 12-5 tredje ledd skal lyde: (no § 12-5)
+  LOV-2014-06-20-24: § 12-9 fjerde ledd skal lyde: (§ 12-9 has no ledd 4)
+  LOV-2014-06-20-24: Endringen av innledningen til kapittel 12 skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-1 skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-2 første ledd første punktum skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-4 første og andre ledd skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-5 tredje ledd skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-7 skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-8 skal lyde: (not understood)
   LOV-2014-12-19-73: Endringen av § 12-3 skal lyde: (not understood)
   LOV-2014-12-19-73: Endringen av § 12-7 tredje ledd skal lyde: (not understood)
   LOV-2014-12-19-73: I endringen av § 12-14 andre ledd andre punktum skal henvisningen til «§ 12-9 første til tredje ledd» endres til «§ 12-9 første og andre ledd». (not understood)
@@ -62,6 +79,7 @@ Bestemmelsene i denne paragrafen gjelder også for personer som mottar avtalefes
 Poengtallet etter første ledd reduseres med poengtall som for det enkelte år er opptjent etter §§ 3-13 og 3-14 eller godskrevet etter § 3-17.
 Deloverskrift III til kapittel 3 skal lyde:
 § 3-5. Trygdetid ved beregning av ytelser etter kapitlene 16, 17, 18 og 19
+[usikker: LOV-2013-06-14-33]
 
 III. Særregler for alderspensjon til mottakere av uføretrygd mv.
 
@@ -253,12 +271,13 @@ Dersom vedkommende mottar uføretrygd etter en uføregrad lavere enn 100 prosent
 [usikker: LOV-2014-12-19-73]
 
 § 12-7. Nedsatt inntektsevne. Uføretidspunkt
-[usikker: LOV-2014-12-19-73]
+[usikker: LOV-2014-06-20-24, LOV-2014-12-19-73]
 
 § 12-8. Fastsetting av inntekt før og etter uførhet
+[usikker: LOV-2014-06-20-24]
 
 § 12-9. Fastsetting og endring av uføregrad
-[usikker: LOV-2014-12-19-73]
+[usikker: LOV-2014-06-20-24, LOV-2014-12-19-73]
 
 § 12-10. Uføretrygd til hjemmearbeidende ektefelle
 
@@ -274,6 +293,7 @@ Dersom vedkommende mottar uføretrygd etter en uføregrad lavere enn 100 prosent
 § 12-15. Barnetillegg
 
 § 12-16. Reduksjon av barnetillegg på grunn av inntekt
+[usikker: LOV-2013-06-14-33]
 
 § 12-17. Uføretrygd ved yrkesskade
 
@@ -281,7 +301,7 @@ Dersom vedkommende mottar uføretrygd etter en uføregrad lavere enn 100 prosent
 [usikker: LOV-2014-12-19-73]
 
 § 12-19. Foreløpig uføretrygd
-[usikker: LOV-2014-12-19-73]
+[usikker: LOV-2013-06-14-33, LOV-2014-12-19-73]
 
 § 19-9 a. Overgang fra uførepensjon til alderspensjon for personer født i 1944–1951
 
