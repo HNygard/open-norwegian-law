@@ -537,6 +537,16 @@ public class ConsolidatorTest {
         assertNotApplied(result, "no § 8", "a move to § 9 was left out");
     }
 
+    /** LOV-2016-05-27-14 in LOV-1996-11-29-68: "Nåværende § 3-1 blir § 3-2 og overskriften skal lyde:" is not understood. */
+    @Test
+    void changeInAProvisionThatAMoveWeDoNotUnderstandGoesTo() {
+        Consolidated result = Consolidator.consolidate(threeProvisions(), Collections.singletonList(Pages.changes(
+                "! Nåværende § 4 blir § 5 og tabellen skal lyde:", "! § 5 første ledd skal lyde:", "Ny.", "! § 6 første ledd skal lyde:", "Ny.")), null);
+        assertNotApplied(result, "a move to § 5 was not understood", "not understood");
+        assertLedd(result, "§ 5", "Fem.");
+        assertLedd(result, "§ 6", "Ny.", "Mer.");
+    }
+
     /** A law with a convention in it has two § 5: we cannot know which, so both are marked. */
     @Test
     void severalWithTheSameNumber() {

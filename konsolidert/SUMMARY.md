@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 227
   - Ikke fullstendige: 622
 - Uten endringer funnet: 4182
-- Endringer satt inn: 28114
-- Endringer utelatt: 8898
+- Endringer satt inn: 28112
+- Endringer utelatt: 8900
 
 ## Per år
 
@@ -75,10 +75,10 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | Grunn | Antall | Eksempler |
 |---|---:|---|
 | an earlier change of § X was left out | 3071 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
-| no § X | 1536 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1984-06-08-58 |
+| no § X | 1529 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1984-06-08-58 |
 | not understood | 1210 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | listed as changed, but no change was read | 700 | LOV-1982-03-26-3, LOV-1982-05-21-25, LOV-1982-05-21-29 |
-| § X has no ledd N | 301 | LOV-1985-05-24-28, LOV-1985-06-14-61, LOV-1985-06-21-78 |
+| § X has no ledd N | 300 | LOV-1985-05-24-28, LOV-1985-06-14-61, LOV-1985-06-21-78 |
 | ledd N became M, not K | 241 | LOV-1982-11-19-66, LOV-1984-06-08-55, LOV-1984-06-08-58 |
 | N places, M texts | 187 | LOV-1982-11-19-66, LOV-1982-11-19-68, LOV-1982-12-17-86 |
 | it changes LOV-N-N-N-N, which changed the same § | 171 | LOV-1988-06-24-64, LOV-1989-06-02-27, LOV-1989-06-16-70 |
@@ -114,6 +114,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | strekpunkt N became M, not K | 12 | LOV-1997-02-28-19 |
 | two texts for ledd N | 12 | LOV-1999-03-26-14, LOV-2001-05-18-21, LOV-2005-06-17-67 |
 | N places, N sentences | 10 | LOV-1997-02-28-19, LOV-1997-06-13-44, LOV-1997-06-13-45 |
+| a move to § X was not understood | 10 | LOV-1992-07-17-99, LOV-1996-11-29-68, LOV-2003-07-04-80 |
 | § X has no bokstav X | 10 | LOV-2014-06-20-27 |
 | § X ledd N goes on after its list | 10 | LOV-1999-03-26-14, LOV-2005-06-17-62, LOV-2007-12-21-119 |
 | the heading is for a new chapter X | 9 | LOV-1984-06-08-58, LOV-1985-06-21-82, LOV-1991-03-15-3 |

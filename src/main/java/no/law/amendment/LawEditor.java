@@ -50,6 +50,7 @@ final class LawEditor {
     /** The §§ that got a new text or number. */
     private final Set<String> written = new HashSet<>();
 
+    private static final Pattern MOVE_TO = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+\\s+til)\\s+(?:nye?\\s+|nytt\\s+)?(?:kapittel\\s+\\w+\\s+med\\s+)?§.*");
     private static final Pattern NEW_PROVISION = Pattern.compile("(?iuU)\\bnye?\\s+§\\s*(\\d[\\d-]*(?:\\s?[a-zæøå](?!\\w))?)");
     private static final Pattern MOVE_INSIDE = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+)\\b.*\\b(?:ledd|punktum|bokstav\\w*|nr|strekpunkt)\\b");
     private static final Pattern CHANGES_OTHER_LAWS = Pattern.compile("(?iu)^lov(?:\\s+(?:av\\s+)?\\d[\\w. ]*)?\\s+om\\s+(?:mellombelse?\\s+|midlertidige?\\s+)?endring");
@@ -204,6 +205,10 @@ final class LawEditor {
         }
         if (unreadMoves.stream().anyMatch(u -> u.provisions.contains(number))) {
             failed.put(amendment, "a move in § " + number + " was not understood");
+            return true;
+        }
+        if (unread.stream().map(u -> MOVE_TO.matcher(u.instruction)).anyMatch(to -> to.find() && NamedProvisions.in(to.group()).contains(number))) {
+            failed.put(amendment, "a move to § " + number + " was not understood");
             return true;
         }
         return false;
