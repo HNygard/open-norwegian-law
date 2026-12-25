@@ -256,6 +256,7 @@ final class Siblings {
             putTextsOnMoved(amendments, old, moved, texts);
         }
         if (kind == Kind.LEDD) {
+            checkEnds(old, texts, replaced);
             replaced.retainAll(texts.keySet());
             checkPlaces(old.keySet(), moved, repealed, texts.keySet(), replaced);
         }
@@ -314,6 +315,18 @@ final class Siblings {
             throw new CannotApply("two texts for " + kind.text + " " + at);
         }
         old.put(at, text);
+    }
+
+    /** What comes after a list may stand in the law as a ledd of its own. With a new text for the whole ledd it would be there twice. */
+    private void checkEnds(Map<String, Unit> old, Map<String, Unit> texts, Set<String> replaced) {
+        for (String at : replaced) {
+            Unit text = texts.get(at);
+            String next = String.valueOf(Integer.parseInt(at) + 1);
+            if (text != null && text.after != null && old.containsKey(at) && old.get(at).after == null && old.containsKey(next)
+                    && isLike(words(text.after), words(old.get(next)))) {
+                throw new CannotApply("ledd " + next + " may be the end of ledd " + at);
+            }
+        }
     }
 
     /** What is added without the word "ny" must come right after what is there: 1, 2 and then 3, or a, b and then c. */

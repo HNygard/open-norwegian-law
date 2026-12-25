@@ -437,6 +437,36 @@ public class ConsolidatorTest {
                 "! Nåværende første til tredje ledd blir annet til fjerde ledd.", "! § 5 tredje ledd skal lyde:", "Andre igjen."), Collections.nCopies(6, "two texts for ledd 2").toArray(new String[0]));
     }
 
+    /** LOV-2019-06-21-68, § 20-5: "Det samme gjelder ..." after the list is the end of the ledd, and no other ledd. */
+    @Test
+    void textAfterTheListOfALedd() {
+        String[] lines = {"! § 5 første ledd skal lyde:", "Tillatelse kreves ikke når", "a) tiltaket er lite", "b) tiltaket er kort", "! Det samme gjelder skilt."};
+        Consolidated result = change(threeLedd(), lines);
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Tillatelse kreves ikke når\na) tiltaket er lite\nb) tiltaket er kort\nDet samme gjelder skilt.", "Andre.", "Tredje.");
+        for (String other : Arrays.asList("! § 6 fjerde ledd held opp å gjelde.", "! 12. Endring i vegloven.", "! II.", "! Nåværende annet ledd bli nytt tredje ledd.")) {
+            lines[4] = other;
+            assertEquals("1 places, 2 texts", Pages.changes(lines).unknown.get(0).why, other);
+        }
+    }
+
+    @Test
+    void textAfterTheListOfOneOfTwoLedd() {
+        assertLedd(change(threeLedd(), "! § 5 første og annet ledd skal lyde:", "Tillatelse kreves ikke når", "a) tiltaket er lite", "Det samme gjelder skilt.", "Ny."),
+                "§ 5", "Tillatelse kreves ikke når\na) tiltaket er lite\nDet samme gjelder skilt.", "Ny.", "Tredje.");
+        assertEquals("3 places, 4 texts", Pages.changes("! § 5 første til tredje ledd skal lyde:", "Tillatelse kreves ikke når", "a) tiltaket er lite", "Det samme gjelder skilt.",
+                "Unntak er", "a) veg", "Ny.").unknown.get(0).why);
+    }
+
+    /** The law has the old text after the list as a ledd of its own: with the new text it would stand there twice. */
+    @Test
+    void textAfterTheListThatTheLawCountsAsALedd() {
+        Unit list = withList().provision("5").ledd.get(0);
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 5", null, list, new Unit("Det samme gjelder skilt langs veger."), new Unit("Andre.")));
+        assertNotApplied(change(law, "! § 5 første ledd skal lyde:", "Tillatelse kreves ikke når", "a) tiltaket er lite", "Det samme gjelder skilt langs riksveger."),
+                "ledd 2 may be the end of ledd 1");
+    }
+
     /** LOV-2020-05-26-53: § 6 should have become § 10, so a later "§ 6 blir § 7" is about another §. */
     @Test
     void moveOfAProvisionThatShouldHaveMovedBefore() {
