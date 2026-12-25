@@ -8,15 +8,8 @@ Endringslover: LOV-2015-06-19-65, LOV-2016-06-17-29, LOV-2016-12-16-90, LOV-2016
 
 Lov om forvaltning av alternative investeringsfond
 
-IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
-  LOV-2021-06-18-101: Nåværende § 9-5 blir § 9-8. Ny § 9-5 til § 9-7 skal lyde: (not understood)
-  LOV-2022-06-22-79: § 9-6 første ledd bokstav e og ny bokstav f) skal lyde: (no § 9-6)
-  LOV-2022-06-22-79: § 9-6 første ledd bokstav e og ny bokstav f) skal lyde: (no § 9-6)
+IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
   LOV-2024-06-21-40: § 7-1 første ledd annet punktum bokstav b skal lyde: (§ 7-1 ledd 1 punktum 2 has no bokstav b)
-  LOV-2024-06-25-60: § 9-5 første ledd skal lyde: (an earlier change of § 9-5 was left out)
-  LOV-2024-06-25-60: § 9-6 første ledd bokstav f og ny bokstav g skal lyde: (no § 9-6)
-  LOV-2024-06-25-60: § 9-6 første ledd bokstav f og ny bokstav g skal lyde: (no § 9-6)
-  LOV-2026-06-19-40: I lov 20. juni 2014 nr. 28 om forvaltning av alternative investeringsfond skal § 9-6 femte ledd lyde: (no § 9-6)
   LOV-2026-06-19-48: Lov om endringer i konkursloven mv. (rekonstruksjonsforhandling) (listed as changed, but no change was read)
 
 Prop.77 L (2013–2014), Innst.194 L (2013–2014), Lovvedtak 54 (2013–2014). Stortingets første og andre gangs behandling hhv. 3. og 10. juni 2014. Fremmet av Finansdepartementet.
@@ -518,10 +511,45 @@ Administratoren skal regelmessig gi Finanstilsynet rapport om utførelsen av sit
 Kostnadene til administratoren skal dekkes av forvalteren.
 Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
-§ 9-5. Taushetsplikt mv.
+§ 9-5. Forbud mot å ha ledelsesfunksjon
+Dersom styremedlemmer, oppdragstakere eller ansatte i foretak med tillatelse til å drive virksomhet som omfattes av denne loven, har overtrådt eller medvirket til overtredelse av bestemmelser gitt i eller i medhold av loven her, verdipapirfondloven, eller SFTR, jf. verdipapirhandelloven § 17A-1, artikkel 13 og 14, kan Finanstilsynet fatte vedtak om at vedkommende ikke kan ha ledelsesfunksjon i et foretak som må ha tillatelse til å drive virksomhet etter loven her eller verdipapirfondloven, dersom overtredelsen eller medvirkningen til denne medfører at vedkommende må anses uskikket til å ha ledelsesfunksjon i et foretak som må ha tillatelse til å drive virksomhet etter loven her eller verdipapirfondloven.
+Et vedtak etter første ledd kan gis for et tidsrom av inntil fem år.
+Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
+
+§ 9-6. Overtredelsesgebyr
+Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av:
+  a) § 1-4, § 2-1, § 2-2, § 2-5, § 2-8, §§ 3-1 til 3-3, § 3-5, §§ 3-7 til 3-10, kapittel 4, §§ 5-1 til 5-3, § 6-1, § 6-2 første og tredje ledd, § 6-4, § 6-5, kapittel 7, § 8-1 og forskrifter gitt til utfylling av disse bestemmelsene,
+  b) EuVECA-forordningen artikkel 5 til 7, 12 til 14a og ved bruk av betegnelsen EuVECA ved markedsføring av fond som ikke er etablert etter artikkel 3 bokstav b (iii) i forordningen,
+  c) EuSEF-forordningen artikkel 5 til 7 og 13 til 15a, og ved bruk av betegnelsen EuSEF ved markedsføring av fond som ikke er etablert etter artikkel 3 bokstav b (iii) i forordningen,
+  d) ELTIF-forordningen artikkel 4, 13, 15, 23 til 25, 28, 30 og 31,
+  e) pengemarkedsfondsforordningen artikkel 6, 9 til 21, 23 til 34 og 36,
+  f) forordning (EU) 2019/1156 om grensekryssende distribusjon av fond artikkel 4,
+  g) SFTR, jf. verdipapirhandelloven § 17A-1, artikkel 13 og 14, eller utfyllende forskrifter til disse.
+Finanstilsynet kan ilegge overtredelsesgebyr også dersom foretaket har fått tillatelse eller blitt registrert ved hjelp av uriktige opplysninger eller andre uregelmessigheter.
+Medvirkning til overtredelse som nevnt i første og andre ledd, kan sanksjoneres på samme måte.
+Fysiske personer kan bare ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser.
+Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, forsettlig eller uaktsomt har begått en overtredelse som nevnt i første eller annet ledd.
+For foretak kan det fastsettes overtredelsesgebyr på inntil 42 millioner kroner eller inntil 10 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap. For et morforetak eller et datterforetak av et morforetak som skal utarbeide konsernregnskap etter direktiv 2013/34/EU, er det den totale årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver etter siste tilgjengelige konsoliderte årsregnskap godkjent av ledelsen i det overordnede morforetaket, som skal regnes som samlet årsomsetning etter første punktum.
+For fysiske personer kan det fastsettes overtredelsesgebyr på inntil 42 millioner kroner.
+Overtredelsesgebyret kan fastsettes til inntil to ganger oppnådd fortjeneste eller unngått tap som følge av overtredelsen, dersom dette gir høyere gebyr enn utmålingen etter sjette og syvende ledd.
+Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen er opphørt. Fristen avbrytes ved at Finanstilsynet gir forhåndsvarsel eller fatter vedtak om overtredelsesgebyr.
+Departementet kan fastsette forskrift om renter ved forsinket betaling av overtredelsesgebyr.
+
+§ 9-7. Momenter ved ileggelse av overtredelsesgebyr
+Ved avgjørelsen av om overtredelsesgebyr skal ilegges, og ved utmåling kan det tas hensyn til:
+  a) overtredelsens grovhet og varighet
+  b) graden av skyld hos overtrederen
+  c) overtrederens finansielle styrke, særlig samlet omsetning eller årsinntekt
+  d) oppnådd fortjeneste eller unngått tap
+  e) tap påført tredjeperson som følge av overtredelsen
+  f) vilje til å samarbeide med myndighetene
+  g) tidligere overtredelser
+  h) forhold som nevnt i forvaltningsloven § 46 andre ledd
+  i) andre relevante forhold.
+
+§ 9-8. Taushetsplikt mv.
 Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om opplysninger som omhandler tiltak og sanksjoner knyttet til loven her, dersom offentliggjøring av opplysningene kan skape alvorlig uro i finansmarkedene eller påføre de berørte parter uforholdsmessig stor skade.
 Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende for opplysninger som utveksles mellom disse myndighetene og EFTAs overvåkingsorgan, Den europeiske banktilsynsmyndighet, Den europeiske verdipapir- og markedstilsynsmyndighet, Den europeiske tilsynsmyndighet for forsikring og tjenestepensjoner og Det europeiske råd for systemrisiko etter denne lov og tilhørende forskrifter. Taushetsplikten etter første punktum gjelder likevel ikke når vedkommende myndighet angir at opplysningene kan gis videre, eller når dette er nødvendig i forbindelse med rettergang.
-[usikker: LOV-2021-06-18-101, LOV-2024-06-25-60]
 
 Kapittel 10. Tilsyn med utenlandske forvalteres virksomhet i Norge
 

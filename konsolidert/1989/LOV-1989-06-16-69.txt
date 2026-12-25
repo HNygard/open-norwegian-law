@@ -8,7 +8,7 @@ Endringslover: LOV-1991-07-04-47, LOV-1992-11-27-113, LOV-1993-06-11-83, LOV-199
 
 Lov om forsikringsavtaler (forsikringsavtaleloven)
 
-IKKE FULLSTENDIG: 40 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
   LOV-1998-07-17-56: Lov 16. juni 1989 nr. 69 om forsikringsavtaler § 1-3 annet ledd bokstav a nr. 2 skal lyde: (§ 1-3 ledd 2 bokstav a has no nr 2)
   LOV-2000-11-24-81: § 19-2 annet ledd skal lyde: (1 places, 2 texts)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
@@ -16,9 +16,7 @@ IKKE FULLSTENDIG: 40 endringer er ikke satt inn:
   LOV-2005-04-29-22: § 12-5 annet ledd blir nytt tredje punktum i første ledd. Nytt annet og tredje ledd skal lyde: (moves to another place)
   LOV-2005-04-29-22: § 12-5 annet ledd blir nytt tredje punktum i første ledd. Nytt annet og tredje ledd skal lyde: (another change of § 12-5 was left out)
   LOV-2005-04-29-22: § 12-5 annet ledd blir nytt tredje punktum i første ledd. Nytt annet og tredje ledd skal lyde: (another change of § 12-5 was left out)
-  LOV-2005-04-29-22: § 3-2 til § 3-6 skal lyde: (not understood)
   LOV-2008-06-27-65: § 1-3 nytt tredje ledd skal lyde: (an earlier change of § 1-3 was left out)
-  LOV-2016-06-17-29: § 3-5 annet ledd skal lyde: (no § 3-5)
   LOV-2022-02-18-5: I ny § 2-2 oppheves bokstav a. Nåværende bokstav b til e blir ny bokstav a til d. (moves to another place)
   LOV-2022-02-18-5: I ny § 2-2 oppheves bokstav a. Nåværende bokstav b til e blir ny bokstav a til d. (moves to another place)
   LOV-2022-02-18-5: I ny § 2-2 oppheves bokstav a. Nåværende bokstav b til e blir ny bokstav a til d. (moves to another place)
@@ -27,8 +25,6 @@ IKKE FULLSTENDIG: 40 endringer er ikke satt inn:
   LOV-2022-02-18-5: I ny § 3-1 a skal første til tredje ledd lyde: (no § 3-1a)
   LOV-2022-02-18-5: I ny § 3-1 a skal første til tredje ledd lyde: (no § 3-1a)
   LOV-2022-02-18-5: I ny § 3-1 a skal første til tredje ledd lyde: (no § 3-1a)
-  LOV-2022-02-18-5: § 3-3 første ledd skal lyde: (no § 3-3)
-  LOV-2022-02-18-5: § 3-5 første ledd annet punktum skal lyde: (no § 3-5)
   LOV-2022-02-18-5: I ny § 24-2 skal annet punktum lyde: (no § 24-2)
   LOV-2022-02-18-5: Ny første del skal lyde: (not understood)
   LOV-2022-02-18-5: Ny annen del skal lyde: (not understood)
@@ -103,17 +99,25 @@ Har forsikringstakeren sendt skriftlig anmodning om en bestemt forsikring, og er
 Skal selskapets ansvar begynne å løpe en bestemt dag uten at tidspunktet er angitt, begynner ansvaret kl 0000. Gjelder en forsikring til en bestemt dag uten at tidspunktet er angitt, opphører ansvaret kl 2400.
 [usikker: LOV-2022-02-18-5]
 
-§ 3-2. (forsikringstakerens rett til å si opp forsikringsforholdet)
-Vil forsikringstakeren si opp forsikringen fra utløpet av forsikringstiden, må han eller hun varsle selskapet om dette senest en måned fra den dag selskapet har sendt ordinært premievarsel for den nye perioden til forsikringstakeren.
-Forsikringstakeren kan i forsikringstiden si opp et løpende forsikringsforhold dersom forsikringsbehovet faller bort eller det foreligger andre særlige grunner.
-Ved kollektiv forsikring kan bestemmelsen i annet ledd fravikes i forsikringavtalen.
-[usikker: LOV-2005-04-29-22]
+§ 3-2. (automatisk fornyelse)
+Gjelder forsikringen for et bestemt tidsrom på ett år eller mer, fornyes forsikringen automatisk for ett år ved utløpet av forsikringstiden, hvis ikke forsikringstakeren eller selskapet varsler om at forsikringen ikke skal fornyes etter reglene i §§ 3-4 og 3-5.
+Er det uttrykkelig avtalt at forsikringen skal opphøre ved utløpet av forsikringstiden, gjelder ikke første ledd om automatisk fornyelse.
 
-§ 3-6. (fornyelse og endring av vilkårene i forbindelse med fornyelse)
-Gjelder en forsikring for et bestemt tidsrom på ett år eller mer, og ønsker selskapet ikke å forlenge forsikringen ut over den avtalte perioden, må det varsle forsikringstakeren om dette senest to måneder før utløpet av forsikringstiden. I motsatt fall fornyes forsikringsforholdet for ett år.
-Selskapet kan bare unnlate å fornye en forsikring som nevnt i første ledd når det foreligger særlige grunner som gjør det rimelig å gå til oppsigelse. Når fornyelse nektes, gjelder § 3-3 annet ledd annet og fjerde punktum tilsvarende. Det som er bestemt i leddet her, gjelder ikke dersom det er uttrykkelig avtalt at forsikringen skal opphøre ved utløpet av forsikringstiden.
-Vil selskapet endre vilkårene i forbindelse med fornyelse, skal det sammen med premievarslet for den nye forsikringsperioden gi forsikringstakeren de nye vilkår med en redegjørelse for de endringer som er gjort. Innføres det nye sikkerhetsforskrifter, skal selskapet gi forsikringstakeren et eksemplar av forskriften med en redegjørelse for hovedinnholdet. Det kan henvise til forskriften hvis det er rimelig å kreve at forsikringstakeren kjenner til innholdet. I tilfelle skal det opplyses at selskapet på forespørsel vil gi forsikringstakeren et eksemplar av den forskrift det er henvist til. En vilkårsendring som det ikke er redegjort for på denne måten, kan selskapet ikke påberope.
-[usikker: LOV-2005-04-29-22]
+§ 3-3. (informasjon ved fornyelse av forsikring mv.)
+Ved fornyelse av forsikringen skal forsikringsforetaket i nødvendig utstrekning gi informasjon som nevnt i § 1C-1 til forsikringstakeren senest en måned før forsikringstidens utløp. Foretaket skal også minne om eventuelle særlige bruksbegrensninger eller sikkerhetsforskrifter som det har innført etter at forsikringen ble tegnet eller senest fornyet. § 1B-1 gjelder så langt det er nødvendig. Foretaket skal på en tydelig måte opplyse forsikringstakeren i et skriftlig dokument om når fristen løper ut for å gi varsel som nevnt i § 3-4.
+Vil selskapet endre forsikringsavtalen i forbindelse med fornyelse, skal det sammen med premievarslet for den nye forsikringsperioden gi forsikringstakeren de nye vilkårene med en redegjørelse for de endringer som er gjort. En endring som det ikke er redegjort for på denne måten, kan selskapet ikke påberope.
+
+§ 3-4. (varsel fra forsikringstakeren om at forsikringen ikke skal fornyes)
+Vil ikke forsikringstakeren at forsikringen skal fornyes automatisk, må han eller hun varsle selskapet innen forsikringstidens utløp.
+
+§ 3-5. (varsel fra selskapet om at forsikringen ikke skal fornyes)
+Vil ikke selskapet at forsikringen skal fornyes automatisk, må det varsle forsikringstakeren om dette senest to måneder før forsikringstidens utløp. Varslet skal gis i et skriftlig dokument og være grunngitt. I motsatt fall fornyes forsikringsforholdet for ett år.
+Selskapet kan bare unnlate å fornye en forsikring etter første ledd når det foreligger særlige grunner som gjør det rimelig å avbryte forsikringsforholdet. Selskapet skal i varslet orientere om adgangen til å benytte utenrettslige tvisteløsningsordninger, eventuelt om andre muligheter for å få prøvd om selskapet har rett til å unnlate fornyelse.
+
+§ 3-6. (forsikringstakerens rett til å avbryte forsikringsforholdet)
+Forsikringstakeren kan i forsikringstiden si opp en løpende forsikring dersom forsikringsbehovet faller bort eller det foreligger andre særlige grunner, eller for flytting av forsikringen til et annet selskap.
+Forsikringstakeren skal varsle selskapet med en frist på minst en måned. Ved flytting skal det i varslet opplyses om hvilket selskap forsikringen flyttes til og om tidspunktet for flyttingen.
+Ved kollektiv forsikring kan bestemmelsen i første ledd fravikes i forsikringsavtalen.
 
 § 3-7. (selskapets rett til å avbryte forsikringsforholdet i forsikringstiden)
 Selskapet kan si opp en løpende forsikring i samsvar med reglene i §§ 4-3 og 8-1 femte ledd. For øvrig kan det bare si opp en løpende forsikring når det foreligger et særlig forhold som er bestemt angitt i vilkårene, og oppsigelse er rimelig.

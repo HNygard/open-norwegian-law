@@ -10,15 +10,9 @@ Lov om toll og vareførsel (tolloven)
 
 OPPHEVET ved LOV-2022-03-11-9
 
-IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
-  LOV-2013-12-13-124: Ny § 13-5 skal lyde: (there is a § 13-5 already)
-  LOV-2013-12-13-124: Ny § 13-6 skal lyde: (there is a § 13-6 already)
-  LOV-2013-12-13-124: Nåværende § 13-5 til § 13-10 blir § 13-7 til ny § 13-12. (not understood)
+IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-2015-06-19-65: § 16-1 tredje og fjerde ledd oppheves. (§ 16-1 has no ledd 4)
   LOV-2015-06-19-65: § 16-1 tredje og fjerde ledd oppheves. (§ 16-1 has no ledd 4)
-  LOV-2016-12-20-115: § 13-12 første ledd nytt annet punktum skal lyde: (no § 13-12)
-  LOV-2016-12-20-115: § 13-12 tredje ledd nytt tredje punktum skal lyde: (no § 13-12)
-  LOV-2018-06-15-38: 23. I lov 21. desember 2007 nr. 119 om toll og vareførsel skal § 13-12 første ledd lyde: (no § 13-12)
   LOV-2019-06-21-39: Lov om endring i lov 20. desember 2018 nr. 107 om endringer i tolloven (listed as changed, but no change was read)
   LOV-2019-06-21-39: § 12-1 andre ledd bokstav j skal lyde: (it changes LOV-2018-12-20-107, which changed the same §)
   LOV-2021-06-18-126: § 15-7 første ledd andre punktum skal lyde: (§ 15-7 ledd 1 goes on after its list)
@@ -921,39 +915,43 @@ Tollmyndighetene kan også foreta tilsvarende kontroll hos importør, eksportør
 Dersom Riksrevisjonen krever det, skal den opplysningspliktige uten opphold legge fram dokumenter og erklæringer som legitimerer data overført ved hjelp av elektronisk databehandling.
 Departementet kan gi forskrift om tollmyndighetenes framgangsmåte ved kontroll etter denne paragrafen.
 
-§ 13-5. Kontroll med tollager
+§ 13-5. Pålegg om bokføring
+Tollmyndighetene kan pålegge bokføringspliktige som omfattes av § 13-4 å oppfylle sin plikt til å innrette bokføringen, spesifikasjonen, dokumentasjonen og oppbevaringen av regnskapsopplysninger i samsvar med regler gitt i eller i medhold av lov 19. november 2004 nr. 73 om bokføring.
+Pålegg om bokføring rettes til styret i selskap, samvirkeforetak, forening, innretning eller organisasjon og sendes hvert medlem. Det skal settes en frist for oppfyllelse. Fristen skal være minimum fire uker og ikke lenger enn ett år.
+
+§ 13-6. Klage over pålegg om bokføring
+Den som får pålegg om bokføring etter § 13-5, kan klage over pålegget.
+Klage, som kan være muntlig, må fremsettes straks når den pålegget angår er til stede, og ellers innen tre dager.
+Den som har gitt pålegget skal enten omgjøre det eller snarest mulig legge klagen fram for nærmeste overordnede forvaltningsorgan til avgjørelse.
+Pålegget skal etterkommes selv om klagen ikke er avgjort, hvis ikke den som ga pålegget gir utsetting. Utsetting bør gis hvis den som ga pålegget finner at klagen reiser rimelig tvil om lovligheten av pålegget.
+
+§ 13-7. Kontroll med tollager
 Tollmyndighetene skal til enhver tid ha uhindret adgang til ethvert område eller bygning som er godkjent som tollager, og andre steder hvor tollmyndighetene har gitt tillatelse til lagring av ufortollede varer. Tollmyndighetene kan foreta de undersøkelser som anses nødvendige.
 Departementet kan gi forskrift om tollmyndighetenes kontroll etter denne paragraf.
-[usikker: LOV-2013-12-13-124]
 
-§ 13-6. Tollmyndighetenes adgang til å bruke makt
+§ 13-8. Tollmyndighetenes adgang til å bruke makt
 Nektes tollmyndighetene adgang til transportmiddel, sted eller område, hvor tollmyndighetene etter loven har rett til å ferdes eller foreta undersøkelser, kan tollmyndighetene skaffe seg adgang med makt. Maktbruken må være nødvendig, og stå i forhold til situasjonens alvor, tjenestehandlingens formål og omstendighetene for øvrig.
 Departementet kan gi forskrift om tollmyndighetenes adgang til å bruke makt etter denne paragraf.
-[usikker: LOV-2013-12-13-124]
 
-§ 13-7. Plikt til å medvirke ved tollkontroll
+§ 13-9. Plikt til å medvirke ved tollkontroll
 Enhver som befinner seg på et sted og under forhold som nevnt i §§ 13-1 og 13-3, skal stanse når tollmyndighetene ved tegn eller på annen måte krever det. Vedkommende skal gi de opplysningene og yte den hjelpen som tollmyndighetene finner nødvendig for at de kan gjennomføre kontrollen. Vedkommende skal vise frem varer som han eller hun bringer med når tollmyndighetene krever det.
 Departementet kan gi forskrift om medvirkningsplikten etter denne paragraf.
-[usikker: LOV-2013-12-13-124]
 
-§ 13-8. Tollvakt
+§ 13-10. Tollvakt
 Dersom tollmyndighetene finner at betryggende kontroll med et transportmiddel bare kan skje ved hjelp av tollvakt, skal den ansvarlige for transportmiddelet dekke ekstraomkostningene med dette. Tollskyldneren har samme plikt når tollvakt er nødvendig for kontroll med varer som blir liggende på losse- eller lasteplass eller i lagerskur.
 Tollmyndighetene kan kreve at det stilles sikkerhet for betaling av utgiftene. I tilfelle som nevnt i første ledd første punktum, kan transportmiddelet tilbakeholdes inntil sikkerhetsstillelse eller betaling skjer.
 Når tollmyndighetene krever det, skal den ansvarlige sørge for at tollvakten skaffes passende oppholdssted, og i fartøy også køyeplass.
 Departementet kan gi forskrift om tollvakt etter denne paragraf.
-[usikker: LOV-2013-12-13-124]
 
-§ 13-9. Bruk av tollsegl
+§ 13-11. Bruk av tollsegl
 Dersom kontrollformål tilsier det, kan tollmyndighetene benytte tollsegl.
 Departementet kan gi forskrift om bruk av tollsegl etter denne paragraf.
-[usikker: LOV-2013-12-13-124]
 
-§ 13-10. Planlegging, målretting og gjennomføring av kontroller
-Ved planlegging, målretting og gjennomføring av kontroller kan tollmyndighetene innhente, lagre, sammenstille og bruke nødvendige personopplysninger, herunder sensitive personopplysninger som nevnt i personopplysningsloven § 2 nr. 8 bokstav b og c.
+§ 13-12. Planlegging, målretting og gjennomføring av kontroller
+Ved planlegging, målretting og gjennomføring av kontroller kan tollmyndighetene innhente, lagre, sammenstille og bruke nødvendige personopplysninger, herunder helseopplysninger, jf. personvernforordningen artikkel 9 nr. 1, og opplysninger som nevnt i personvernforordningen artikkel 10. For samme formål kan grensekryssende trafikk på landeveien og fergeterminaler med utenlands trafikk overvåkes av tollmyndighetene ved bruk av skiltgjenkjenningssystem.
 Kildene for personopplysningene kan være anonyme. Det er ikke krav om at personopplysningene er fullstendige og verifiserte. Tollmyndighetene må innen fire måneder avklare om ikke-verifiserte personopplysninger er korrekte og relevante.
-Personopplysninger skal ikke lagres lenger enn det som er nødvendig ut fra formålet med behandlingen. Personopplysninger knyttet til resultatene av analyser av varer og substanser, kan lagres i inntil fem år eller inntil rettskraftig dom foreligger.
+Personopplysninger skal ikke lagres lenger enn det som er nødvendig ut fra formålet med behandlingen. Personopplysninger knyttet til resultatene av analyser av varer og substanser, kan lagres i inntil fem år eller inntil rettskraftig dom foreligger. Opplysninger innhentet ved skiltgjenkjenningssystem, kan lagres inntil seks måneder etter at opplysningene er innhentet.
 Departementet kan gi forskrift til utfylling og gjennomføring av reglene i denne paragraf.
-[usikker: LOV-2013-12-13-124]
 
 Kapittel 14 Tollsamarbeid med annen stat
 
