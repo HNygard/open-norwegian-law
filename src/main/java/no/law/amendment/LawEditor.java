@@ -371,11 +371,22 @@ final class LawEditor {
         Set<String> before = numbers(law.chapters);
         each(only(amendments, a -> is(a, Action.REPEAL)), a -> remove(provision(value(a))));
 
+        List<Amendment> moves = only(amendments, a -> is(a, Action.RENUMBER));
+        Set<String> arrived = moves.stream().map(LawEditor::newNumber).collect(Collectors.toSet());
+        moveProvisions(moves);
+        each(only(amendments, Amendment::hasNewText), a -> putProvision(a, before, arrived));
+    }
+
+    /** The moves of one line go together: when one is left out, so are the others, and the rest is done without them. */
+    private void moveProvisions(List<Amendment> moves) {
+        StructuredLaw before = law.copy();
+        Set<String> writtenBefore = new HashSet<>(written);
+        Set<String> movedBefore = new HashSet<>(moved);
         // free the new number first: "§ 5 blir § 6, § 6 blir § 7" is done from the end
         Map<String, Amendment> waiting = new LinkedHashMap<>();
-        only(amendments, a -> is(a, Action.RENUMBER)).forEach(a -> waiting.put(Provision.number(value(a)), a));
+        moves.forEach(a -> waiting.put(Provision.number(value(a)), a));
+        provisionMoves.clear();
         waiting.forEach((from, move) -> provisionMoves.put(from, newNumber(move)));
-        Set<String> arrived = waiting.values().stream().map(LawEditor::newNumber).collect(Collectors.toSet());
         while (!waiting.isEmpty()) {
             List<String> ready = waiting.keySet().stream()
                     .filter(n -> !waiting.containsKey(newNumber(waiting.get(n))) || newNumber(waiting.get(n)).equals(n)).collect(Collectors.toList());
@@ -385,7 +396,16 @@ final class LawEditor {
             }
             ready.forEach(n -> each(Collections.singletonList(waiting.remove(n)), this::renumberProvision));
         }
-        each(only(amendments, Amendment::hasNewText), a -> putProvision(a, before, arrived));
+        Set<String> brokenLines = moves.stream().filter(failed::containsKey).map(a -> a.instruction).collect(Collectors.toSet());
+        List<Amendment> along = only(moves, a -> !failed.containsKey(a) && brokenLines.contains(a.instruction));
+        if (!along.isEmpty()) {
+            law.name = before.name;
+            law.chapters = before.chapters;
+            written.retainAll(writtenBefore);
+            moved.retainAll(movedBefore);
+            along.forEach(a -> failed.put(a, "another move in the same line was left out"));
+            moveProvisions(only(moves, a -> !brokenLines.contains(a.instruction)));
+        }
     }
 
     private static String newNumber(Amendment amendment) {

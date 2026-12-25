@@ -420,6 +420,17 @@ public class ConsolidatorTest {
         }
     }
 
+    /** LOV-2025-06-20-64: §§ 7-11 to 7-13 are moved, and there are two § 7-11. Then none of them is moved. */
+    @Test
+    void movesInOneLineGoTogether() {
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 1", null, new Unit("En.")), provision("§ 1", null, new Unit("Sitat.")),
+                provision("§ 2", null, new Unit("To.")), provision("§ 7", null, new Unit("Sju.")));
+        Consolidated result = change(law, "! Nåværende §§ 1 og 2 blir §§ 2 og 3.", "! Nåværende § 7 blir § 8.");
+        assertNotApplied(result, "several § 1", "another move in the same line was left out");
+        assertOutline(result, "null: § 1, § 1, § 2, § 8");
+        assertEquals(Collections.singletonList("LOV-2000-01-01-1"), result.law.provision("2").uncertain);
+    }
+
     /** A law with a convention in it has two § 5: we cannot know which, so both are marked. */
     @Test
     void severalWithTheSameNumber() {
