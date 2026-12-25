@@ -8,7 +8,7 @@ Endringslover: LOV-2005-12-21-131, LOV-2006-06-30-45, LOV-2007-01-26-3, LOV-2007
 
 Lov om straff (straffeloven).
 
-IKKE FULLSTENDIG: 246 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 242 endringer er ikke satt inn:
   LOV-2005-12-21-131: § 28 a sjette ledd skal lyde: (no § 28a)
   LOV-2005-12-21-131: § 29 femte ledd skal lyde: (§ 29 has no ledd 5)
   LOV-2005-12-21-131: § 33 femte ledd skal lyde: (§ 33 has no ledd 5)
@@ -84,10 +84,6 @@ IKKE FULLSTENDIG: 246 endringer er ikke satt inn:
   LOV-2015-06-19-65: § 37 nytt tredje ledd skal lyde: (an earlier change of § 37 was left out)
   LOV-2015-06-19-65: § 39 annet ledd nytt sjette og syvende punktum skal lyde: (§ 39 ledd 2 has no punktum 7)
   LOV-2015-06-19-65: § 39 annet ledd nytt sjette og syvende punktum skal lyde: (§ 39 ledd 2 has no punktum 7)
-  LOV-2015-06-19-65: § 58 annet ledd nytt annet punktum skal lyde: (punktum 2 became 4, not 3)
-  LOV-2015-06-19-65: Nåværende annet punktum blir tredje punktum, og skal lyde: (punktum 2 became 4, not 3)
-  LOV-2015-06-19-65: Nåværende annet punktum blir tredje punktum, og skal lyde: (punktum 2 became 4, not 3)
-  LOV-2015-06-19-65: Nåværende tredje punktum blir fjerde punktum. (punktum 2 became 4, not 3)
   LOV-2015-06-19-65: § 168 skal lyde: (no § 168)
   LOV-2015-06-19-65: § 170 bokstav c skal lyde: (no § 170)
   LOV-2015-06-19-65: § 189 annet ledd skal lyde: (no § 189)
@@ -244,12 +240,12 @@ IKKE FULLSTENDIG: 246 endringer er ikke satt inn:
   LOV-2026-04-10-13: § 91 første ledd skal lyde: (an earlier change of § 91 was left out)
   LOV-2026-04-10-13: § 293 skal lyde: (no § 293)
   LOV-2026-04-10-13: § 294 skal lyde: (no § 294)
-  LOV-2026-06-12-28: § 68 første ledd oppheves. (ledd 4 became 4, not 3)
-  LOV-2026-06-12-28: Nåværende annet til femte ledd blir første til fjerde ledd. (ledd 4 became 4, not 3)
-  LOV-2026-06-12-28: Nåværende annet til femte ledd blir første til fjerde ledd. (ledd 4 became 4, not 3)
-  LOV-2026-06-12-28: Nåværende annet til femte ledd blir første til fjerde ledd. (ledd 4 became 4, not 3)
-  LOV-2026-06-12-28: Nåværende annet til femte ledd blir første til fjerde ledd. (ledd 4 became 4, not 3)
-  LOV-2026-06-12-28: Tredje ledd skal lyde: (ledd 4 became 4, not 3)
+  LOV-2026-06-12-28: § 68 første ledd oppheves. (the text is like ledd 1, not ledd 4 or 3)
+  LOV-2026-06-12-28: Nåværende annet til femte ledd blir første til fjerde ledd. (the text is like ledd 1, not ledd 4 or 3)
+  LOV-2026-06-12-28: Nåværende annet til femte ledd blir første til fjerde ledd. (the text is like ledd 1, not ledd 4 or 3)
+  LOV-2026-06-12-28: Nåværende annet til femte ledd blir første til fjerde ledd. (the text is like ledd 1, not ledd 4 or 3)
+  LOV-2026-06-12-28: Nåværende annet til femte ledd blir første til fjerde ledd. (the text is like ledd 1, not ledd 4 or 3)
+  LOV-2026-06-12-28: Tredje ledd skal lyde: (the text is like ledd 1, not ledd 4 or 3)
   LOV-2026-06-19-45: § 162 første ledd første punktum ledd skal lyde: (not understood)
   LOV-2026-06-19-48: Lov om endringer i konkursloven mv. (rekonstruksjonsforhandling) (listed as changed, but no change was read)
   LOV-2026-06-23-71: § 308 skal lyde: (no § 308)
@@ -660,11 +656,10 @@ Rettighetstap etter bestemmelsen her kan ilegges som eneste straff hvis det ikke
 
 § 58. Varigheten av rettighetstapet
 Et rettighetstap trer i kraft den dag dommen eller forelegget er endelig.
-Rettighetstap etter § 56 første ledd bokstav b og § 57 ilegges for en bestemt tid inntil 5 år, eller når særlige grunner tilsier det, på ubestemt tid. Verv som medlem av kommunestyre, fylkesting eller Stortinget kan likevel bare fratas for valgperioden. Forbud mot opphold i eget hjem, jf. § 57 tredje ledd, kan bare ilegges for en bestemt tid inntil 1 år.
+Rettighetstap etter § 56 første ledd bokstav b og § 57 ilegges for en bestemt tid inntil 5 år, eller når særlige grunner tilsier det, på ubestemt tid. Elektronisk kontroll kan likevel ikke ilegges på ubestemt tid. Verv som medlem av kommunestyre, fylkesting eller Stortinget kan bare fratas for valgperioden. Forbud mot opphold i eget hjem, jf. § 57 tredje ledd, kan bare ilegges for en bestemt tid inntil 1 år.
 Rettighetstap som nevnt i annet ledd kan etter 3 år prøves på ny av tingretten. Påbud om elektronisk kontroll kan etter 6 måneder prøves på ny av tingretten. Begjæringen fremsettes for påtalemyndigheten, som forbereder saken for retten. Straffeprosessloven § 222 a åttende ledd annet og tredje punktum gjelder tilsvarende ved fornyet prøving av kontaktforbud og påbud om elektronisk kontroll. Rettens avgjørelse treffes ved kjennelse. Opprettholdes rettighetstapet helt eller delvis, kan saken ikke prøves på ny før etter 3 år. Opprettholdes et påbud om elektronisk kontroll, kan påbudet ikke prøves på ny før etter 6 måneder.
 Fristen for rettighetstapet og for adgangen til å begjære ny prøving etter tredje ledd løper ikke i den tiden lovbryteren soner frihetsstraff eller unndrar seg fullbyrdingen av slik straff.
 Tingretten i den rettskrets et kontaktforbud gjelder, kan på begjæring fra påtalemyndigheten og av hensyn til den eller de personene som skal beskyttes av forbudet, endre innholdet i kontaktforbudet, jf. § 57 annet ledd. Tredje ledd tredje og femte punktum og straffeprosessloven § 222 a åttende ledd annet og tredje punktum gjelder tilsvarende.
-[usikker: LOV-2015-06-19-65]
 
 § 59. Forening av rettighetstap med andre straffer
 Rettighetstap kan ilegges sammen med

@@ -10,7 +10,7 @@ Lov om registrering av foretak (foretaksregisterloven)
 
 OPPHEVET ved LOV-2025-06-20-106
 
-IKKE FULLSTENDIG: 139 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 132 endringer er ikke satt inn:
   LOV-1991-08-30-71: § 3-9 (statsforetak) (ny) skal lyde: (not understood)
   LOV-1991-08-30-71: § 4-4 (b) skal lyde: (not understood)
   LOV-1991-08-30-71: Nåværende bokstav (b), (c), (d) og (e) blir ny (c), (d), (e) og (f). (not understood)
@@ -70,10 +70,6 @@ IKKE FULLSTENDIG: 139 endringer er ikke satt inn:
   LOV-2000-11-17-80: § 4-4 bokstav g) skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2001-06-15-59: § 2-1 første ledd nr. 4 skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2001-06-15-59: § 3-6 første ledd nr. 4 annet punktum skal lyde: (§ 3-6 ledd 1 nr 4 has no punktum 2)
-  LOV-2001-06-15-59: § 4-1 første ledd nytt tredje punktum skal lyde: (punktum 3 became 5, not 4)
-  LOV-2001-06-15-59: Nåværende tredje punktum blir nytt fjerde punktum og skal lyde: (punktum 3 became 5, not 4)
-  LOV-2001-06-15-59: Nåværende tredje punktum blir nytt fjerde punktum og skal lyde: (punktum 3 became 5, not 4)
-  LOV-2001-06-15-59: Nåværende fjerde punktum blir nytt femte punktum. (punktum 3 became 5, not 4)
   LOV-2001-06-15-59: § 4-4 første ledd bokstav a skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2001-06-15-59: § 4-4 første ledd bokstav e annet punktum skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2001-06-15-93: § 2-1 første ledd nr. 10 skal lyde: (an earlier change of § 2-1 was left out)
@@ -88,7 +84,6 @@ IKKE FULLSTENDIG: 139 endringer er ikke satt inn:
   LOV-2003-06-20-45: § 4-4 bokstav a skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2003-06-20-45: § 4-4 bokstav e andre punktum skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
-  LOV-2003-09-05-92: § 4-1 nytt tredje ledd skal lyde: (an earlier change of § 4-1 was left out)
   LOV-2003-09-05-92: § 6-2 første ledd skal lyde: (an earlier change of § 6-2 was left out)
   LOV-2003-12-19-120: § 3-6 nytt fjerde ledd skal lyde: (an earlier change of § 3-6 was left out)
   LOV-2003-12-19-120: § 3-9 første ledd nytt nr. 7 skal lyde: (no § 3-9)
@@ -111,7 +106,6 @@ IKKE FULLSTENDIG: 139 endringer er ikke satt inn:
   LOV-2006-06-30-50: § 2-1 første ledd nr. 11 og 12 skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2006-06-30-50: § 2-1 første ledd nr. 11 og 12 skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2006-06-30-50: § 6-2 annet ledd skal lyde: (an earlier change of § 6-2 was left out)
-  LOV-2006-06-30-58: § 4-1 nytt fjerde ledd skal lyde: (an earlier change of § 4-1 was left out)
   LOV-2006-06-30-58: § 4-3 nytt andre ledd skal lyde: (an earlier change of § 4-3 was left out)
   LOV-2006-06-30-58: § 4-4 første ledd bokstav a-c skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2006-06-30-58: § 4-4 første ledd bokstav a-c skal lyde: (an earlier change of § 4-4 was left out)
@@ -124,7 +118,6 @@ IKKE FULLSTENDIG: 139 endringer er ikke satt inn:
   LOV-2007-06-15-36: Nåværende tredje og fjerde ledd blir nye annet og tredje ledd. (an earlier change of § 3-6 was left out)
   LOV-2007-06-15-36: Nåværende tredje og fjerde ledd blir nye annet og tredje ledd. (an earlier change of § 3-6 was left out)
   LOV-2007-06-29-81: § 2-1 første ledd skal lyde: (an earlier change of § 2-1 was left out)
-  LOV-2007-06-29-81: § 4-1 første ledd skal lyde: (an earlier change of § 4-1 was left out)
   LOV-2007-06-29-81: § 4-4 bokstav a skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2007-06-29-81: § 4-4 bokstav e skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2009-06-19-58: 5. I lov 21. juni 1985 nr. 78 om registrering av foretak skal § 10-2 første ledd annet punktum lyde: (an earlier change of § 10-2 was left out)
@@ -336,7 +329,6 @@ Førstegangsmelding om registrering av foretak som er stiftet elektronisk ved br
 Opphører et registrert foretak eller bortfaller for øvrig vilkårene for registrering i registeret, skal opphøret meldes til registeret og foretaket slettes. Melding skal inngis uten ugrunnet opphold. Tilsvarende gjelder dersom det for øvrig skjer endringer i forhold som er registrert eller det inntrer nye forhold som registeret skal inneholde etter bestemmelsene i kapittel III. Endring av bopel pliktes ikke meldt.
 For førstegangsregistrering i Foretaksregisteret skal det betales gebyr. Det kan også kreves gebyr for andre meldinger som skal registreres. Gebyret skal dekke kostnadene ved registrering av meldinger og en forholdsmessig andel av drifts- og vedlikeholdskostnadene til Foretaksregisteret. Departementet gir nærmere regler om gebyrenes størrelse og innkrevingsform.
 Departementet kan i forskrift gi regler om elektronisk innsending av meldinger til Foretaksregisteret, herunder regler som pålegger at meldinger skal sendes inn elektronisk.
-[usikker: LOV-2001-06-15-59, LOV-2003-09-05-92, LOV-2006-06-30-58, LOV-2007-06-29-81]
 
 § 4-2. (hvem meldeplikten påligger)
 Plikten til å gi melding etter § 4-1 påligger:

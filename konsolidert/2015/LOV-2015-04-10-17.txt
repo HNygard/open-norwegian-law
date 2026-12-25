@@ -8,7 +8,7 @@ Endringslover: LOV-2015-12-04-96, LOV-2016-06-17-29, LOV-2016-12-09-88, LOV-2016
 
 Lov om finansforetak og finanskonsern (finansforetaksloven)
 
-IKKE FULLSTENDIG: 58 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 45 endringer er ikke satt inn:
   LOV-2015-12-04-96: § 2-1 femte ledd skal lyde: (several § 2-1)
   LOV-2015-12-04-96: § 2-4 første ledd første punktum skal lyde: (several § 2-4)
   LOV-2015-12-04-96: § 2-8 annet punktum skal lyde: (several § 2-8)
@@ -29,12 +29,6 @@ IKKE FULLSTENDIG: 58 endringer er ikke satt inn:
   LOV-2020-12-18-146: § 2-10 fjerde ledd tredje punktum bokstav a skal lyde: (an earlier change of § 2-10 was left out)
   LOV-2021-04-23-22: Etter § 20-31 skal nytt avsnitt VI A lyde: (not understood)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2021-06-18-100: § 20-25 første ledd skal lyde: (ledd 2 became 4, not 3)
-  LOV-2021-06-18-100: § 20-25 nytt annet ledd skal lyde: (ledd 2 became 4, not 3)
-  LOV-2021-06-18-100: § 20-25 nåværende annet til fjerde ledd blir tredje til nytt femte ledd. (ledd 2 became 4, not 3)
-  LOV-2021-06-18-100: § 20-25 nåværende annet til fjerde ledd blir tredje til nytt femte ledd. (ledd 2 became 4, not 3)
-  LOV-2021-06-18-100: § 20-25 nåværende annet til fjerde ledd blir tredje til nytt femte ledd. (ledd 2 became 4, not 3)
-  LOV-2021-06-18-100: § 20-25 tredje ledd skal lyde: (ledd 2 became 4, not 3)
   LOV-2021-06-18-101: § 2-1 første ledd skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2021-12-22-163: Foran § 16-1 skal nytt avsnitt I i kapittel 16 lyde: (not understood)
   LOV-2021-12-22-163: Etter § 16-10 skal nytt avsnitt II i kapittel 16 lyde: (not understood)
@@ -43,8 +37,6 @@ IKKE FULLSTENDIG: 58 endringer er ikke satt inn:
   LOV-2022-12-16-91: § 2-1 første ledd første punktum skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2022-12-16-91: § 16-1 femte ledd skal lyde: (an earlier change of § 16-1 was left out)
   LOV-2025-04-10-11: § 2-11 første ledd annet punktum skal lyde: (an earlier change of § 2-11 was left out)
-  LOV-2025-04-10-11: § 20-25 tredje ledd tredje punktum skal lyde: (an earlier change of § 20-25 was left out)
-  LOV-2025-04-10-11: § 20-25 femte ledd første punktum skal lyde: (an earlier change of § 20-25 was left out)
   LOV-2025-04-10-11: I lovens del I om endringer i lov 10. april 2015 nr. 17 om finansforetak og finanskonsern føyes ny § 11-21 til etter § 11-20. Ny § 11-21 skal lyde: (§ 11-20, 11-21 wanted, § 11-21 given)
   LOV-2026-02-06-2: § 2-1 første ledd skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2026-02-06-2: § 2-1 tredje ledd bokstav f og ny bokstav g skal lyde: (an earlier change of § 2-1 was left out)
@@ -55,11 +47,6 @@ IKKE FULLSTENDIG: 58 endringer er ikke satt inn:
   LOV-2026-06-19-40: Nåværende bokstav d, e og f blir bokstav e, f og ny bokstav g. (an earlier change of § 2-1 was left out)
   LOV-2026-06-19-40: Nåværende bokstav d, e og f blir bokstav e, f og ny bokstav g. (an earlier change of § 2-1 was left out)
   LOV-2026-06-19-40: § 3-1 fjerde ledd skal lyde: (an earlier change of § 3-1 was left out)
-  LOV-2026-06-19-40: § 6-4 nytt tredje ledd skal lyde: (ledd 4 became 6, not 5)
-  LOV-2026-06-19-40: Nåværende tredje til femte ledd blir fjerde til sjette ledd. (ledd 4 became 6, not 5)
-  LOV-2026-06-19-40: Nåværende tredje til femte ledd blir fjerde til sjette ledd. (ledd 4 became 6, not 5)
-  LOV-2026-06-19-40: Nåværende tredje til femte ledd blir fjerde til sjette ledd. (ledd 4 became 6, not 5)
-  LOV-2026-06-19-40: § 6-4 femte ledd skal lyde: (ledd 4 became 6, not 5)
   LOV-2026-06-19-40: Kapittel 8 avsnitt III overskriften skal lyde: (a heading of avsnitt)
   LOV-2026-06-19-40: Kapittel 8 avsnitt V overskriften skal lyde: (a heading of avsnitt)
   LOV-2026-06-19-40: § 10-6 første ledd annet punktum skal lyde: (§ 10-6 ledd 1 has no punktum 2)
@@ -494,10 +481,10 @@ Ved avgjørelsen av om tillatelse skal gis etter § 6-1 annet ledd, skal departe
 § 6-4. Tillatelse til erverv av kvalifisert eierandel
 Departementet gir tillatelse etter § 6-1 annet ledd i den utstrekning departementet finner at erververen tilfredsstiller kriteriene som nevnt i § 6-3. Tillatelsen skal angi størrelsen av den eierandelen som kan erverves i henhold til tillatelsen.
 Departementet skal ikke gi tillatelse til ervervet dersom departementet finner at det er rimelig grunnlag for tvil om erververens egnethet som innehaver av den samlede eierandelen etter ervervet, eller at det er grunnlag for tvil om de finansielle forhold etter ervervet vil være betryggende. Departementet skal heller ikke gi tillatelse til ervervet dersom plikten til å gi melding ikke er oppfylt, eller dersom opplysninger fremlagt av erververen er ufullstendige eller viser seg å være uriktige.
+Departementet kan nekte ervervet hvis erverver er hjemmehørende i et tredjeland som er listeført som et høyrisikoland med strategiske mangler i regimet for bekjempelse av hvitvasking og terrorfinansiering, jf. forskrift med hjemmel i hvitvaskingsloven § 17 tredje ledd, eller i et tredjeland omfattet av restriktive tiltak gjennomført i norsk rett og dette etter departementets vurdering påvirker erververs mulighet til å følge krav i hvitvaskingsregelverket.
 Det kan settes vilkår for tillatelsen, herunder tidsfrist for gjennomføringen av ervervet. Det kan ikke settes som vilkår at en eierandel av en fastsatt minstestørrelse må være ervervet før fristens utløp.
-Er spørsmålet om tillatelse ikke avgjort innen utløpet av fristen etter § 6-2 tredje ledd, skal tillatelse anses gitt til erverv av den eierandelen som er angitt i meldingen til Finanstilsynet etter § 6-1 første ledd.
+Er spørsmålet om tillatelse ikke avgjort innen utløpet av saksbehandlingsfristen som fastsatt i forskrift, skal tillatelse anses gitt til erverv av den eierandelen som er angitt i meldingen til Finanstilsynet etter § 6-1 første ledd.
 Departementet kan tilbakekalle en tillatelse dersom det er grunn til å anta at innehaveren utviser slik handlemåte at forutsetningene for tillatelsen ikke lenger er til stede.
-[usikker: LOV-2026-06-19-40]
 
 § 6-5. Konsolidering av eierandeler
 Like med en eiers egne eierandeler regnes eierandeler som direkte eller indirekte eies eller overtas av:
@@ -2290,20 +2277,21 @@ En intern oppkapitalisering skal omfatte all gjeld som ikke inngår i foretakets
   c) gjeld som har oppstått fra forvaltning av kundemidler, herunder midler forvaltet på vegne av verdipapirfond som nevnt i verdipapirfondloven § 1-2 første ledd nr. 4 og alternative investeringsfond som nevnt i lov om forvaltning av alternative investeringsfond § 1-2 første ledd bokstav a, forutsatt at kunden vil være beskyttet ved en avvikling av foretaket,
   d) gjeld som har oppstått fra forvaltning av betrodde midler, forutsatt at mottakeren vil være beskyttet ved en avvikling av foretaket,
   e) gjeld til annet foretak som ikke inngår i samme konsern, og som har en opprinnelig løpetid på mindre enn syv dager,
-  f) gjeld forbundet med deltakelse i betalingssystemer og verdipapiroppgjørssystemer etter betalingssystemloven, herunder gjeld til operatører eller andre deltagere, som har en gjenværende løpetid på mindre enn syv dager, eller
-  g) gjeld til:
+  f) gjeld forbundet med deltakelse i systemer etter betalingssystemloven, herunder gjeld til operatører eller andre deltagere, som har en gjenværende løpetid på mindre enn syv dager, samt gjeld til sentrale motparter med tillatelse eller anerkjennelse etter bestemmelser gitt i medhold av verdipapirhandelloven § 17-1,
+  g) gjeld til foretak som nevnt § 20-1 første ledd og som er i samme krisehåndteringskonsern, men som ikke selv er krisehåndteringsenhet, bortsett fra etterstilte gjeldsinstrumenter etter § 20-32 første ledd nr. 4, eller
+  h) gjeld til:
        i) ansatte i form av opptjent lønn, pensjonsytelser og annet fastsatt vederlag, unntatt variabel godtgjørelse til ansatte med arbeidsoppgaver med betydning for foretakets risikoeksponering og variabel godtgjørelse som ikke er regulert ved kollektivavtale,
        ii) leverandører av varer og tjenester som foretaket trenger til den daglige driften, herunder IT-tjenester, offentlige tjenester og leie, forvaltning og vedlikehold av lokaler,
        iii) myndighetene i form av skatt eller trygdebidrag, forutsatt at gjelden har fortrinnsrett, eller
        iv) innskuddsgarantiordningen eller krisetiltaksfondet i form av forfalte bidragskrav etter §§ 19-10 eller 20-51.
-Gjeld som har oppstått fra derivatavtale, skal omfattes av intern oppkapitalisering ved eller etter oppgjør av derivatavtalen. Finanstilsynet kan gjøre opp derivatavtaler når det er besluttet å gjennomføre en intern oppkapitalisering. Finanstilsynet har ikke plikt til å gjøre opp derivatavtaler som det er gjort unntak for etter tredje ledd. Verdien av derivatkontrakter, herunder kontrakter med nettingvilkår, fastsettes etter regler gitt i eller i medhold av § 20-16.
+Konvertibel gjeld som skal dekke minstekravet etter § 20-9 første ledd, må tilfredsstille nærmere vilkår fastsatt av departementet i forskrift.
+Gjeld som har oppstått fra derivatavtale, skal omfattes av intern oppkapitalisering ved eller etter oppgjør av derivatavtalen. Finanstilsynet kan gjøre opp derivatavtaler når det er besluttet å gjennomføre en intern oppkapitalisering. Finanstilsynet har ikke plikt til å gjøre opp derivatavtaler som det er gjort unntak for etter fjerde ledd. Verdien av derivatkontrakter, herunder motregningsavtaler, fastsettes etter regler gitt i eller i medhold av § 20-16.
 Finanstilsynet kan i særlige tilfeller gjøre helt eller delvis unntak fra intern oppkapitalisering for bestemte deler av foretakets gjeld, dersom:
   a) det ikke er mulig å skrive ned eller konvertere gjelden innen rimelig tid,
   b) det er nødvendig og rimelig for å opprettholde kritiske funksjoner som nevnt i § 20-15 tredje ledd bokstav a, kjernevirksomhet og sentrale tjenester og transaksjoner,
   c) det er nødvendig og rimelig for å unngå smittevirkninger, særlig knyttet til kundeinnskudd, som kan gi alvorlige forstyrrelser i finanssystemet og økonomien, eller
   d) det er nødvendig og rimelig for å forhindre et verditap som ville gitt andre kreditorer et større tap enn når gjelden blir unntatt.
-Dersom Finanstilsynet har gjort helt eller delvis unntak etter tredje ledd, kan omfanget av nedskriving og konvertering av annen konvertibel gjeld økes tilsvarende så lenge dette ikke vil være i strid med § 20-20 første ledd bokstav d. Dersom tapet som skulle ha vært dekket av den unntatte gjelden ikke har blitt inndekket fullt ut av annen konvertibel gjeld, kan Finanstilsynet beslutte at det skal ytes et bidrag fra krisetiltaksfondet etter § 20-52 tredje ledd.
-[usikker: LOV-2021-06-18-100, LOV-2025-04-10-11]
+Dersom Finanstilsynet har gjort helt eller delvis unntak etter fjerde ledd, kan omfanget av nedskriving og konvertering av annen konvertibel gjeld økes tilsvarende så lenge dette ikke vil være i strid med § 20-20 første ledd bokstav d. Dersom tapet som skulle ha vært dekket av den unntatte gjelden ikke har blitt inndekket fullt ut av annen konvertibel gjeld, kan Finanstilsynet beslutte at det skal ytes et bidrag fra krisetiltaksfondet etter § 20-52 tredje ledd.
 
 § 20-25 a. Ansvarlig kapital og konvertibel gjeld for datterforetak
 Minstekrav for datterforetak etter § 20-9 annet ledd, kan dekkes av ren kjernekapital. Slike minstekrav kan også dekkes av annen godkjent kjernekapital og tilleggskapital som er utstedt til og ervervet av

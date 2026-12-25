@@ -10,31 +10,11 @@ Lov om revisjon og revisorer (revisorloven).
 
 OPPHEVET ved LOV-2020-11-20-128
 
-IKKE FULLSTENDIG: 28 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
-  LOV-2005-03-04-11: § 5-6 første ledd nytt femte punktum skal lyde: (another change of § 5-6 was left out)
-  LOV-2005-03-04-11: § 5-6 nytt annet ledd skal lyde: (ledd 4 became 6, not 5)
-  LOV-2005-03-04-11: Nåværende annet til syvende ledd blir nye tredje til åttende ledd. (ledd 4 became 6, not 5)
-  LOV-2005-03-04-11: Nåværende annet til syvende ledd blir nye tredje til åttende ledd. (ledd 4 became 6, not 5)
-  LOV-2005-03-04-11: Nåværende annet til syvende ledd blir nye tredje til åttende ledd. (ledd 4 became 6, not 5)
-  LOV-2005-03-04-11: Nåværende annet til syvende ledd blir nye tredje til åttende ledd. (ledd 4 became 6, not 5)
-  LOV-2005-03-04-11: Nåværende annet til syvende ledd blir nye tredje til åttende ledd. (ledd 4 became 6, not 5)
-  LOV-2005-03-04-11: Nåværende annet til syvende ledd blir nye tredje til åttende ledd. (ledd 4 became 6, not 5)
-  LOV-2005-03-04-11: § 5-6 tredje ledd nytt annet punktum skal lyde: (the sentence has a list)
-  LOV-2005-03-04-11: § 5-6 fjerde ledd nytt nr. 1 skal lyde: (§ 5-6 ledd 4 has no nr 1)
-  LOV-2005-03-04-11: Nåværende nr. 1 til 3 blir nye nr. 2 til 4. (§ 5-6 ledd 4 has no nr 1)
-  LOV-2005-03-04-11: Nåværende nr. 1 til 3 blir nye nr. 2 til 4. (§ 5-6 ledd 4 has no nr 1)
-  LOV-2005-03-04-11: Nåværende nr. 1 til 3 blir nye nr. 2 til 4. (§ 5-6 ledd 4 has no nr 1)
-  LOV-2005-03-04-11: § 5-6 femte ledd skal lyde: (ledd 4 became 6, not 5)
-  LOV-2005-03-04-11: § 5-6 åttende ledd skal lyde: (ledd 4 became 6, not 5)
   LOV-2009-06-19-48: Lov om endringer i lov 12. juni 1981 nr. 52 om verdipapirfond og enkelte andre lover (listed as changed, but no change was read)
-  LOV-2009-06-19-60: § 5-6 første ledd femte punktum skal lyde: (an earlier change of § 5-6 was left out)
-  LOV-2009-06-19-60: § 5-6 åttende ledd skal lyde: (an earlier change of § 5-6 was left out)
   LOV-2009-06-19-60: Gjeldende § 10-4 om sletting av opplysninger blir § 10-5. (not understood)
   LOV-2009-06-19-60: Annet ledd i ny § 10-6 skal lyde: (several kinds of places)
-  LOV-2010-06-25-33: § 5-6 fjerde ledd nr. 4 skal lyde: (an earlier change of § 5-6 was left out)
-  LOV-2010-06-25-33: § 5-6 syvende ledd skal lyde: (an earlier change of § 5-6 was left out)
-  LOV-2013-04-19-15: § 5-6 fjerde ledd nr. 4 nytt annet punktum skal lyde: (an earlier change of § 5-6 was left out)
   LOV-2015-06-19-65: § 9-3 tredje og fjerde ledd oppheves. Nåværende femte ledd blir tredje ledd. (§ 9-3 has no ledd 4)
   LOV-2015-06-19-65: § 9-3 tredje og fjerde ledd oppheves. Nåværende femte ledd blir tredje ledd. (§ 9-3 has no ledd 4)
   LOV-2015-06-19-65: § 9-3 tredje og fjerde ledd oppheves. Nåværende femte ledd blir tredje ledd. (§ 9-3 has no ledd 4)
@@ -239,17 +219,18 @@ Brev med påpekninger som nevnt i § 5-2 fjerde ledd, skal nummereres fortløpen
 Revisor skal oppbevare dokumentasjon og nummererte brev etter dette kapittel på en ordnet og betryggende måte i minst 10 år. Det samme gjelder korrespondanse i tilknytning til rådgivning. Departementet kan gi nærmere regler om oppbevaringsmåten.
 
 § 5-6. Revisjonsberetning
-Revisor skal avgi revisjonsberetning uten unødig opphold etter at årsregnskapet er fastsatt og senest syv måneder etter regnskapsårets slutt. For aksjeselskaper eller allmennaksjeselskaper gjelder likevel aksjeloven § 7-4 annet punktum og allmennaksjeloven § 7-4 annet punktum. Revisjonsberetning skal avgis også der årsregnskap ikke foreligger eller er ufullstendig. Revisjonsberetning for revisjonspliktige skal være på norsk med mindre departementet ved forskrift eller enkeltvedtak bestemmer noe annet.
-I revisjonsberetningen skal revisor bekrefte at revisjonen er utført i samsvar med lov, forskrift og god revisjonsskikk.
+Revisor skal avgi revisjonsberetning uten unødig opphold etter at årsregnskapet er fastsatt og senest syv måneder etter regnskapsårets slutt. For aksjeselskaper eller allmennaksjeselskaper gjelder likevel aksjeloven § 7-4 annet punktum og allmennaksjeloven § 7-4 annet punktum. Revisjonsberetning skal avgis også der årsregnskap ikke foreligger eller er ufullstendig. Revisjonsberetning for revisjonspliktige skal være på norsk med mindre departementet ved forskrift eller enkeltvedtak bestemmer noe annet. Revisjonsberetningen skal dateres og underskrives av oppdragsansvarlig revisor.
+Revisjonsberetningen skal inneholde en innledning der det minst skal opplyses hvilket årsregnskap som er revidert og hvilket regelverk for finansiell rapportering som er anvendt ved utarbeidelsen av årsregnskapet.
+I revisjonsberetningen skal revisor bekrefte at revisjonen er utført i samsvar med lov, forskrift og god revisjonsskikk. Revisjonsberetningen skal inneholde en beskrivelse av hva revisjonen har omfattet der det minst skal opplyses hvilke revisjonsstandarder som er anvendt ved revisjonen.
 I revisjonsberetningen skal revisor uttale seg om følgende forhold:
-  1) om årsregnskapet er utarbeidet og fastsatt i samsvar med lov og forskrifter,
-  2) om den revisjonspliktiges ledelse har oppfylt sin plikt til å sørge for ordentlig og oversiktlig registrering og dokumentasjon av regnskapsopplysninger,
-  3) om opplysninger i årsberetningen om årsregnskapet, forutsetningen om fortsatt drift og forslag til anvendelse av overskudd eller dekning av tap, er i samsvar med lov og forskrifter, samt om opplysningene er konsistent med årsregnskapet.
-Dersom regnskapet ikke gir de opplysninger om foretakets resultat og stilling som burde vært gitt, skal revisor presisere dette eller ta forbehold og eventuelt gi nødvendige tilleggsopplysninger i sin beretning.
+  1) en klar angivelse av om årsregnskapet etter revisors oppfatning gir et rettvisende bilde i samsvar med det regelverket for finansiell rapportering som er anvendt,
+  2) om årsregnskapet er utarbeidet og fastsatt i samsvar med lov og forskrifter,
+  3) om den revisjonspliktiges ledelse har oppfylt sin plikt til å sørge for ordentlig og oversiktlig registrering og dokumentasjon av regnskapsopplysninger,
+  4) om opplysninger i årsberetningen og i eventuell redegjørelse for foretaksstyring etter regnskapsloven § 3-3 b om årsregnskapet, forutsetningen om fortsatt drift og forslag til anvendelse av overskudd eller dekning av tap, er i samsvar med lov og forskrifter, samt om opplysningene er konsistent med årsregnskapet. Plikten etter første punktum gjelder tilsvarende for de opplysninger som minst skal gis i redegjørelser for samfunnsansvar etter regnskapsloven § 3-3 c første ledd, samt for opplysninger som er inntatt i redegjørelser for samfunnsansvar gitt i annet dokument enn årsberetningen, jf. regnskapsloven § 3-3 c sjette ledd.
+Dersom regnskapet ikke gir de opplysninger om foretakets resultat og stilling som burde vært gitt, skal revisor ta forbehold, og eventuelt gi nødvendige tilleggsopplysninger i sin beretning. Det skal henvises til eventuelle forhold som revisor har påpekt ved bruk av presisering uten å ha tatt forbehold i revisjonsberetningen.
 Finner revisor at regnskapet ikke bør fastsettes slik det foreligger, skal dette angis særskilt.
-Dersom revisor ved sine undersøkelser har funnet at det foreligger forhold som kan føre til ansvar for medlem av styret, bedriftsforsamlingen, representantskapet eller daglig leder, skal det gjøres merknad om dette i revisjonsberetningen. Revisor skal også ellers gi opplysning om forhold som vedkommende mener bør gjøres kjent for den revisjonspliktiges deltakere eller aksjeeiere.
-Revisor som reviderer årsregnskap for et morselskap skal avgi en særskilt revisjonsberetning for konsernet. Bestemmelsene i første til sjette ledd gjelder tilsvarende.
-[usikker: LOV-2005-03-04-11, LOV-2009-06-19-60, LOV-2010-06-25-33, LOV-2013-04-19-15]
+Dersom revisor ved sine undersøkelser har funnet at det foreligger forhold som kan føre til ansvar for medlem av styret, bedriftsforsamlingen, representantskapet eller daglig leder, skal det gjøres merknad om dette i revisjonsberetningen. Det skal videre gjøres merknad i revisjonsberetningen dersom den revisjonspliktige plikter å holde møte som nevnt i § 2-3, og det ikke er holdt slikt møte i løpet av siste år. Revisor skal også ellers gi opplysning om forhold som vedkommende mener bør gjøres kjent for den revisjonspliktiges deltakere eller aksjeeiere.
+Departementet kan i forskrift fastsette regler om revisjonsberetningen dersom det er nødvendig for gjennomføringen av internasjonale forpliktelser.
 
 § 5-7. Særlige krav ved revisjon av konsernregnskaper
 Revisor som er utpekt av revisjonsselskapet i samsvar med § 2-2 skal ved revisjon av årsregnskap for et morselskap avgi en felles revisjonsberetning for morselskapet og konsernet. § 5-6 første til åttende ledd gjelder tilsvarende.

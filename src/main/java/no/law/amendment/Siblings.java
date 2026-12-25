@@ -7,6 +7,7 @@ import no.law.text.Sentences;
 import no.law.text.Unit;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collection;
 import java.util.Comparator;
 import java.util.HashSet;
@@ -19,6 +20,7 @@ import java.util.Set;
 import java.util.TreeMap;
 import java.util.function.Consumer;
 import java.util.function.UnaryOperator;
+import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
@@ -68,11 +70,15 @@ final class Siblings {
                 : new Siblings(kind, where, byMarker(unit.items), changed -> unit.items = withMarkers(changed));
     }
 
+    private static final Pattern LEDD_NUMBER = Pattern.compile("\\(\\d+\\)\\s+");
+
     static Siblings sentences(Unit unit, String where) {
         if (unit.after != null) {
             throw new CannotApply(where + " goes on after its list");
         }
-        List<Numbered> sentences = counted(Sentences.split(unit.text).stream().map(Unit::new).collect(Collectors.toList()));
+        Matcher leddNumber = LEDD_NUMBER.matcher(unit.text);
+        String prefix = leddNumber.lookingAt() ? leddNumber.group() : "";
+        List<Numbered> sentences = counted(Sentences.split(unit.text.substring(prefix.length())).stream().map(Unit::new).collect(Collectors.toList()));
         Unit lastBefore = sentences.isEmpty() ? null : sentences.get(sentences.size() - 1).unit;
         if (lastBefore != null) { // the list is part of the sentence before it
             lastBefore.items = unit.items;
@@ -89,7 +95,8 @@ final class Siblings {
             if (changed.stream().anyMatch(n -> n.unit != last && n.unit.hasMore())) {
                 throw new CannotApply("a list in the middle of " + where);
             }
-            unit.text = changed.stream().map(n -> n.unit.text).collect(Collectors.joining(" "));
+            String text = changed.stream().map(n -> n.unit.text).collect(Collectors.joining(" "));
+            unit.text = text.startsWith(prefix) ? text : prefix + text;
             if (last.hasMore()) {
                 unit.items = last.items;
                 unit.table = last.table;
@@ -245,11 +252,68 @@ final class Siblings {
                 }
             }
         }
+        if (isCounted) {
+            putTextsOnMoved(amendments, old, moved, texts);
+        }
         if (kind == Kind.LEDD) {
             replaced.retainAll(texts.keySet());
             checkPlaces(old.keySet(), moved, repealed, texts.keySet(), replaced);
         }
         store.accept(isCounted ? byPosition(old, moved, gone, texts, replaced) : byNumber(old, moved, gone, texts));
+    }
+
+    /** A new text for number 4, when what is there moves away and something else moves in: it is one of those two, and not a third. */
+    private void putTextsOnMoved(List<Amendment> amendments, Map<String, Unit> old, Map<String, String> moved, Map<String, Unit> texts) {
+        Map<String, Unit> before = new LinkedHashMap<>(old);
+        Set<String> rewritten = new HashSet<>();
+        for (Amendment amendment : amendments) {
+            String to = amendment.hasNewText() ? resolve(LawEditor.last(amendment.operation.place).value) : null;
+            List<String> comes = moved.keySet().stream().filter(at -> moved.get(at).equals(to) && !at.equals(to)).collect(Collectors.toList());
+            if (comes.size() != 1 || !texts.containsKey(to)) {
+                continue;
+            }
+            String from = comes.get(0);
+            Unit text = texts.get(to);
+            boolean isLikeNew = isLike(words(text), words(before.get(from)));
+            if (amendment.operation.action == Action.INSERT) {
+                if (isLikeNew) {
+                    rewrite(from, texts.remove(to), old, rewritten);
+                }
+                continue;
+            }
+            if (!old.containsKey(to) || !moved.containsKey(to)) {
+                continue;
+            }
+            if (amendments.stream().anyMatch(m -> m.operation.action == Action.RENUMBER && m.instruction.equals(amendment.instruction)
+                    && resolve(LawEditor.last(m.operation.place).value).equals(from))) { // "blir tredje punktum, og skal lyde:"
+                rewrite(from, texts.remove(to), old, rewritten);
+                continue;
+            }
+            if (LawEditor.last(amendment.operation.place).value.equals("siste")) {
+                throw new CannotApply("which is the last " + kind.text + "?");
+            }
+            boolean isLikeOld = isLike(words(text), words(before.get(to)));
+            List<Boolean> movedBefore = amendments.stream().filter(m -> m.operation.action == Action.RENUMBER)
+                    .filter(m -> Arrays.asList(from, to).contains(resolve(LawEditor.last(m.operation.place).value)))
+                    .map(m -> amendments.indexOf(m) < amendments.indexOf(amendment)).distinct().collect(Collectors.toList());
+            boolean isNew = movedBefore.get(0);
+            if (movedBefore.size() > 1 || isLikeNew != isLikeOld && isLikeNew != isNew) {
+                throw new CannotApply("the old or the new " + kind.text + " " + to + "?");
+            }
+            if (!isLikeNew && !isLikeOld) {
+                before.keySet().stream().filter(at -> isLike(words(text), words(before.get(at)))).findFirst().ifPresent(at -> {
+                    throw new CannotApply("the text is like " + kind.text + " " + at + ", not " + kind.text + " " + from + " or " + to);
+                });
+            }
+            rewrite(isNew ? from : to, texts.remove(to), old, rewritten);
+        }
+    }
+
+    private void rewrite(String at, Unit text, Map<String, Unit> old, Set<String> rewritten) {
+        if (!rewritten.add(at)) {
+            throw new CannotApply("two texts for " + kind.text + " " + at);
+        }
+        old.put(at, text);
     }
 
     /** What is added without the word "ny" must come right after what is there: 1, 2 and then 3, or a, b and then c. */
@@ -269,10 +333,11 @@ final class Siblings {
     private boolean isLikeOneThatStays(Unit unit, Map<String, Unit> old, List<Amendment> amendments) {
         Set<String> rewritten = amendments.stream().map(a -> resolve(LawEditor.last(a.operation.place).value)).collect(Collectors.toSet());
         Set<String> words = words(unit);
-        return old.entrySet().stream().filter(e -> !rewritten.contains(e.getKey())).map(e -> words(e.getValue())).anyMatch(other -> {
-            long same = other.stream().filter(words::contains).count();
-            return same * 2 > Math.min(words.size(), other.size());
-        });
+        return old.entrySet().stream().filter(e -> !rewritten.contains(e.getKey())).anyMatch(e -> isLike(words, words(e.getValue())));
+    }
+
+    private static boolean isLike(Set<String> words, Set<String> other) {
+        return other.stream().filter(words::contains).count() * 2 > Math.min(words.size(), other.size());
     }
 
     /** The new texts have nothing of the old ones: we may be in another § than the act means. */

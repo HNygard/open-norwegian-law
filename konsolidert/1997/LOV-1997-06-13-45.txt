@@ -8,7 +8,7 @@ Endringslover: LOV-1998-06-26-46, LOV-1999-01-15-2, LOV-1999-03-26-14, LOV-1999-
 
 Lov om allmennaksjeselskaper (allmennaksjeloven).
 
-IKKE FULLSTENDIG: 106 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 101 endringer er ikke satt inn:
   LOV-1999-01-15-2: Nåværende § 7-4 blir ny § 7-3. (there is a § 7-3 already)
   LOV-1999-01-15-2: Nåværende § 7-8 blir ny § 7-4. (there is a § 7-4 already)
   LOV-1999-01-15-2: Nåværende første og tredje ledd blir nye første og annet ledd i § 7-2. Paragrafoverskriften til ny § 7-2 skal lyde: (not understood)
@@ -78,11 +78,6 @@ IKKE FULLSTENDIG: 106 endringer er ikke satt inn:
   LOV-2020-11-20-128: I kapittel 7 romertall I skal ny § 7-5 a lyde: (not understood)
   LOV-2021-05-28-51: § 5-8 a skal lyde: (no § 5-8a)
   LOV-2021-05-28-51: § 5-8 b første ledd skal lyde: (no § 5-8b)
-  LOV-2021-05-28-51: § 5-16 andre ledd nytt første punktum skal lyde: (punktum 3 became 5, not 4)
-  LOV-2021-05-28-51: Nåværende første til tredje punktum blir andre til nytt fjerde punktum. (punktum 3 became 5, not 4)
-  LOV-2021-05-28-51: Nåværende første til tredje punktum blir andre til nytt fjerde punktum. (punktum 3 became 5, not 4)
-  LOV-2021-05-28-51: Nåværende første til tredje punktum blir andre til nytt fjerde punktum. (punktum 3 became 5, not 4)
-  LOV-2021-05-28-51: Nytt fjerde punktum skal lyde: (punktum 3 became 5, not 4)
   LOV-2021-05-28-51: I avsnitt II i kapittel 1 skal ny § 1-5 a lyde: (not understood)
   LOV-2021-05-28-51: § 6-11 første ledd skal lyde: (1 places, 2 texts)
   LOV-2021-05-28-51: § 6-36 andre ledd skal lyde: (1 places, 2 texts)
@@ -201,7 +196,7 @@ Stiftelsesdokumentet skal oppbevares i hele selskapets levetid.
 (3) En avtale eller bestemmelse som ikke er tatt inn i stiftelsesdokumentet etter første ledd eller gjengitt i stiftelsesdokumentet etter annet ledd, kan ikke gjøres gjeldende mot selskapet.
 
 § 2-5. Stiftelsesutgifter som dekkes av selskapet
-Selskapet kan dekke utgifter ved stiftelsen i den utstrekning utgiftene ikke overstiger aksjeinnskuddet. I stiftelsesdokumentet skal det angis hvilke utgifter det gjelder, hvordan de er beregnet, og navn og adresse på den som er tilgodesett.
+(1) Selskapet kan dekke utgifter ved stiftelsen i den utstrekning utgiftene ikke overstiger aksjeinnskuddet. I stiftelsesdokumentet skal det angis hvilke utgifter det gjelder, hvordan de er beregnet, og navn og adresse på den som er tilgodesett.
 (2) For en avtale eller bestemmelse som nevnt i første ledd gjelder § 2-4 annet og tredje ledd tilsvarende.
 
 § 2-6. Redegjørelse om aksjeinnskudd med andre eiendeler enn penger og særskilte rettigheter
@@ -278,7 +273,7 @@ Før selskapet meldes til Foretaksregisteret skal aksjeinnskudd være ytet fullt
 (3) Er selskapet ikke meldt til Foretaksregisteret innen fristens utløp, kan registrering ikke finne sted. Forpliktelser etter stiftelsesdokumentet er da ikke lenger bindende. Det samme gjelder om registreringen nektes på grunn av feil som ikke kan rettes.
 
 § 2-19. Ansvar for melding om innbetalt aksjekapital
-Styrets medlemmer og den som har avgitt bekreftelse etter § 2-18 annet ledd, er solidarisk ansvarlig for det som måtte mangle av aksjeinnskudd som i meldingen til Foretaksregisteret er oppgitt og bekreftet innbetalt eller gjort opp på annen måte. Dette gjelder selv om det ikke er voldt skade.
+(1) Styrets medlemmer og den som har avgitt bekreftelse etter § 2-18 annet ledd, er solidarisk ansvarlig for det som måtte mangle av aksjeinnskudd som i meldingen til Foretaksregisteret er oppgitt og bekreftet innbetalt eller gjort opp på annen måte. Dette gjelder selv om det ikke er voldt skade.
 Ansvaret etter første ledd gjelder ikke mangler som skriver seg fra verdsettingen av innskudd i andre eiendeler enn penger.
 
 § 2-20. Rettigheter og forpliktelser før registrering i Foretaksregisteret
@@ -441,7 +436,7 @@ Selskapet skal ha et tegningsrettsregister i den verdipapirsentralen selskapets 
   2) rett til å kreve utstedt aksje som tilkommer en fordringshaver i henhold til avtale om lån til selskapet;
   3) rett til å kreve utstedt aksje som tilkommer en aksjeeier som følge av nytegning av aksje i selskapet;
   4) rett til å kreve utstedt aksje som tilkommer innehaveren av særskilt tegningsrett utstedt av selskapet.
-Tegningsrett som nevnt skal også registreres på konto som rettighetshaveren har i en verdipapirsentral. § 4-10 gjelder tilsvarende.
+(3) Tegningsrett som nevnt skal også registreres på konto som rettighetshaveren har i en verdipapirsentral. § 4-10 gjelder tilsvarende.
 (4) Tegningsrettsregisteret skal inneholde opplysninger om:
   1) selskapets navn;
   2) rettighetshaverens navn, fødselsdato og adresse, eller – for juridiske personer – firma, organisasjonsnummer og adresse;
@@ -538,10 +533,10 @@ Når selskapet har truffet beslutning om tvungen overtakelse i henhold til tilla
 (5) Skjønnet holdes i den rettskrets hvor selskapet har sitt forretningskontor. Alle aksjeeiere skjønnet angår kan innstevnes som part. Kostnadene ved skjønnet dekkes av selskapet.
 
 § 4-25. Tvungen overføring av aksjer i datterselskap mv
-Eier et allmennaksjeselskap alene eller gjennom datterselskap ni tideler eller mer av aksjene i et datterselskap og har en tilsvarende del av de stemmer som kan avgis på generalforsamlingen, kan styret i morselskapet beslutte at morselskapet skal overta de øvrige aksjene i datterselskapet. Hver av de øvrige aksjeeierne i datterselskapet har rett til å kreve at morselskapet overtar aksjene.
+(1) Eier et allmennaksjeselskap alene eller gjennom datterselskap ni tideler eller mer av aksjene i et datterselskap og har en tilsvarende del av de stemmer som kan avgis på generalforsamlingen, kan styret i morselskapet beslutte at morselskapet skal overta de øvrige aksjene i datterselskapet. Hver av de øvrige aksjeeierne i datterselskapet har rett til å kreve at morselskapet overtar aksjene.
 (2) Løsningssummen fastsettes i mangel av minnelig overenskomst eller aksept av tilbud etter tredje ledd tredje punktum ved skjønn på morselskapets kostnad. Når særlige grunner taler for det, kan det bestemmes at utgiftene helt eller delvis skal dekkes av den annen part. Skjønnsforretningen holdes i den rettskrets der selskapet har sitt forretningskontor.
 Morselskapet skal gi aksjeeierne et tilbud om løsningssum. Dersom tilbudet rettes skriftlig til hver enkelt aksjeeier, kan det fastsettes en frist for den enkelte aksjeeier til å komme med innsigelser mot eller avslå tilbudet. Dersom det skal fastsettes en frist som nevnt i annet punktum og ikke alle aksjeeierne har kjent adresse, må tilbudet i tillegg kunngjøres i Brønnøysundregistrenes elektroniske kunngjøringspublikasjon. Dersom innsigelse etter annet punktum ikke kommer frem til selskapet innen utløpet av fristen, anses aksjeeieren for å ha akseptert tilbudet. Fristen kan ikke settes kortere enn to måneder. I meldingen med tilbudet om løsningssum og i kunngjøringen skal aksjeeierne gjøres oppmerksom på fristen og følgene av å oversitte den.
-Selv om en aksjeeier anses bundet etter tredje ledd fjerde punktum, kan retten etter påstand fra aksjeeieren sette avtalen til side etter reglene i avtaleloven § 36. Selskapet skal bære utgiftene ved saken. Annet ledd annet og tredje punktum gjelder tilsvarende.
+(4) Selv om en aksjeeier anses bundet etter tredje ledd fjerde punktum, kan retten etter påstand fra aksjeeieren sette avtalen til side etter reglene i avtaleloven § 36. Selskapet skal bære utgiftene ved saken. Annet ledd annet og tredje punktum gjelder tilsvarende.
 Når et morselskap har besluttet å overta aksjer etter første ledd, skal morselskapet innføres som eier av aksjene i verdipapirsentralen. Samtidig skal morselskapet innbetale det samlede tilbudsbeløpet på særskilt konto i en bank som kan drive virksomhet her i riket.
 (6) Bestemmelsene i første til femte ledd gjelder tilsvarende når en aksjeeier som ikke er allmennaksjeselskap, eier en så stor del av aksjene i et allmennaksjeselskap som fastsatt i første ledd.
 Ved tvungen innløsning i forbindelse med tilbudsplikt og frivillig tilbud etter verdipapirhandelloven kapittel 6 gjelder det særlige regler i verdipapirhandelloven § 6-22.
@@ -589,7 +584,7 @@ I allmennaksjeselskaper som plikter å gi en redegjørelse for foretaksstyring e
 
 § 5-7. Ekstraordinær generalforsamling
 (1) Styret, bedriftsforsamlingen eller lederen for bedriftsforsamlingen kan bestemme at det skal innkalles til ekstraordinær generalforsamling.
-Styret skal innkalle til ekstraordinær generalforsamling når revisor som reviderer selskapets årsregnskap eller aksjeeiere som representerer minst en tjuedel av aksjekapitalen, skriftlig krever det for å få behandlet et bestemt angitt emne. Styret skal sørge for at generalforsamlingen holdes innen en måned etter at kravet er fremsatt.
+(2) Styret skal innkalle til ekstraordinær generalforsamling når revisor som reviderer selskapets årsregnskap eller aksjeeiere som representerer minst en tjuedel av aksjekapitalen, skriftlig krever det for å få behandlet et bestemt angitt emne. Styret skal sørge for at generalforsamlingen holdes innen en måned etter at kravet er fremsatt.
 
 III. Innkalling til generalforsamling
 
@@ -612,7 +607,7 @@ Generalforsamlingen skal holdes i den kommune der selskapet har sitt forretnings
 Generalforsamlingen innkalles ved skriftlig henvendelse til alle aksjeeiere med kjent adresse. Innkallingen skal angi tid og sted for møtet. Det skal opplyses om tidspunktet for registreringsdato, jf. § 5-2 første ledd, og at det bare er de som er aksjeeiere på registreringsdatoen, som har rett til å delta og stemme på generalforsamlingen. Frist for forhåndsmelding etter § 5-3 skal fremgå av innkallingen. Selskapet kan ikke kreve noen form for godtgjøring for utsendelsen av innkallingen.
 (2) Innkalling til generalforsamlingen skal være sendt senest to uker før møtet skal holdes, om ikke vedtektene setter en lengre frist. En slik vedtektsbestemmelse gjelder ikke ved innkalling som foretas på bakgrunn av krav etter § 5-7 annet ledd.
 Innkallingen skal opplyse om møteformen, og eventuelt om fremgangsmåten for å delta og stemme elektronisk.
-Innkallingen skal i et forslag til dagsorden bestemt angi de saker som skal behandles på generalforsamlingen. Innkallingen skal også angi hvem styret har utpekt til å åpne generalforsamlingen, eller hvem som skal åpne generalforsamlingen etter bestemmelse i vedtektene, jf. § 5-12 første ledd. Forslag om å endre vedtektene skal gjengis i innkallingen. Styret skal utarbeide forslag til dagsorden i samsvar med det som er bestemt i loven og vedtektene.
+(3) Innkallingen skal i et forslag til dagsorden bestemt angi de saker som skal behandles på generalforsamlingen. Innkallingen skal også angi hvem styret har utpekt til å åpne generalforsamlingen, eller hvem som skal åpne generalforsamlingen etter bestemmelse i vedtektene, jf. § 5-12 første ledd. Forslag om å endre vedtektene skal gjengis i innkallingen. Styret skal utarbeide forslag til dagsorden i samsvar med det som er bestemt i loven og vedtektene.
 I selskaper som åpner for stemmegivning før generalforsamlingen etter § 5-8 b, skal innkallingen opplyse om fremgangsmåten for dette. I selskaper med vedtektsbestemmelse som nevnt i § 5-11 a skal innkallingen opplyse om internettadressen og annen informasjon aksjeeierne må ha for å få tilgang til dokumentene på selskapets internettsider, samt informasjon om hvor aksjeeierne kan henvende seg for å få tilsendt dokumentene.
 For selskaper som omfattes av verdipapirhandelloven § 5-4, gjelder i tillegg kravene i verdipapirhandelloven § 5-9 annet og tredje ledd.
 Når endringen gjelder i hvilken verdipapirsentral aksjene registreres, skal forslaget inneholde opplysninger om de viktigste virkningene endringen vil ha, herunder hvordan aksjeeierne får etablert konto i den foreslåtte verdipapirsentralen, og hvilke rettsvernsregler som vil gjelde etter et skifte av verdipapirsentral.
@@ -646,9 +641,8 @@ Den som åpner møtet, skal før første avstemning opprette en fortegnelse over
 
 § 5-16. Protokoll
 (1) Møtelederen skal sørge for at det føres protokoll for generalforsamlingen.
-(2) I protokollen skal generalforsamlingens beslutning inntas med angivelse av utfallet av avstemningene. Protokollen skal angi antallet avgitte stemmer, og hvor mange aksjer og hvilken andel av aksjekapitalen de avgitte stemmene representerer, samlet og for og mot den enkelte beslutningen, i den utstrekning dette er relevant for utfallet av avstemningen. Fortegnelsen over de møtende etter § 5-13 skal inntas i eller vedlegges protokollen.
+(2) Protokollen skal angi tid for generalforsamlingen og møteform. I protokollen skal generalforsamlingens beslutning inntas med angivelse av utfallet av avstemningene. Protokollen skal angi antallet avgitte stemmer, og hvor mange aksjer og hvilken andel av aksjekapitalen de avgitte stemmene representerer, samlet og for og mot den enkelte beslutningen, i den utstrekning dette er relevant for utfallet av avstemningen. Fortegnelse over aksjeeiere som nevnt i § 5-13 skal inntas i eller vedlegges protokollen.
 Protokollen skal signeres av møtelederen og minst en annen person valgt av generalforsamlingen blant dem som deltar. Protokollen og fortegnelse over aksjeeiere som nevnt i § 5-13, skal oppbevares på betryggende måte i hele selskapets levetid. Protokollen skal holdes tilgjengelig for aksjeeierne hos selskapet.
-[usikker: LOV-2021-05-28-51]
 
 V. Flertallskrav mv
 
@@ -755,7 +749,7 @@ Første og andre ledd gjelder tilsvarende når et selskap tilhører en gruppe av
 (4) Første og annet ledd gjelder ikke styremedlem som er valgt etter § 6-4, jf § 6-5.
 
 § 6-7. Tilbaketreden og avsetting før tjenestetiden opphører
-Et styremedlem har rett til å tre tilbake før tjenestetiden er ute. Styret og den som har valgt styremedlemmet, skal gis rimelig forhåndsvarsel.
+(1) Et styremedlem har rett til å tre tilbake før tjenestetiden er ute. Styret og den som har valgt styremedlemmet, skal gis rimelig forhåndsvarsel.
 (2) Et styremedlem kan avsettes av den som har valgt styremedlemmet. Dette gjelder ikke et styremedlem som er valgt etter § 6-4, jf § 6-5.
 
 § 6-8. Suppleringsvalg
@@ -829,7 +823,7 @@ Rapporten skal uten opphold offentliggjøres på selskapets nettside etter at or
 Departementet kan i forskrift gi nærmere regler om innholdet i rapporten etter annet ledd.
 
 § 6-17. Godtgjørelse fra andre enn selskapet
-Et styremedlem, daglig leder eller noen ansatt i selskapet må ikke i anledning av rettshandel for selskapet ta imot godtgjørelse fra andre enn selskapet. Dette gjelder også godtgjørelse som en medkontrahent eller hans eller hennes representant har betinget seg hos selskapet.
+(1) Et styremedlem, daglig leder eller noen ansatt i selskapet må ikke i anledning av rettshandel for selskapet ta imot godtgjørelse fra andre enn selskapet. Dette gjelder også godtgjørelse som en medkontrahent eller hans eller hennes representant har betinget seg hos selskapet.
 (2) Godtgjørelse som styremedlem eller daglig leder ikke kan motta, kan heller ikke mottas av deres nærstående.
 (3) Godtgjørelse som er avtalt eller mottatt i strid med forbudet i første eller annet ledd, tilfaller selskapet. Det samme gjelder avkastning av og eiendeler som er kommet i stedet for godtgjørelsen.
 (4) Paragrafen her er ikke til hinder for at styremedlem som ikke deltar i den daglige ledelse, kan opptre som mellommann overfor selskapet mot vanlig mellommannsgodtgjørelse dersom
@@ -921,7 +915,7 @@ Tilhører et selskap et konsern eller en annen gruppe foretak som er knyttet sam
 Kongen kan ved forskrift, eller ved vedtak i det enkelte tilfelle, gjøre unntak fra bestemmelsene i første og fjerde ledd eller bestemme at sjette ledd skal anvendes overfor deler av konsernet eller gruppen. Kongen kan også gi utfyllende forskrifter til første, fjerde, femte og sjette ledd, herunder om vilkår for stemmerett og valgbarhet, valgmåten, om avgjørelse av tvister om valget og om bortfall av verv som medlem av bedriftsforsamlingen. Kongen kan dessuten gi forskrifter om beregning av antallet ansatte og om bruk av gjennomsnittstall.
 
 § 6-36. Krav til bedriftsforsamlingens medlemmer mv
-Om tjenestetid og opphør av verv som medlem av bedriftsforsamlingen gjelder §§ 6-6, 6-7 og 6-8 tilsvarende. § 6-6 første og annet ledd om tjenestetidens lengde og § 6-7 annet ledd første punktum om avsetting av et medlem gjelder ikke for et medlem som er valgt av de ansatte etter § 6-35 fjerde og femte ledd.
+(1) Om tjenestetid og opphør av verv som medlem av bedriftsforsamlingen gjelder §§ 6-6, 6-7 og 6-8 tilsvarende. § 6-6 første og annet ledd om tjenestetidens lengde og § 6-7 annet ledd første punktum om avsetting av et medlem gjelder ikke for et medlem som er valgt av de ansatte etter § 6-35 fjerde og femte ledd.
 (2) Medlemmer av og observatører i styret og daglig leder kan ikke være medlem av eller observatør i bedriftsforsamlingen. Om ikke Kongen gjør unntak i det enkelte tilfellet, skal minst halvdelen av bedriftsforsamlingens medlemmer være bosatt i riket. Dette gjelder likevel ikke for statsborgere i stater som er part i EØS-avtalen når de er bosatt i en slik stat. Lovens bestemmelser om bedriftsforsamlingens medlemmer gjelder for observatører og varamedlemmer så langt de passer.
 (3) Bedriftsforsamlingen velger selv en leder blant sine medlemmer.
 [usikker: LOV-2021-05-28-51, LOV-2023-06-16-67]
@@ -1126,7 +1120,7 @@ Beregningen av selskapets frie egenkapital etter første ledd kan foretas på gr
 
 § 9-4. Fullmakt fra generalforsamlingen
 (1) Selskapet kan bare erverve egne aksjer dersom generalforsamlingen med flertall som for vedtektsendring har gitt styret fullmakt til å foreta slike erverv.
-Fullmakten skal gjelde for et bestemt tidsrom, som ikke kan være lenger enn to år. Fullmakten skal angi den høyeste pålydende verdien av de aksjer som selskapet i alt kan erverve, og det minste og høyeste beløp som kan betales for aksjene.
+(2) Fullmakten skal gjelde for et bestemt tidsrom, som ikke kan være lenger enn to år. Fullmakten skal angi den høyeste pålydende verdien av de aksjer som selskapet i alt kan erverve, og det minste og høyeste beløp som kan betales for aksjene.
 (3) Generalforsamlingen skal også angi på hvilke måter erverv og avhendelse av egne aksjer kan skje.
 (4) Generalforsamlingens beslutning skal meldes til Foretaksregisteret og må være registrert før aksjer kan erverves i henhold til fullmakten.
 
@@ -1238,7 +1232,7 @@ II. Styrefullmakt om kapitalforhøyelse ved nytegning av aksjer
   4) om fullmakten omfatter kapitalforhøyelse mot innskudd i andre eiendeler enn penger eller rett til å pådra selskapet særlige plikter, jf § 10-2;
   5) dersom det er eller skal være aksjer av ulike slag i selskapet, hvilken aksjeklasse de nye aksjene skal tilhøre. Skal de nye aksjene utgjøre en egen klasse, skal også hovedtrekkene ved de rettighetene som skal gjelde for den nye aksjeklassen, angis;
   6) om fullmakten omfatter beslutning om fusjon etter § 13-5.
-Styrefullmakten kan ikke gjelde et større beløp enn at det samlede pålydende av aksjer som kan utstedes etter fullmakten, ligger innenfor halvdelen av aksjekapitalen på den tid da fullmakten ble registrert. Fullmakten kan ikke gis for mer enn to år om gangen.
+(3) Styrefullmakten kan ikke gjelde et større beløp enn at det samlede pålydende av aksjer som kan utstedes etter fullmakten, ligger innenfor halvdelen av aksjekapitalen på den tid da fullmakten ble registrert. Fullmakten kan ikke gis for mer enn to år om gangen.
 
 § 10-15. Styrets forslag til generalforsamlingens beslutning
 Styret skal utarbeide forslag til generalforsamlingens beslutning om tildeling av styrefullmakt, jf § 10-14. Bestemmelsene i § 10-3 gjelder tilsvarende.
@@ -1335,7 +1329,7 @@ Aksjeeierne har fortrinnsrett til tegning av lån som nevnt i § 11-1. Bestemmel
   3) hvor lang tid fullmakten skal gjelde for;
   4) om aksjeeiernes fortrinnsrett ved tegning av lånene etter § 11-4, jf §§ 10-4 og 10-5, skal kunne fravikes;
   5) dersom det er eller skal være aksjer av ulike slag i selskapet, hvilken aksjeklasse de nye aksjene skal tilhøre. Skal de nye aksjene utgjøre en egen klasse, skal også hovedtrekkene ved de rettighetene som skal gjelde for den nye aksjeklassen, angis.
-Styrefullmakten kan ikke gjelde et større beløp enn at det samlede pålydende av de aksjer som kan utstedes i henhold til låneavtale på bakgrunn av fullmakten, ligger innenfor halvdelen av aksjekapitalen på den tid da fullmakten ble registrert. Fullmakten kan ikke gis for mer enn to år om gangen.
+(3) Styrefullmakten kan ikke gjelde et større beløp enn at det samlede pålydende av de aksjer som kan utstedes i henhold til låneavtale på bakgrunn av fullmakten, ligger innenfor halvdelen av aksjekapitalen på den tid da fullmakten ble registrert. Fullmakten kan ikke gis for mer enn to år om gangen.
 (4) Styret skal utarbeide forslag til generalforsamlingens beslutning om styrefullmakt. Forslaget skal begrunnes. Bestemmelsene i § 10-3 gjelder tilsvarende.
 § 10-16 gjelder tilsvarende.
 
@@ -1690,7 +1684,7 @@ II. Fremgangsmåte og virkning
 (3) Når det overdragende selskapet fortsetter, gjelder § 12-2 tilsvarende.
 
 § 14-4. Fisjonsplan mv
-Styret i det selskapet som skal deles, skal utarbeide og signere en fisjonsplan som minst inneholder opplysning om forhold som angitt i § 13-6 første ledd. I tillegg skal fisjonsplanen angi:
+(1) Styret i det selskapet som skal deles, skal utarbeide og signere en fisjonsplan som minst inneholder opplysning om forhold som angitt i § 13-6 første ledd. I tillegg skal fisjonsplanen angi:
   1) fordelingen av selskapets eiendeler, rettigheter og forpliktelser på de selskapene som deltar i fisjonen;
   2) fordeling av aksjer og annet vederlag på aksjeeierne i det overdragende selskapet.
 (2) Ved fisjon ved overføring til et eksisterende selskap skal styrene i de selskapene som deltar, utarbeide en felles fisjonsplan.
@@ -1813,7 +1807,7 @@ Omgjøringen av en beslutning om oppløsning skal straks meldes til Foretaksregi
 (1) Skifteretten kan ved kjennelse beslutte å overta ansvaret for avviklingen av selskapet når særlige grunner taler for det dersom
   1) selskapet ikke er meldt endelig oppløst til Foretaksregisteret senest ett år etter registreringen av melding etter § 16-3, eller
   2) aksjeeiere som representerer minst en femdel av aksjekapitalen krever det.
-Styret skal gis anledning til å uttale seg før avgjørelsen treffes. Foretaksregisteret skal gi skifteretten melding om at fristen etter første ledd nr 1 er utløpt.
+(2) Styret skal gis anledning til å uttale seg før avgjørelsen treffes. Foretaksregisteret skal gi skifteretten melding om at fristen etter første ledd nr 1 er utløpt.
 (3) Har skifteretten overtatt avviklingen, skal den videre avvikling skje etter reglene i § 16-18. Skifterettens kjennelse har virkning som en kjennelse om konkursåpning etter konkursloven kapittel VIII.
 (4) Er selskapet oppløst på grunn av bestemmelsene i lov eller vedtekter, kan boet bare leveres tilbake til selskapet etter konkursloven § 136 dersom oppløsningsgrunnen ikke lenger er til stede. § 16-13 annet ledd gjelder tilsvarende.
 
@@ -1829,7 +1823,7 @@ II. Oppløsning og avvikling etter kjennelse fra skifteretten
 (2) Skifteretten kan bare beslutte selskapet oppløst som følge av bestemmelse i vedtektene når en aksjeeier har fremsatt krav om det og generalforsamlingen har unnlatt å treffe beslutning om oppløsning etter § 16-1.
 
 § 16-16. Behandling av saker om oppløsning etter § 16-15
-Når vilkårene i § 16-15 første ledd nr 1 til 4 er oppfylt, skal Foretaksregisteret sende selskapet varsel om dette. I tilfelle som nevnt i § 16-15 første ledd nr 5 sendes varsel av Regnskapsregisteret. Selskapet skal gis en frist på en måned til å bringe forholdet i orden og underrettes om følgene av at fristen oversittes.
+(1) Når vilkårene i § 16-15 første ledd nr 1 til 4 er oppfylt, skal Foretaksregisteret sende selskapet varsel om dette. I tilfelle som nevnt i § 16-15 første ledd nr 5 sendes varsel av Regnskapsregisteret. Selskapet skal gis en frist på en måned til å bringe forholdet i orden og underrettes om følgene av at fristen oversittes.
 Har selskapet ikke brakt forholdet i orden ved fristens utløp, skal Foretaksregisteret eller Regnskapsregisteret gjenta varselet ved kunngjøring i Brønnøysundregistrenes elektroniske kunngjøringspublikasjon. I kunngjøringen skal det angis at vilkårene for oppløsning av selskapet er oppfylt, og at selskapet har en frist på fire uker fra kunngjøringen til å bringe forholdet i orden. Følgene av at fristen oversittes, skal også angis.
 (3) Dersom det finnes hensiktsmessig, kan varsel etter denne bestemmelsen i stedet gis av skifteretten.
 
@@ -1903,12 +1897,12 @@ Kapittel 19. Straff
 § 19-1. Overtredelse av loven med forskrifter
 (1) Stifter, medlem av styret eller bedriftsforsamlingen, daglig leder, firmategner, uavhengig sakkyndig og revisor som forsettlig eller uaktsomt overtrer bestemmelse gitt i eller i medhold av loven her, straffes med bøter eller under skjerpende forhold med fengsel i inntil ett år.
 (2) Ledende ansatt som er tildelt myndighet til å treffe beslutning på selskapets vegne innenfor avgrensede saksområder, og som forsettlig eller uaktsomt overtrer bestemmelse gitt i eller i medhold av loven her under utøvelsen av sin myndighet, straffes med bøter eller under skjerpende forhold med fengsel i inntil ett år.
-Foreldelsesfristen for adgang til å reise straffesak er fem år.
+(3) Foreldelsesfristen for adgang til å reise straffesak er fem år.
 [usikker: LOV-2015-06-19-65]
 
 § 19-2. Grov uforstand
 (1) Medlem av styret, daglig leder, revisor og uavhengig sakkyndig som viser grov uforstand under utførelsen av sitt verv for selskapet, straffes med bøter eller under skjerpende forhold fengsel i inntil ett år. Det samme gjelder en ledende ansatt som er tildelt myndighet til å treffe beslutning på selskapets vegne innenfor avgrensede saksområder, og som viser grov uforstand under utøvelsen av sin myndighet.
-Foreldelsesfristen for adgang til å reise straffesak er fem år.
+(2) Foreldelsesfristen for adgang til å reise straffesak er fem år.
 [usikker: LOV-2015-06-19-65]
 
 Kapittel 20. Særlige selskaper

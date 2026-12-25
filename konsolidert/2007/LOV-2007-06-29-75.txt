@@ -8,7 +8,7 @@ Endringslover: LOV-2008-03-14-6, LOV-2008-06-27-63, LOV-2009-03-06-12, LOV-2009-
 
 Lov om verdipapirhandel (verdipapirhandelloven)
 
-IKKE FULLSTENDIG: 184 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 177 endringer er ikke satt inn:
   LOV-2009-03-06-12: I lov 29. juni 2007 nr. 75 om verdipapirhandel (verdipapirhandelloven) skal § 6-3 nytt annet ledd lyde: (1 places, 4 texts)
   LOV-2009-06-19-48: Lov om endringer i lov 12. juni 1981 nr. 52 om verdipapirfond og enkelte andre lover (listed as changed, but no change was read)
   LOV-2011-04-15-11: I lov 29. juni 2007 nr. 75 om verdipapirhandel (verdipapirhandelloven) skal § 15-3 annet ledd lyde: (1 places, 2 texts)
@@ -111,13 +111,6 @@ IKKE FULLSTENDIG: 184 endringer er ikke satt inn:
   LOV-2021-06-18-101: § 12-3 fjerde ledd første punktum skal lyde: (an earlier change of § 12-3 was left out)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
   LOV-2022-06-22-79: § 9-3 annet ledd nr. 7 bokstav b skal lyde: (§ 9-3 ledd 2 nr 7 has no bokstav b)
-  LOV-2022-06-22-79: § 10-10 nytt syvende ledd skal lyde: (ledd 7 became 10, not 8)
-  LOV-2022-06-22-79: Nåværende syvende til tiende ledd blir nytt åttende til ellevte ledd. (ledd 7 became 10, not 8)
-  LOV-2022-06-22-79: Nåværende syvende til tiende ledd blir nytt åttende til ellevte ledd. (ledd 7 became 10, not 8)
-  LOV-2022-06-22-79: Nåværende syvende til tiende ledd blir nytt åttende til ellevte ledd. (ledd 7 became 10, not 8)
-  LOV-2022-06-22-79: Nåværende syvende til tiende ledd blir nytt åttende til ellevte ledd. (ledd 7 became 10, not 8)
-  LOV-2022-06-22-79: Nytt åttende og niende ledd skal lyde: (ledd 7 became 10, not 8)
-  LOV-2022-06-22-79: Nytt åttende og niende ledd skal lyde: (ledd 7 became 10, not 8)
   LOV-2022-06-22-79: § 15-2 første og annet ledd skal lyde: (an earlier change of § 15-2 was left out)
   LOV-2022-06-22-79: § 15-2 første og annet ledd skal lyde: (an earlier change of § 15-2 was left out)
   LOV-2022-06-22-79: Nåværende annet til fjerde ledd blir nytt tredje til femte ledd. (an earlier change of § 15-2 was left out)
@@ -1381,11 +1374,15 @@ Verdipapirforetak skal i god tid før det yter investeringsrådgivning informere
 Informasjonen om finansielle instrumenter og foreslåtte investeringsstrategier etter annet ledd, skal omfatte hensiktsmessig veiledning og advarsel om risiko forbundet med investeringer i de aktuelle instrumentene eller foreslåtte investeringsstrategiene, og informasjon om det finansielle instrumentet er tiltenkt ikke-profesjonelle eller profesjonelle kunder. Ved utformingen av informasjonen skal den identifiserte målgruppen av sluttkunder, jf. § 10-9 annet ledd, tas i betraktning.
 Informasjonen om alle kostnader og gebyrer etter annet ledd skal omfatte opplysninger om både investeringstjenester og tilknyttede tjenester, herunder rådgivningskostnader og kostnadene for de finansielle instrumentene som anbefales eller markedsføres. Foretaket skal opplyse om hvordan kunden kan betale kostnader og gebyrer, herunder eventuelle tredjepartsbetalinger.
 Informasjonen om alle kostnader og gebyrer som ikke skyldes underliggende markedsrisiko, skal sammenstilles på en slik måte at kunden kan forstå den samlede kostnaden og den kumulative effekten på investeringens avkastning. Foretaket skal på kundens forespørsel spesifisere hver enkelt kostnad. Opplysningene skal, dersom det er aktuelt, gis regelmessig og minimum årlig gjennom investeringens løpetid.
-Opplysninger etter første til sjette ledd skal gis i forståelig form og på en slik måte at kunder og potensielle kunder har en rimelig mulighet til å forstå arten av og risikoen forbundet med investeringstjenesten og de finansielle instrumentene som tilbys, og på denne bakgrunn være i stand til å fatte en informert investeringsbeslutning. Opplysningene kan gis i et standardisert format.
-Kravene til opplysninger etter første til syvende ledd gjelder ikke når en investeringstjeneste tilbys som en del av et finansielt produkt som er underlagt informasjonskrav etter finansavtaleloven.
+Dersom transaksjonsavtalen inngås ved fjernkommunikasjon, kan informasjon om kostnader og gebyrer gis på et varig medium uten ugrunnet opphold etter at det er inngått avtale dersom
+  1) bruken av fjernkommunikasjonsmiddelet forhindret foretaket i å gi informasjonen tidligere,
+  2) kunden har samtykket til å motta informasjon om kostnader og gebyrer uten ugrunnet opphold etter at transaksjonen er utført,
+  3) verdipapirforetaket har gitt kunden anledning til å utsette transaksjonen for å motta informasjon om kostnader og gebyrer på et varig medium på forhånd, og
+  4) verdipapirforetaket har gitt kunden tilbud om å få informasjonen over telefon på forhånd.
+Opplysninger etter første til syvende ledd skal gis i forståelig form og på en slik måte at kunder og potensielle kunder har en rimelig mulighet til å forstå arten av og risikoen forbundet med investeringstjenesten og de finansielle instrumentene som tilbys, og på denne bakgrunn være i stand til å fatte en informert investeringsbeslutning. Opplysningene kan gis i et standardisert format.
+Kravene til opplysninger etter første til åttende ledd gjelder ikke når en investeringstjeneste tilbys som en del av et finansielt produkt som er underlagt informasjonskrav etter finansavtaleloven.
 Når en investeringstjeneste tilbys sammen med en annen tjeneste eller et annet produkt som en del av en pakke eller som et vilkår for den samme avtalen eller pakken, skal foretaket informere kunden om det er mulig å kjøpe de ulike tjenestene og produktene separat. Foretaket skal fremlegge en oversikt over de samlede kostnadene ved hvert enkelt produkt og tjeneste. Dersom det er sannsynlig at risikoen forbundet med en slik avtale eller pakke som tilbys til en ikke-profesjonell kunde, er forskjellig fra risikoen forbundet med tjenestene eller produktene enkeltvis, skal foretaket fremlegge en tilstrekkelig beskrivelse av de enkelte tjenestene eller produktene i avtalen eller pakken, samt hvordan samspillet endrer risikoen.
 Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
-[usikker: LOV-2022-06-22-79]
 
 § 10-10 a. Opplysningsplikt overfor livsforsikringsforetak og pensjonsforetak
 Verdipapirforetak som yter porteføljeforvaltning, skal årlig gi opplysninger til livsforsikringsforetak og pensjonsforetak om investeringer i aksjer tatt opp til handel på regulert marked som ligger i eller driver virksomhet i EØS, som de forvalter på vegne av slike foretak.
