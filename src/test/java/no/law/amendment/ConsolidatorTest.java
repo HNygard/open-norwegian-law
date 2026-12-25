@@ -327,6 +327,33 @@ public class ConsolidatorTest {
         assertLedd(result, "§ 5", "Andre.", "Tredje.");
     }
 
+    /** The ledd has moved, and then the items in it move too. */
+    @Test
+    void editInAnItemAfterItsMoveInALeddThatMoved() {
+        Consolidated result = change(withList(), "! § 5 nytt første ledd skal lyde:", "Null.", "! § 5 nåværende første og annet ledd blir annet og tredje ledd.",
+                "! § 5 annet ledd bokstav a oppheves.", "! § 5 annet ledd nåværende bokstav b blir bokstav a.", "! § 5 annet ledd bokstav a første punktum skal lyde:", "Ny.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Null.", "Dette er:\na) Ny.\nc) se", "Andre.");
+    }
+
+    /** LOV-2022-02-18-5: read as "bokstav a bokstav b blir bokstav a", which is no move into bokstav a's own list. */
+    @Test
+    void itemsThatMoveOutOfAnItem() {
+        Consolidated result = change(law(new Chapter(null, 0), provision("§ 5", null, withList().provision("5").ledd.get(0))),
+                "! I ny § 5 oppheves bokstav a. Nåværende bokstav b og c blir ny bokstav a og b.");
+        assertEquals("moves to another place", result.notApplied.get(0).why);
+    }
+
+    /** "Nåværende tredje ledd" is the old one, but it stands after the moves. "Nytt" is the new one, also before them. */
+    @Test
+    void editThatSaysOldOrNewLedd() {
+        String[] moves = {"! § 5 nytt første ledd skal lyde:", "Null.", "! § 5 nåværende første til tredje ledd blir annet til fjerde ledd."};
+        assertNotApplied(change(threeLedd(), moves[0], moves[1], moves[2], "! § 5 nåværende tredje ledd første punktum skal lyde:", "Ny."), "the old or the new ledd 3 in § 5?");
+        Consolidated result = change(threeLedd(), moves[0], moves[1], "! § 5 nytt tredje ledd første punktum skal lyde:", "Ny.", moves[2]);
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Null.", "En. To. Tre.", "Ny.", "Tredje.");
+    }
+
     /** LOV-2020-05-26-53: § 6 should have become § 10, so a later "§ 6 blir § 7" is about another §. */
     @Test
     void moveOfAProvisionThatShouldHaveMovedBefore() {

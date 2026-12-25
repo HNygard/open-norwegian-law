@@ -52,6 +52,8 @@ final class LawEditor {
 
     private static final Pattern MOVE_TO = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+\\s+til)\\s+(?:nye?\\s+|nytt\\s+)?(?:kapittel\\s+\\w+\\s+med\\s+)?§.*");
     private static final Pattern NEW_PROVISION = Pattern.compile("(?iuU)\\bnye?\\s+§\\s*(\\d[\\d-]*(?:\\s?[a-zæøå](?!\\w))?)");
+    private static final String NEW_PLACE = "nytt|nye?";
+    private static final String OLD_PLACE = "nåværende|noverande|nåverende|noværande|någjeldende|någjeldande|gjeldende|gjeldande";
     private static final Pattern MOVE_INSIDE = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+)\\b.*\\b(?:ledd|punktum|bokstav\\w*|nr|strekpunkt)\\b");
     private static final Pattern CHANGES_OTHER_LAWS = Pattern.compile("(?iu)^lov(?:\\s+(?:av\\s+)?\\d[\\w. ]*)?\\s+om\\s+(?:mellombelse?\\s+|midlertidige?\\s+)?endring");
     private final List<Unknown> unreadMoves;
@@ -464,7 +466,9 @@ final class LawEditor {
         List<Amendment> afterMoves = only(amendments, a -> isInsideMoved(a, amendments));
         // the innermost first: their places are told in the numbers before the change
         innermostFirst(only(amendments, a -> !afterMoves.contains(a) && !failed.containsKey(a)));
-        innermostFirst(only(afterMoves, a -> !failed.containsKey(a)));
+        if (!afterMoves.isEmpty()) { // there may be moves in the ledd that moved
+            applyLists(only(afterMoves, a -> !failed.containsKey(a)));
+        }
     }
 
     private void innermostFirst(List<Amendment> amendments) {
@@ -489,14 +493,15 @@ final class LawEditor {
         List<Place> place = insideLaw(amendment.operation.place);
         for (int steps = 2; steps < place.size(); steps++) {
             List<Place> outer = place.subList(0, steps);
-            List<Amendment> comes = only(all, a -> is(a, Action.RENUMBER) && insideLaw(a.operation.to).equals(outer));
+            List<Amendment> comes = only(all, a -> is(a, Action.RENUMBER) && insideLaw(a.operation.to).equals(outer) && listOf(a).equals(parent(outer)));
             if (comes.isEmpty()) {
                 continue;
             }
             List<Amendment> moves = new ArrayList<>(comes);
             moves.addAll(only(all, a -> !a.hasNewText() && insideLaw(a.operation.place).equals(outer)));
             long before = moves.stream().filter(m -> all.indexOf(m) < all.indexOf(amendment)).count();
-            if (before == moves.size() || !isThere(outer)) {
+            boolean saysOld = says(OLD_PLACE, amendment, last(outer).kind);
+            if (says(NEW_PLACE, amendment, last(outer).kind) || !saysOld && (before == moves.size() || !isThere(outer))) {
                 return true;
             }
             if (before > 0) {
@@ -504,6 +509,12 @@ final class LawEditor {
             }
         }
         return false;
+    }
+
+    /** "Nytt tredje ledd første punktum" and "ny bokstav c nr. 1" say which one it is, and not only the order. */
+    private static boolean says(String oldOrNew, Amendment amendment, Kind kind) {
+        String word = kind == Kind.LEDD ? "\\s+\\w+\\s+ledd" : "\\s+" + kind.text;
+        return Pattern.compile("(?iuU)\\b(?:" + oldOrNew + ")" + word + "\\b").matcher(amendment.instruction).find();
     }
 
     private boolean isThere(List<Place> place) {
