@@ -11,7 +11,9 @@ import no.law.text.Provision;
 import no.law.text.StructuredLaw;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
@@ -20,6 +22,7 @@ import java.util.function.Predicate;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
+import java.util.stream.Stream;
 
 /**
  * The law as announced + the amendments since = the law as it reads after them.
@@ -37,11 +40,50 @@ public class Consolidator {
      */
     public static Consolidated consolidate(StructuredLaw law, List<Announcement> announcements, String until) {
         Consolidated out = new Consolidated(law.copy());
+        Map<String, Set<String>> changedBefore = new HashMap<>();
         announcements.stream()
                 .filter(a -> until == null || day(a.lawId).compareTo(until) <= 0)
                 .sorted(Comparator.comparing((Announcement a) -> day(a.lawId)).thenComparing(a -> number(a.lawId)))
-                .forEach(a -> apply(out, a));
+                .forEach(a -> {
+                    apply(out, a);
+                    changesOfAmendingLaws(out, a, changedBefore);
+                    if (!a.newLaw) {
+                        changedBefore.put(a.lawId, a.amendments.stream().filter(m -> law.lawId.equals(m.lawId))
+                                .flatMap(m -> provisions(m.operation).stream()).collect(Collectors.toSet()));
+                    }
+                });
         return out;
+    }
+
+    /** A change to an amending law, in a § that one changed here. Its new words are not in this law. */
+    private static void changesOfAmendingLaws(Consolidated out, Announcement announcement, Map<String, Set<String>> changedBefore) {
+        String by = announcement.lawId;
+        for (Amendment amendment : announcement.amendments) {
+            Set<String> numbers = provisions(amendment.operation);
+            numbers.retainAll(changedBefore.getOrDefault(amendment.lawId, Collections.emptySet()));
+            if (!numbers.isEmpty()) {
+                out.notApplied.add(new Change(by, amendment.instruction, inForce(announcement, amendment.part), whyNotHere(amendment.lawId)));
+                mark(out.law, numbers::contains, by, false);
+            }
+        }
+        for (Unknown unknown : announcement.unknown) {
+            Set<String> numbers = changedBefore.getOrDefault(unknown.lawId, Collections.emptySet()).stream()
+                    .filter(unknown.provisions::contains).collect(Collectors.toSet());
+            if (!numbers.isEmpty()) {
+                out.notApplied.add(new Change(by, unknown.instruction, inForce(announcement, unknown.part), whyNotHere(unknown.lawId)));
+                mark(out.law, numbers::contains, by, false);
+            }
+        }
+    }
+
+    private static String whyNotHere(String amendingLaw) {
+        return "it changes " + amendingLaw + ", which changed the same §";
+    }
+
+    /** The §§ in the place of a change, and in the place it moves to. */
+    private static Set<String> provisions(Operation operation) {
+        return Stream.concat(operation.place.stream(), operation.to == null ? Stream.empty() : operation.to.stream())
+                .filter(p -> p.kind == Kind.PARAGRAF).map(p -> Provision.number(p.value)).collect(Collectors.toSet());
     }
 
     private static Matcher lawId(String lawId) {

@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 223
   - Ikke fullstendige: 626
 - Uten endringer funnet: 4182
-- Endringer satt inn: 25498
-- Endringer utelatt: 9145
+- Endringer satt inn: 25400
+- Endringer utelatt: 9377
 
 ## Per år
 
@@ -74,20 +74,21 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall | Eksempler |
 |---|---:|---|
-| an earlier change of § X was left out | 3312 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
+| an earlier change of § X was left out | 3423 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | no § X | 1669 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1984-06-08-58 |
 | not understood | 1150 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | listed as changed, but no change was read | 701 | LOV-1982-03-26-3, LOV-1982-05-21-25, LOV-1982-05-21-29 |
-| § X has no ledd N | 462 | LOV-1984-06-08-58, LOV-1984-06-08-59, LOV-1985-05-24-28 |
-| ledd N became M, not K | 219 | LOV-1982-11-19-66, LOV-1984-06-08-55, LOV-1984-06-08-58 |
+| § X has no ledd N | 461 | LOV-1984-06-08-58, LOV-1984-06-08-59, LOV-1985-05-24-28 |
+| ledd N became M, not K | 214 | LOV-1982-11-19-66, LOV-1984-06-08-55, LOV-1984-06-08-58 |
 | N places, M texts | 186 | LOV-1982-11-19-66, LOV-1982-11-19-68, LOV-1982-12-17-86 |
-| § X ledd N has no punktum N | 157 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
+| § X ledd N has no punktum N | 155 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
 | there is a § X already | 136 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-78 |
+| it changes LOV-N-N-N-N, which changed the same § | 134 | LOV-1988-06-24-64, LOV-1989-06-02-27, LOV-1989-06-16-70 |
 | § X has N lists | 101 | LOV-1982-12-17-86, LOV-1983-03-04-3, LOV-1983-03-04-7 |
 | no chapter X | 81 | LOV-1985-06-21-79, LOV-1985-12-20-108, LOV-1986-07-11-53 |
 | § X has text between its ledd | 78 | LOV-1984-06-08-51, LOV-1985-06-14-77, LOV-1988-12-23-110 |
 | a move in § X was not understood | 72 | LOV-1982-12-17-86, LOV-1984-06-08-51, LOV-1984-06-08-55 |
-| § X ledd N has no bokstav X | 72 | LOV-1985-06-14-61, LOV-1988-06-24-64, LOV-1989-06-16-69 |
+| § X ledd N has no bokstav X | 69 | LOV-1985-06-14-61, LOV-1988-06-24-64, LOV-1989-06-16-69 |
 | N places, no text | 68 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
 | punktum N became M, not K | 59 | LOV-1985-06-14-77, LOV-1985-06-21-78, LOV-1991-07-04-47 |
 | several kinds of places | 49 | LOV-1982-12-17-86, LOV-1984-06-08-58, LOV-1985-05-24-28 |
@@ -106,13 +107,13 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | § X ledd N punktum N has no nr N | 15 | LOV-1982-12-17-86, LOV-1984-06-08-58, LOV-1997-06-13-44 |
 | there is a bokstav X already | 14 | LOV-1999-03-26-14, LOV-1999-07-16-66, LOV-2005-05-20-28 |
 | which part is repealed? | 14 | LOV-1987-06-12-40, LOV-2002-06-28-57, LOV-2005-01-07-2 |
-| «…» is not there | 14 | LOV-1985-06-14-77, LOV-1985-06-21-83, LOV-1987-06-05-26 |
 | more text than the heading | 13 | LOV-1982-12-17-86, LOV-1985-03-22-11, LOV-1985-06-14-77 |
 | moves to another place | 13 | LOV-1985-05-24-28, LOV-1989-06-16-69, LOV-1992-06-26-86 |
+| «…» is not there | 13 | LOV-1985-06-14-77, LOV-1985-06-21-83, LOV-1987-06-05-26 |
 | strekpunkt N became M, not K | 12 | LOV-1997-02-28-19 |
 | two texts for ledd N | 12 | LOV-1999-03-26-14, LOV-2001-05-18-21, LOV-2005-06-17-67 |
-| § X ledd N goes on after its list | 10 | LOV-1999-03-26-14, LOV-2005-06-17-62, LOV-2007-12-21-119 |
 | N places, N sentences | 9 | LOV-1997-02-28-19, LOV-1997-06-13-45, LOV-1999-03-26-14 |
+| § X ledd N goes on after its list | 9 | LOV-1999-03-26-14, LOV-2005-06-17-62, LOV-2007-12-21-119 |
 | § X nr N has no punktum N | 9 | LOV-1982-12-17-86, LOV-1985-06-21-78, LOV-1991-07-20-65 |
 | the heading is for a new chapter X | 8 | LOV-1984-06-08-58, LOV-1985-06-21-82, LOV-1991-03-15-3 |
 | the text of chapter X has no §§ | 8 | LOV-1989-06-02-27, LOV-1992-06-26-86, LOV-1994-06-24-39 |

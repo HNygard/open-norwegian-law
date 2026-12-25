@@ -8,12 +8,16 @@ Endringslover: LOV-2015-06-19-61, LOV-2015-06-19-65, LOV-2016-06-17-47, LOV-2016
 
 Lov om helseregistre og behandling av helseopplysninger (helseregisterloven)
 
-IKKE FULLSTENDIG: 10 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
   LOV-2016-06-17-47: Lov om endringer i helseregisterloven m.m. (kommunalt pasient- og brukerregister m.m.) (listed as changed, but no change was read)
   LOV-2018-06-15-38: § 3 nytt annet og tredje ledd skal lyde: (ledd 3 became 5, not 4)
   LOV-2018-06-15-38: § 3 nytt annet og tredje ledd skal lyde: (ledd 3 became 5, not 4)
   LOV-2018-06-15-38: Någjeldende § 3 tredje og fjerde ledd blir nytt fjerde og femte ledd. (ledd 3 became 5, not 4)
   LOV-2018-06-15-38: Någjeldende § 3 tredje og fjerde ledd blir nytt fjerde og femte ledd. (ledd 3 became 5, not 4)
+  LOV-2018-06-15-38: I § 30 skal nytt annet ledd lyde: (it changes LOV-2017-06-16-53, which changed the same §)
+  LOV-2018-06-15-38: Någjeldende annet ledd blir tredje ledd. (it changes LOV-2017-06-16-53, which changed the same §)
+  LOV-2018-06-15-38: I § 30 skal nytt annet ledd lyde: (it changes LOV-2017-06-16-53, which changed the same §)
+  LOV-2018-06-15-38: Någjeldende annet ledd blir tredje ledd. (it changes LOV-2017-06-16-53, which changed the same §)
   LOV-2020-12-04-133: § 11 andre ledd bokstav j og ny bokstav k skal lyde: (§ 11 ledd 2 has no bokstav j)
   LOV-2020-12-04-133: § 11 andre ledd bokstav j og ny bokstav k skal lyde: (§ 11 ledd 2 has no bokstav j)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
@@ -243,6 +247,7 @@ Ved behandling av helseopplysninger i strid med loven eller forskrifter gitt i m
 
 § 30. Straff for brudd på taushetsplikt
 Overtredelse av § 17 om taushetsplikt straffes etter straffeloven § 209, likevel slik at medvirkning straffes.
+[usikker: LOV-2018-06-15-38]
 
 § 30 a. Straff for urettmessig tilegnelse av helseopplysninger
 Den som forsettlig eller grovt uaktsomt overtrer forbudet mot urettmessig tilegnelse av helseopplysninger i § 18, straffes med bøter eller fengsel i inntil 1 år.

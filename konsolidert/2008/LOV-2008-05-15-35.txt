@@ -8,7 +8,7 @@ Endringslover: LOV-2009-01-09-1, LOV-2009-05-08-23, LOV-2009-06-19-38, LOV-2009-
 
 Lov om utlendingers adgang til riket og deres opphold her (utlendingsloven)
 
-IKKE FULLSTENDIG: 233 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 237 endringer er ikke satt inn:
   LOV-2009-06-19-41: § 23 fjerde og femte ledd skal lyde: (§ 23 has no ledd 5)
   LOV-2009-06-19-41: § 23 fjerde og femte ledd skal lyde: (§ 23 has no ledd 5)
   LOV-2009-06-19-41: § 66 første ledd innledningen og bokstav a skal lyde: (several kinds of places)
@@ -187,6 +187,8 @@ IKKE FULLSTENDIG: 233 endringer er ikke satt inn:
   LOV-2024-04-19-19: § 66 første ledd bokstav f til h skal lyde: (an earlier change of § 66 was left out)
   LOV-2024-04-19-19: § 66 første ledd bokstav f til h skal lyde: (an earlier change of § 66 was left out)
   LOV-2024-04-19-19: § 66 første ledd bokstav f til h skal lyde: (an earlier change of § 66 was left out)
+  LOV-2024-06-21-47: I lov 29. april 2022 nr. 26 om endringer i grenseloven, utlendingsloven og politiregisterloven (etablering av systemer for inn- og utreise, fremreise og passasjerlisteopplysninger mv.) skal utlendingsloven ny § 9 a i del I lyde: (it changes LOV-2022-04-29-26, which changed the same §)
+  LOV-2024-06-21-47: I lov 20. desember 2023 nr. 110 om endringer i konfliktrådsloven, straffeloven og straffeprosessloven mv. (strafferettslige reaksjoner for ungdom og varetekt med elektronisk kontroll) oppheves endringen i utlendingsloven § 100 b annet ledd i del XI nr. 11. (it changes LOV-2023-12-20-110, which changed the same §)
   LOV-2025-04-04-7: § 66 første ledd bokstav a skal lyde: (an earlier change of § 66 was left out)
   LOV-2025-04-04-7: § 66 annet ledd skal lyde: (an earlier change of § 66 was left out)
   LOV-2025-04-04-7: § 99 annet ledd første punktum skal lyde: (an earlier change of § 99 was left out)
@@ -212,6 +214,7 @@ IKKE FULLSTENDIG: 233 endringer er ikke satt inn:
   LOV-2025-06-20-84: § 62 nytt niende ledd skal lyde: (an earlier change of § 62 was left out)
   LOV-2025-06-20-85: § 90 a første ledd bokstav f og ny bokstav g skal lyde: (an earlier change of § 90a was left out)
   LOV-2025-06-20-85: § 90 a første ledd bokstav f og ny bokstav g skal lyde: (an earlier change of § 90a was left out)
+  LOV-2025-06-20-96: 8. I lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her skal § 100 b fjerde ledd lyde: (an earlier change of § 100b was left out)
   LOV-2026-06-12-29: § 98 annet ledd første punktum skal lyde: (an earlier change of § 98 was left out)
   LOV-2026-06-12-29: § 102 a første ledd bokstav f skal lyde: (no § 102a)
   LOV-2026-06-12-29: § 106 første ledd bokstav b og c skal lyde: (an earlier change of § 106 was left out)
@@ -225,6 +228,7 @@ IKKE FULLSTENDIG: 233 endringer er ikke satt inn:
   LOV-2026-06-12-29: Gjeldende første ledd bokstav c til i blir bokstav d til ny j. (an earlier change of § 106 was left out)
   LOV-2026-06-12-29: § 106 tredje ledd skal lyde: (an earlier change of § 106 was left out)
   LOV-2026-06-12-29: § 106 b tredje ledd fjerde, femte og sjette punktum og fjerde ledd skal lyde: (several kinds of places)
+  LOV-2026-06-12-31: § 9 a første ledd skal lyde: (an earlier change of § 9a was left out)
   LOV-2026-06-12-31: Overskriften i kapittel 11 A skal lyde: (no chapter 11A)
   LOV-2026-06-12-31: § 98 a nytt tredje ledd skal lyde: (no § 98a)
   LOV-2026-06-12-31: Nåværende § 98 a tredje ledd blir fjerde ledd. (no § 98a)
@@ -297,13 +301,9 @@ Beslutninger som treffes av Kongen i statsråd i medhold av første ledd bokstav
 Avgjørelse om tillatelse til innreise etter første ledd bokstav a og b kan treffes av politiet og anses ikke som enkeltvedtak.
 
 § 9 a. Fremreisetillatelse
-Forordning (EU) 2018/1240 om etableringen av fremreisesystemet (ETIAS-forordningen) gjelder som lov. Forordningen gjelder med de endringene som følger av
-  - forordning (EU) 2019/817
-  - forordning (EU) 2021/1134
-  - forordning (EU) 2021/1152
-  - forordning (EU) 2024/1356
-  - forordning (EU) 2024/1358
+Europaparlaments- og rådsforordning (EU) 2018/1240 om etableringen av fremreisesystemet (ETIAS-forordningen) gjelder som lov.
 Kongen kan gi forskrift om gjennomføringen av forordningen, blant annet om saksbehandlingen for søknader om fremreisetillatelse og hvem som er klageinstans.
+[usikker: LOV-2024-06-21-47, LOV-2026-06-12-31]
 
 § 10. Schengenvisum
 En søker har rett til visum for besøk inntil tre måneder i løpet av en periode på seks måneder når følgende vilkår er oppfylt:
@@ -1184,8 +1184,9 @@ Kongen kan i forskrift gi nærmere regler, herunder om tidspunktet for når fing
 I forbindelse med kontroll etter § 21 eller grenseloven § 15, eller i forbindelse med behandlingen av en sak etter utlendingsloven, kan politiet, Utlendingsdirektoratet, Utlendingsnemnda, Utenriksdepartementet, utenriksstasjon eller andre med kontrollmyndighet etter § 22 eller grenseloven innhente biometrisk personinformasjon i form av ansiktsfoto og fingeravtrykk til kontroll mot utlendingsregisteret eller mot fremlagt oppholdskort eller annet kort med registrert biometrisk personinformasjon etter § 100 a første og annet ledd. Utlendingen har plikt til å medvirke til opptak av slik biometrisk personinformasjon.
 Bestemmelsen i § 100 sjette ledd om opptak av fingeravtrykk og ansiktsfoto med tvang gjelder tilsvarende.
 Biometrisk personinformasjon innhentet i henhold til første ledd skal slettes så snart som mulig etter at utlendingens identitet er verifisert mot utlendingsregisteret, oppholdskortet eller kort med registrert biometrisk personinformasjon etter § 100 a annet ledd.
-Bestemmelsene om kassasjon og retting gitt i og i medhold av arkivlova § 6 bokstav b og § 13 er ikke til hinder for sletting etter tredje ledd.
+Bestemmelsene om kassasjon og retting i lov 4. desember 1992 nr. 126 om arkiv § 9 bokstav c og d er ikke til hinder for sletting etter tredje ledd.
 Kongen kan gi nærmere regler i forskrift.
+[usikker: LOV-2024-06-21-47, LOV-2025-06-20-96]
 
 § 101. Systemet Eurodac
 Forordning (EU) 2024/1358 (Eurodac-forordningen) gjelder som lov, med unntak av artikkel 8 til 11 og kapittel VII og VIII, og gjelder med de begrensninger som følger av Norges tilknytningsavtale til Dublin-samarbeidet.

@@ -2,14 +2,21 @@ Egen konsolidering fra Norsk Lovtidend, ikke offisiell.
 Lov: LOV-2001-06-15-53
 Kunngjort: 2001-06-15
 Siste endring: 2025-04-25
-Endringslover: LOV-2002-12-20-102, LOV-2003-09-26-95, LOV-2005-06-17-90, LOV-2006-05-19-16, LOV-2007-06-29-78, LOV-2008-05-09-33, LOV-2008-12-19-108, LOV-2009-06-19-72, LOV-2011-06-24-30, LOV-2014-03-21-7, LOV-2015-06-19-65, LOV-2015-12-18-121, LOV-2015-12-18-124, LOV-2017-06-16-53, LOV-2018-06-22-58, LOV-2020-05-29-56, LOV-2020-12-04-134, LOV-2023-03-03-2, LOV-2023-04-28-9, LOV-2025-04-25-12
+Endringslover: LOV-2002-12-20-102, LOV-2003-09-26-95, LOV-2005-06-17-90, LOV-2006-05-19-16, LOV-2007-06-29-78, LOV-2008-05-09-33, LOV-2008-12-19-108, LOV-2009-06-19-72, LOV-2009-06-19-74, LOV-2011-06-24-30, LOV-2014-03-21-7, LOV-2015-06-19-65, LOV-2015-12-18-121, LOV-2015-12-18-124, LOV-2017-06-16-53, LOV-2018-06-22-58, LOV-2020-05-29-56, LOV-2020-12-04-134, LOV-2023-03-03-2, LOV-2023-04-28-9, LOV-2025-04-25-12
 
 ---
 
 Lov om erstatning ved pasientskader mv. (pasientskadeloven).
 
-IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-2008-05-09-33: Lov om endringer i helsepersonelloven og alternativ behandlingsloven (listed as changed, but no change was read)
+  LOV-2008-12-19-108: § 18 andre ledd første punktum skal lyde: (it changes LOV-2007-06-29-78, which changed the same §)
+  LOV-2008-12-19-108: Endringa i § 11 første ledd blir oppheva. (it changes LOV-2007-06-29-78, which changed the same §)
+  LOV-2009-06-19-74: § 8 tredje ledd første punktum skal lyde: (it changes LOV-2007-06-29-78, which changed the same §)
+  LOV-2009-06-19-74: § 8 tredje ledd nytt tredje punktum skal lyde: (it changes LOV-2007-06-29-78, which changed the same §)
+  LOV-2009-06-19-74: § 8 a tredje ledd skal lyde: (it changes LOV-2007-06-29-78, which changed the same §)
+  LOV-2015-06-19-65: § 8 a tredje ledd skal lyde: (an earlier change of § 8a was left out)
+  LOV-2015-12-18-121: § 18 første ledd skal lyde: (an earlier change of § 18 was left out)
 
 Ot.prp.nr.31 (1998–1999), Ot.prp.nr.55 (1999–2000), Innst.O.nr.68 (2000–2001) og Besl.O.nr.78 (2000–2001). Odels- og lagtingsvedtak hhv. 5. og 26. april 2001. Fremmet av Justis- og politidepartementet.
 Endringer i følgende lover:
@@ -67,6 +74,7 @@ Den som utenfor den offentlige helse- og omsorgstjenesten yter helsehjelp som ne
 Nærmere bestemmelser om melde- og tilskuddsplikten, om registrering av meldingene og om tilskuddsordningen fastsettes av Kongen i forskrift, herunder kan det fastsettes fritak fra plikten etter første ledd.
 Norsk Pasientskadeerstatning kan fatte vedtak om plikt til å betale tilskudd. Vedtak om tilskuddsplikt er tvangsgrunnlag for utlegg. Kravet inndrives av Innkrevingsmyndigheten.
 Den som unnlater å oppfylle plikten til å melde fra eller plikten til å betale tilskudd til Norsk Pasientskadeerstatning, straffes med bøter eller fengsel inntil 3 måneder. Det samme gjelder den som i meldingen gir feil opplysninger slik at det betales for lavt tilskudd. Medvirkning straffes ikke.
+[usikker: LOV-2009-06-19-74]
 
 § 8 a. Forskrift om forsikring av ansvar for pasientskade
 Kongen kan i forskrift fastsette at tjenesteytere eller nærmere angitte grupper av tjenesteytere kan eller skal tegne forsikring til dekning av ansvaret etter loven her i stedet for at Norsk Pasientskadeerstatning er ansvarlig.
@@ -83,7 +91,8 @@ Forskriften kan ha nærmere bestemmelser om blant annet:
   j) klagerett og domstolsprøving,
   k) hvem som er ansvarlig ved overgang mellom Norsk Pasientskadeerstatnings ansvar og forsikringsdekning og mellom forsikringsgivere, og
   l) regress.
-Den som unnlater å oppfylle forsikringsplikt fastsatt i medhold av første ledd, straffes med bøter eller fengsel inntil 3 måneder. Medvirkning straffes ikke.
+Den som forsettlig unnlater å oppfylle forsikringsplikt fastsatt i medhold av første ledd, straffes med bøter eller fengsel inntil 3 måneder.
+[usikker: LOV-2009-06-19-74, LOV-2015-06-19-65]
 
 Kapittel 3 Behandlingen av krav
 
@@ -115,6 +124,7 @@ Bestemmelsene i denne paragrafen gjelder tilsvarende for Pasientskadenemnda og N
 Pasientens utgifter til advokathjelp dekkes dersom Norsk Pasientskadeerstatning har truffet vedtak om det, eller utgiftene må regnes som tap som følge av skaden. Pasienten kan kreve forhåndsavgjørelse om hvilke advokatutgifter som vil bli dekket.
 Kongen kan i forskrift gi regler som innebærer begrensninger i forhold til bestemmelsen i første ledd første punktum, herunder om at offentlige salærsatser skal benyttes.
 Advokaten kan ikke kreve eller motta ytterligere vederlag av pasienten for den del av saken der utgiftene dekkes etter paragrafen her.
+[usikker: LOV-2008-12-19-108]
 
 § 12. Avgjørelsen av erstatningskravet
 Når Norsk Pasientskadeerstatning har utredet saken, treffer den vedtak om erstatning skal ytes og om erstatningens størrelse. Vedtaket skal begrunnes og underretning gis partene i samsvar med forvaltningslovens regler. Det skal opplyses at vedtaket kan klages inn for Pasientskadenemnda innen tre uker.
@@ -152,8 +162,9 @@ Nasjonalt klageorgan for helsetjenesten er sekretariat for nemnda og forbereder 
 Nemndas avgjørelser settes i verk av Norsk Pasientskadeerstatning på samme måte som Norsk Pasientskadeerstatnings egne avgjørelser.
 
 § 18. Domstolsprøving
-Den som krever erstatning etter loven her, kan bringe saken inn for domstolene når endelig vedtak i Pasientskadenemnda foreligger. Andre kan ikke bringe saken inn for domstolene. Søksmål reises mot staten ved Pasientskadenemnda. I slike saker har staten alminnelig verneting i Bergen.
+Den som krever erstatning etter loven her, kan bringe saken inn for domstolene når endelig vedtak i Pasientskadenemnda foreligger. Søksmål reises mot Pasientskadenemnda. Andre kan ikke bringe saken inn for domstolene.
 Søksmål må reises innen fire måneder fra det tidspunkt underretning om endelig vedtak i Pasientskadenemnda er kommet fram til vedkommende. Når denne fristen er ute uten at søksmål er reist, har vedtaket samme virkning som rettskraftig dom, og kan fullbyrdes etter reglene for dommer.
+[usikker: LOV-2008-12-19-108, LOV-2015-12-18-121]
 
 Kapittel 5 Virkeområde, ikrafttredelse og overgangsregler
 
