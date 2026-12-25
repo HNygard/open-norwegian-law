@@ -156,6 +156,8 @@ public class Consolidator {
             mark(out.law, amendment.operation, by, why == null);
             if (why != null) {
                 mark(out.law, provisionsOfChapter(out.law, amendment)::contains, by, false, true);
+            } else if (amendment.operation.action == Action.INSERT && amendment.hasNewText()) {
+                mark(out.law, provisionsOfNamesake(out.law, amendment)::contains, by, false, false);
             }
         }
         for (Unknown unknown : unread) {
@@ -210,6 +212,19 @@ public class Consolidator {
                     .flatMap(c -> c.provisions.stream()).forEach(p -> out.add(p.number()));
         }
         return out;
+    }
+
+    /** The §§ of an older chapter with the number of a new one: they may be out of force, or belong in another chapter now. */
+    private static Set<String> provisionsOfNamesake(StructuredLaw law, Amendment amendment) {
+        Place place = LawEditor.last(amendment.operation.place);
+        if (place.kind != Kind.KAPITTEL || amendment.operation.place.size() > 1) {
+            return Collections.emptySet();
+        }
+        String number = Provision.number(place.value);
+        List<Chapter> same = law.chapters.stream().filter(c -> number.equals(NewTexts.chapterNumber(c.name))).collect(Collectors.toList());
+        Set<String> inText = amendment.blocks.stream().filter(b -> b.type == Block.Type.PROVISION).map(b -> b.provision.number()).collect(Collectors.toSet());
+        return same.size() < 2 ? Collections.emptySet() : law.chapters.stream().filter(c -> isIn(c, number))
+                .flatMap(c -> c.provisions.stream()).map(Provision::number).filter(p -> !inText.contains(p)).collect(Collectors.toSet());
     }
 
     private static boolean isIn(Chapter chapter, String number) {

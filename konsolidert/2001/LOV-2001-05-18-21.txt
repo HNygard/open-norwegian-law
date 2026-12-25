@@ -8,7 +8,7 @@ Endringslover: LOV-2001-06-15-64, LOV-2002-06-28-55, LOV-2002-08-30-67, LOV-2005
 
 Lov om gjennomføring av straff mv. (straffegjennomføringsloven).
 
-IKKE FULLSTENDIG: 80 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 79 endringer er ikke satt inn:
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
   LOV-2005-05-20-28: § 44 annet ledd skal lyde: (two texts for ledd 2)
   LOV-2005-05-20-28: § 54 første ledd bokstav d skal lyde: (two texts for bokstav d)
@@ -78,7 +78,6 @@ IKKE FULLSTENDIG: 80 endringer er ikke satt inn:
   LOV-2021-03-26-15: § 38 nåværende annet til femte ledd blir nytt tredje til sjette ledd. (an earlier change of § 38 was left out)
   LOV-2021-03-26-15: § 38 nåværende annet til femte ledd blir nytt tredje til sjette ledd. (an earlier change of § 38 was left out)
   LOV-2021-03-26-15: § 38 nåværende annet til femte ledd blir nytt tredje til sjette ledd. (an earlier change of § 38 was left out)
-  LOV-2021-12-17-149: Nytt kapittel 3 A skal lyde: (there is a § 45 a already)
   LOV-2023-06-02-18: Etter § 8 skal nytt kapittel 2 A lyde: (not understood)
   LOV-2023-12-20-111: § 40 åttende ledd skal lyde: (an earlier change of § 40 was left out)
   LOV-2024-11-29-73: § 42 femte ledd nytt tredje punktum skal lyde: (an earlier change of § 42 was left out)
@@ -742,7 +741,7 @@ Mistenkes han for å ville flykte, eller unnlater han på tilsigelse å fremstil
 Hvis den domfelte uteblir under gjennomføringen av frihetsstraff eller samfunnsstraff, kan han avhentes.
 Kapittel 3 A. Særskilte bestemmelser ved utbrudd av en allmennfarlig smittsom sykdom
 
-Kapittel 3 A. Særskilte bestemmelser under utbrudd av en allmennfarlig smittsom sykdom
+Kapittel 3 A Særskilte bestemmelser under utbrudd av en allmennfarlig smittsom sykdom
 
 § 45 a. Forskrift om nødvendige tiltak ved utbrudd av en allmennfarlig smittsom sykdom
 Når det er nødvendig for å forebygge smittespredning eller andre negative konsekvenser ved utbrudd av en allmennfarlig smittsom sykdom som smitter ved indirekte kontakt, dråpesmitte eller luftbåren smitte, kan Kongen i forskrift utfylle, supplere eller fravike denne loven ved å gi kriminalomsorgen adgang til å beslutte
@@ -753,38 +752,38 @@ Når det er nødvendig for å forebygge smittespredning eller andre negative kon
   e) at gjennomføring av straff i samfunnet midlertidig skal avbrytes dersom gjennomføringen på grunn av pålegg eller anbefaling fra statlige eller kommunale myndigheter eller endringer hos kriminalomsorgens oppdragsgivere ikke lar seg gjennomføre. Forskrifter etter denne bestemmelsen skal inneholde krav om at straffavbrudd så vidt mulig skal unngås dersom den som gjennomfører samfunnsstraff er under 18 år
   f) at en domfelt som har gjennomført en tredel av den ubetingede fengselsstraffen midlertidig skal overføres til straffegjennomføring med elektronisk kontroll utenfor fengsel, herunder en kortvarig overføring uten elektronisk kontroll inntil den elektroniske kontrollen er etablert, dersom kapasiteten i kriminalomsorgen krever det, sikkerhetsmessige forhold ikke taler imot, og domfelte ikke gjennomfører straff for overtredelse av straffeloven kapittel 18 eller 26 eller §§ 275, 282 eller 283.
 Det kan bare besluttes tiltak på grunnlag av forskrifter etter første ledd når det er nødvendig for å forebygge smittespredning eller andre negative konsekvenser ved utbrudd av en allmennfarlig smittsom sykdom som nevnt i første ledd, og det ikke vil være uforholdsmessig overfor den innsatte eller domfelte som beslutningen retter seg mot.
-[usikker: LOV-2021-12-17-149]
+[usikker: LOV-2023-06-20-78]
 
 § 45 b. Besøk i fengsel
 Kriminalomsorgen kan beslutte at besøk i fengsel skal gjennomføres i samsvar med råd fra Folkehelseinstituttet. Dersom pålegg om dette ikke overholdes, kan kriminalomsorgen avbryte besøket.
-Etter en konkret vurdering kan kriminalomsorgen nekte besøk i fengsel dersom besøket vil innebære en særskilt fare for overføring av smitte, eller det på grunn av sykdomsutbruddet vil bli uforholdsmessig krevende å gjennomføre besøket. Dersom situasjonen krever det, kan kriminalomsorgen beslutte at det for en periode på inntil to uker som hovedregel ikke skal gjennomføres besøk i fengselet eller en nærmere angitt del av fengselet. Dersom det er strengt nødvendig, kan Kriminalomsorgsdirektoratet forlenge perioden med inntil to uker. Kriminalomsorgen skal legge til rette for at innsatte kan ha kontakt med personer utenfor fengsel ved bruk av fjernkommunikasjon.
+Etter en konkret vurdering kan kriminalomsorgen nekte besøk i fengsel dersom besøket vil innebære en særskilt fare for overføring av smitte. Dersom situasjonen krever det, kan kriminalomsorgen beslutte at det for en periode på inntil to uker som hovedregel ikke skal gjennomføres besøk i fengselet eller en nærmere angitt del av fengselet. Dersom det er strengt nødvendig, kan Kriminalomsorgsdirektoratet forlenge perioden med inntil to uker. Kriminalomsorgen skal legge til rette for at innsatte kan ha kontakt med personer utenfor fengsel ved bruk av fjernkommunikasjon.
 Besøk fra advokat og offentlig myndighetsrepresentant, herunder diplomatisk eller konsulær representant, kan bare nektes dersom besøket ikke kan gjennomføres på en helsemessig forsvarlig måte. Ved nektelse av besøk etter dette ledd skal kriminalomsorgen legge til rette for kontakt ved bruk av fjernkommunikasjon. Kriminalomsorgsdirektoratet gir retningslinjer for praktiseringen av besøk fra advokat. Forsvarer som bistår klient ved bruk av fjernkommunikasjon etter bestemmelsen her, har krav på samme godtgjøring fra det offentlige som om bistanden ble gitt i fengselsbesøk.
 Innsattes tilgang til helsetjenester kan ikke begrenses på grunnlag av denne bestemmelsen.
-[usikker: LOV-2021-12-17-149]
+[usikker: LOV-2023-06-20-78]
 
 § 45 c. Utelukkelse fra fellesskap med andre innsatte
 Når det følger av lov eller forskrift, eller av beslutning i medhold av smittevernloven, at en person som er innsatt i fengsel skal være i isolasjon eller karantene, eller personen har symptomer som er forenlig med en allmennfarlig smittsom sykdom som skal medføre isolasjon eller karantene, kan kriminalomsorgen etter en konkret vurdering av personen beslutte at vedkommende helt eller delvis skal utelukkes fra fellesskapet med andre innsatte dersom dette er nødvendig for å forebygge smitteoverføring. Første punktum gjelder ikke dersom utelukkelse vil innebære et uforholdsmessig inngrep. Kriminalomsorgen skal så vidt mulig rådføre seg med helsepersonell før det besluttes utelukkelse på grunn av symptomer. I tillegg skal kriminalomsorgen straks varsle ansvarlig helsetjeneste om beslutninger om utelukkelse på grunn av symptomer, og anmode om at den innsatte undersøkes.
 Utelukkelse etter bestemmelsen her skal uten opphold meldes til Kriminalomsorgsdirektoratet. I tillegg gjelder § 37 fjerde til syvende ledd tilsvarende. Dersom behovet for utelukkelse kan avhjelpes eller forkortes gjennom testing, skal kriminalomsorgen legge til rette for at helsetjenesten kan gjennomføre testing.
-Innsatte som er utelukket fra fellesskapet etter bestemmelsen her, skal hver dag ha tilbud om meningsfylt menneskelig kontakt. Den innsatte skal ha tilbud om meningsfylt menneskelig kontakt eller tiltak som kompenserer for fravær av meningsfylt kontakt i til sammen minst to timer hver dag.
+Innsatte som er utelukket fra fellesskapet etter bestemmelsen her, skal hver dag ha tilbud om meningsfylt menneskelig kontakt. Den innsatte skal ha tilbud om meningsfylt menneskelig kontakt eller tiltak som kompenserer for fravær av meningsfylt kontakt i til sammen minst to timer hver dag. Innsatte som er utelukket etter bestemmelsen her, og som har tilbud om mindre enn to timer meningsfylt menneskelig kontakt hver dag, skal hver dag ha mulighet for kontakt med familie eller andre ved bruk av fjernkommunikasjon.
 For varetektsinnsatte som har vært utelukket etter bestemmelsen her, gjelder straffeloven § 83 annet ledd annet og tredje punktum tilsvarende.
-[usikker: LOV-2021-12-17-149]
+[usikker: LOV-2023-06-20-78]
 
 § 45 d. Straffegjennomføring utenfor fengsel
-Kriminalomsorgen kan beslutte at en domfelt som har gjennomført en tredel av den ubetingede fengselsstraffen, kan gjennomføre straffen med elektronisk kontroll utenfor fengsel dersom kapasiteten i kriminalomsorgen krever det og sikkerhetsmessige forhold ikke taler imot. § 16 annet til sjette ledd og § 16 a fjerde ledd gjelder tilsvarende, men slik at det ikke er en forutsetning for straffegjennomføring etter bestemmelsen her at den domfelte er sysselsatt. Adgangen til å beslutte straffegjennomføring etter bestemmelsen her omfatter ikke domfelte som gjennomfører straff for overtredelse av straffeloven kapittel 18 eller 26 eller §§ 275, 282 eller 283. Adgangen er dessuten betinget av at domfelte godtar de krav og vilkår som kriminalomsorgen fastsetter for straffegjennomføringen, at domfelte har en bolig som er egnet for gjennomføring med elektronisk kontroll og at alle samboende over 18 år samtykker til kontrolltiltak i hjemmet. Dersom sikkerhetsmessige grunner ikke taler imot, kan kriminalomsorgen innvilge permisjon og utgang av kort tids varighet fra straffegjennomføring etter bestemmelsen her.
+Kriminalomsorgen kan beslutte at en domfelt som har gjennomført en tredel av den ubetingede fengselsstraffen, kan gjennomføre straffen med elektronisk kontroll utenfor fengsel dersom kapasiteten i kriminalomsorgen krever det og sikkerhetsmessige forhold ikke taler imot. § 16 annet til sjette ledd og § 16 a fjerde ledd gjelder tilsvarende, men slik at det ikke er en forutsetning for straffegjennomføring etter bestemmelsen her at den domfelte er sysselsatt. Adgangen til å beslutte straffegjennomføring etter bestemmelsen her omfatter ikke domfelte som gjennomfører straff for overtredelse av straffeloven kapittel 18 eller 26 eller §§ 275, 282 eller 283. Adgangen er dessuten betinget av at domfelte godtar de krav og vilkår som kriminalomsorgen fastsetter for straffegjennomføringen, at domfelte har en bolig som er egnet for gjennomføring med elektronisk kontroll, og at alle samboende over 18 år samtykker til kontrolltiltak i hjemmet. Dersom sikkerhetsmessige grunner ikke taler imot, kan kriminalomsorgen innvilge permisjon og utgang av kort tids varighet fra straffegjennomføring etter bestemmelsen her.
 Når vilkårene etter første ledd er oppfylt og det er besluttet straffegjennomføring etter samme ledd, kan kriminalomsorgen beslutte at den domfelte skal gjennomføre straffen utenfor fengsel uten elektronisk kontroll inntil den elektroniske kontrollen er etablert. § 16 annet til sjette ledd gjelder tilsvarende.
-Beslutning etter første ledd skal fastsettes for en begrenset tid som ikke kan være lenger enn kapasitetsutfordringen må antas å vare. Beslutning etter annet ledd skal fastsettes for en begrenset tid som ikke kan være lenger enn det antas å ta å etablere den elektroniske kontrollen.
+Beslutning etter første ledd skal fastsettes for en begrenset tid som ikke kan være lengre enn kapasitetsutfordringen må antas å vare. Beslutning etter annet ledd skal fastsettes for en begrenset tid som ikke kan være lengre enn det antas å ta å etablere den elektroniske kontrollen.
 Departementet kan gi forskrift som begrenser adgangen til å beslutte straffegjennomføring etter bestemmelsen her.
-[usikker: LOV-2021-12-17-149]
+[usikker: LOV-2023-06-20-78]
 
 § 45 e. Permisjon og frigang
 Etter en konkret vurdering kan kriminalomsorgen nekte permisjon eller frigang for en innsatt, eller omgjøre beslutning om innvilgelse av dette, dersom permisjonen eller frigangen antas å ville innebære en særskilt fare for overføring av smitte. Så vidt mulig skal helsepersonell konfereres før det besluttes nektelse eller omgjøring etter bestemmelsen her. Ved vurdering av nektelse eller omgjøring skal det blant annet legges vekt på den velferdsmessige betydningen av permisjonen eller frigangen for den innsatte.
 Det kan stilles som vilkår for permisjon eller frigang at den innsatte følger råd fra Folkehelseinstituttet.
-[usikker: LOV-2021-12-17-149]
+[usikker: LOV-2023-06-20-78]
 
 § 45 f. Straffavbrudd for gjennomføring av straff i samfunnet
-Kriminalomsorgen kan beslutte å avbryte gjennomføringen av samfunnsstraff, bøtetjeneste og program mot ruspåvirket kjøring dersom gjennomføringen på grunn av pålegg eller anbefaling fra statlige eller kommunale myndigheter eller endringer hos kriminalomsorgens oppdragsgivere ikke lar seg gjennomføre. Beslutningen skal fastsettes for en begrenset tid, som ikke kan være lenger enn hindringen må antas å vedvare. Dersom den som gjennomfører samfunnsstraff er under 18 år, skal straffavbrudd så vidt mulig unngås.
-Dersom det etter en konkret vurdering finnes nødvendig av sikkerhetsmessige grunner, kan kriminalomsorgen stille som vilkår for avbrudd etter første ledd at den som gjennomfører straff skal melde seg for kriminalomsorgen innen nærmere angitte tidspunkter.
-[usikker: LOV-2021-12-17-149]
+Kriminalomsorgen kan beslutte å avbryte gjennomføringen av samfunnsstraff, bøtetjeneste og program mot ruspåvirket kjøring dersom gjennomføringen på grunn av pålegg eller anbefaling fra statlige eller kommunale myndigheter eller endringer hos kriminalomsorgens oppdragsgivere ikke lar seg gjennomføre. Beslutningen skal fastsettes for en begrenset tid, som ikke kan være lengre enn hindringen må antas å vedvare. Dersom den som gjennomfører samfunnsstraff er under 18 år, skal straffavbrudd så vidt mulig unngås.
+Dersom det etter en konkret vurdering finnes nødvendig av sikkerhetsmessige grunner, kan kriminalomsorgen stille som vilkår for avbrudd etter første ledd at den som gjennomfører straff, skal melde seg for kriminalomsorgen innen nærmere angitte tidspunkter.
+[usikker: LOV-2023-06-20-78]
 
 IV
 

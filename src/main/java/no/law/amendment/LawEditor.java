@@ -895,6 +895,9 @@ final class LawEditor {
         if (!inText.containsAll(old)) {
             return Collections.emptyList();
         }
+        if (unread.stream().anyMatch(u -> u.provisions.hasChapter(number))) {
+            throw new CannotApply("a move of chapter " + value + " was not understood");
+        }
         if (old.stream().anyMatch(moved::contains)) {
             throw new CannotApply("a § moves into chapter " + value + ", and has a new text there");
         }
