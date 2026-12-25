@@ -33,6 +33,7 @@ public class NamedProvisionsTest {
     void notThoseOfAnotherLaw() {
         assertNamed("§ 42 nr. 9 om endring av §§ 5 og 9 i lov 21. desember 1979 nr. 77 om jordskifte o.a. oppheves.", "42");
         assertNamed("§ 5 om endring av § 9 i lova her skal lyde:", "5", "9");
+        assertNamed("I lovens del IV skal endringen av § 5 første ledd i lov 16. desember 2011 nr. 60 om pensjon lyde:", "5");
     }
 
     @Test

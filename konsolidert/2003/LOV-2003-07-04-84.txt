@@ -8,7 +8,7 @@ Endringslover: LOV-2003-07-04-85, LOV-2004-07-02-69, LOV-2004-11-26-74, LOV-2005
 
 Lov om private skolar med rett til statstilskot (privatskolelova)
 
-IKKE FULLSTENDIG: 61 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 57 endringer er ikke satt inn:
   LOV-2003-07-04-85: Overskriften til nytt kapittel 8 skal lyde: (the heading is for a new chapter 8)
   LOV-2003-07-04-85: § 1-4 Verksemda til skolen skal lyde: (not understood)
   LOV-2003-07-04-85: § 2-1 Godkjenning av grunnskolar fjerde og femte ledd skal lyde: (not understood)
@@ -50,14 +50,10 @@ IKKE FULLSTENDIG: 61 endringer er ikke satt inn:
   LOV-2015-06-19-75: § 4-2 tredje og nye fjerde og femte ledd skal lyde: (an earlier change of § 4-2 was left out)
   LOV-2015-06-19-75: § 4-2 tredje og nye fjerde og femte ledd skal lyde: (an earlier change of § 4-2 was left out)
   LOV-2015-06-19-75: § 4-2 tredje og nye fjerde og femte ledd skal lyde: (an earlier change of § 4-2 was left out)
-  LOV-2018-06-08-27: Lov om endringar i opplæringslova, friskolelova og folkehøyskoleloven (plikt til å tilby intensiv opplæring og plikt til fleirfagleg samarbeid m.m.) (listed as changed, but no change was read)
-  LOV-2019-06-21-60: Lov om endringar i opplæringslova, folkehøgskolelova, friskolelova m.m. (plikt til å tilby skoletur med overnatting, skolebyte for elevar i vidaregåande opplæring, opplæring i kvensk, samansetjing av yrkesopplæringsnemnder, politiattest i vidaregåande skole m.m.) (listed as changed, but no change was read)
   LOV-2020-05-26-52: Midlertidig lov om tilpasninger i barnehageloven, opplæringslova og friskolelova for å avhjelpe konsekvenser av utbrudd av covid-19 (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2021-06-11-78: § 3-6b oppheves. (no § 3-6b)
   LOV-2021-06-11-80: I § 7-2 blir tredje ledd sletta. Noverande fjerde og femte ledd blir nye tredje og fjerde ledd. (not understood)
   LOV-2022-06-10-39: § 7-2 fjerde ledd skal lyde: (an earlier change of § 7-2 was left out)
-  LOV-2023-06-09-30: § 3-4 b skal lyde: (no § 3-4b)
   LOV-2023-06-09-31: § 7-2 tredje og fjerde ledd skal lyde: (an earlier change of § 7-2 was left out)
   LOV-2023-06-09-31: § 7-2 tredje og fjerde ledd skal lyde: (an earlier change of § 7-2 was left out)
   LOV-2024-06-14-34: § 6-2 nytt andre ledd skal lyde: (an earlier change of § 6-2 was left out)
@@ -174,6 +170,9 @@ Elevane skal få fjernundervisning på skolen. I særlege tilfelle kan ein elev 
 Fjernundervisninga skal gjennomførast slik at elevane og læraren kan kommunisere effektivt. Dei tekniske løysingane som blir nytta, må leggje til rette for kommunikasjon i sanntid eller med kort responstid.
 Skolen skal godtgjere at vilkåra i denne paragrafen er oppfylte.
 Departementet kan gi forskrift om fjernundervisning. Departementet kan også gi forskrift om rapportering og dokumentasjon ved bruk av fjernundervisning.
+
+§ 3-4 b. Tilpassa opplæring
+Skolen skal sørgje for at opplæringa er tilpassa, det vil seie at elevane skal få eit tilfredsstillande utbytte av opplæringa uavhengig av føresetnader, og at alle skal få utnytta og utvikla evnene sine.
 
 § 3-4 c. Tilfredsstillande utbytte av opplæringa
 Skolen skal sørgje for at lærarane følgjer med på utviklinga til elevane og melder frå til dagleg leiar dersom det er tvil om at ein elev har tilfredsstillande utbytte av opplæringa. Om det må til, skal skolen setje i verk eigna tiltak, jf. § 3-4 b og § 3-4 d.

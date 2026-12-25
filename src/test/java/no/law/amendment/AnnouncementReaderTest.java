@@ -522,6 +522,14 @@ public class AnnouncementReaderTest {
         assertEquals("vilkårene er til stede;", a.amendments.get(0).unit.text);
     }
 
+    /** LOV-1994-03-11-3: not the whole law. */
+    @Test
+    void repealedProvisionsInAList() {
+        Announcement a = read("LOV-1994-03-11-3", "I lov av 26. juni 1992 nr. 86 om tvangsfullbyrdelse oppheves følgende bestemmelser:", "a) § 11-16 sjette ledd", "b) vedlegget", "! § 5 oppheves.");
+        assertAmendments(a, "LOV-1992-06-26-86: repeal § 11-16/ledd 6", "LOV-1992-06-26-86: repeal § 5");
+        assertUnknown(a, "LOV-1992-06-26-86: vedlegget (not understood)");
+    }
+
     @Test
     void repealOfAnAmendmentEndsPreviousProvision() {
         String next = "4) I lov av 26. juni 1992 nr. 86 om tvangsfullbyrdelse og midlertidig sikring "

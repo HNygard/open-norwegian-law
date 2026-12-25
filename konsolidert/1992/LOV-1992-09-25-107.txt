@@ -10,7 +10,7 @@ Lov om kommuner og fylkeskommuner (kommuneloven).
 
 OPPHEVET ved LOV-2018-06-22-83
 
-IKKE FULLSTENDIG: 139 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 133 endringer er ikke satt inn:
   LOV-1993-01-08-20: § 62 nytt nr. 5 skal lyde: (1 places, no text)
   LOV-1997-01-10-8: § 3 nytt nr. 5 skal lyde: (§ 3 has 2 lists)
   LOV-1997-01-10-8: § 9 nr. 1 fjerde og nytt femte punktum skal lyde: (§ 9 has 3 lists)
@@ -63,9 +63,7 @@ IKKE FULLSTENDIG: 139 endringer er ikke satt inn:
   LOV-2006-12-08-67: § 24 nr. 2 skal lyde: (there is a nr 3 already)
   LOV-2006-12-08-67: Nåværende § 24 nr. 4 blir nr. 3. (there is a nr 3 already)
   LOV-2007-05-11-16: § 14 nr. 1 bokstav c skal lyde: (an earlier change of § 14 was left out)
-  LOV-2007-06-29-85: Lov om endring i kommuneloven (kontroll med fylkeskommunenes økonomi fram til forvaltningsreformens ikrafttredelse). (listed as changed, but no change was read)
   LOV-2008-06-27-71: § 40 nr. 2 bokstav b andre punktum skal lyde: (an earlier change of § 40 was left out)
-  LOV-2009-01-09-4: 2. I lov 25. september 1992 nr. 107 om kommuner og fylkeskommuner oppheves § 60 nr. 6. (§ 60 has no nr 6)
   LOV-2009-06-19-88: § 14 nr. 1 bokstav a første ledd første punktum skal lyde: (an earlier change of § 14 was left out)
   LOV-2009-06-19-88: § 19 nr. 4 nytt andre punktum skal lyde: (an earlier change of § 19 was left out)
   LOV-2009-06-19-88: § 19 nr. 4 nåværende andre til sjette punktum blir tredje til sjuende punktum. (an earlier change of § 19 was left out)
@@ -141,10 +139,6 @@ IKKE FULLSTENDIG: 139 endringer er ikke satt inn:
   LOV-2015-06-19-65: Lov om ikraftsetting av straffeloven 2005 (straffelovens ikraftsettingslov) (listed as changed, but no change was read)
   LOV-2016-04-22-4: § 28-2 a nr. 1 skal lyde: (no § 28-2a)
   LOV-2016-04-22-4: Kapittel 5 B Samkommune blir oppheva. (not understood)
-  LOV-2016-06-17-59: Lov om endring i valgloven mv. (listed as changed, but no change was read)
-  LOV-2016-06-17-60: § 60 nr. 1 bokstav c, d og ny bokstav e skal lyde: (an earlier change of § 60 was left out)
-  LOV-2016-06-17-60: § 60 nr. 1 bokstav c, d og ny bokstav e skal lyde: (an earlier change of § 60 was left out)
-  LOV-2016-06-17-60: § 60 nr. 1 bokstav c, d og ny bokstav e skal lyde: (an earlier change of § 60 was left out)
   LOV-2016-06-17-60: § 62 nr. 2 skal lyde: (an earlier change of § 62 was left out)
   LOV-2016-06-17-60: § 68 nr. 2 skal lyde: (no § 68)
   LOV-2016-06-17-60: § 70 nytt femte punktum skal lyde: (no § 70)
@@ -513,7 +507,7 @@ Et folkevalgt organ kan bare treffe vedtak hvis minst halvparten av medlemmene h
   2) Ethvert medlem kan rette forespørsler til lederen i møtet, også om saker som ikke står på saklisten.
 
 § 35. Avstemninger
-  1) Vedtak treffes med alminnelig flertall av de stemmer som avgis, hvis ikke annet følger av denne lov eller av valgloven § 9-2 annet ledd eller § 9-3 annet ledd. Ved stemmelikhet i andre saker enn valg er møteleders stemme avgjørende.
+  1) Vedtak treffes med alminnelig flertall av de stemmer som avgis, hvis ikke annet følger av denne lov eller av valgloven § 9-3 annet ledd. Ved stemmelikhet i andre saker enn valg er møteleders stemme avgjørende.
 
 § 36. Forholdsvalg – listeforslag
 Ved forholdsvalg følges denne framgangsmåten:
@@ -726,13 +720,13 @@ Departementet skal oppheve avgjørelsen hvis det er gjort slike feil at den er u
   1) Vedtak om opptak av lån eller vedtak om langsiktig avtale om leie av bygninger, anlegg og varige driftsmidler som kan påføre kommunen eller fylkeskommunen utgifter ut over de fire neste budsjettår, er ikke gyldig før det er godkjent av departementet, dersom:
        a) kommunestyret eller fylkestinget har vedtatt å fastsette et årsbudsjett uten at alle utgifter er dekket inn på budsjettet,
        b) kommunestyret eller fylkestinget har vedtatt å fastsette en økonomiplan uten at alle utgifter er dekket inn på økonomiplanen,
-       c) kommunestyret eller fylkestinget etter § 48 nr. 4 har vedtatt at et regnskapsmessig underskudd skal fordeles ut over det påfølgende budsjettår etter at regnskapet er framlagt, eller
-       d) kommunen eller fylkeskommunen ikke følger vedtatt plan for dekning av underskudd.
+       c) kommunestyret eller fylkestinget etter § 48 nr. 4 har vedtatt at et regnskapsmessig underskudd skal fordeles ut over det påfølgende budsjettår etter at regnskapet er framlagt,
+       d) kommunen eller fylkeskommunen ikke følger vedtatt plan for dekning av underskudd, eller
+       e) departementet har fattet vedtak etter inndelingslova § 16 a.
   2) Dersom et av vilkårene i første ledd bokstav a-d er oppfylt, skal departementet føre kontroll med lovligheten av kommunestyrets eller fylkestingets budsjettvedtak.
   3) Departementet skal opprette et register over alle kommuner og fylkeskommuner som er underlagt godkjenning. Enhver har rett til å gjøre seg kjent med det som er registrert i registeret, og få utskrift av dette.
   4) Inntil den enkelte kommune eller fylkeskommune er registrert i registeret, kan departementet ikke iverksette godkjenning etter nr. 1. I forhold til rettsregler som lar det være avgjørende for tredjepersons rettsstilling om denne kjente til eller ikke kjente til et forhold, anses det som er registrert etter denne bestemmelse for å ha kommet til tredjepersons kunnskap.
   5) Kommuner og fylkeskommuner som inngår kontrakter som krever godkjenning, må orientere sine medkontrahenter om at de er satt under betinget kontroll og godkjenning.
-[usikker: LOV-2009-01-09-4, LOV-2016-06-17-60]
 
 Kapittel 10 A. Statlig tilsyn med kommunen eller fylkeskommunen.
 
