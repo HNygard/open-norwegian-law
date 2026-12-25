@@ -50,6 +50,7 @@ final class LawEditor {
     /** The §§ that got a new text or number. */
     private final Set<String> written = new HashSet<>();
 
+    private static final Pattern NEW_PROVISION = Pattern.compile("(?iuU)\\bnye?\\s+§\\s*(\\d[\\d-]*(?:\\s?[a-zæøå](?!\\w))?)");
     private static final Pattern MOVE_INSIDE = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+)\\b.*\\b(?:ledd|punktum|bokstav\\w*|nr|strekpunkt)\\b");
     private static final Pattern CHANGES_OTHER_LAWS = Pattern.compile("(?iu)^lov(?:\\s+(?:av\\s+)?\\d[\\w. ]*)?\\s+om\\s+(?:mellombelse?\\s+|midlertidige?\\s+)?endring");
     private final List<Unknown> unreadMoves;
@@ -93,10 +94,9 @@ final class LawEditor {
     }
 
     private void apply(List<Amendment> all) {
-        List<Amendment> amendments = only(all, a -> !dependsOnLeftOutChange(a));
-        only(amendments, a -> is(a, Action.REPLACE_WORDS)).stream()
-                .collect(Collectors.groupingBy(a -> Arrays.asList(a.instruction, a.operation.place), LinkedHashMap::new, Collectors.toList()))
-                .values().forEach(group -> attempt(group, () -> replaceWords(group)));
+        List<Amendment> afterMoves = only(all, a -> isAfterMoves(a, all));
+        List<Amendment> amendments = only(all, a -> !afterMoves.contains(a) && !failed.containsKey(a) && !dependsOnLeftOutChange(a));
+        changeWords(amendments);
         List<Amendment> others = only(amendments, a -> !is(a, Action.REPLACE_WORDS));
         List<Amendment> repealsFirst = only(others, a -> is(a, Action.REPEAL) && kind(a) == Kind.KAPITTEL && !losesProvisionsBefore(a, others));
         each(repealsFirst, this::repealChapter);
@@ -112,7 +112,70 @@ final class LawEditor {
         });
         applyInside(only(others, a -> !kind(a).isWithoutValue() && !kind(a).isOuter() && kind(a) != Kind.AVSNITT));
         applyProvisions(only(others, a -> kind(a) == Kind.PARAGRAF));
+        applyAfterMoves(afterMoves);
         applyChapters(only(others, a -> kind(a) == Kind.KAPITTEL || kind(a) == Kind.AVSNITT));
+    }
+
+    private void changeWords(List<Amendment> amendments) {
+        only(amendments, a -> is(a, Action.REPLACE_WORDS)).stream()
+                .collect(Collectors.groupingBy(a -> Arrays.asList(a.instruction, a.operation.place), LinkedHashMap::new, Collectors.toList()))
+                .values().forEach(group -> attempt(group, () -> replaceWords(group)));
+    }
+
+    /**
+     * Is the change of something in the § that gets this number, and not in the one that has it? The act is read from the start: after the
+     * moves the number is the new one's.
+     */
+    private boolean isAfterMoves(Amendment amendment, List<Amendment> all) {
+        List<Place> steps = insideLaw(amendment.operation.place);
+        if (steps.isEmpty() || steps.get(0).kind != Kind.PARAGRAF || steps.size() == 1 && !is(amendment, Action.REPLACE_WORDS)) {
+            return false;
+        }
+        String number = Provision.number(steps.get(0).value);
+        List<Amendment> whole = only(all, a -> kind(a) == Kind.PARAGRAF && insideLaw(a.operation.place).size() == 1 && !a.hasNewText());
+        List<Amendment> comes = only(whole, a -> is(a, Action.RENUMBER) && newNumber(a).equals(number));
+        if (comes.isEmpty()) {
+            return false;
+        }
+        if (!numbers(law.chapters).contains(number) || saysNew(amendment.instruction, number)) {
+            return true;
+        }
+        if (whole.stream().anyMatch(m -> is(m, Action.RENUMBER) && m.instruction.equals(amendment.instruction) && Provision.number(value(m)).equals(number))) {
+            return false; // "Nåværende § 27 blir ny § 25. Første ledd skal lyde:"
+        }
+        List<Amendment> moves = new ArrayList<>(comes);
+        moves.addAll(only(whole, a -> Provision.number(value(a)).equals(number)));
+        long before = moves.stream().filter(m -> all.indexOf(m) < all.indexOf(amendment)).count();
+        if (before > 0 && before < moves.size()) {
+            failed.put(amendment, "the old or the new § " + steps.get(0).value + "?");
+        }
+        return before == moves.size();
+    }
+
+    private static boolean saysNew(String instruction, String number) {
+        Matcher named = NEW_PROVISION.matcher(instruction);
+        while (named.find()) {
+            if (Provision.number(named.group(1)).equals(number)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private void applyAfterMoves(List<Amendment> amendments) {
+        Set<String> there = numbers(law.chapters);
+        List<Amendment> sure = only(amendments, a -> {
+            String number = insideLaw(a.operation.place).get(0).value;
+            if (!moved.contains(Provision.number(number)) || !there.contains(Provision.number(number))) {
+                failed.put(a, "a move to § " + number + " was left out");
+            }
+            return !failed.containsKey(a) && !dependsOnLeftOutChange(a);
+        });
+        newHolders.clear();
+        changeWords(sure);
+        List<Amendment> others = only(sure, a -> !is(a, Action.REPLACE_WORDS));
+        each(only(others, a -> kind(a).isWithoutValue()), this::replaceHeading);
+        applyInside(only(others, a -> !kind(a).isWithoutValue()));
     }
 
     /** Its §§ are moved out of it, or repealed one by one. */

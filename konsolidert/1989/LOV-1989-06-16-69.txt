@@ -8,7 +8,7 @@ Endringslover: LOV-1991-07-04-47, LOV-1992-11-27-113, LOV-1993-06-11-83, LOV-199
 
 Lov om forsikringsavtaler (forsikringsavtaleloven)
 
-IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
   LOV-1998-07-17-56: Lov 16. juni 1989 nr. 69 om forsikringsavtaler § 1-3 annet ledd bokstav a nr. 2 skal lyde: (§ 1-3 ledd 2 bokstav a has no nr 2)
   LOV-2000-11-24-81: § 19-2 annet ledd skal lyde: (1 places, 2 texts)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
@@ -22,10 +22,7 @@ IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
   LOV-2022-02-18-5: I ny § 2-2 oppheves bokstav a. Nåværende bokstav b til e blir ny bokstav a til d. (moves to another place)
   LOV-2022-02-18-5: I ny § 2-2 oppheves bokstav a. Nåværende bokstav b til e blir ny bokstav a til d. (moves to another place)
   LOV-2022-02-18-5: Nåværende § 2-2 blir ny § 3-1 i kapittel 3. (no § 2-2)
-  LOV-2022-02-18-5: I ny § 3-1 a skal første til tredje ledd lyde: (no § 3-1a)
-  LOV-2022-02-18-5: I ny § 3-1 a skal første til tredje ledd lyde: (no § 3-1a)
-  LOV-2022-02-18-5: I ny § 3-1 a skal første til tredje ledd lyde: (no § 3-1a)
-  LOV-2022-02-18-5: I ny § 24-2 skal annet punktum lyde: (no § 24-2)
+  LOV-2022-02-18-5: Ny § 3-1 første ledd skal lyde: (a move to § 3-1 was left out)
   LOV-2022-02-18-5: Ny første del skal lyde: (not understood)
   LOV-2022-02-18-5: Ny annen del skal lyde: (not understood)
   LOV-2022-02-18-5: I lovens nåværende del A og B skal «selskapet» endres til «forsikringsforetaket» i følgende bestemmelser: (not understood)
@@ -93,11 +90,10 @@ Kapittel 2 Selskapets informasjonsplikt
 Kapittel 3 Forsikringsavtalen m m
 
 § 3-1 a. (ansvarstiden)
-Så snart avtalen er inngått og det er bestemt hvilke vilkår som skal gjelde for forsikringen, skal forsikringsforetaket i et skriftlig dokument gi forsikringstakeren et forsikringsbevis som fastslår at avtale er inngått, og som henviser til vilkårene. Sammen med beviset skal foretaket gi forsikringstakeren disse vilkårene.
-Har selskapet sendt skriftlig aksept til forsikringstakeren, løper selskapets ansvar fra kl 0000 den dag da aksepten ble sendt, dersom anmodning om forsikring var kommet til selskapet senest dagen før.
-Har forsikringstakeren sendt skriftlig anmodning om en bestemt forsikring, og er det på det rene at anmodningen uten videre ville ha blitt imøtekommet av selskapet, svarer selskapet allerede for forsikringstilfeller som inntreffer etter at det har mottatt anmodningen.
+Er ikke annet lovbestemt eller avtalt, begynner forsikringsforetakets ansvar å løpe når forsikringstakeren eller foretaket har godtatt de vilkår som den annen part har stilt.
+Har forsikringsforetaket sendt aksept i et skriftlig dokument til forsikringstakeren, løper foretakets ansvar fra kl 0000 den dagen da aksepten ble sendt, dersom anmodning om forsikring var kommet til foretaket senest dagen før.
+Har forsikringstakeren sendt en anmodning i et skriftlig dokument om en bestemt forsikring, og er det på det rene at anmodningen uten videre ville ha blitt imøtekommet av forsikringsforetaket, svarer foretaket allerede for forsikringstilfeller som inntreffer etter at det har mottatt anmodningen.
 Skal selskapets ansvar begynne å løpe en bestemt dag uten at tidspunktet er angitt, begynner ansvaret kl 0000. Gjelder en forsikring til en bestemt dag uten at tidspunktet er angitt, opphører ansvaret kl 2400.
-[usikker: LOV-2022-02-18-5]
 
 § 3-2. (automatisk fornyelse)
 Gjelder forsikringen for et bestemt tidsrom på ett år eller mer, fornyes forsikringen automatisk for ett år ved utløpet av forsikringstiden, hvis ikke forsikringstakeren eller selskapet varsler om at forsikringen ikke skal fornyes etter reglene i §§ 3-4 og 3-5.
@@ -378,7 +374,7 @@ Når det er nødvendig som følge av avtale med fremmed stat, kan Kongen gi supp
 Kapittel 11. Forsikringsbevis m m.
 
 § 11-1. (forsikringsbevis)
-Så snart avtalen er inngått, skal selskapet gi forsikringstakeren et skriftlig forsikringsbevis som fastslår at avtale er inngått og henviser til vilkårene. Sammen med beviset skal selskapet gi forsikringstakeren de vilkår som skal gjelde for avtalen.
+Så snart avtalen er inngått, skal forsikringsforetaket i et skriftlig dokument gi forsikringstakeren et forsikringsbevis som fastslår at avtale er inngått og henviser til vilkårene. Sammen med beviset skal selskapet gi forsikringstakeren de vilkår som skal gjelde for avtalen.
 I forsikringsbeviset skal selskapet fremheve:
   a) om det har forbeholdt seg at ansvaret først skal begynne å løpe når første premie er betalt, jf § 12-2 første ledd.
   b) hvilke forbehold det har tatt om begrensning av ansvaret på grunn av den forsikredes helsetilstand eller i forbindelse med endring av risikoen, jf §§ 13-5 til 13-7, og hvilke sikkerhetsforskrifter som skal gjelde, jf § 13-9,
@@ -787,8 +783,7 @@ Loven trer i kraft fra den tid Kongen bestemmer. Kongen kan bestemme at de enkel
 Fra lovens ikrafttredelse oppheves forsikringsavtaleloven av 6 juni 1930 nr 20.
 
 § 24-2
-Loven gjelder fullt ut for forsikringsavtaler som blir inngått etter lovens ikrafttredelse. For eldre forsikringsavtaler gjelder loven med de unntak og særregler som følger av §§ 21-3 og 21-4.
-[usikker: LOV-2022-02-18-5]
+Loven gjelder fullt ut for forsikringsavtaler som blir inngått etter lovens ikrafttredelse. For eldre forsikringsavtaler gjelder loven med de unntak og særregler som følger av §§ 24-3 og 24-4.
 
 § 24-3
 For avtaler om skadeforsikring som er inngått før lovens ikrafttredelse, gjelder følgende unntak og særregler:

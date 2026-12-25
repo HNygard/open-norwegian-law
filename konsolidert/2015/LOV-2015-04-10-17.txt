@@ -8,14 +8,13 @@ Endringslover: LOV-2015-12-04-96, LOV-2016-06-17-29, LOV-2016-12-09-88, LOV-2016
 
 Lov om finansforetak og finanskonsern (finansforetaksloven)
 
-IKKE FULLSTENDIG: 61 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 58 endringer er ikke satt inn:
   LOV-2015-12-04-96: § 2-1 femte ledd skal lyde: (several § 2-1)
   LOV-2015-12-04-96: § 2-4 første ledd første punktum skal lyde: (several § 2-4)
   LOV-2015-12-04-96: § 2-8 annet punktum skal lyde: (several § 2-8)
   LOV-2015-12-04-96: § 21-9 første ledd skal lyde: (1 places, 2 texts)
   LOV-2016-06-17-29: § 2-10 fjerde ledd første punktum skal lyde: (several § 2-10)
   LOV-2016-06-17-29: § 2-11 tredje ledd skal lyde: (several § 2-11)
-  LOV-2018-03-23-2: § 20A-1 første ledd skal lyde: (no § 20a-1)
   LOV-2018-03-23-2: § 21-9 annet ledd skal lyde: (an earlier change of § 21-9 was left out)
   LOV-2018-03-23-2: § 14-6 tredje ledd første punktum og annet punktum innledningen skal lyde: (several kinds of places)
   LOV-2018-03-23-2: § 21-1 første ledd innledningssetningen skal lyde: (not understood)
@@ -47,7 +46,6 @@ IKKE FULLSTENDIG: 61 endringer er ikke satt inn:
   LOV-2025-04-10-11: § 20-25 tredje ledd tredje punktum skal lyde: (an earlier change of § 20-25 was left out)
   LOV-2025-04-10-11: § 20-25 femte ledd første punktum skal lyde: (an earlier change of § 20-25 was left out)
   LOV-2025-04-10-11: I lovens del I om endringer i lov 10. april 2015 nr. 17 om finansforetak og finanskonsern føyes ny § 11-21 til etter § 11-20. Ny § 11-21 skal lyde: (§ 11-20, 11-21 wanted, § 11-21 given)
-  LOV-2025-12-22-125: § 20A-1 annet ledd skal lyde: (an earlier change of § 20a-1 was left out)
   LOV-2026-02-06-2: § 2-1 første ledd skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2026-02-06-2: § 2-1 tredje ledd bokstav f og ny bokstav g skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2026-02-06-2: § 2-1 tredje ledd bokstav f og ny bokstav g skal lyde: (an earlier change of § 2-1 was left out)
@@ -67,7 +65,6 @@ IKKE FULLSTENDIG: 61 endringer er ikke satt inn:
   LOV-2026-06-19-40: § 10-6 første ledd annet punktum skal lyde: (§ 10-6 ledd 1 has no punktum 2)
   LOV-2026-06-19-40: Kapittel 12 avsnitt VI overskriften skal lyde: (a heading of avsnitt)
   LOV-2026-06-19-40: Kapittel 14 avsnitt I overskriften skal lyde: (a heading of avsnitt)
-  LOV-2026-06-19-40: § 22-8 annet ledd første punktum skal lyde: (no § 22-8)
   LOV-2026-06-19-40: § 14-6 tredje ledd annet punktum bokstav g og ny bokstav h skal lyde: (2 places, 2 texts)
   LOV-2026-06-19-48: I lov 10. april 2015 nr. 17 om finansforetak og finanskonsern skal § 16-12 annet ledd lyde: (no § 16-12)
 
@@ -2594,12 +2591,11 @@ Kapittel 20A. Garantiordninger for forsikringsvirksomhet
 I. Garantiordningen for skadeforsikring
 
 § 20A-1. Virkeområde. Formål
-Bestemmelsene i §§ 20-1 til 20-7 gjelder Garantiordningen for skadeforsikring.
-Garantiordningen skal bidra til å sikre utbetaling av krav som følger av avtale om direkte skadeforsikring, til sikrede og skadet tredjeperson.
+Bestemmelsene i §§ 20A-1 til 20A-7 gjelder Garantiordningen for skadeforsikring.
+Garantiordningen skal bidra til å sikre utbetaling av krav som følger av avtale om direkte skadeforsikring, til sikrede og skadet tredjeperson når forsikringsforetaket som har forsikret risikoen, er under insolvensbehandling eller avvikling som definert i direktiv 2009/138/EF artikkel 268 nr. 1 bokstav d eller tilsvarende prosedyrer.
 Garantiordningen dekker ikke krav som gjelder en forsikret risiko som ikke består her i riket. Departementet kan gi forskrift om når en forsikret risiko anses å bestå her i riket.
 Departementet kan gi forskrift om Garantiordningen for skadeforsikring, herunder om hvilke avtaler om direkte skadeforsikring som faller inn under garantiordningens dekningsområde, hvilke personer garantiordningen gjelder for, grense for maksimalt beløp som dekkes per skadetilfelle, og dekningsgraden for krav mot garantiordningen.
 Departementet kan gi forskrift om anvendelsen av forvaltningsloven og offentleglova for garantiordningen.
-[usikker: LOV-2018-03-23-2, LOV-2025-12-22-125]
 
 § 20A-2. Styre og vedtekter mv.
 Garantiordningen for skadeforsikring er et eget rettssubjekt. Ingen av medlemmene har eiendomsrett til noen del av garantiordningens midler. Garantiordningen skal ha vedtekter godkjent av departementet.
@@ -2826,9 +2822,8 @@ Departementet kan fastsette forskrifter om renter ved forsinket betaling av over
 
 § 22-8. Finanstilsynets taushetsplikt mv.
 Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om identiteten til personer som har gitt meldinger, tips eller liknende opplysninger om overtredelser av loven og tilhørende forskrifter, og om andre opplysninger som kan gjøre identiteten kjent, med mindre bruk av opplysningene er nødvendig som ledd i ytterligere undersøkelser av overtredelsen eller etterfølgende rettsforfølgning av saken. Taushetsplikten etter første punktum gjelder også identiteten til den fysiske personen opplysningene gjelder. Taushetsplikten etter første og annet punktum gjelder også overfor sakens parter og deres representanter.
-Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om opplysninger som omhandler sanksjoner og andre tiltak som knytter seg til overtredelse av regler i loven her, eller forskrifter gitt i medhold av loven, dersom offentliggjøring av opplysningene kan skape alvorlig uro på finansmarkedene eller påføre de berørte parter uforholdsmessig stor skade. Forvaltningsloven § 13 og §§ 13 b til 13 e gjelder ikke for opplysninger som nevnt i første punktum.
+Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om opplysninger som omhandler forvaltningstiltak og administrative sanksjoner som knytter seg til overtredelse av regler i loven her, eller forskrifter gitt i medhold av loven, dersom offentliggjøring av opplysningene anses som urimelig etter en forhåndsvurdering, kan skape alvorlig uro på finansmarkedene, kan skade en pågående strafferettslig etterforskning og vedkommende kjenner til dette eller kan påføre de berørte parter uforholdsmessig stor skade. Forvaltningsloven § 13 og §§ 13 b til 13 e gjelder ikke for opplysninger som nevnt i første punktum.
 Departementet kan i forskrift gi regler som utfyller bestemmelsene i paragrafen her.
-[usikker: LOV-2026-06-19-40]
 
 § 22-9. Forbud mot å ha ledelsesfunksjon
 Finanstilsynet kan treffe vedtak om at styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i foretak med tillatelse til å drive virksomhet som omfattes av loven, ikke kan ha ledelsesfunksjon i slike foretak dersom vedkommende må anses uskikket til dette på grunn av overtredelse eller medvirkning til overtredelse av bestemmelser gitt i eller i medhold av loven her. Vedtak som nevnt i første punktum kan også omfatte forbud mot å ha ledelsesfunksjon i forsikringsformidlingsforetak.

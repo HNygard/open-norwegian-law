@@ -468,6 +468,75 @@ public class ConsolidatorTest {
         assertEquals(Collections.singletonList("LOV-2000-01-01-1"), result.law.provision("2").uncertain);
     }
 
+    private static StructuredLaw threeProvisions() {
+        return law(new Chapter(null, 0), provision("§ 4", null, new Unit("Fire."), new Unit("Mer.")), provision("§ 5", null, new Unit("Fem.")),
+                provision("§ 6", null, new Unit("Seks."), new Unit("Mer.")));
+    }
+
+    /** LOV-2020-05-20-42: "Gjeldende § 41 oppheves. Gjeldende § 42 blir § 41." and then "§ 41 første ledd skal lyde:" */
+    @Test
+    void changeInTheProvisionThatGotTheNumber() {
+        Consolidated result = change(threeProvisions(), "! Gjeldende § 5 oppheves. Gjeldende § 6 blir § 5.", "! § 5 annet ledd skal lyde:", "Ny.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Seks.", "Ny.");
+    }
+
+    /** LOV-2003-01-10-1: there was no § 9, so it is the one that comes. */
+    @Test
+    void changeInAProvisionWithANewNumberBeforeItsMove() {
+        Consolidated result = change(threeProvisions(), "! § 9 annet ledd skal lyde:", "Ny.", "! Nåværende § 6 blir § 9.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 9", "Seks.", "Ny.");
+    }
+
+    /** LOV-2022-02-18-5: "I ny § 11-1 skal første ledd lyde:" */
+    @Test
+    void changeInTheNewProvisionByName() {
+        Consolidated result = change(threeProvisions(), "! I ny § 5 skal første ledd lyde:", "Ny.", "! Nåværende § 5 blir § 7.", "! Nåværende § 4 blir ny § 5.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Ny.", "Mer.");
+        assertLedd(result, "§ 7", "Fem.");
+    }
+
+    /** LOV-2022-02-18-5: "Ny § 3-1 første ledd", between the moves */
+    @Test
+    void changeInTheNewProvisionByNameBetweenTheMoves() {
+        Consolidated result = change(threeProvisions(), "! Nåværende § 5 blir § 7.", "! Ny § 5 første ledd skal lyde:", "Ny.", "! Nåværende § 4 blir ny § 5.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Ny.", "Mer.");
+    }
+
+    /** LOV-2020-06-23-98: the line moves the § and changes it, and another § comes to its old number. */
+    @Test
+    void changeInTheLineThatMovesTheProvision() {
+        Consolidated result = change(threeProvisions(), "! § 4 oppheves.", "! Nåværende § 5 blir ny § 4. Første ledd skal lyde:", "Ny.", "! Nåværende § 6 blir § 5.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Seks.", "Mer.");
+        assertLedd(result, "§ 4", "Ny.");
+    }
+
+    @Test
+    void changeBeforeTheNumberGoesToAnother() {
+        Consolidated result = change(threeProvisions(), "! § 5 første ledd skal lyde:", "Ny.", "! Nåværende § 5 blir § 7.", "! Nåværende § 4 blir § 5.");
+        assertNotApplied(result);
+        assertLedd(result, "§ 5", "Fire.", "Mer.");
+        assertLedd(result, "§ 7", "Ny.");
+    }
+
+    @Test
+    void changeBetweenTheMovesOfANumber() {
+        Consolidated result = change(threeProvisions(), "! Nåværende § 5 blir § 7.", "! § 5 første ledd skal lyde:", "Ny.", "! Nåværende § 4 blir § 5.");
+        assertNotApplied(result, "the old or the new § 5?");
+        assertLedd(result, "§ 5", "Fire.", "Mer.");
+        assertLedd(result, "§ 7", "Fem.");
+    }
+
+    @Test
+    void changeInAProvisionWhoseMoveWasLeftOut() {
+        Consolidated result = change(threeProvisions(), "! Nåværende § 8 blir § 9.", "! § 9 første ledd skal lyde:", "Ny.");
+        assertNotApplied(result, "no § 8", "a move to § 9 was left out");
+    }
+
     /** A law with a convention in it has two § 5: we cannot know which, so both are marked. */
     @Test
     void severalWithTheSameNumber() {
@@ -764,7 +833,7 @@ public class ConsolidatorTest {
     @Test
     void nextLeddWhenTheNumberGetsAnotherProvision() {
         StructuredLaw law = law(new Chapter(null, 0), provision("§ 41", null, new Unit("En.")), provision("§ 42", null, new Unit("To."), new Unit("Tre.")));
-        assertNotApplied(change(law, "! Gjeldende § 41 oppheves. Gjeldende § 42 blir § 41.", "! § 41 annet ledd skal lyde:", "Ny."), "§ 41 has no ledd 2");
+        assertNotApplied(change(law, "! § 41 annet ledd skal lyde:", "Ny.", "! Gjeldende § 41 oppheves. Gjeldende § 42 blir § 41."), "§ 41 has no ledd 2");
     }
 
     /** LOV-1992-04-10-42: the list of § 9-3 is split here, and its nr. 2 stands under a later ledd. */

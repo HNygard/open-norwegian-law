@@ -8,7 +8,7 @@ Endringslover: LOV-1999-12-03-81, LOV-1999-12-17-94, LOV-1999-12-22-103, LOV-200
 
 Lov om skatt av formue og inntekt (skatteloven).
 
-IKKE FULLSTENDIG: 1076 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 1072 endringer er ikke satt inn:
   LOV-1999-12-17-94: § 6-32 første ledd første punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
@@ -231,7 +231,6 @@ IKKE FULLSTENDIG: 1076 endringer er ikke satt inn:
   LOV-2007-06-15-23: § 16-21 første ledd skal lyde: (1 places, 2 texts)
   LOV-2007-06-29-44: § 2-30 nr. (1) bokstav e nr. 7 skal lyde: (not understood)
   LOV-2007-06-29-44: § 2-30 nr. (1) bokstav f skal lyde: (not understood)
-  LOV-2007-06-29-60: § 3-4 femte ledd siste punktum blir oppheva. (§ 3-4 ledd 5 would be empty)
   LOV-2007-06-29-60: § 10-34 andre ledd skal lyde: (an earlier change of § 10-34 was left out)
   LOV-2007-06-29-60: § 5-15 første ledd bokstav e nr. 2 vert oppheva. (an earlier change of § 5-15 was left out)
   LOV-2007-06-29-60: § 5-15 første ledd bokstav e nr. 3 blir nr. 2. (an earlier change of § 5-15 was left out)
@@ -381,7 +380,6 @@ IKKE FULLSTENDIG: 1076 endringer er ikke satt inn:
   LOV-2012-06-22-36: § 2-38 annet ledd bokstav b skal lyde: (an earlier change of § 2-38 was left out)
   LOV-2012-06-22-36: § 2-38 tredje ledd bokstav e skal lyde: (an earlier change of § 2-38 was left out)
   LOV-2012-06-22-36: § 2-38 tredje ledd bokstav f skal lyde: (an earlier change of § 2-38 was left out)
-  LOV-2012-06-22-36: § 3-4 fjerde ledd skal lyde: (an earlier change of § 3-4 was left out)
   LOV-2012-06-22-40: § 2-38 sjette ledd bokstav a skal lyde: (an earlier change of § 2-38 was left out)
   LOV-2012-06-22-40: I lov 26. mars 1999 nr. 14 om skatt av inntekt og formue skal § 14-60 tredje ledd lyde: (1 places, 3 texts)
   LOV-2012-12-07-76: § 9-14 tolvte ledd annet punktum skal lyde: (§ 9-14 ledd 12 has no punktum 2)
@@ -697,7 +695,6 @@ IKKE FULLSTENDIG: 1076 endringer er ikke satt inn:
   LOV-2019-06-21-34: § 12-2 bokstav e skal lyde: (an earlier change of § 12-2 was left out)
   LOV-2019-06-21-34: § 12-2 bokstav g skal lyde: (an earlier change of § 12-2 was left out)
   LOV-2019-06-21-34: § 12-2 bokstav j skal lyde: (an earlier change of § 12-2 was left out)
-  LOV-2019-06-21-34: § 3-4 andre ledd skal lyde: (an earlier change of § 3-4 was left out)
   LOV-2019-06-21-34: § 8-3 andre ledd skal lyde: (1 places, 2 texts)
   LOV-2019-11-29-73: § 14-90 med deloverskrift oppheves. (not understood)
   LOV-2019-11-29-73: Referansefeltet skal lyde: (not understood)
@@ -1030,7 +1027,6 @@ IKKE FULLSTENDIG: 1076 endringer er ikke satt inn:
   LOV-2026-06-23-66: § 12-2 fyrste ledd bokstav c skal lyde: (an earlier change of § 12-2 was left out)
   LOV-2026-12-18-87: § 2-3 første ledd h nr. 3 annet punktum skal lyde: (an earlier change of § 2-3 was left out)
   LOV-2026-12-18-87: § 2-3 første ledd ny bokstav o skal lyde: (an earlier change of § 2-3 was left out)
-  LOV-2026-12-18-87: § 3-4 nytt sjette ledd skal lyde: (an earlier change of § 3-4 was left out)
   LOV-2026-12-18-87: § 6-32 fjerde ledd annet punktum skal lyde: (an earlier change of § 6-32 was left out)
   LOV-2026-12-18-87: § 6-40 femte ledd b og c skal lyde: (an earlier change of § 6-40 was left out)
   LOV-2026-12-18-87: § 6-40 femte ledd b og c skal lyde: (an earlier change of § 6-40 was left out)
@@ -1480,11 +1476,11 @@ Denne paragraf gjelder ikke for inntekt fra selskap med deltakerfastsetting og f
 
 § 3-4. Utlending og utenlandsk selskap eller innretning
 Person som ikke er bosatt, og selskap eller innretning som ikke er hjemmehørende i riket, som har begrenset skatteplikt etter § 2-3 første ledd a og b, skattlegges i den kommunen som følger av § 3-3. Hvis § 3-3 ikke er anvendelig, skal skattlegging finne sted til den kommunen hvor næringsdriften eller virksomheten foregår.
-Skattyter som er skattepliktig etter § 2-3 første ledd d og annet ledd, svarer skatt til den kommunen hvor vedkommende oppholdt seg 1. november i året før inntektsåret. Har slik skattyter ikke oppholdt seg i noen kommune her i landet på dette tidspunktet, svares skatten til den kommunen hvor vedkommende oppholdt seg da skatteplikten etter § 2-3 første ledd d og annet ledd oppstod.
-Skattyter som er skattepliktig etter § 2-3 første ledd e og f, skattlegges for mottatt godtgjørelse m.v. til den kommunen eller de kommunene hvor vedkommende selskaps produksjonsvirksomhet foregår, eller, hvis selskapet ikke driver produksjonsvirksomhet, til den kommunen hvor kontoret er eller bestyrelsen foregår, jf. § 3-2. Foretas det fordeling av generalkostnadene mellom flere aksjeselskaper eller allmennaksjeselskaper, skal godtgjørelse som nevnt i første punktum fordeles på de samme selskapene og på samme måte.
-Skattyter som er skattepliktig etter § 2-3 tredje ledd, svarer skatt til den kommunen hvor selskapet har sitt kontor (hovedkontor).
-Person som ikke er bosatt, og selskap eller innretning som ikke er hjemmehørende i riket, som regelmessig driver berging med sammenhengende virksomhet på norsk territorium, skattlegges for formue i og inntekt av den virksomheten som drives her, til den kommunen hvor vedkommende skip lengst har vært stasjonert i inntektsåret.
-[usikker: LOV-2007-06-29-60, LOV-2012-06-22-36, LOV-2019-06-21-34, LOV-2026-12-18-87]
+Skattyter som er skattepliktig etter § 2-3 første ledd d og annet ledd, svarer skatt til den kommunen hvor vedkommende oppholdt seg 1. januar i inntektsåret. Har slik skattyter ikke oppholdt seg i noen kommune her i landet på dette tidspunktet, svares skatten til den kommunen hvor vedkommende oppholdt seg da skatteplikten etter § 2-3 første ledd d og annet ledd oppstod.
+Skattyter som er skattepliktig etter § 2-3 første ledd e og f, skattlegges for mottatt godtgjørelse mv. til den kommunen eller de kommunene hvor vedkommende selskaps produksjonsvirksomhet foregår eller hvis selskapet ikke driver produksjonsvirksomhet, til den kommunen hvor kontoret er eller bestyrelsen foregår. Foretas det fordeling av generalkostnadene mellom flere aksjeselskaper eller allmennaksjeselskaper, skal godtgjørelse som nevnt i første punktum fordeles på de samme selskapene og på samme måte.
+Skattyter som er skattepliktig etter § 10-70, svarer skatt til den kommunen hvor selskapet har sitt kontor (hovedkontor).
+Person som ikke er bosatt i riket og som regelmessig driver berging med sammenhengende virksomhet på norsk territorium, skattlegges for formue i og inntekt av den virksomheten som drives her, til den kommunen hvor vedkommende skip lengst har vært stasjonert i inntektsåret.
+Skattyter som er skattepliktig for inntekt av arbeid etter § 2-3 første ledd o, og i samme inntektsår beskattes for arbeidsinntekt mv. i riket, skal svare kommuneskatt for begge inntekter til den kommunen som etter bestemmelsene i annet og tredje ledd skal ha skatten for inntekten i riket.
 
 § 3-5. Særregler for medlemmer av Stortinget og regjeringen mv.
 Medlemmer av Stortinget og regjeringen som må oppholde seg utenfor hjemmet som følge av det politiske vervet, kan beholde denne boligen som bosted. Det samme gjelder for statssekretærer og politiske rådgivere i departementene og ved Statsministerens kontor. Denne boligen må ligge minst 40 kilometer fra arbeidsstedet, være fullverdig og disponeres gjennom et reelt eie- eller leieforhold på alminnelige vilkår.
