@@ -28,6 +28,13 @@ public class NamedProvisionsTest {
         assertNamed("§ 5 annet ledd og 9 personer", "5");
     }
 
+    /** LOV-2010-09-03-56 in LOV-2005-06-17-101 */
+    @Test
+    void notThoseOfAnotherLaw() {
+        assertNamed("§ 42 nr. 9 om endring av §§ 5 og 9 i lov 21. desember 1979 nr. 77 om jordskifte o.a. oppheves.", "42");
+        assertNamed("§ 5 om endring av § 9 i lova her skal lyde:", "5", "9");
+    }
+
     @Test
     void ranges() {
         assertNamed("§§ 10-40 til 10-48 med deloverskrift skal lyde:", "10-40", "10-41", "10-41a", "10-48");
