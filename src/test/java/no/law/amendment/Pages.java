@@ -40,7 +40,7 @@ class Pages {
 
     /**
      * Lines: "! text" an instruction, "§ 5 Title" the header of a quoted §, "a) text" an item in a list, "(1) text" a numbered ledd, "# II" a part,
-     * else a ledd. Part I starts by itself, unless the first line is "# ".
+     * "= § 44 Title" a § of the act itself, up to the next part, else a ledd. Part I starts by itself, unless the first line is "# ".
      */
     static LawPage page(String title, String... lines) {
         StringBuilder out = new StringBuilder("<div id=\"documentMeta\"><h1>" + title + "</h1></div><div id=\"documentBody\">");
@@ -51,7 +51,10 @@ class Pages {
         }
         for (String line : lines) {
             Matcher header = Pattern.compile("^(§ [\\d-]+(?: [a-z](?= |$))?) ?(.*)").matcher(line);
-            if (line.startsWith("# ")) {
+            if (line.startsWith("= ")) {
+                out.append("<div class=\"morTag_p paragraf\"><h3 class=\"paragrafHeader\">").append(line.substring(2)).append("</h3>");
+                partOpen = true;
+            } else if (line.startsWith("# ")) {
                 out.append(partOpen ? "</div>" : "").append("<div class=\"kapittel\"><h2>").append(line.substring(2)).append("</h2>");
                 partOpen = true;
             } else if (line.startsWith("! ") || line.startsWith("% ")) { // "% " before part I

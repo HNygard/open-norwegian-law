@@ -18,7 +18,7 @@ public final class LawIds {
     /** "straffeloven 22. mai 1902 nr. 10" */
     public static final Pattern LAW_WITH_NAME = Pattern.compile("\\b\\w+(?:loven|lova|lov)\\s+(?:av\\s+)?" + DATE_AND_NUMBER, FLAGS);
     /** "Lov om vern mot tobakkskader av 9. mars 1973 nr. 14" */
-    public static final Pattern LAW_WITH_DATE_LAST = Pattern.compile("\\blov\\s+om\\s+[^:§\\d]{3,200}?\\sav\\s+" + DATE + ",?\\s*nr\\.?\\s*(\\d+)", FLAGS);
+    public static final Pattern LAW_WITH_DATE_LAST = Pattern.compile("\\blov\\s+om\\s+(?:(?!\\blov\\s+av\\s)[^:§\\d]){3,200}?\\sav\\s+" + DATE + ",?\\s*nr\\.?\\s*(\\d+)", FLAGS);
     public static final Pattern DAY = Pattern.compile("\\b" + DATE, FLAGS);
     private static final Pattern PATH = Pattern.compile("^(lov|forskrift)/(\\d{4}-\\d{2}-\\d{2}(?:-\\w+)?)");
 

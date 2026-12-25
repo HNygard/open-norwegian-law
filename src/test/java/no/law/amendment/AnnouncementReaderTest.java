@@ -546,6 +546,21 @@ public class AnnouncementReaderTest {
                 "LOV-1984-06-08-58: replace § 142/ledd 5", "LOV-1981-06-05-45: replace § 1/ledd 2");
     }
 
+    /** "Lov om midlertidig tillegg til lov av 10. juni 1988 nr. 40 ..." is another law than the one of 1988. */
+    @Test
+    void lawAboutAnotherLawWithItsDateLast() {
+        assertAmendments(read("LOV-2001-12-14-98", "Lov om midlertidig tillegg til lov av 10. juni 1988 nr. 40 om finansieringsvirksomhet:", "! § 3 oppheves."));
+    }
+
+    /** LOV-2001-12-14-98: the act of 2001 changes the act of 1915, and what is changed here is the act of 2001. */
+    @Test
+    void lawNameInAPartAboutAnAmendingAct() {
+        assertAmendments(read("LOV-2001-12-14-98", "I lov 15. juni 2001 nr. 62 om endringer i domstolloven m.m. gjøres følgende endringer:", "Lov 13. august 1915 nr. 5 om domstolene:",
+                "! § 10 oppheves.", "# II", "1. I lov 15. juni 2001 nr. 63 om endringer i straffeprosessloven gjøres følgende endringer:", "! § 4 oppheves.",
+                "2. Lov 13. august 1915 nr. 5 om domstolene:", "! § 11 oppheves."),
+                "LOV-2001-06-15-62: repeal § 10", "LOV-2001-06-15-63: repeal § 4", "LOV-1915-08-13-5: repeal § 11");
+    }
+
     /** A ledd may name a law and end with a colon. */
     @Test
     void lawNameWithAColonInTheTextOfAProvision() {
