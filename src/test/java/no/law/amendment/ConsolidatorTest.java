@@ -852,6 +852,16 @@ public class ConsolidatorTest {
         }
     }
 
+    /** Folketrygdloven chapter 9 in LOV-1997-12-19-99: "Nytt kapittel 9" is the old one rewritten, when all the old §§ are in it. */
+    @Test
+    void newChapterInTheOldOnesPlace() {
+        Consolidated result = change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Ny slutt", "§ 8 Åtte", "Ny åtte.", "§ 9 Ni", "Ny ni.", "§ 10 Ti", "Ti.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Ny slutt: § 8, § 9, § 10");
+        assertLedd(result, "§ 8", "Ny åtte.");
+        assertNotApplied(change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Ny slutt", "§ 8 Åtte", "Ny åtte."), "there is a § 8 already");
+    }
+
     @Test
     void insertChapterAndRenumber() {
         Consolidated result = change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Nytt", "§ 5 Fem", "Fem.",
