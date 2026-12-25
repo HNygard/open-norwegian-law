@@ -10,13 +10,10 @@ Lov om verdipapirhandel.
 
 OPPHEVET ved LOV-2007-06-29-75
 
-IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 6 endringer er ikke satt inn:
   LOV-1998-07-17-56: § 4-13 første ledd nr. 3 skal lyde: (§ 4-13 ledd 1 has no nr 3)
   LOV-1998-07-17-56: § 7-2 tredje ledd første punktum skal lyde: (the sentence has a list)
   LOV-1998-07-17-56: § 8-3 tredje ledd skal lyde: (1 places, 2 texts)
-  LOV-2001-06-15-42: § 1-2 andre ledd nr. 6 til 8 skal lyde: (§ 1-2 ledd 2 has no nr 8)
-  LOV-2001-06-15-42: § 1-2 andre ledd nr. 6 til 8 skal lyde: (§ 1-2 ledd 2 has no nr 8)
-  LOV-2001-06-15-42: § 1-2 andre ledd nr. 6 til 8 skal lyde: (§ 1-2 ledd 2 has no nr 8)
   LOV-2001-06-15-43: § 2-3 oppheves. Någjeldende § 2-1 annet og tredje ledd blir ny § 2-3 og skal lyde: (not understood)
   LOV-2005-03-04-11: Ny § 8-13 skal lyde: (there is a § 8-13 already)
   LOV-2005-06-10-42: Lovens kapittel 5 skal lyde: (not understood)
@@ -54,14 +51,14 @@ Med finansielle instrumenter menes:
   3) pengemarkedsinstrumenter,
   4) finansielle terminkontrakter, herunder tilsvarende finansielle instrumenter med kontant oppgjør,
   5) fremtidige renteavtaler (FRA),
-  6) rente- og valutabytteavtale samt bytteavtale knyttet til aksjer og aksjeindeks, eller
-  7) opsjoner på kjøp eller salg av ethvert instrument som nevnt i punkt 1 til 6, herunder indeksopsjoner, valuta- og renteopsjoner samt tilsvarende instrumenter med kontant oppgjør.
+  6) rente- og valutabytteavtale samt bytteavtale knyttet til aksjer og aksjeindeks,
+  7) opsjoner på kjøp eller salg av ethvert instrument som nevnt i punkt 1 til 6, herunder indeksopsjoner, valuta- og renteopsjoner samt tilsvarende instrumenter med kontant oppgjør, eller
+  8) varderivater.
 Med omsettelige verdipapirer menes:
   1) aksjer og andre verdipapirer som kan sidestilles med aksjer,
   2) obligasjoner og andre gjeldsinstrumenter som kan omsettes på lånemarkedet,
   3) alle andre verdipapirer som normalt omsettes og som gir rett til å erverve ethvert slikt omsettelig verdipapir ved tegning eller ombytting, eller som gir rett til et kontantoppgjør.
 Med varederivater menes finansielle termin, opsjons- eller byttekontrakter knyttet til varer eller tjenester. En derivatkontrakt som er gjenstand for omsetning på børs eller autorisert markedsplass regnes alltid som finansiell.
-[usikker: LOV-2001-06-15-42]
 
 § 1-3. Verdipapirforetak, kredittinstitusjon og betydelig eierandel
 Med verdipapirforetak menes foretak som yter investeringstjenester.

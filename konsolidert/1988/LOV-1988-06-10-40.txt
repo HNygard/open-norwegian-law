@@ -10,7 +10,7 @@ Lov om finansieringsvirksomhet og finansinstitusjoner (finansieringsvirksomhetsl
 
 OPPHEVET ved LOV-2015-04-10-17
 
-IKKE FULLSTENDIG: 181 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 178 endringer er ikke satt inn:
   LOV-1990-06-15-19: § 2-1 Anvendelsesområde skal lyde: (not understood)
   LOV-1990-06-15-19: § 2-2 Eierandeler i finansinstitusjoner tredje ledd skal lyde: (not understood)
   LOV-1990-06-15-19: § 2-3 Eierandeler til andre enn norske statsborgere annet ledd skal lyde: (not understood)
@@ -181,17 +181,14 @@ IKKE FULLSTENDIG: 181 endringer er ikke satt inn:
   LOV-2009-06-19-59: § 2-3 skal lyde: (no § 2-3)
   LOV-2009-06-19-59: § 2-4 skal lyde: (no § 2-4)
   LOV-2009-06-19-59: § 5-2 tredje ledd skal lyde: (no § 5-2)
-  LOV-2010-06-04-20: § 1-3 første ledd nr. 6 skal lyde: (§ 1-3 ledd 1 has no nr 6)
   LOV-2010-09-03-54: I lov 10. juni 1988 nr. 40 om finansieringsvirksomhet og finansinstitusjoner skal § 1-2 nytt annet ledd lyde: (an earlier change of § 1-2 was left out)
   LOV-2010-09-03-54: Nåværende annet ledd blir nytt tredje ledd. (an earlier change of § 1-2 was left out)
   LOV-2011-11-18-42: § 1-2 første ledd nr. 7 oppheves. (an earlier change of § 1-2 was left out)
-  LOV-2011-11-18-42: § 1-3 første ledd ny nr. 7 skal lyde: (an earlier change of § 1-3 was left out)
   LOV-2012-06-22-35: § 2a-3 første ledd nytt tredje og fjerde punktum skal lyde: (the sentence has a list)
   LOV-2012-06-22-35: § 2a-3 første ledd nytt tredje og fjerde punktum skal lyde: (the sentence has a list)
   LOV-2012-06-22-35: § 2d-1 annet ledd annet punktum skal lyde: (no § 2d-1)
   LOV-2012-06-22-35: § 3-3 tredje ledd nytt annet og tredje punktum skal lyde: (the sentence has a list)
   LOV-2012-06-22-35: § 3-3 tredje ledd nytt annet og tredje punktum skal lyde: (the sentence has a list)
-  LOV-2013-04-05-12: 29. I lov 10. juni 1988 nr. 40 om finansieringsvirksomhet og finansinstitusjoner skal § 1-3 første ledd nr. 2 lyde: (an earlier change of § 1-3 was left out)
 
 Ot.prp.nr.41 (1986–1987), Ot.prp.nr.32 (1987–1988), Innst.O.nr.58 (1987–1988), Besl.O.nr.78 (1987–1988). Odels- og Lagtingsvedtak hhv. 24. og 30. mai 1988. Fremmet av Finans- og tolldepartementet.
 Oppheving av:
@@ -225,13 +222,14 @@ Kongen avgjør i tvilstilfelle om en virksomhet omfattes av loven.
 § 1-3. Finansinstitusjon
 Som finansinstitusjon regnes selskap, foretak eller annen institusjon som driver finansieringsvirksomhet, unntatt
   1) offentlige kredittinstitusjoner og fond
-  2) overformynderi og stiftelser som ikke har til formål å drive næringsvirksomhet
+  2) fylkesmannen ved forvaltning av finansielle eiendeler etter vergemålsloven og stiftelser som ikke har til formål å drive næringsvirksomhet
   3) forvaltningsselskap etter lov av 12. juni 1981 nr. 52 om verdipapirfond.
   4) verdipapirforetak etter lov om verdipapirhandel
   5) foretak som begrenser sin finansieringsvirksomhet til bare å gjelde foretak hvor det har en betydelig eierinteresse, og under forutsetning av at det ikke selv tar opp eller garanterer for andre lån enn ihendehaverobligasjonslån eller lån fra kredittinstitusjon, långiver i utlandet eller firma hvor foretaket har en betydelig eierinteresse
+  6) betalingsforetak som har rett til å drive betalingstjenestevirksomhet i Norge etter reglene i kapittel 4b.
+  7) e-pengeforetak med tillatelse etter § 4c-2.
 Kongen kan i særlige tilfelle unnta også andre finansinstitusjoner eller grupper av finansinstitusjoner fra en eller flere bestemmelser i loven og kan sette vilkår for slikt unntak.
 Kongen kan bestemme at foretak som etter bestemmelsene i denne paragraf er eller blir unntatt fra visse av lovens bestemmelser, skal være undergitt tilsyn av Kredittilsynet.
-[usikker: LOV-2010-06-04-20, LOV-2011-11-18-42, LOV-2013-04-05-12]
 
 § 1-4. Rett til å drive finansieringsvirksomhet
 Finansieringsvirksomhet kan bare drives av

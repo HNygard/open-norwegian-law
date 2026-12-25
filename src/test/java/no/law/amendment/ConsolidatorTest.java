@@ -767,6 +767,18 @@ public class ConsolidatorTest {
         assertNotApplied(change(law, "! Gjeldende § 41 oppheves. Gjeldende § 42 blir § 41.", "! § 41 annet ledd skal lyde:", "Ny."), "§ 41 has no ledd 2");
     }
 
+    /** LOV-1992-04-10-42: the list of § 9-3 is split here, and its nr. 2 stands under a later ledd. */
+    @Test
+    void nextNumberThatStartsAnotherList() {
+        Unit first = new Unit("Fordringer:");
+        first.items.add(new Unit("1", "Lønn."));
+        Unit second = new Unit("Lønn forfaller hver måned.");
+        second.items.add(new Unit("2", "Feriepenger."));
+        second.items.add(new Unit("3", "Pensjon."));
+        assertNotApplied(change(law(new Chapter(null, 0), provision("§ 5", null, first, second)), "! § 5 første ledd nr. 2 skal lyde:", "2. Feriepenger for fjoråret."),
+                "§ 5 ledd 1 has no nr 2");
+    }
+
     /** Its text is somewhere else, or we could not read it. */
     @Test
     void firstLeddOfAnEmptyProvision() {
