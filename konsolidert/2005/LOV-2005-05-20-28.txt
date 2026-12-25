@@ -8,7 +8,7 @@ Endringslover: LOV-2005-12-21-131, LOV-2006-06-30-45, LOV-2007-01-26-3, LOV-2007
 
 Lov om straff (straffeloven).
 
-IKKE FULLSTENDIG: 245 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 246 endringer er ikke satt inn:
   LOV-2005-12-21-131: § 28 a sjette ledd skal lyde: (no § 28a)
   LOV-2005-12-21-131: § 29 femte ledd skal lyde: (§ 29 has no ledd 5)
   LOV-2005-12-21-131: § 33 femte ledd skal lyde: (§ 33 has no ledd 5)
@@ -41,6 +41,7 @@ IKKE FULLSTENDIG: 245 endringer er ikke satt inn:
   LOV-2009-06-19-74: I oppregningen i § 196 første ledd bokstav a føyes det til et komma etter § 194, og hakeparentesen erstattes av en oppregning av følgende bestemmelser: 223, 239, 255, 256, 259, 274, 275, 280, 283, 289, 291, 299, 312, 327, 329, 355 og 357. (not understood)
   LOV-2009-06-19-74: I § 196 annet ledd erstattes hakeparentesen med 312-314. (not understood)
   LOV-2009-06-19-74: Nye kapitler 21 til 31 plasseres i annen del, og skal lyde: (not understood)
+  LOV-2009-06-19-74: Nåværende § 401 blir § 411 som innleder tredje del og som skal lyde: (not understood)
   LOV-2010-06-25-46: § 156 første ledd annet punktum strykes. (no § 156)
   LOV-2010-06-25-46: § 272 første ledd annet punktum skal lyde: (no § 272)
   LOV-2010-06-25-46: § 274 første ledd annet punktum ny bokstav f skal lyde: (no § 274)
@@ -373,10 +374,9 @@ Strafferettslige reaksjoner, jf. §§ 29 og 30, kan bare ilegges med hjemmel i l
 
 § 15. Medvirkning
 Et straffebud rammer også den som medvirker til overtredelsen, når ikke annet er bestemt.
-I § 16 første ledd erstattes «og som foretar noe som er ment å lede direkte til utføringen» med «og som foretar noe som leder direkte mot utføringen».
 
 § 16. Forsøk
-Den som har forsett om å fullbyrde et lovbrudd som kan medføre fengsel i 1 år eller mer, og som foretar noe som er ment å lede direkte til utføringen, straffes for forsøk, når ikke annet er bestemt.
+Den som har forsett om å fullbyrde et lovbrudd som kan medføre fengsel i 1 år eller mer, og som foretar noe som leder direkte mot utføringen, straffes for forsøk, når ikke annet er bestemt.
 Den som frivillig avstår fra å fullbyrde lovbruddet eller avverger at det blir fullbyrdet, straffes likevel ikke for forsøk.
 
 § 17. Nødrett
@@ -974,7 +974,7 @@ Tredje del. Sluttbestemmelser
 
 § 101. Ikraftsetting
 Loven trer i kraft fra den tid Kongen bestemmer. Kongen kan sette forskjellige bestemmelser i loven i kraft til ulik tid.
-[usikker: LOV-2009-06-19-74]
+[usikker: LOV-2008-03-07-4, LOV-2009-06-19-74]
 
 § 102. Endringer i andre lover
 Fra den tid Kongen bestemmer, gjøres følgende endringer i annen lovgivning:
@@ -1183,12 +1183,14 @@ Hvis den domfelte etter at kriminalomsorgen har holdt innskjerpingssamtale eller
 § 59 skal lyde:
 Begår den domfelte en ny straffbar handling før utløpet av gjennomføringstiden, kan påtalemyndigheten bringe saken inn for retten med begjæring om at den subsidiære fengselsstraffen skal fullbyrdes helt eller delvis i medhold av straffeloven § 52 første ledd bokstav b.
 Dersom den domfelte er siktet for en straffbar handling som kan føre til fullbyrding av den subsidiære fengselsstraffen etter straffeloven § 52 første ledd bokstav b, kan gjennomføringen av straffen avbrytes. Når påtalemyndigheten beslutter å bringe saken inn for retten, avbrytes gjennomføringen av straffen fra det tidspunkt begjæringen er oversendt retten.
-[usikker: LOV-2005-12-21-131, LOV-2009-06-19-74]
+[usikker: LOV-2005-12-21-131, LOV-2008-03-07-4, LOV-2009-06-19-74]
 
 § 401. Ikraftsetting
+[usikker: LOV-2009-06-19-74]
 
 § 402. Endringer i andre lover
 Med virkning fra den tid hele straffeloven 20. mai 2005 nr. 28 settes i kraft, gjøres følgende endringer i annen lovgivning:
+[usikker: LOV-2009-06-19-74]
 
 Kapitel 8 a Ungdomsstraff
 

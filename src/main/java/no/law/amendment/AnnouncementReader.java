@@ -43,7 +43,11 @@ public class AnnouncementReader {
     private static final Pattern LIKE_INSTRUCTION = pattern(INSTRUCTION + "|\\blyd[ea]\\b.{0,20}:$");
     private static final Pattern STARTS_LIKE_INSTRUCTION = Pattern.compile("^(?:I\\s|§|Ny|Nå|Gjeld|No|Kap|Overskr|Endring)");
     private static final Pattern MOVE = pattern("^(?:§[^.]{1,60})?(?:nåværende|noverande|nåverende|någjeldende|någjeldande|gjeldende)"
-            + "\\s.{2,200}\\s(?:blir|vert|flytt\\w+)\\s");
+            + "\\s.{2,200}\\s(?:blir|vert|flytt\\w+)\\s"
+            + "|^I\\s+(?:ny\\w*\\s+)?(?:del|avsnitt)\\s+\\w+\\s+(?:blir|vert)\\s");
+    /** "I ny del 8 blir nåværende kapittel 15 til 17 nytt kapittel 19 til 21." */
+    private static final Pattern CHAPTER_MOVE = pattern("^(?!.*(?:«|§|\\bledd\\b|innh[oa]ld|strekpunkt|overskrift|avsnitt|\\bnr\\b))(?=.*\\b(?:blir|vert|flytt\\w+)\\b)"
+            + ".*\\bkap(?:ittel|itla)?\\b.*\\bkap(?:ittel|itla)?\\b");
     /** "1. ", "a) " in front of a line. */
     private static final Pattern NUMBERED = pattern("^\\s*(?:\\(?\\d{1,3}[.)]|[a-zæøå]\\))\\s+");
     /** "... gjøres følgende endringer:" */
@@ -80,7 +84,13 @@ public class AnnouncementReader {
     private static final Pattern CHAPTER_HEADING = Pattern.compile(
             "(?iu)kap(?:ittel|itel|[.]?)\\s+(?:[0-9]+[a-zæøå]?|[ivxlc]+)[.]?\\s+.+");
     private static final Pattern SAYS_SOMETHING = pattern("(?<!\\w)(?:gjelder|gjeld|får|kommer|kjem|skal|kan|er)(?!\\w)");
+    /** "Overskriften til kapittel IV skal lyde:" */
+    private static final Pattern HEADING_FOLLOWS = pattern("(?:overskrift|tittel).*\\blyd[ea](?:\\s+slik)?\\s*:?$");
+    /** "Etter kapittel 10 skal del 4 til 6 lyde:" */
+    private static final Pattern CHAPTERS_FOLLOW = pattern("\\b(?:kap\\w*|del|avsnitt)(?!\\w).*\\blyd[ea]\\s*:?$");
+    private static final Pattern HEADING_NUMBER = pattern("^kap\\S*\\s+(\\S+?)\\.?(?:\\s|$)");
     private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+\\b");
+    private static final Pattern NAMED_PART = Pattern.compile("^[IVXL]+\\b\\W*\\w");
     private static final Pattern ENDS_OWN_PROVISION = Pattern.compile("[IVXL]*\\.?|(?i:rettelser?)\\b.*");
 
     private static final Pattern IN_FORCE = pattern("\\b(?:tre[r]?|sett?es|tek|tar|ta)\\b.{0,60}?\\b(?:i\\s+kraft|til\\s+å\\s+gjelde?)"
@@ -163,7 +173,7 @@ public class AnnouncementReader {
         List<Block> blocks = page.blocks(AnnouncementReader::changesLaw);
         for (int i = 0; i < blocks.size(); i++) {
             int end = reader.inlineChapter(blocks, i);
-            if (end == i) reader.readBlock(blocks.get(i));
+            if (end == i) reader.readBlock(blocks.get(i), nextIsQuotedProvision(blocks, i));
             i = end;
         }
         reader.close();
@@ -278,6 +288,9 @@ public class AnnouncementReader {
         if (done.why == null) {
             out.amendments.addAll(amendments);
         } else {
+            if (CHAPTER_MOVE.matcher(done.line).find()) {
+                done.provisions.addChapters(done.line);
+            }
             done.blocks.stream().filter(b -> b.type == Block.Type.PROVISION).forEach(b -> done.provisions.add(b.provision.number()));
             out.unknown.add(new Unknown(done.part, done.lawId, done.line, done.why, done.blocks.stream()
                     .map(b -> b.type == Block.Type.PROVISION ? b.provision.toString() : b.unit.allText()).collect(Collectors.joining("\n")), done.provisions));
@@ -331,10 +344,19 @@ public class AnnouncementReader {
         return at;
     }
 
-    private void readBlock(Block block) {
+    /** After "II. Fond" in a quoted chapter. After "II" in the act comes a line that says what is changed. */
+    private static boolean nextIsQuotedProvision(List<Block> blocks, int at) {
+        int next = at + 1;
+        while (next < blocks.size() && (blocks.get(next).type == Block.Type.PART || blocks.get(next).type == Block.Type.HEADING)) {
+            next++;
+        }
+        return next < blocks.size() && blocks.get(next).type == Block.Type.PROVISION;
+    }
+
+    private void readBlock(Block block, boolean beforeProvision) {
         switch (block.type) {
             case PART:
-                readPart(block.name);
+                readPart(block.name, beforeProvision);
                 break;
             case OWN_PROVISION:
                 close();
@@ -350,7 +372,7 @@ public class AnnouncementReader {
     }
 
     /** A part ends the one before, unless it is a heading inside a chapter that is quoted. */
-    private void readPart(String name) {
+    private void readPart(String name, boolean beforeProvision) {
         if (awaitsText() && open.operations.size() == 1 && CHAPTER_HEADING.matcher(name).matches()) {
             Operation operation = open.operations.get(0);
             List<Place> place = operation.place;
@@ -362,8 +384,17 @@ public class AnnouncementReader {
                 return;
             }
         }
-        if (takesText() && !PART_NUMBER.matcher(name).find() && open.isAbout(Kind.KAPITTEL, Kind.AVSNITT)) {
+        boolean insideChapter = !PART_NUMBER.matcher(name).find() || beforeProvision && NAMED_PART.matcher(name).find();
+        if (takesText() && insideChapter
+                && (open.isAbout(Kind.KAPITTEL, Kind.AVSNITT) || open.why != null && CHAPTERS_FOLLOW.matcher(open.line).find())) {
             open.blocks.add(Block.heading(new Unit(name)));
+            return;
+        }
+        if (awaitsText() && isHeadingAskedFor(open.line, name)) {
+            open.blocks.add(Block.heading(new Unit(name)));
+            if (open.operations.stream().anyMatch(o -> hasAnotherNumber(o, name))) {
+                open.why = "the heading has another number";
+            }
             return;
         }
         close();
@@ -378,6 +409,21 @@ public class AnnouncementReader {
         if (!name.isEmpty()) {
             readLawLine(name.replaceFirst("^[IVXL]+\\.?\\s+", ""));
         }
+    }
+
+    /** "II. Ikrafttredelse" after "Kapittel II overskriften skal lyde:" may also be the next part of the act. */
+    private static boolean isHeadingAskedFor(String line, String name) {
+        Matcher part = PART_NUMBER.matcher(name);
+        return HEADING_FOLLOWS.matcher(line).find() && !name.matches("[IVXL]*\\.?")
+                && !(part.find() && pattern("kap\\S*\\s+" + part.group() + "(?!\\w)").matcher(line).find());
+    }
+
+    private static boolean hasAnotherNumber(Operation operation, String name) {
+        List<Place> place = operation.place;
+        Matcher number = HEADING_NUMBER.matcher(name);
+        return place.size() == 2 && place.get(0).kind == Kind.KAPITTEL && number.find()
+                && (!number.group(1).matches("(?i)\\d+[a-zæøå]?|[ivxlc]+[a-h]?")
+                || NumberOrder.CHAPTERS.compare(Provision.number(place.get(0).value), NewTexts.chapterNumber(name)) != 0);
     }
 
     private void readProvision(Block block) {
@@ -519,7 +565,7 @@ public class AnnouncementReader {
             if (!law.find()) {
                 return false;
             }
-            name = law.group(1).toLowerCase().replaceFirst("^i\\s+", "");
+            name = law.group(1).toLowerCase().replaceFirst("^i\\s+|^\\w*(?:overskrift|tittel)\\w*\\s+(?:til|i|på)\\s+", "");
             if (name.matches("(?:.*\\s)?(?:loven|lova)")) {
                 return false;
             }

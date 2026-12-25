@@ -8,8 +8,26 @@ Endringslover: LOV-2023-06-16-36, LOV-2023-12-20-95
 
 Lov om endringer i folketrygdloven (nye etterlatteytelser)
 
-IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
+  LOV-2023-06-16-36: § 12-18 første ledd skal lyde: (§ 12-18 has text between its ledd)
+  LOV-2023-06-16-36: § 17-9 tredje til femte ledd skal lyde: (§ 17-9 has no ledd 5)
+  LOV-2023-06-16-36: § 17-9 tredje til femte ledd skal lyde: (§ 17-9 has no ledd 5)
+  LOV-2023-06-16-36: § 17-9 tredje til femte ledd skal lyde: (§ 17-9 has no ledd 5)
+  LOV-2023-06-16-36: § 17-15 tredje ledd bokstav b skal lyde: (§ 17-15 has text between its ledd)
+  LOV-2023-06-16-36: § 17-15 fjerde til nytt sjette ledd skal lyde: (§ 17-15 has text between its ledd)
+  LOV-2023-06-16-36: § 17-15 fjerde til nytt sjette ledd skal lyde: (§ 17-15 has text between its ledd)
+  LOV-2023-06-16-36: § 17-15 fjerde til nytt sjette ledd skal lyde: (§ 17-15 has text between its ledd)
+  LOV-2023-06-16-36: § 19-2 andre ledd bokstav b skal lyde: (no § 19-2)
+  LOV-2023-06-16-36: § 19-16 første ledd første punktum skal lyde: (§ 19-16 has text between its ledd)
+  LOV-2023-06-16-36: Nr. 2 skal lyde: (§ 19-16 has text between its ledd)
+  LOV-2023-06-16-36: Nåværende nr. 2 til 4 blir nr. 3 til nytt nr. 5. (§ 19-16 has text between its ledd)
+  LOV-2023-06-16-36: Nåværende nr. 2 til 4 blir nr. 3 til nytt nr. 5. (§ 19-16 has text between its ledd)
+  LOV-2023-06-16-36: Nåværende nr. 2 til 4 blir nr. 3 til nytt nr. 5. (§ 19-16 has text between its ledd)
+  LOV-2023-06-16-36: Nr. 4 skal lyde: (§ 19-16 has text between its ledd)
   LOV-2023-06-16-36: I folketrygdlovens innledning skal kapittel 17 A overskriften lyde: (not understood)
+  LOV-2023-06-16-36: Formuleringen «I § 19-11 skal første ledd nytt sjette punktum lyde:» skal endres til: (not understood)
+  LOV-2023-06-16-36: § 19-11 første ledd nytt femte punktum skal lyde: (1 places, no text)
+  LOV-2023-06-16-36: § 19-16 åttende ledd første punktum skal lyde: (1 places, 2 texts)
   LOV-2023-12-20-95: I lov 18. desember 2020 nr. 139 om endringer i folketrygdloven del I skal § 18-3 andre ledd bokstav b lyde: (no § 18-3)
 
 Prop.13 L (2020–2021), Innst.128 L (2020–2021), Lovvedtak 39 (2020–2021). Stortingets første og andre gangs behandling hhv. 10. og 14. desember 2020. Fremmet av Arbeids- og sosialdepartementet.
@@ -28,6 +46,7 @@ Tillegget skal justeres for uføregrad. Dersom den gjenlevende har inntekt som v
 Tillegget faller bort når den gjenlevende gifter seg igjen, se § 1-5.
 Kapittel 16 oppheves.
 Kapittel 17 skal lyde:
+[usikker: LOV-2023-06-16-36]
 
 Kapittel 17. Ytelser til gjenlevende ektefelle og tidligere familiepleier
 
@@ -47,6 +66,10 @@ Bestemmelser om
 Formålet med ytelser etter dette kapitlet er å sikre inntekt for gjenlevende ektefeller og gi hjelp til selvhjelp, slik at den gjenlevende etter en omstillingsperiode etter dødsfallet kan bli i stand til å forsørge seg selv ved eget arbeid.
 Formålet er dessuten å sikre inntekt i en omstillingsperiode for enslige medlemmer som har vært familiepleiere, og som ikke kan forsørge seg selv etter at pleieforholdet er opphørt.
 
+§ 17-1 a. Forholdet til bestemmelser om internasjonal trygdekoordinering
+Ytelser til gjenlevende ektefelle og til tidligere familiepleier er ytelser til etterlatte etter trygdeforordningen. Bestemmelsene i dette kapitlet skal fravikes i den utstrekning det er nødvendig av hensyn til relevante bestemmelser i EØS-avtalens hoveddel, trygdeforordningen, gjennomføringsforordningen og bi- og multilaterale trygdeavtaler, se §§ 1-3 a og 1-3 b.
+Departementet kan i forskrift gi bestemmelser som supplerer eller legger til rette for etterlevelse av bestemmelser om ytelser til etterlatte i trygdeforordningen og gjennomføringsforordningen.
+
 § 17-2. Forutgående medlemskap
 Det er et vilkår for rett til ytelser til gjenlevende ektefelle etter dette kapitlet at den avdøde i de siste fem årene før dødsfallet
   a) var medlem i trygden eller
@@ -61,7 +84,7 @@ Vilkåret i første ledd gjelder ikke når avdøde var medlem i folketrygden ved
 
 § 17-3. Fortsatt medlemskap
 Det er et vilkår for rett til ytelser til gjenlevende ektefelle etter dette kapitlet at vedkommende er medlem i trygden.
-Den som ikke fyller vilkåret i første ledd, får likevel omstillingsstønad dersom den avdøde eller den gjenlevende har minst 20 års samlet botid, se § 3-5 åttende ledd. Dersom både den avdøde og den gjenlevende har mindre enn 20 års botid, gis det omstillingsstønad beregnet på bakgrunn av bestemmelsene i § 17-4 andre ledd andre punktum og tredje ledd slik de lød før 1. januar 2023.
+Den som ikke fyller vilkåret i første ledd, får likevel omstillingsstønad dersom den avdøde eller den gjenlevende har minst 20 års samlet botid, se § 3-5 åttende ledd. Dersom både den avdøde og den gjenlevende har mindre enn 20 års botid, gis det omstillingsstønad etter en trygdetid som svarer til den avdødes poengår, jf. § 3-10, § 3-13 første ledd og § 3-23 første ledd.
 Omstillingsstønad etter unntaksbestemmelsene i § 17-2 tredje, fjerde og sjette ledd beholdes bare så lenge den gjenlevende er medlem i trygden.
 
 § 17-4. Øvrige vilkår for ytelser
@@ -74,9 +97,9 @@ Til en fraskilt person som helt eller i det vesentlige har vært forsørget av b
 § 17-5. Omstillingsstønad
 Til en gjenlevende som fyller vilkårene for rett til ytelser etter §§ 17-2 til 17-4, kan det ytes omstillingsstønad i inntil tre år etter dødsfallet.
 Stønadsperioden kan utvides med inntil to år hvis den gjenlevende er under nødvendig og hensiktsmessig utdanning, eller har behov for tiltak for å komme i arbeid.
-Dersom den gjenlevende er født i 1962 eller tidligere, kan stønaden likevel utbetales til den gjenlevende fyller 67 år, selv om det utvider stønadsperioden etter første ledd. Det er et vilkår for rett til utvidet stønadsperiode at den gjenlevende de siste fem årene før dødsfallet ikke har hatt en gjennomsnittlig årlig arbeidsinntekt som overstiger to ganger grunnbeløpet det enkelte år. Den årlige arbeidsinntekten må i tillegg ikke ha oversteget tre ganger grunnbeløpet hvert av de siste to årene før dødsfallet.
+Dersom den gjenlevende er født i 1963 eller tidligere, kan stønaden likevel utbetales til den gjenlevende fyller 67 år, selv om det utvider stønadsperioden etter første ledd. Det er et vilkår for rett til utvidet stønadsperiode at den gjenlevende de siste fem årene før dødsfallet ikke har hatt en gjennomsnittlig årlig arbeidsinntekt som overstiger to ganger grunnbeløpet det enkelte år. Den årlige arbeidsinntekten må i tillegg ikke ha oversteget tre ganger grunnbeløpet hvert av de siste to årene før dødsfallet.
 
-§ 17-6. Omstillingsstønaden størrelse
+§ 17-6. Omstillingsstønadens størrelse
 Full årlig omstillingsstønad utgjør 2,25 ganger grunnbeløpet og gis dersom den avdøde hadde minst 40 års trygdetid etter bestemmelsene i §§ 3-5 og 3-7. Dersom trygdetiden er kortere, reduseres omstillingsstønaden forholdsmessig.
 
 § 17-7. Plikt til aktivitet med sikte på å komme i arbeid
@@ -92,21 +115,22 @@ Departementet kan gi forskrifter om kravet til aktivitet etter denne paragrafen.
 § 17-8. Sanksjoner
 Dersom den gjenlevende ikke følger opp aktivitetskravet i § 17-7, skal omstillingsstønaden stanses inntil vilkårene for å motta ytelsen igjen er oppfylt.
 Dersom den gjenlevende uten rimelig grunn sier opp sin stilling, nekter å ta imot tilbudt arbeid, unnlater å gjenoppta sitt arbeidsforhold etter endt foreldrepermisjon, nekter å delta i arbeidsmarkedstiltak eller unnlater å møte ved innkalling til arbeids- og velferdsetaten, faller omstillingsstønaden bort én måned.
-Dersom den gjenlevende har gitt uriktige opplysninger om forhold som har betydning for retten til ytelser etter dette kapitlet, og han eller hun var klar over eller burde vært klar over dette, kan vedkommende utestenges fra rett til stønad i inntil tre måneder første gang og inntil seks måneder ved gjentakelser. Det samme gjelder dersom den gjenlevende har unnlatt å gi opplysninger om betydning for retten til ytelser.
+Dersom den gjenlevende har gitt uriktige opplysninger om forhold som har betydning for retten til ytelser etter dette kapitlet, og han eller hun var klar over eller burde vært klar over dette, kan vedkommende utestenges fra rett til stønad i inntil tre måneder første gang og inntil seks måneder ved gjentakelser. Det samme gjelder dersom den gjenlevende har unnlatt å gi opplysninger av betydning for retten til ytelser.
 Departementet kan gi forskrifter om gjennomføring av sanksjoner etter paragrafen her, utestengingsperiodens varighet og opphør av ytelse ved langvarig manglende aktivitet.
 
 § 17-9. Arbeidsinntekt m.m.
-Stønaden til den gjenlevende reduseres på grunnlag av arbeidsinntekt.
+Stønaden til den gjenlevende reduseres på grunnlag av arbeidsinntekt. Som arbeidsinntekt regnes også arbeidsinntekt fra utlandet.
 Stønaden skal ikke reduseres hvis arbeidsinntekten på årsbasis er mindre enn halvparten av grunnbeløpet. Ytelsen reduseres med 45 prosent av inntekt over halvparten av grunnbeløpet.
 Likestilt med arbeidsinntekt er dagpenger etter kapittel 4, sykepenger etter kapittel 8, stønad ved barns og andre nærståendes sykdom etter kapittel 9, arbeidsavklaringspenger etter kapittel 11, uføretrygd etter kapittel 12 der uføregraden er under 100 prosent, svangerskapspenger og foreldrepenger etter kapittel 14 og pensjonsytelser etter AFP-tilskottsloven kapitlene 2 og 3.
 Departementet kan gi forskrifter om detaljer om reduksjon av stønad etter denne paragrafen, herunder innhenting og dokumentasjon av arbeidsinntekt og hvordan avkortingen skal gjennomføres når det gis omstillingsstønad samtidig med andre ytelser etter folketrygdloven.
+[usikker: LOV-2023-06-16-36]
 
 § 17-10. Stønad til barnetilsyn, tilleggsstønader, stønader til skolepenger m.m.
 Til en gjenlevende som fyller vilkårene i § 17-4, kan det gis
   a) stønad til barnetilsyn etter § 15-10,
   b) tilleggsstønader og stønad til skolepenger mv. etter § 15-11.
 Stønad til barnetilsyn etter § 15-10 eller § 15-11 første ledd bokstav d gis for barn som blir forsørget av den gjenlevende.
-For fosterbarn, se barnevernloven § 4-22, kan det ytes stønad til barnetilsyn etter § 15-10 eller § 15-11 første ledd bokstav d når den gjenlevende har forsørget barnet de siste to årene eller oppfostringen tok til før dødsfallet.
+For fosterbarn, se barnevernsloven § 9-1, kan det ytes stønad til barnetilsyn etter § 15-10 og § 15-11 første ledd bokstav d når den gjenlevende har forsørget barnet de siste to årene eller oppfostringen tok til før dødsfallet.
 
 § 17-11. Bortfall av ytelser
 Retten til ytelser etter dette kapitlet faller bort når den gjenlevende
@@ -152,8 +176,9 @@ For rett til ytelser etter dette kapitlet må
 Til en tidligere familiepleier kan det ytes tilleggsstønader og stønad til skolepenger mv. etter § 15-11 for at vedkommende kan komme i arbeid.
 Bestemmelsene i §§ 17-5, 17-6, 17-7, 17-8, 17-9, 17-11, 17-13 og 17-14 gjelder tilsvarende.
 Nytt kapittel 17 A skal lyde:
+[usikker: LOV-2023-06-16-36]
 
-Kapittel 17 A. Overgangsregler for gjenlevende som er innvilget ytelse før 1. januar 2023
+Kapittel 17 A. Overgangsregler for gjenlevende ektefelle og tidligere familiepleier som har rett til ytelse med virkning før 1. januar 2024
 
 Bestemmelser om
   - hvem kapitlet gjelder for står i § 17 A-1
@@ -163,24 +188,29 @@ Bestemmelser om
   - bortfall står i § 17 A-5
   - reduksjon av ytelse på grunn av inntekt står i § 17 A-6
   - reduksjon av ytelse under opphold i institusjon og under straffegjennomføring står i §§ 17 A-7 og 17 A-8
-§ 17 A-1. Hvem kapitlet gjelder for
-Reglene i kapitlet her gjelder for personer som før 1. januar 2023 har fått innvilget og mottar følgende ytelser:
+§ 17A-1. Hvem kapitlet gjelder for
+Reglene i kapitlet her gjelder for personer som med virkning før 1. januar 2024 har rett til følgende ytelser:
   a) pensjon etter kapittel 16 og 17,
   b) overgangsstønad etter § 17-6 første ledd bokstav a,
   c) overgangsstønad etter § 17-6 første ledd bokstav b og den gjenlevende har omsorgen for barn under 18 år eller
   d) overgangsstønad etter § 17-6 andre ledd.
 
+§ 17A-1 a. Forholdet til bestemmelser om internasjonal trygdekoordinering
+Ytelser til gjenlevende ektefelle og til tidligere familiepleier etter folketrygdloven kapitlene 16 og 17 slik de lød før 1. januar 2024, er ytelser til etterlatte etter trygdeforordningen. Bestemmelsene i dette kapitlet skal fravikes i den utstrekning det er nødvendig av hensyn til relevante bestemmelser i EØS-avtalens hoveddel, trygdeforordningen, gjennomføringsforordningen og bi- og multilaterale trygdeavtaler, se §§ 1-3 a og 1-3 b.
+Departementet kan i forskrift gi bestemmelser som supplerer eller legger til rette for etterlevelse av bestemmelser om ytelser til etterlatte i trygdeforordningen og gjennomføringsforordningen.
+
 § 17 A-2. Fortsatt medlemskap
 Det er et vilkår for rett til ytelser etter dette kapitlet at vedkommende er medlem i trygden.
 For den som ikke fyller vilkåret i første ledd, gjelder bestemmelsene i § 17-3 andre ledd tilsvarende.
-Pensjon eller overgangsstønad etter unntaksbestemmelsene i § 17-2 tredje, fjerde og sjette ledd og med tilleggspensjon etter de tidligere bestemmelser om medregning av framtidige pensjonspoeng for unge uføre i loven her slik de lød før lov 16. desember 2011 nr. 59 om endringer i folketrygdloven trådte i kraft, beholdes bare så lenge den gjenlevende er medlem i trygden.
+Pensjon eller overgangsstønad etter unntaksbestemmelsene i § 17-3 tredje, fjerde og sjette ledd slik de lød før 1. januar 2024, beholdes bare så lenge den gjenlevende er medlem i trygden. Det samme gjelder for pensjon og overgangsstønad med tilleggspensjon etter de tidligere bestemmelser om medregning av framtidige pensjonspoeng for unge uføre i loven her slik de lød før lov 16. desember 2011 nr. 59 om endringer i folketrygdloven trådte i kraft.
+Ved dødsfall som skyldes en skade eller sykdom som går inn under kapittel 13, ytes det pensjon til gjenlevende ektefelle selv om den gjenlevende ikke er medlem i trygden.
 
 § 17 A-3. Stønadsperiode
-Pensjonen eller overgangsstønaden utbetales i tre år fra 1. januar 2023. Stønadsperioden kan utvides med inntil to år hvis den gjenlevende er under nødvendig og hensiktsmessig utdanning, eller har behov for tiltak for å komme i arbeid.
-Dersom den gjenlevende er født i 1969 eller tidligere, kan pensjonen eller overgangsstønaden likevel utbetales til den gjenlevende fyller 67 år, selv om det utvider stønadsperioden etter første ledd. Det er et vilkår for rett til utvidet stønadsperiode etter leddet her at den gjenlevende de siste fem årene før 1. januar 2023 ikke har hatt en gjennomsnittlig årlig arbeidsinntekt som overstiger to ganger grunnbeløpet det enkelte år. Den årlige arbeidsinntekten må i tillegg ikke ha oversteget tre ganger grunnbeløpet hvert av de siste to årene før 1. januar 2023.
+Pensjonen eller overgangsstønaden utbetales i tre år fra 1. januar 2024. Stønadsperioden kan utvides med inntil to år hvis den gjenlevende er under nødvendig og hensiktsmessig utdanning, eller har behov for tiltak for å komme i arbeid.
+Dersom den gjenlevende er født i 1970 eller tidligere, kan pensjonen eller overgangsstønaden likevel utbetales til den gjenlevende fyller 67 år, selv om det utvider stønadsperioden etter første ledd. Det er et vilkår for rett til utvidet stønadsperiode etter leddet her at den gjenlevende de siste fem årene før 1. januar 2024 ikke har hatt en gjennomsnittlig årlig arbeidsinntekt som overstiger to ganger grunnbeløpet det enkelte år. Den årlige arbeidsinntekten må i tillegg ikke ha oversteget tre ganger grunnbeløpet hvert av de siste to årene før 1. januar 2024.
 
 § 17 A-4. Omregning av ytelsen
-Dersom den gjenlevende har rett til ytelse uten tidsbegrensning etter § 17 A-3 andre ledd, skal ytelsen fra 1. januar 2028 beregnes som en omstillingsstønad etter § 17-6. For øvrig gjelder bestemmelsene i kapitlet her.
+Dersom den gjenlevende har rett til ytelse uten tidsbegrensning etter § 17 A-3 andre ledd, skal ytelsen fra 1. januar 2029 beregnes som en omstillingsstønad etter § 17-6. For øvrig gjelder bestemmelsene i kapitlet her.
 
 § 17 A-5. Bortfall av pensjon eller overgangsstønad til gjenlevende ektefelle
 Retten til ytelser etter dette kapitlet faller bort når den gjenlevende
@@ -191,26 +221,17 @@ Retten til ytelser etter dette kapitlet faller bort når den gjenlevende
 En gjenlevende som er omfattet av unntaket fra tidsbegrensningen etter § 17 A-3 andre ledd, har rett til pensjon eller overgangsstønad dersom det nye ekteskapet blir oppløst ved skilsmisse før det er gått to år, eller ektefellen dør.
 
 § 17 A-6. Reduksjon av ytelse på grunn av inntekt
-Pensjonen eller overgangsstønaden til den gjenlevende ektefellen reduseres på grunnlag av arbeidsinntekt som den gjenlevende har eller kan forventes å få. Ved fastsetting av forventet inntekt legges det blant annet vekt på alder, evner, utdanning, yrkesbakgrunn, arbeidsmuligheter på hjemstedet, og arbeidsmuligheter på andre steder der det er rimelig at vedkommende tar arbeid. Det legges også vekt på eventuelle barns tilsynsbehov.
-En gjenlevende ektefelle som ikke har fylt 55 år, forventes å få en arbeidsinntekt på minst to ganger grunnbeløpet etter en overgangsperiode på ett år etter dødsfallet. Dette gjelder likevel ikke dersom det er en rimelig grunn til at den gjenlevende ektefellen har en lavere inntekt. Kravet til forventet arbeidsinntekt gjelder ikke dersom den gjenlevende ektefellen fyller vilkårene for rett til overgangsstønad etter § 17-6 slik paragrafen lød før 1. januar 2023.
+Pensjonen eller overgangsstønaden til den gjenlevende ektefellen reduseres på grunnlag av arbeidsinntekt som den gjenlevende har eller kan forventes å få. Ved fastsetting av forventet inntekt legges det blant annet vekt på alder, evner, utdanning, yrkesbakgrunn, arbeidsmuligheter på hjemstedet, og arbeidsmuligheter på andre steder der det er rimelig at vedkommende tar arbeid. Det legges også vekt på eventuelle barns tilsynsbehov. Som arbeidsinntekt regnes også arbeidsinntekt fra utlandet.
+En gjenlevende ektefelle som ikke har fylt 55 år, forventes å få en arbeidsinntekt på minst to ganger grunnbeløpet etter en overgangsperiode på ett år etter dødsfallet. Dette gjelder likevel ikke dersom det er en rimelig grunn til at den gjenlevende ektefellen har en lavere inntekt. Kravet til forventet arbeidsinntekt gjelder ikke dersom den gjenlevende ektefellen fyller vilkårene for rett til overgangsstønad etter § 17-6 slik paragrafen lød før 1. januar 2024.
 Pensjonen eller overgangsstønaden skal ikke reduseres hvis den faktiske eller forventede arbeidsinntekten på årsbasis er mindre enn halvparten av grunnbeløpet. Ytelsen reduseres med 40 prosent av inntekt over halvparten av grunnbeløpet.
 Likestilt med arbeidsinntekt er dagpenger etter kapittel 4, sykepenger etter kapittel 8, stønad ved barns og andre nærståendes sykdom etter kapittel 9, arbeidsavklaringspenger etter kapittel 11, uføretrygd etter kapittel 12 der uføregraden er under 100 prosent, svangerskapspenger og foreldrepenger etter kapittel 14 og pensjonsytelser etter AFP-tilskottsloven kapitlene 2 og 3.
 Departementet kan gi forskrifter om fastsetting og endring av forventet arbeidsinntekt. Det kan herunder gjøres unntak fra bestemmelsene i § 22-12.
 
-§ 17 A-7. Ytelser til gjenlevende ektefelle under opphold i institusjon
-For ytelser til gjenlevende ektefelle som har opphold i institusjon, gjelder bestemmelsene i § 17-13 tilsvarende.
+§ 17A-7. Ytelser under opphold i institusjon
+For ytelser til gjenlevende ektefelle og tidligere familiepleier som har opphold i institusjon, gjelder bestemmelsene i § 17-13 tilsvarende.
 
-§ 17 A-8. Ytelser til gjenlevende ektefelle under straffegjennomføring
-For ytelser til gjenlevende ektefelle under straffegjennomføring, gjelder bestemmelsene i § 17-14 tilsvarende.
-Innholdsfortegnelsen til kapittel 18 fjerde, femte og sjuende strekpunkt skal lyde:
-  - bortfall og reduksjon av barnepensjon ved adopsjon står i § 18-6
-  - forholdet til andre ytelser fra folketrygden står i § 18-7
-  - pensjon etter dødsfall som skyldes yrkesskade, står i § 18-10
-§ 18-3 første ledd skal lyde:
-Det er et vilkår for at et barn skal ha rett til pensjon, at det er medlem i trygden.
-§ 18-3 andre ledd bokstav b skal lyde:
-  b) den avdøde har mindre enn 20 års botid, men har minimum tre år med pensjonsgivende inntekt som overstiger grunnbeløpet, eller
-§ 18-4 skal lyde:
+§ 17A-8. Ytelser under straffegjennomføring
+For ytelser til gjenlevende ektefelle og tidligere familiepleier under straffegjennomføring, gjelder bestemmelsene i § 17-14 tilsvarende.
 
 § 18-4. Stønadsperioden
 Barnepensjon gis inntil barnet fyller 20 år.
@@ -274,6 +295,7 @@ Departementet kan gi forskrifter om pensjonsberegning etter paragrafen her. Det 
 Endringer i alderspensjon etter kapittel 19 som gir økning i pensjonen, utover endringer som følger av § 19-14, skal ikke endre gjenlevendetillegget etter paragrafen her.
 Gjenlevendetillegget skal ikke reguleres årlig etter § 20-18.
 Gjenlevendetillegget skal reduseres med økninger i alderspensjonen etter §§ 19-14 og 20-18.
+[usikker: LOV-2023-06-16-36]
 
 II
 

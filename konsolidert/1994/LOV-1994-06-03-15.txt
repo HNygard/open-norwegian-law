@@ -10,14 +10,13 @@ Lov om Enhetsregisteret.
 
 OPPHEVET ved LOV-2025-06-20-105
 
-IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2005-02-18-10: § 23 Dokumentopplysninger skal lyde: (not understood)
   LOV-2005-02-18-10: § 26 Sletting av opphørte enheter skal lyde: (not understood)
   LOV-2006-01-27-4: § 26 nytt fjerde ledd skal lyde: (an earlier change of § 26 was left out)
   LOV-2006-06-30-58: § 23 første punktum skal lyde: (an earlier change of § 23 was left out)
   LOV-2009-06-19-58: § 23 tredje punktum skal lyde: (an earlier change of § 23 was left out)
-  LOV-2023-06-16-67: § 12 skal lyde: (§ 12 wanted, § 12, 16a, 22a given)
   LOV-2023-12-20-114: § 6 første ledd bokstav b og c skal lyde: (§ 6 ledd 1 has no bokstav b)
   LOV-2023-12-20-114: § 6 første ledd bokstav b og c skal lyde: (§ 6 ledd 1 has no bokstav b)
 
@@ -116,11 +115,11 @@ Registerfører for tilknyttet register har rett og plikt til å bruke de opplysn
 
 Kapittel 4. Meldingene til Enhetsregisteret.
 
-§ 12. Frist for melding og registrering.
+§ 12. Frist for melding og registrering
 En registreringsenhet skal meldes og registreres i Enhetsregisteret senest samtidig med at enheten registreres i tilknyttet register.
-Registreringsenhet som ikke registreres i tilknyttet register har rett til å bli registrert i Enhetsregisteret.
-Departementet kan i forskrift gi regler som pålegger de registreringspliktige elektronisk innsending til registeret.
-[usikker: LOV-2023-06-16-67]
+Registreringsenhet som ikke registreres i tilknyttet register har rett til å bli registrert i Enhetsregisteret. Førstegangsmelding om registrering av utenlandsk foretak skal behandles av Enhetsregisteret innen ti virkedager etter at meldingen kom inn til registeret. Dersom fristen i annet punktum ikke kan overholdes, skal Enhetsregisteret straks underrette innsenderen om forsinkelsen og årsaken til denne.
+Departementet kan i forskrift gi regler om elektronisk innsending av meldinger til Enhetsregisteret, herunder regler som pålegger at meldinger skal sendes inn elektronisk.
+Departementet kan i forskrift gi regler om bruk av elektroniske identifikasjonsmidler i forbindelse med elektronisk signering av meldinger til Enhetsregisteret. Departementet kan i forskrift gi regler om bruk av elektroniske identifikasjonsmidler fra andre EØS-stater ved melding til Enhetsregisteret og om offentliggjøring av hvilke identifikasjonsmidler som kan benyttes.
 
 § 13. Oppfyllelse av meldingsplikten ved førstegangsmelding.
 Førstegangsregistrering i Enhetsregisteret skjer ved at enheten melder opplysninger som nevnt i §§ 5 og 6 direkte til Enhetsregisteret eller til tilknyttet register som enheten er registreringspliktig til. Sendes meldingen til tilknyttet register, skal dette straks formidle opplysninger som nevnt i § 5 annet ledd videre til Enhetsregisteret for identifikasjon og tildeling av organisasjonsnummer.
@@ -147,6 +146,10 @@ På bakgrunn av dom, kjennelse eller annen rettslig beslutning kan domstolene be
 Dersom en registreringspliktig enhet ikke er registrert eller opplysningsplikten for øvrig er forsømt, kan registerføreren pålegge enheten å gi opplysninger direkte til Enhetsregisteret innen en bestemt fastsatt frist.
 For å sikre best mulig kvalitet på opplysningene i registeret kan registerføreren også gjennomføre kontroller etter nærmere regler gitt av departementet.
 Om pålegg etter første og annet ledd ikke etterkommes, kan registreringsenheten eller den meldingspliktige ilegges løpende tvangsmulkt etter nærmere regler gitt av departementet.
+
+§ 16 a. Gebyr for registrering
+For førstegangsregistrering i Enhetsregisteret skal det betales gebyr. Det kan også kreves gebyr for andre meldinger som skal registreres. Gebyr etter første og annet punktum skal dekke kostnadene ved registrering av meldinger og en forholdsmessig andel av drifts- og vedlikeholdskostnadene til Enhetsregisteret. Departementet kan i forskrift gi nærmere regler om gebyrenes størrelse og innkrevingsform.
+Departementet kan i forskrift gjøre unntak fra første ledd første og annet punktum.
 
 Kapittel 5. Registrering og kontroll av meldinger.
 
@@ -176,6 +179,10 @@ Tilknyttet register, offentlige myndigheter og virksomheter, private virksomhete
 Papirkopier skal bekreftes å være «rett kopi», med mindre rekvirenten gir avkall på bekreftelsen. Utsendelse av elektroniske dokumenter skal skje ved hjelp av en metode for å autentisere avsender og for å sikre dokumentet mot endring, dersom rekvirenten ber om det.
 Sammenstilling av opplysninger om person kan bare gis når det gjelder personens registrerte tilknytning til næringsvirksomhet.
 Departementet gir regler om hvordan opplysningene skal gjøres tilgjengelige, og kan bestemme at det skal betales gebyr for tjenestene.
+
+§ 22 a. Utveksling og tilgjengeliggjøring av opplysninger gjennom registersammenkoblingssystemet (BRIS)
+Enhetsregisteret kan utveksle opplysninger med utenlandske foretaksregistre i samsvar med direktiv (EU) 2017/1132. Enhetsregisterets utlevering av opplysninger etter første punktum skal være gratis. Departementet kan i forskrift gi nærmere regler om utveksling av opplysninger etter første punktum og om bruk og registrering av slike opplysninger.
+Departementet kan i forskrift gi nærmere regler om at Enhetsregisteret skal gjøre bestemte opplysninger tilgjengelige for enhver gjennom registersammenkoblingssystemet, herunder hvilke opplysninger som skal gjøres tilgjengelige, om betaling av gebyr for innsyn og hvilke opplysninger som skal være gratis tilgjengelige.
 
 Kapittel 7. Forskjellige bestemmelser.
 

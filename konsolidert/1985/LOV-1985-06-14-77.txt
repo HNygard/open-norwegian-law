@@ -8,7 +8,7 @@ Endringslover: LOV-1986-06-20-37, LOV-1987-06-05-25, LOV-1987-06-12-70, LOV-1989
 
 Lov om plan- og bygningslov.
 
-IKKE FULLSTENDIG: 206 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 202 endringer er ikke satt inn:
   LOV-1986-06-20-37: § 11-1 nr. 3 skal lyde: (§ 11-1 has 2 lists)
   LOV-1986-06-20-37: § 25 første ledd nr. 1 skal lyde: (§ 25 has text between its ledd)
   LOV-1986-06-20-37: § 27-2 nr. 3 første ledd, nytt sjette og sjuende punktum skal lyde: (ledd in § 27-2 nr 3)
@@ -138,8 +138,6 @@ IKKE FULLSTENDIG: 206 endringer er ikke satt inn:
   LOV-1995-05-05-20: § 15 annet ledd annet punktum blir nytt tredje ledd. Nåværende tredje og fjerde ledd blir nye fjerde og femte ledd. Femte ledd skal lyde: (not understood)
   LOV-1995-05-05-20: Nåværende sjette punktum blir nytt syvende punktum og nytt åttende og niende punktum skal lyde: (not understood)
   LOV-1995-05-05-20: § 80 nr. 1 oppheves, nr. 2 blir (uten nummer) eneste ledd i § 80. (not understood)
-  LOV-1995-05-05-20: Ny § 98 a skal lyde: (§ 98a wanted, § 98a, 99 given)
-  LOV-1995-05-05-20: § 105 skal lyde: (§ 105 wanted, § 105, 106 given)
   LOV-1995-05-05-20: Nåværende annet ledd oppheves. Tredje ledd blir annet ledd, der første punktum skal lyde: (not understood)
   LOV-1996-04-12-22: § 111 nr. 2 skal lyde: (an earlier change of § 111 was left out)
   LOV-1996-04-12-22: § 111 nr. 3 skal lyde: (an earlier change of § 111 was left out)
@@ -173,8 +171,6 @@ IKKE FULLSTENDIG: 206 endringer er ikke satt inn:
   LOV-2003-04-25-26: § 94 nr. 3 nytt femte ledd skal lyde: (§ 94 has 2 lists)
   LOV-2003-04-25-26: § 95 nr. 1 første ledd skal lyde: (a move in § 95 was not understood)
   LOV-2003-04-25-26: § 97 nr. 1 skal lyde: (§ 97 has 3 lists)
-  LOV-2003-04-25-26: § 98 a annet ledd skal lyde: (no § 98a)
-  LOV-2003-04-25-26: § 98 a tredje ledd første punktum skal lyde: (no § 98a)
   LOV-2003-04-25-26: § 107 første ledd skal lyde: (an earlier change of § 107 was left out)
   LOV-2003-04-25-26: § 115 annet ledd siste punktum skal lyde: (an earlier change of § 115 was left out)
   LOV-2003-04-25-26: § 95 nr. 2 til 4 skal lyde: (3 places, 4 texts)
@@ -583,6 +579,7 @@ Bestemmelsene gjelder tilsvarende ved revisjon av kommuneplanens arealdel, jf. �
 
 § 33-1. Formålet med konsekvensutredning
 Formålet med en konsekvensutredning er å klargjøre virkninger av tiltak som kan ha vesentlige konsekvenser for miljø, naturressurser eller samfunn. Konsekvensutredninger skal sikre at disse virkningene blir tatt i betraktning under planleggingen av tiltaket og når det tas stilling til om, og eventuelt på hvilke vilkår, tiltaket kan gjennomføres.
+[usikker: LOV-2004-09-24-72]
 
 § 33-2. Plikt til å foreta konsekvensutredning
 Utredningsplikt etter bestemmelsene i dette kapittel foreligger for nærmere bestemte tiltak, herunder endring i eksisterende tiltak, som kan få vesentlige konsekvenser for miljø, naturressurser eller samfunn og som er avhengig av offentlig tillatelse. Utredningsplikten påligger tiltakshaver.
@@ -592,20 +589,24 @@ Kongen fastsetter i forskrift
 For tiltak som hører inn under annet ledd punkt b) kan Kongen fastsette forskrifter om hvilke opplysninger tiltakshaver må legge fram for den ansvarlige myndigheten, og om offentliggjøring av den ansvarlige myndighetens beslutning.
 Departementet kan i det enkelte tilfelle også bestemme at det skal utarbeides konsekvensutredning for mindre eller andre tiltak, dersom tiltaket kan få vesentlige konsekvenser for miljø, naturressurser eller samfunn, eller når konsekvensene vurderes som særlig usikre eller omstridte. Frist til å klage er i slike tilfeller tre uker fra det tidspunkt underretningen om vedtaket er kommet fram til tiltakshaver.
 Utredningsplikt etter dette kapittel fritar ikke fra utredningsplikt etter annen lovgivning.
+[usikker: LOV-2004-09-24-72]
 
 § 33-3. Melding med forslag til utredningsprogram
 En tiltakshaver skal tidligst mulig under forberedelsen av et tiltak sende melding med forslag til utredningsprogram for tiltaket dersom tiltaket går inn under forskriftene etter § 33-2 annet ledd punkt a). Dersom konsekvensutredning blir pålagt utarbeidet i medhold av forskriftene etter § 33-2 annet ledd punkt b) eller fjerde ledd, skal melding med forslag til utredningsprogram sendes tidligst mulig etter at ansvarlig myndighet har gitt pålegget.
 Tiltakshaveren sender meldingen til ansvarlig myndighet. Myndigheten sender meldingen til uttalelse til berørte myndigheter og interesseorganisasjoner og legger den samtidig ut til offentlig ettersyn i kommunen(e) hvor tiltaket søkes etablert. Høringsuttalelsene og andre opplysninger som fremkommer under høringen gjøres kjent for tiltakshaver.
 I tilfelle det utarbeides plan etter plan- og bygningsloven for tiltaket, bør meldingen sendes til uttalelse og legges ut til offentlig ettersyn samtidig med at oppstart i planarbeidet blir gjort kjent etter §§ 19-4 første ledd eller 20-5 første ledd eller når det gjelder private tiltakshavere kunngjort etter § 27-1 nr. 1 annet ledd.
 Kongen kan i forskrift gi nærmere regler om meldingens innhold.
+[usikker: LOV-2004-09-24-72]
 
 § 33-4. Fastsettelse av utredningsprogram
 For tiltak som skal konsekvensutredes fastsetter den ansvarlige myndighet et utredningsprogram på grunnlag av meldingen og uttalelsene til denne.
 Fastsatt utredningsprogram skal sendes tiltakshaver med kopi til dem som har avgitt uttalelse til meldingen.
+[usikker: LOV-2004-09-24-72]
 
 § 33-5. Konsekvensutredningens innhold og utforming
 På grunnlag av fastsatt utredningsprogram skal konsekvensutredningen gjøre rede for tiltaket, aktuelle alternativer, tiltakets virkninger på miljø, naturressurser og samfunn og hva som kan gjøres for å avbøte skader og ulemper som tiltaket kan medføre.
 Kongen kan i forskrift gi nærmere regler om konsekvensutredningens innhold og utforming.
+[usikker: LOV-2004-09-24-72]
 
 § 33-6. Behandlingen av konsekvensutredning
 Tiltakshaver sender konsekvensutredningen til ansvarlig myndighet. Myndigheten sender konsekvensutredningen til uttalelse til berørte myndigheter og interesseorganisasjoner, legger den samtidig ut til offentlig ettersyn i kommunen(e) hvor tiltaket søkes etablert og holder offentlig møte om den. Det kan i særlige tilfeller gjøres unntak fra plikten til å holde møte. Høringsuttalelsene og andre opplysninger som framkommer under høringen gjøres kjent for tiltakshaver.
@@ -796,6 +797,7 @@ Opprettelse av ny grunneiendom, ny anleggseiendom eller nytt jordsameie, eller o
 [usikker: LOV-1993-06-11-85]
 
 § 64. (opphevet ved lov av 23. juni 1978 nr. 70)
+[usikker: LOV-2005-05-27-30]
 
 Kap. XII. Byggetomta
 
@@ -889,10 +891,6 @@ Departementet kan gi forskrift om tekniske spesifikasjoner og om godkjennings- o
 Dersom tilsynsmyndigheten finner at det foreligger begrunnet mistanke om at det omsettes et CE-merket produkt som ikke oppfyller forutsetningen for merkingen, og produktet er tiltenkt brukt i et byggverk, skal den føre kontroll med produktet. Dersom betingelsene i første punktum er oppfylt kan tilsynsmyndigheten gi pålegg om midlertidig stans i omsetning og bruk av produktet.
 Finner tilsynsmyndigheten at et produkt ikke tilfredsstiller forutsetningene for godkjenning, kontroll eller merking, kan tilsynsmyndigheten gi pålegg om å stanse omsetningen av produktet. Det samme gjelder et produkt som selv om det er erklært å være i samsvar med kravene, kan medføre fare for liv, helse eller miljø. Tilsynsmyndigheten kan også forby bruk av og gi pålegg om å kalle tilbake slike produkter fra markedet, eller treffe andre tiltak for å sikre at produktet bringes i overensstemmelse med kravene, dersom produktet allerede er omsatt. Tilsynsmyndigheten skal gis tilgang til produkt, rom, areal eller annet område som anses nødvendig for å kunne føre tilsynet.
 Departementet kan gi forskrift om gebyr for tilsynsarbeidet med å sikre at bestemmelser og vedtak gitt i eller i medhold av denne paragrafen, blir fulgt. Gebyret er tvangsgrunnlag for utlegg.
-Overskriften i § 110 skal lyde:
-§ 110. Med bøter straffes den som forsettlig eller uaktsomt:
-Overskriften i § 111 skal lyde:
-§ 111. Med bøter straffes den som forsettlig eller uaktsomt:
 
 Kap. XIV Særlige bygninger og anlegg m.v.
 
@@ -1108,7 +1106,14 @@ Utførelsen av ethvert tiltak som går inn under § 93 skal forestås av en elle
 Reglene om ansvarsrett i § 93 b nr. 3 gjelder tilsvarende for ansvarlig utførende foretak. Foretakets representant på byggeplassen skal oppgis.
 [usikker: LOV-1993-06-11-85]
 
-§ 99. Ferdigattest
+§ 98 a. Sentral godkjenning av utøvere for ansvarsrett
+Foretak som er kvalifisert til å påta seg oppgaven som ansvarlig søker/prosjekterende etter § 93 b, ansvarlig utførende etter § 98, eller uavhengig kontrollør eller med dokumentert egenkontroll etter § 97, kan få sentral godkjenning. Personlig godkjenning kan gis i særlige tilfelle. Godkjenning foretas av godkjenningsorgan med myndighet tildelt av departementet, og registreres i et sentralt, åpent register.
+Godkjenning skal trekkes tilbake ved alvorlige eller gjentatte overtredelser av bestemmelser eller tillatelser gitt i eller i medhold av denne lov, eller dersom godkjent foretak ikke lenger innehar de nødvendige kvalifikasjoner. Tilbaketrekking kan skje for bestemte tidsrom eller inntil foretaket ved ny søknad kan dokumentere at det forhold som forårsaket tilbaketrekking er rettet og vilkårene for godkjenning for øvrig er tilstede. Når særlig formildende hensyn gjør seg gjeldende, kan tilbaketrekking av godkjenning likevel utelates. Ved mindre alvorlige overtredelser kan det gis advarsel.
+Ved lokal godkjenning av ansvarsrett skal sentral godkjenning normalt legges til grunn uten ytterligere vurdering, såfremt godkjenningen er dekkende for det aktuelle oppdraget.
+Ved lokal tildeling av ansvarsrett skal sentral godkjenning normalt legges til grunn uten ytterligere vurdering.
+Departementet kan i forskrift gi nærmere regler om krav for godkjenning og ordningens omfang og organisering.
+
+§ 99. Sluttkontroll og ferdigattest
   1) Når et arbeid som går inn under § 93 er ferdig, skal bygningsrådet la arbeidet besiktige. Finnes arbeidet utført i samsvar med tillatelsen og gjeldende bestemmelser, skal ferdigattest gis. Bygningen, innretningen eller i tilfelle vedkommende del av den, må ikke brukes før ferdigattest er gitt.
   2) Finnes det mangler av mindre vesentlig betydning, kan likevel midlertidig brukstillatelse gis, når rådet finner det ubetenkelig. Manglene skal da rettes innen en frist som settes av bygningsrådet. Bygningsrådet kan kreve at det stilles sikkerhet for at manglene blir rettet.
   3) Bygningsrådet kan også etter foretatt besiktigelse gi midlertidig brukstillatelse for del av bygning eller innretning, når rådet finner det ubetenkelig at vedkommende del tas i bruk før hele arbeidet er ferdig.
@@ -1147,10 +1152,9 @@ I tettbygde strøk skal ubebygd areal holdes i ryddig og ordentlig stand. Bygnin
 [usikker: LOV-1993-06-11-85, LOV-1995-05-05-20]
 
 § 105. Belysning og renhold m.v.
-Kommunestyret kan gi bestemmelser om belysning og renhold av gårdsrom, ganger, trapper, lys- og luftegraver og om plassering og utforming av husnummer.
-[usikker: LOV-1995-05-05-20]
+Kommunen kan gi bestemmelser om belysning og renhold av gårdsrom, ganger, trapper, lys- og luftegraver og om plassering og utforming av husnummer.
 
-§ 106. Fyringsanlegg, piper og ventilasjonsanlegg
+§ 106. Bygningstekniske installasjoner
   1) Fyringsanlegg, piper og ventilasjonsanlegg skal føres opp slik at omgivelsene ikke unødig blir utsatt for plage ved røyk, gass, støv, lukt eller larm.
   2) Er slikt anlegg som nevnt under nr. 1 etter bygningsrådets skjønn til plage for omgivelsene, plikter eieren etter pålegg av bygningsrådet å treffe de nødvendige tiltak, herunder også om nødvendig å føre pipe opp til større høyde. Når særlige forhold gjør det rimelig, kan det ved skjønn bestemmes at utgiftene til tiltak som nevnt, helt eller delvis skal bæres av eier av annen eiendom som er årsak til at pålegget er gitt.
 Har anlegget tillatelse etter forurensningsloven, gjelder reglene i forurensningsloven istedenfor bestemmelsene i første ledd.
@@ -1188,7 +1192,7 @@ Eier skal betale gebyr for kostnadene for behandling av søknad om driftstillate
 
 Kap. XVIII Straffansvar
 
-§ 110
+§ 110. Med bøter straffes den som forsettlig eller uaktsomt:
 Med bøter straffes den som forsettlig eller aktløst:
   1) Prosjekterer eller utfører et tiltak i strid med bestemmelser gitt i eller i medhold av denne lov når dette kan føre eller har ført til personskade eller vesentlig materiell skade,
   2) utfører eller lar utføre tiltak uten at det foreligger nødvendig tillatelse etter § 93, jfr. § 96, eller er i strid med vilkårene i slik tillatelse, eller tiltak i strid med bestemmelser gitt i eller i medhold av §§ 81, 85, 86a eller 86b.
@@ -1198,7 +1202,7 @@ Med bøter straffes den som forsettlig eller aktløst:
   6) utfører kontroll av et tiltak i strid med de bestemmelser som er gitt om dette i eller i medhold av denne lov.
   7) gir uriktige eller villedende opplysninger til plan- og bygningsmyndighetene eller den sentrale godkjenningsordningen.
 
-§ 111. Med bøter straffes den som forsettlig eller aktløst:
+§ 111. Med bøter straffes den som forsettlig eller uaktsomt:
   1) tross skriftlig pålegg ikke oppfyller vilkår for midlertidig dispensasjon etter § 7,
   2) tross skriftlig pålegg ikke oppfyller plikten etter § 90 til å avverge fare som truer fra skadet bygning eller annen innretning,
   4) ikke etterkommer skriftlig pålegg etter § 91 om å fjerne bygning eller rester av bygning eller innretning, eller om å rydde tomta,

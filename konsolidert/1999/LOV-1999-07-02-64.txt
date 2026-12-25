@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-21-127, LOV-2001-05-18-24, LOV-2001-06-15-93, LOV-200
 
 Lov om helsepersonell m.v. (helsepersonelloven).
 
-IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 37 endringer er ikke satt inn:
   LOV-2000-12-21-127: § 48 andre ledd bokstav c) oppheves. (a move in § 48 was not understood)
   LOV-2000-12-21-127: § 48 andre ledd skal lyde: (a move in § 48 was not understood)
   LOV-2000-12-21-127: § 77 andre ledd nr. 5 oppheves. (§ 77 has text between its ledd)
@@ -16,15 +16,14 @@ IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
   LOV-2000-12-21-127: § 42 nr. 2 andre punktum skal lyde: (§ 42 has 0 lists)
   LOV-2000-12-21-127: Nåværende bokstaver d) og e) blir bokstaver c) og d). (not understood)
   LOV-2003-08-29-87: § 42 tredje ledd skal lyde: (an earlier change of § 42 was left out)
-  LOV-2006-12-22-100: Ny overskrift til kapittel 4 skal lyde: (1 places, no text)
+  LOV-2006-12-22-100: § 48 første ledd bokstav f skal lyde: (an earlier change of § 48 was left out)
+  LOV-2006-12-22-100: § 48 første ledd ny bokstav ø skal lyde: (an earlier change of § 48 was left out)
+  LOV-2006-12-22-100: § 48 første ledd ny bokstav å skal lyde: (an earlier change of § 48 was left out)
   LOV-2007-01-26-3: Lov om endringer i tvisteloven (endringer i straffeprosessloven og andre lover). (listed as changed, but no change was read)
   LOV-2008-05-09-34: § 59 tredje og fjerde ledd skal lyde: (§ 59 has no ledd 4)
   LOV-2008-05-09-34: § 59 tredje og fjerde ledd skal lyde: (§ 59 has no ledd 4)
   LOV-2008-06-27-64: Lov om endring i lov 2. juli 1999 nr. 64 om helsepersonell m.v. (helsepersonelloven) (listed as changed, but no change was read)
-  LOV-2009-06-19-74: § 20 a annet ledd første punktum skal lyde: (no § 20a)
-  LOV-2011-06-24-30: § 20 a første ledd skal lyde: (no § 20a)
   LOV-2011-06-24-30: § 42 tredje ledd skal lyde: (an earlier change of § 42 was left out)
-  LOV-2013-06-21-82: I lov 2. juli 1999 nr. 64 om helsepersonell m.v. skal § 20 a lyde: (no § 20a)
   LOV-2014-06-20-49: I § 12, slik § 12 lyder etter endringer ved lov 20. januar 2012 nr. 6 del VIII, skal tredje ledd lyde: (not understood)
   LOV-2015-02-06-8: § 12 første ledd skal lyde: (an earlier change of § 12 was left out)
   LOV-2015-02-06-8: § 12 tredje ledd innledningen skal lyde: (an earlier change of § 12 was left out)
@@ -34,10 +33,7 @@ IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
   LOV-2015-06-19-60: § 12 fjerde ledd innledningen skal lyde: (an earlier change of § 12 was left out)
   LOV-2015-06-19-61: § 48 andre ledd bokstav c skal lyde: (an earlier change of § 48 was left out)
   LOV-2015-06-19-65: § 29 a annet ledd skal lyde: (an earlier change of § 29a was left out)
-  LOV-2015-12-11-98: § 20 a annet ledd første punktum skal lyde: (no § 20a)
-  LOV-2015-12-11-98: § 20 a femte ledd skal lyde: (no § 20a)
   LOV-2016-06-17-47: § 42 tredje ledd skal lyde: (an earlier change of § 42 was left out)
-  LOV-2016-06-17-49: I lov 2. juli 1999 nr. 64 om helsepersonell m.v. skal § 20 a lyde: (no § 20a)
   LOV-2017-06-21-90: I lov 2. juli 1999 nr. 64 om helsepersonell m.v. skal § 12 andre ledd første punktum lyde: (an earlier change of § 12 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-06-18-122: § 67 a første ledd annet punktum skal lyde: (no § 67a)
@@ -46,7 +42,6 @@ IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
   LOV-2022-05-20-29: § 67 a oppheves. (no § 67a)
   LOV-2022-05-20-29: § 65 a første ledd innledningen og bokstav a skal lyde: (several kinds of places)
   LOV-2022-12-20-115: Lov om endringar i lovgjevinga som følgje av innføring av ny kjønnsnøytral tittel på Sivilombodsmannen (listed as changed, but no change was read)
-  LOV-2023-03-03-2: § 20 a første ledd skal lyde: (no § 20a)
   LOV-2023-12-20-110: I lov 2. juli 1999 nr. 64 om helsepersonell mv. skal § 12 tredje ledd første punktum lyde: (an earlier change of § 12 was left out)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
   LOV-2025-06-20-71: § 29 b skal lyde: (no § 29b)
@@ -193,7 +188,7 @@ Departementet kan i forskrift fastsette nærmere bestemmelser om ordinering av l
 § 17. Opplysninger om forhold som kan medføre fare for pasienter eller brukere
 Helsepersonell skal av eget tiltak gi tilsynsmyndighetene informasjon om forhold som kan medføre fare for pasienters eller brukeres sikkerhet. Det skal ikke gis informasjon om taushetsbelagte opplysninger.
 
-Kapittel 4. Særskilte regler i tilknytning til autorisasjon
+Kapittel 4. Særskilte regler i tilknytning til autorisasjon, krav om politiattest m.v.
 
 § 18. Melding om helsepersonells virksomhet
 Helsepersonell med autorisasjon eller lisens i privat virksomhet skal gi melding til kommune eller regionalt helseforetak når de åpner, overtar eller trer inn i virksomhet som er omfattet av loven. Melding skal også gis ved virksomhetens opphør.
@@ -208,6 +203,14 @@ Denne bestemmelsen begrenser ikke plikten til å opplyse om bierverv som følger
 
 § 20. Plikter etter pasientskadeloven
 Den som utenfor den offentlige helse- og omsorgstjenesten yter helsehjelp som nevnt i pasientskadeloven § 1, skal melde fra og yte tilskudd til Norsk Pasientskadeerstatning etter pasientskadeloven § 8.
+
+§ 20 a. Krav om politiattest
+Den som skal yte spesialisthelsetjenester og tannhelsetjenester til barn, skal fremlegge politiattest som nevnt i politiregisterloven § 39 første ledd ved tilbud om stilling, ved inngåelse av avtale etter tannhelsetjenesteloven § 4-2 første ledd og spesialisthelsetjenesteloven § 2-1 a syvende ledd, samt ved melding om åpning, overtagelse og inntreden i privat virksomhet, jf. § 18.
+Den som skal yte spesialisthelsetjenester og tannhelsetjenester til personer med utviklingshemming skal i tilfeller som nevnt i første ledd fremlegge politiattest som viser om vedkommende er siktet, tiltalt, har vedtatt forelegg eller er dømt for brudd på overtredelse av straffeloven 1902 §§ 192, 193, 194, 195, 196, 197, 199, 200 annet ledd, 201 første ledd bokstav c, 203 eller 204 a og straffeloven 2005 §§ 291, 293, 294, 295, 296, 299, 301, 302, 303, 304, 305, 309, 310, 311, 312 og 314. Overtredelsen skal anmerkes i samsvar med politiregisterloven § 41 nr. 1.
+Plikten etter første og annet ledd omfatter ikke den som bare sporadisk yter slike tjenester og som i alminnelighet ikke vil være alene med barn eller personer med utviklingshemming.
+Politiattest som nevnt i første og annet ledd skal ikke være eldre enn tre måneder.
+Den som har vedtatt forelegg eller er dømt for overtredelser av straffeloven 1902 §§ 192, 193, 194, 195, 196, 197, 199, 200 annet ledd, 201 første ledd bokstav c, 203 eller 204 a eller straffeloven 2005 §§ 291, 293, 294, 295, 296, 299, 301, 302, 303, 304, 305, 309, 310, 311, 312 og 314, er utelukket fra å yte helse- og omsorgstjenester til barn eller personer med utviklingshemming.
+Den som yter tjenester etter helse- og omsorgstjenesteloven skal fremlegge politiattest som nevnt i helse- og omsorgstjenesteloven § 5-4.
 
 Kapittel 5. Taushetsplikt og tilgjengeliggjøring av opplysninger
 
@@ -445,7 +448,7 @@ Rett til autorisasjon etter søknad har også den som:
   c) på annen måte har godtgjort å ha den nødvendige kyndighet.
 Departementet kan i forskrift bestemme at helsepersonellgrupper som ikke omfattes av første ledd, kan gis autorisasjon etter søknad. Ved avgjørelsen skal det legges vekt på hensynet til pasientsikkerhet, innhold og formålet med utdanningen, i hvilken utstrekning yrket utøves selvstendig og hensynet til harmonisering med andre land.
 Departementet kan i forskrift fastsette tilleggskrav for autorisasjon for den enkelte helsepersonellgruppe, herunder at kravene skal gjelde for de som allerede har autorisasjon eller offentlig godkjenning ved forskriftens ikrafttredelse.
-[usikker: LOV-2000-12-21-127, LOV-2015-06-19-59, LOV-2015-06-19-61, LOV-2022-03-25-14]
+[usikker: LOV-2000-12-21-127, LOV-2006-12-22-100, LOV-2015-06-19-59, LOV-2015-06-19-61, LOV-2022-03-25-14]
 
 § 48 a. Vilkår for autorisasjon etter § 48
 Rett til autorisasjon etter søknad har den som
@@ -553,8 +556,9 @@ Departementet kan i forskrift gi nærmere bestemmelser om vilkår for å gi pål
 
 § 63. Tap av retten til å rekvirere legemidler i gruppe A og B
 Hvis legers eller tannlegers rekvirering av legemidler i gruppe A og B anses uforsvarlig, kan Statens helsetilsyn helt eller delvis kalle tilbake retten til å rekvirere slike legemidler for en bestemt tid eller for alltid. Det samme gjelder for annet helsepersonell som i forskrift fastsatt i medhold av § 11 er gitt begrenset rett til å rekvirere legemidler.
-Helsepersonell kan selv gi avkall på retten til å rekvirere legemidler som nevnt i første ledd ved skriftlig erklæring til Helsetilsynet i fylket. Et avkall er bindende i den perioden det er gitt for.
-Helsepersonell kan selv gi avkall på retten til å rekvirere legemidler som nevnt i første ledd ved skriftlig erklæring til fylkesmannen.
+Rett til å rekvirere legemidler i gruppe A og B gitt på grunnlag av tilsvarende godkjenning i et annet land, kan kalles tilbake av Statens helsetilsyn dersom godkjenningen i det andre landet mister sin gyldighet.
+Helsepersonell kan selv gi avkall på retten til å rekvirere legemidler som nevnt i første ledd ved skriftlig erklæring til fylkesmannen. Et avkall er bindende i den perioden det er gitt for.
+Hvis vilkårene for tilbakekallet fortsatt er oppfylt ved utløpet av fristen etter første ledd, kan Statens helsetilsyn treffe nytt vedtak etter første ledd.
 Når leger eller tannleger ikke selv har rett til å rekvirere legemidler i gruppe A og B, skal kommunelegen, avdelingsoverlegen eller fylkestannlegen rekvirere legemidler som er nødvendige i vedkommendes virksomhet. Disse kan også godta at et annet helsepersonell foretar rekvireringen.
 Vedtak om tilbakekall av rett til rekvirering er enkeltvedtak etter forvaltningsloven.
 

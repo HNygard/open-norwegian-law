@@ -8,7 +8,7 @@ Endringslover: LOV-2003-07-04-85, LOV-2004-07-02-69, LOV-2004-11-26-74, LOV-2005
 
 Lov om private skolar med rett til statstilskot (privatskolelova)
 
-IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 81 endringer er ikke satt inn:
   LOV-2003-07-04-85: Overskriften til nytt kapittel 8 skal lyde: (the heading is for a new chapter 8)
   LOV-2003-07-04-85: § 1-4 Verksemda til skolen skal lyde: (not understood)
   LOV-2003-07-04-85: § 2-1 Godkjenning av grunnskolar fjerde og femte ledd skal lyde: (not understood)
@@ -75,9 +75,6 @@ IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
   LOV-2023-06-09-30: § 3-4 b skal lyde: (no § 3-4b)
   LOV-2023-06-09-30: § 5-2 andre ledd bokstav d skal lyde: (an earlier change of § 5-2 was left out)
   LOV-2023-06-09-30: § 5-2 andre ledd bokstav e skal lyde: (an earlier change of § 5-2 was left out)
-  LOV-2023-06-09-30: § 3-11 skal lyde: (§ 3-11 wanted, § 3-11, 3-11a given)
-  LOV-2023-06-09-30: § 4-5 skal lyde: (§ 4-5 wanted, § 4-5, 4-6 given)
-  LOV-2023-06-09-30: § 5-5 skal lyde: (§ 5-5 wanted, § 5-5, 5-6 given)
   LOV-2023-06-09-31: § 7-2 tredje og fjerde ledd skal lyde: (an earlier change of § 7-2 was left out)
   LOV-2023-06-09-31: § 7-2 tredje og fjerde ledd skal lyde: (an earlier change of § 7-2 was left out)
   LOV-2024-06-14-34: § 5-2 andre ledd bokstav b skal lyde: (an earlier change of § 5-2 was left out)
@@ -247,9 +244,13 @@ Elevar på 1. til 7. trinn kan visast bort for enkelttimar eller resten av dagen
 Det er dagleg leiar sjølv som vedtek bortvising frå opplæringa. Om ikkje styret fastset noko anna, kan dagleg leiar gi lærarar høve til å vise bort elevar frå ei opplæringsøkt som læraren sjølv har ansvaret for. Bortvisinga kan ikkje gjelde for meir enn to klokketimar. Heimfylket gjer vedtak om at ein elev i vidaregåande skole skal visast bort for resten av skoleåret. Heimfylket kan ikkje delegere myndigheita til å gjere vedtak om at ein elev i den vidaregåande opplæringa skal visast bort for resten av skoleåret til den enkelte skolen. Norske vidaregåande skolar i utlandet gjer sjølv vedtak om bortvising.
 Avgjerd om bortvising er enkeltvedtak, og reglane i forvaltningsloven gjeld. Departementet er klageinstans.
 
-§ 3-11. Rådgiving
-Elevane har rett til nødvendig rådgiving om utdanning, yrkestilbod og yrkesval og om sosiale spørsmål. Departementet kan gi nærare forskrift.
-[usikker: LOV-2023-06-09-30]
+§ 3-11. Rådgiving om utdannings- og yrkesval
+Skolen skal sørgje for at elevar i grunnskolen og i den vidaregåande opplæringa får den rådgivinga som dei treng om utdannings- og yrkesval.
+Elevane skal få rådgiving på den skolen dei går på, og individuelt dersom dei ønskjer det.
+
+§ 3-11 a. Rådgiving om sosiale og personlege forhold
+Skolen skal sørgje for at elevar får den rådgivinga som dei treng om sosiale og personlege forhold som kan ha innverknad på korleis dei har det på skolen.
+Elevane skal få rådgiving på den skolen dei går på, og individuelt dersom dei ønskjer det.
 
 § 3-12. Fritak frå aktivitetar i opplæringa på grunn av livssyn
 Opplæringslova § 14-6 gjeld tilsvarande for elevar i skolar godkjende etter lova her. Retten til fritak frå aktivitetar m.m. gjeld likevel ikkje for elevar i skolar som er godkjende etter § 2-1 andre ledd bokstav a. Departementet er klageinstans for enkeltvedtak etter denne regelen.
@@ -294,9 +295,11 @@ Departementet gir forskrift om politiattest, og kva for straffebod som skal vere
 Undervisningspersonalet har rett til lønns- og arbeidsvilkår som i tilsvarande offentlege skolar.
 [usikker: LOV-2004-11-26-74]
 
-§ 4-5. Personale som ikkje er tilsett i undervisningsstilling og som skal hjelpe til i opplæringa
-Personale som ikkje er tilsett i undervisningstilling etter § 4-2 kan hjelpe til i opplæringa dersom dei får nødvendig rettleiing. Slik hjelp må berre skje på ei slik måte og i eit slikt omfang at eleven får forsvarleg utbytte av opplæringa. Personale som ikkje er tilsett i undervisningstilling skal ikkje ha ansvaret for opplæringa.
-[usikker: LOV-2023-06-09-30]
+§ 4-5. Bruk av anna personale enn dei som er tilsett i lærarstilling
+Anna personale enn dei som er tilsett i lærarstilling, kan hjelpe til i opplæringa, men skal ikkje ha ansvaret for opplæringa. Skolen skal sørgje for at slikt personale får nødvendig rettleiing av ein som er tilsett i lærarstilling.
+
+§ 4-6. Krav om at skolane har tilgang på vikarar
+Skolen skal sørgje for å ha tilgang på vikarar ved vanleg og venta fråvær.
 
 Kapittel 5. Styrings- og rådsorgan
 
@@ -340,10 +343,11 @@ Ved internkontroll etter denne paragrafen skal styret
 Styret skal ha eit forsvarleg system for å følgje opp resultata frå nasjonale kvalitetsvurderingar som departementet gjennomfører etter § 7-2 c. Som ein del av oppfølgingsansvaret skal det utarbeidast ein årleg rapport om tilstanden i skolen med omsyn til læringsresultat, fråfall og læringsmiljø.
 Styret skal sørgje for at skolen jamleg vurderer i kva grad organiseringa, tilrettelegginga og gjennomføringa av opplæringa medverkar til å nå dei måla som er fastsette i godkjende læreplanar etter § 2-3. Elevane skal involverast i denne vurderinga.
 
-§ 5-5. Plikt til å samarbeide med barnehagen om overgangen til skolen
-Skolen skal samarbeide med barnehagen om barna sin overgang frå barnehage til skole. Samarbeidet skal bidra til at barna får ein trygg og god overgang.
-Skoleeigaren har hovudansvaret for samarbeidet og skal utarbeide ein plan for overgangen frå barnehage til skole.
-[usikker: LOV-2023-06-09-30]
+§ 5-5. Overgangen frå barnehagen til skolen
+Skolen skal sørgje for at barna får ein trygg og god overgang frå barnehagen til skolen.
+
+§ 5-6. Overgangen frå grunnskolen til den vidaregåande opplæringa
+Dei vidaregåande skolane skal sørgje for at elevane får ein trygg og god overgang frå grunnskolen til den vidaregåande opplæringa. Grunnskolen skal samarbeide med den vidaregåande skolen om overgangen.
 
 Kapittel 5A Det beste for eleven, medverknad, skoledemokrati, foreldresamarbeid, skolereglar og plikt til å delta
 

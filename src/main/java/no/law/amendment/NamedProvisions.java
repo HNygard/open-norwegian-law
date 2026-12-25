@@ -22,6 +22,8 @@ final class NamedProvisions {
     /** "§§ 5-9" may be the §§ from 5 to 9 or the one called 5-9. */
     private static final Pattern OPEN_RANGE = Pattern.compile("§§\\s*(\\d+)-(\\d+)");
 
+    private static final Pattern CHAPTERS = Pattern.compile("\\bkap(?:ittel|itla|\\.)?\\s+(\\d+(?:\\s?[a-z](?!\\w))?)(?:\\s*(til|og|–|-)\\s*(\\d+(?:\\s?[a-z](?!\\w))?))?", FLAGS);
+
     private static final class Span {
         final String from;
         final String to;
@@ -43,6 +45,7 @@ final class NamedProvisions {
     }
 
     private final List<Span> spans = new ArrayList<>();
+    private final List<Span> chapters = new ArrayList<>();
 
     static NamedProvisions in(String text) {
         NamedProvisions out = new NamedProvisions();
@@ -84,11 +87,27 @@ final class NamedProvisions {
         spans.add(new Span(number, number));
     }
 
+    /** All the §§ of the chapters: 15-1 for "kapittel 15 til 17 blir kapittel 19 til 21". */
+    void addChapters(String text) {
+        Matcher named = CHAPTERS.matcher(text);
+        while (named.find()) {
+            String from = Provision.number(named.group(1));
+            String to = named.group(3) == null ? from : Provision.number(named.group(3));
+            chapters.add(new Span("og".equals(named.group(2)) ? to : from, to));
+            chapters.add(new Span(from, from));
+        }
+    }
+
+    boolean hasChapterOf(String number) {
+        int hyphen = number.indexOf('-');
+        return hyphen > 0 && chapters.stream().anyMatch(s -> s.contains(number.substring(0, hyphen)));
+    }
+
     boolean isEmpty() {
         return spans.isEmpty();
     }
 
     boolean contains(String number) {
-        return spans.stream().anyMatch(s -> s.contains(number));
+        return spans.stream().anyMatch(s -> s.contains(number)) || hasChapterOf(number);
     }
 }

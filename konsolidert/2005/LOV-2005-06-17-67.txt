@@ -121,9 +121,9 @@ IKKE FULLSTENDIG: 117 endringer er ikke satt inn:
   LOV-2026-12-18-84: § 4-3 første punktum skal lyde: (an earlier change of § 4-3 was left out)
   LOV-2026-12-18-84: § 4-5 første ledd skal lyde: (an earlier change of § 4-5 was left out)
   LOV-2026-12-18-84: § 5-4 første ledd tredje punktum skal lyde: (an earlier change of § 5-4 was left out)
+  LOV-2026-12-18-84: Overskrift til nytt kapittel 6a skal lyde: (the heading is for a new chapter 6a)
   LOV-2026-12-18-84: § 11-4 femte ledd skal lyde: (an earlier change of § 11-4 was left out)
   LOV-2026-12-18-84: § 11-7 tredje ledd skal lyde: (an earlier change of § 11-7 was left out)
-  LOV-2026-12-18-84: Overskrift til nytt kapittel 6a skal lyde: (1 places, no text)
   LOV-2026-12-21-98: § 10-60 femte ledd skal lyde: (an earlier change of § 10-60 was left out)
   LOV-2026-12-21-98: § 11-4 nytt syvende ledd skal lyde: (an earlier change of § 11-4 was left out)
 
@@ -300,8 +300,6 @@ Aksjeselskap, allmennaksjeselskap samt likestilt selskap og sammenslutning som u
 Innlåner som etter avtale om verdipapirlån, jf. skatteloven § 9-11, utbetaler utbyttekompensasjon som nevnt i skatteloven § 10-11 tredje ledd til kontraktsmotpart hjemmehørende i utlandet, plikter å foreta skattetrekk til dekning av inntektsskatt av slik kompensasjon.
 Skattetrekket beregnes av selskapet eller innlåner til det beløp skatten vil utgjøre etter Stortingets vedtak om skatt for det aktuelle året.
 Departementet kan i forskrift gi nærmere regler til utfylling av denne paragrafen.
-§ 5-5 tredje ledd oppheves. Nåværende fjerde til åttende ledd blir nytt tredje til syvende ledd.
-§ 5-6 første ledd bokstav d og e oppheves. Nåværende bokstav f og g blir bokstav d og e.
 
 § 5-4 b. Plikt til å foreta skattetrekk i renter og betaling for immaterielle rettigheter og visse fysiske eiendeler
 Den som betaler rente eller vederlag for bruk av eller retten til å bruke immaterielle rettigheter eller skip, fartøy, rigger mv., fly og helikopter som er skattepliktig etter skatteloven §§ 10-80 eller 10-81, skal foreta skattetrekk til dekning av inntektsskatt av slik rente eller vederlag.
@@ -310,22 +308,19 @@ Skattetrekket beregnes av den trekkpliktige til det beløp skatten vil utgjøre 
 § 5-5. Forskuddstrekkets størrelse
 Dersom arbeidsgiver ikke har fått de opplysninger som fremgår av skattekortet, og dette ikke skyldes forsømmelse eller mangel på tilbørlig aktsomhet fra arbeidsgivers side, skal forskuddstrekket gjennomføres etter det siste beregnede skattekort. Dersom arbeidsgiver ikke har tilgang til opplysninger fra det siste beregnede skattekortet, skal det foretas forskuddstrekk med 50 prosent. Det samme gjelder når det skal foretas forskuddstrekk i ytelser etter folketrygdloven kapitlene 4, 8 til 11 og 14 og i uføreytelser, stønader mv. som beskattes som lønn. Forskuddstrekk i andre trekkpliktige trygdeytelser, pensjoner, vartpenger, livrenter og lignende stønader og ytelser foretas med 30 prosent.
 Arbeidsgiver plikter å foreta forskuddstrekk med høyere beløp enn det som følger av skattekortet eller første ledd, når skattyteren reiser krav om det i god tid før trekket skal foretas.
-Forskuddstrekk etter § 5-6 første ledd bokstav d og e beregnes av selskapet eller innlåner til det beløp skatten vil utgjøre etter Stortingets vedtak om skatt for det aktuelle året.
 Forskuddstrekk etter § 5-6 første ledd bokstav f beregnes av selskapet etter samlet skattesats for alminnelig inntekt.
 Forskuddstrekk etter § 5-6 første ledd bokstav g beregnes av utbetaleren til det beløp skatten vil utgjøre etter Stortingets vedtak om skatt for det angjeldende år.
+Departementet kan i forskrift gi regler om at forskuddstrekk skal foretas etter tabell i en del av den trekkpliktige inntekten og med en bestemt prosentsats i den øvrige inntekten.
 Når det for en skattyter er skrevet ut skattekort til flere kommuner, skal arbeidsgiveren foreta forskuddstrekk etter skattekortet for den kommunen som skattyteren mener han skal svare skatt til.
 Den som er pliktig til å foreta forskuddstrekk etter bestemmelsene i dette kapitlet, men som godtgjør at det betales forskuddstrekk eller tilsvarende i utlandet av den enkelte skattyters inntekt, kan av skattekontoret bli fritatt for trekkplikten etter dette kapitlet dersom det stilles betryggende sikkerhet for trekkbeløpet.
-Den som er pliktig til å foreta forskuddstrekk etter bestemmelsene i dette kapitlet, men som godtgjør at det betales forskuddstrekk eller tilsvarende i utlandet av den enkelte skattyters inntekt, kan av skatteoppkreveren bli fritatt for trekkplikten etter dette kapitlet dersom det stilles betryggende sikkerhet for trekkbeløpet.
 
 § 5-6. Ytelser som det skal foretas forskuddstrekk i
 Med mindre annet er bestemt, skal det foretas forskuddstrekk i skattepliktig:
   a) lønn og andre ytelser som omfattes av skatteloven § 5-10, se likevel annet ledd,
   b) pensjon, livrente, understøttelse og andre ytelser som omfattes av skatteloven §§ 5-40 til 5-42,
   c) lott eller part som utbetales til aktiv deltaker i fiske- og fangstvirksomhet – herunder høvedsmann – og som er vederlag for arbeid eller bruken av redskap som deltakeren holder. Det skal også foretas forskuddstrekk i skattepliktige trygdeytelser som utbetales til erstatning for lott eller part som nevnt,
-  d) utbytte til utenlandsk aksjonær, jf. skatteloven § 10-13,
+  d) avkastning av sparedelen av en livsforsikring (kapitalforsikring) når skattyter som er personlig skattyter ber om det.
   e) pensjon, livrente, uføretrygd etter folketrygdloven kapittel 12 og uføreytelser fra andre ordninger, som omfattes av skatteloven § 5-1 første ledd, § 5-40 eller § 5-42 bokstav a, jf. skatteloven § 2-3 fjerde ledd, til personer som ikke er bosatt i riket.
-  f) avkastning av sparedelen av en livsforsikring (kapitalforsikring) når skattyter som er personlig skattyter ber om det.
-  g) pensjon, livrente, uføretrygd etter folketrygdloven kapittel 12 og uføreytelser fra andre ordninger, som omfattes av skatteloven § 5-1 første ledd, § 5-40 eller § 5-42 bokstav b, jf. skatteloven § 2-3 fjerde ledd, til personer som ikke er bosatt i riket.
 Godtgjørelse til dekning av kostnader i forbindelse med utførelse av arbeid, oppdrag eller verv er trekkpliktig selv om den ikke er skattepliktig, jf. skatteloven § 5-11 annet ledd.
 Departementet kan i forskrift begrense trekkplikten etter første og annet ledd. Departementet kan også bestemme at trekk skal foretas i andre ytelser enn nevnt i første ledd.
 

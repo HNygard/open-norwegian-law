@@ -8,7 +8,7 @@ Endringslover: LOV-1992-07-17-100, LOV-1993-01-08-20, LOV-1993-04-30-40, LOV-199
 
 Lov om ekteskap (ekteskapsloven)
 
-IKKE FULLSTENDIG: 68 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 74 endringer er ikke satt inn:
   LOV-1993-04-30-40: § 7 første ledd bokstav e skal lyde: (§ 7 has text between its ledd)
   LOV-1993-04-30-40: § 7 første ledd bokstav j første ledd skal lyde: (§ 7 has text between its ledd)
   LOV-1994-06-24-24: § 5a skal lyda: (no § 5a)
@@ -67,13 +67,19 @@ IKKE FULLSTENDIG: 68 endringer er ikke satt inn:
   LOV-2020-12-18-149: § 7 bokstav e første og annet ledd skal lyde: (an earlier change of § 7 was left out)
   LOV-2020-12-18-149: § 7 bokstav e første og annet ledd skal lyde: (an earlier change of § 7 was left out)
   LOV-2020-12-18-149: I kapittel 15 skal ny § 78 a lyde: (there is a § 78a already)
+  LOV-2020-12-18-149: Nåværende kapittel 18 blir nytt kapittel 19. (no chapter 18)
+  LOV-2020-12-18-149: Nåværende § 94 blir ny § 110. (no § 94)
+  LOV-2020-12-18-149: Nåværende § 95 blir ny § 111. (no § 95)
+  LOV-2020-12-18-149: Nåværende § 96 blir ny § 112. (no § 96)
   LOV-2020-12-18-149: Etter § 93 skal ny del V lyde: (not understood)
+  LOV-2020-12-18-149: Nåværende del V blir ny del VI. (not understood)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-06-11-63: § 7 første ledd bokstav b oppheves. (an earlier change of § 7 was left out)
   LOV-2021-06-11-63: § 16 fjerde ledd første punktum skal lyde: (an earlier change of § 16 was left out)
-  LOV-2021-06-11-63: § 18 a skal lyde: (§ 18a wanted, § 18a, 18b, 18c given)
   LOV-2023-06-16-34: § 7 første ledd bokstav h annet punktum skal lyde: (an earlier change of § 7 was left out)
   LOV-2024-06-25-57: § 7 bokstav d andre punktum skal lyde: (an earlier change of § 7 was left out)
+  LOV-2024-06-25-57: I lov 11. juni 2021 nr. 63 om endringer i ekteskapsloven (ekteskap inngått med mindreårig, etter utenlandsk rett mv.) del I skal ekteskapsloven § 18 b lyde: (it changes LOV-2021-06-11-63, which changed the same §)
+  LOV-2024-06-25-57: § 18 c andre ledd tredje punktum skal lyde: (it changes LOV-2021-06-11-63, which changed the same §)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
   LOV-2025-06-20-40: § 30 d tredje ledd skal lyde: (an earlier change of § 30d was left out)
   LOV-2025-06-20-40: § 30 d femte ledd tredje punktum skal lyde: (an earlier change of § 30d was left out)
@@ -214,14 +220,23 @@ Kongen gir regler om registrering og melding av vigsler.
 § 18
 Slektskap eller andre forhold som fører til ugildhet etter forvaltningsloven § 6, er ikke til hinder for at vigsleren foretar vigsel.
 
-§ 18 a. Anerkjennelse av ekteskap inngått i utlandet
-Et ekteskap som er inngått i utlandet, anerkjennes her i riket dersom ekteskapet er gyldig inngått i vigselslandet. En regulert samlivsform i utlandet som i hovedsak har samme rettsvirkninger som ekteskap i inngåelseslandet, anerkjennes som et ekteskap her i landet, når begge parter skriftlig har samtykket til dette. Departementet kan ved forskrift gi nærmere regler om i hvilke tilfeller en regulert samlivsform i utlandet vurderes å ha samme rettsvirkninger som ekteskap i inngåelseslandet. Et ekteskap anerkjennes likevel ikke dersom dette åpenbart ville virke støtende på norsk rettsorden (ordre public).
-Et ekteskap som er inngått i utlandet, anerkjennes ikke her i riket dersom minst en av partene var norsk statsborger eller fast bosatt her i riket på vigselstidspunktet, og:
-  a) ekteskapet er inngått uten at begge parter var til stede under vigselen,
+§ 18 a. Anerkjennelse av ekteskap inngått etter utenlandsk rett
+Et ekteskap som er inngått etter utenlandsk rett, anerkjennes her i riket dersom ekteskapet er gyldig inngått i vigselslandet. En regulert samlivsform etter utenlandsk rett som i hovedsak har samme rettsvirkninger som ekteskap i inngåelseslandet, anerkjennes som et ekteskap her i landet, når begge parter skriftlig har samtykket til dette. Departementet kan ved forskrift gi nærmere regler om i hvilke tilfeller en regulert samlivsform etter utenlandsk rett vurderes å ha samme rettsvirkninger som ekteskap i inngåelseslandet.
+Et ekteskap anerkjennes likevel ikke dersom dette åpenbart ville virke støtende på norsk rettsorden (ordre public).
+[usikker: LOV-2015-09-18-92, LOV-2016-06-17-27]
+
+§ 18 b. Anerkjennelse av visse ekteskap for parter med tilknytning til Norge på vigselstidspunktet
+Et ekteskap som er gyldig inngått etter utenlandsk rett, anerkjennes ikke her i riket dersom minst en av partene var norsk statsborger eller fast bosatt her i riket på vigselstidspunktet, og
+  a) ekteskapet ble inngått uten at begge parter var til stede under vigselen,
   b) en av partene var under 18 år, eller
   c) en av partene allerede var gift.
-Departementet kan likevel etter begjæring fra begge parter anerkjenne ekteskapet dersom sterke grunner taler for det.
-[usikker: LOV-2015-09-18-92, LOV-2016-06-17-27, LOV-2021-06-11-63]
+Statsforvalteren kan likevel anerkjenne ekteskapet dersom sterke grunner taler for det. En part som ønsker ekteskapet anerkjent, må fremsette en begjæring til statsforvalteren om dette. Departementet fastsetter hvilke statsforvaltere som skal behandle slike begjæringer. Departementet kan i forskrift gi nærmere regler om statsforvalterens oppgaver, saksbehandling, samhandling med andre organer og taushetsplikt.
+[usikker: LOV-2024-06-25-57]
+
+§ 18 c. Anerkjennelse av visse ekteskap for parter uten tilknytning til Norge på vigselstidspunktet
+Et ekteskap som er gyldig inngått etter utenlandsk rett mellom parter som verken var norske statsborgere eller fast bosatt her i riket på vigselstidspunktet, anerkjennes ikke her i riket dersom den ene eller begge av partene på dette tidspunktet var under 18 år.
+Statsforvalteren kan likevel anerkjenne ekteskapet dersom partene er over 18 år, var over 16 år på vigselstidspunktet og den som var mindreårig på vigselstidspunktet, ønsker ekteskapet anerkjent. Statsforvalteren kan også anerkjenne ekteskapet dersom sterke grunner taler for det. § 18 b andre ledd andre til fjerde punktum gjelder tilsvarende.
+[usikker: LOV-2024-06-25-57]
 
 Kapittel 4 Oppløsning av ekteskap. Separasjon
 
@@ -671,6 +686,7 @@ Kapittel 19 Ikrafttredelse. Overgangsbestemmelser. Endringer i andre lover
   1) Loven trer i kraft fra den tid Kongen bestemmer.
   2) Reglene om ektefellers rettigheter ved separasjon og skilsmisse og om deling gjelder ikke der forhold som nevnt i § 60 inntreffer før loven trer i kraft. Reglene i §§ 79 til 85 gjelder likevel i saker om fastsettelse av bidrag eller om endring eller opphevelse av bidrag når avgjørelsen treffes etter ikrafttredelsestidspunktet. Reglene om oppgjøret ved den ene ektefellens død gjelder ikke der forhold som nevnt i § 78 inntreffer før loven trer i kraft.
   3) Reglene om rett til ektefellepensjon gjelder ikke der pensjonstilfellet inntreffer før loven trer i kraft.
+[usikker: LOV-2020-12-18-149]
 
 § 111. Overgangsregler for registrert partnerskap
 Et registrert partnerskap har med de unntak som følger av denne bestemmelsen, samme rettsvirkninger som et ekteskap.
@@ -678,7 +694,7 @@ Bestemmelser i norsk lovgivning som omhandler ekteskap og ektefeller, gjelder ti
 En sak om oppløsning av registrert partnerskap som er inngått her i landet, kan alltid reises for norsk domstol.
 Et partnerskap som er inngått i utlandet, anerkjennes her i riket dersom partnerskapet er gyldig inngått i inngåelseslandet. Et partnerskap anerkjennes likevel ikke dersom dette åpenbart ville virke støtende på norsk rettsorden (ordre public). § 18 a annet ledd gjelder tilsvarende.
 Et partnerskap som er registrert her i landet og ikke oppløst, vil etter samtykke fra begge partnerne gjelde som et ekteskap. Partnerne skal i så fall fremsette en begjæring overfor folkeregistermyndigheten om at partnerskapet skal gjelde som ekteskap. Folkeregistermyndigheten skal på grunnlag av begjæringen registrere partnerne som gift, og gi partnerne en datert bekreftelse.
-[usikker: LOV-2017-06-16-48]
+[usikker: LOV-2017-06-16-48, LOV-2020-12-18-149]
 
 § 112. Endringer i andre lover
 Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover:
@@ -812,3 +828,4 @@ Lov 8. juni 1984 nr. 59 om fordringshavernes dekningsrett endres slik:
 § 5-2 fjerde ledd siste punktum oppheves.
 I lov 16. juni 1989 nr. 69 om forsikringsavtaler skal § 15-1 andre ledd siste punktum lyde:
 En forsikringssum som tilfaller ektefellen, regnes ikke til de midler som skal deles likt etter ekteskapsloven § 77, jf § 58, hvis ikke gjenlevende ektefelle overtar boet uskiftet i samsvar med arveloven kapittel III.
+[usikker: LOV-2020-12-18-149]

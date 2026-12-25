@@ -8,11 +8,9 @@ Endringslover: LOV-2018-06-22-85, LOV-2019-06-21-61, LOV-2021-06-11-81, LOV-2021
 
 Lov om høyere yrkesfaglig utdanning (fagskoleloven)
 
-IKKE FULLSTENDIG: 4 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
   LOV-2018-06-22-85: Lov om endringar i opplæringslova mv. (forbod mot bruk av ansiktsdekkjande plagg i barnehagar og undervisningssituasjonar) (listed as changed, but no change was read)
-  LOV-2021-06-11-81: Ny § 4 a skal lyde: (§ 4a wanted, § 4a, 5 given)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
-  LOV-2024-05-31-26: § 4 a første ledd tredje punktum skal lyde: (no § 4a)
 
 Prop.47 L (2017–2018), Innst.289 L (2017–2018), Lovvedtak 56 (2017–2018). Stortingets første og andre gangs behandling hhv. 24. og 28. mai 2018. Fremmet av Kunnskapsdepartementet.
 Følgende lov oppheves:
@@ -38,6 +36,10 @@ Fagskoleutdanning er høyere yrkesfaglig utdanning som ligger på nivå over vid
 Fagskoleutdanning skal være praksisnær og imøtekomme behovet for kvalifisert arbeidskraft i samfunnet.
 Fagskoleutdanning skal bygge på kunnskap og erfaring fra ett eller flere yrkesfelt og være i samsvar med relevante pedagogiske, etiske, kunstfaglige og vitenskapelige prinsipper.
 
+§ 4 a. Krav til fagskoleutdanningens innhold og omfang
+Fagskoleutdanning skal ha et innhold og omfang som tilsvarer inntil to års utdanning på fulltid. Departementet kan, etter søknad fra styret for fagskolen, vedta at det kan gis fagskoleutdanning som i innhold og omfang tilsvarer inntil tre års utdanning på fulltid. Departementet kan gi forskrift om vilkår for å opprette utdanning som i innhold og omfang tilsvarer mellom to og tre års utdanning på fulltid.
+For å få akkreditert utdanninger på mindre enn et halvt års omfang må fagskolen fra før tilby minst én akkreditert fagskoleutdanning på 60 studiepoeng eller mer som det er uteksaminert kandidater fra i minst to år.
+
 § 4 b. NOKUTs myndighet, formål og faglig uavhengige oppgaver
 Formålet med virksomheten til Nasjonalt organ for kvalitet i utdanningen (NOKUT) etter denne loven er å bidra til at samfunnet kan ha tillit til kvaliteten i norsk høyere yrkesfaglig utdanning. I tillegg skal virksomheten stimulere til kvalitetsutvikling som sikrer fagskoleutdanning av høy kvalitet.
 NOKUTs styre er regulert i universitets- og høyskoleloven § 16-4.
@@ -57,7 +59,6 @@ Departementet gir forskrift om
   b) vilkår for akkreditering av fagområde
   c) vilkår for institusjonsakkreditering
   d) krav til kvalitetssikringssystemer og kvalitetsarbeid.
-[usikker: LOV-2021-06-11-81]
 
 § 5 a. Tilsynsmyndighet og fagskolenes ansvar ved tilsyn
 NOKUT skal føre tilsyn med fagskolers kvalitetsarbeid og med at fagskoler oppfyller vilkårene for akkreditering.
