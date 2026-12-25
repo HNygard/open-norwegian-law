@@ -80,6 +80,9 @@ public class AnnouncementReader {
     private static final Pattern CHAPTER_HEADING = Pattern.compile(
             "(?iu)kap(?:ittel|itel|[.]?)\\s+(?:[0-9]+[a-zæøå]?|[ivxlc]+)[.]?\\s+.+");
     private static final Pattern SAYS_SOMETHING = pattern("(?<!\\w)(?:gjelder|gjeld|får|kommer|kjem|skal|kan|er)(?!\\w)");
+    /** "Overskriften til kapittel IV skal lyde:" */
+    private static final Pattern HEADING_FOLLOWS = pattern("(?:overskrift|tittel).*\\blyd[ea](?:\\s+slik)?\\s*:?$");
+    private static final Pattern HEADING_NUMBER = pattern("^kap\\S*\\s+(\\S+?)\\.?(?:\\s|$)");
     private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+\\b");
     private static final Pattern NAMED_PART = Pattern.compile("^[IVXL]+\\b\\W*\\w");
     private static final Pattern ENDS_OWN_PROVISION = Pattern.compile("[IVXL]*\\.?|(?i:rettelser?)\\b.*");
@@ -377,6 +380,13 @@ public class AnnouncementReader {
             open.blocks.add(Block.heading(new Unit(name)));
             return;
         }
+        if (awaitsText() && isHeadingAskedFor(open.line, name)) {
+            open.blocks.add(Block.heading(new Unit(name)));
+            if (open.operations.stream().anyMatch(o -> hasAnotherNumber(o, name))) {
+                open.why = "the heading has another number";
+            }
+            return;
+        }
         close();
         part = name.isEmpty() ? part : name;
         lastNamed = new NamedProvisions();
@@ -389,6 +399,21 @@ public class AnnouncementReader {
         if (!name.isEmpty()) {
             readLawLine(name.replaceFirst("^[IVXL]+\\.?\\s+", ""));
         }
+    }
+
+    /** "II. Ikrafttredelse" after "Kapittel II overskriften skal lyde:" may also be the next part of the act. */
+    private static boolean isHeadingAskedFor(String line, String name) {
+        Matcher part = PART_NUMBER.matcher(name);
+        return HEADING_FOLLOWS.matcher(line).find() && !name.matches("[IVXL]*\\.?")
+                && !(part.find() && pattern("kap\\S*\\s+" + part.group() + "(?!\\w)").matcher(line).find());
+    }
+
+    private static boolean hasAnotherNumber(Operation operation, String name) {
+        List<Place> place = operation.place;
+        Matcher number = HEADING_NUMBER.matcher(name);
+        return place.size() == 2 && place.get(0).kind == Kind.KAPITTEL && number.find()
+                && (!number.group(1).matches("(?i)\\d+[a-zæøå]?|[ivxlc]+[a-h]?")
+                || NumberOrder.CHAPTERS.compare(Provision.number(place.get(0).value), NewTexts.chapterNumber(name)) != 0);
     }
 
     private void readProvision(Block block) {
