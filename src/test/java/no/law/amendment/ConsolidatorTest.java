@@ -406,6 +406,53 @@ public class ConsolidatorTest {
                 "! Nåværende første til tredje ledd blir annet til fjerde ledd."), why, why, why, why, why);
     }
 
+    /** LOV-2000-01-14-5, § 2-5 "første ledd første punktum og andre ledd skal lyde:" has one paragraph for each ledd. */
+    @Test
+    void oneParagraphForEachLedd() {
+        assertLedd(change(threeLedd(), "! § 5 første ledd annet og tredje punktum og annet ledd skal lyde:", "Ny to. Ny tre.", "Nytt ledd."),
+                "§ 5", "En. Ny to. Ny tre.", "Nytt ledd.", "Tredje.");
+        assertLedd(change(withList(), "! § 5 første ledd bokstav b og nytt tredje ledd skal lyde:", "b) ny be", "Nytt ledd."),
+                "§ 5", withList().provision("5").ledd.get(0).allText().replace("b) be", "b) ny be"), "Andre.", "Nytt ledd.");
+        assertWhy("2 places, 1 texts", "! § 5 første ledd første punktum og annet ledd skal lyde:", "Bare en.");
+        assertWhy("1 places, 2 sentences", "! § 5 første ledd nytt fjerde punktum og nytt fjerde ledd skal lyde:", "Tre. Fire.", "Nytt ledd.");
+        assertWhy("2 places, 1 sentences", "! § 5 første ledd annet og tredje punktum og annet ledd skal lyde:", "Bare en.", "Nytt ledd.");
+    }
+
+    /** LOV-2000-06-16-41: the § comes last in the line, and the line before is about another §. */
+    @Test
+    void headingAndLeddOfAProvision() {
+        Consolidated result = change(threeLedd(), "! Overskriften og første ledd første punktum i § 5 skal lyde:", "! § 5. Oppgaver", "Ny en.");
+        assertEquals("Oppgaver", result.law.provision("5").title);
+        assertLedd(result, "§ 5", "Ny en. To. Tre.", "Andre.", "Tredje.");
+        assertWhy("not understood", "! § 5 første ledd og overskriften skal lyde:", "Ny en.", "Oppgaver");
+    }
+
+    /** LOV-1999-01-15-2, aksjeloven § 7-2: the ledd that should move in were left out, and the heading got lost. */
+    @Test
+    void headingOfARepealedProvision() {
+        assertNotApplied(change(threeLedd(), "! § 5 oppheves.", "! § 5 overskriften skal lyde:", "Ny."), "§ 5 is repealed by the same act");
+    }
+
+    /** LOV-2009-06-05-32, § 3-16: bokstav a was read as the place of the sentence, or the other way round, and one of them got lost. */
+    @Test
+    void sentenceAndItemBesideEachOther() {
+        assertWhy("not understood", "! § 5 første ledd første punktum og bokstav a skal lyde:", "Nytt er:", "a) ny ah");
+        assertWhy("not understood", "! § 5 første ledd bokstav a og annet punktum skal lyde:", "a) ny. To.");
+    }
+
+    /** LOV-2022-05-20-29, § 65 a "første ledd innledningen og bokstav a skal lyde:" */
+    @Test
+    void introductionAndItems() {
+        assertLedd(change(withList(), "! § 5 første ledd innledningen og bokstav a og c skal lyde:", "Nytt er:", "a) ny ah", "c) ny se"),
+                "§ 5", "Nytt er:\na) ny ah\nb) be\nc) ny se", "Andre.");
+        assertWhy("a, c wanted, a, b given", "! § 5 første ledd innledningen og bokstav a og c skal lyde:", "Nytt er:", "a) ny ah", "b) ny be");
+        assertWhy("no introduction with a list", "! § 5 første ledd innledningen og bokstav a skal lyde:", "Nytt er: a) ny ah");
+    }
+
+    private static void assertWhy(String why, String... lines) {
+        assertEquals(why, Pages.changes(lines).unknown.get(0).why);
+    }
+
     /** LOV-2026-06-12-28, straffeloven § 68: our ledd are one ahead of the act's, and the text is like another ledd than the two. */
     @Test
     void textForAMovedLeddThatIsLikeAnother() {

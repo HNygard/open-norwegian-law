@@ -8,7 +8,7 @@ Endringslover: LOV-2006-06-30-45, LOV-2006-12-01-65, LOV-2007-01-26-3, LOV-2007-
 
 Lov om mekling og rettergang i sivile tvister (tvisteloven).
 
-IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
   LOV-2006-06-30-45: Lov om endringer i psykisk helsevernloven og pasientrettighetsloven m.v. (listed as changed, but no change was read)
   LOV-2006-12-01-65: Lov om endringer i barnevernloven og sosialtjenesteloven mv. (saksbehandlingsregler for fylkesnemndene for barnevern og sosiale saker mv.). (listed as changed, but no change was read)
   LOV-2007-01-26-3: § 37-3 skal lyde: (1 places, no text)
@@ -25,7 +25,6 @@ IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
   LOV-2016-04-22-4: § 2-1 første ledd bokstav b skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2019-06-21-55: § 1-4 a første ledd bokstav c skal lyde: (§ 1-4a ledd 1 has no bokstav c)
   LOV-2019-06-21-55: § 1-4 a tredje ledd skal lyde: (§ 1-4a has no ledd 3)
-  LOV-2020-04-17-26: § 10-1 annet ledd innledningen og bokstav a og b skal lyde: (several kinds of places)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-06-18-97: § 1-4 a annet ledd skal lyde: (an earlier change of § 1-4a was left out)
   LOV-2023-05-11-13: § 2-1 første ledd bokstav b skal lyde: (an earlier change of § 2-1 was left out)
@@ -637,8 +636,8 @@ Kapittel 10. Småkravprosess
 § 10-1. Hovedregel og virkeområde
 Småkravprosessen er den ordinære behandlingsmåten for små krav i saker for tingretten, med særlig vekt på at behandlingen er tilpasset betydningen av tvisten.
 Ved småkravprosess behandles
-  a) alle saker hvor tvistesummen er under kr 125 000,
-  b) saker med tvistesum på kr 125 000 eller mer dersom partene samtykker i behandling etter småkravprosess, og retten beslutter dette, og
+  a) alle saker hvor tvistesummen er under kr 250 000,
+  b) saker med tvistesum på kr 250 000 eller mer dersom partene samtykker i behandling etter småkravprosess, og retten beslutter dette, og
   c) saker som ikke gjelder formuesverdier dersom retten finner at småkravprosessen vil være forsvarlig og hensiktsmessig, og ikke begge parter motsetter seg slik behandling.
 Ved småkravprosess behandles likevel ikke
   a) gruppesøksmål etter kapittel 35,
@@ -646,7 +645,6 @@ Ved småkravprosess behandles likevel ikke
   c) søksmål om rettsforhold hvor partenes rådighet er begrenset, jf. § 11-4, eller
   d) saker etter annet ledd bokstav a hvor saken for en part har vesentlig betydning ut over den konkrete tvist, eller hensynet til forsvarlig behandling nødvendiggjør behandling ved allmennprosess.
 Tvist om en sak skal behandles ved småkravprosess, avgjøres ved kjennelse. Treffes det uten saksøkerens samtykke avgjørelse etter tredje ledd bokstav d om at saken ikke skal behandles ved småkravprosess, kan saksøkeren frafalle saken uten å oppgi kravet og uten ansvar for motpartens sakskostnader.
-[usikker: LOV-2020-04-17-26]
 
 § 10-2. Saksforberedelsen
 §§ 9-2, 9-3 og 9-6 til 9-8 gjelder tilsvarende.

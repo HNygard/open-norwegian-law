@@ -8,10 +8,14 @@ Endringslover: LOV-1998-06-26-46, LOV-1999-01-15-2, LOV-1999-03-26-14, LOV-1999-
 
 Lov om allmennaksjeselskaper (allmennaksjeloven).
 
-IKKE FULLSTENDIG: 91 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 95 endringer er ikke satt inn:
+  LOV-1999-01-15-2: § 7-3 annet og fjerde ledd oppheves. (another change of § 7-3 was left out)
+  LOV-1999-01-15-2: § 7-3 annet og fjerde ledd oppheves. (another change of § 7-3 was left out)
+  LOV-1999-01-15-2: Nåværende første og tredje ledd blir nye første og annet ledd i § 7-2. Paragrafoverskriften til ny § 7-2 skal lyde: (moves to another place)
+  LOV-1999-01-15-2: Nåværende første og tredje ledd blir nye første og annet ledd i § 7-2. Paragrafoverskriften til ny § 7-2 skal lyde: (moves to another place)
+  LOV-1999-01-15-2: Nåværende første og tredje ledd blir nye første og annet ledd i § 7-2. Paragrafoverskriften til ny § 7-2 skal lyde: (§ 7-2 is repealed by the same act)
   LOV-1999-01-15-2: Nåværende § 7-4 blir ny § 7-3. (there is a § 7-3 already)
   LOV-1999-01-15-2: Nåværende § 7-8 blir ny § 7-4. (there is a § 7-4 already)
-  LOV-1999-01-15-2: Nåværende første og tredje ledd blir nye første og annet ledd i § 7-2. Paragrafoverskriften til ny § 7-2 skal lyde: (not understood)
   LOV-1999-07-02-59: § 15-1 første ledd annet punktum skal lyde: (a move in § 15-1 was not understood)
   LOV-1999-07-02-59: Nåværende tredje ledd blir nytt annet ledd annet punktum og skal lyde: (not understood)
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
@@ -967,7 +971,9 @@ Generalforsamlingen skal velge en eller flere revisorer, og kan velge en eller f
 
 § 7-3. Tilbaketreden og annet opphør
 (1) Revisor tjenestegjør inntil en annen revisor er valgt.
+(2) Revisor har rett til å tre tilbake selv om tjenestetiden ikke er ute når det foreligger særlige grunner for dette. Styret skal i så fall gis rimelig forhåndsvarsel.
 (3) Opphører revisors oppdrag før utløpet av tjenestetiden, skal styret uten opphold sørge for valg av ny revisor. Det samme gjelder dersom revisor ikke lenger fyller vilkårene for å kunne velges til revisor i selskapet.
+(4) Har selskapet en revisor som er registrert revisor, plikter selskapet likevel ikke å velge ny revisor for å oppfylle kravet i § 7-2 annet ledd.
 [usikker: LOV-1999-01-15-2]
 
 § 7-4. Nyvalg av revisor

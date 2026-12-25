@@ -5,7 +5,9 @@ import no.law.amendment.Token.Type;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.EnumSet;
 import java.util.List;
+import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
@@ -49,6 +51,7 @@ final class TargetReader {
     private boolean inNewChapter = false;
     /** An "og" or a comma since the last level. */
     private boolean joined = false;
+    private boolean joinedByAnd;
 
     private TargetReader(List<Token> tokens, List<Place> context) {
         this.tokens = tokens;
@@ -60,9 +63,32 @@ final class TargetReader {
      * @param context the place of the line before, for "Nytt annet ledd skal lyde:"
      */
     static List<Target> read(List<Token> tokens, List<Place> context) {
-        TargetReader reader = new TargetReader(tokens, context);
+        TargetReader reader = new TargetReader(provisionFirst(tokens), context);
         reader.readAll();
         return reader.targets();
+    }
+
+    /** "første ledd i § 5" as "§ 5 første ledd". */
+    private static List<Token> provisionFirst(List<Token> tokens) {
+        int at = 0;
+        while (at < tokens.size() && !valuedOuter(tokens.get(at).type)) {
+            at++;
+        }
+        int from = at > 0 && at < tokens.size() && tokens.get(at - 1).type == Type.NEW ? at - 1 : at;
+        boolean isLast = at + 2 == tokens.size() && tokens.get(at).text.equals("§") && Token.is(tokens, at + 1, Type.NUMBER)
+                && from > 0 && tokens.get(from - 1).text.equals("i");
+        if (!isLast || tokens.stream().noneMatch(t -> INSIDE.contains(t.type))) {
+            return tokens;
+        }
+        List<Token> out = new ArrayList<>(tokens.subList(from, tokens.size()));
+        out.addAll(tokens.subList(0, from - 1));
+        return out;
+    }
+
+    private static final Set<Type> INSIDE = EnumSet.of(Type.LEDD, Type.PUNKTUM, Type.STREKPUNKT, Type.BOKSTAV, Type.NR);
+
+    private static boolean valuedOuter(Type type) {
+        return type == Type.PARAGRAF || type == Type.KAPITTEL || type == Type.AVSNITT;
     }
 
     private boolean next(int ahead, Type type) {
@@ -95,6 +121,7 @@ final class TargetReader {
                 at++;
             } else if (token.type == Type.AND) {
                 joined = true;
+                joinedByAnd = token.text.equals("og");
                 at++;
             } else if (token.type == Type.TIL && leaf != null) {
                 at++;
@@ -345,11 +372,15 @@ final class TargetReader {
                 }
             }
         } else if (level != null) {
+            if (joinedByAnd && !level.isOuter()) { // "bokstav a og annet punktum": no place inside bokstav a
+                throw new NotUnderstood("several kinds of places");
+            }
             goInside();
         }
         level = kind;
         values = newValues;
         joined = false;
+        joinedByAnd = false;
     }
 
     private void goInside() {
