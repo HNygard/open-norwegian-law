@@ -32,6 +32,10 @@ import java.util.stream.Stream;
  */
 public class Consolidator {
     private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+");
+    /** "I § 5 fjernes ordet «x»": and nothing about a ledd that comes or goes. */
+    private static final Pattern ONLY_WORDS = Pattern.compile("(?iu)^(?!.*[«\"“][^»\"”]*[.!?])(?!.*\\b(?:lyd[ea]|oppheves|opphevast|blir|vert|nye?|nytt|flytt\\w*|utgår|går|stryk\\w*|sløyf\\w*|slett\\w*|(?:ledd|punktum|bokstav\\s+\\w|nr\\.?\\s+\\d+)\\s+(?:fjern\\w*|tas)|fjern(?:es|ast)\\s+[^«\"“]*\\b(?:ledd|punktum|bokstav|nr)|(?:til)?føy\\w*|punktum(?!met| i)\\s+etter)\\b)"
+            + ".*\\b(?:endr(?:es|ast)|erstatt(?:es|ast)|bytt?(?:es|ast)|fjern(?:es|ast)|rett(?:es|ast))\\b.*[«\"“].*[»\"”]");
+    private static final Pattern ENDS_SENTENCE = Pattern.compile("[.!?]");
     private static final Pattern LAW_ID = Pattern.compile("^\\w+-(\\d{4}-\\d{2}-\\d{2})(?:-(\\d+))?");
 
     /**
@@ -63,7 +67,7 @@ public class Consolidator {
             numbers.retainAll(changedBefore.getOrDefault(amendment.lawId, Collections.emptySet()));
             if (!numbers.isEmpty()) {
                 out.notApplied.add(new Change(by, amendment.instruction, inForce(announcement, amendment.part), whyNotHere(amendment.lawId)));
-                mark(out.law, numbers::contains, by, false);
+                mark(out.law, numbers::contains, by, false, true);
             }
         }
         for (Unknown unknown : announcement.unknown) {
@@ -71,7 +75,7 @@ public class Consolidator {
                     .filter(unknown.provisions::contains).collect(Collectors.toSet());
             if (!numbers.isEmpty()) {
                 out.notApplied.add(new Change(by, unknown.instruction, inForce(announcement, unknown.part), whyNotHere(unknown.lawId)));
-                mark(out.law, numbers::contains, by, false);
+                mark(out.law, numbers::contains, by, false, true);
             }
         }
     }
@@ -119,12 +123,12 @@ public class Consolidator {
                     new Change(by, amendment.instruction, inForce(announcement, amendment.part), why));
             mark(out.law, amendment.operation, by, why == null);
             if (why != null) {
-                mark(out.law, provisionsOfChapter(out.law, amendment)::contains, by, false);
+                mark(out.law, provisionsOfChapter(out.law, amendment)::contains, by, false, true);
             }
         }
         for (Unknown unknown : unread) {
             out.notApplied.add(new Change(by, unknown.instruction, inForce(announcement, unknown.part), unknown.why));
-            mark(out.law, unknown.provisions::contains, by, false);
+            mark(out.law, unknown.provisions::contains, by, false, !ONLY_WORDS.matcher(unknown.instruction).find());
         }
         boolean nothingRead = out.applied.size() + out.notApplied.size() == before && !by.equals(out.repealedBy);
         if (nothingRead && announcement.changedLaws.contains(lawId)) {
@@ -139,19 +143,22 @@ public class Consolidator {
             places.addAll(operation.to);
         }
         Set<String> numbers = places.stream().filter(p -> p.kind == Kind.PARAGRAF).map(p -> Provision.number(p.value)).collect(Collectors.toSet());
-        mark(law, numbers::contains, by, applied);
+        boolean onlyWords = operation.action == Action.REPLACE_WORDS && !ENDS_SENTENCE.matcher(operation.oldWords + operation.newWords).find()
+                || LawEditor.last(operation.place).kind.isWithoutValue();
+        mark(law, numbers::contains, by, applied, !onlyWords);
         if (operation.action == Action.RENUMBER && LawEditor.last(operation.place).kind == Kind.PARAGRAF && !applied) {
             law.chapters.stream().flatMap(c -> c.provisions.stream()).filter(p -> numbers.contains(p.number())).forEach(p -> p.missesMove = true);
         }
     }
 
-    private static void mark(StructuredLaw law, Predicate<String> which, String by, boolean applied) {
+    /** @param moves whether a ledd or a sentence may have another number after it */
+    private static void mark(StructuredLaw law, Predicate<String> which, String by, boolean applied, boolean moves) {
         law.chapters.stream().flatMap(c -> c.provisions.stream()).filter(p -> which.test(p.number())).forEach(provision -> {
             List<String> marks = applied ? provision.changedBy : provision.uncertain;
             if (!marks.contains(by)) {
                 marks.add(by);
             }
-            provision.missesChange |= !applied;
+            provision.missesChange |= !applied && moves;
         });
     }
 

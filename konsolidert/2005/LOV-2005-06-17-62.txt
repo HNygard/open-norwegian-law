@@ -8,7 +8,7 @@ Endringslover: LOV-2005-12-21-121, LOV-2006-04-21-10, LOV-2006-06-16-20, LOV-200
 
 Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven).
 
-IKKE FULLSTENDIG: 58 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 57 endringer er ikke satt inn:
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
@@ -27,7 +27,6 @@ IKKE FULLSTENDIG: 58 endringer er ikke satt inn:
   LOV-2007-06-15-21: § 7-1 første ledd skal lyde: (an earlier change of § 7-1 was left out)
   LOV-2007-06-15-21: § 7-2 femte ledd fjerde punktum skal lyde: (an earlier change of § 7-2 was left out)
   LOV-2007-06-15-21: § 10-4 fjerde ledd skal lyde: (an earlier change of § 10-4 was left out)
-  LOV-2008-06-06-38: § 15-2 andre ledd skal lyde: (an earlier change of § 15-2 was left out)
   LOV-2009-06-19-39: § 10-2 fjerde ledd fjerde punktum skal lyde: (§ 10-2 ledd 4 has no punktum 4)
   LOV-2009-06-19-39: § 10-4 nytt sjette ledd skal lyde: (an earlier change of § 10-4 was left out)
   LOV-2009-06-19-39: § 15-1 annet punktum skal lyde: (§ 15-1 has no punktum 2)
@@ -1031,7 +1030,7 @@ Før arbeidsgiver fatter beslutning om oppsigelse, skal spørsmålet så langt d
 
 § 15-2. Informasjon og drøfting ved masseoppsigelser
 Med masseoppsigelser menes oppsigelser som foretas overfor minst 10 arbeidstakere innenfor et tidsrom på 30 dager, uten at oppsigelsene er begrunnet i de enkelte arbeidstakeres forhold. Andre former for opphør av arbeidskontrakter som ikke er begrunnet i de enkelte arbeidstakeres forhold, skal tas med i beregningen såfremt minst fem sies opp.
-Arbeidsgiver som vurderer å gå til masseoppsigelser, skal så tidlig som mulig innlede drøftinger med arbeidstakernes tillitsvalgte med sikte på å komme fram til en avtale for å unngå masseoppsigelser eller for å redusere antall oppsagte. Dersom oppsigelser ikke kan unngås, skal de uheldige sidene ved dem søkes redusert. Drøftingene skal omfatte mulige sosiale tiltak med sikte på blant annet støtte til omplassering eller omskolering av de oppsagte. Arbeidstakernes tillitsvalgte kan la seg bistå av sakkyndige. Arbeidsgiver har plikt til å innlede drøftinger selv om de planlagte oppsigelsene skyldes andre enn arbeidsgiver og som har beslutningsmyndighet overfor denne, f.eks. en konsernledelse.
+Arbeidsgiver som vurderer å gå til masseoppsigelser, skal så tidlig som mulig innlede drøftinger med arbeidstakernes tillitsvalgte med sikte på å komme fram til en avtale for å unngå masseoppsigelser eller for å redusere antall oppsagte. Vurderer arbeidsgiver å legge ned virksomheten eller en selvstendig del av denne, og nedleggelsen innebærer en masseoppsigelse, skal også muligheten for videre drift drøftes, herunder om mulighetene for de ansattes overtakelse av virksomheten. Dersom oppsigelser ikke kan unngås, skal de uheldige sidene ved dem søkes redusert. Drøftingene skal omfatte mulige sosiale tiltak med sikte på blant annet støtte til omplassering eller omskolering av de oppsagte. Arbeidstakernes tillitsvalgte kan la seg bistå av sakkyndige. Arbeidsgiver har plikt til å innlede drøftinger selv om de planlagte oppsigelsene skyldes andre enn arbeidsgiver og som har beslutningsmyndighet overfor denne, f.eks. en konsernledelse.
 Arbeidsgiver har plikt til å gi tillitsvalgte alle relevante opplysninger, herunder skriftlig melding om:
   a) grunnene til eventuelle oppsigelser,
   b) antall arbeidstakere som vil kunne bli oppsagt,
@@ -1044,7 +1043,7 @@ Arbeidsgiver har plikt til å gi tillitsvalgte alle relevante opplysninger, heru
 Meldingen skal gis tidligst mulig og senest samtidig med at arbeidsgiver innkaller til drøftinger. Tilsvarende melding skal også gis til Aetat, jf. arbeidsmarkedsloven § 8.
 Arbeidstakernes tillitsvalgte kan kommentere meldingen direkte overfor Arbeids- og velferdsetaten.
 Planlagte masseoppsigelser får tidligst virkning 30 dager etter at Arbeids- og velferdsetaten er underrettet. Arbeids- og velferdsetaten kan forlenge fristen i henhold til arbeidsmarkedsloven § 8 tredje ledd.
-[usikker: LOV-2006-06-16-20, LOV-2008-06-06-38]
+[usikker: LOV-2006-06-16-20]
 
 § 15-3. Oppsigelsesfrister
 Hvis ikke annet er skriftlig avtalt eller fastsatt i tariffavtale, gjelder en gjensidig oppsigelsesfrist på én måned. Før oppsigelse har funnet sted, kan avtale om kortere oppsigelsesfrist bare inngås mellom arbeidsgiveren og tillitsvalgte ved virksomhet som er bundet av tariffavtale. Departementet kan gi forskrift om kortere oppsigelsesfrist for deltakere i arbeidsmarkedstiltak.

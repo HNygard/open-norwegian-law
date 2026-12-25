@@ -8,7 +8,7 @@ Endringslover: LOV-2001-06-15-64, LOV-2001-06-15-93, LOV-2001-12-14-98, LOV-2001
 
 Lov om etablering og gjennomføring av psykisk helsevern (psykisk helsevernloven).
 
-IKKE FULLSTENDIG: 27 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2006-06-30-45: Ny § 4-10 skal lyde: (there is a § 4-10 already)
   LOV-2006-06-30-45: I følgende bestemmelser skal uttrykket «nærmeste» endres til «nærmeste pårørende»: § 4-3 nytt tredje ledd («nærmeste» is not there)
@@ -19,7 +19,6 @@ IKKE FULLSTENDIG: 27 endringer er ikke satt inn:
   LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
   LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
   LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
-  LOV-2017-02-10-6: § 4-3 andre ledd første punktum skal lyde: (an earlier change of § 4-3 was left out)
   LOV-2017-02-10-6: § 4-2 første, andre og tredje ledd skal lyde: (3 places, 4 texts)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2022-12-20-115: Lov om endringar i lovgjevinga som følgje av innføring av ny kjønnsnøytral tittel på Sivilombodsmannen (listed as changed, but no change was read)
@@ -195,10 +194,10 @@ Lovens vilkår for tvangsbruk skal være oppfylt hele tiden mens vedtaket gjenno
 
 § 4-3. Skjerming
 Dersom en pasients psykiske tilstand eller utagerende adferd under oppholdet gjør skjerming nødvendig, kan den faglig ansvarlige bestemme at pasienten av behandlingsmessige grunner eller av hensyn til andre pasienter skal holdes helt eller delvis atskilt fra medpasienter og fra personell som ikke deltar i undersøkelse og behandling av og omsorg for pasienten.
-Det treffes vedtak dersom skjerming opprettholdes ut over 24 timer. Dersom pasienten overføres til skjermet enhet eller liknende som innebærer en betydelig endring av vedkommendes omgivelser eller bevegelsesfrihet, skal det treffes vedtak dersom skjerming opprettholdes ut over 12 timer. Vedtak om skjerming skal nedtegnes uten ugrunnet opphold. Vedtak kan bare treffes for inntil to uker om gangen.
+Det skal fattes vedtak hvis pasienten motsetter seg skjerming, eller hvis skjerming opprettholdes ut over 24 timer. Dersom pasienten overføres til skjermet enhet eller liknende som innebærer en betydelig endring av vedkommendes omgivelser eller bevegelsesfrihet, skal det treffes vedtak dersom skjerming opprettholdes ut over 12 timer. Vedtak om skjerming skal nedtegnes uten ugrunnet opphold. Vedtak kan bare treffes for inntil to uker om gangen.
 Vedtak om skjerming og om forlengelse av skjerming kan påklages til kontrollkommisjonen av pasienten og hans eller hennes nærmeste.
 Kongen kan gi nærmere forskrifter om vilkårene for skjerming og gjennomføringen av den.
-[usikker: LOV-2006-06-30-45, LOV-2017-02-10-6]
+[usikker: LOV-2006-06-30-45]
 
 § 4-4. Vilkår for vedtak om undersøkelse og behandling uten eget samtykke
 En pasient som er under tvungent psykisk helsevern, kan uten eget samtykke undergis slik undersøkelse og behandling som klart er i overensstemmelse med faglig anerkjent psykiatrisk metode og forsvarlig klinisk praksis. Det er et vilkår at pasienten mangler beslutningskompetanse, jf. pasient- og brukerrettighetsloven § 4-3. Vilkår om manglende beslutningskompetanse gjelder ikke ved nærliggende og alvorlig fare for eget liv eller andres liv eller helse.

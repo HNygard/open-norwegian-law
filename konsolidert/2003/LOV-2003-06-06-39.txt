@@ -8,13 +8,12 @@ Endringslover: LOV-2003-09-05-92, LOV-2004-06-25-53, LOV-2005-06-03-33, LOV-2005
 
 Lov om burettslag (burettslagslova).
 
-IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
   LOV-2005-06-17-94: I § 14-12 nr. 3 og nr. 8 skal begrepet «borettsregisteret» erstattes med «grunnboken». (§ 14-12 has 3 lists)
   LOV-2005-06-17-94: I § 14-12 nr. 3 og nr. 8 skal begrepet «borettsregisteret» erstattes med «grunnboken». (§ 14-12 has 3 lists)
   LOV-2005-06-17-94: Kapittel 14 nytt avsnitt V skal lyde: (there is a § 14-13 already)
   LOV-2005-06-17-94: I følgende bestemmelser skal begrepene «burettsregister» og «burettsregisteret» erstattes med «grunnbok» og «grunnboka»: §§ 6-2 første ledd, 6-3 første ledd, 6-6 tredje ledd, 6-12 første ledd, 6-13 første ledd, 6-13 tredje ledd, 13-5 åttende ledd og niende ledd første punktum, 14-5 andre ledd, 14-6 andre ledd, 14-9 overskriften og 14-9 tredje ledd (not understood)
   LOV-2005-06-17-94: § 14-1 første og andre ledd skal lyde: (2 places, 1 texts)
-  LOV-2005-12-21-130: § 6-6 fjerde ledd annet punktum skal lyde: (an earlier change of § 6-6 was left out)
   LOV-2020-06-19-90: Midlertidig lov om forlenget frist og unntak fra krav til fysisk generalforsamling og årsmøte mv. i boligbyggelag, borettslag og eierseksjonssameier for å avhjelpe konsekvenser av utbrudd av covid-19 (listed as changed, but no change was read)
   LOV-2020-12-04-137: Kapittel 14 del IV og V blir oppheva. (not understood)
 
@@ -494,8 +493,8 @@ Eit eldre rettserverv går utan omsyn til reglane i § 6-5 framom eit yngre ders
   2) det yngre ervervet er skjedd ved arv.
 For lovfastsette rettar har ikkje registrering noko å seie om ikkje anna er fastsett i lov.
 For rettar som følgjer av lagsforholdet, og som går fram av vedtektsføresegn som er registrert i Føretaksregisteret, har ikkje registrering i burettsregisteret noko å seie. Den regelen gjeld ikkje for andre panterettar enn panteretten etter burettslagslova § 5-20 første ledd.
-Ved avhending eller annan overgang av eigedomsrett skal rett som blir utleidd frå den tidlegare eigaren, og som blir registrert seinast same dag som overgangen av eigedomsretten, gå framom rett som er utleidd frå den nye eigaren. Om prioritet for panterett som sikrar lån for erverv ved tvangssal, gjeld tvangsfullfullbyrdelsesloven § 11-33 andre ledd andre punktum og § 11-51 fjerde ledd tredje punktum.
-[usikker: LOV-2005-06-17-94, LOV-2005-12-21-130]
+Ved avhending eller annan overgang av eigedomsrett skal rett som blir utleidd frå den tidlegare eigaren, og som blir registrert seinast same dag som overgangen av eigedomsretten, gå framom rett som er utleidd frå den nye eigaren. Om prioritet for panterett som sikrar lån for erverv ved tvangssal, gjeld tvangsfullbyrdelsesloven § 11-33 andre ledd andre punktum og § 11-51 fjerde ledd tredje punktum.
+[usikker: LOV-2005-06-17-94]
 
 § 6-7. Særreglar for panterett
 For panterett som ikkje er tinglyst elektronisk, gjeld ikkje føresegnene i § 6-5 for avhending av panteretten til eige eller pant eller for utlegg i panterett.

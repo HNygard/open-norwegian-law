@@ -8,7 +8,7 @@ Endringslover: LOV-2007-06-15-40, LOV-2007-06-29-94, LOV-2008-06-27-71, LOV-2009
 
 Lov om eigedomsregistrering (matrikkellova)
 
-IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 31 endringer er ikke satt inn:
   LOV-2007-06-15-40: 7. I lov 17. juni 2005 nr. 101 om eigedomsregistrering § 52 nr. 9 skal endringen i lov 21. desember 1979 nr. 77 om jordskifte o.a. § 88 a lyde: (no § 88a)
   LOV-2007-06-29-94: § 22 noverande sjuande ledd blir oppheva. Noverande åttande til tiande ledd blir femte til sjuande ledd. (a move in § 22 was not understood)
   LOV-2007-06-29-94: § 22 noverande sjuande ledd blir oppheva. Noverande åttande til tiande ledd blir femte til sjuande ledd. (a move in § 22 was not understood)
@@ -20,11 +20,9 @@ IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
   LOV-2007-06-29-94: § 22 første og andre ledd blir oppheva. Noverande tredje til sjette ledd blir første til fjerde ledd. I andre ledd andre punktum blir tilvisinga til «tredje ledd» endra til «første ledd». (not understood)
   LOV-2010-09-03-56: Lov om infrastruktur for geografisk informasjon (geodataloven) (listed as changed, but no change was read)
   LOV-2016-12-09-88: § 22 tredje ledd tredje punktum skal lyde: (an earlier change of § 22 was left out)
-  LOV-2016-12-16-101: § 9 fyrste ledd bokstav f skal lyde: (an earlier change of § 9 was left out)
   LOV-2018-04-20-12: § 4 tredje og fjerde ledd skal lyde: (§ 4 has no ledd 4)
   LOV-2018-04-20-12: § 4 tredje og fjerde ledd skal lyde: (§ 4 has no ledd 4)
   LOV-2018-04-20-12: § 8 andre ledd skal lyde: (an earlier change of § 8 was left out)
-  LOV-2018-04-20-12: § 9 fjerde ledd skal lyde: (an earlier change of § 9 was left out)
   LOV-2018-04-20-12: § 21 første ledd andre punktum skal lyde: (an earlier change of § 21 was left out)
   LOV-2018-04-20-12: § 22 sjuande ledd skal lyde: (an earlier change of § 22 was left out)
   LOV-2018-04-20-12: § 35 nytt andre ledd skal lyde: (§ 35 has no ledd 5)
@@ -34,17 +32,14 @@ IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
   LOV-2018-04-20-12: I §§ 7 femte ledd, 14 tredje ledd, 15 tredje ledd, 18 tredje ledd, 20 fjerde ledd, 21 andre ledd, 27 andre ledd, 29 tredje ledd, 31 tredje ledd, 39 tredje ledd, 41 sjette ledd, 43 andre ledd og 48 første ledd siste punktum skal formuleringa «kan i forskrift gi nærare reglar om» endrast til «kan gi forskrift om». (not understood)
   LOV-2018-06-15-38: § 22 femte ledd skal lyde: (an earlier change of § 22 was left out)
   LOV-2018-06-22-66: § 22 tredje ledd nytt fjerde punktum skal lyde: (an earlier change of § 22 was left out)
-  LOV-2019-03-08-5: I § 7 fjerde ledd skal «tinglysingslova» endres til «tinglysingsloven». (an earlier change of § 7 was left out)
   LOV-2019-03-08-5: I § 22 tredje ledd tredje punktum skal «uten» endres til «utan». (an earlier change of § 22 was left out)
   LOV-2019-03-08-5: I § 22 femte ledd skal «Personvernforordninga» endres til «Personvernforordningen». (an earlier change of § 22 was left out)
   LOV-2019-03-08-5: I § 22 sjette ledd skal «tryggingslova» endres til «sikkerhetsloven». (an earlier change of § 22 was left out)
-  LOV-2019-03-08-5: I § 41 første ledd skal «plan- og bygningslova eller eigarseksjonslova» endres til «plan- og bygningsloven eller eierseksjonsloven». (an earlier change of § 41 was left out)
   LOV-2019-03-08-5: I § 51 første ledd skal «delingslova» endres til «delingsloven» og «eigarseksjonslova» endres til «eierseksjonsloven». (not understood)
   LOV-2019-06-21-52: 6. I lov 17. juni 2005 nr. 101 om eigedomsregistrering skal § 22 sjette ledd lyde: (an earlier change of § 22 was left out)
   LOV-2019-06-21-68: § 22 sjuende ledd skal lyde: (an earlier change of § 22 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-05-11-37: I lov 20. januar 2012 nr. 7 om endringer i matrikkellova og tinglysingsloven mv. oppheves endringen i matrikkellova § 27 første ledd i del I. (it changes LOV-2012-01-20-7, which changed the same §)
-  LOV-2025-06-20-93: § 41 første ledd tredje punktum skal lyde: (an earlier change of § 41 was left out)
 
 Ot.prp.nr.70 (2004–2005), Innst.O.nr.118 (2004–2005) og Besl.O.nr.104 (2004–2005). Odels- og lagtingsvedtak hhv. 9. og 14. juni 2005. Fremmet av Miljøverndepartementet.
 Følgende lover oppheves:
@@ -132,9 +127,9 @@ Dette gjeld likevel ikkje dersom:
   a) eininga er så stor at det er urimeleg å krevje oppmåling av alle grensene, eller
   b) det av andre grunnar ikkje er formålstenleg å krevje at alle grensene blir klarlagde.
 Kommunen avgjer kva for eigedommar som fyller vilkåra i første og andre ledd, og noterer dette i matrikkelen.
-Tinglysing kan likevel finne stad dersom heimelsovergangen er ledd i arv, skifte eller tvangsfullføring, eller gjeld festerett for ei tid av 10 år eller kortare, jf. tinglysingslova § 12a.
+Tinglysing kan likevel finne stad dersom heimelsovergangen er ledd i arv, skifte eller tvangsfullføring, eller gjeld festerett for ei tid av 10 år eller kortare, jf. tinglysingsloven § 12a.
 Departementet kan i forskrift gi nærare reglar om krav til klarlagd grense før tinglysing av heimelsovergang.
-[usikker: LOV-2018-04-20-12, LOV-2019-03-08-5]
+[usikker: LOV-2018-04-20-12]
 
 Kapittel 4 Vilkår for matrikkelføring
 
@@ -150,15 +145,15 @@ Matrikulering av ny grunneigedom, anleggseigedom eller festegrunn kan krevjast a
   c) den som lovleg har overteke grunn eller anlegg ved ekspropriasjon,
   d) den som lovleg har etablert, eller fått løyve til å etablere, fast anlegg på eigarlaus sjøgrunn eller i eigarlaus undergrunn,
   e) den som med heimel i lov utøver eigarrådvelde over grunnen når ingen har grunnboksheimel til denne,
-  f) staten, fylkeskommunen eller kommunen når grunnen er tileigna til offentleg veg- eller jernbaneformål,
+  f) staten, statsføretak, fylkeskommunen eller kommunen når grunnen er tileigna til offentleg veg- eller jernbaneformål,
   g) staten eller kommunen dersom forretninga gjeld frådeling av heile teigar, eller når eininga blir delt av kommunegrense, eller
   h) den som har innløyst festegrunn etter føresegnene i lov om tomtefeste.
 Matrikulering av umatrikulert grunneigedom eller festegrunn kan også krevjast av:
   a) nokon som har gjort det sannsynleg at dei eig, fester eller har del i grunneigedom eller festegrunn, eller
   b) staten, fylkeskommune eller kommune.
 Matrikulering av nytt jordsameige kan krevjast av dei som har grunnboksheimel som eigarar av grunneigedommane som skipar sameiget, saman med den som har grunnboksheimel som eigar av grunneigedommen som den nye eininga blir delt frå eller oppretta på.
-Departementet kan i forskrift gi nærare reglar om kven som kan krevje matrikkelføring, og om slike krav.
-[usikker: LOV-2007-06-29-94, LOV-2016-12-16-101, LOV-2018-04-20-12]
+Departementet kan gi forskrift om kven som kan krevje matrikulering.
+[usikker: LOV-2007-06-29-94]
 
 § 10. Felles vilkår for matrikulering
 Før ny grunneigedom, ny anleggseigedom, ny festegrunn eller nytt jordsameige kan opprettast i matrikkelen, må det liggje føre løyve etter plan- og bygningsloven § 20-2. For innføring av ny eigarseksjon må det liggje føre kommunalt seksjoneringsvedtak etter eierseksjonsloven § 13.
@@ -372,13 +367,13 @@ Departementet kan i forskrift gi nærare reglar om distribusjon av geodetiske da
 [usikker: LOV-2018-04-20-12]
 
 § 41. Rett til å utføre oppmålingsarbeid på offentleg og privat grunn
-Oppmålingsarbeid i samband med arbeid etter denne lova, plan- og bygningslova eller eigarseksjonslova kan med dei avgrensingar som følgjer av lov, utførast på offentleg og privat grunn. Så langt formålet gjer det mogleg, skal arbeidet skje utan at det medfører ulempe for grunneigaren eller andre interesser. Tilsvarande gjeld for andre måleoppgåver som blir utførde på oppdrag av stat, statsføretak eller kommune, eller under rettleiing av kommunen eller staten sitt geodetiske fagorgan.
+Oppmålingsarbeid i samband med arbeid etter denne lova, plan- og bygningsloven eller eierseksjonsloven kan med dei avgrensingar som følgjer av lov, utførast på offentleg og privat grunn. Så langt formålet gjer det mogleg, skal arbeidet skje utan at det medfører ulempe for grunneigaren eller andre interesser. Tilsvarande gjeld for andre måleoppgåver som blir utførde på oppdrag av stat, statsføretak, fylkeskommune eller kommune, eller under rettleiing av kommunen eller staten sitt geodetiske fagorgan.
 Ved oppmålingsarbeid etter første ledd kan det etablerast fastmerke og signal og setjast opp oppmålingstekniske instrument. Det kan ryddast siktelinjer for målingane der dette er nødvendig utanom i hage eller park. I utmark kan materialar til fastmerke og signal takast på staden.
 Eigar eller brukar av eigedommen kan nekte etablering av fastmerke eller signal etter andre ledd på bygning, gardsplass, park eller i hage, dersom dette kan verke skjemmande eller bli til større ulempe.
 Ferdsel i samband med etablering, kontroll og vedlikehald av det nasjonale geodetiske grunnlaget, og i samband med oppmåling av administrative grenser, kan skje ved bruk av motorkøyretøy, båt og luftfartøy også i område der slik ferdsel er avgrensa i medhald av lov eller i kraft av privat eigedomsrett, når dette er strengt nødvendig og ikkje er til større skade for flora eller fauna.
 Dersom arbeidet valdar skade eller ulempe ut over det som er rimeleg å finne seg i, kan den som har lidd skade krevje erstatning.
 Departementet kan i forskrift gi nærare reglar om oppmålingsarbeid, under dette kva for andre lover retten til å utføre oppmålingsarbeid skal gjelde tilsvarande for og kven som har rett til å utføre oppmålingsarbeidet.
-[usikker: LOV-2018-04-20-12, LOV-2019-03-08-5, LOV-2025-06-20-93]
+[usikker: LOV-2018-04-20-12]
 
 § 42. Fjerning av merke og signal
 Merke og signal kan krevjast fjerna dersom bruken av eigedommen eller eigedommane dei står på gjer dette nødvendig. Fjerning skal utførast av eigarane av merket eller signalet. Fjerning av grensemerke kan berre skje etter avtale med kommunen.
