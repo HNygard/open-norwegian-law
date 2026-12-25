@@ -94,6 +94,8 @@ public class AnnouncementReader {
             + "(?=\\s+(?:§|skal|gjøres|gjerast|blir|vert|kap))");
     /** "Overgangsregler til skatteloven § 10-21" stand outside the § they are about. */
     private static final Pattern TRANSITIONAL_RULE = pattern("^(?:[IVXL]+\\.?\\s+)?overgangsreg(?:el|l)");
+    /** "Endringen" and on the next line "«Nåværende § 12-14 blir § 12-18 og skal lyde:" */
+    private static final Pattern ONLY_THE_CHANGE = Pattern.compile("Endring(?:en|a|ene|ane)");
     /** " om ligningsforvaltning (ligningsloven)" after the date and number of the law */
     private static final Pattern NAME_AFTER_LAW = pattern("^\\s+(?:(?!\\bendring|\\blov\\s)[^()§:]){3,250}\\(([\\w-]*(?:loven|lova))\\)");
     private static final Pattern INSTRUCTION_START = pattern("(?<!\\w)(?:skal|oppheves|kapittel|nytt?|nye)(?!\\w)|§+");
@@ -637,6 +639,10 @@ public class AnnouncementReader {
         }
         if (block.lawText && awaitsText()) {
             open.blocks.add(block);
+            return;
+        }
+        if (ONLY_THE_CHANGE.matcher(text).matches()) {
+            close();
             return;
         }
         Matcher repealed = REPEALED_PROVISIONS.matcher(text);

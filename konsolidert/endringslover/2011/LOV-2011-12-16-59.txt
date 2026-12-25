@@ -8,7 +8,7 @@ Endringslover: LOV-2013-06-14-33, LOV-2014-06-20-24, LOV-2014-12-19-73, LOV-2014
 
 Lov om endringer i folketrygdloven (ny uføretrygd og alderspensjon til uføre)
 
-IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 46 endringer er ikke satt inn:
   LOV-2013-06-14-33: Endringen av § 3-2 fjerde ledd bokstav a skal lyde: (not understood)
   LOV-2013-06-14-33: Endringen av § 3-5 skal lyde: (not understood)
   LOV-2013-06-14-33: Endringen av § 3-26 tredje ledd bokstav a skal lyde: (not understood)
@@ -21,6 +21,8 @@ IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
   LOV-2014-06-20-24: § 12-1 skal lyde: (no § 12-1)
   LOV-2014-06-20-24: § 12-5 tredje ledd skal lyde: (no § 12-5)
   LOV-2014-06-20-24: § 12-9 fjerde ledd skal lyde: (§ 12-9 has no ledd 4)
+  LOV-2014-06-20-24: Endringsloven § 12-9 blir § 12-10. (the law quotes a new § 12-9, and the move may be about the old one)
+  LOV-2014-06-20-24: Ny § 12-19 skal lyde: (there is a § 12-19 already)
   LOV-2014-06-20-24: Endringen av innledningen til kapittel 12 skal lyde: (not understood)
   LOV-2014-06-20-24: Endringen av § 12-1 skal lyde: (not understood)
   LOV-2014-06-20-24: Endringen av § 12-2 første ledd første punktum skal lyde: (not understood)
@@ -28,6 +30,24 @@ IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
   LOV-2014-06-20-24: Endringen av § 12-5 tredje ledd skal lyde: (not understood)
   LOV-2014-06-20-24: Endringen av § 12-7 skal lyde: (not understood)
   LOV-2014-06-20-24: Endringen av § 12-8 skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen «Nåværende § 12-8 blir § 12-10 og skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-11 første ledd første punktum skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-11 andre ledd første punktum skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-12 tredje ledd første punktum skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-12 sjette ledd skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-13 tredje ledd skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-13 femte ledd skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-14 første ledd skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-14 første og andre ledd andre punktum skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-14 fjerde ledd skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-15 fjerde ledd skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-16 andre ledd skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-17 skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av § 12-18 skal lyde: (not understood)
+  LOV-2014-06-20-24: «Nåværende § 12-14 blir § 12-18 og skal lyde: (not understood)
+  LOV-2014-06-20-24: skal lyde: (not understood)
+  LOV-2014-06-20-24: «Nåværende § 12-14 blir ny § 12-21 og skal lyde: (not understood)
+  LOV-2014-06-20-24: Endringen av del II tredje ledd og fjerde ledd skal lyde: (not understood)
   LOV-2014-12-19-73: Endringen av § 12-3 skal lyde: (not understood)
   LOV-2014-12-19-73: Endringen av § 12-7 tredje ledd skal lyde: (not understood)
   LOV-2014-12-19-73: I endringen av § 12-14 andre ledd andre punktum skal henvisningen til «§ 12-9 første til tredje ledd» endres til «§ 12-9 første og andre ledd». (not understood)
@@ -280,28 +300,40 @@ Dersom vedkommende mottar uføretrygd etter en uføregrad lavere enn 100 prosent
 [usikker: LOV-2014-06-20-24, LOV-2014-12-19-73]
 
 § 12-10. Uføretrygd til hjemmearbeidende ektefelle
+[usikker: LOV-2014-06-20-24]
 
 § 12-11. Grunnlaget for beregning av uføretrygd
+[usikker: LOV-2014-06-20-24]
 
 § 12-12. Trygdetid
+[usikker: LOV-2014-06-20-24]
 
 § 12-13. Uføretrygdens størrelse
+[usikker: LOV-2014-06-20-24]
 
 § 12-14. Reduksjon av uføretrygd på grunn av inntekt
-[usikker: LOV-2014-12-19-73]
+[usikker: LOV-2014-06-20-24, LOV-2014-12-19-73]
 
 § 12-15. Barnetillegg
+[usikker: LOV-2014-06-20-24]
 
 § 12-16. Reduksjon av barnetillegg på grunn av inntekt
-[usikker: LOV-2013-06-14-33]
+[usikker: LOV-2013-06-14-33, LOV-2014-06-20-24]
 
 § 12-17. Uføretrygd ved yrkesskade
+[usikker: LOV-2014-06-20-24]
 
 § 12-18. Avkall på uføretrygd
-[usikker: LOV-2014-12-19-73]
+[usikker: LOV-2014-06-20-24, LOV-2014-12-19-73]
 
 § 12-19. Foreløpig uføretrygd
-[usikker: LOV-2013-06-14-33, LOV-2014-12-19-73]
+[usikker: LOV-2013-06-14-33, LOV-2014-06-20-24, LOV-2014-12-19-73]
+
+§ 12-20. Uføretrygd under straffegjennomføring
+En person som utholder varetekt, straff eller særreaksjon i anstalt under kriminalomsorgen, har ikke rett til å få utbetalt uføretrygd fra og med andre måned etter at soningen tar til. Uføretrygden skal likevel utbetales med 50 prosent når vedkommende forsørger barn.
+Fra og med kalendermåneden vedkommende blir løslatt ytes det uføretrygd etter lovens vanlige bestemmelser.
+Ved gjennomføring av samfunnsstraff, straffegjennomføring i medhold av straffegjennomføringsloven § 16 eller betinget dom, utbetales uføretrygd dersom vilkårene for øvrig er oppfylt. Tilsvarende gjelder ved prøveløslatelse i medhold av straffegjennomføringsloven §§ 42 flg.
+Departementet kan gi forskrifter om anvendelsen av bestemmelsene i paragrafen her.
 
 § 19-9 a. Overgang fra uførepensjon til alderspensjon for personer født i 1944–1951
 

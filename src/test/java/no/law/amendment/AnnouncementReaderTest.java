@@ -655,6 +655,14 @@ public class AnnouncementReaderTest {
                 "LOV-1980-06-13-24: repeal § 1-1", "LOV-2013-04-26-16: repeal § 5-5");
     }
 
+    /** LOV-2014-06-20-24: "Endringen", and on the next line the change it is about. */
+    @Test
+    void lineThatOnlySaysEndringen() {
+        Announcement out = read("LOV-2014-06-20-24", "I lov 16. desember 2011 nr. 59 om endringer i folketrygdloven gjøres følgende endringer:", "! Ny § 12-20 skal lyde:", "§ 12-20 Straff",
+                "En person har ikke rett.", "! Endringen", "! «Nåværende § 12-14 blir § 12-18 og skal lyde:");
+        assertEquals("[En person har ikke rett.]", out.amendments.get(0).provision.ledd.toString());
+    }
+
     /** LOV-2017-12-19-129: a rule about when § 10-21 takes effect, and not the § itself. */
     @Test
     void overgangsregelToAProvisionOfALawCalledByName() {
