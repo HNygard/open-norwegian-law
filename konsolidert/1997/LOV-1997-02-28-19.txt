@@ -8,7 +8,7 @@ Endringslover: LOV-1997-02-28-20, LOV-1997-06-06-35, LOV-1997-06-06-36, LOV-1997
 
 Lov om folketrygd (folketrygdloven).
 
-IKKE FULLSTENDIG: 1241 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 1202 endringer er ikke satt inn:
   LOV-1997-02-28-20: Innholdsoversikten innledningsvis i kapittel 15 skal lyde: (not understood)
   LOV-1997-02-28-20: § 15-8 Refusjon i underholdsbidrag blir ny § 15-10 Refusjon i underholdsbidrag. (not understood)
   LOV-1997-02-28-20: § 15-10 Fødselsstønad til enslig mor oppheves. (not understood)
@@ -69,14 +69,6 @@ IKKE FULLSTENDIG: 1241 endringer er ikke satt inn:
   LOV-2000-06-30-57: Nåværende § 11-7 blir § 11-8 og skal lyde: (there is a § 11-8 already)
   LOV-2000-06-30-57: Nåværende § 11-8 blir § 11-9 og skal lyde: (there is a § 11-9 already)
   LOV-2000-06-30-57: Innledningen av § 3-17 skal lyde: (not understood)
-  LOV-2000-06-30-58: § 14-16 andre ledd skal lyde: (ledd 3 became 6, not 4)
-  LOV-2000-06-30-58: Nåværende andre til sjette ledd blir nye tredje til sjuende ledd. (ledd 3 became 6, not 4)
-  LOV-2000-06-30-58: Nåværende andre til sjette ledd blir nye tredje til sjuende ledd. (ledd 3 became 6, not 4)
-  LOV-2000-06-30-58: Nåværende andre til sjette ledd blir nye tredje til sjuende ledd. (ledd 3 became 6, not 4)
-  LOV-2000-06-30-58: Nåværende andre til sjette ledd blir nye tredje til sjuende ledd. (ledd 3 became 6, not 4)
-  LOV-2000-06-30-58: Nåværende andre til sjette ledd blir nye tredje til sjuende ledd. (ledd 3 became 6, not 4)
-  LOV-2000-06-30-58: § 14-16 fjerde og femte ledd skal lyde: (ledd 3 became 6, not 4)
-  LOV-2000-06-30-58: § 14-16 fjerde og femte ledd skal lyde: (ledd 3 became 6, not 4)
   LOV-2000-06-30-58: § 14-19 skal lyde: (no § 14-19)
   LOV-2000-12-21-125: § 9-5 første ledd ny bokstav c skal lyde: (an earlier change of § 9-5 was left out)
   LOV-2000-12-21-125: § 15-6 tredje ledd skal lyde: (an earlier change of § 15-6 was left out)
@@ -195,7 +187,6 @@ IKKE FULLSTENDIG: 1241 endringer er ikke satt inn:
   LOV-2005-06-17-57: § 4-6 første ledd, nytt tredje strekpunkt skal lyde: (1 places, 2 texts)
   LOV-2005-06-17-57: § 4-20 nytt femte ledd skal lyde: (1 places, 2 texts)
   LOV-2005-06-17-57: I § 4-8 første ledd, annet ledd annet punktum og tredje ledd, § 4-10 femte ledd og § 4-20 sjuande ledd skal «arbeidskontoret» og «arbeidsformidlingen» endrast til Aetat. (not understood)
-  LOV-2005-06-17-66: § 14-16 første ledd skal lyde: (an earlier change of § 14-16 was left out)
   LOV-2005-06-17-66: § 14-19 første ledd første punktum skal lyde: (no § 14-19)
   LOV-2005-06-17-67: § 24-3 første ledd skal lyde: (§ 24-3 has no ledd 6)
   LOV-2005-06-17-67: § 24-3 fjerde ledd oppheves. (§ 24-3 has no ledd 6)
@@ -367,12 +358,6 @@ IKKE FULLSTENDIG: 1241 endringer er ikke satt inn:
   LOV-2009-12-18-133: § 19-4 andre og tredje ledd oppheves. (§ 19-4 has no ledd 2)
   LOV-2009-12-18-133: § 19-4 andre og tredje ledd oppheves. (§ 19-4 has no ledd 2)
   LOV-2009-12-18-133: § 21-4 c femte ledd skal lyde: (an earlier change of § 21-4c was left out)
-  LOV-2009-12-18-137: § 21-11a tredje ledd skal lyde: (ledd 4 became 6, not 5)
-  LOV-2009-12-18-137: § 21-11a nytt fjerde ledd skal lyde: (ledd 4 became 6, not 5)
-  LOV-2009-12-18-137: Nåværende fjerde, femte og sjette ledd blir henholdsvis femte, sjette og sjuende ledd. (ledd 4 became 6, not 5)
-  LOV-2009-12-18-137: Nåværende fjerde, femte og sjette ledd blir henholdsvis femte, sjette og sjuende ledd. (ledd 4 became 6, not 5)
-  LOV-2009-12-18-137: Nåværende fjerde, femte og sjette ledd blir henholdsvis femte, sjette og sjuende ledd. (ledd 4 became 6, not 5)
-  LOV-2009-12-18-137: § 21-11a nytt femte ledd skal lyde: (ledd 4 became 6, not 5)
   LOV-2010-02-19-5: Någjeldende § 19-9 blir ny § 19-18 og skal lyde: (it changes LOV-2009-06-05-32, which changed the same §)
   LOV-2010-02-19-5: Någjeldende § 19-9 blir ny § 19-18 og skal lyde: (it changes LOV-2009-06-05-32, which changed the same §)
   LOV-2010-02-19-5: Någjeldende §§ 19-10 og 19-11 blir nye §§ 19-19 og 19-20. (it changes LOV-2009-06-05-32, which changed the same §)
@@ -718,8 +703,6 @@ IKKE FULLSTENDIG: 1241 endringer er ikke satt inn:
   LOV-2015-12-18-103: I § 3-15 andre ledd skal punktmarkøren «a.» endres til «a)». (not understood)
   LOV-2015-12-18-103: § 12-16 nåværende femte ledd blir fjerde ledd nytt tredje punktum. (not understood)
   LOV-2015-12-18-114: § 23-2 åttende ledd annet punktum skal lyde: (an earlier change of § 23-2 was left out)
-  LOV-2015-12-18-121: § 21-11 a andre ledd skal lyde: (an earlier change of § 21-11a was left out)
-  LOV-2015-12-18-121: § 21-11 a sjette ledd skal lyde: (an earlier change of § 21-11a was left out)
   LOV-2016-05-27-14: § 3-5 sjette ledd skal lyde: (an earlier change of § 3-5 was left out)
   LOV-2016-05-27-14: § 19-5 annet ledd første punktum skal lyde: (an earlier change of § 19-5 was left out)
   LOV-2016-05-27-14: § 19-13 første ledd annet punktum skal lyde: (no § 19-13)
@@ -739,11 +722,6 @@ IKKE FULLSTENDIG: 1241 endringer er ikke satt inn:
   LOV-2016-06-17-25: § 20-22 andre ledd tredje punktum skal lyde: (an earlier change of § 20-22 was left out)
   LOV-2016-06-17-25: § 21-4 c andre ledd første punktum skal lyde: (an earlier change of § 21-4c was left out)
   LOV-2016-06-17-25: Innholdsfortegnelsen til kapittel 24 skal lyde: (not understood)
-  LOV-2016-06-17-47: § 21-11a fjerde, femte, sjette og sjuende ledd skal lyde: (an earlier change of § 21-11a was left out)
-  LOV-2016-06-17-47: § 21-11a fjerde, femte, sjette og sjuende ledd skal lyde: (an earlier change of § 21-11a was left out)
-  LOV-2016-06-17-47: § 21-11a fjerde, femte, sjette og sjuende ledd skal lyde: (an earlier change of § 21-11a was left out)
-  LOV-2016-06-17-47: § 21-11a fjerde, femte, sjette og sjuende ledd skal lyde: (an earlier change of § 21-11a was left out)
-  LOV-2016-06-17-47: Nåværende § 21-11a sjuende ledd blir nytt åttende ledd (an earlier change of § 21-11a was left out)
   LOV-2016-08-12-77: § 4-19 første ledd skal lyde: (no § 4-19)
   LOV-2016-08-12-77: § 14-7 tredje ledd skal lyde: (an earlier change of § 14-7 was left out)
   LOV-2016-08-12-77: § 14-6 fjerde ledd bokstav e skal lyde: (e wanted, f given)
@@ -799,7 +777,7 @@ IKKE FULLSTENDIG: 1241 endringer er ikke satt inn:
   LOV-2017-12-19-116: § 14-17 nåværende sjuende ledd blir femte ledd. (an earlier change of § 14-17 was left out)
   LOV-2017-12-19-120: § 23-2 åttende ledd annet punktum skal lyde: (an earlier change of § 23-2 was left out)
   LOV-2017-12-19-122: § 12-14 fjerde ledd sjette punktum skal lyde: (an earlier change of § 12-14 was left out)
-  LOV-2017-12-19-122: I følgende bestemmelser skal uttrykket «Arbeids- og velferdsetatens innkrevingssentral» endres til «Innkrevingssentralen for bidrag og tilbakebetalingskrav»: § 21-11 a niende ledd (an earlier change of § 21-11a was left out)
+  LOV-2017-12-19-122: I følgende bestemmelser skal uttrykket «Arbeids- og velferdsetatens innkrevingssentral» endres til «Innkrevingssentralen for bidrag og tilbakebetalingskrav»: § 21-11 a niende ledd (§ 21-11a has no ledd 9)
   LOV-2017-12-19-122: § 22-16 nytt fjerde ledd skal lyde: (an earlier change of § 22-16 was left out)
   LOV-2018-04-27-15: § 12-20 første ledd nytt tredje punktum skal lyde: (no § 12-20)
   LOV-2018-04-27-15: § 12-20 annet ledd skal lyde: (no § 12-20)
@@ -809,9 +787,8 @@ IKKE FULLSTENDIG: 1241 endringer er ikke satt inn:
   LOV-2018-04-27-15: Nåværende annet punktum blir tredje punktum. (not understood)
   LOV-2018-06-15-33: § 14-9 fjerde ledd skal lyde: (an earlier change of § 14-9 was left out)
   LOV-2018-06-15-33: § 14-9 femte ledd tredje punktum skal lyde: (an earlier change of § 14-9 was left out)
-  LOV-2018-06-15-38: § 21-11 a syvende ledd første punktum skal lyde: (an earlier change of § 21-11a was left out)
-  LOV-2018-06-15-38: § 21-11 a åttende ledd første punktum oppheves. Någjeldende annet punktum blir nytt første punktum. (an earlier change of § 21-11a was left out)
-  LOV-2018-06-15-38: § 21-11 a åttende ledd første punktum oppheves. Någjeldende annet punktum blir nytt første punktum. (an earlier change of § 21-11a was left out)
+  LOV-2018-06-15-38: § 21-11 a åttende ledd første punktum oppheves. Någjeldende annet punktum blir nytt første punktum. (§ 21-11a ledd 8 has no punktum 2)
+  LOV-2018-06-15-38: § 21-11 a åttende ledd første punktum oppheves. Någjeldende annet punktum blir nytt første punktum. (§ 21-11a ledd 8 has no punktum 2)
   LOV-2018-06-22-55: Lov om endring i folketrygdloven (listed as changed, but no change was read)
   LOV-2018-12-07-90: § 14-9 femte ledd skal lyde: (an earlier change of § 14-9 was left out)
   LOV-2018-12-07-90: § 14-9 nytt sjette ledd skal lyde: (an earlier change of § 14-9 was left out)
@@ -843,18 +820,6 @@ IKKE FULLSTENDIG: 1241 endringer er ikke satt inn:
   LOV-2018-12-20-98: Andre ledd oppheves. Nåværende tredje til femte ledd blir andre til fjerde ledd. (no § 9-15)
   LOV-2018-12-20-98: Andre ledd oppheves. Nåværende tredje til femte ledd blir andre til fjerde ledd. (no § 9-15)
   LOV-2018-12-20-98: Andre ledd oppheves. Nåværende tredje til femte ledd blir andre til fjerde ledd. (no § 9-15)
-  LOV-2018-12-20-98: § 13-2 andre ledd første strekpunkt oppheves. (strekpunkt 7 became 7, not 6)
-  LOV-2018-12-20-98: Sjette strekpunkt skal lyde: (strekpunkt 7 became 7, not 6)
-  LOV-2018-12-20-98: Nåværende andre til ellevte strekpunkt blir første til tiende strekpunkt. (strekpunkt 7 became 7, not 6)
-  LOV-2018-12-20-98: Nåværende andre til ellevte strekpunkt blir første til tiende strekpunkt. (strekpunkt 7 became 7, not 6)
-  LOV-2018-12-20-98: Nåværende andre til ellevte strekpunkt blir første til tiende strekpunkt. (strekpunkt 7 became 7, not 6)
-  LOV-2018-12-20-98: Nåværende andre til ellevte strekpunkt blir første til tiende strekpunkt. (strekpunkt 7 became 7, not 6)
-  LOV-2018-12-20-98: Nåværende andre til ellevte strekpunkt blir første til tiende strekpunkt. (strekpunkt 7 became 7, not 6)
-  LOV-2018-12-20-98: Nåværende andre til ellevte strekpunkt blir første til tiende strekpunkt. (strekpunkt 7 became 7, not 6)
-  LOV-2018-12-20-98: Nåværende andre til ellevte strekpunkt blir første til tiende strekpunkt. (strekpunkt 7 became 7, not 6)
-  LOV-2018-12-20-98: Nåværende andre til ellevte strekpunkt blir første til tiende strekpunkt. (strekpunkt 7 became 7, not 6)
-  LOV-2018-12-20-98: Nåværende andre til ellevte strekpunkt blir første til tiende strekpunkt. (strekpunkt 7 became 7, not 6)
-  LOV-2018-12-20-98: Nåværende andre til ellevte strekpunkt blir første til tiende strekpunkt. (strekpunkt 7 became 7, not 6)
   LOV-2018-12-20-98: § 20-7 første ledd skal lyde: (no § 20-7)
   LOV-2018-12-20-98: § 22-10 andre ledd bokstav c og d skal lyde: (an earlier change of § 22-10 was left out)
   LOV-2018-12-20-98: § 22-10 andre ledd bokstav c og d skal lyde: (an earlier change of § 22-10 was left out)
@@ -1120,7 +1085,6 @@ IKKE FULLSTENDIG: 1241 endringer er ikke satt inn:
   LOV-2023-06-16-36: § 12-4 tredje ledd oppheves. (an earlier change of § 12-4 was left out)
   LOV-2023-06-16-36: § 12-12 andre ledd første punktum skal lyde: (an earlier change of § 12-12 was left out)
   LOV-2023-06-16-36: § 12-16 andre ledd nytt tredje punktum skal lyde: (no § 12-16)
-  LOV-2023-06-16-36: § 13-2 andre ledd åttende strekpunkt skal lyde: (an earlier change of § 13-2 was left out)
   LOV-2023-06-16-36: § 15-13 første ledd første punktum skal lyde: (an earlier change of § 15-13 was left out)
   LOV-2023-06-16-36: § 17-4 fjerde ledd bokstav a skal lyde: (an earlier change of § 17-4 was left out)
   LOV-2023-06-16-36: § 18-3 tredje ledd skal lyde: (an earlier change of § 18-3 was left out)
@@ -1189,9 +1153,6 @@ IKKE FULLSTENDIG: 1241 endringer er ikke satt inn:
   LOV-2024-12-20-81: § 11-13 første ledd skal lyde: (an earlier change of § 11-13 was left out)
   LOV-2024-12-20-81: § 11-18 første ledd skal lyde: (an earlier change of § 11-18 was left out)
   LOV-2024-12-20-81: § 12-15 tredje ledd første punktum skal lyde: (an earlier change of § 12-15 was left out)
-  LOV-2024-12-20-81: § 13-2 andre ledd niande, tiande og nytt ellevte strekpunkt skal lyde: (an earlier change of § 13-2 was left out)
-  LOV-2024-12-20-81: § 13-2 andre ledd niande, tiande og nytt ellevte strekpunkt skal lyde: (an earlier change of § 13-2 was left out)
-  LOV-2024-12-20-81: § 13-2 andre ledd niande, tiande og nytt ellevte strekpunkt skal lyde: (an earlier change of § 13-2 was left out)
   LOV-2024-12-20-81: § 19-8 sjette ledd bokstav b skal lyde: (an earlier change of § 19-8 was left out)
   LOV-2024-12-20-81: § 20-4 tredje ledd skal lyde: (no § 20-4)
   LOV-2024-12-20-81: § 22-16 andre ledd bokstav a blir oppheva. (an earlier change of § 22-16 was left out)
@@ -2901,19 +2862,18 @@ Yrkesskadedekning er ytelser ved yrkesskade og yrkessykdom etter trygdeforordnin
 § 13-2. Særfordeler ved yrkesskade
 Den som blir rammet av en yrkesskade eller likestilt yrkessykdom som går inn under dette kapitlet, har rett til ytelser etter særskilte bestemmelser.
 Bestemmelser om
-  - beregning av pensjoner ved yrkesskade står i § 3-30
   - stønad ved helsetjenester står i § 5-25
   - grunnstønad og hjelpestønad står i § 6-9
   - stønad ved gravferd står i § 7-5
   - sykepenger står i § 8-55
-  - arbeidsavklaringspenger står i § 11-26
+  - arbeidsavklaringspenger står i § 11-22
   - uføretrygd står i § 12-17
   - menerstatning ved yrkesskade står i § 13-17
-  - pensjon til gjenlevende ektefelle står i § 17-12
-  - barnepensjon står i § 18-11
-  - alderspensjon står i § 19-20.
+  - omstillingsstønad til gjenlevende ektefelle står i § 17-12
+  - barnepensjon står i § 18-10
+  - alderspensjon står i § 19-20
+  - ny alderspensjon står i § 20-10 fjerde ledd og 20-7 a niende ledd.
 Et felles lokalt kontor i arbeids- og velferdsforvaltningen kan bare godkjenne en skade eller sykdom som yrkesskade i forhold til de særytelser som kontoret kan innvilge.
-[usikker: LOV-2018-12-20-98, LOV-2023-06-16-36, LOV-2024-12-20-81]
 
 § 13-3. Yrkesskade
 Med yrkesskade menes en personskade, en sykdom eller et dødsfall som skyldes en arbeidsulykke som skjer mens medlemmet er yrkesskadedekket, se §§ 13-6 til 13-13.
@@ -3182,13 +3142,14 @@ Ved et samlivsbrudd kan foreldrene avtale hvordan den gjenværende delen av stø
 [usikker: LOV-2006-04-21-10]
 
 § 14-16. Stønadsperioden for adopsjonspenger
-Adopsjonspenger kan ytes i en stønadsperiode på opptil 245 stønadsdager (49 uker) med redusert dagsats, eller 195 stønadsdager (39 uker) med full dagsats.
+Adopsjonspenger kan ytes i en stønadsperiode på opptil 250 stønadsdager (50 uker) med redusert dagsats, eller 200 stønadsdager (40 uker) med full dagsats.
+Med de begrensninger som følger av §§ 14-17 til 14-19 kan stønadsperioden deles mellom adoptivforeldrene når begge fyller vilkårene for rett til adopsjonspenger etter § 14-14.
 Dersom flere barn er adoptert samtidig, blir stønadsperioden forlenget med 35 stønadsdager (7 uker) for hvert barn mer enn ett når redusert dagsats er valgt. Dersom full dagsats er valgt, blir forlengelsen 25 stønadsdager (5 uker). Foreldrene står fritt med hensyn til hvordan de vil fordele forlengelsen seg imellom, også slik at det kan ytes ugraderte adopsjonspenger til begge foreldrene samtidig.
-Stønadsperioden regnes sammenhengende fra det tidspunktet adoptivforeldrene overtar omsorgen for barnet. Den gjenværende del av stønadsperioden kan likevel utsettes når den som mottar adopsjonspenger, har lovbestemt ferie. Når ferien er slutt, må den gjenværende del av stønadsperioden tas umiddelbart.
-Dersom barnet eller den av adoptivforeldrene som mottar adopsjonspenger, er innlagt i helseinstitusjon, kan den gjenværende del av stønadsperioden utsettes. Stønadsperioden kan utsettes også i andre særlige tilfeller når den som mottar adopsjonspenger, er for syk til å ta seg av barnet. I disse situasjonene ytes sykepenger så lenge institusjonsoppholdet eller sykdomstilstanden varer.
+Stønadsperioden regnes sammenhengende fra det tidspunktet adoptivforeldrene overtar omsorgen for barnet, se §§ 14-17 og 14-18. Den gjenværende del av stønadsperioden kan likevel utsettes når den som mottar adopsjonspenger, har lovbestemt ferie. Når ferien er slutt, må den gjenværende del av stønadsperioden tas umiddelbart.
+Dersom barnet eller den av adoptivforeldrene som mottar adopsjonspenger er innlagt i helseinstitusjon, kan den gjenværende del av stønadsperioden utsettes. Stønadsperioden kan utsettes også i andre særlige tilfeller når den som mottar adopsjonspenger, er for syk til å ta seg av barnet.
 Retten til adopsjonspenger må nyttes innen to år etter at adoptivforeldrene overtok omsorgen for barnet, se likevel §§ 14-21 til 14-28.
 Dersom barnet dør i stønadsperioden, ytes det adopsjonspenger i opptil 30 stønadsdager (6 uker) av den gjenværende del av stønadsperioden.
-[usikker: LOV-2000-06-30-58, LOV-2005-06-17-66, LOV-2006-04-21-10, LOV-2006-06-16-21, LOV-2018-12-07-90]
+[usikker: LOV-2006-04-21-10, LOV-2006-06-16-21, LOV-2018-12-07-90]
 
 § 14-17. Stønadsperiode for adoptivmoren
 Til adoptivmoren ytes det adopsjonspenger for den del av stønadsperioden som ikke er forbeholdt adoptivfaren, se § 14-19.
@@ -3939,12 +3900,14 @@ Arbeids- og velferdsdirektoratet kan omgjøre underliggende organers vedtak. Det
 
 § 21-11 a. Saksbehandling m.m. etter kapittel 5 Stønad ved helsetjenester
 Helsedirektoratet skal forvalte kapittel 5, sikre rett ytelse til den enkelte og ha ansvaret for å følge opp og kontrollere tjenester, ytelser og utbetalinger.
-Vedtak om ytelser etter kapittel 5 fattes av Helsedirektoratet. Helsedirektoratet kan delegere vedtakskompetansen til underliggende organer eller, etter godkjenning fra departementet, til Arbeids- og velferdsdirektoratet. Helsedirektoratet kan i forbindelse med vedtak om delegasjon fastsette særskilte bestemmelser om klageinstans.
-Arbeids- og velferdsforvaltningsloven § 6 og § 7 første, tredje og femte ledd gjelder tilsvarende for Helsedirektoratet ved behandling av saker etter kapittel 5.
-Helseregisterloven får ikke anvendelse på behandling av personopplysninger i tilknytning til ytelser etter kapittel 5.
-Ved behandling av saker etter kapittel 5 er Helsedirektoratet behandlingsansvarlig, jf. personopplysningsloven § 2 nr. 4, og har ansvaret for informasjonssikkerhet og internkontroll, jf. personopplysningsloven §§ 13 og 14. Departementet kan i forskrift gi nærmere regler om behandlingsansvaret til Helsedirektoratet.
+Vedtak om ytelser etter kapittel 5 fattes av Helsedirektoratet. Helsedirektoratet kan delegere vedtakskompetansen til underliggende organer eller, etter godkjenning fra departementet, til Arbeids- og velferdsdirektoratet. Nasjonalt klageorgan for helsetjenesten er klageinstans.
+Arbeids- og velferdsforvaltningsloven §§ 6 og 7 første, tredje og femte ledd gjelder tilsvarende for Helsedirektoratet ved behandling av saker etter kapittel 5. Arbeids- og velferdsforvaltningsloven § 7 fjerde ledd gjelder tilsvarende for utlevering av opplysninger fra Helsedirektoratet til offentlige myndigheter i saker etter kapittel 5.
+Arbeids- og velferdsetaten plikter uten hinder av taushetsplikt å opplyse til Helsedirektoratet om et medlem er minstepensjonist.
+Helsedirektoratet plikter å utlevere opplysninger til Kommunalt pasient- og brukerregister som bestemt i forskrift etter sjuende ledd og helseregisterloven § 11 andre ledd bokstav j. Utleveringen kan skje uten hinder av taushetsplikt.
+Pasientjournalloven og helseregisterloven får ikke anvendelse på behandling av helseopplysninger i saker etter kapittel 5.
+Ved behandling av personopplysninger i saker etter kapittel 5 er Helsedirektoratet behandlingsansvarlig, jf. personvernforordningen artikkel 4 nr. 7. Departementet kan i forskrift gi nærmere bestemmelser om behandling av opplysningene i saker etter kapittel 5, blant annet om informasjonssikkerhet, internkontroll og utlevering av opplysninger til Kommunalt pasient- og brukerregister.
 Arbeids- og velferdsetatens innkrevingssentral eller den Helsedirektoratet bestemmer, opptrer på vegne av staten ved tvangsforretning for namsmannen og annen rettslig inndriving og sikring av krav som skriver seg fra direktoratets forvaltning av kapittel 5 samt forhandlinger etter gjeldsordningsloven.
-[usikker: LOV-2009-12-18-137, LOV-2015-12-18-121, LOV-2016-06-17-47, LOV-2017-12-19-122, LOV-2018-06-15-38, LOV-2021-06-18-127, LOV-2022-06-17-51, LOV-2023-03-03-2, LOV-2025-04-25-12, LOV-2026-06-19-45]
+[usikker: LOV-2017-12-19-122, LOV-2018-06-15-38, LOV-2021-06-18-127, LOV-2022-06-17-51, LOV-2023-03-03-2, LOV-2025-04-25-12, LOV-2026-06-19-45]
 
 § 21-11 b. Saksbehandling m.m. i saker etter kapittel 21, 22 og 25 med tilknytning til ytelser etter kapittel 5 Stønad ved helsetjenester
 Bestemmelsene i § 21-11 a gjelder også når de organene som behandler saker etter kapittel 5, behandler saker etter andre bestemmelser i kapittel 21 og etter kapittel 22 og 25.

@@ -254,7 +254,7 @@ Selskapets representasjon
 (2) Deltaker som har handlet i strid med bestemmelsen i første ledd, plikter å betale selskapet et beløp svarende til de fordeler han har oppebåret ved den urettsmessige virksomheten. § 2-43 annet ledd gjelder tilsvarende.
 
 § 2-24. Regnskapsplikt
-Den enkelte deltaker plikter å sørge for at selskapet oppfyller sin regnskapsplikt etter lov, forskrift eller andre bestemmelser.
+(1) Den enkelte deltaker plikter å sørge for at selskapet oppfyller sin regnskapsplikt etter lov, forskrift eller andre bestemmelser.
 (2) Har selskapet styre, påligger plikten etter første ledd styret.
 (3) Har selskapet daglig leder, påligger plikten også denne.
 
@@ -267,14 +267,14 @@ Den enkelte deltaker plikter å sørge for at selskapet oppfyller sin regnskapsp
 § 2-26. Utdeling
 (1) Deltaker som tar del i forvaltningen av selskapet eller på annen måte yter en arbeidsinnsats i selskapets virksomhet, har krav på å få utbetalt særskilt godtgjørelse for dette.
 (2) Utgifter som en deltaker rettmessig har pådratt seg i selskapets interesse, kan kreves dekket av selskapet. Kan selskapet ikke betale, gjelder § 2-5 annet ledd tilsvarende.
-Når selskapets årsregnskap og årsberetning er fastsatt av selskapsmøtet, skal andeler i overskudd utbetales dersom ikke midlene trengs til betaling av selskapsforpliktelser eller til selskapets virksomhet. Utbetaling kan ikke kreves av deltaker med forfalt innskuddforpliktelse overfor selskapet, så langt andel i overskudd går med til å dekke forpliktelsen.
+(3) Når selskapets årsregnskap og årsberetning er fastsatt av selskapsmøtet, skal andeler i overskudd utbetales dersom ikke midlene trengs til betaling av selskapsforpliktelser eller til selskapets virksomhet. Utbetaling kan ikke kreves av deltaker med forfalt innskuddforpliktelse overfor selskapet, så langt andel i overskudd går med til å dekke forpliktelsen.
 (4) Selskapets eiendeler kan ikke deles ut eller kreves utdelt til deltakerne så langt dette åpenbart ville skade selskapets eller kreditorenes interesser. Som utdeling av selskapets eiendeler regnes enhver overføring som direkte elle indirekte kommer en deltaker til gode. Utdeling i strid med bestemmelsen i dette ledd skal tilbakeføres selskapet.
 (5) Bestemmelsene i første, annet og tredje ledd kan fravikes ved avtale.
 
 § 2-27. Opplysningsplikt og kontrollrett
 (1) Styret og den daglige leder plikter på hensiktsmessig måte å holde deltakerne og medlemmene av selskapsmøtet løpende underrettet om selskapets virksomhet. Denne plikt gjelder ikke overfor stille deltaker.
 (2) Det enkelte medlem av selskapsmøtet kan på møtet kreve opplysninger om selskapets forvaltning og om forhold som for øvrig kan innvirke på bedømmelsen av saker som selskapsmøtet skal behandle. Selskapsmøtet kan iverksette undersøkelser selv eller ved utvalg.
-Den enkelte deltaker har etter forutgående varsel rett til å undersøke og kontrollere selskapets registrerte regnskapsopplysninger, regnskapsmateriale og andre selskapsdokumenter av enhver art, og kan kreve enhver opplysning om selskapets anliggender. Kontrollretten kan utøves personlig eller ved en sakkyndig.
+(3) Den enkelte deltaker har etter forutgående varsel rett til å undersøke og kontrollere selskapets registrerte regnskapsopplysninger, regnskapsmateriale og andre selskapsdokumenter av enhver art, og kan kreve enhver opplysning om selskapets anliggender. Kontrollretten kan utøves personlig eller ved en sakkyndig.
 (4) Datterselskap plikter å gi morselskap de opplysninger som trengs for å vurdere konsernets stilling og resultatet av konsernets virksomhet. Opplysningsplikten etter forrige punktum gjelder tilsvarende overfor enkeltperson som har slik innflytelse over et selskap som nevnt i § 1-2 annet ledd.
 
 Eierskifte, løsingsrett m m
@@ -316,7 +316,7 @@ Uttreden
 § 2-33
 (1) Utløsingsummen beregnes på grunnlag av verdien av selskapets virksomhet på det tidspunkt som etter § 2-32 skal legges til grunn for beregningen. Ved verdiberegningen skal det tas hensyn til om selskapet fortsetter driften. Deltakernes kapitalkonti etter balansen i siste årsregnskap, korrigert for senere innskudd og utdelinger, skal ved verdiberegningen regnes som forpliktelser eller eiendeler for selskapet.
 (2) Selskapets egenkapital beregnet etter første ledd deles likt mellom deltakerne. I selskap med delt deltakeransvar skal det likevel deles etter den avtalte regel om ansvar for selskapsforpliktelser.
-Deltakernes andeler i selskapets egenkapital godskrives eller belastes deres kapitalkonti etter balansen i siste årsregnskap etter at disse er korrigert for senere innskudd og utdelinger. Viser den uttredende deltakers kapitalkonto positiv saldo, er dette hans kapitalandel. Viser hans kapitalkonto negativ saldo, er dette hans tapsandel.
+(3) Deltakernes andeler i selskapets egenkapital godskrives eller belastes deres kapitalkonti etter balansen i siste årsregnskap etter at disse er korrigert for senere innskudd og utdelinger. Viser den uttredende deltakers kapitalkonto positiv saldo, er dette hans kapitalandel. Viser hans kapitalkonto negativ saldo, er dette hans tapsandel.
 (4) For stille deltaker gjelder bestemmelsene i de foregående ledd innen rammen av ansvarsbegrensningen.
 (5) Bestemmelsene i denne paragraf kan fravikes ved avtale.
 
@@ -328,7 +328,7 @@ Som vilkår for utbetaling etter første ledd kan selskapet og de øvrige deltak
 
 § 2-35
 (1) Deltaker som trer ut av selskapet, blir ikke overfor selskapskreditorene fri sitt ansvar for de forpliktelser som påhvilte selskapet ved hans uttreden, før kreditor må anses for å ha fritatt ham for ansvar.
-Den som trer ut kan skriftlig på papir anmode selskapets kreditorer om å bli fritatt for ansvaret. Svarer en kreditor ikke innen 3 måneder etter at en slik anmodning er kommet fram, anses han for å ha fritatt uttrederen for ansvar.
+(2) Den som trer ut kan skriftlig på papir anmode selskapets kreditorer om å bli fritatt for ansvaret. Svarer en kreditor ikke innen 3 måneder etter at en slik anmodning er kommet fram, anses han for å ha fritatt uttrederen for ansvar.
 (3) Annet ledd gjelder tilsvarende for uttrederens ansvar overfor deltakerne.
 (4) Må deltaker som har trådt ut av selskapet innfri en selskapsforpliktelse, gjelder § 2-5 tilsvarende.
 
@@ -512,7 +512,7 @@ Selskapets midler kan ikke deles ut eller kreves utdelt til deltakerne i større
 (3) Selskap kan ikke gi lån med sikte på at skyldneren eller noen som handler i forståelse med ham, skal erverve andeler i selskapet eller aksjer eller andeler i selskap i samme konsern. Tilsvarende forbud gjelder for sikkerhetstillelse. Kongen kan ved forskrift eller i det enkelte tilfelle gjøre unntak fra første eller annet punktum.
 (4) Bestemmelsene foran i denne paragrafen gjelder ikke for lån eller sikkerhetsstillelse for annet selskap i samme konsern eller for kredittytelse med vanlig løpetid i forbindelse med forretningsavtaler.
 (5) Bestemmelsene i de foregående ledd gjelder heller ikke lån til deltaker eller noen som er likestilt med deltaker i annet ledd bokstav a til d, når skyldneren er ansatt i hovedstilling i selskapet eller annet selskap i samme konsern, og lånet er ytet i henhold til en fast låneordning eller lignende som selskapet har for de ansatte. Unntaket i leddet her gjelder ikke dersom deltakeren eier mer enn 1 % av selskapskapitalen. Tilhører selskapet et konsern, må vedkommende heller ikke eie mer enn 1 % av selskapskapitalen i noe annet konsernselskap. Like med deltakers egne andeler regnes andeler som eies av ektefelle eller mindreårig barn eller av selskap hvor vedkommende har slik innflytelse som nevnt i § 1-2 annet ledd. Det som er bestemt i dette ledd gjelder tilsvarende for sikkerhetstillelse.
-Uten hinder av tillitsverv etter annet ledd bokstav & til c kan ansatt ha lån eller sikkerhetstillelse som nevnt i femte ledd når han er valgt som de ansattes representant etter regiene i §§ 2-~9 og, 2-13. Like med ansatt regnes person som nevnt i annet ledd bokstav d i denne paragraf.
+(6) Uten hinder av tillitsverv etter annet ledd bokstav & til c kan ansatt ha lån eller sikkerhetstillelse som nevnt i femte ledd når han er valgt som de ansattes representant etter regiene i §§ 2-~9 og, 2-13. Like med ansatt regnes person som nevnt i annet ledd bokstav d i denne paragraf.
 
 Forhøyelse off nedsettelse av selskapskapitalen
 

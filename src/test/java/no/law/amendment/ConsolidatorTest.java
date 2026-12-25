@@ -406,6 +406,37 @@ public class ConsolidatorTest {
                 "! Nåværende første til tredje ledd blir annet til fjerde ledd."), why, why, why, why, why);
     }
 
+    /** LOV-2026-06-12-28, straffeloven § 68: our ledd are one ahead of the act's, and the text is like another ledd than the two. */
+    @Test
+    void textForAMovedLeddThatIsLikeAnother() {
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 5", null, new Unit("Inndragning kan foretas."), new Unit("Vurderingen legger vekt."), new Unit("Samtlige lovbrudd foreligger."), new Unit("Beviser kreves.")));
+        String[] moves = {"! § 5 første ledd oppheves.", "! Nåværende annet til fjerde ledd blir første til tredje ledd."};
+        assertLedd(change(law.copy(), moves[0], moves[1], "! § 5 annet ledd skal lyde:", "Samtlige lovbrudd finnes."),
+                "§ 5", "Vurderingen legger vekt.", "Samtlige lovbrudd finnes.", "Beviser kreves.");
+        assertNotApplied(change(law, moves[0], moves[1], "! § 5 annet ledd skal lyde:", "Beviser kreves alltid."), Collections.nCopies(5, "the text is like ledd 4, not ledd 3 or 2").toArray(new String[0]));
+    }
+
+    /** LOV-2021-05-28-51, aksjeloven § 5-16: "(2)" is the number of the ledd, and no part of its first sentence. */
+    @Test
+    void newFirstSentenceInALeddWithANumber() {
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 5", null, new Unit("(1) En."), new Unit("(2) To. Tre.")));
+        assertLedd(change(law.copy(), "! § 5 annet ledd nytt første punktum skal lyde:", "Ny.", "! Nåværende første og annet punktum blir annet og tredje punktum."),
+                "§ 5", "(1) En.", "(2) Ny. To. Tre.");
+        assertLedd(change(law.copy(), "! § 5 annet ledd første punktum oppheves."), "§ 5", "(1) En.", "(2) Tre.");
+        assertLedd(change(law, "! § 5 annet ledd første punktum skal lyde:", "(2) Ny."), "§ 5", "(1) En.", "(2) Ny. Tre.");
+    }
+
+    @Test
+    void lastLeddAfterMoves() {
+        assertNotApplied(change(threeLedd(), "! § 5 nytt første ledd skal lyde:", "Ny.", "! Nåværende første til tredje ledd blir annet til fjerde ledd.", "! § 5 siste ledd skal lyde:", "Helt ny."), Collections.nCopies(5, "which is the last ledd?").toArray(new String[0]));
+    }
+
+    @Test
+    void twoTextsForTheSameMovedLedd() {
+        assertNotApplied(change(threeLedd(), "! § 5 annet ledd skal lyde:", "Andre er ny.", "! § 5 nytt første ledd skal lyde:", "Ny.",
+                "! Nåværende første til tredje ledd blir annet til fjerde ledd.", "! § 5 tredje ledd skal lyde:", "Andre igjen."), Collections.nCopies(6, "two texts for ledd 2").toArray(new String[0]));
+    }
+
     /** LOV-2020-05-26-53: § 6 should have become § 10, so a later "§ 6 blir § 7" is about another §. */
     @Test
     void moveOfAProvisionThatShouldHaveMovedBefore() {
