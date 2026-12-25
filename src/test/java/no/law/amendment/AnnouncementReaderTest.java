@@ -497,6 +497,19 @@ public class AnnouncementReaderTest {
         }
     }
 
+    /** LOV-2014-06-20-24, LOV-2019-12-20-110, LOV-2009-12-11-112, LOV-1992-01-24-11: the changes are in the act, not in the law that act changes. */
+    @Test
+    void openingOfTheChangesInAPartOfAnAct() {
+        String act = "I lov 5. juni 2009 nr. 32 om endringer i folketrygdloven (ny alderspensjon) ";
+        for (String opening : new String[]{"gjøres følgende endringer i del I:", "gjøres i del II følgende endringer:", "vert gjort følgjande endringar i del I:",
+                "gjøres følgende endringer under lovens del IV:", "gjøres følgende endringer i overgangsreglene:", "gjøres disse endringene i loven del II:",
+                "gjøres i avsnitt I følgende endringer i endringene i lov 28. februar 1997 nr. 19 om folketrygd:"}) {
+            Announcement a = read("LOV-2009-12-11-112", act + opening, "! Endringen av § 19-8 skal lyde:", "Ny.", "! § 19-9 oppheves.");
+            assertAmendments(a, "LOV-2009-06-05-32: repeal § 19-9");
+            assertUnknown(a, "LOV-2009-06-05-32: Endringen av § 19-8 skal lyde: (not understood)");
+        }
+    }
+
     /** LOV-1991-07-04-49 */
     @Test
     void rulesOfALawThatShallRead() {
