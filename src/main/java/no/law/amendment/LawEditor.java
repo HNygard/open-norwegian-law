@@ -251,8 +251,17 @@ final class LawEditor {
     }
 
     private Chapter chapter(String number) {
+        return only(number, Function.identity());
+    }
+
+    /** The chapter that has the number after the act: its §§ are moved before the chapters get their new names. */
+    private Chapter chapterToBe(String number) {
+        return only(number, now -> chapterMoves.getOrDefault(now, now));
+    }
+
+    private Chapter only(String number, Function<String, String> toBe) {
         List<Chapter> found = law.chapters.stream()
-                .filter(c -> Provision.number(number).equals(NewTexts.chapterNumber(c.name))).collect(Collectors.toList());
+                .filter(c -> Provision.number(number).equals(toBe.apply(NewTexts.chapterNumber(c.name)))).collect(Collectors.toList());
         if (found.size() != 1) {
             throw new CannotApply((found.isEmpty() ? "no" : "several") + " chapter " + number);
         }
@@ -686,7 +695,7 @@ final class LawEditor {
     private boolean staysInPlace(Provision provision, List<Place> place) {
         String to = Provision.number(last(place).value);
         Chapter chapter = law.chapters.stream().filter(c -> c.provisions.contains(provision)).findFirst().get();
-        if (place.size() > 1 && place.get(0).kind == Kind.KAPITTEL && !withParts(chapter(place.get(0).value)).contains(chapter)) {
+        if (place.size() > 1 && place.get(0).kind == Kind.KAPITTEL && !withParts(chapterToBe(place.get(0).value)).contains(chapter)) {
             return false;
         }
         String before = chapterPrefix(provision.number());
@@ -804,7 +813,7 @@ final class LawEditor {
     /** A new § goes after the last one with a lower number. */
     private void place(Provision provision, List<Place> place) {
         if (place.size() > 1 && place.get(0).kind == Kind.KAPITTEL) {
-            placeIn(withParts(chapter(place.get(0).value)), provision);
+            placeIn(withParts(chapterToBe(place.get(0).value)), provision);
             return;
         }
         if (placeInItsChapter(provision)) {

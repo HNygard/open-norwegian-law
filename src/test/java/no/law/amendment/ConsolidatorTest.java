@@ -902,6 +902,19 @@ public class ConsolidatorTest {
         assertOutline(result, "Kapittel 1. Formål: § 1-1", "Kapittel 2. Slutt: § 2-1, § 2-2");
     }
 
+    /** LOV-2020-06-19-91: chapter V A of barnehageloven becomes VII, the old VII becomes XI, and "§§ 19 a til 19 j blir nye §§ 31 til 40 i kapittel VII". */
+    @Test
+    void provisionsThatMoveWithinAChapterThatGetsTheNumberOfAnother() {
+        StructuredLaw law = twoChapters();
+        Chapter third = new Chapter("Kapittel 3. Ikrafttredelse", 1);
+        third.provisions.add(provision("§ 12", null, new Unit("Tolv.")));
+        law.chapters.add(third);
+        Consolidated result = change(law, "! Nåværende kapittel 3 blir kapittel 5.", "! Nåværende kapittel 2 blir kapittel 3.", "! Nåværende § 12 blir ny § 40 i kapittel 5.",
+                "! Nåværende §§ 8 og 9 blir nye §§ 31 og 32 i kapittel 3.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 3. Slutt: § 31, § 32", "Kapittel 5. Ikrafttredelse: § 40");
+    }
+
     /** LOV-2023-06-16-44: the old chapter 19 of skatteloven moves, in a line that is not understood. */
     @Test
     void newChapterForOneThatMovesInAnUnreadLine() {
