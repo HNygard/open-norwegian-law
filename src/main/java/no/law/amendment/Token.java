@@ -30,7 +30,7 @@ final class Token {
     static final String QUOTED = "(?:«[^»]*»|\"[^\"]*\"|“[^”]*”|”[^”]*”)";
     /** The end of a word. */
     private static final String END = "(?!\\w)";
-    private static final String ANY_ORDINAL = "(?:" + String.join("|", ORDINALS.keySet()) + ")";
+    static final String ANY_ORDINAL = "(?:" + String.join("|", ORDINALS.keySet()) + ")";
     /** A letter after a number is part of it: "§ 10 a", "§ 55 i". But not the i in "§ 42 i kapittel 6". */
     private static final String NUMBER_PART = "\\d+(?:\\s?(?!i\\s+(?:(?:ny|nytt|nye)\\s+)?(?:kap|lov|avsnitt))[a-zæøå]" + END + ")?";
 
@@ -60,7 +60,7 @@ final class Token {
                 + "(?:\\s+(?:slik|som\\s+følger|som\\s+følgjer))?" + END + "|:"),
         NEW("(?:ny|nytt|nye)" + END),
         NEW_AFTER("\\((?:ny|nytt|nye)\\)"),
-        NOW("(?:nåværende|noverande|nåverende|nåverande|någjeldende|någjeldande|gjeldende|gjeldande)" + END),
+        NOW("(?:nåværende|noverande|nåverende|nåverande|noværande|tidligere|tidlegare|någjeldende|någjeldande|gjeldende|gjeldande)" + END),
         TIL("til(?:\\s+og\\s+med)?" + END + "|[–-]"),
         AND("(?:og|samt)" + END + "|,"),
         NOISE("(?:i|skal|som|følgende|følgjande)" + END),
