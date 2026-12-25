@@ -146,6 +146,7 @@ public class AnnouncementReader {
         final boolean listed;
         final List<Block> blocks = new ArrayList<>();
         NamedProvisions provisions;
+        List<Place> madeIn;
         String why;
 
         Open(String part, String lawId, String line, List<Operation> operations, boolean listed, String why) {
@@ -166,6 +167,16 @@ public class AnnouncementReader {
         }
     }
 
+    /** "Nye kapitler 21 til 31 plasseres i annen del, og skal lyde:" */
+    private static final Pattern PLACED_IN_PART = Pattern.compile("(?iu)\\bplasseres i (\\w+ del)\\b");
+    /** "§ 101 i lov 20. mai 2005 nr. 28 blir § 401, og skal lyde slik:" */
+    private static final Pattern MOVES_FROM_LAW = Pattern.compile("(?iu)^(?:de delene av )?§ ?\\d+ i lov [^§]* blir § ?\\d+");
+    private static final Pattern MOVE_OF_PROVISION = Pattern.compile("^Nåværende § ?(\\d{1,4}) blir § ?(\\d{1,4}) ");
+    /** "I straffeloven 2005 tredje del gjøres følgende endringer:" */
+    private static final Pattern OPENS_UNKNOWN_LAW = Pattern.compile("(?iu)I [^.:]*lov(?:en|a)?\\b[^.:]* gjøres følgende endring(?:er)?:");
+    /** "Annen del skal lyde:", with its chapters after it. */
+    private static final Pattern WHOLE_PART = Pattern.compile("(?iu)\\p{L}+ del skal lyde:");
+
     private final Announcement out;
     private final Map<String, String> lawNames;
     /** "ligningsloven" to the laws this act calls that */
@@ -175,6 +186,8 @@ public class AnnouncementReader {
     private String lawId;
     /** In a § of the announced law that changes another law: a heading there is a heading in that law. */
     private boolean inOwnProvision;
+    /** The instruction whose text is a § with changes of other laws in it. */
+    private Open movedToOwnProvision;
     /** The § of the act itself that we are in, and the number in it: "§ 44/nr 1" */
     private List<Place> madeIn = Collections.emptyList();
     /** In a part about an act that changes laws. The names of those laws are headings in it. */
@@ -366,6 +379,7 @@ public class AnnouncementReader {
         close();
         open = new Open(part, lawId, line, operations, listed, why);
         open.provisions = provisionsOf(line, operations);
+        open.madeIn = madeIn;
         lastNamed = open.provisions;
         Operation last = operations.isEmpty() ? null : operations.get(operations.size() - 1);
         context = last == null ? Collections.emptyList() : last.to != null ? last.to : last.place;
@@ -393,8 +407,18 @@ public class AnnouncementReader {
         if (done == null) {
             return;
         }
-        List<Amendment> amendments = done.operations.stream().filter(o -> o.action != Action.CONTEXT)
-                .map(o -> new Amendment(done.part, done.lawId, o, done.line, done.listed, madeIn)).collect(Collectors.toList());
+        Matcher inPart = PLACED_IN_PART.matcher(done.line);
+        if (inPart.find()) {
+            done.blocks.add(0, Block.heading(new Unit(inPart.group(1))));
+        }
+        List<Operation> operations = done.operations;
+        if (done.why != null && WHOLE_PART.matcher(done.line).matches() && !NewTexts.chaptersOfPart(done.line, done.blocks).isEmpty()) {
+            operations = NewTexts.chaptersOfPart(done.line, done.blocks).stream()
+                    .map(c -> Operation.of(Action.INSERT, Collections.singletonList(new Place(Kind.KAPITTEL, c)))).collect(Collectors.toList());
+            done.why = null;
+        }
+        List<Amendment> amendments = operations.stream().filter(o -> o.action != Action.CONTEXT)
+                .map(o -> new Amendment(done.part, done.lawId, o, done.line, done.listed, done.madeIn)).collect(Collectors.toList());
         List<Amendment> wanting = amendments.stream().filter(Amendment::hasNewText).collect(Collectors.toList());
         if (done.why == null && done.lawId == null) {
             done.why = "which law?";
@@ -523,7 +547,14 @@ public class AnnouncementReader {
                 readPart(block.name, beforeProvision);
                 break;
             case OWN_PROVISION:
-                close();
+                Place place = new Place(Kind.PARAGRAF, Provision.number(block.name));
+                if (awaitsText() && open.operations.stream().anyMatch(o -> o.place.equals(Collections.singletonList(place)))) { // "§ 401 blir § 411 og skal lyde:"
+                    open.blocks.add(Block.provision(block.provision));
+                    movedToOwnProvision = open;
+                } else {
+                    close();
+                    movedToOwnProvision = null;
+                }
                 out.newLaw = true;
                 inOwnProvision = true;
                 madeIn = Collections.singletonList(new Place(Kind.PARAGRAF, Provision.number(block.name)));
@@ -679,6 +710,9 @@ public class AnnouncementReader {
                 changeLaw(LawIds.id(law));
             }
             startUnknown(text, "not understood");
+        } else if (!block.lawText && takesText() && OPENS_UNKNOWN_LAW.matcher(text).matches()) {
+            close();
+            lawId = null;
         } else if (takesText()) {
             open.blocks.add(block);
         }
@@ -717,6 +751,12 @@ public class AnnouncementReader {
             repealLaws(text, Collections.singletonList(lawId));
             return true;
         }
+        if (isNextMove(text)) {
+            changeLaw(movedToOwnProvision.lawId);
+            madeIn = Collections.emptyList();
+            inOwnProvision = false;
+            movedToOwnProvision = null;
+        }
         boolean awaitsLawTitle = awaitsText() && open.isAbout(Kind.TITTEL);
         if (!block.lawText && NUMBERED.matcher(text).find() && withoutNumber(text).startsWith("I lov ")
                 && text.contains(" oppheves endringen i lov ")) {
@@ -740,6 +780,14 @@ public class AnnouncementReader {
             start(text, operations, false, null);
         }
         return !operations.isEmpty();
+    }
+
+    /** "Nåværende § 402 blir § 412" after "Nåværende § 401 blir § 411" and the changes of other laws in that §: it is about the first law again. */
+    private boolean isNextMove(String text) {
+        Matcher move = MOVE_OF_PROVISION.matcher(text);
+        Matcher before = MOVE_OF_PROVISION.matcher(movedToOwnProvision == null ? "" : movedToOwnProvision.line);
+        return move.find() && before.find() && Integer.parseInt(move.group(1)) == Integer.parseInt(before.group(1)) + 1
+                && Integer.parseInt(move.group(2)) == Integer.parseInt(before.group(2)) + 1;
     }
 
     // ---- Which law
@@ -768,9 +816,10 @@ public class AnnouncementReader {
                 return false;
             }
         }
-        String rest = bare.substring(law.end());
+        boolean moves = name == null && MOVES_FROM_LAW.matcher(bare).find();
+        String rest = moves ? bare : bare.substring(law.end());
         Matcher opening = OPENING.matcher(rest);
-        boolean opens = opening.find();
+        boolean opens = !moves && opening.find();
         List<Operation> operations = Collections.emptyList();
         Matcher start = INSTRUCTION_START.matcher(rest);
         while (!opens && operations.isEmpty() && start.find()) {

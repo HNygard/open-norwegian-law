@@ -19,6 +19,8 @@ public class Provision {
     public boolean missesChange;
     /** A move of the § was left out: a later line about this number may mean another §. */
     public boolean missesMove;
+    /** The number it had before it was last moved. */
+    public String movedFrom;
     /** Its ledd before the whole § was last written anew: until that is in force, a later act may still change those. */
     public List<Unit> before = new ArrayList<>();
 
@@ -35,6 +37,7 @@ public class Provision {
         copy.uncertain.addAll(uncertain);
         copy.missesChange = missesChange;
         copy.missesMove = missesMove;
+        copy.movedFrom = movedFrom;
         before.forEach(l -> copy.before.add(l.copy()));
         return copy;
     }

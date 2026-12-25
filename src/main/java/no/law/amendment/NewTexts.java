@@ -76,6 +76,22 @@ final class NewTexts {
         }
     }
 
+    /** The numbers of the chapters in the text of "Annen del", when it is about that part and starts with them. */
+    static List<String> chaptersOfPart(String line, List<Block> blocks) {
+        if (blocks.size() < 2 || !isHeadingOfPart(blocks.get(0)) || !partNumber(line).equals(partNumber(blocks.get(0).text())) || blocks.get(1).type == Block.Type.PROVISION
+                || chapterNumber(blocks.get(1).text()) == null) {
+            return Collections.emptyList();
+        }
+        return blocks.stream().filter(b -> b.type != Block.Type.PROVISION && !b.lawText && CHAPTER.matcher(b.text()).find())
+                .map(b -> chapterNumber(b.text())).collect(Collectors.toList());
+    }
+
+    /** "2" of "Annen del. De straffbare handlingene" and "Del II", or null. */
+    static String partNumber(String name) {
+        Matcher part = LAW_PART.matcher(name == null ? "" : name);
+        return !part.find() ? null : part.group(1) != null ? Provision.number(part.group(1)) : Token.ordinal(part.group(2));
+    }
+
     /** "Fjerde del: Byggsaksdel", which has chapters in it. */
     static boolean isHeadingOfPart(Block block) {
         return block.type != Block.Type.PROVISION && !block.lawText && LAW_PART.matcher(block.text()).find();
@@ -85,7 +101,7 @@ final class NewTexts {
         return block.type != Block.Type.PROVISION && !block.lawText && number.equals(chapterNumber(block.text()));
     }
 
-    private static final Pattern LAW_PART = Pattern.compile("^(?:del\\s+(?:\\d+|[ivx]+)|" + Token.ANY_ORDINAL + "\\s+del)(?!\\w)", FLAGS);
+    private static final Pattern LAW_PART = Pattern.compile("^(?:del\\s+(\\d+|[ivx]+)|(" + Token.ANY_ORDINAL + ")\\s+del)(?!\\w)", FLAGS);
     private static final Pattern CHAPTER = Pattern.compile("^kap(?:ittel|itel|\\.)?\\s*(\\d+(?:[-–]\\d+)*\\s?(?:[a-zæøå](?!\\w))?|[ivxlc]+(?!\\w))", FLAGS);
     private static final Pattern NUMBER_FIRST = Pattern.compile("^(\\d+(?:\\s?[a-z])?)\\.?\\s*kap", FLAGS);
     private static final Pattern ROMAN_ONLY = Pattern.compile("^([IVXLC]+)\\b");
