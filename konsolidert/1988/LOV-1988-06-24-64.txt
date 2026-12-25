@@ -10,7 +10,7 @@ Lov om utlendingers adgang til riket og deres opphold her (utlendingsloven) og e
 
 OPPHEVET ved LOV-2008-05-15-35
 
-IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 82 endringer er ikke satt inn:
   LOV-1991-07-20-68: § 41 nåværende tredje ledd blir annet ledd nytt annet punktum. (not understood)
   LOV-1992-07-03-94: Tredje ledd skal lyde: (not understood)
   LOV-1992-07-03-94: Nytt fjerde ledd skal lyde: (not understood)
@@ -51,7 +51,6 @@ IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
   LOV-1999-07-16-67: Nåværende tredje til sjette ledd blir nye fjerde til syvende ledd. (an earlier change of § 47 was left out)
   LOV-1999-12-03-82: § 37 c annet ledd tredje punktum skal lyde: (no § 37c)
   LOV-1999-12-03-82: § 37 c tredje ledd siste punktum skal lyde: (no § 37c)
-  LOV-2001-06-15-72: § 37 fjerde ledd skal lyde: (1 places, 2 texts)
   LOV-2001-06-15-72: § 37 c tittel og første ledd skal lyde: (not understood)
   LOV-2002-06-21-36: Overskriften til kapittel 8 skal lyde: (no chapter 8)
   LOV-2002-06-21-36: § 50 første til tredje ledd skal lyde: (no § 50)
@@ -72,7 +71,6 @@ IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
   LOV-2002-06-28-54: Nåværende tredje til sjuende ledd blir fjerde til nytt åttende ledd. (no § 58)
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
   LOV-2003-07-04-78: § 47 fjerde ledd skal lyde: (an earlier change of § 47 was left out)
-  LOV-2003-07-04-81: § 37 femte ledd skal lyde: (an earlier change of § 37 was left out)
   LOV-2004-07-02-66: § 47 nytt sjuende ledd skal lyde: (an earlier change of § 47 was left out)
   LOV-2004-07-02-66: Någjeldende sjuende ledd blir nytt åttende ledd. (an earlier change of § 47 was left out)
   LOV-2005-05-13-26: § 47 tredje ledd bokstav b skal lyde: (an earlier change of § 47 was left out)
@@ -84,7 +82,7 @@ IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
   LOV-2006-01-06-1: Nåværende § 58 femte til åttende ledd blir fjerde til syvende ledd. (no § 58)
   LOV-2006-01-06-1: Nåværende § 58 femte til åttende ledd blir fjerde til syvende ledd. (no § 58)
   LOV-2006-01-06-1: Nåværende § 58 femte til åttende ledd blir fjerde til syvende ledd. (no § 58)
-  LOV-2006-06-30-37: § 37 femte ledd skal lyde: (an earlier change of § 37 was left out)
+  LOV-2006-06-30-37: § 37 femte ledd skal lyde: (ledd 5 may be the end of ledd 4)
   LOV-2007-06-15-20: Ny § 37 f DNA-testing skal lyde: (not understood)
   LOV-2007-06-15-20: Ny § 37 g Aldersundersøkelse skal lyde: (not understood)
   LOV-2007-06-29-41: § 37 d Utlendingsinternat skal lyde: (not understood)
@@ -420,12 +418,13 @@ Dersom det foreligger skjellig grunn til mistanke om at utlending, i strid med p
 Det kan tas fotografi og fingeravtrykk av utlending som
   a) ikke kan dokumentere sin identitet eller det er grunn til å anta at utlendingen oppgir falsk identitet,
   b) søker asyl eller en tillatelse etter loven,
-  c) har fått avslag på søknad om asyl eller en tillatelse etter loven, eller
+  c) har fått avslag på søknad om asyl eller tillatelse etter loven, eller
   d) er bortvist eller utvist eller som antas å oppholde seg ulovlig i riket.
-Fingeravtrykk tatt i medhold av fjerde ledd kan registreres i et EDB-basert fingeravtrykkregister. Kongen kan ved forskrift gi nærmere regler for føring og bruk av registeret.
+For behandling av fingeravtrykk i henhold til avtale mellom Norge, Island og Det europeiske fellesskap om kriterier og mekanismer for å avgjøre hvilken stat som er ansvarlig for behandlingen av en asylsøknad som fremlegges i Norge, Island eller en medlemsstat, gjelder reglene i § 37 e.
+Fingeravtrykk tatt i medhold av fjerde ledd kan registreres i et EDB-basert fingeravtrykkregister. Kongen kan ved forskrift gi nærmere regler for føring og bruk av registeret. Politiet kan bruke registeret i forbindelse med etterforsking av en eller flere handlinger som kan medføre høyere straff enn fengsel i 6 måneder.
 Dersom utlending nekter å oppgi sin identitet, eller det er skjellig grunn til mistanke om at utlending oppgir falsk identitet, kan utlendingen pålegges meldeplikt eller bestemt oppholdssted. Dersom slikt pålegg ikke overholdes eller anses åpenbart utilstrekkelig, kan utlendingen pågripes og fengsles, jfr. § 37 d. Samlet fengslingstid kan ikke overstige 12 uker, med mindre det foreligger særlige grunner.
 Kongen kan gi nærmere regler ved forskrift.
-[usikker: LOV-2001-06-15-72, LOV-2003-07-04-81, LOV-2006-06-30-37, LOV-2009-01-09-1]
+[usikker: LOV-2006-06-30-37, LOV-2009-01-09-1]
 
 § 37 e. Behandling av fingeravtrykk. Eurodac
 Som ledd i samarbeidet i henhold til avtalene mellom Norge, Island og Det europeiske fellesskap og mellom Norge, Island og Sveits om kriterier og mekanismer for å avgjøre hvilken stat som er ansvarlig for behandlingen av en asylsøknad som fremlegges i Norge, Island, Sveits eller en medlemsstat, kan fingeravtrykk tas av utlending som har fylt 14 år og som

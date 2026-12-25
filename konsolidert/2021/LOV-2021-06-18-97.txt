@@ -8,15 +8,11 @@ Endringslover: LOV-2022-03-25-13, LOV-2022-06-10-35, LOV-2022-06-10-39, LOV-2022
 
 Lov om barnevern (barnevernsloven)
 
-IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
-  LOV-2022-06-10-35: § 3-3 nytt tredje ledd skal lyde: (1 places, 2 texts)
+IKKE FULLSTENDIG: 4 endringer er ikke satt inn:
   LOV-2022-06-10-39: Lov om endringer i friskolelova (nytt navn på loven og oppheving av to godkjenningsgrunnlag) (listed as changed, but no change was read)
   LOV-2023-06-02-17: Lov om endringer i lov om midlertidige endringer i lovverket som følge av ankomst av fordrevne fra Ukraina (videreføring mv.) (listed as changed, but no change was read)
   LOV-2023-06-16-41: § 13-1 første ledd annet punktum skal lyde: (§ 13-1 ledd 1 has no punktum 2)
-  LOV-2024-06-25-53: § 3-3 tredje ledd skal lyde: (1 places, 2 texts)
-  LOV-2025-06-20-39: § 3-3 tredje ledd skal lyde: (an earlier change of § 3-3 was left out)
   LOV-2025-06-20-40: § 3-4 tredje ledd skal lyde: (§ 3-4 has text between its ledd)
-  LOV-2026-06-12-22: § 3-3 tredje ledd skal lyde: (1 places, 2 texts)
 
 Prop.133 L (2020–2021), Innst.625 L (2020–2021), Lovvedtak 173 (2020–2021). Stortingets første og andre gangs behandling hhv. 10. og 14. juni 2021. Fremmet av Barne- og familiedepartementet.
 Følgende lov oppheves:
@@ -157,7 +153,11 @@ Barnevernstjenesten kan tilby et konkret fosterhjem eller en institusjon som hje
   f) gjennomføringen av tilsyn, oppfølging av barnet og utgiftsfordeling i forbindelse med oppholdet er avtalt med myndighetene i den aktuelle staten
   g) vilkårene etter konvensjonens artikkel 33 er oppfylt.
 Barnevernstjenesten kan samtykke til at et barn som har sitt vanlige bosted i en stat som har tiltrådt konvensjon 19. oktober 1996 om jurisdiksjon, lovvalg, anerkjennelse, fullbyrdelse og samarbeid vedrørende foreldremyndighet og tiltak for beskyttelse av barn, kan få opphold i et konkret fosterhjem eller en institusjon i Norge. Samtykke kan gis bare dersom vilkårene i første ledd er oppfylt. Barnevernstjenesten skal søke Utlendingsdirektoratet om oppholdstillatelse for barnet når det er nødvendig. Barnevernstjenesten kan ikke samtykke til oppholdet før barnet har fått oppholdstillatelse.
-[usikker: LOV-2022-06-10-35, LOV-2024-06-25-53, LOV-2025-06-20-39, LOV-2026-06-12-22]
+Når det som følge av krigen i Ukraina er nødvendig å evakuere barn som er under omsorg av ukrainske myndigheter, kan barnevernstjenesten samtykke til at barn gis opphold i et fosterhjem eller en institusjon i Norge etter en anmodning fra ukrainske myndigheter, dersom
+  a) tiltaket er forsvarlig og til barnets beste
+  b) det er inngått en avtale med kompetente ukrainske myndigheter
+  c) vilkår etter artikkel 33 i konvensjon 19. oktober 1996 om jurisdiksjon, lovvalg, anerkjennelse, fullbyrdelse og samarbeid vedrørende foreldremyndighet og tiltak for beskyttelse av barn, er oppfylt.
+Barnevernstjenesten skal sørge for at barnet registreres med søknad om beskyttelse eller søknad om opphold hos utlendingsmyndighetene. Dersom barnet har vanlig bosted i Norge når den ekstraordinære situasjonen opphører, skal barnevernstjenesten vurdere om vilkårene for å anmode om en overføring av jurisdiksjon til barnets tidligere bostedsstat er oppfylt.
 
 § 3-4. Pålegg om hjelpetiltak
 Når vilkårene etter § 3-1 første ledd er oppfylt, og det er nødvendig for å sikre barnet tilfredsstillende omsorg eller beskyttelse, kan barneverns- og helsenemnda vedta følgende hjelpetiltak uten at de private partene har samtykket til det:

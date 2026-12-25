@@ -8,7 +8,7 @@ Endringslover: LOV-1997-02-28-20, LOV-1997-06-06-35, LOV-1997-06-06-36, LOV-1997
 
 Lov om folketrygd (folketrygdloven).
 
-IKKE FULLSTENDIG: 1202 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-1997-02-28-20: Innholdsoversikten innledningsvis i kapittel 15 skal lyde: (not understood)
   LOV-1997-02-28-20: § 15-8 Refusjon i underholdsbidrag blir ny § 15-10 Refusjon i underholdsbidrag. (not understood)
   LOV-1997-02-28-20: § 15-10 Fødselsstønad til enslig mor oppheves. (not understood)
@@ -608,7 +608,6 @@ IKKE FULLSTENDIG: 1202 endringer er ikke satt inn:
   LOV-2014-06-20-24: Deloverskrift IV i kapittel 3 skal lyde: (not understood)
   LOV-2014-06-20-24: Nytt sjette strekpunkt i innholdsfortegnelsen til kapittel 16 skal lyde: (not understood)
   LOV-2014-06-20-24: Nytt niende strekpunkt i innholdsfortegnelsen til kapittel 17 skal lyde: (not understood)
-  LOV-2014-06-20-24: § 17-4 fjerde ledd skal lyde: (1 places, 2 texts)
   LOV-2014-06-20-24: Sjette strekpunkt i innholdsfortegnelsen til kapittel 18 skal lyde: (not understood)
   LOV-2014-06-20-24: Nytt strekpunkt sytten i innholdsfortegnelsen til kapittel 19 skal lyde: (not understood)
   LOV-2014-06-20-24: Nytt strekpunkt tyve skal lyde: (not understood)
@@ -726,6 +725,7 @@ IKKE FULLSTENDIG: 1202 endringer er ikke satt inn:
   LOV-2016-08-12-77: § 14-7 tredje ledd skal lyde: (an earlier change of § 14-7 was left out)
   LOV-2016-08-12-77: § 14-6 fjerde ledd bokstav e skal lyde: (e wanted, f given)
   LOV-2016-12-20-105: § 11-22 første ledd første punktum skal lyde: (no § 11-22)
+  LOV-2016-12-20-105: § 12-2 fjerde ledd skal lyde: (an earlier change of § 12-2 was left out)
   LOV-2016-12-20-105: § 12-18 fjerde ledd første punktum skal lyde: (an earlier change of § 12-18 was left out)
   LOV-2016-12-20-105: § 12-19 første ledd første punktum skal lyde: (no § 12-19)
   LOV-2016-12-20-105: § 12-20 første ledd første punktum skal lyde: (no § 12-20)
@@ -735,7 +735,6 @@ IKKE FULLSTENDIG: 1202 endringer er ikke satt inn:
   LOV-2016-12-20-105: § 19-21 første ledd første punktum skal lyde: (an earlier change of § 19-21 was left out)
   LOV-2016-12-20-105: § 19-22 første ledd første punktum skal lyde: (an earlier change of § 19-22 was left out)
   LOV-2016-12-20-105: § 20-22 første ledd første punktum skal lyde: (an earlier change of § 20-22 was left out)
-  LOV-2016-12-20-105: § 12-2 fjerde ledd skal lyde: (1 places, 2 texts)
   LOV-2016-12-20-110: § 23-2 åttende ledd annet punktum skal lyde: (an earlier change of § 23-2 was left out)
   LOV-2016-12-20-110: § 23-3 fjerde ledd skal lyde: (an earlier change of § 23-3 was left out)
   LOV-2016-12-20-110: § 24-4 første ledd annet punktum skal lyde: (an earlier change of § 24-4 was left out)
@@ -877,7 +876,7 @@ IKKE FULLSTENDIG: 1202 endringer er ikke satt inn:
   LOV-2019-12-20-84: § 12-15 andre ledd andre punktum oppheves. Nåværende tredje punktum blir andre punktum. (§ 12-15 ledd 2 has no punktum 2)
   LOV-2019-12-20-84: § 17-3 første ledd bokstav c skal lyde: (an earlier change of § 17-3 was left out)
   LOV-2019-12-20-84: § 17-3 tredje ledd skal lyde: (an earlier change of § 17-3 was left out)
-  LOV-2019-12-20-84: § 17-4 fjerde ledd bokstav c andre punktum skal lyde: (an earlier change of § 17-4 was left out)
+  LOV-2019-12-20-84: § 17-4 fjerde ledd bokstav c andre punktum skal lyde: (§ 17-4 ledd 4 bokstav c has no punktum 2)
   LOV-2019-12-20-84: § 18-2 tredje ledd skal lyde: (an earlier change of § 18-2 was left out)
   LOV-2019-12-20-84: § 19-8 sjuende ledd oppheves. Nåværende åttende og niende ledd blir sjuende og åttende ledd. (an earlier change of § 19-8 was left out)
   LOV-2019-12-20-84: § 19-8 sjuende ledd oppheves. Nåværende åttende og niende ledd blir sjuende og åttende ledd. (an earlier change of § 19-8 was left out)
@@ -3370,8 +3369,12 @@ Den som ikke fyller vilkåret i første ledd, får likevel pensjon eller overgan
   a) tilleggspensjon,
   b) grunnpensjon etter en trygdetid som svarer til det antall poengår tilleggspensjonen er beregnet etter.
 Det ytes særtillegg på grunnlag av samme trygdetid som grunnpensjonen ytes etter.
-Pensjon eller overgangsstønad etter unntaksbestemmelsene i § 17-3 fjerde, femte og sjuende ledd, tilleggspensjon etter bestemmelsene i § 3-21 om medregning av framtidige pensjonspoeng for unge uføre, og garantert tilleggspensjon etter bestemmelsene i § 3-22 beholdes bare så lenge den gjenlevende er medlem i trygden. Det samme gjelder pensjon eller overgangsstønad til en flyktning som får pensjonen beregnet på grunnlag av bestemmelsene i § 3-2 sjette ledd og § 3-9 tredje ledd.
-[usikker: LOV-2014-06-20-24, LOV-2019-12-20-84, LOV-2020-12-18-138, LOV-2020-12-18-139, LOV-2021-05-07-30, LOV-2023-06-16-36]
+Pensjon eller overgangsstønad
+  a) etter unntaksbestemmelsene i § 17-3 fjerde, femte og sjuende ledd,
+  b) med tilleggspensjon etter tidligere bestemmelser om medregning av framtidige pensjonspoeng for unge uføre i loven her slik de lød før lov 16. desember 2011 nr. 59 om endringer i folketrygdloven trådte i kraft, og
+  c) med garantert tilleggspensjon etter bestemmelsene i § 3-22
+beholdes bare så lenge den gjenlevende er medlem i trygden. Det samme gjelder pensjon eller overgangsstønad til en flyktning som får pensjonen beregnet på grunnlag av bestemmelsene i § 3-2 sjette ledd og § 3-9 tredje ledd.
+[usikker: LOV-2019-12-20-84, LOV-2020-12-18-138, LOV-2020-12-18-139, LOV-2021-05-07-30, LOV-2023-06-16-36]
 
 § 17-5. Vilkår for pensjon
 Det er et vilkår for rett til pensjon at den gjenlevende

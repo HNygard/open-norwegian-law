@@ -467,6 +467,26 @@ public class ConsolidatorTest {
                 "ledd 2 may be the end of ledd 1");
     }
 
+    /** LOV-2020-05-20-42, § 39: the act puts the old last ledd at the end of the first one, and does not say so. */
+    @Test
+    void textAfterTheListThatIsTheLastLedd() {
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 5", null, withList().provision("5").ledd.get(0), new Unit("Andre."), new Unit("Vedtak gjelder bare innen fylket dersom ikke annet fremgår.")));
+        String[] lines = {"! § 5 første ledd skal lyde:", "Tillatelse kreves ikke når", "a) tiltaket er lite", "Vedtak etter a gjelder bare innen fylket dersom ikke annet fremgår."};
+        assertNotApplied(change(law.copy(), lines), "ledd 3 may be the end of ledd 1");
+        lines[3] = "Øvrige vedtak gjelder dersom kommunen har samtykket.";
+        assertNotApplied(change(law.copy(), lines));
+        assertNotApplied(change(law, "! § 5 første ledd skal lyde:", "Tillatelse kreves ikke når", "a) tiltaket er lite", "Vedtak etter a gjelder bare innen fylket dersom ikke annet fremgår.", "! § 5 tredje ledd oppheves."));
+    }
+
+    /** LOV-2006-06-30-37, § 37: "femte ledd" is what we have as the end of the fourth one. */
+    @Test
+    void newTextLikeTheEndOfTheLeddBefore() {
+        Unit first = withList().provision("5").ledd.get(0).copy();
+        first.after = new Unit("Fingeravtrykk behandles etter avtale mellom Norge og Danmark.");
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 5", null, first, new Unit("Politiet har tilgang til registeret.")));
+        assertNotApplied(change(law, "! § 5 annet ledd skal lyde:", "Fingeravtrykk behandles etter avtale mellom Norge og Island."), "ledd 2 may be the end of ledd 1");
+    }
+
     /** LOV-2020-05-26-53: § 6 should have become § 10, so a later "§ 6 blir § 7" is about another §. */
     @Test
     void moveOfAProvisionThatShouldHaveMovedBefore() {

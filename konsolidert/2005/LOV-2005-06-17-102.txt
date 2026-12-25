@@ -8,12 +8,11 @@ Endringslover: LOV-2013-02-01-6, LOV-2015-06-19-65, LOV-2020-04-17-27, LOV-2021-
 
 Lov om visse forhold vedrørende de politiske partiene (partiloven).
 
-IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 4 endringer er ikke satt inn:
   LOV-2013-02-01-6: § 19 fjerde ledd og femte ledd skal lyde: (§ 19 has text between its ledd)
   LOV-2013-02-01-6: § 19 fjerde ledd og femte ledd skal lyde: (§ 19 has text between its ledd)
   LOV-2020-04-17-27: Midlertidig lov om unntak fra kommuneloven, IKS-loven og partiloven (tiltak for å avhjelpe konsekvensene av utbruddet av Covid-19) (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2025-06-20-94: § 17 a første og andre ledd skal lyde: (2 places, 3 texts)
 
 Ot.prp.nr.84 (2004–2005), Innst.O.nr.129 (2004–2005) og Besl.O.nr.130 (2004–2005). Odels- og lagtingsvedtak hhv. 14. og 17. juni 2005. Fremmet av Moderniseringsdepartementet.
 Følgende lov oppheves:
@@ -116,14 +115,18 @@ Kapittel 4. Støtte fra andre. Regnskap, bokføring og innberetning. Offentliggj
 Det er tillatt for alle å gi bidrag til politiske partier og partiledd med de begrensninger som følger av § 17 a.
 
 § 17 a. Forbud mot bidrag fra enkelte bidragsytere. Særskilte plikter i tilknytning til ulovlige bidrag
-Politiske partier og partiledd kan ikke motta bidrag dersom giveren er ukjent for partiet (anonyme bidrag).
-Politiske partier og partiledd kan ikke motta bidrag fra:
-  a) rettssubjekter under statens eller annen offentlig myndighets kontroll,
-  b) utenlandske givere, det vil si privatpersoner som ikke er norske statsborgere eller som ikke oppfyller vilkårene for å ha stemmerett ved kommunestyre- og fylkestingsvalg, jf. valgloven § 2-2, eller juridiske personer som er registrert i utlandet.
+Politiske partier og partiledd kan ikke motta bidrag fra
+  a) givere som er ukjente for partiet (anonyme bidrag)
+  b) juridiske personer som har som formål eller vesentlig del av sin virksomhet å støtte politiske partier eller partiledd økonomisk
+  c) privatpersoner som har mottatt bidrag fra andre for å gi disse til politiske partier eller partiledd.
+Bidrag som nevnt i bokstav b og c i leddet her kan likevel mottas dersom partiet eller partileddet har mottatt dokumentasjon på hvem giveren har mottatt bidrag fra i forrige kalenderår og i inneværende kalenderår frem til tidspunktet bidraget til partiet eller partileddet ble gitt, og på størrelsen på bidragene.
+Politiske partier og partiledd kan heller ikke motta bidrag fra
+  a) rettssubjekter under statens eller annen offentlig myndighets kontroll
+  b) utenlandske givere, det vil si privatpersoner som ikke er norske statsborgere eller som ikke oppfyller vilkårene for å ha stemmerett ved kommunestyre- og fylkestingsvalg, jf. valgloven § 2-2, eller juridiske personer som er registrert i utlandet
+  c) givere som nevnt i første ledd første punktum bokstav b og c som har mottatt bidrag fra rettssubjekter som nevnt i bokstav a og b i leddet her.
 Med bidrag menes i denne paragraf enhver form for støtte.
 Ulovlige bidrag skal tilbakebetales til giver innen fire uker etter at de er mottatt. Bidrag som ikke kan tilbakebetales til giver, skal overføres til statskassen innen samme frist.
 Alle politiske partier og partiledd plikter å innberette ethvert bidrag etter denne paragraf som ikke er tilbakebetalt til giver eller overført til statskassen innen fristen i fjerde ledd. Reglene i § 19 første og annet ledd og § 20 sjette ledd gjelder tilsvarende. Slik innberetning skal gis senest fem måneder etter regnskapsårets avslutning.
-[usikker: LOV-2025-06-20-94]
 
 § 18. Regnskapsplikt, bokføringsplikt, innberetningsplikt mv.
 Alle politiske partier og partiledd som er nevnt i § 1 tredje ledd første punktum, har regnskapsplikt og bokføringsplikt etter denne loven og forskrift gitt med hjemmel i loven.

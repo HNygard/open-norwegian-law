@@ -10,7 +10,7 @@ Lov om forsikringsvirksomhet.
 
 OPPHEVET ved LOV-2005-06-10-44
 
-IKKE FULLSTENDIG: 29 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 28 endringer er ikke satt inn:
   LOV-1990-06-15-19: § 3-7 (forhøyelse av ansvarlig kapital) skal lyde: (not understood)
   LOV-1990-06-15-19: § 5-4 Representantskap tredje ledd skal lyde: (not understood)
   LOV-1990-06-15-19: § 5-5 (kontrollkomité) første ledd tredje punktum skal lyde: (not understood)
@@ -38,7 +38,6 @@ IKKE FULLSTENDIG: 29 endringer er ikke satt inn:
   LOV-2003-06-20-42: § 5-8 første ledd oppheves. Annet ledd blir første ledd. (an earlier change of § 5-8 was left out)
   LOV-2003-06-20-42: § 5-8 første ledd oppheves. Annet ledd blir første ledd. (an earlier change of § 5-8 was left out)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
-  LOV-2005-04-01-14: § 10-1 annet ledd skal lyde: (1 places, 2 texts)
   LOV-2005-06-10-43: Kapittel 9 Garantiordninger oppheves. (not understood)
 
 Ot.prp.nr.42 (1986–1987), Ot.prp.nr.32 (1987–1988), Innst.O.nr.60 (1987–1988), Besl.O.nr.79 (1987–1988) Odels- og Lagtingsvedtak hhv. 24. og 30. mai 1988. Fremmet av Finans- og tolldepartementet.
@@ -376,9 +375,11 @@ Kapittel 10 Avvikling og fusjon
 
 § 10-1. (avvikling av forsikringsselskap)
 Vedtak om avvikling, oppløsning eller flytting av forsikringsselskap må godkjennes av Kongen. Dette gjelder ikke hvis selskapets konsesjon trekkes tilbake. I så fall plikter styret straks å iverksette avvikling.
-Etter at vedtak som nevnt i første ledd første punktum er godkjent, må tegning av nye og fornyelse av eldre forsikringer ikke finne sted.
+Før vedtak som nevnt i første ledd kan godkjennes, skal selskapet godtgjøre at følgende er gjennomført til beskyttelse av forsikringstakerne og de sikrede:
+  1) Selskapet skal gi forsikringstakerne skriftlig informasjon om vedtaket og om hva vedtaket innebærer for forsikringstakerne og de sikredes rettigheter og sikkerhet.
+  2) Dersom vedtaket innebærer endringer av betydning for forsikringstakerne eller de sikredes rettigheter eller for sikkerheten for deres krav, har forsikringstakerne rett til å si opp forsikringsavtalen uten kostnader. Selskapet skal gi forsikringstakerne skriftlig varsel om denne retten, samt fastsette en rimelig frist for når oppsigelsen må være foretatt.
+Etter at vedtak om avvikling eller oppløsning er godkjent, må tegning av nye og fornyelse av eldre forsikringer ikke finne sted.
 Kredittilsynet trer i skifterettens sted ved anvendelsen av reglene i aksjeloven og allmennaksjeloven kapittel 16. Aksjeloven kapittel 16 får tilsvarende anvendelse på gjensidige selskaper.
-[usikker: LOV-2005-04-01-14]
 
 § 10-2. (plikt til å avvikle gjensidig selskap)
 Synker forsikringsbestanden i et gjensidig forsikringsselskap under det som er vedtektsfestet etter § 4-3 nr. 3, plikter styret straks og med høyst 14 dagers varsel å sammenkalle det selskapsorgan som har myndighet til å vedta avvikling av selskapet.

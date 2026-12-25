@@ -8,7 +8,7 @@ Endringslover: LOV-1994-03-11-3, LOV-1994-06-24-39, LOV-1996-11-22-67, LOV-1997-
 
 Lov av 11. juni 1993 nr. 101 om luftfart (luftfartsloven)
 
-IKKE FULLSTENDIG: 46 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 44 endringer er ikke satt inn:
   LOV-1994-03-11-3: I kapittel III skal nytt avsnitt F med §§ 3-50, 3-51 og 3-52 lyde: (not understood)
   LOV-1996-11-22-67: I følgende bestemmelser skal «bank som eies av staten ved Postverket» endres til «Postbanken BA»: (not understood)
   LOV-1998-01-09-5: Lov om endringer i lov 29. november 1996 nr 73 om formidling av landsdekkende postsendinger (postloven) og i enkelte andre lover. (listed as changed, but no change was read)
@@ -23,12 +23,10 @@ IKKE FULLSTENDIG: 46 endringer er ikke satt inn:
   LOV-2001-05-04-18: § 3-7 første ledd pkt. 2 skal lyde: (not understood)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
-  LOV-2002-12-13-85: 4. I lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) skal § 13-2 første og annet ledd lyde: (2 places, 3 texts)
   LOV-2003-06-20-52: § 13-8 nytt første ledd skal lyde: (a move in § 13-8 was not understood)
   LOV-2003-06-20-52: Nåværende første ledd i § 13-8 blir nytt annet ledd. (not understood)
   LOV-2004-01-16-4: Annet ledd første punktum skal lyde: (the old or the new ledd 2 in § 10-16?)
   LOV-2004-01-16-4: Første ledd annet punktum skal lyde: (the sentence has a list)
-  LOV-2007-01-26-3: § 13-2 fjerde ledd skal lyde: (an earlier change of § 13-2 was left out)
   LOV-2007-04-20-15: Ny § 13-4 skal lyde: (there is a § 13-4 already)
   LOV-2007-04-20-15: Nytt underkapittel G i kapittel X skal lyde: (not understood)
   LOV-2010-11-12-58: 2. I lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) tilføyes det et nytt avsnitt G i lovens kapittel III som skal lyde: (the chapter's text does not start with its heading)
@@ -1138,15 +1136,13 @@ Kapittel XIII. Forskjellige bestemmelser
 Er det når en flyging skal påbegynnes, grunn til å anta at luftfartøyet ikke er luftdyktig eller behørig bemannet, eller at det for øvrig aktes brukt i strid med denne lov eller forskrifter gitt med hjemmel i den, kan flygingen forbys og fartøyet om nødvendig hindres i å forlate landingsplassen. Beslutning om dette treffes av luftfartsmyndigheten eller av noen som den gir fullmakt; i siste tilfelle skal beslutningen uten opphold forelegges for luftfartsmyndigheten til prøving.
 
 § 13-2. Om tilbakeholdsrett av luftfartøyer m.v.
-Er avgifter som påløper i forbindelse med et luftfartøys benyttelse av norsk landingsplass til allmenn bruk, eller andre luftfartsanlegg eller tjenester som er stilt til rådighet for eier eller bruker av luftfartøy, ikke blitt betalt til fastsatt tid eller tilstrekkelig sikkerhet stilt, kan innehaveren eller luftfartsmyndigheten hindre fartøyet i å forlate plassen.
+Er avgifter som påløper i forbindelse med et luftfartøys benyttelse av norsk landingsplass til allmenn bruk, eller andre luftfartsanlegg eller tjenester som er stilt til rådighet for eier eller bruker av luftfartøy, ikke blitt betalt til fastsatt tid eller tilstrekkelig sikkerhet stilt, kan innehaveren eller luftfartsmyndigheten hindre fartøyet i å forlate plassen eller holde tilbake et annet fartøy med samme eier eller bruker.
 Luftfartsmyndigheten kan i tillegg;
-  1) holde tilbake et annet fartøy med samme eier eller bruker,
-  2) nekte eier eller bruker adgang til norsk landingsplass,
-  3) nekte eier eller bruker adgang til norsk luftterritorium,
+  1) nekte eier eller bruker adgang til norsk landingsplass,
+  2) nekte eier eller bruker adgang til norsk luftrom,
 inntil avgiften er betalt eller tilstrekkelig sikkerhet stilt.
 Departementet kan gi nærmere retningslinjer for gjennomføringen av denne bestemmelsen.
-Reglene i første og andre ledd får anvendelse i den grad de ikke kommer i konflikt med lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse og midlertidig sikring (tvangsfullbyrdelsesloven) og Overenskomst om innføring av visse ensartede regler om arrest i luftfartøyer av 29. mai 1933.
-[usikker: LOV-2002-12-13-85, LOV-2007-01-26-3]
+Reglene i første og andre ledd får anvendelse i den grad de ikke kommer i konflikt med lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse, tvisteloven sjuende del og Overenskomst om innføring av visse ensartede regler om arrest i luftfartøyer av 29. mai 1933.
 
 § 13-3. Om oppbevaring av drivstoff m.v.
 Departementet kan av hensyn til luftfartens sikkerhet gi forskrifter om behandling, oppbevaring og levering av drivstoff og annet som brukes til utrusting av luftfartøyer, og om tilsyn med at bestemmelsene blir overholdt.

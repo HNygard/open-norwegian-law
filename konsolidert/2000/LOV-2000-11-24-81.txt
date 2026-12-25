@@ -8,7 +8,7 @@ Endringslover: LOV-2001-06-15-40, LOV-2001-06-15-41, LOV-2001-12-21-117, LOV-200
 
 Lov om innskuddspensjon i arbeidsforhold (innskuddspensjonsloven).
 
-IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 33 endringer er ikke satt inn:
   LOV-2001-06-15-41: Kapittel 2 avsnitt II skal lyde: (a change of a whole avsnitt)
   LOV-2001-06-15-41: § 7-3 første ledd annet punktum skal lyde: (the sentence has a list)
   LOV-2001-06-15-41: Kapittel 2 avsnitt I skal omfatte §§ 2-1 til 2-9. Avsnittets tittel skal lyde: (not understood)
@@ -20,7 +20,6 @@ IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
   LOV-2004-12-10-77: Lov om endringer i skatte- og avgiftslovgivningen mv. (listed as changed, but no change was read)
   LOV-2005-06-10-44: I lov 24. november 2000 nr. 81 om innskuddspensjon i arbeidsforhold (innskuddspensjonsloven) skal § 2-2 første ledd lyde: (an earlier change of § 2-2 was left out)
   LOV-2005-06-10-45: § 2-1 annet ledd første punktum skal lyde: (an earlier change of § 2-1 was left out)
-  LOV-2007-06-15-28: § 4-3 annet ledd skal lyde: (1 places, 2 texts)
   LOV-2010-12-17-83: § 2-5 nytt annet ledd skal lyde: (an earlier change of § 2-5 was left out)
   LOV-2010-12-17-83: § 2-5 nåværende annet og tredje ledd blir tredje og fjerde ledd. (an earlier change of § 2-5 was left out)
   LOV-2010-12-17-83: § 2-5 nåværende annet og tredje ledd blir tredje og fjerde ledd. (an earlier change of § 2-5 was left out)
@@ -43,8 +42,6 @@ IKKE FULLSTENDIG: 36 endringer er ikke satt inn:
   LOV-2019-12-13-79: I lov 24. november 2000 nr. 81 om innskuddspensjon i arbeidsforhold skal § 2-7 nytt annet ledd lyde: (an earlier change of § 2-7 was left out)
   LOV-2019-12-13-79: Nåværende annet og tredje ledd blir nye tredje og fjerde ledd. (an earlier change of § 2-7 was left out)
   LOV-2019-12-13-79: Nåværende annet og tredje ledd blir nye tredje og fjerde ledd. (an earlier change of § 2-7 was left out)
-  LOV-2020-04-17-21: I lov 24. november 2000 nr. 81 om innskuddspensjon i arbeidsforhold skal § 4-3 nytt fjerde og femte ledd lyde: (an earlier change of § 4-3 was left out)
-  LOV-2020-04-17-21: I lov 24. november 2000 nr. 81 om innskuddspensjon i arbeidsforhold skal § 4-3 nytt fjerde og femte ledd lyde: (an earlier change of § 4-3 was left out)
 
 Ot.prp.nr.71 (1999–2000), Innst.O.nr.2 (2000–2001) og Besl.O.nr.3 (2000–2001). Odels- og lagtingsvedtak hhv. 19. og 31. oktober 2000. Fremmet av Finansdepartementet.
 Endringer i følgende lover:
@@ -217,8 +214,10 @@ Arbeidstaker som har permisjon for et fastsatt tidsrom og som forutsettes å gje
 Bestemmelsene i første ledd kan fravikes for permisjon i henhold til avtale ved at det i regelverket fastsettes:
   a) særlige regler om opptjening av pensjon mens permisjonen varer, eller
   b) at medlemskapet skal opphøre fra permisjonstidspunktet.
+Det samme gjelder for permisjon i henhold til lov dersom arbeidstakeren er medlem av en annen pensjonsordning i permisjonstiden.
 Regelverket kan fastsette at arbeidstakere som er permitterte som følge av driftsinnskrenkninger m.v. skal være medlemmer av pensjonsordningen.
-[usikker: LOV-2007-06-15-28, LOV-2020-04-17-21]
+Foretak som ikke har bestemmelser i regelverket som nevnt i tredje ledd, kan beslutte at arbeidstakere likevel skal være medlem av pensjonsordningen under permitteringen. Foretaket har ikke plikt til å betale innskudd til pensjonssparing, forsikring som gir rett til innskuddsfritak ved uførhet, eller eventuelle uføre- og etterlatteforsikringer for de permitterte arbeidstakerne.
+Adgangen til å beholde medlemskap under permittering som nevnt i fjerde ledd, gjelder så lenge arbeidstaker er lovlig permittert fra foretaket. Arbeidstaker som blir sykemeldt under permittering og fortsatt er sykemeldt når permitteringsperioden avsluttes, skal likevel beholde medlemskapet i pensjonsordningen frem til vedkommende gjeninntrer i arbeidsforholdet eller arbeidsforholdet opphører. Arbeidstakeren skal beholde medlemskapet i pensjonsordningen under permittering selv om arbeidstakeren meldes inn i ny pensjonsordning hos annen arbeidsgiver.
 
 § 4-4. Uttak av pensjon i kombinasjon med fortsatt arbeid
 Arbeidstakere som kombinerer uttak av pensjon fra pensjonsordningen med full- eller deltidsstilling i foretaket, beholder sitt medlemskap i pensjonsordningen og har krav på fortsatt innbetaling av innskudd og premie for forsikring av innskuddsfritak ved uførhet. Premie for innskuddsfritak betales likevel bare til fylte 67 år.

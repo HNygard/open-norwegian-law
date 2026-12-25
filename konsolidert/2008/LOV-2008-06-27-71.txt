@@ -8,7 +8,7 @@ Endringslover: LOV-2009-05-08-27, LOV-2009-06-19-100, LOV-2010-06-25-48, LOV-201
 
 Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)
 
-IKKE FULLSTENDIG: 156 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 151 endringer er ikke satt inn:
   LOV-2009-05-08-27: Kapitlene 16-18 skal lyde: (the chapter's text does not start with its heading)
   LOV-2009-05-08-27: Kapitlene 20-33 skal lyde: (the chapter's text does not start with its heading)
   LOV-2009-05-08-27: I kapitlene 34 og 35 skal følgende paragrafer lyde: (not understood)
@@ -104,7 +104,6 @@ IKKE FULLSTENDIG: 156 endringer er ikke satt inn:
   LOV-2018-04-20-12: I § 26-1 skal «lov om eigedomsregistrering» endrast til «matrikkellova». (no § 26-1)
   LOV-2018-04-20-12: § 29-4 fjerde ledd skal lyde: (no § 29-4)
   LOV-2018-04-20-12: § 33-1 første ledd skal lyde: (no § 33-1)
-  LOV-2019-06-21-68: § 20-5 tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-05-11-37: § 16-3 tredje ledd oppheves. Nåværende fjerde ledd blir tredje ledd. (no § 16-3)
   LOV-2021-05-11-37: § 16-3 tredje ledd oppheves. Nåværende fjerde ledd blir tredje ledd. (no § 16-3)
@@ -150,10 +149,6 @@ IKKE FULLSTENDIG: 156 endringer er ikke satt inn:
   LOV-2025-06-20-93: § 17-7 skal lyde: (no § 17-7)
   LOV-2025-06-20-93: § 20-1 første ledd bokstav m skal lyde: (no § 20-1)
   LOV-2025-06-20-93: § 20-4 første ledd bokstav d skal lyde: (no § 20-4)
-  LOV-2025-06-20-93: § 20-5 tredje og fjerde ledd skal lyde: (an earlier change of § 20-5 was left out)
-  LOV-2025-06-20-93: § 20-5 tredje og fjerde ledd skal lyde: (an earlier change of § 20-5 was left out)
-  LOV-2025-06-20-93: Nåværende fjerde og femte ledd blir femte og nytt sjette ledd. (an earlier change of § 20-5 was left out)
-  LOV-2025-06-20-93: Nåværende fjerde og femte ledd blir femte og nytt sjette ledd. (an earlier change of § 20-5 was left out)
   LOV-2025-06-20-93: § 21-2 sjette ledd skal lyde: (no § 21-2)
   LOV-2025-06-20-93: § 21-4 sjuende ledd skal lyde: (no § 21-4)
   LOV-2025-06-20-93: § 26-1 første punktum skal lyde: (no § 26-1)
@@ -865,10 +860,14 @@ For følgende tiltak som nevnt i § 20-1, er søknad og tillatelse ikke nødvend
   f) fasadeendring som ikke fører til at bygningens karakter endres, samt tilbakeføring av fasade til tidligere dokumentert utførelse
   g) andre mindre tiltak som kommunen finner grunn til å frita fra søknadsplikten
 Departementet kan gi forskrift om hvilke tiltak som omfattes av bokstav a-e. Departementet kan gi forskrift om tiltakshavers rapportering til kommunen når tiltak etter denne bestemmelse er ferdigstilt.
-Tillatelse er heller ikke nødvendig for tiltak som nevnt i § 20-1 bokstav m når tiltaket skjer som ledd i jordskifte i samsvar med rettslig bindende plan, eller når tiltaket skjer etter krav som nevnt i matrikkelloven § 9 første ledd bokstav g. Det samme gjelder tiltak som nevnt i § 20-1 første ledd bokstav j når tiltaket ikke skal stå lengre enn 2 måneder.
+Søknad og tillatelse er heller ikke nødvendig for tiltak som nevnt i § 20-1 første ledd bokstav j når tiltaket ikke skal stå lengre enn to måneder.
+Søknad og tillatelse er heller ikke nødvendig for tiltak som nevnt i § 20-1 bokstav m når
+  a) tiltaket skjer som ledd i jordskifte i samsvar med en rettslig bindende plan
+  b) tiltaket skjer etter krav som nevnt i matrikkellova § 9 første ledd bokstav g
+  c) eksisterende matrikkelenhet registrert som offentlig veg skal deles i forbindelse med at ansvaret for administrasjonen av offentlige veger skal endres mellom staten, et statlig utbyggingsselskap for veg, fylkeskommunen eller kommunen
+  d) tiltaket behandles som en grensejustering eller sammenslåing etter matrikkellova.
 Departementet kan i forskrift unnta andre tiltak fra bestemmelsene i §§ 20-2 første ledd og 20-3, herunder plassering av anleggsbrakker i mer enn 2 måneder i direkte tilknytning til bygge- eller anleggstomt hvor arbeid pågår.
 Tiltakshaver er ansvarlig for at tiltak som nevnt i første til tredje ledd, utføres i samsvar med de krav som ellers følger av bestemmelser gitt i eller i medhold av lov. Tiltak kan ikke settes i gang før det er gitt nødvendig tillatelse eller samtykke fra andre berørte myndigheter, jf. § 21-5.
-[usikker: LOV-2019-06-21-68, LOV-2025-06-20-93]
 
 § 20-6. Unntak fra søknadsplikt for visse tiltak som behandles etter andre lover
 Tiltak som nevnt i § 20-1, er ikke søknadspliktig dersom tiltaket blir tilfredsstillende behandlet etter andre lover. Departementet skal gi forskrift om hvilke tiltak etter første punktum som er unntatt fra søknadsplikt og hvor langt bestemmelser i loven her gjelder.

@@ -8,7 +8,7 @@ Endringslover: LOV-2005-12-21-121, LOV-2006-04-21-10, LOV-2006-06-16-20, LOV-200
 
 Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven).
 
-IKKE FULLSTENDIG: 56 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 53 endringer er ikke satt inn:
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
   LOV-2005-12-21-121: § 10-4 nye andre til fjerde ledd skal lyde: (ledd 3 became 6, not 5)
@@ -53,7 +53,6 @@ IKKE FULLSTENDIG: 56 endringer er ikke satt inn:
   LOV-2017-06-16-42: Nåværende § 10-11 femte til åttende ledd blir sjette til niende ledd. (ledd 3 became 4, not 5)
   LOV-2017-06-16-42: Nåværende § 10-11 femte til åttende ledd blir sjette til niende ledd. (ledd 3 became 4, not 5)
   LOV-2017-06-16-42: § 10-11 niende ledd første punktum skal lyde: (§ 10-11 has no ledd 9)
-  LOV-2019-06-21-24: § 1-6 første ledd skal lyde: (1 places, 2 texts)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
   LOV-2022-06-17-42: I lov 18. mars 2022 nr. 10 om endringer i arbeidsmiljøloven skal del I om endringer i lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. § 14-9 syvende ledd første og andre punktum lyde: (it changes LOV-2022-03-18-10, which changed the same §)
   LOV-2022-06-17-42: I lov 18. mars 2022 nr. 10 om endringer i arbeidsmiljøloven skal del I om endringer i lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. § 14-9 syvende ledd første og andre punktum lyde: (it changes LOV-2022-03-18-10, which changed the same §)
@@ -62,8 +61,6 @@ IKKE FULLSTENDIG: 56 endringer er ikke satt inn:
   LOV-2023-03-17-3: § 14-9 sjuende ledd skal lyde: (an earlier change of § 14-9 was left out)
   LOV-2023-03-17-3: § 15-4 andre ledd fjerde og nytt femte punktum skal lyde: (an earlier change of § 15-4 was left out)
   LOV-2023-03-17-3: § 15-4 andre ledd fjerde og nytt femte punktum skal lyde: (an earlier change of § 15-4 was left out)
-  LOV-2023-12-01-86: I lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. skal § 1-2 andre ledd lyde: (1 places, 2 texts)
-  LOV-2026-06-19-33: § 4-1 sjuende ledd skal lyde: (1 places, 2 texts)
   LOV-2026-06-19-48: Lov om endringer i konkursloven mv. (rekonstruksjonsforhandling) (listed as changed, but no change was read)
 
 Ot.prp.nr.49 (2004–2005), Innst.O.nr.100 (2004–2005) og Besl.O.nr.96 (2004–2005). Odels- og lagtingsvedtak hhv. 6. og 14. juni 2005. Fremmet av Arbeids- og sosialdepartementet.
@@ -111,10 +108,10 @@ Lovens formål er:
 Loven gjelder for virksomhet som sysselsetter arbeidstaker, med mindre annet er uttrykkelig fastsatt i loven.
 Unntatt fra loven er:
   a) sjøfart, fangst og fiske, herunder bearbeiding av fangsten ombord i skip, men likevel slik at dykkeoperasjoner og losing er omfattet av loven
-  b) militær luftfart som omfattes av luftfartsloven. Departementet kan gi forskrift om unntak fra loven for sivil luftfart og annen statsluftfart enn militær luftfart og om særregler for slik luftfart.
+  b) militær luftfart som omfattes av luftfartsloven.
+Departementet kan gi forskrift om unntak fra loven for sivil luftfart og annen statsluftfart enn militær luftfart og om særregler for slik luftfart og om lovens anvendelse for dykkeoperasjoner og om særregler og unntak for slike operasjoner.
 Kongen kan gi forskrift om og i hvilken utstrekning bestemmelsene i kapittel 14, 15, 16 og 17 skal gjelde for arbeidstakere som omfattes av lov 16. juni 2017 nr. 67 om statens ansatte mv. (statsansatteloven) eller som er embetsmenn.
 Kongen kan gi forskrift om at deler av den offentlige forvaltning, helt eller delvis skal unntas fra loven når virksomheten er av så særegen art at den vanskelig lar seg tilpasse lovens bestemmelser.
-[usikker: LOV-2023-12-01-86]
 
 § 1-3. Virksomhet til havs
 Loven gjelder for virksomhet i forbindelse med undersøkelse etter og utnyttelse av naturforekomster på havbunnen eller i dens undergrunn, i indre norske farvann, norsk sjøterritorium og den norske del av kontinentalsokkelen.
@@ -134,7 +131,7 @@ Departementet kan gi forskrift om at lovens regler helt eller delvis skal gjelde
 I forskrift etter denne paragraf kan det fastsettes særregler.
 
 § 1-6. Personer som ikke er arbeidstakere
-Følgende personer anses som arbeidstakere i forhold til lovens regler om helse, miljø og sikkerhet når de utfører arbeid i virksomhet som går inn under loven:
+Følgende personer anses som arbeidstakere etter lovens regler om varsling og helse, miljø og sikkerhet når de utfører arbeid i virksomhet som går inn under loven:
   a) elever ved institusjoner som har undervisning eller forskning som formål,
   b) vernepliktige,
   c) sivile tjenestepliktige og tjenestepliktige i sivilforsvaret,
@@ -142,10 +139,9 @@ Følgende personer anses som arbeidstakere i forhold til lovens regler om helse,
   e) pasienter i helseinstitusjoner, attføringsinstitusjoner o.l.,
   f) personer som i opplæringsøyemed eller i forbindelse med arbeidsrettede tiltak utplasseres i virksomheter uten å være arbeidstakere,
   g) personer som uten å være arbeidstakere deltar i arbeidsmarkedstiltak.
-Departementet kan i forskrift fastsette unntak fra bestemmelsen i første punktum.
+Lovens regler om varsling gjelder likevel ikke for personer som nevnt i bokstav d. Departementet kan i forskrift fastsette unntak fra bestemmelsen i første punktum.
 Lovens bestemmelser om arbeidsgiveren gjelder for den som lar personer som nevnt i første ledd utføre arbeid i sin virksomhet.
 Departementet kan gi forskrift om i hvilken utstrekning lovens øvrige bestemmelser skal gjelde for personer nevnt i første ledd.
-[usikker: LOV-2019-06-21-24]
 
 § 1-7. Utsendt arbeidstaker
 Med utsendt arbeidstaker menes arbeidstaker som i et begrenset tidsrom arbeider i et annet land enn det arbeidsforholdet vanligvis er knyttet til.
@@ -302,9 +298,14 @@ Det skal vurderes om det er særlig risiko knyttet til alenearbeid i virksomhete
 Virksomheten skal innrettes for arbeidstakere av begge kjønn.
 Atkomstveier, sanitæranlegg, arbeidsutstyr mv. skal så langt det er mulig og rimelig være utformet og innrettet slik at arbeidstakere med nedsatt funksjonsevne kan arbeide i virksomheten.
 Departementet kan gi forskrift om begrensning i adgangen til å sysselsette visse grupper arbeidstakere som i særlig grad kan være utsatt for ulykkes- eller helsefare og om omplassering av slike arbeidstakere.
-Departementet kan gi forskrift som pålegger bruk av HMS-kort for arbeidstakere innenfor bransjer der det er nødvendig eller hensiktsmessig for å ivareta arbeidstakernes helse, miljø og sikkerhet og om oversiktslister over hvem som til enhver tid er sysselsatt på arbeidsplassen. Etter pålegg fra departementet plikter offentlige myndigheter uten hinder av taushetsplikt å gi utsteder av HMS-kort alle opplysninger fra offentlige registre som er nødvendige for utstedelse av HMS-kort.
+Departementet kan gi forskrift
+  a) som pålegger bruk av HMS-kort for arbeidstakere innenfor bransjer der det er nødvendig eller hensiktsmessig for å ivareta arbeidstakernes helse, miljø og sikkerhet
+  b) om oversiktslister over hvem som til enhver tid er sysselsatt på arbeidsplassen
+  c) om at oppdragsgivere i kontrakt med oppdragstakere skal ta inn kontraktsvilkår som skal sikre at forskrifter om HMS-kort overholdes
+  d) om at oppdragsgivere skal kontrollere at oppdragstakere overholder forskrifter om HMS-kort
+  e) om at oppdragstakere skal utlevere den dokumentasjonen som er nødvendig for at en oppdragsgiver kan oppfylle kontrollplikten.
+Etter pålegg fra departementet plikter offentlige myndigheter uten hinder av taushetsplikt å gi utsteder av HMS-kort alle opplysninger fra offentlige registre som er nødvendige for utstedelse av HMS-kort.
 Når hensynet til helse, miljø og sikkerhet tilsier det, kan departementet i forskrift gi bestemmelser om at virksomheter som tilbyr renholdstjenester eller tjenester i forbindelse med vedlikehold og reparasjon av motorvogn, må godkjennes av Arbeidstilsynet, og om det nærmere innholdet i en slik godkjenningsordning. Når det stilles krav om slik godkjenning, vil det være ulovlig å benytte tjenester fra virksomheter uten godkjenning.
-[usikker: LOV-2026-06-19-33]
 
 § 4-2. Krav til tilrettelegging, medvirkning og utvikling
 Arbeidstakerne og deres tillitsvalgte skal holdes løpende informert om systemer som nyttes ved planlegging og gjennomføring av arbeidet. De skal gis nødvendig opplæring for å sette seg inn i systemene, og de skal medvirke ved utformingen av dem.

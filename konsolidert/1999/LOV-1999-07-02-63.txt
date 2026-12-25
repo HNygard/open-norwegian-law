@@ -8,13 +8,10 @@ Endringslover: LOV-2000-12-21-127, LOV-2001-06-15-93, LOV-2003-08-29-87, LOV-200
 
 Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)
 
-IKKE FULLSTENDIG: 18 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 15 endringer er ikke satt inn:
   LOV-2007-01-26-3: 122. I lov 2. juli 1999 nr. 63 om pasientrettigheter (pasientrettighetsloven) skal § 8-5 annet punktum lyde: (1 places, 2 texts)
   LOV-2009-12-18-131: Lov om sosiale tjenester i arbeids- og velferdsforvaltningen (listed as changed, but no change was read)
-  LOV-2010-04-09-13: § 4-4 andre og tredje ledd blir tredje og fjerde ledd. (ledd 2 became 2, not 3)
-  LOV-2010-04-09-13: § 4-4 andre og tredje ledd blir tredje og fjerde ledd. (ledd 2 became 2, not 3)
-  LOV-2010-04-09-13: § 4-4 andre ledd skal lyde: (1 places, 2 texts)
-  LOV-2011-06-24-30: § 4-4 tredje ledd skal lyde: (an earlier change of § 4-4 was left out)
+  LOV-2011-06-24-30: § 4-4 tredje ledd skal lyde: (ledd 3 may be the end of ledd 2)
   LOV-2015-05-22-32: Ny § 2-4 skal lyde: (there is a § 2-4 already)
   LOV-2016-06-17-48: § 2-4 femte ledd oppheves. Nåværende § 2-4 sjette ledd blir § 2-4 femte ledd. (an earlier change of § 2-4 was left out)
   LOV-2016-06-17-48: § 2-4 femte ledd oppheves. Nåværende § 2-4 sjette ledd blir § 2-4 femte ledd. (an earlier change of § 2-4 was left out)
@@ -260,7 +257,7 @@ Det er tilstrekkelig at én av foreldrene, eller andre som har foreldreansvaret,
 Det er tilstrekkelig at én av foreldrene, eller andre som har foreldreansvaret, samtykker til helsehjelp som kvalifisert helsepersonell mener er nødvendig for at barnet ikke skal ta skade. Før slik helsehjelp gis, skal begge foreldrene, eller andre som har foreldreansvaret, så langt som mulig få si sin mening. En beslutning om slik helsehjelp kan påklages til Fylkesmannen etter kapittel 7. Fylkesmannen kan vedta at helsehjelpen skal avsluttes inntil det er fattet vedtak på grunnlag av klage fra den andre forelderen eller andre som har foreldreansvaret.
 Har barnevernstjenesten overtatt omsorgen for et barn under 16 år etter barnevernsloven § 4-2 eller 5-1 eller vedtatt flytteforbud etter barnevernsloven § 4-3, har barnevernstjenesten og fosterforeldre eller institusjonen der barnet bor, rett til å samtykke til helsehjelp. Dersom barnevernstjenesten mener at fosterforeldrenes eller institusjonens vurderinger ikke er til barnets beste, skal fosterforeldrene eller institusjonen rette seg etter barnevernstjenestens beslutning.
 Når barnet er fylt 7 år, og når et yngre barn er i stand til å danne seg egne synspunkter på det samtykket dreier seg om, skal foreldrene, andre som har foreldreansvaret eller barnevernstjenesten gi barnet informasjon og anledning til å si sin mening før de avgjør spørsmål om å samtykke til helsehjelp. Det skal legges vekt på hva barnet mener, i samsvar med barnets alder og modenhet. Er barnet fylt 12 år, skal det legges stor vekt på hva barnet mener.
-[usikker: LOV-2010-04-09-13, LOV-2011-06-24-30]
+[usikker: LOV-2011-06-24-30]
 
 § 4-5. Samtykke på vegne av ungdom som ikke har beslutningskompetanse
 Foreldrene eller andre med foreldreansvaret har rett til å samtykke til helsehjelp for pasienter mellom 16 og 18 år som ikke har beslutningskompetanse.
