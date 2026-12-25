@@ -71,6 +71,8 @@ public class AnnouncementReader {
     private static final Pattern REPEALED = pattern("(?<!\\w)(?:oppheves|opphevast|opph[ae]ves|(?:blir|vert|er)\\s+(?:\\w+\\s+)?opphev[ae]t?)(?!\\w)");
     private static final Pattern OTHER_LAWS_CHANGE = pattern("\\b(?:endring\\w*|endres|endrast)\\b.*:\\s*$");
     private static final Pattern NAMES_A_PLACE = pattern("§|^(?:Nytt?|Nye|Kap|Overskrift)");
+    /** "§ 2-1 nytt fjerde ledd:" */
+    private static final Pattern ONLY_A_PLACE = pattern("^§[^:.]{1,80}:$");
     /** "I lov ... oppheves følgende bestemmelser:" and then a list */
     private static final Pattern REPEALED_PROVISIONS = pattern("^I\\s+(lov\\s.*)\\soppheves\\s+følgende\\s+(?:bestemmelser|paragrafer)\\s*:$");
     private static final Pattern LIST_ITEM_END = pattern("(?:\\s|,|\\.|;|\\sog)+$");
@@ -233,7 +235,7 @@ public class AnnouncementReader {
 
     private static boolean isChangeWithoutLaw(Block block) {
         String text = block.type == Block.Type.TEXT && !block.lawText ? oneLine(block.text()) : "";
-        return NAMES_A_PLACE.matcher(text).find() && LIKE_INSTRUCTION.matcher(text).find() && findLaw(text) == null;
+        return NAMES_A_PLACE.matcher(text).find() && (LIKE_INSTRUCTION.matcher(text).find() || ONLY_A_PLACE.matcher(text).find()) && findLaw(text) == null;
     }
 
     /** Null when there is none, or when it is one of the laws in a list of laws, or of what the text before the list is about. */

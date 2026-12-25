@@ -8,15 +8,6 @@ Endringslover: LOV-1992-07-03-93, LOV-1997-06-13-43, LOV-1999-09-03-72, LOV-2000
 
 Lov om kjøp.
 
-IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
-  LOV-1997-06-13-43: Lov om avtalar med forbrukar om oppføring av ny bustad m.m. (bustadoppføringslova). (listed as changed, but no change was read)
-  LOV-2000-12-21-105: Lov om opplysningsplikt og angrerett m.v. ved fjernsalg og salg utenfor fast utsalgssted (angrerettloven). (listed as changed, but no change was read)
-  LOV-2002-06-21-34: § 85 annet ledd oppheves. Nåværende tredje og fjerde ledd blir henholdsvis annet og tredje ledd. (§ 85 has no ledd 4)
-  LOV-2002-06-21-34: § 85 annet ledd oppheves. Nåværende tredje og fjerde ledd blir henholdsvis annet og tredje ledd. (§ 85 has no ledd 4)
-  LOV-2002-06-21-34: § 85 annet ledd oppheves. Nåværende tredje og fjerde ledd blir henholdsvis annet og tredje ledd. (§ 85 has no ledd 4)
-  LOV-2002-06-21-34: Tredje ledd første punktum skal lyde: (another change of § 85 was left out)
-  LOV-2014-02-28-2: § 85 tredje ledd tredje punktum blir oppheva. (an earlier change of § 85 was left out)
-
 Ot.prp.nr.80 (1986–1987), Innst.O.nr.51 (1987–1988), Besl.O.nr.65 (1987–1988). Odels- og Lagtingsvedtak henholdsvis 26. april og 3. mai 1988. Fremmet av Justis- og politidepartementet.
 Oppheving av:
   - Lov av 24. mai 1907 nr. 2 om Kjøb.
@@ -426,9 +417,8 @@ Ved salg mellom enkeltpersoner når kjøpet ikke hovedsakelig er knyttet til der
 
 § 85. Reklamasjon
 (1) Kjøperen må gjøre sitt krav mot tidligere salgsledd gjeldende innen rimelig tid etter at han oppdaget eller burde ha oppdaget mangelen og seinest innen de reklamasjonsfrister som gjelder i forholdet mellom forgjengeren og det tidligere salgsledd.
-(2) Ved krav mot tidligere salgsledd etter § 84 (2) gjelder reklamasjonsreglene i § 32. Har en brukt ting også tidligere vært omsatt til en forbruker, reknes fristen etter § 32 (2) for hvert salgsledd fra den dag da den nærmest etterfølgende forbruker mottok tingen.
 (3) Kjøperen må så snart det er rimelig høve til det underrette salgsleddet om hva han krever.
-[usikker: LOV-2002-06-21-34, LOV-2014-02-28-2]
+I den grad kjøperen i forbrukerkjøp gjør gjeldende krav mot selgeren som også kunne ha vært gjort gjeldende mot et tidligere yrkessalgsledd, gjelder reklamasjonsfristen i forbrukerkjøpsloven § 27 annet ledd for videre mangelskrav fra selgeren mot det tidligere yrkessalgsleddet. Bestemmelsen her gjelder tilsvarende for videre krav mellom tidligere yrkessalgsledd som følge av at forbrukerkjøperen har gjort gjeldende mangelskrav.
 
 § 86. Ansvar for opplysning etter § 18
 Når tilvirker eller annen person i tidligere salgsledd har gitt opplysning som nevnt i § 18 (2), er han ansvarlig for tap kjøperen lider på grunn av opplysningen, i tilfelle solidarisk med selgeren. Reglene i § 40 gjelder tilsvarende.

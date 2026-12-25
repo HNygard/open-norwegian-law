@@ -599,6 +599,13 @@ public class AnnouncementReaderTest {
         assertUnknown(a);
     }
 
+    /** LOV-2000-06-23-56: "§ 2-1 nytt fjerde ledd:" after the name, without "skal lyde". */
+    @Test
+    void lawNameInAListBeforeAPlaceOnly() {
+        assertAmendments(Pages.changes("! § 5 første ledd skal lyde:", "Søksmål.", "7) Lov 2. juli 1999 nr. 61 om spesialisthelsetjenesten m.m.",
+                "! § 2-1 nytt fjerde ledd:", "Fylkeskommunen plikter."), "LOV-1990-02-01-7: replace § 5/ledd 1", "LOV-1999-07-02-61: insert § 2-1/ledd 4");
+    }
+
     @Test
     void listOfLawsInANewText() {
         Announcement a = Pages.changes("! § 5 første ledd skal lyde:", "Loven gjelder ikke for:", "1) Lov av 13. august 1915 nr. 6 om tvistemål", "2) Lov av 4. februar 1960 nr. 2 om borettslag",
