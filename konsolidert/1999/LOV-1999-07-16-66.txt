@@ -8,7 +8,7 @@ Endringslover: LOV-2000-04-14-31, LOV-2003-06-20-45, LOV-2006-04-28-11, LOV-2006
 
 Lov om Schengen informasjonssystem (SIS).
 
-IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
   LOV-2000-04-14-31: Lov om behandling av personopplysninger (personopplysningsloven). (listed as changed, but no change was read)
   LOV-2006-04-28-11: § 12 første ledd ny bokstav b og c skal lyde: (there is a bokstav b already)
   LOV-2006-04-28-11: § 12 første ledd ny bokstav b og c skal lyde: (there is a bokstav b already)
@@ -21,9 +21,8 @@ IKKE FULLSTENDIG: 20 endringer er ikke satt inn:
   LOV-2008-06-27-66: § 8 første ledd nr. 1 bokstav a og b skal lyde: (an earlier change of § 8 was left out)
   LOV-2008-06-27-66: § 8 første ledd nr. 1 bokstav a og b skal lyde: (an earlier change of § 8 was left out)
   LOV-2008-06-27-66: § 12 første ledd bokstav d skal lyde: (an earlier change of § 12 was left out)
-  LOV-2010-06-18-25: Lov om endring i lov 16. juli 1999 nr. 66 om Schengen informasjonssystem (SIS) (listed as changed, but no change was read)
+  LOV-2010-06-18-25: I lov 16. juli 1999 nr. 66 om Schengen informasjonssystem (SIS) skal § 12 første ledd bokstav a lyde: (an earlier change of § 12 was left out)
   LOV-2014-05-09-16: Lov om retting av feil i lovverket m.m. (listed as changed, but no change was read)
-  LOV-2018-06-22-78: Lov om endringer i utlendingsloven mv. (utvisning på grunnlag av eksklusjon fra flyktningstatus mv.) (listed as changed, but no change was read)
   LOV-2022-02-18-6: Loven skal lyde: (not understood)
   LOV-2026-06-12-31: § 8 første ledd nr. 1 skal lyde: (an earlier change of § 8 was left out)
   LOV-2026-06-12-31: § 8 andre ledd skal lyde: (an earlier change of § 8 was left out)
@@ -92,7 +91,7 @@ Det kan også registreres opplysninger om følgende gjenstander:
 § 7. Vilkår for å registrere opplysninger om personer
 Det er adgang til å registrere
   1) opplysninger om personer som ettersøkes med henblikk på pågripelse og utlevering
-  2) opplysninger om personer som ikke skal gis tillatelse til innreise fordi det i forbindelse med utvisning etter utlendingsloven § 66 første ledd bokstav a, b, c, e eller f eller annet ledd, §§ 67, 68 eller 126 annet ledd er truffet vedtak om innreiseforbud, og vedtaket fortsatt er gjeldende
+  2) opplysninger om personer som ikke skal gis tillatelse til innreise fordi det i forbindelse med utvisning etter utlendingsloven § 66 første ledd bokstav a, b, c, e, f eller g eller annet ledd, §§ 67, 68 eller 126 annet ledd er truffet vedtak om innreiseforbud, og vedtaket fortsatt er gjeldende
   3) opplysninger om personer som er savnet eller som av hensyn til sin egen sikkerhet eller for å forebygge farer må bringes midlertidig i forvaring
   4) opplysninger om vitner, personer som er innstevnet for en domstol for egne handlinger i en straffesak eller om personer som vil få forkynt straffedom, eller innkalles til soning av frihetsstraff, for å få kjennskap til oppholdssted eller bopel.
 
@@ -128,7 +127,7 @@ Følgende myndigheter har tilgang (rett til direkte søk) til SIS:
   a) politimyndighet når den utøver grensekontroll og annen kontroll
   b) utlendingsmyndighet med ansvar for behandling av visumsøknader, behandling av tillatelser til opphold, og ellers ved håndheving av utlendingsloven med hensyn til de opplysninger som er lagt inn i medhold av § 7 nr. 2 for å gjennomføre bestemmelsene om personbevegelse i konvensjonen om gjennomføring av Schengenavtalen.
 Tilgang til registeret skal kun gis til personer som har fått særskilt bemyndigelse. Brukerne kan bare søke etter de opplysninger som er nødvendige for å ivareta deres oppgaver.
-[usikker: LOV-2006-04-28-11, LOV-2006-06-30-47, LOV-2008-06-27-66, LOV-2026-06-12-31]
+[usikker: LOV-2006-04-28-11, LOV-2006-06-30-47, LOV-2008-06-27-66, LOV-2010-06-18-25, LOV-2026-06-12-31]
 
 § 13. Utlevering av opplysninger fra SIS
 Opplysninger om personer og gjenstander kan etter begjæring utleveres fra registeret til:

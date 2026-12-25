@@ -8,10 +8,6 @@ Endringslover: LOV-2006-05-19-16, LOV-2026-06-19-36
 
 Lov om rett til miljøinformasjon og deltakelse i offentlige beslutningsprosesser av betydning for miljøet (miljøinformasjonsloven).
 
-IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
-  LOV-2006-05-19-16: Lov om rett til innsyn i dokument i offentleg verksemd (offentleglova). (listed as changed, but no change was read)
-  LOV-2026-06-19-36: § 13 andre ledd femte punktum skal lyde: (§ 13 ledd 2 has no punktum 5)
-
 Ot.prp.nr.116 (2001–2002), Innst.O.nr.60 (2002–2003) og Besl.O.nr.65 (2002–2003). Odels- og lagtingsvedtak hhv. 13. og 27. februar 2003. Fremmet av Miljøverndepartementet.
 Endringer i følgende lover:
   1) Lov av 19. juni 1970 nr. 69 om offentlighet i forvaltningen (offentlighetsloven).
@@ -36,7 +32,7 @@ Med miljøinformasjon menes faktiske opplysninger og vurderinger om
 Med miljøet forstås det ytre miljø inkludert kulturminner og kulturmiljø.
 
 § 3. Forholdet til annen lovgivning
-Denne loven innskrenker ikke retten til opplysninger etter offentlighetsloven, forvaltningsloven eller annen lovgivning.
+Denne loven innskrenker ikke retten til opplysninger etter offentleglova, forvaltningsloven eller annen lovgivning.
 Retten til miljøinformasjon gjelder med de begrensningene som følger av åndsverkloven.
 Loven gjelder ikke opplysninger i saker som behandles etter rettspleielovene.
 
@@ -46,7 +42,7 @@ Kongen kan bestemme at loven helt eller delvis skal gjelde for offentlige organe
 
 § 5. Definisjon av offentlig organ og rekkevidden av kapittel 3 og 4
 Bestemmelsene i kapittel 3 kommer til anvendelse på offentlige organer. Med offentlig organ menes
-  a) ethvert forvaltningsorgan som er omfattet av offentlighetsloven § 1,
+  a) ethvert forvaltningsorgan som er omfattet av offentleglova § 2.
   b) rettssubjekter som utøver offentlige funksjoner eller tilbyr tjenester til allmennheten, og som er kontrollert av et organ som faller inn under bokstav a. Dette gjelder likevel ikke for aktiviteter som drives i konkurranse med private. Offentlig kontroll foreligger når organet som faller inn under bokstav a, oppnevner mer enn halvparten av medlemmene av rettssubjektets styrende organer eller på annen måte har bestemmende innflytelse over rettssubjektet,
   c) rettssubjekter som ved lov, forskrift eller på oppdrag fra organer som faller inn under bokstav a eller b, har til oppgave å utføre offentlige funksjoner eller tilby tjenester til allmennheten som vedrører miljøet. Dette gjelder bare for miljøinformasjon som knytter seg til disse funksjonene eller tjenestene.
 Bestemmelsene i kapittel 4 kommer til anvendelse på all annen offentlig eller privat virksomhet, herunder næringsvirksomhet og annen organisert virksomhet.
@@ -76,7 +72,7 @@ Et krav om miljøinformasjon kan avvises dersom det er for generelt formulert el
 Dersom krav om innsyn rettes mot feil organ, skal organet hurtigst mulig videresende kravet til rette instans eller veilede om hvilke offentlige organer som antas å ha informasjonen.
 
 § 11. Unntak
-Krav om miljøinformasjon kan avslås dersom det er et reelt og saklig behov for det i det enkelte tilfelle og informasjonen eller dokumentet informasjonen finnes i, kan unntas fra offentlighet i medhold av offentlighetsloven.
+Krav om miljøinformasjon kan avslås dersom det er et reelt og saklig behov for det i det enkelte tilfelle og informasjonen eller dokumentet informasjonen finnes i, kan unntas fra offentlighet i medhold av offentleglova.
 Ved vurderingen av om det foreligger reelt og saklig behov etter første ledd skal de miljø- og samfunnsmessige interessene som ivaretas ved å utlevere informasjonen, veies mot de interessene som ivaretas ved et avslag. Dersom de miljø- og samfunnsmessige interessene veier tyngst, skal informasjonen utleveres.
 Dersom deler av den etterspurte informasjonen kan nektes utlevert, skal den øvrige informasjonen gis ut, når ikke denne gir et åpenbart misvisende bilde av innholdet.
 
@@ -87,14 +83,11 @@ Allmennheten skal uten hinder av reglene i § 11 alltid få informasjon om
   c) ulovlige inngrep i eller ulovlige skader på miljøet.
 
 § 13. Saksbehandling
-Informasjonen skal gis i den form informasjonssøkeren har bedt om, med mindre
-  a) informasjonen allerede foreligger i en annen form som er lett tilgjengelig, eller
-  b) det er rimelig at det offentlige organet leverer informasjonen i en annen form. I så fall skal det offentlige organet kort begrunne hvorfor informasjonen utleveres i denne formen. Begrunnelsen gis samtidig med informasjonen.
-Informasjonen skal være dekkende og forståelig i forhold til det informasjonsbehovet kravet gir uttrykk for. Dersom forespørselen kan besvares fyllestgjørende ved å henvise til allment tilgjengelige offentlige registre, rapporter, produktmerking eller lignende, kan informasjonssøker henvises dit.
+Organet bestemmer ut fra hensynet til forsvarlig saksbehandling hvordan informasjonen skal gjøres kjent. Det kan kreves papirkopi eller elektronisk kopi av informasjonen i alle eksisterende format og språkversjoner. Organet trenger ikke å gi kopi av format og versjoner av informasjonen som er alminnelig tilgjengelig.
+Informasjonen skal være dekkende og forståelig i forhold til informasjonsbehovet kravet gir uttrykk for. Dersom forespørselen kan besvares fyllestgjørende ved å henvise til allment tilgjengelige offentlige registre, rapporter, produktmerking eller lignende, kan informasjonssøker henvises dit. Når det gis innsyn i informasjon som det knytter seg immaterielle rettigheter til, skal organet dersom det har kjennskap til det opplyse om hvem som er innehaver av rettighetene eller hvilken lisenshaver organet har fått informasjonen fra. Dette gjelder likevel ikke når det fremstår som åpenbart unødvendig å gi slike opplysninger. Kongen kan gi forskrift om at bestemmelsene i første ledd annet punktum og annet ledd tredje og fjerde punktum i paragrafen her ikke skal gjelde for visse virksomheter eller typer av virksomheter som ikke omfattes av EØS-avtalen vedlegg XI nr. 5k (direktiv (EU) 2019/1024) om åpne data og viderebruk av informasjon fra offentlig sektor.
 Den som mottar et krav om miljøinformasjon, skal avgjøre dette og utlevere informasjonen snarest mulig og senest innen femten virkedager etter at kravet er mottatt. Dersom mengden av informasjon eller informasjonens karakter gjør det uforholdsmessig byrdefullt å utlevere den innen femten virkedager, skal den senest være kommet fram til informasjonssøker innen to måneder. Det skal snarest mulig og senest innen femten virkedager etter at kravet er mottatt, informeres om årsaken til forlengelsen og om når en avgjørelse kan ventes å foreligge. Foreløpig svar kan unnlates dersom det må anses åpenbart unødvendig.
 Dersom et krav om miljøinformasjon avslås, skal forvaltningsorganet vise til den bestemmelsen som er grunnlag for avslaget, gi en kort begrunnelse for avslaget, opplyse om adgang og frist for å kreve nærmere begrunnelse, og opplyse om klageadgang og klagefrist. Avslag skal gis skriftlig.
 Informasjonssøkeren kan innen tre uker fra vedtaket ble mottatt, kreve å få en nærmere begrunnelse for de vurderingene som ligger til grunn for avslaget. Begrunnelsen skal gis snarest mulig og senest innen ti virkedager etter at kravet om nærmere begrunnelse er mottatt. Begrunnelsen skal gis skriftlig dersom informasjonssøkeren ber om det.
-[usikker: LOV-2026-06-19-36]
 
 § 14. Identifikasjon av opplysninger som det er av konkurransemessig betydning å hemmeligholde og særskilte regler om saksbehandling
 Offentlig organ kan kreve at den som gir informasjon til organet, eller som et krav om miljøinformasjon berører, skal identifisere hvilken del av informasjonen som det er av konkurransemessig betydning å hemmeligholde, og gi en begrunnelse for dette.

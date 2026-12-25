@@ -8,8 +8,7 @@ Endringslover: LOV-2015-06-19-61, LOV-2015-06-19-65, LOV-2016-06-17-47, LOV-2016
 
 Lov om helseregistre og behandling av helseopplysninger (helseregisterloven)
 
-IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
-  LOV-2016-06-17-47: Lov om endringer i helseregisterloven m.m. (kommunalt pasient- og brukerregister m.m.) (listed as changed, but no change was read)
+IKKE FULLSTENDIG: 10 endringer er ikke satt inn:
   LOV-2018-06-15-38: § 3 nytt annet og tredje ledd skal lyde: (ledd 3 became 5, not 4)
   LOV-2018-06-15-38: § 3 nytt annet og tredje ledd skal lyde: (ledd 3 became 5, not 4)
   LOV-2018-06-15-38: Någjeldende § 3 tredje og fjerde ledd blir nytt fjerde og femte ledd. (ledd 3 became 5, not 4)
@@ -18,10 +17,7 @@ IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
   LOV-2018-06-15-38: Någjeldende annet ledd blir tredje ledd. (it changes LOV-2017-06-16-53, which changed the same §)
   LOV-2018-06-15-38: I § 30 skal nytt annet ledd lyde: (it changes LOV-2017-06-16-53, which changed the same §)
   LOV-2018-06-15-38: Någjeldende annet ledd blir tredje ledd. (it changes LOV-2017-06-16-53, which changed the same §)
-  LOV-2020-12-04-133: § 11 andre ledd bokstav j og ny bokstav k skal lyde: (§ 11 ledd 2 has no bokstav j)
-  LOV-2020-12-04-133: § 11 andre ledd bokstav j og ny bokstav k skal lyde: (§ 11 ledd 2 has no bokstav j)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2022-06-10-37: § 11 første ledd skal lyde: (an earlier change of § 11 was left out)
   LOV-2022-06-10-37: § 21 første ledd tredje punktum skal lyde: (§ 21 ledd 1 has no punktum 3)
 
 Prop.72 L (2013–2014), Innst.295 L (2013–2014), Lovvedtak 76 (2013–2014). Stortingets første og andre gangs behandling hhv. 16. og 20. juni 2014. Fremmet av Helse- og omsorgsdepartementet.
@@ -89,7 +85,7 @@ Kongen i statsråd kan i samsvar med vilkårene i § 8 gi forskrift om behandlin
   b) den registrerte har rett til å motsette seg at helseopplysninger behandles i registeret.
 
 § 11. Lovbestemte helseregistre
-Kongen i statsråd kan i samsvar med vilkårene i § 8 gi forskrift om behandling av opplysninger i helseregistre der navn, fødselsnummer og andre direkte personidentifiserende kjennetegn skal kunne behandles uten samtykke fra den registrerte i den utstrekning det er nødvendig for å nå formålet med registeret.
+Kongen i statsråd kan i samsvar med vilkårene i § 8 gi forskrift om behandling av opplysninger i helseregistre der navn, fødselsnummer eller andre personidentifiserende kjennetegn skal kunne behandles uten samtykke fra den registrerte i den utstrekning det er nødvendig for å nå formålet med registeret.
 Det kan gis forskrifter om følgende registre:
   a) Dødsårsaksregisteret
   b) Kreftregisteret
@@ -99,9 +95,10 @@ Det kan gis forskrifter om følgende registre:
   f) Forsvarets helseregister
   g) Norsk pasientregister
   h) Nasjonalt register over hjerte- og karlidelser
-  i) System for bivirkningsrapportering.
+  i) System for bivirkningsrapportering
+  j) Kommunalt pasient- og brukerregister
+  k) Legemiddelregisteret.
 Kreftregisteret kan inneholde helseopplysninger om personer som har deltatt i undersøkelsesprogram for tidlig diagnose og kontroll for kreftsykdom. Ved negativt funn kan opplysninger om navn, fødselsnummer, adresse, bostedskommune og sivilstand registreres permanent, med mindre den registrerte motsetter seg det. Dersom den registrerte har motsatt seg permanent registrering, skal opplysningene slettes etter at de er kvalitetssikret og senest seks måneder etter innsamlingen. Dette leddet gjelder også funn som er innsamlet før 1. januar 2014.
-[usikker: LOV-2020-12-04-133, LOV-2022-06-10-37]
 
 § 12. Helsearkivregisteret
 Kongen i statsråd kan i forskrift gi bestemmelser om etablering av Helsearkivregisteret.

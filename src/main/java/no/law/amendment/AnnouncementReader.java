@@ -51,19 +51,23 @@ public class AnnouncementReader {
             + ".*\\bkap(?:ittel|itla)?\\b.*\\bkap(?:ittel|itla)?\\b");
     /** "1. ", "a) " in front of a line. */
     private static final Pattern NUMBERED = pattern("^\\s*(?:\\(?\\d{1,3}[.)]|[a-zæøå]\\))\\s+");
+    private static final String FOLLOWING = "(?:følgende|følge(?:ne)?|følgjande|føljande|fylgjande|følgande|disse|desse|denne|slike?)";
+    private static final String CHANGES = "(?:endr?ing\\w*|forandring\\w*|føresegn\\w*|bestemmelse\\w*|paragraf\\w*|regl\\w*)";
     /** "... gjøres følgende endringer:" */
     private static final Pattern OPENING = pattern(
-            "(?:(?:gjøres|gjerast|gjer\\s+ein|(?:blir|vert)\\s+(?:det\\s+)?gjort|foretas|skal)\\s+(?:det\\s+)?(?:\\w+\\s+)?"
-                    + "(?:følgende|følgjande|følgande|disse|desse|denne|slike?)(?:\\s+(?:endring\\w*|føresegn\\w*|bestemmelse\\w*|paragraf\\w*))?"
-                    + "(?:\\s+(?:lyde|lyda|gjøres|gjerast))?(?:\\s+slik)?"
-                    + "|blir\\s+følgjande\\s+endringar\\s+gjorde"
-                    + "|blir\\s+desse\\s+endringane\\s+gjort"
-                    + "|(?:endres|endrast|(?:blir|vert)\\s+endr[ae])\\s+(?:slik|som\\s+følg\\w+))\\s*:?\\s*$");
+            "(?:(?:gjøres|gjerast|gjer\\s+ein|(?:blir|vert)\\s+(?:det\\s+)?(?:elles\\s+)?gjort|foretas|skal)\\s+(?:det\\s+)?(?:\\w+\\s+)?"
+                    + FOLLOWING + "(?:\\s+" + CHANGES + ")?(?:\\s+(?:lyde|lyda|gjøres|gjerast))?(?:\\s+slik)?"
+                    + "|(?:blir|vert)\\s+" + FOLLOWING + "\\s+" + CHANGES + "\\s+gjor(?:t|d|de)"
+                    + "|(?:endres|endrast|(?:blir|vert)\\s+endr(?:a|e|et))\\s+(?:slik(?:\\s+at)?|som\\s+følg\\w+)"
+                    + "|endrast(?=:))(?:\\s+som\\s+trer\\s+i\\s+kraft\\s[^.:§]+)?\\s*:?\\s*$");
     /** "... gjøres følgende endringer i" and then the law */
     private static final Pattern OPENING_BEFORE_LAW = pattern("(?:følgende|følgjande|følgande|disse|desse|denne|slike?)\\s+endring\\w*\\s+"
             + "(?:(?:blir\\s+|vert\\s+)?gjort\\s+)?i\\s+(?=lov\\s)");
     private static final Pattern LISTS_PROVISIONS = pattern("lyd[ea]|føresegn|bestemmelse|paragraf");
     private static final Pattern REPEALED = pattern("(?<!\\w)(?:oppheves|opphevast|opph[ae]ves|(?:blir|vert|er)\\s+(?:\\w+\\s+)?opphev[ae]t?)(?!\\w)");
+    /** "I lov ... oppheves følgende bestemmelser:" and then a list */
+    private static final Pattern REPEALED_PROVISIONS = pattern("^I\\s+(lov\\s.*)\\soppheves\\s+følgende\\s+(?:bestemmelser|paragrafer)\\s*:$");
+    private static final Pattern LIST_ITEM_END = pattern("(?:\\s|,|\\.|;|\\sog)+$");
     private static final Pattern NOT_THE_LAW_ITSELF = pattern("(?:endring\\w*|tillegg|opphevelse\\w*|oppheving\\w*|gjennomføring\\w*)\\s+(?:i|av|til)\\s+$"
             + "|vedtatt\\s+(?:ved|i)\\s+$");
     private static final Pattern OTHER_THAN_LAWS = pattern("(?:forskrift|vedtak|tillatelse)\\w*\\s+(?:gitt|fastsatt|som)");
@@ -518,7 +522,20 @@ public class AnnouncementReader {
             open.blocks.add(block);
             return;
         }
-        if (isShort && !block.lawText && hasList && text.endsWith(":")) { // the list is the instruction's text
+        Matcher repealed = REPEALED_PROVISIONS.matcher(text);
+        if (isShort && hasList && repealed.find()) {
+            Matcher law = startsWithLaw(repealed.group(1));
+            if (law != null) {
+                changeLaw(LawIds.id(law));
+                block.items().forEach(item -> readChangeInList(item, LIST_ITEM_END.matcher(oneLine(item.text)).replaceFirst("") + " oppheves."));
+                return;
+            }
+        }
+        if (isShort && hasList && !takesText() && OPENING.matcher(text).find() && readLawLine(text)) {
+            block.items().forEach(item -> readChangeInList(item, item.text));
+            return;
+        }
+        if (isShort && (!block.lawText || !takesText()) && hasList && text.endsWith(":")) { // the list is the instruction's text
             readLine(Block.text(new Unit(text), false));
             Unit list = block.unit.copy();
             list.text = "";
@@ -541,6 +558,13 @@ public class AnnouncementReader {
             startUnknown(text, "not understood");
         } else if (takesText()) {
             open.blocks.add(block);
+        }
+    }
+
+    /** One of the changes in a list after "I lov ... gjøres følgende endringer:" */
+    private void readChangeInList(Unit item, String instruction) {
+        if (item.hasMore() || !readInstruction(Block.text(new Unit(instruction), false), instruction)) {
+            startUnknown(item.text, "not understood");
         }
     }
 

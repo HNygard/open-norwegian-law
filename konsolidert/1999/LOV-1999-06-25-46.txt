@@ -10,14 +10,13 @@ Lov om finansavtaler og finansoppdrag (finansavtaleloven).
 
 OPPHEVET ved LOV-2020-12-18-146
 
-IKKE FULLSTENDIG: 16 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2009-06-19-81: I avsnitt I skal ny § 14 a lyde: (not understood)
   LOV-2009-06-19-81: Overskriften til avsnitt III i kapittel 2 skal lyde: (not understood)
   LOV-2009-06-19-81: Overskriften til avsnitt IV i kapittel 2 skal lyde: (not understood)
   LOV-2009-06-19-81: I avsnitt IV skal ny § 33 a lyde: (not understood)
   LOV-2009-06-19-81: I avsnitt VI skal ny § 39 a, ny § 39 b og ny § 39 c lyde: (not understood)
-  LOV-2010-01-15-2: Lov om endringar i domstolloven mv. (sidegjeremål for dommarar m.m.) (listed as changed, but no change was read)
   LOV-2010-05-07-15: § 60 annet ledd annet, tredje og fjerde punktum skal lyde: (§ 60 ledd 2 has no punktum 3)
   LOV-2010-05-07-15: § 60 annet ledd annet, tredje og fjerde punktum skal lyde: (§ 60 ledd 2 has no punktum 3)
   LOV-2010-05-07-15: § 60 annet ledd annet, tredje og fjerde punktum skal lyde: (§ 60 ledd 2 has no punktum 3)
@@ -25,7 +24,6 @@ IKKE FULLSTENDIG: 16 endringer er ikke satt inn:
   LOV-2010-05-07-15: Overskrift II i kapittel 5 skal lyde: (not understood)
   LOV-2014-06-20-27: 3. I lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag skal § 39 b første ledd lyde: (no § 39b)
   LOV-2016-06-17-29: § 33 a sjette ledd første punktum skal lyde: (no § 33a)
-  LOV-2016-12-16-91: Lov om endringer i lov om EØS-finanstilsyn, lov om kredittvurderingsbyråer, lov om forvaltning av alternative investeringsfond og verdipapirhandelloven (oppfølging av EØS-finanstilsyn) (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
 
 Ot.prp.nr.41 (1998–1999), Innst.O.nr.84 (1998–1999), Besl.O.nr.81 (1998–1999). Odels- og lagtingsvedtak hhv. 8. og 15. juni 1999. Jf. EØS-avtalen vedlegg XIX punkt 4 (Rdir. 1987/102/EØF). Fremmet av Justis- og politidepartementet.
@@ -132,7 +130,7 @@ Kapitlet gjelder likevel ikke for
   e) kontantuttak ved varekjøp
   f) veksling av kontanter uten at midlene står på en konto
   g) betalingstransaksjoner basert på papirbaserte reisesjekker, sjekker, veksler, verdikuponger eller postanvisninger
-  h) betalingstransaksjoner som gjennomføres i et system for oppgjør av betalinger eller verdipapirer mellom oppgjørsagenter, sentrale motparter, oppgjørssentraler og/eller sentralbanker samt andre deltakere i systemet og ytere av betalingstjenester
+  h) betalingstransaksjoner som gjennomføres i et system for oppgjør av betalinger eller verdipapirer mellom oppgjørsagenter, sentrale motparter og/eller sentralbanker samt andre deltakere i systemet og ytere av betalingstjenester.
   i) betalingstransaksjoner knyttet til forvaltning av verdipapirer, herunder utbytte, inntekter og andre utdelinger, eller innløsning eller salg, som foretas av deltakere i system for oppgjør som nevnt i bokstav h eller av investeringsforetak, kredittinstitusjoner, foretak for kollektiv investering i verdipapirer, eller kapitalforvaltningsforetak som utfører investeringstjenester, og alle andre foretak som har tillatelse til å ha finansielle instrumenter i depot
   j) tjenester levert av ytere av tekniske tjenester som støtter tilbudet av betalingstjenester uten på noe tidspunkt å komme i besittelse av midlene som overføres
   k) betalingstransaksjoner mellom et morforetak og dets datterforetak eller mellom datterforetak av samme morforetak, uten at noen annen yter av betalingstjenester enn et foretak i samme konsern medvirker som mellomledd
@@ -331,7 +329,7 @@ Etter at en betalingstransaksjon er gjennomført, skal betalingsmottakerens inst
   b) beløpet for betalingstransaksjonen i den valutaen betalingsmottakerens konto ble godskrevet
   c) eventuelle gebyrer for betalingstransaksjonen eller renten som betalingsmottakeren skal betale, og, når det er relevant, med en spesifikasjon av enkeltelementene i gebyrene
   d) når det er relevant, vekslingskursen benyttet av betalingsmottakerens institusjon og det mottatte beløp før valutaomregningen
-  e) valuteringsdatoen, jf. § 27 annet ledd tredje punktum.
+  e) valuteringsdatoen, jf. § 27 annet ledd.
 For småpengeinstrumenter kan det avtales at institusjonen bare skal opplyse om eller stille til rådighet en referanse som gjør det mulig for kunden å identifisere betalingstransaksjonen, det overførte beløp og gebyrene. Dersom det er tale om flere betalingstransaksjoner av samme art til samme betalingsmottaker, skal det bare opplyses om det samlede beløp og de samlede gebyrer. Det er ikke nødvendig å gi opplysninger som nevnt i første og annet punktum dersom småpengeinstrumentet brukes anonymt eller det ikke er teknisk mulig for institusjonen å gi opplysningene. Institusjonen må likevel gi kunden mulighet til å kontrollere instrumentets saldo.
 Rammeavtalen kan fastsette at opplysninger som nevnt i annet til fjerde ledd skal gis eller stilles til rådighet periodisk minst hver måned på en avtalt måte som gjør det mulig for kunden å lagre og reprodusere informasjonen uendret.
 Dersom kunden har fått uriktige opplysninger om disponibelt beløp på kontoen og i god tro har belastet kontoen for større beløp enn disponibelt, kan institusjonen ikke kreve overtrekksrente av kunden før kunden har fått rimelig tid til å rette på forholdet.

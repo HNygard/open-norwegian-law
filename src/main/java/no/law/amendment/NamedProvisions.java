@@ -24,6 +24,9 @@ final class NamedProvisions {
 
     private static final Pattern CHAPTERS = Pattern.compile("\\bkap(?:ittel|itla|\\.)?\\s+(\\d+(?:\\s?[a-z](?!\\w))?)(?:\\s*(til|og|–|-)\\s*(\\d+(?:\\s?[a-z](?!\\w))?))?", FLAGS);
 
+    /** "§ 52 nr. 9 om endring av §§ 24 og 29 i lov 21. desember 1979 nr. 77" */
+    private static final Pattern IN_ANOTHER_LAW = Pattern.compile("(§[^«»:]*?)\\sendring\\w*\\s+(?:av|i)\\s+§[^«»:]*?\\si\\s+(?=lov\\s+(?:av\\s+)?\\d)", FLAGS);
+
     private static final class Span {
         final String from;
         final String to;
@@ -47,7 +50,8 @@ final class NamedProvisions {
     private final List<Span> spans = new ArrayList<>();
     private final List<Span> chapters = new ArrayList<>();
 
-    static NamedProvisions in(String text) {
+    static NamedProvisions in(String line) {
+        String text = IN_ANOTHER_LAW.matcher(line).replaceAll("$1 ");
         NamedProvisions out = new NamedProvisions();
         Matcher first = FIRST.matcher(text);
         int at = 0;

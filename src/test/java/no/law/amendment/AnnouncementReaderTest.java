@@ -485,6 +485,51 @@ public class AnnouncementReaderTest {
                 "LOV-1999-07-02-64: replace § 12/ledd 2/punktum 2");
     }
 
+    /** As in LOV-1993-06-11-90, LOV-2011-11-25-43, LOV-1987-01-16-10, LOV-2013-06-14-44, LOV-1983-04-08-16, LOV-1998-06-18-38 and others. */
+    @Test
+    void otherWaysToOpenTheChangesOfALaw() {
+        for (String opening : new String[]{"blir følgjande endring gjort:", "blir følgjande endring gjord:", "blir desse endringane gjorde:",
+                "vert desse endringane gjort:", "blir endret slik at:", "endrast:", "vert det gjort føljande endringar:", "vert det gjort fylgjande endringar:",
+                "vert det elles gjort følgjande endringar:", "gjøres følgende forandringer:", "gjøres følgene endring:", "gjøres følge endringer:",
+                "gjøres følgende endinger:", "gjøres følgende endringer som trer i kraft samtidig med loven for øvrig:"}) {
+            assertAmendments(read("LOV-1993-06-11-90", "9. I lov av 3. juni 1983 nr. 54 om tannhelsetjenesten " + opening, "! § 5 første ledd skal lyde:", "Ny."),
+                    "LOV-1983-06-03-54: replace § 5/ledd 1");
+        }
+    }
+
+    /** LOV-1991-07-04-49 */
+    @Test
+    void rulesOfALawThatShallRead() {
+        assertAmendments(read("LOV-1991-07-04-49", "I vegtrafikklova av 18. juni 1965 nr. 4 skal følgjande reglar lyde:", "! § 1 første ledd:", "Denne."),
+                "LOV-1965-06-18-4: replace § 1/ledd 1");
+    }
+
+    /** LOV-1993-05-28-51: the line that opens has a list of changes. */
+    @Test
+    void openingWithAListOfChanges() {
+        Announcement a = read("LOV-1993-05-28-51", "I lov 21. juni 1974 nr. 55 om videregående opplæring gjøres følgende endringer:",
+                "a) I § 37 endres ordet «regler» til «forskrifter».", "b) ordet «undervisning» endres til «opplæring» overalt.", "! § 1 skal lyde:", "§ 1 Område", "Ny.");
+        assertAmendments(a, "LOV-1974-06-21-55: replace_words § 37: «regler» -> «forskrifter»", "LOV-1974-06-21-55: replace § 1");
+        assertUnknown(a, "LOV-1974-06-21-55: ordet «undervisning» endres til «opplæring» overalt. (not understood)");
+    }
+
+    /** LOV-2017-04-21-16: here the list is the new text. */
+    @Test
+    void lawLineWithTheNewTextInAList() {
+        Announcement a = read("LOV-2017-04-21-16", "I lov 19. juni 1997 nr. 82 om pass skal § 5 tredje ledd bokstav e lyde:", "e) vilkårene er til stede;");
+        assertUnknown(a);
+        assertAmendments(a, "LOV-1997-06-19-82: replace § 5/ledd 3/bokstav e");
+        assertEquals("vilkårene er til stede;", a.amendments.get(0).unit.text);
+    }
+
+    /** LOV-1994-03-11-3: not the whole law. */
+    @Test
+    void repealedProvisionsInAList() {
+        Announcement a = read("LOV-1994-03-11-3", "I lov av 26. juni 1992 nr. 86 om tvangsfullbyrdelse oppheves følgende bestemmelser:", "a) § 11-16 sjette ledd", "b) vedlegget", "! § 5 oppheves.");
+        assertAmendments(a, "LOV-1992-06-26-86: repeal § 11-16/ledd 6", "LOV-1992-06-26-86: repeal § 5");
+        assertUnknown(a, "LOV-1992-06-26-86: vedlegget (not understood)");
+    }
+
     @Test
     void repealOfAnAmendmentEndsPreviousProvision() {
         String next = "4) I lov av 26. juni 1992 nr. 86 om tvangsfullbyrdelse og midlertidig sikring "
