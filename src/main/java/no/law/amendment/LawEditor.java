@@ -22,6 +22,7 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
 import java.util.function.Consumer;
+import java.util.function.Function;
 import java.util.function.Predicate;
 import java.util.function.UnaryOperator;
 import java.util.regex.Matcher;
@@ -40,6 +41,9 @@ final class LawEditor {
     private final StructuredLaw law;
     private final Map<Amendment, String> failed = new IdentityHashMap<>();
     private final Map<String, String> chapterMoves = new HashMap<>();
+    /** Those that are not done yet. */
+    private final Map<String, String> provisionMoves = new HashMap<>();
+    private final Set<String> moved = new HashSet<>();
     /** The §§ that got a new text or number. */
     private final Set<String> written = new HashSet<>();
 
@@ -364,6 +368,7 @@ final class LawEditor {
         // free the new number first: "§ 5 blir § 6, § 6 blir § 7" is done from the end
         Map<String, Amendment> waiting = new LinkedHashMap<>();
         only(amendments, a -> is(a, Action.RENUMBER)).forEach(a -> waiting.put(Provision.number(value(a)), a));
+        waiting.forEach((from, move) -> provisionMoves.put(from, newNumber(move)));
         Set<String> arrived = waiting.values().stream().map(LawEditor::newNumber).collect(Collectors.toSet());
         while (!waiting.isEmpty()) {
             List<String> ready = waiting.keySet().stream()
@@ -390,6 +395,7 @@ final class LawEditor {
     }
 
     private void renumberProvision(Amendment amendment) {
+        provisionMoves.remove(Provision.number(value(amendment)));
         if (law.name != null && CHANGES_OTHER_LAWS.matcher(law.name).find()) {
             throw new CannotApply("the law quotes a new § " + value(amendment) + ", and the move may be about the old one");
         }
@@ -404,6 +410,7 @@ final class LawEditor {
             throw new CannotApply("there is a § " + to + " already");
         }
         written.add(Provision.number(to));
+        moved.add(Provision.number(to));
         if (stays) {
             provision.name = name(to);
             return;
@@ -427,8 +434,14 @@ final class LawEditor {
         }
         List<Provision> all = law.chapters.stream().flatMap(c -> c.provisions.stream()).collect(Collectors.toList());
         int at = all.indexOf(provision);
-        return (at == 0 || NumberOrder.PLAIN.compare(all.get(at - 1).number(), to) < 0)
-                && (at == all.size() - 1 || NumberOrder.PLAIN.compare(to, all.get(at + 1).number()) < 0);
+        Function<Provision, String> number = before.equals(after) ? Provision::number : this::numberToBe;
+        return (at == 0 || NumberOrder.PLAIN.compare(number.apply(all.get(at - 1)), to) < 0)
+                && (at == all.size() - 1 || NumberOrder.PLAIN.compare(to, number.apply(all.get(at + 1))) < 0);
+    }
+
+    /** The §§ of a chapter that moves go with it. */
+    private String numberToBe(Provision provision) {
+        return provisionMoves.getOrDefault(provision.number(), provision.number());
     }
 
     private boolean becomesChapter(Chapter chapter, String number) {
@@ -637,6 +650,9 @@ final class LawEditor {
         }
         law.chapters.addAll(at, text);
         law.chapters.removeAll(old);
+        Set<String> inText = numbers(text);
+        old.stream().flatMap(c -> c.provisions.stream()).filter(p -> moved.contains(p.number()) && !inText.contains(p.number()))
+                .forEach(p -> placeIn(text, p));
     }
 
     /** The §§ of a new chapter may be instructions of their own, and are put in before it. */

@@ -362,6 +362,39 @@ public class ConsolidatorTest {
         assertNotApplied(change(threeLedd(), "! I § 5 annet ledd endres «finnes ikke» til «Neste»."), "«finnes ikke» is not there");
     }
 
+    /** LOV-2018-03-23-2: §§ 20-1 to 20-8 become 20A-1 to 20A-8 with their chapter. The law quotes another one with higher numbers after it. */
+    @Test
+    void provisionsFollowTheirChapterToANumberWithALetter() {
+        StructuredLaw law = law(new Chapter("Kapittel 20. Tiltak", 1), provision("§ 20-1", null, new Unit("En.")), provision("§ 20-2", null, new Unit("To.")));
+        Chapter last = new Chapter("Kapittel 21. Slutt", 1);
+        last.provisions.add(provision("§ 21-1", null, new Unit("Slutt.")));
+        last.provisions.add(provision("§ 8-1", null, new Unit("Sitat.")));
+        law.chapters.add(last);
+        Consolidated result = change(law, "! Nåværende kapittel 20 blir nytt kapittel 20A.", "! Nåværende §§ 20-1 til 20-2 blir nye §§ 20A-1 til 20A-2.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 20A. Tiltak: § 20A-1, § 20A-2", "Kapittel 21. Slutt: § 21-1, § 8-1");
+    }
+
+    /** LOV-2023-06-16-40: § 27 has become § 31 when § 26 becomes § 30, and that is not the old § 31. */
+    @Test
+    void provisionsThatHaveMovedKeepTheirOrder() {
+        StructuredLaw law = law(new Chapter("Kapittel 8", 1), provision("§ 26", null, new Unit("A.")), provision("§ 26 a", null, new Unit("B.")), provision("§ 27", null, new Unit("C.")),
+                provision("§ 28", null, new Unit("D.")));
+        Consolidated result = change(law, "! Noverande § 26 a blir ny § 29.", "! Noverande §§ 26, 27 og 28 blir nye §§ 30 til 32.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 8: § 29, § 30, § 31, § 32");
+    }
+
+    /** LOV-2023-11-24-84: chapter 8 gets a new text up to § 83, and its § 66 becomes § 84. */
+    @Test
+    void movedProvisionStaysWhenItsChapterGetsNewText() {
+        StructuredLaw law = law(new Chapter("Kapittel 8. Straff", 1), provision("§ 65", null, new Unit("Gammel.")), provision("§ 66", "Straff", new Unit("Bot.")));
+        Consolidated result = change(law, "! Kapittel 8 skal lyde:", "# Kapittel 8. Refselse og straff", "§ 65. Refselse", "Ny.", "§ 66. Vilkår", "Ny.",
+                "! Nåværende § 66 blir § 84.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 8. Refselse og straff: § 65, § 66, § 84");
+    }
+
     /** A law with a convention in it has two § 5: we cannot know which, so both are marked. */
     @Test
     void severalWithTheSameNumber() {
