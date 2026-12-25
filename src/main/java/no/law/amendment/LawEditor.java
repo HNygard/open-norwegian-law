@@ -633,6 +633,7 @@ final class LawEditor {
         }
         String to = last(amendment.operation.to).value;
         boolean stays = staysInPlace(provision, amendment.operation.to);
+        provision.movedFrom = provision.number();
         provision.name = "";
         if (numbers(law.chapters).contains(Provision.number(to))) {
             throw new CannotApply("there is a § " + to + " already");
@@ -698,6 +699,7 @@ final class LawEditor {
                     if (is(amendment, Action.INSERT) && !arrived.contains(number)) {
                         throw new CannotApply("there is a § " + value(amendment) + " already");
                     }
+                    mustNotBeOfAnother(text, old);
                     text.headingBefore = old.headingBefore;
                     text.before = old.ledd;
                     text.changedBy.addAll(old.changedBy);
@@ -711,6 +713,15 @@ final class LawEditor {
             throw new CannotApply("no § " + value(amendment));
         }
         place(text, amendment.operation.place);
+    }
+
+    /** An act may be written for the numbers from before an earlier act's move: then its text is of the § that moved from there. */
+    private void mustNotBeOfAnother(Provision text, Provision old) {
+        Set<String> words = words(text.ledd);
+        law.chapters.stream().flatMap(c -> c.provisions.stream()).filter(p -> p != old && old.number().equals(p.movedFrom) && !moved.contains(p.number()))
+                .filter(p -> isOfOldText(words, words(p.ledd), words(old.ledd))).findFirst().ifPresent(p -> {
+                    throw new CannotApply("the text is of " + p.name);
+                });
     }
 
     /** "11-1" goes with the other §§ 11-, or into an empty chapter 11. */

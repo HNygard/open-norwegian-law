@@ -974,6 +974,26 @@ public class ConsolidatorTest {
         assertLedd(result, "§ 411", "Nyere x.");
     }
 
+    /** LOV-2008-03-07-4: the line was a heading in chapter 20 of straffeloven. */
+    @Test
+    void openingWithANameWeDoNotKnowIsNotText() {
+        Consolidated result = change(twoChapters(), "! Kapittel 2 skal lyde:", "! Kapittel 2. Ny", "§ 8 Åtte", "x", "! I straffeloven 2005 tredje del gjøres følgende endringer:",
+                "! § 1 i lov 1. februar 1990 nr. 7 blir § 4, og skal lyde slik:", "§ 4 Ny", "Ny fire.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 4", "Kapittel 2. Ny: § 8");
+    }
+
+    /** LOV-2000-06-23-56 gives "§ 3-4 (Medisinsk-faglig rådgivning)", which LOV-1999-07-02-64 had made § 3-5. */
+    @Test
+    void textOfAProvisionThatHasMoved() {
+        StructuredLaw law = law(new Chapter("Kapittel 3", 1), provision("§ 3-4", "Medisinsk-faglig rådgivning", new Unit("Kommunen skal ha en eller flere leger til å utføre medisinsk-faglige oppgaver innen helsetjenesten, herunder miljørettet helsevern og beredskap")));
+        Announcement moves = read("LOV-2010-12-10-72", Pages.TEST_LAW, "! Nåværende § 3-4 blir ny § 3-5.", "! Ny § 3-4 skal lyde:", "§ 3-4 Taushetsplikt", "Enhver som utfører tjeneste, har taushetsplikt etter forvaltningsloven.");
+        Consolidated result = Consolidator.consolidate(law, Arrays.asList(moves, read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 3-4 skal lyde:", "§ 3-4 Medisinsk-faglig rådgivning",
+                "Kommunen skal ha en eller flere kommuneleger til å utføre medisinsk-faglige oppgaver innen helsetjenesten, herunder miljørettet helsevern og beredskap.")), null);
+        assertNotApplied(result, "the text is of § 3-5");
+        assertEquals("Taushetsplikt", result.law.provision("3-4").title);
+    }
+
     /** In LOV-2008-03-07-4 the first line for § 102 comes after changes of other laws. */
     @Test
     void moveThatNamesItsLaw() {

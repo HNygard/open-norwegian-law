@@ -172,6 +172,8 @@ public class AnnouncementReader {
     /** "§ 101 i lov 20. mai 2005 nr. 28 blir § 401, og skal lyde slik:" */
     private static final Pattern MOVES_FROM_LAW = Pattern.compile("(?iu)^(?:de delene av )?§ ?\\d+ i lov [^§]* blir § ?\\d+");
     private static final Pattern MOVE_OF_PROVISION = Pattern.compile("^Nåværende § ?(\\d{1,4}) blir § ?(\\d{1,4}) ");
+    /** "I straffeloven 2005 tredje del gjøres følgende endringer:" */
+    private static final Pattern OPENS_UNKNOWN_LAW = Pattern.compile("(?iu)I [^.:]*lov(?:en|a)?\\b[^.:]* gjøres følgende endring(?:er)?:");
     /** "Annen del skal lyde:", with its chapters after it. */
     private static final Pattern WHOLE_PART = Pattern.compile("(?iu)\\p{L}+ del skal lyde:");
 
@@ -708,6 +710,9 @@ public class AnnouncementReader {
                 changeLaw(LawIds.id(law));
             }
             startUnknown(text, "not understood");
+        } else if (!block.lawText && takesText() && OPENS_UNKNOWN_LAW.matcher(text).matches()) {
+            close();
+            lawId = null;
         } else if (takesText()) {
             open.blocks.add(block);
         }
