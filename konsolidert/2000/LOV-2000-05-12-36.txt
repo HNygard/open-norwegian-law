@@ -8,14 +8,9 @@ Endringslover: LOV-2002-04-12-9, LOV-2002-12-13-78, LOV-2003-08-29-87, LOV-2005-
 
 Lov om strålevern og bruk av stråling.
 
-IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
   LOV-2002-12-13-78: Lov om endringer i lov 30. mars 1984 nr. 15 om statlig tilsyn med helsetjenesten og i enkelte andre lover. (listed as changed, but no change was read)
   LOV-2017-06-21-89: I §§ 18 første ledd, 19 første og andre ledd og 20 skal benevnelsen «Helsedirektoratet» erstattes med «Statens strålevern». (not understood)
-  LOV-2018-12-20-113: I følgende bestemmelser erstattes benevnelsen «Statens strålevern» med «Direktoratet for strålevern og atomsikkerhet»: § 18 første ledd (an earlier change of § 18 was left out)
-  LOV-2018-12-20-113: I følgende bestemmelser erstattes benevnelsen «Statens strålevern» med «Direktoratet for strålevern og atomsikkerhet»: § 19 første ledd og andre ledd første punktum (an earlier change of § 19 was left out)
-  LOV-2018-12-20-113: I følgende bestemmelser erstattes benevnelsen «Statens strålevern» med «Direktoratet for strålevern og atomsikkerhet»: § 19 første ledd og andre ledd første punktum (an earlier change of § 19 was left out)
-  LOV-2018-12-20-113: I følgende bestemmelser erstattes benevnelsen «Statens strålevern» med «Direktoratet for strålevern og atomsikkerhet»: § 20 første ledd (an earlier change of § 20 was left out)
-  LOV-2018-12-20-113: I § 19 andre ledd andre punktum erstattes benevnelsen «Statens strålevern» med «Direktoratet». (an earlier change of § 19 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2025-06-20-70: Lov om endringer i tobakksskadeloven, strålevernloven og atomenergiloven (utvidelse av røykeforbudene og forbud mot grensekryssende fjernsalg) (listed as changed, but no change was read)
   LOV-2025-06-20-70: § 23 a første ledd første punktum skal lyde: (it changes LOV-2018-06-22-76, which changed the same §)
@@ -130,18 +125,18 @@ Kongen kan likeledes gjøre unntak fra bestemmelser fastsatt i eller i medhold a
 Kapittel V. Administrative bestemmelser, straff og ikrafttredelse
 
 § 18. Tilsyn og vedtak. Tilsynsmyndighetens rett til adgang, opplysninger og gjennomføring av målinger
-Statens strålevern fører tilsyn med at bestemmelser fastsatt i eller i medhold av denne loven overholdes, og kan for dette formål fatte de nødvendige enkeltvedtak.
+Direktoratet for strålevern og atomsikkerhet fører tilsyn med at bestemmelser fastsatt i eller i medhold av denne loven overholdes, og kan for dette formål fatte de nødvendige enkeltvedtak.
 Kongen kan for nærmere avgrensede områder i forskrift fastsette at andre statlige tilsynsorganer eller kommuner skal føre tilsyn og treffe de nødvendige enkeltvedtak i medhold av denne loven. Offentlige organer som er tildelt myndighet i medhold av første punktum, kan anvende lovens håndhevingsbestemmelser på de vilkår som fremgår i den enkelte bestemmelse.
 Tilsynsmyndigheten skal gis fri adgang til å foreta tilsyn, og skal gis de opplysninger som er nødvendige for at tilsynsmyndigheten skal kunne ivareta sine gjøremål etter denne loven.
 Tilsynsmyndigheten skal gis adgang til å foreta målinger og undersøkelser. Virksomheten skal avstå prøver til tilsynsformål vederlagsfritt. Dersom det påvises overtredelse av bestemmelser fastsatt i eller i medhold av denne loven, kan virksomheten pålegges å dekke utgifter til tilsynsoppgaver som følger av overtredelsen.
 Departementet kan i forskrift fastsette avgifter til dekning av bestemte tilsynsoppgaver.
-[usikker: LOV-2017-06-21-89, LOV-2018-12-20-113]
+[usikker: LOV-2017-06-21-89]
 
 § 19. Retting og stansing
-Statens strålevern kan kreve retting av virksomhet som strider mot bestemmelser fastsatt i eller i medhold av denne loven.
-Foreligger det vesentlig helsefare, kan Statens strålevern stanse virksomheten, beslaglegge stoffer eller utstyr helt eller delvis, eller på annen måte sikre at fortsatt bruk ikke er mulig. Statens strålevern kan kreve en virksomhet stengt dersom ikke nødvendig godkjenning eller melding foreligger.
+Direktoratet for strålevern og atomsikkerhet kan kreve retting av virksomhet som strider mot bestemmelser fastsatt i eller i medhold av denne loven.
+Foreligger det vesentlig helsefare, kan Direktoratet for strålevern og atomsikkerhet stanse virksomheten, beslaglegge stoffer eller utstyr helt eller delvis, eller på annen måte sikre at fortsatt bruk ikke er mulig. Direktoratet kan kreve en virksomhet stengt dersom ikke nødvendig godkjenning eller melding foreligger.
 Politiet plikter etter anmodning å bistå ved stansing og beslag.
-[usikker: LOV-2017-06-21-89, LOV-2018-12-20-113]
+[usikker: LOV-2017-06-21-89]
 
 § 19 a. Beslag og destruksjon av ulovlige laserpekere
 Laserpekere som importeres i strid med § 6 med forskrifter, kan tilbakeholdes, beslaglegges og destrueres. Det samme gjelder ulovlige laserpekere som er i Norge.
@@ -151,8 +146,8 @@ Kongen kan gi forskrift om gjennomføring av denne bestemmelsen, herunder fastse
 Kongen kan i forskrift gjøre unntak fra klagerett over vedtak fattet i medhold av denne bestemmelsen.
 
 § 20. Import- og omsetningsforbud
-Statens strålevern kan nekte import eller omsetning av ethvert produkt eller stoff og enhver vare som kan medføre en helse- eller miljørisiko på grunn av stråling, forutsatt at dette ikke strider mot internasjonale avtaler som Norge er tilsluttet.
-[usikker: LOV-2017-06-21-89, LOV-2018-12-20-113]
+Direktoratet for strålevern og atomsikkerhet kan nekte import eller omsetning av ethvert produkt eller stoff og enhver vare som kan medføre en helse- eller miljørisiko på grunn av stråling, forutsatt at dette ikke strider mot internasjonale avtaler som Norge er tilsluttet.
+[usikker: LOV-2017-06-21-89]
 
 § 21. Tvangsmulkt
 Tilsynsmyndigheten kan ilegge en virksomhet tvangsmulkt i form av engangsmulkt eller løpende dagsmulkt, dersom den oversitter en frist for å etterkomme et pålegg. Tvangsmulkten skal fastsettes enten samtidig med pålegget eller i forbindelse med fastsettelse av ny tidsfrist for oppfyllelse.

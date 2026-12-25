@@ -721,6 +721,19 @@ public class ConsolidatorTest {
         assertEquals(Collections.singletonList("LOV-2010-12-10-72"), result.law.provision("5").uncertain);
     }
 
+    /** Not only words: a ledd or a sentence goes away too. */
+    @Test
+    void editAfterRemovalThatWasLeftOut() {
+        for (String line : Arrays.asList("! I § 5 strykes første ledd her og der, og i annet ledd endres «Andre» til «Neste».",
+                "! § 5 første ledd fjernes, og i annet ledd endres «Andre» her og der til «Neste».",
+                "! I § 5 går første ledd ut, og i annet ledd endres «Andre» her og der til «Neste».")) {
+            Consolidated result = Consolidator.consolidate(threeLedd(), Arrays.asList(
+                    read("LOV-2010-12-10-72", Pages.TEST_LAW, line),
+                    read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 5 tredje ledd skal lyde:", "Ny.")), null);
+            assertNotApplied(result, "not understood", "an earlier change of § 5 was left out");
+        }
+    }
+
     /** Words with a full stop can make one sentence two. */
     @Test
     void editAfterSentencesThatWereLeftOut() {

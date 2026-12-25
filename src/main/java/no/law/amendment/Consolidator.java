@@ -33,7 +33,7 @@ import java.util.stream.Stream;
 public class Consolidator {
     private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+");
     /** "I § 5 fjernes ordet «x»": and nothing about a ledd that comes or goes. */
-    private static final Pattern ONLY_WORDS = Pattern.compile("(?iu)^(?!.*[«\"“][^»\"”]*[.!?])(?!.*\\b(?:lyd[ea]|oppheves|opphevast|blir|vert|nye?|nytt|flytt\\w*|utgår|(?:til)?føy\\w*|punktum(?!met| i)\\s+etter)\\b)"
+    private static final Pattern ONLY_WORDS = Pattern.compile("(?iu)^(?!.*[«\"“][^»\"”]*[.!?])(?!.*\\b(?:lyd[ea]|oppheves|opphevast|blir|vert|nye?|nytt|flytt\\w*|utgår|går|stryk\\w*|sløyf\\w*|slett\\w*|(?:ledd|punktum|bokstav\\s+\\w|nr\\.?\\s+\\d+)\\s+(?:fjern\\w*|tas)|fjern(?:es|ast)\\s+[^«\"“]*\\b(?:ledd|punktum|bokstav|nr)|(?:til)?føy\\w*|punktum(?!met| i)\\s+etter)\\b)"
             + ".*\\b(?:endr(?:es|ast)|erstatt(?:es|ast)|bytt?(?:es|ast)|fjern(?:es|ast)|rett(?:es|ast))\\b.*[«\"“].*[»\"”]");
     private static final Pattern ENDS_SENTENCE = Pattern.compile("[.!?]");
     private static final Pattern LAW_ID = Pattern.compile("^\\w+-(\\d{4}-\\d{2}-\\d{2})(?:-(\\d+))?");
