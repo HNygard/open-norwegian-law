@@ -906,6 +906,8 @@ final class LawEditor {
         }
     }
 
+    private static final Pattern PROVISION_HEADER = Pattern.compile("(§ ?\\d+(?:[A-Z](?=-))?(?:-\\d+)?(?: ?[a-z])?)\\.\\s+(.*[^.;:,])");
+
     /** The text of a whole chapter: its heading, its §§, and its parts ("I. ...") with theirs. */
     private static List<Chapter> readChapter(List<Block> blocks, String number) {
         if (blocks.isEmpty() || !Provision.number(number).equals(NewTexts.chapterNumber(blocks.get(0).text()))) {
@@ -916,13 +918,13 @@ final class LawEditor {
         for (Block block : blocks.subList(1, blocks.size())) {
             List<Provision> provisions = out.get(out.size() - 1).provisions;
             Provision last = provisions.isEmpty() ? null : provisions.get(provisions.size() - 1);
+            Matcher header = PROVISION_HEADER.matcher(block.text());
             if (block.type == Block.Type.PROVISION) {
                 provisions.add(block.provision.copy());
+            } else if (block.items().isEmpty() && block.text().length() < 200 && header.matches()) { // older pages have it as a line
+                provisions.add(new Provision(header.group(1), header.group(2)));
             } else if (block.lawText || !block.items().isEmpty() && block.text().isEmpty()) {
-                if (last == null) {
-                    throw new CannotApply("text before the first § of the chapter");
-                }
-                NewTexts.addUnit(last.ledd, block.unit);
+                NewTexts.addUnit(last == null ? out.get(out.size() - 1).texts : last.ledd, block.unit);
             } else if (block.text().length() < 200 && block.items().isEmpty() && (last == null || !last.ledd.isEmpty())) {
                 Chapter part = new Chapter(block.text().replaceAll("\\s+", " "), 2);
                 part.parent = out.get(0);

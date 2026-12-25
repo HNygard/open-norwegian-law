@@ -809,6 +809,29 @@ public class ConsolidatorTest {
         assertEquals(result.law.chapters.get(1), result.law.chapters.get(2).parent);
     }
 
+    /** Folketrygdloven chapter 4 in LOV-1998-06-18-38 starts with "Bestemmelser om - formål står i § 4-1". */
+    @Test
+    void textBeforeTheFirstProvisionOfAChapter() {
+        Consolidated result = change(twoChapters(), "! Kapittel 2 skal lyde:", "! Kapittel 2. Ny slutt", "Bestemmelser om", "a) formål står i § 8", "b) klage står i § 10",
+                "§ 8 Åtte", "Ett.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Ny slutt: § 8");
+        assertEquals(Collections.singletonList("Bestemmelser om\na) formål står i § 8\nb) klage står i § 10"),
+                result.law.chapters.get(1).texts.stream().map(Unit::allText).collect(Collectors.toList()));
+        assertLedd(result, "§ 8", "Ett.");
+    }
+
+    /** LOV-2001-06-15-82, chapter 5A: older pages have "§ 5A-1. (Systemansvaret)" as a line of its own, and no header. */
+    @Test
+    void provisionHeadersThatAreLinesInAChapter() {
+        Consolidated result = change(twoChapters(), "! Nytt kapittel 3A skal lyde:", "! Kapittel 3A. Ansvar", "! § 3A-1. (Ansvaret)", "Ett.", "To.", "! I. Del", "! § 3A-2 a. Klage", "Tre.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Slutt: § 8, § 9", "Kapittel 3A. Ansvar: § 3A-1", "I. Del: § 3A-2 a");
+        assertEquals("(Ansvaret)", result.law.provision("3a-1").title);
+        assertLedd(result, "§ 3A-1", "Ett.", "To.");
+        assertNotApplied(change(twoChapters(), "! Nytt kapittel 3 skal lyde:", "! Kapittel 3. Ansvar", "! § 10. Ansvaret", "! § 9. Klage", "Tre."), "§ 10 has no text");
+    }
+
     @Test
     void insertChapterAndRenumber() {
         Consolidated result = change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Nytt", "§ 5 Fem", "Fem.",
