@@ -30,6 +30,11 @@ final class Token {
     static final String QUOTED = "(?:«[^»]*»|\"[^\"]*\"|“[^”]*”|”[^”]*”)";
     /** The end of a word. */
     private static final String END = "(?!\\w)";
+    /** "2" for "annen". */
+    static String ordinal(String word) {
+        return ORDINALS.get(word.toLowerCase());
+    }
+
     static final String ANY_ORDINAL = "(?:" + String.join("|", ORDINALS.keySet()) + ")";
     /** A letter after a number is part of it: "§ 10 a", "§ 55 i". But not the i in "§ 42 i kapittel 6". */
     private static final String NUMBER_PART = "\\d+(?:\\s?(?!i\\s+(?:(?:ny|nytt|nye)\\s+)?(?:kap|lov|avsnitt))[a-zæøå]" + END + ")?";

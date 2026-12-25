@@ -927,6 +927,62 @@ public class ConsolidatorTest {
         assertNotApplied(change(law.copy(), "! Kapittel 2 skal lyde:", "! Tredje del: Slutt", "! Kapittel 2 To", "§ 2-1 To", "y"), "chapter 2 is not beside the others of Tredje del: Slutt");
     }
 
+    /** Straffeloven was passed with an empty "Annen del". LOV-2008-03-07-4 gave chapters 16-20, and LOV-2009-06-19-74 21-31. */
+    @Test
+    void chaptersOfAnEmptyPart() {
+        StructuredLaw law = new StructuredLaw("LOV-1990-02-01-7", "Testloven");
+        for (String line : new String[]{"Første del. Alminnelige regler", "Kapittel 1. En", "Annen del", "Tredje del. Slutt"}) {
+            Chapter chapter = new Chapter(line, line.startsWith("Kap") ? 2 : 1);
+            chapter.parent = chapter.level == 2 ? law.chapters.get(0) : null;
+            law.chapters.add(chapter);
+        }
+        law.chapters.get(1).provisions.add(provision("§ 1", null, new Unit("x")));
+        law.chapters.get(3).provisions.add(provision("§ 401", null, new Unit("x")));
+        Announcement whole = read("LOV-2010-12-10-72", Pages.TEST_LAW, "! Annen del skal lyde:", "! Annen del. Handlingene", "! Kapittel 2. To", "§ 101 To", "y", "! Kapittel 3. Tre", "§ 102 Tre", "y");
+        assertEquals(Collections.emptyList(), whole.unknown);
+        Announcement more = read("LOV-2011-01-01-1", Pages.TEST_LAW, "! Nye kapitler 4 til 5 plasseres i annen del, og skal lyde:", "! Kapittel 4. Fire", "§ 103 Fire", "y", "! Kapittel 5. Fem", "§ 104 Fem", "y");
+        assertEquals(Collections.emptyList(), more.unknown);
+        Consolidated result = Consolidator.consolidate(law.copy(), Arrays.asList(whole, more), null);
+        assertNotApplied(result);
+        assertOutline(result, "Første del. Alminnelige regler: ", "Kapittel 1. En: § 1", "Annen del. Handlingene: ", "Kapittel 2. To: § 101", "Kapittel 3. Tre: § 102", "Kapittel 4. Fire: § 103",
+                "Kapittel 5. Fem: § 104", "Tredje del. Slutt: § 401");
+        assertEquals("Annen del. Handlingene", result.law.chapters.get(6).parent.name);
+        assertOutline(Consolidator.consolidate(law.copy(), Collections.singletonList(more), null), "Første del. Alminnelige regler: ", "Kapittel 1. En: § 1", "Annen del: ",
+                "Kapittel 4. Fire: § 103", "Kapittel 5. Fem: § 104", "Tredje del. Slutt: § 401");
+        law.chapters.get(3).provisions.add(provision("§ 101", null, new Unit("x")));
+        assertNotApplied(Consolidator.consolidate(law.copy(), Collections.singletonList(whole), null), "there is a § 101 already", "the first chapter of its part was left out");
+    }
+
+    /** LOV-2008-03-07-4 and LOV-2009-06-19-74: the old §§ 101 and 102 of straffeloven make room for the new ones. */
+    @Test
+    void movesWithWordsBetween() {
+        StructuredLaw law = law(new Chapter("Kapittel 1", 1), provision("§ 101", null, new Unit("x")), provision("§ 102", null, new Unit("y")));
+        Consolidated result = change(law, "! § 101 i lov 1. februar 1990 nr. 7 blir § 401, og skal lyde slik:", "§ 401 Ny", "Ny x.",
+                "! De delene av § 102 i lov 1. februar 1990 nr. 7 som ikke allerede er satt i kraft, blir § 402, og skal lyde slik:", "§ 402 Ny", "Ny y.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1: § 401, § 402");
+        Announcement own = read("LOV-2011-01-01-1", Pages.TEST_LAW, "! Nåværende § 401 blir § 411 som innleder tredje del og som skal lyde:", "= § 411 Ny", "Nyere x.",
+                "! 3. I lov 13. juni 1975 nr. 39 om utlevering av lovbrytere mv. skal § 9 annet punktum lyde:", "Z.",
+                "! Nåværende § 402 blir § 412 og skal lyde:", "§ 412 Ny", "Nyere y.");
+        assertEquals(Collections.emptyList(), own.unknown);
+        assertEquals(Collections.emptyList(), own.amendments.get(0).madeIn);
+        assertEquals(2, own.amendments.get(2).madeIn.size());
+        result = Consolidator.consolidate(result.law, Collections.singletonList(own), null);
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1: § 411, § 412");
+        assertEquals("Ny", result.law.provision("411").title);
+        assertLedd(result, "§ 411", "Nyere x.");
+    }
+
+    /** In LOV-2008-03-07-4 the first line for § 102 comes after changes of other laws. */
+    @Test
+    void moveThatNamesItsLaw() {
+        Announcement read = read("LOV-2010-12-10-72", "! I lov 2. mars 1991 nr. 8 om noe annet skal § 3 lyde:", "§ 3 Tre", "x",
+                "! De delene av § 102 i lov 1. februar 1990 nr. 7 som ikke allerede er satt i kraft, blir § 402, og skal lyde slik:", "§ 402 Ny", "Ny y.");
+        assertEquals("LOV-1990-02-01-7", read.amendments.get(1).lawId);
+        assertEquals("102", read.amendments.get(1).operation.place.get(0).value);
+    }
+
     /** LOV-2022-06-17-69: "Kapittel 1-7 skal lyde:", and LOV-2009-06-19-46: "Nye kapitler 2b og 2c skal lyde:" */
     @Test
     void severalChaptersInOneLine() {

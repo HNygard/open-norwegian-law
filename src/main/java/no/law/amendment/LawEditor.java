@@ -61,6 +61,7 @@ final class LawEditor {
     private static final Pattern CHANGES_OTHER_LAWS = Pattern.compile("(?iu)^lov(?:\\s+(?:av\\s+)?\\d[\\w. ]*)?\\s+om\\s+(?:mellombelse?\\s+|midlertidige?\\s+)?endring");
     private final List<Unknown> unreadMoves;
     private final List<Unknown> unread;
+    private String partLeftOut;
 
     private LawEditor(StructuredLaw law, List<Unknown> unread) {
         this.law = law;
@@ -788,7 +789,7 @@ final class LawEditor {
             if (kind(a) == Kind.KAPITTEL && notMoved.contains(Provision.number(value(a)))) {
                 throw new CannotApply("a move of chapter " + value(a) + " was left out");
             }
-            putChapter(a);
+            putChapterOfPart(a);
         });
     }
 
@@ -854,13 +855,28 @@ final class LawEditor {
         return out;
     }
 
+    /** When "Fjerde del: Byggsaksdel" is left out with the chapter after it, the next ones of the same line would stand in the part before. */
+    private void putChapterOfPart(Amendment amendment) {
+        boolean startsPart = startsPart(amendment);
+        if (!startsPart && amendment.instruction.equals(partLeftOut)) {
+            throw new CannotApply("the first chapter of its part was left out");
+        }
+        partLeftOut = startsPart ? amendment.instruction : null;
+        putChapter(amendment);
+        partLeftOut = null;
+    }
+
+    private static boolean startsPart(Amendment amendment) {
+        return !amendment.blocks.isEmpty() && NewTexts.isHeadingOfPart(amendment.blocks.get(0));
+    }
+
     private void putChapter(Amendment amendment) {
         if (kind(amendment) == Kind.AVSNITT && is(amendment, Action.INSERT)) {
             putPart(amendment);
             return;
         }
         mustBeChapter(amendment);
-        boolean inPart = !amendment.blocks.isEmpty() && NewTexts.isHeadingOfPart(amendment.blocks.get(0));
+        boolean inPart = startsPart(amendment);
         List<Chapter> text = readChapter(amendment.blocks.subList(inPart ? 1 : 0, amendment.blocks.size()), value(amendment));
         List<Chapter> old = !is(amendment, Action.REPLACE) ? rewritten(value(amendment), numbers(text))
                 : isLeftOpen(amendment) ? Collections.emptyList() : withParts(chapter(value(amendment)));
@@ -941,15 +957,26 @@ final class LawEditor {
     /** The part of the law ("Fjerde del: Byggsaksdel") the text has before the chapter: the one it already stands in, or a new one that starts here. */
     private void putInPart(String name, List<Chapter> text, int at) {
         Chapter part = text.get(0).parent;
-        if (part != null && part.name.equalsIgnoreCase(name)) {
+        String number = NewTexts.partNumber(name);
+        if (part != null && number.equals(NewTexts.partNumber(part.name))) {
             return;
         }
-        boolean isThere = law.chapters.stream().anyMatch(c -> name.equalsIgnoreCase(c.name));
+        Chapter next = at < law.chapters.size() ? law.chapters.get(at) : null;
+        if (next != null && number.equals(NewTexts.partNumber(next.name)) && next.provisions.isEmpty() && law.chapters.stream().noneMatch(c -> c.parent == next)) {
+            law.chapters.remove(at);
+            putInNewPart(name.length() > next.name.length() ? name : next.name, text, next);
+            return;
+        }
+        boolean isThere = law.chapters.stream().anyMatch(c -> number.equals(NewTexts.partNumber(c.name)));
         if (part == null || isThere || at < law.chapters.size() && law.chapters.get(at).level > part.level) {
             throw new CannotApply("chapter " + NewTexts.chapterNumber(text.get(0).name) + " is not beside the others of " + name);
         }
-        Chapter created = new Chapter(name, part.level);
-        created.parent = part.parent;
+        putInNewPart(name, text, part);
+    }
+
+    private static void putInNewPart(String name, List<Chapter> text, Chapter like) {
+        Chapter created = new Chapter(name, like.level);
+        created.parent = like.parent;
         text.get(0).parent = created;
         text.add(0, created);
     }

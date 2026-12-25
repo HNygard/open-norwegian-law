@@ -32,6 +32,10 @@ public class InstructionReader {
             + "(?<new>" + QUOTED_LIST + ")\\.?", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS);
 
     /** "Nytt kapittel V A med nye §§ 19 a til 19 h skal lyde:" The §§ are in the text that follows. */
+    /** Words that say nothing about what is changed, as the acts about straffeloven have them: "§ 401 blir § 411 som innleder tredje del og som skal lyde:" */
+    private static final Pattern ASIDE = Pattern.compile("^De\\s+delene\\s+av\\s+(?=§)|(?<=§\\s?\\d{1,4})\\s+i\\s+lov\\s+\\d+\\.\\s+\\w+\\s+\\d{4}\\s+nr\\.?\\s*\\d+"
+            + "(?:\\s+som\\s+ikke\\s+allerede\\s+er\\s+satt\\s+i\\s+kraft,)?(?=\\s+blir\\s+§)|\\s+som\\s+innleder\\s+\\w+\\s+del\\s+og(?=\\s+som\\s+skal)"
+            + "|\\s+plasseres\\s+i\\s+\\w+\\s+del,\\s+og(?=\\s+skal)", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS);
     private static final Pattern WITH_PARAGRAPHS = Pattern.compile(
             "^((?:I\\s+)?(?:nytt?\\s+|nåværende\\s+)?(?:kap|avsnitt)[^§]*?)\\s+med\\s+(?:nye?\\s+)?§§?\\s.*?"
                     + "(?=\\s+skal\\s+(?:lyde|lyda)\\s*:?$)",
@@ -42,7 +46,7 @@ public class InstructionReader {
      */
     public static Optional<List<Operation>> read(String line, List<Place> context) {
         try {
-            String trimmed = WITH_PARAGRAPHS.matcher(line.trim()).replaceFirst("$1");
+            String trimmed = ASIDE.matcher(WITH_PARAGRAPHS.matcher(line.trim()).replaceFirst("$1")).replaceAll("");
             Matcher words = WORDS.matcher(trimmed);
             List<Operation> operations = words.matches() ? readWords(words, context) : readClauses(trimmed, context);
             return operations.isEmpty() ? Optional.empty() : Optional.of(operations);

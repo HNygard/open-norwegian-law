@@ -97,7 +97,8 @@ public class LawPage {
                     addBlocks(out, Collections.singletonList(new Node(node.tag, node.value, node.children.subList(0, change))), changesLaw);
                     addBlocks(out, new Node(node.tag, node.value, node.children.subList(change, node.children.size())).nodes(), changesLaw);
                 } else if (hasChange(node, changesLaw)) {
-                    out.add(Block.ownProvision(readProvision(node).name));
+                    Provision own = readProvision(node);
+                    out.add(Block.ownProvision(new Provision(own.name, own.title)));
                     addBlocks(out, node.nodes().stream().filter(n -> !n.is(Node.PROVISION_HEADER)).collect(Collectors.toList()), changesLaw);
                 } else {
                     int end = endOfQuotedProvision(node.children);
