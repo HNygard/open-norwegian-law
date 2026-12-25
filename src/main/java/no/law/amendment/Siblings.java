@@ -150,8 +150,20 @@ final class Siblings {
 
     boolean changeTexts(String value, UnaryOperator<String> change) {
         boolean changed = get(value).changeTexts(change);
-        store.accept(list);
+        storeBack();
         return changed;
+    }
+
+    void storeBack() {
+        store.accept(list);
+    }
+
+    /** A sentence is a copy of a part of its text: what changes in it is stored outwards too. */
+    Siblings inside(Siblings outer) {
+        return new Siblings(kind, where, list, changed -> {
+            store.accept(changed);
+            outer.storeBack();
+        });
     }
 
     /** All the changes of one announcement to this list, read together. */

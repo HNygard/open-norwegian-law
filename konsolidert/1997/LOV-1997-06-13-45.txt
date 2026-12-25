@@ -8,15 +8,14 @@ Endringslover: LOV-1998-06-26-46, LOV-1999-01-15-2, LOV-1999-03-26-14, LOV-1999-
 
 Lov om allmennaksjeselskaper (allmennaksjeloven).
 
-IKKE FULLSTENDIG: 121 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 116 endringer er ikke satt inn:
   LOV-1999-01-15-2: Nåværende § 7-4 blir ny § 7-3. (there is a § 7-3 already)
   LOV-1999-01-15-2: Nåværende § 7-8 blir ny § 7-4. (there is a § 7-4 already)
   LOV-1999-01-15-2: Nåværende første og tredje ledd blir nye første og annet ledd i § 7-2. Paragrafoverskriften til ny § 7-2 skal lyde: (not understood)
   LOV-1999-07-02-59: § 15-1 første ledd annet punktum skal lyde: (a move in § 15-1 was not understood)
   LOV-1999-07-02-59: Nåværende tredje ledd blir nytt annet ledd annet punktum og skal lyde: (not understood)
-  LOV-2002-07-05-64: § 4-13 tredje ledd annet punktum nr. 2 skal lyde: (§ 4-13 ledd 3 punktum 2 has no nr 2)
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
-  LOV-2003-04-25-25: § 4-13 tredje ledd annet punktum skal lyde: (an earlier change of § 4-13 was left out)
+  LOV-2003-04-25-25: § 4-13 tredje ledd annet punktum skal lyde: (the sentence has a list)
   LOV-2003-04-25-25: § 13-8 første ledd nr. 3 første punktum skal lyde: (a list in the middle of § 13-8 ledd 1 nr 3)
   LOV-2003-04-25-25: § 13-24 annet ledd nr. 3 nytt annet til fjerde punktum skal lyde: (the sentence has a list)
   LOV-2003-04-25-25: § 13-24 annet ledd nr. 3 nytt annet til fjerde punktum skal lyde: (the sentence has a list)
@@ -52,13 +51,9 @@ IKKE FULLSTENDIG: 121 endringer er ikke satt inn:
   LOV-2011-12-16-63: § 10-9 annet ledd fjerde og femte punktum skal lyde: (§ 10-9 ledd 2 has no punktum 5)
   LOV-2011-12-16-63: § 10-9 annet ledd fjerde og femte punktum skal lyde: (§ 10-9 ledd 2 has no punktum 5)
   LOV-2012-06-22-35: Lov om endringer i bokføringsloven, verdipapirhandelloven, eiendomsmeglingsloven m.m. (listed as changed, but no change was read)
-  LOV-2013-06-14-40: § 3-8 første ledd annet punktum nr. 4 og nytt nr. 5 og 6 skal lyde: (§ 3-8 ledd 1 punktum 2 has no nr 4)
-  LOV-2013-06-14-40: § 3-8 første ledd annet punktum nr. 4 og nytt nr. 5 og 6 skal lyde: (§ 3-8 ledd 1 punktum 2 has no nr 4)
-  LOV-2013-06-14-40: § 3-8 første ledd annet punktum nr. 4 og nytt nr. 5 og 6 skal lyde: (§ 3-8 ledd 1 punktum 2 has no nr 4)
   LOV-2013-06-14-40: Nåværende annet punktum blir nytt tredje punktum. (punktum 2 became 2, not 3)
   LOV-2013-06-14-40: § 8-7 tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2013-06-14-40: § 9-3 første og nytt annet punktum skal lyde: (2 places, 1 sentences)
-  LOV-2014-05-09-16: § 3-8 første ledd nr. 6 skal lyde: (an earlier change of § 3-8 was left out)
   LOV-2014-05-09-16: § 9-3 tredje punktum oppheves. (an earlier change of § 9-3 was left out)
   LOV-2014-06-20-29: I lov 13. juni 1997 nr. 45 om allmennaksjeselskaper skal § 7-2 fjerde ledd annet og nytt tredje punktum lyde: (no § 7-2)
   LOV-2014-06-20-29: I lov 13. juni 1997 nr. 45 om allmennaksjeselskaper skal § 7-2 fjerde ledd annet og nytt tredje punktum lyde: (no § 7-2)
@@ -363,7 +358,6 @@ Bestemmelsene i denne paragrafen gjelder ikke:
   7) avtale inngått i samsvar med reglene gitt i eller i medhold av § 8-10,
   8) avtale som er godkjent av Finanstilsynet etter reglene i finansforetaksloven kapittel 20.
 Departementet kan i forskrift gi nærmere regler om innsending av redegjørelse og erklæring etter fjerde ledd til Foretaksregisteret, offentliggjøring av informasjon i redegjørelsen og erklæringen, gebyr for å registrere redegjørelsen og erklæringen, samt gebyr for innsyn.
-[usikker: LOV-2013-06-14-40, LOV-2014-05-09-16]
 
 § 3-9. Konserninterne transaksjoner
 (1) Transaksjoner mellom selskaper i samme konsern skal grunnes på vanlige forretningsmessige vilkår og prinsipper. Vesentlige avtaler mellom konsernselskaper skal foreligge skriftlig.
@@ -478,8 +472,8 @@ Om rettsvirkninger av registrering i et verdipapirregister gjelder reglene i ver
 (2) Erververen av en aksje får ikke bedre rett enn avhenderen til utbetaling av utbytte og andre utdelinger fra selskapet. Annen utdeling enn utbytte er likevel bare frigjørende i forhold til en senere godtroende erverver dersom den er registrert på aksjeeierens konto i et verdipapirregister.
 (3) Vedtektene er bindende for erververen selv om aksjeeierregisteret inneholder uriktige eller ufullstendige opplysninger. Omsetningshindring som ikke er registrert, kan likevel bare gjøres gjeldende mot erververen dersom
   1) erververen kjente eller burde ha kjent til omsetningshindringen da ervervet ble registrert, eller
-  2) unnlatt registrering skyldes feil i Verdipapirsentralen.
-[usikker: LOV-2002-07-05-64, LOV-2003-04-25-25, LOV-2019-03-15-6]
+  2) unnlatt registrering skyldes feil i et verdipapirregister.
+[usikker: LOV-2003-04-25-25, LOV-2019-03-15-6]
 
 § 4-14
 Bestemmelsene i §§ 4-7, 4-12 og 4-13 gjelder tilsvarende for tegningsrett til aksjer.

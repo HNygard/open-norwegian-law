@@ -8,12 +8,14 @@ Endringslover: LOV-2004-06-25-45, LOV-2007-06-15-31, LOV-2008-06-27-53, LOV-2009
 
 Lov om humanmedisinsk bruk av bioteknologi m.m. (bioteknologiloven).
 
-IKKE FULLSTENDIG: 6 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-2007-06-15-31: § 2-16 annet og tredje ledd skal lyde: (§ 2-16 has no ledd 3)
   LOV-2007-06-15-31: § 2-16 annet og tredje ledd skal lyde: (§ 2-16 has no ledd 3)
   LOV-2011-06-24-30: 5-8 overskriften skal lyde: (not understood)
+  LOV-2014-05-09-15: I følgende bestemmelser skal uttrykket «Bioteknologinemnda» erstattes med «Bioteknologirådet»: §§ 2-19 andre ledd, 3-3 tredje ledd, 4-2 andre ledd, 5-3 andre ledd og 6-3 tredje ledd (not understood)
   LOV-2020-06-19-78: §§ 2A-5–2A-7 oppheves. (no § 2A-5-2A-7)
   LOV-2020-06-19-78: Nåværende § 2A-8 blir § 2A-5. (there is a § 2A-5 already)
+  LOV-2020-06-19-78: § 4-2 annet ledd oppheves. (an earlier change of § 4-2 was left out)
   LOV-2020-12-04-134: I lov 5. desember 2003 nr. 100 om humanmedisinsk bruk av bioteknologi m.m. skal § 2A-6 første ledd annet punktum lyde: (an earlier change of § 2a-6 was left out)
 
 Ot.prp.nr.64 (2002–2003), Innst.O.nr.16 (2003–2004) og Besl.O.nr.10 (2003–2004). Odels- og lagtingsvedtak hhv. 18. og 27. november 2003. Fremmet av Helsedepartementet.
@@ -125,6 +127,7 @@ Transplantasjon av organer og vev som produserer kjønnsceller fra en person til
 § 2-19. Godkjenning av behandlingsformer m.m.
 Behandlingsformer som faller inn under § 2-1, import av sæd og ubefruktede egg jf. § 2-11, teknikker for behandling av sæd jf. § 2-13, samt lagring av sæd, ubefruktede egg, eggstokkvev og befruktede egg jf. §§ 2-11 og 2-16, skal godkjennes av departementet, og kan bare tas i bruk eller foretas ved virksomheter godkjent i henhold til § 7-1.
 Før departementet avgjør om godkjenning skal gis, skal søknaden forelegges Bioteknologirådet.
+[usikker: LOV-2014-05-09-15]
 
 Kapittel 2 A. Preimplantasjonsdiagnostikk m.m.
 
@@ -184,6 +187,7 @@ Forskning som medfører genetiske forandringer som kan gå i arv hos mennesker, 
 Forskning, herunder klinisk forskning, som medfører bruk av overtallige befruktede egg og celler som stammer fra overtallige befruktede egg, skal godkjennes av regional komité for medisinsk og helsefaglig forskningsetikk.
 Behandlingsformer som forutsetter bruk av celler fra overtallige befruktede egg, skal godkjennes av departementet. Departementet kan i godkjenningsvedtaket stille nærmere vilkår.
 Før departementet avgjør om godkjenning etter annet ledd skal gis, skal søknaden forelegges Bioteknologinemnda.
+[usikker: LOV-2014-05-09-15]
 
 § 3-4. Informasjon og samtykke
 Overtallige befruktede egg kan bare anvendes til forskning og behandling etter frivillig, uttrykkelig og informert samtykke fra kvinnen eller paret som mottar assistert befruktning. Før samtykket avgis, skal kvinnen eller paret motta informasjon om hva forskningen kan innebære, hvordan den blir utført og annen relevant informasjon.
@@ -208,6 +212,8 @@ Ultralydundersøkelser i den alminnelige svangerskapsomsorgen anses ikke som fos
 
 § 4-2. Godkjenning av fosterdiagnostikk
 Undersøkelsesmetoder som faller inn under § 4-1 første ledd, skal godkjennes av departementet.
+Før departementet avgjør om godkjenning skal gis, skal søknaden forelegges Bioteknologinemnda.
+[usikker: LOV-2014-05-09-15, LOV-2020-06-19-78]
 
 § 4-3. Samtykke
 Før fosterdiagnostikk, jf. § 4-1 foretas, må den som skal undersøkes, gi skriftlig samtykke.

@@ -363,6 +363,18 @@ public class ConsolidatorTest {
         assertLedd(change(law, "! I § 5 første ledd annet punktum endres «be» til «bok»."), "§ 5", "Ah og be. Dette er:\na) ah\nb) bok\nc) se", "Andre.");
     }
 
+    /** LOV-2023-06-16-41: "§ 2 annet ledd annet punktum bokstav a skal lyde:" */
+    @Test
+    void listInOneSentence() {
+        StructuredLaw law = withList();
+        law.provision("5").ledd.get(0).text = "Ah og be. Dette er:";
+        assertLedd(change(law.copy(), "! § 5 første ledd annet punktum bokstav b skal lyde:", "b) ny"), "§ 5", "Ah og be. Dette er:\na) ah\nb) ny\nc) se", "Andre.");
+        assertLedd(change(law.copy(), "! § 5 første ledd annet punktum bokstav b annet punktum skal lyde:", "Ny."), "§ 5", "Ah og be. Dette er:\na) ah\nb) be\nc) se", "Andre.");
+        assertLedd(change(law.copy(), "! § 5 første ledd annet punktum bokstav b oppheves."), "§ 5", "Ah og be. Dette er:\na) ah\nc) se", "Andre.");
+        assertLedd(change(law.copy(), "! § 5 første ledd annet punktum innledningen skal lyde:", "Det er:"), "§ 5", "Ah og be. Det er:\na) ah\nb) be\nc) se", "Andre.");
+        assertNotApplied(change(law.copy(), "! § 5 første ledd første punktum bokstav b skal lyde:", "b) ny"), "§ 5 ledd 1 punktum 1 has no bokstav b");
+    }
+
     /** LOV-2019-12-20-108 made "Finnmark fylkesting" to "Troms og Finnmark fylkesting", not to "Troms og Troms og Finnmark fylkesting". */
     @Test
     void newWordsWithTheOldOnesInThem() {

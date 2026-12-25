@@ -8,11 +8,14 @@ Endringslover: LOV-2002-04-12-9, LOV-2002-12-13-78, LOV-2003-08-29-87, LOV-2005-
 
 Lov om strålevern og bruk av stråling.
 
-IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
   LOV-2002-12-13-78: Lov om endringer i lov 30. mars 1984 nr. 15 om statlig tilsyn med helsetjenesten og i enkelte andre lover. (listed as changed, but no change was read)
   LOV-2017-06-21-89: I §§ 18 første ledd, 19 første og andre ledd og 20 skal benevnelsen «Helsedirektoratet» erstattes med «Statens strålevern». (not understood)
-  LOV-2018-12-20-113: I følgende bestemmelser erstattes benevnelsen «Statens strålevern» med «Direktoratet for strålevern og atomsikkerhet»: (not understood)
-  LOV-2018-12-20-113: I § 19 andre ledd andre punktum erstattes benevnelsen «Statens strålevern» med «Direktoratet». (not understood)
+  LOV-2018-12-20-113: I følgende bestemmelser erstattes benevnelsen «Statens strålevern» med «Direktoratet for strålevern og atomsikkerhet»: § 18 første ledd (an earlier change of § 18 was left out)
+  LOV-2018-12-20-113: I følgende bestemmelser erstattes benevnelsen «Statens strålevern» med «Direktoratet for strålevern og atomsikkerhet»: § 19 første ledd og andre ledd første punktum (an earlier change of § 19 was left out)
+  LOV-2018-12-20-113: I følgende bestemmelser erstattes benevnelsen «Statens strålevern» med «Direktoratet for strålevern og atomsikkerhet»: § 19 første ledd og andre ledd første punktum (an earlier change of § 19 was left out)
+  LOV-2018-12-20-113: I følgende bestemmelser erstattes benevnelsen «Statens strålevern» med «Direktoratet for strålevern og atomsikkerhet»: § 20 første ledd (an earlier change of § 20 was left out)
+  LOV-2018-12-20-113: I § 19 andre ledd andre punktum erstattes benevnelsen «Statens strålevern» med «Direktoratet». (an earlier change of § 19 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2025-06-20-70: Lov om endringer i tobakksskadeloven, strålevernloven og atomenergiloven (utvidelse av røykeforbudene og forbud mot grensekryssende fjernsalg) (listed as changed, but no change was read)
   LOV-2025-06-20-70: § 23 a første ledd første punktum skal lyde: (it changes LOV-2018-06-22-76, which changed the same §)
@@ -111,7 +114,7 @@ Kapittel IV. Planlegging av uhells- og ulykkeshåndtering. Beredskap
 § 15. Planleggings- og informasjonsplikt
 Departementet kan i forskrift eller enkeltvedtak pålegge virksomheter som omfattes av loven, en planleggingsplikt for håndtering av uhell og ulykker, samt krav til avholdelse av øvelser. Vedtak kan omfatte plikt til å gi melding til etater i redningstjenesten og tilsynsmyndigheten om særskilte risiki som redningstjenesten og tilsynsmyndigheten bør være kjent med, for å håndtere uhell eller ulykker.
 Virksomhetene kan pålegges å gi melding til fysiske og juridiske personer i virksomhetens nære omgivelser om særskilte risiki som kan oppstå. Fysiske og juridiske personer som ikke selv utøver en virksomhet som omfattes av denne loven, men som kan bli rammet av inntrådte uhell eller ulykker, kan pålegges en selvstendig plikt til å planlegge hvordan mulige skadevirkninger kan begrenses.
-Ved ulykke eller hendelse ved atomanlegg eller under transport av atomsubstans som medfører nær forestående trussel mot folkehelsen eller miljøet, skal det organ som har ansvar for atomberedskapen eller Statens strålevern sikre at befolkningen straks gis informasjon som gjør det mulig å treffe tiltak for å forebygge eller redusere skade. Dersom det oppstår konflikt mellom informasjonsplikt etter denne bestemmelse og taushetsplikt etter lov 12. mai 1972 nr. 28 om atomenergivirksomhet § 53, går informasjonsplikten foran. I slike tilfeller skal taushetsplikten opprettholdes i den utstrekning dette ikke er til hinder for at informasjonsplikten oppfylles. Departementet kan treffe vedtak om gjennomføring av informasjonsplikten.
+Ved ulykke eller hendelse ved atomanlegg eller under transport av atomsubstans som medfører nær forestående trussel mot folkehelsen eller miljøet, skal det organ som har ansvar for atomberedskapen eller Direktoratet for strålevern og atomsikkerhet sikre at befolkningen straks gis informasjon som gjør det mulig å treffe tiltak for å forebygge eller redusere skade. Dersom det oppstår konflikt mellom informasjonsplikt etter denne bestemmelse og taushetsplikt etter lov 12. mai 1972 nr. 28 om atomenergivirksomhet § 53, går informasjonsplikten foran. I slike tilfeller skal taushetsplikten opprettholdes i den utstrekning dette ikke er til hinder for at informasjonsplikten oppfylles. Departementet kan treffe vedtak om gjennomføring av informasjonsplikten.
 
 § 16. Atomberedskap
 Kongen organiserer en beredskap mot atomulykker og andre hendelser som kan innebære ioniserende stråling eller spredning av radioaktivitet, for å beskytte liv, helse, miljø eller andre viktige samfunnsinteresser.
@@ -132,7 +135,7 @@ Kongen kan for nærmere avgrensede områder i forskrift fastsette at andre statl
 Tilsynsmyndigheten skal gis fri adgang til å foreta tilsyn, og skal gis de opplysninger som er nødvendige for at tilsynsmyndigheten skal kunne ivareta sine gjøremål etter denne loven.
 Tilsynsmyndigheten skal gis adgang til å foreta målinger og undersøkelser. Virksomheten skal avstå prøver til tilsynsformål vederlagsfritt. Dersom det påvises overtredelse av bestemmelser fastsatt i eller i medhold av denne loven, kan virksomheten pålegges å dekke utgifter til tilsynsoppgaver som følger av overtredelsen.
 Departementet kan i forskrift fastsette avgifter til dekning av bestemte tilsynsoppgaver.
-[usikker: LOV-2017-06-21-89]
+[usikker: LOV-2017-06-21-89, LOV-2018-12-20-113]
 
 § 19. Retting og stansing
 Statens strålevern kan kreve retting av virksomhet som strider mot bestemmelser fastsatt i eller i medhold av denne loven.
@@ -149,14 +152,14 @@ Kongen kan i forskrift gjøre unntak fra klagerett over vedtak fattet i medhold 
 
 § 20. Import- og omsetningsforbud
 Statens strålevern kan nekte import eller omsetning av ethvert produkt eller stoff og enhver vare som kan medføre en helse- eller miljørisiko på grunn av stråling, forutsatt at dette ikke strider mot internasjonale avtaler som Norge er tilsluttet.
-[usikker: LOV-2017-06-21-89]
+[usikker: LOV-2017-06-21-89, LOV-2018-12-20-113]
 
 § 21. Tvangsmulkt
 Tilsynsmyndigheten kan ilegge en virksomhet tvangsmulkt i form av engangsmulkt eller løpende dagsmulkt, dersom den oversitter en frist for å etterkomme et pålegg. Tvangsmulkten skal fastsettes enten samtidig med pålegget eller i forbindelse med fastsettelse av ny tidsfrist for oppfyllelse.
 Departementet kan gi utfyllende forskrifter om ileggelse og beregning av tvangsmulkt.
 
 § 22. Klage
-Departementet er klageinstans for enkeltvedtak truffet av Statens strålevern i medhold av denne loven. Fylkesmannen er klageinstans for enkeltvedtak truffet av kommunen i medhold av denne loven.
+Departementet er klageinstans for enkeltvedtak truffet av Direktoratet for strålevern og atomsikkerhet i medhold av denne loven. Fylkesmannen er klageinstans for enkeltvedtak truffet av kommunen i medhold av denne loven.
 
 § 23. Straff
 Den som forsettlig eller uaktsomt overtrer bestemmelser eller pålegg gitt i eller i medhold av denne loven, straffes med bøter eller fengsel i inntil 3 måneder.

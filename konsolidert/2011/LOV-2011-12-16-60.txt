@@ -8,8 +8,7 @@ Endringslover: LOV-2014-03-07-5, LOV-2014-12-19-73, LOV-2018-06-15-30, LOV-2018-
 
 Lov om pensjonsordning for stortingsrepresentanter og regjeringsmedlemmer (stortings- og regjeringspensjonsloven)
 
-IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
-  LOV-2014-12-19-73: I følgende bestemmelser skal ordet «uførepensjon» erstattes med «midlertidig uførepensjon eller uførepensjon»: (not understood)
+IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
   LOV-2014-12-19-73: I lovens del IV skal endringen av § 1-3 første ledd i lov 16. desember 2011 nr. 60 om pensjonsordning for stortingsrepresentanter og regjeringsmedlemmer lyde: (it changes LOV-2014-03-07-5, which changed the same §)
 
 Prop.9 L (2011–2012), Innst.97 L (2011–2012), Lovvedtak 26 (2011–2012). Stortingets første og andre gangs behandling hhv. 8. og 15. desember 2011. Fremmet av Arbeidsdepartementet.
@@ -40,7 +39,7 @@ Kapitlet gjelder alderspensjon til stortingsrepresentanter og regjeringsmedlemme
 § 2-2. Opptjening av alderspensjon – pensjonsbeholdning
 Pensjonsbeholdningen danner grunnlag for beregning av alderspensjonen, og den bygges opp ved å summere all pensjonsopptjening i ordningen.
 Opptjeningsgrunnlaget er den faste godtgjørelsen som gis til den enkelte stortingsrepresentant eller regjeringsmedlem. Tillegg som gis til stortingsrepresentant som er medlem av Stortingets presidentskap eller er leder av Stortingets fagkomiteer, skal medregnes. Opptjeningsgrunnlaget begrenses til tolv ganger folketrygdens grunnbeløp.
-Det gis pensjonsopptjening til den som mottar uførepensjon etter § 5-3 første ledd. Opptjeningsgrunnlaget skal være pensjonsgrunnlaget som uførepensjonen beregnes etter.
+Det gis pensjonsopptjening til den som mottar midlertidig uførepensjon eller uførepensjon etter § 5-3 første ledd. Opptjeningsgrunnlaget skal være pensjonsgrunnlaget som uføreytelsen beregnes etter.
 Kongen kan gi forskrift om pensjonsopptjening ved permisjon uten eller med redusert godtgjørelse.
 Pensjonsopptjeningen utgjør 6,03 prosent av opptjeningsgrunnlaget opp til 7,1 ganger folketrygdens grunnbeløp og 24,13 prosent av opptjeningsgrunnlaget mellom 7,1 og 12 ganger grunnbeløpet. Opptjeningen gjennomføres på månedsbasis. Ved opptjening i deler av en måned skal det foretas en forholdsmessig beregning av pensjonsopptjeningen.
 Pensjonsopptjeningen tilføres pensjonsbeholdningen fortløpende.
@@ -88,9 +87,9 @@ Det kreves minst tre års opptjeningstid for å ha rett til alderspensjon etter 
 
 § 3-4. Uttak av alderspensjon
 Alderspensjonen kan tas ut fra fylte 65 år.
-Alderspensjonen kan tas ut før fylte 65 år når summen av alder og opptjeningstid er minst 75 år. Dette gjelder likevel ikke når vedkommende har eller får pensjonsgivende inntekt etter folketrygdloven § 3-15, eller arbeidsinntekt av samme art i utlandet, som overstiger en inntektsgrense. Inntektsgrensen skal settes til full pensjon beregnet etter § 3-6 første ledd første punktum i loven her ut fra pensjonsgrunnlaget fastsatt ved lovens ikrafttredelse og oppregulert etter § 7-2 andre ledd. Feriepenger som skriver seg fra opphørte arbeidsforhold, skal ikke medregnes. Pensjonen kan heller ikke tas ut samtidig med uførepensjon etter loven her.
+Alderspensjonen kan tas ut før fylte 65 år når summen av alder og opptjeningstid er minst 75 år. Dette gjelder likevel ikke når vedkommende har eller får pensjonsgivende inntekt etter folketrygdloven § 3-15, eller arbeidsinntekt av samme art i utlandet, som overstiger en inntektsgrense. Inntektsgrensen skal settes til full pensjon beregnet etter § 3-6 første ledd første punktum i loven her ut fra pensjonsgrunnlaget fastsatt ved lovens ikrafttredelse og oppregulert etter § 7-2 andre ledd. Feriepenger som skriver seg fra opphørte arbeidsforhold, skal ikke medregnes. Pensjonen kan heller ikke tas ut samtidig med midlertidig uførepensjon eller uførepensjon etter loven her.
 Pensjonen en har rett til i perioden fra 65 til 67 år, kan tas ut tidligst fra fylte 62 år beregnet etter bestemmelsen i § 3-6 tredje ledd. Det kan ikke tas ut alderspensjon etter andre og tredje ledd i paragrafen her samtidig. Den som tar ut pensjon etter første punktum i leddet her, mister retten til å ta ut pensjon etter andre ledd.
-Det gis ikke pensjon etter tredje ledd for tidsrom der det ytes avtalefestet pensjon som nevnt i lov 6. juli 1957 nr. 26 om samordning av pensjons- og trygdeytelser § 1 nr. 1 første ledd bokstav d, arbeidsavklaringspenger eller uførepensjon fra folketrygden eller uførepensjon etter loven her.
+Det gis ikke pensjon etter tredje ledd for tidsrom der det ytes avtalefestet pensjon som nevnt i lov 6. juli 1957 nr. 26 om samordning av pensjons- og trygdeytelser § 1 nr. 1 første ledd bokstav d, arbeidsavklaringspenger eller midlertidig uførepensjon eller uførepensjon fra folketrygden eller midlertidig uførepensjon eller uførepensjon etter loven her.
 Det gis ikke alderspensjon til den som har verv som stortingsrepresentant eller stilling som regjeringsmedlem. Det samme gjelder den som er ansatt i statlig eller kommunal tjeneste i minst 80 prosent stilling, eller har minst 80 prosent stilling som kommunalt ombud.
 
 § 3-5. Pensjonsgrunnlag
@@ -129,7 +128,7 @@ Det kreves minst tre års opptjeningstid for å ha rett til alderspensjon etter 
 § 4-4. Uttak av alderspensjon
 Alderspensjonen kan tas ut fra fylte 65 år.
 Pensjonen en har rett til i perioden fra 65 til 67 år, kan likevel tas ut tidligst fra fylte 62 år beregnet etter bestemmelsen i § 4-6 tredje ledd. Dersom vedkommende også har rett til å ta ut pensjon etter § 3-4 andre ledd før fylte 65 år, kan ikke pensjonen etter første punktum i leddet her tas ut samtidig. Den som tar ut pensjon etter første punktum, mister retten til å ta ut pensjon etter § 3-4 andre ledd.
-Det gis ikke pensjon etter andre ledd i paragrafen her for tidsrom der det gis avtalefestet pensjon som nevnt i lov 6. juli 1957 nr. 26 om samordning av pensjons- og trygdeytelser § 1 nr. 1 første ledd bokstav d, arbeidsavklaringspenger eller uførepensjon fra folketrygden eller uførepensjon etter loven her.
+Det gis ikke pensjon etter andre ledd i paragrafen her for tidsrom der det gis avtalefestet pensjon som nevnt i lov 6. juli 1957 nr. 26 om samordning av pensjons- og trygdeytelser § 1 nr. 1 første ledd bokstav d, arbeidsavklaringspenger eller midlertidig uførepensjon eller uførepensjon fra folketrygden eller midlertidig uførepensjon eller uførepensjon etter loven her.
 Det gis ikke alderspensjon til den som har verv som stortingsrepresentant eller stilling som regjeringsmedlem. Det samme gjelder den som er ansatt i statlig eller kommunal tjeneste i minst 80 prosent stilling, eller som har minst 80 prosent stilling som kommunalt ombud.
 
 § 4-5. Pensjonsgrunnlag

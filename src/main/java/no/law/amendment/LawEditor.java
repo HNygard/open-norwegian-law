@@ -195,7 +195,7 @@ final class LawEditor {
         for (int i = 2; i < steps.size(); i++) {
             Unit unit = siblings.get(steps.get(i - 1).value);
             where.append(' ').append(steps.get(i - 1));
-            siblings = inUnit(unit, steps.get(i).kind, where.toString());
+            siblings = inUnit(unit, steps.get(i).kind, where.toString()).inside(siblings);
         }
         return siblings;
     }
@@ -303,11 +303,15 @@ final class LawEditor {
         List<Place> of = parent(amendment.operation.place);
         Place outer = last(of);
         if (kind(amendment) == Kind.INNLEDNING) {
-            Unit unit = outer.kind == Kind.PARAGRAF ? onlyList(provision(outer.value), outer.toString()) : siblings(of).get(outer.value);
+            Siblings around = outer.kind == Kind.PARAGRAF ? null : siblings(of);
+            Unit unit = around == null ? onlyList(provision(outer.value), outer.toString()) : around.get(outer.value);
             if (unit.items.isEmpty()) {
                 throw new CannotApply("no list to introduce");
             }
             unit.text = text;
+            if (around != null) {
+                around.storeBack();
+            }
         } else if (outer.kind == Kind.PARAGRAF) {
             provision(outer.value).title = text;
         } else if (outer.kind == Kind.KAPITTEL) {

@@ -8,7 +8,7 @@ Endringslover: LOV-1985-06-14-69, LOV-1985-06-21-78, LOV-1985-06-21-83, LOV-1990
 
 Lov om rekonstruksjonsforhandling og konkurs (konkursloven)
 
-IKKE FULLSTENDIG: 56 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 52 endringer er ikke satt inn:
   LOV-1990-03-30-8: § 100 annet ledd oppheves. (ledd 3 became 4, not 2)
   LOV-1990-03-30-8: § 100 nåværende tredje, fjerde, og femte ledd blir nytt annet, tredje og fjerde ledd. (ledd 3 became 4, not 2)
   LOV-1990-03-30-8: § 100 nåværende tredje, fjerde, og femte ledd blir nytt annet, tredje og fjerde ledd. (ledd 3 became 4, not 2)
@@ -20,7 +20,6 @@ IKKE FULLSTENDIG: 56 endringer er ikke satt inn:
   LOV-1993-06-11-83: I § 144 første ledd slik det lyder etter endringer ved lov av 19. mars 1993 nr. 34, skal første punktum og nytt annet og tredje punktum lyde: (not understood)
   LOV-1997-06-13-44: § 144 første ledd første punktum skal lyde: (an earlier change of § 144 was left out)
   LOV-1999-09-03-72: § 21 første ledd nr. 1 første punktum skal lyde: (a list in the middle of § 21 ledd 1 nr 1)
-  LOV-1999-09-03-72: § 24 første ledd annet punktum nr. 2 skal lyde: (§ 24 ledd 1 punktum 2 has no nr 2)
   LOV-1999-09-03-72: Nåværende § 73 annet ledd blir nytt tredje ledd. (a move in § 73 was not understood)
   LOV-1999-09-03-72: § 80 tredje til sjette ledd skal lyde: (§ 80 has no ledd 6)
   LOV-1999-09-03-72: § 80 tredje til sjette ledd skal lyde: (§ 80 has no ledd 6)
@@ -28,13 +27,10 @@ IKKE FULLSTENDIG: 56 endringer er ikke satt inn:
   LOV-1999-09-03-72: § 80 tredje til sjette ledd skal lyde: (§ 80 has no ledd 6)
   LOV-1999-09-03-72: § 73 første ledd tredje punktum blir nytt annet ledd og skal lyde: (not understood)
   LOV-1999-09-03-72: § 119 første ledd og annet ledd første punktum skal lyde: (several kinds of places)
-  LOV-1999-09-03-72: I følgende bestemmelser skal ordet «tredjemann» endres til «tredjeperson»: (not understood)
-  LOV-1999-09-03-72: I følgende bestemmelser skal ordet «tredjemanns» endres til «tredjepersons»: (not understood)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2004-06-25-53: I lov 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs skal § 80 fjerde ledd lyde: (an earlier change of § 80 was left out)
   LOV-2005-06-17-84: I nr. 32 skal endringen i lov 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs § 80 fjerde ledd lyde: (an earlier change of § 80 was left out)
-  LOV-2006-01-27-4: § 24 andre ledd skal lyde: (an earlier change of § 24 was left out)
   LOV-2006-01-27-4: § 78 første ledd nr. 4 og 5 skal lyde: (§ 78 ledd 1 has no nr 5)
   LOV-2006-01-27-4: § 78 første ledd nr. 4 og 5 skal lyde: (§ 78 ledd 1 has no nr 5)
   LOV-2006-01-27-4: § 144 første ledd skal lyde: (an earlier change of § 144 was left out)
@@ -136,13 +132,13 @@ Kongen kan ved forskrift eller vedtak i det enkelte tilfelle gjøre unntak fra r
 § 9. Gjeldsnemndas vedtak m m
 Gjeldsnemnda treffer vedtak ved stemmeflertall. I tilfelle av stemmelikhet gjør lederens stemme utslaget.
 Lederen av gjeldsnemnda leder alle utenrettslige møter under gjeldsforhandlingen, og fører protokoll over forhandlingene og de vedtak som blir gjort. Protokollen underskrives for hvert møte av alle tilstedeværende medlemmer av gjeldsnemda.
-Gjeldsnemnda kan i den utstrekning den finner det hensiktsmessig, overlate til lederen å ta avgjørelse i saker som ikke er av vesentlig betydning. At lederen har handlet uten bemyndigelse, kan ikke påberopes overfor godtroende tredjemann.
+Gjeldsnemnda kan i den utstrekning den finner det hensiktsmessig, overlate til lederen å ta avgjørelse i saker som ikke er av vesentlig betydning. At lederen har handlet uten bemyndigelse, kan ikke påberopes overfor godtroende tredjeperson.
 Skifteretten kan når som helst forlange at gjeldsnemnda og dens medlemmer gir fulle opplysninger om gjeldsforhandlingen.
 [usikker: LOV-2026-06-19-48]
 
 § 10. Overprøving av vedtak
 Skifteretten kan etter begjæring fra skyldneren, en fordringshaver eller et medlem av gjeldsnemnda ved kjennelse oppheve eller omgjøre vedtak som er gjort av gjeldsnemnda eller dens leder, dersom vedtaket:
-  1) er i strid med skyldnerens, en fordringshavers eller en tredjemanns rett;
+  1) er i strid med skyldnerens, en fordringshavers eller en tredjepersons rett;
   2) er ulovlig i andre henseender;
   3) er åpenbart urimelig.
 Slik begjæring må fremsettes uten ugrunnet opphold. Den som har gjort vedtaket, kan fastsette en frist for å bringe vedtaket inn for skrifteretten. Retten kan gi oppfriskning under de samme vilkår som om avgjørelsen var tatt under rettergang.
@@ -179,8 +175,8 @@ Dersom skyldneren er næringsdrivende og virksomheten skal drives videre under g
 [usikker: LOV-2026-06-19-48]
 
 § 15. Skyldneren er legitimert utad
-Gyldigheten av skyldnerens disposisjoner er i forhold til godtroende tredjemann ikke betinget av at de er foretatt med tillatelse av gjeldsnemnda.
-Hvis tredjemann ikke var i god tro, har vedkommende ikke adgang til å gjøre noe krav gjeldende mot skyldneren eller til å ta imot dekning fra skyldneren før etter at gjeldsforhandlingen er avsluttet, og en vedtatt frivillig gjeldsordning eller tvangsakkord er avviklet eller oppfylt.
+Gyldigheten av skyldnerens disposisjoner er i forhold til godtroende tredjeperson ikke betinget av at de er foretatt med tillatelse av gjeldsnemnda.
+Hvis tredjeperson ikke var i god tro, har vedkommende ikke adgang til å gjøre noe krav gjeldende mot skyldneren eller til å ta imot dekning fra skyldneren før etter at gjeldsforhandlingen er avsluttet, og en vedtatt frivillig gjeldsordning eller tvangsakkord er avviklet eller oppfylt.
 [usikker: LOV-2026-06-19-48]
 
 § 16. Begrensning av adgangen til å åpne konkurs
@@ -257,10 +253,10 @@ Reglene i annet ledd er ikke til hinder for at enkelte fordringshavere etter sam
 § 24. Utsendelse av forslaget Svarfrist
 Når skyldneren har utarbeidet et forslag til gjeldsordning, og gjeldsnemnda finner å burde fremme det, skal nemnda sende forslaget til alle fordringshavere hvis fordringer omfattes av det. Med forslaget skal følge:
   1) den redegjørelse som er nevnt i § 21,
-  2) skyldnerens erklæring på ære og samvittighet om at alt skyldneren eier og skylder er oppgitt, samt
+  2) skyldnerens erklæring om at alt skyldneren eier og skylder er oppgitt, samt
   3) gjeldsnemndas uttalelse om hvorvidt den anbefaler forslaget vedtatt, om utsikten til og den sikkerhet som has for at forslaget vil bli oppfylt fra skyldnerens side, om de betingelser som nemnda har satt for å anbefale forslaget, samt om hvordan boets stilling antas å ville bli i tilfelle av konkurs.
-Fordringshaverne oppfordres samtidig til innen en frist som ikke må settes kortere enn to uker, og ikke lengre enn tre uker, å underrette gjeldsnemnda skriftlig eller telegrafisk om de vedtar forslaget.
-[usikker: LOV-1999-09-03-72, LOV-2006-01-27-4, LOV-2026-06-19-48]
+Fordringshaverne oppfordres samtidig til innen en frist som ikke må settes kortere enn to uker, og ikke lengre enn tre uker, å underrette gjeldsnemnda skriftlig om de vedtar forslaget.
+[usikker: LOV-2026-06-19-48]
 
 § 25. Vedtagelse av forslaget
 Forslaget til gjeldsordning anses for vedtatt når det er blitt godtatt av samtlige fordringshavere hvis fordringer omfattes av forslaget.
@@ -283,7 +279,7 @@ Skifteretten skal føre inn forslaget med påtegning i skifteprotokollen, med an
 § 28. Ugyldig moratorium og akkord
 Dersom et frivillig moratorium, en frivillig akkord eller en frivillig lividasjonsakkord er istandbrakt ved at:
   1) skyldneren forsettlig eller uaktsomt har gitt uriktige eller ufullstendige opplysninger om sine eiedeler eller forpliktelser, eller
-  2) skyldneren eller tredjemann med skyldnerens medvirkning i strid med gjeldsordningen og forutsetningene for den har gitt eller tilsagt en eller flere fordringshavere særlige fordeler, taper skyldneren overfor alle de fordringshavere som ikke har kjent til forholdet, den henstand som ble innrømmet, og skyldneren plikter å betale til disse fordringshavere også de deler av fordringene som ble ettergitt ved akkorden.
+  2) skyldneren eller tredjeperson med skyldnerens medvirkning i strid med gjeldsordningen og forutsetningene for den har gitt eller tilsagt en eller flere fordringshavere særlige fordeler, taper skyldneren overfor alle de fordringshavere som ikke har kjent til forholdet, den henstand som ble innrømmet, og skyldneren plikter å betale til disse fordringshavere også de deler av fordringene som ble ettergitt ved akkorden.
 En fordringshavers rett etter foregående ledd foreldes ett år fra den dag da han fikk vite om det forhold som ga ham adgang til å angripe gjeldsordningen, men kan ikke i noe tilfelle gjøres gjeldende om retten ikke er erkjent eller gjort gjeldende ved søksmål senest tre år etter at gjeldsforhandlingen er opphørt.
 [usikker: LOV-2026-06-19-48]
 
@@ -427,7 +423,7 @@ Skifteretten kan nekte å stadfeste akkorden:
 
 § 50. Tilfeller hvor stadfestelse kan nektes etter begjæring
 Etter begjæring av gjeldsnemnda eller av en fordringshaver som i tilfelle vil bli bundet av akkorden, kan skifteretten nekte stafestelse:
-  1) når det påvises at akkorden er brakt i stand ved at en fordringshaver er blitt begunstiget eller har fått løfte om begunstigelse, enten av skyldneren eller av tredjemann;
+  1) når det påvises at akkorden er brakt i stand ved at en fordringshaver er blitt begunstiget eller har fått løfte om begunstigelse, enten av skyldneren eller av tredjeperson;
   2) når det påvises at akkorden ikke stemmer med fordringshavernes felles interesser, fordi f eks:
        a) den dividende som er tilbudt, står i fremtredende misforhold til skyldnerens betalingsmuligheter, eller
        b) de fordringsbeløp som skal dekkes fullt ut i henhold til akkordforslaget, jf § 30 femte ledd, er så betydelige at det innebærer en urimelig forfordeling av fordringshaverne, eller
@@ -516,10 +512,10 @@ I den betalingsoppfordring som skal forkynnes for skyldneren, skal skyldneren gj
 § 64. Sikkerhetsstillelse og kausjon som konkurshindring
 Konkurs skal ikke åpnes etter begjæring av en fordringshaver dersom:
   1) fordringshaverens fordring er sikret ved betryggende panterett i skyldnerens eiendeler;
-  2) fordringshaverens fordring er sikret ved betryggende panterett i tredjemanns eiendeler, og konkursbegjæringen er i strid med vilkårene for sikkerhetsstillelsen;
-  3) fordringshaverens fordring er uforfalt og er sikret eller sikres ved betryggende panterett i tredjemanns eiendeler.
-Hvis retten bare under tvil finner at det er ført tilstrekkelig bevis for eksistensen eller omfanget av fordringshaverens fordring, kan konkurs nektes åpnet dersom fordringen er sikret eller sikres ved betryggende panterett i tredjemanns eiendeler.
-Likestilt med panterett er annen tilsvarende sikkerhetsrett. Likestilt med panterett i tredjemanns eiendeler er selvskyldnerkausjon.
+  2) fordringshaverens fordring er sikret ved betryggende panterett i tredjepersons eiendeler, og konkursbegjæringen er i strid med vilkårene for sikkerhetsstillelsen;
+  3) fordringshaverens fordring er uforfalt og er sikret eller sikres ved betryggende panterett i tredjepersons eiendeler.
+Hvis retten bare under tvil finner at det er ført tilstrekkelig bevis for eksistensen eller omfanget av fordringshaverens fordring, kan konkurs nektes åpnet dersom fordringen er sikret eller sikres ved betryggende panterett i tredjepersons eiendeler.
+Likestilt med panterett er annen tilsvarende sikkerhetsrett. Likestilt med panterett i tredjepersons eiendeler er selvskyldnerkausjon.
 
 § 65. Konkurs som følge av skyldnerens pliktforsømmelse under oppfyllelse av en rekonstruksjonsforhandling.
 Dersom en skyldner som har fått stadfestet en rekonstruksjonsplan, og som er blitt undergitt tilsyn med oppfyllelse av planen, grovt eller gjentatte ganger har handlet mot sine plikter etter §§ 48 eller 51, skal retten åpne konkurs i skyldnerens bo etter begjæring av tilsynet når det ikke er klart at skyldneren likevel kan oppfylle rekonstruksjonsplanen.
@@ -629,7 +625,7 @@ Skifteretten kan likevel etter en vurdering av boets stilling, utsiktene for vid
 Kongen kan ved forskrift eller vedtak i det enkelte tilfelle gjøre unntak fra disse reglene, og gi utfyllende regler, herunder om reglenes anvendelse i konserner og konsernlignende forhold.
 
 § 85. Bostyrerens oppgaver og legitimasjon.
-Bostyreren skal vareta fordringshavernes felles interesse overfor den enkelte fordringshaver og overfor tredjemann. Så langt det er forenlig med disse interessene, skal bostyreren i samarbeid med offentlige myndigheter medvirke til at hensynet til berørte arbeidstakere og særlige samfunnsinteresser varetas under bobehandlingen. Det påhviler bostyreren å foreta det nødvendige for at boet kan bli oppgjort, bl a:
+Bostyreren skal vareta fordringshavernes felles interesse overfor den enkelte fordringshaver og overfor tredjeperson. Så langt det er forenlig med disse interessene, skal bostyreren i samarbeid med offentlige myndigheter medvirke til at hensynet til berørte arbeidstakere og særlige samfunnsinteresser varetas under bobehandlingen. Det påhviler bostyreren å foreta det nødvendige for at boet kan bli oppgjort, bl a:
   1) å skaffe rede på hva som hører til boets masse, derunder å undersøke og om nødvendig imøtegå påstander om utlevering av verdier som finnes i boet;
   2) å innfordre boets utestående fordringer;
   3) å sørge for bevaring, tilsyn, nødvendig forsikring og mulig forøkning av boets eiendeler og for at de blir solgt så fordelaktig som mulig;
@@ -641,7 +637,7 @@ Bostyreren skal vareta fordringshavernes felles interesse overfor den enkelte fo
   9) å gi melding så tidlig som mulig til det felles lokale kontoret i arbeids- og velferdsforvaltningen der skyldneren holder til om konkursen og om hvilke arbeidstakere som har krav i boet, dersom det er arbeidstakere i skyldnerens virksomhet;
   10) Bostyrer plikter, uten hinder av taushetsplikt, å informere Advokattilsynet om at det er åpnet konkurs i en advokats bo.
 Er det oppnevnt et kreditorutvalg, skal bostyreren i alle spørsmål av vesentlig betydning så vidt mulig treffe sin beslutning i samråd med kreditorutvalget.
-Bostyreren representerer boet utad. At bostyreren har handlet i strid med vedtak som bostyret, skiftesamlingen eller skifteretten har gjort, eller for øvrig gått utenfor sin kompetanse, kan ikke påberopes overfor godtroende tredjemann.
+Bostyreren representerer boet utad. At bostyreren har handlet i strid med vedtak som bostyret, skiftesamlingen eller skifteretten har gjort, eller for øvrig gått utenfor sin kompetanse, kan ikke påberopes overfor godtroende tredjeperson.
 Dersom konkursskyldneren er advokat eller en virksomhet som driver advokatvirksomhet, og det ikke er oppnevnt forvalter, kan bostyreren uhindret av advokatens taushetsplikt foreta undersøkelser av advokatens eller virksomhetens regnskap og annet materiale så langt det er nødvendig for å ivareta oppgaven som bostyrer. Er det oppnevnt forvalter etter advokatloven § 46, skal bostyreren henvende seg til forvalteren, som skal vurdere om vilkåret for å utlevere informasjon underlagt advokatens taushetsplikt, er oppfylt. Informasjon som nevnt i tvisteloven § 22-5 første ledd og straffeprosessloven § 119 første ledd skal ikke bringes videre til andre bo-organer.
 Dersom konkursskyldneren er advokat eller en virksomhet som driver advokatvirksomhet, og det ikke er oppnevnt forvalter, kan bostyreren uhindret av advokatens taushetsplikt foreta undersøkelser av advokatens eller virksomhetens regnskap og annet materiale så langt det er nødvendig for å ivareta oppgaven som bostyrer. Er det oppnevnt forvalter etter advokatloven § 46, skal bostyreren henvende seg til forvalteren, som skal vurdere om vilkåret for å utlevere informasjon underlagt advokatens taushetsplikt, er oppfylt. Informasjon som nevnt i tvisteloven § 22-5 første ledd og straffeprosessloven § 119 første ledd skal ikke bringes videre til andre bo-organer.
 [usikker: LOV-2024-06-21-46]
@@ -654,7 +650,7 @@ Pengebeløp som tilhører boet, skal vanligvis innsettes på bankkonto. Skiftere
 Bostyreren skal for sitt mulige ansvar som bostyrer være sikret gjennom en forsikringsordning godkjent av departementet. Forsikringspremien anses som en boomkostning.
 
 § 88. Kreditorutvalgets oppgaver
-Kreditorutvalget skal sammen med bostyreren vareta fordringshavernes felles interesser overfor den enkelte fordringshaver og overfor tredjemann. Så langt det er forenlig med disse interessene, skal det i samarbeid med offentlige myndigheter medvirke til at hensynet til berørte arbeidstakere og særlige samfunnsinteresser varetas under bobehandlingen.
+Kreditorutvalget skal sammen med bostyreren vareta fordringshavernes felles interesser overfor den enkelte fordringshaver og overfor tredjeperson. Så langt det er forenlig med disse interessene, skal det i samarbeid med offentlige myndigheter medvirke til at hensynet til berørte arbeidstakere og særlige samfunnsinteresser varetas under bobehandlingen.
 Utvalget skal videre føre tilsyn med bostyreren, og kan når som helst forlange innsyn i boets registrerte regnskapsopplysninger, regnskapsmateriale, bøker og papirer og kreve å få alle nødvendige opplysninger. Utvalgets medlemmer kan kreve nærmere angitte spørsmål om konkursbehandlingen forelagt for samlet bostyre til avgjørelse.
 Dersom utvalget på vesentlige punkter har innvendinger å gjøre mot bostyrerens forhold, skal det straks avgi innberetning til skifteretten.
 
@@ -713,7 +709,7 @@ De vedtak som skiftesamlingen gjør, er bindende for bostyreren og bostyret, med
 § 99. Skifterettens instruksjons- og kontrollmyndighet
 Skifteretten kan pålegge bostyreren eller bostyret å forelegge bestemte spørsmål om bobehandlingen for skiftesamlingen til uttalelse eller avgjørelse.
 Skifteretten kan av eget tiltak eller etter begjæring av skyldneren, en fordringshaver eller et medlem av bostyret ved kjennelse oppheve eller omgjøre vedtak truffet av bostyreren, bostyret eller skiftesamlingen, dersom vedtaket:
-  1) er i strid med skyldnerens, en fordringshavers eller en tredjemanns rett;
+  1) er i strid med skyldnerens, en fordringshavers eller en tredjepersons rett;
   2) er ulovlig i andre henseender;
   3) er åpenbart urimelig.
 § 10. annet ledd gjelder tilsvarende.
