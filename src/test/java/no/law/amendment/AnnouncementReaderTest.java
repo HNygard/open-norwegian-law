@@ -17,6 +17,7 @@ import static no.law.amendment.Pages.page;
 import static no.law.amendment.Pages.read;
 import static no.law.amendment.Pages.real;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -626,6 +627,43 @@ public class AnnouncementReaderTest {
     void lawNameWithANumberWithoutADot() {
         for (String number : new String[]{"II", "IV.", "3"}) {
             assertAmendments(Pages.changes("! " + number + " Lov av 3. mai 1913 nr. 2 om likbrænding", "! § 5 oppheves."), "LOV-1913-05-03-2: repeal § 5");
+        }
+    }
+
+    /** LOV-1991-07-20-54: "I lov av 18. august 1911 nr. 8 om skatt av formue og inntekt (skatteloven)", and then "Skatteloven § 15". */
+    @Test
+    void lawCalledByTheNameTheActGaveIt() {
+        assertAmendments(read("LOV-1991-07-20-54", "I lov av 18. august 1911 nr. 8 om skatt (skatteloven) gjøres følgende endringer:", "! Skatteloven § 15 første ledd oppheves.", "! § 16 oppheves.",
+                "# II", "I lov 13. juni 1980 nr. 24 om ligningsforvaltning (ligningsloven) gjøres følgende endringer:", "! Likningslova § 3-13 oppheves.", "! Skatteloven § 17 oppheves."),
+                "LOV-1911-08-18-8: repeal § 15/ledd 1", "LOV-1911-08-18-8: repeal § 16", "LOV-1980-06-13-24: repeal § 3-13", "LOV-1911-08-18-8: repeal § 17");
+    }
+
+    /** Two laws were called skatteloven: the one we are in, else none. */
+    @Test
+    void twoLawsWithTheSameName() {
+        assertAmendments(read("LOV-1999-12-17-93", "I lov 18. august 1911 nr. 8 om skatt (skatteloven) gjøres følgende endringer:", "! Skatteloven § 15 oppheves.",
+                "# II", "I lov 26. mars 1999 nr. 14 om skatt (skatteloven) gjøres følgende endringer:", "! Skatteloven § 5-1 oppheves.",
+                "# III", "I lov 13. juni 1980 nr. 24 om ligningsforvaltning (ligningsloven) gjøres følgende endringer:", "! Skatteloven § 5-2 oppheves."),
+                "LOV-1911-08-18-8: repeal § 15", "LOV-1999-03-26-14: repeal § 5-1");
+    }
+
+    /** LOV-2013-06-21-73: "Likningslova § 5-5" in a part about an act that changed it is a change of that act. */
+    @Test
+    void lawCalledByNameInAPartAboutAnAmendingAct() {
+        assertAmendments(read("LOV-2013-06-21-73", "I lov 13. juni 1980 nr. 24 om ligningsforvaltning (ligningsloven) skal § 1-1 oppheves.",
+                "# II", "I lov 26. april 2013 nr. 16 om endringer i ligningsloven gjer ein følgjande endringar:", "! Likningslova § 5-5 oppheves."),
+                "LOV-1980-06-13-24: repeal § 1-1", "LOV-2013-04-26-16: repeal § 5-5");
+    }
+
+    /** LOV-2017-12-19-129: a rule about when § 10-21 takes effect, and not the § itself. */
+    @Test
+    void overgangsregelToAProvisionOfALawCalledByName() {
+        for (String line : Arrays.asList("Overgangsregler til skatteloven § 10-21 skal lyde:", "VIII Overgangsreglane til skatteloven § 10-21 skal lyde:")) {
+            Announcement out = read("LOV-2017-12-19-129", "I lov 20. desember 2016 nr. 111 om endring i lov 26. mars 1999 nr. 14 om skatt (skatteloven) gjøres følgende endring:",
+                    "! " + line, "Loven trer i kraft straks.");
+            assertAmendments(out);
+            assertUnknown(out, "LOV-2016-12-20-111: " + line + " (not understood)");
+            assertFalse(out.unknown.get(0).provisions.contains("10-21"));
         }
     }
 
