@@ -8,8 +8,13 @@ Endringslover: LOV-2009-12-11-112, LOV-2010-02-19-5, LOV-2010-06-04-17, LOV-2010
 
 Lov om endringer i folketrygdloven (ny alderspensjon)
 
-IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
-  LOV-2009-12-11-112: Lov om endringer i folketrygdloven mv. (tilpasninger i folketrygdens regelverk som følge av pensjonsreformen) (listed as changed, but no change was read)
+IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
+  LOV-2009-12-11-112: § 19-16 skal lyde: (no § 19-16)
+  LOV-2009-12-11-112: I endringen av § 19-8 skal nytt sjette ledd lyde: (not understood)
+  LOV-2009-12-11-112: Nåværende sjette til åttende ledd blir sjuende til niende ledd. (not understood)
+  LOV-2009-12-11-112: Etter endringen av § 19-15 tilføyes følgende endring: (not understood)
+  LOV-2009-12-11-112: I endringen av § 20-20 skal nytt fjerde ledd lyde: (not understood)
+  LOV-2009-12-11-112: Nåværende fjerde ledd blir nytt femte ledd. (not understood)
   LOV-2010-02-19-5: Någjeldende § 19-9 blir ny § 19-18 og skal lyde: (the law quotes a new § 19-9, and the move may be about the old one)
   LOV-2010-02-19-5: Någjeldende § 19-9 blir ny § 19-18 og skal lyde: (no § 19-18)
   LOV-2010-02-19-5: Någjeldende §§ 19-10 og 19-11 blir nye §§ 19-19 og 19-20. (the law quotes a new § 19-10, and the move may be about the old one)
@@ -27,7 +32,9 @@ IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
   LOV-2010-11-26-59: § 19-11 første ledd nytt fjerde punktum skal lyde: (an earlier change of § 19-11 was left out)
   LOV-2010-11-26-59: Noverande fjerde punktum blir nytt femte punktum. (an earlier change of § 19-11 was left out)
   LOV-2010-11-26-59: I endringa av innhaldslista til kapittel 19 skal fjortande strekpunkt lyde: (not understood)
-  LOV-2010-12-17-77: Lov om endringer i lov om pensjonstrygd for sjømenn, lov om pensjonstrygd for fiskere og i enkelte andre lover (tilpasninger til endret alderspensjon i folketrygden) (listed as changed, but no change was read)
+  LOV-2010-12-17-77: § 19-14 tredje ledd første punktum skal lyde: (an earlier change of § 19-14 was left out)
+  LOV-2010-12-17-77: I endringen av § 19-6 skal tredje og fjerde ledd lyde: (not understood)
+  LOV-2010-12-17-77: I endringen av § 19-8 skal første til femte, samt sjuende ledd lyde: (not understood)
 
 Ot.prp.nr.37 (2008–2009), Innst.O.nr.67 (2008–2009) og Besl.O.nr.81 (2008–2009). Odels- og lagtingsvedtak hhv. 15. og 28. mai 2009. Fremmet av Arbeids- og inkluderingsdepartementet.
 Endringer i følgende lov:
@@ -152,6 +159,7 @@ Kapittel 20 skal lyde:
 [usikker: LOV-2010-11-26-59]
 
 § 19-6. Levealdersjustering og nøytralt uttak
+[usikker: LOV-2010-12-17-77]
 
 § 19-7. Fastsetting av forholdstall
 
@@ -165,6 +173,7 @@ Det fastsettes en særskilt sats for personer som fyller vilkårene for rett til
 En flyktning (§ 1-7) som er medlem i trygden har rett til et pensjonsnivå som nevnt i første til sjette ledd uten hensyn til bestemmelsene om trygdetid.
 Dersom summen av grunnpensjon og tilleggspensjon er lavere enn pensjonsnivået vedkommende har rett til i henhold til denne bestemmelsen, skal differansen utbetales som et pensjonstillegg, se § 19-9.
 Departementet gir forskrifter om minste samlede pensjonsnivå til pensjonistektepar og kan herunder gjøre unntak fra reglene i tredje ledd.
+[usikker: LOV-2009-12-11-112, LOV-2010-12-17-77]
 
 § 19-9. Pensjonstillegg
 [usikker: LOV-2010-02-19-5]
@@ -180,9 +189,10 @@ Departementet gir forskrifter om minste samlede pensjonsnivå til pensjonistekte
 § 19-13. Omregning av pensjon på grunnlag av opptjening mv. etter pensjonsuttak
 
 § 19-14. Regulering av pensjon under opptjening og utbetaling
-[usikker: LOV-2010-06-04-17]
+[usikker: LOV-2010-06-04-17, LOV-2010-12-17-77]
 
 § 19-15. Alderspensjon til årskullene 1954–1962
+[usikker: LOV-2009-12-11-112]
 
 Kapittel 20. Ny alderspensjon
 
@@ -331,6 +341,7 @@ Departementet gir forskrifter om gjennomføringen av denne paragrafen.
 § 20-19. Alderspensjon til årskullene 1954–1962
 
 § 20-20. Garanti for opptjente rettigheter
+[usikker: LOV-2009-12-11-112]
 
 § 20-21. Pensjon opptjent før 1. januar 2010
 

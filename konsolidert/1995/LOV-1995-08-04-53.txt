@@ -8,7 +8,7 @@ Endringslover: LOV-1999-07-16-65, LOV-1999-07-16-67, LOV-2000-02-25-12, LOV-2001
 
 Lov om politiet (politiloven).
 
-IKKE FULLSTENDIG: 74 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
   LOV-2002-06-28-54: § 17 b første ledd nr. 5 første punktum skal lyde: (a list in the middle of § 17b ledd 1 nr 5)
   LOV-2002-12-20-107: Nytt kapittel II a skal lyde: (not a place in a §)
   LOV-2003-07-04-74: § 14 første ledd nr. 1 nytt annet punktum skal lyde: (1 places, 5 texts)
@@ -22,7 +22,10 @@ IKKE FULLSTENDIG: 74 endringer er ikke satt inn:
   LOV-2004-07-02-60: § 20 første og annet ledd skal lyde: (it changes LOV-2001-06-15-52, which changed the same §)
   LOV-2004-07-02-60: § 20 femte og sjette ledd skal lyde: (it changes LOV-2001-06-15-52, which changed the same §)
   LOV-2004-07-02-60: § 20 femte og sjette ledd skal lyde: (it changes LOV-2001-06-15-52, which changed the same §)
-  LOV-2005-06-17-84: Lov om endringer i lov 25. juni 2004 nr. 53 om endringer i rettergangslovgivningen m.m. (organiseringen av den sivile rettspleie på grunnplanet). (listed as changed, but no change was read)
+  LOV-2005-06-17-84: Endringen av § 2 nr. 7 skal lyde: (not understood)
+  LOV-2005-06-17-84: Endringen av § 16 første ledd skal lyde: (not understood)
+  LOV-2005-06-17-84: Ny endring etter endringen i § 22 skal lyde: (not understood)
+  LOV-2005-06-17-84: Nr. 38 om endringer i lov 20. desember 1996 nr. 106 om tomtefeste skal lyde: (not understood)
   LOV-2005-06-17-87: Nytt kapittel III A skal lyde: (the chapter's text does not start with its heading)
   LOV-2005-12-21-130: Overskriften til kapittel III A, plassert umiddelbart foran § 17a, skal lyde: (not understood)
   LOV-2005-12-21-130: Overskriften Kapittel III A. Adgangen for Politiets sikkerhetstjeneste til å bruke tvangsmidler i forebyggende øyemed, oppheves. (not understood)
@@ -62,11 +65,15 @@ IKKE FULLSTENDIG: 74 endringer er ikke satt inn:
   LOV-2016-06-17-54: § 17 d første og annet ledd skal lyde: (no § 17d)
   LOV-2016-06-17-54: § 17 d første og annet ledd skal lyde: (no § 17d)
   LOV-2016-06-17-54: § 17 d tredje ledd første punktum skal lyde: (no § 17d)
+  LOV-2017-01-27-3: I lov 4. august 1995 nr. 53 om politiet skal § 29 første ledd lyde: (an earlier change of § 29 was left out)
+  LOV-2017-05-11-26: § 2 nr. 7 skal lyde: (an earlier change of § 2 was left out)
+  LOV-2017-05-11-26: § 29 annet ledd skal lyde: (an earlier change of § 29 was left out)
   LOV-2017-06-16-59: § 17 f annet ledd bokstav d, e og ny bokstav f skal lyde: (no § 17f)
   LOV-2017-06-16-59: § 17 f annet ledd bokstav d, e og ny bokstav f skal lyde: (no § 17f)
   LOV-2017-06-16-59: § 17 f annet ledd bokstav d, e og ny bokstav f skal lyde: (no § 17f)
   LOV-2017-06-21-94: I lov 4. august 1995 nr. 53 om politiet skal § 14 tredje ledd lyde: (an earlier change of § 14 was left out)
   LOV-2018-04-20-8: § 20 fjerde ledd første punktum skal lyde: (an earlier change of § 20 was left out)
+  LOV-2018-06-22-81: I lov 4. august 1995 nr. 53 om politiet skal § 29 første ledd lyde: (an earlier change of § 29 was left out)
   LOV-2019-06-21-50: Kapittel III a overskriften skal lyde: (a heading of bokstav)
   LOV-2019-06-21-50: § 17 b første ledd nr. 5 første punktum skal lyde: (an earlier change of § 17b was left out)
   LOV-2019-06-21-50: I kapittel III a skal nye §§ 17 g til 17 l lyde: (several kinds of places)
@@ -75,6 +82,9 @@ IKKE FULLSTENDIG: 74 endringer er ikke satt inn:
   LOV-2021-06-18-123: § 20 andre og tredje ledd skal lyde: (an earlier change of § 20 was left out)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
   LOV-2024-05-31-25: I lov 4. august 1995 nr. 53 om politiet skal § 17 d første ledd bokstav b lyde: (no § 17d)
+  LOV-2026-06-19-45: § 2 nr. 7 skal lyde: (an earlier change of § 2 was left out)
+  LOV-2026-06-19-45: § 22 annet ledd annet og tredje punktum skal lyde: (an earlier change of § 22 was left out)
+  LOV-2026-06-19-45: § 22 annet ledd annet og tredje punktum skal lyde: (an earlier change of § 22 was left out)
   LOV-2026-06-19-45: I følgende bestemmelser erstattes uttrykket «politi- og lensmannsetaten» av «politiet»: §§ 1, 18, 21 og 24 b (not understood)
   LOV-2026-06-19-46: § 17 f annet ledd bokstav e, f og ny bokstav g skal lyde: (no § 17f)
   LOV-2026-06-19-46: § 17 f annet ledd bokstav e, f og ny bokstav g skal lyde: (no § 17f)
@@ -120,7 +130,8 @@ Politiet skal
   4) yte borgerne hjelp og tjenester i faresituasjoner, i lovbestemte tilfeller og ellers når forholdene tilsier at bistand er påkrevet og naturlig
   5) på anmodning yte andre offentlige myndigheter vern og bistand under deres tjenesteutøvelse når dette følger av lov eller sedvane
   6) samarbeide med andre myndigheter og organisasjoner tillagt oppgaver som berører politiets virkefelt så langt regler gitt i eller i medhold av lov ikke er til hinder for dette
-  7) utføre andre oppgaver som er fastsatt i lov eller som følger av sedvane, herunder oppgaver som i lov er lagt til namsfogden.
+  7) utføre andre oppgaver som er fastsatt i lov eller som følger av sedvane, herunder oppgaver som i lov er lagt til lensmannen eller namsfogden.
+[usikker: LOV-2005-06-17-84, LOV-2017-05-11-26, LOV-2026-06-19-45]
 
 § 3. Forholdet til folkeretten
 Loven gjelder med de begrensninger som er anerkjent i folkeretten eller følger av overenskomst med fremmede stater.
@@ -245,6 +256,7 @@ Kongen kan bestemme
   2) at visse politigjøremål skal utføres under en samlet ledelse i flere politidistrikter,
   3) at en politimester, som en varig ordning, helt eller delvis skal fritas for bestemte gjøremål, og at de legges til en annen politimester eller til et annet politiorgan,
 For øvrig gir departementet organisatoriske bestemmelser. Departementet kan herunder fastsette samarbeidsordninger mellom distrikter, gi bestemmelser om bruk av politistyrker ut over distriktsgrenser og om ordninger som nevnt i tredje ledd nr. 3 når dette skjer for en bestemt anledning eller for et avgrenset tidsrom.
+[usikker: LOV-2005-06-17-84]
 
 § 17. Namsfogden
 Politistasjonssjefen er namsfogd i sitt distrikt med mindre oppgaven som namsfogd ivaretas av et namsfogdkontor ledet av en egen namsfogd. Distriktene skal omfatte en eller flere hele kommuner. Kongen kan bestemme at én politistasjonssjef skal ivareta oppgaven som namsfogd for flere politistasjonsdistrikter i samme politidistrikt.
@@ -312,7 +324,8 @@ Bestemmelsene i denne paragrafen gjelder ikke for personell uten politimyndighet
 
 § 22. Boplikt, tjenesteplikt i fritiden og bierverv
 Embets- og tjenestemenn med politimyndighet plikter å bosette seg i tjenestemessig forsvarlig avstand til tjenestestedet. De plikter dessuten i særlige tilfeller å gjøre tjeneste i sin fritid. Kongen gir nærmere regler om dette.
-Embets- og tjenestemenn med politimyndighet må ikke ha annen lønnet stilling, drive privat erverv eller inneha offentlig bevilling for virksomhet uten samtykke fra politimesteren eller vedkommende politisjef. Samtykke må ikke gis der det kan oppstå tvil om hvilken egenskap vedkommende opptrer i, eller om vedkommendes uavhengighet i tjenstlige saker. Samtykke må heller ikke gis der biervervet kan redusere vedkommendes evne eller mulighet til å utføre tjenesten forsvarlig. Departementet gir samtykke til politimestrene og øvrige sjefer i politiet. Samtykke kan når som helst tas tilbake.
+Embets- og tjenestemenn med politimyndighet må ikke ha annen lønnet stilling, drive privat erverv eller inneha offentlig bevilling for virksomhet uten samtykke fra politimesteren eller vedkommende politisjef. Samtykke må ikke gis der det kan oppstå tvil om hvilken egenskap politimannen opptrer i, eller om hans uavhengighet i tjenestlige saker. Samtykke må heller ikke gis der biervervet kan redusere politimannens evne eller mulighet til å utføre tjenesten forsvarlig. Departementet gir samtykke til politimestrene og øvrige sjefer i politiet. Samtykke kan når som helst tas tilbake.
+[usikker: LOV-2005-06-17-84, LOV-2026-06-19-45]
 
 § 23. Forbud mot rusdrikk
 Embets- og tjenestemenn med politimyndighet må ikke fortære eller være påvirket av rusdrikk når de er i tjeneste og heller ikke utenfor tjeneste når de er i uniform på offentlig sted. De må også ellers vise streng edruelighet. Når det er grunn til å tro at forbudet i første punktum er overtrådt, er de forpliktet til å la seg underkaste legeundersøkelse og blodprøvetaking.
@@ -366,6 +379,7 @@ Loven gjelder for Svalbard og Jan Mayen og for områder underlagt norsk statshø
 § 29. Instruksjonsmyndighet m.m.
 Kongen fastsetter en alminnelig tjenesteinstruks for politiet. Departementet gir tjenestereglementer og særinstrukser for politiet, herunder en våpeninstruks. Politimesteren kan utstede utfyllende tjenesteregler når lokale forhold gjør dette påkrevd.
 Departementet gir nærmere regler om i hvilken utstrekning namsfogden kan overlate sine oppgaver etter lov til sine underordnede.
+[usikker: LOV-2005-06-17-84, LOV-2017-01-27-3, LOV-2017-05-11-26, LOV-2018-06-22-81]
 
 § 29 a. Politiets tilgang til opplysninger
 Politiet kan, uten hinder av taushetsplikt, innhente fra folkeregistermyndigheten de opplysninger som er nødvendige for utførelsen av oppgaver etter denne loven eller andre oppgaver som er fastsatt i lov, eller som følger av sedvane.

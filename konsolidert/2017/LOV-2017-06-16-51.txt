@@ -8,10 +8,12 @@ Endringslover: LOV-2017-12-19-115, LOV-2019-06-21-57, LOV-2019-12-20-110, LOV-20
 
 Lov om likestilling og forbud mot diskriminering (likestillings- og diskrimineringsloven)
 
-IKKE FULLSTENDIG: 3 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
   LOV-2017-12-19-115: § 44 nr. 1 oppheves. (§ 44 has 0 lists)
   LOV-2017-12-19-115: § 44 nr. 3 oppheves. (§ 44 has 0 lists)
   LOV-2019-12-20-110: Lov om endringer i kringkastingsloven mv. (avvikling av kringkastingsavgift, rettelser av inkurier mv.) (listed as changed, but no change was read)
+  LOV-2019-12-20-110: I tilføyelsen av ny § 26 b skal første ledd lyde: (it changes LOV-2019-06-21-57, which changed the same §)
+  LOV-2026-12-18-79: § 26 b annet ledd skal lyde: (an earlier change of § 26b was left out)
 
 Prop.81 L (2016–2017), Innst.389 L (2016–2017), Lovvedtak 118 (2016–2017). Stortingets første og andre gangs behandling hhv. 12. og 15. juni 2017. Fremmet av Barne- og likestillingsdepartementet.
 Følgende lover oppheves:
@@ -203,7 +205,8 @@ Kongen kan gi forskrift om standardisering av redegjørelsesplikten på likestil
 
 § 26 b. Arbeidsgivers opplysningsplikt om likestillingsarbeid
 Virksomhetens ansatte og deres representanter, Diskrimineringsnemnda, Likestillings- og diskrimineringsombudet og forskere har rett til innsyn i dokumentasjon om likestillingsarbeid. Dersom dokumentasjonen som det gis innsyn i innebærer opplysninger, som kan knyttes til enkeltansattes lønn, etnisitet, religion, livssyn, nedsatt funksjonsevne, seksuell orientering, kjønnsidentitet eller kjønnsuttrykk, skal den som mottar lønnsopplysninger pålegges taushetsplikt og underskrive en taushetserklæring. Dette gjelder ikke opplysninger som er offentlige etter offentleglova.
-Opplysningene kan bare gis i den utstrekning de er nødvendige for å undersøke om arbeidsgiver har overholdt sin aktivitets- og dokumentasjonsplikt etter § 26.
+Opplysningene kan bare gis i den utstrekning de er nødvendige for å undersøke om arbeidsgiver har overholdt sin aktivitets- og dokumentasjonsplikt etter likestillings- og diskrimineringsloven § 26.
+[usikker: LOV-2019-12-20-110, LOV-2026-12-18-79]
 
 § 26 c. Forankring i selskapers styre
 Styret i aksjeselskaper og allmennaksjeselskaper skal sørge for at plikten til aktivt likestillingsarbeid og plikten til å redegjøre for dette oppfylles i samsvar med §§ 26 og 26 a.

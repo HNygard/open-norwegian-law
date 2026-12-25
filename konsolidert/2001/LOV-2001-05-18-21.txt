@@ -8,7 +8,7 @@ Endringslover: LOV-2001-06-15-64, LOV-2002-06-28-55, LOV-2002-08-30-67, LOV-2005
 
 Lov om gjennomføring av straff mv. (straffegjennomføringsloven).
 
-IKKE FULLSTENDIG: 110 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 119 endringer er ikke satt inn:
   LOV-2002-08-30-67: Lov om endringer i rettergangslovgivningen m.m. (bortfall av funksjonsbetegnelser på domstolene m.m.). (listed as changed, but no change was read)
   LOV-2005-05-20-28: § 44 annet ledd skal lyde: (two texts for ledd 2)
   LOV-2005-05-20-28: § 54 første ledd bokstav d skal lyde: (two texts for bokstav d)
@@ -77,6 +77,9 @@ IKKE FULLSTENDIG: 110 endringer er ikke satt inn:
   LOV-2014-02-28-3: § 7 bokstav g skal lyde: (an earlier change of § 7 was left out)
   LOV-2014-02-28-3: § 16 annet ledd tredje punktum skal lyde: (an earlier change of § 16 was left out)
   LOV-2014-02-28-3: § 16 annet ledd femte punktum skal lyde: (an earlier change of § 16 was left out)
+  LOV-2014-02-28-3: I endringen av § 37 skal femte og sjette ledd lyde: (it changes LOV-2012-01-20-6, which changed the same §)
+  LOV-2014-02-28-3: I endringen av § 37 skal tiende ledd sjette punktum lyde: (it changes LOV-2012-01-20-6, which changed the same §)
+  LOV-2014-02-28-3: Endringen av § 38 tredje, fjerde og nytt femte ledd skal lyde: (it changes LOV-2012-01-20-6, which changed the same §)
   LOV-2014-05-09-16: I § 7 bokstav i erstattes «§ 26 sjette ledd» med «§ 16 syvende ledd». (an earlier change of § 7 was left out)
   LOV-2014-05-09-16: I § 16 syvende ledd annet punktum erstattes «§ 16 tredje ledd bokstav d) og e)» med «fjerde ledd bokstav d og e». (an earlier change of § 16 was left out)
   LOV-2014-06-20-49: § 16 nytt åttende ledd skal lyde: (an earlier change of § 16 was left out)
@@ -91,6 +94,7 @@ IKKE FULLSTENDIG: 110 endringer er ikke satt inn:
   LOV-2015-06-19-65: § 54 tredje ledd skal lyde: (an earlier change of § 54 was left out)
   LOV-2015-06-19-65: § 56 første ledd første punktum skal lyde: (an earlier change of § 56 was left out)
   LOV-2015-06-19-65: § 58 annet ledd første punktum skal lyde: (an earlier change of § 58 was left out)
+  LOV-2016-04-22-3: § 37 første ledd bokstav a skal lyde: (an earlier change of § 37 was left out)
   LOV-2016-04-22-3: § 52 annet punktum skal lyde: (an earlier change of § 52 was left out)
   LOV-2016-12-16-98: § 42 første ledd tredje punktum skal lyde: (an earlier change of § 42 was left out)
   LOV-2019-12-20-105: § 7 bokstav i skal lyde: (an earlier change of § 7 was left out)
@@ -107,6 +111,11 @@ IKKE FULLSTENDIG: 110 endringer er ikke satt inn:
   LOV-2019-12-20-105: § 40 tredje ledd første punktum skal lyde: (an earlier change of § 40 was left out)
   LOV-2020-05-26-49: I lov 18. mai 2001 nr. 21 om gjennomføring av straff mv. skal nytt midlertidig kapittel 3 A lyde: (no chapter 3A)
   LOV-2021-03-26-15: § 14 sjette ledd skal lyde: (an earlier change of § 14 was left out)
+  LOV-2021-03-26-15: § 38 nytt annet ledd skal lyde: (an earlier change of § 38 was left out)
+  LOV-2021-03-26-15: § 38 nåværende annet til femte ledd blir nytt tredje til sjette ledd. (an earlier change of § 38 was left out)
+  LOV-2021-03-26-15: § 38 nåværende annet til femte ledd blir nytt tredje til sjette ledd. (an earlier change of § 38 was left out)
+  LOV-2021-03-26-15: § 38 nåværende annet til femte ledd blir nytt tredje til sjette ledd. (an earlier change of § 38 was left out)
+  LOV-2021-03-26-15: § 38 nåværende annet til femte ledd blir nytt tredje til sjette ledd. (an earlier change of § 38 was left out)
   LOV-2021-12-17-149: Nytt kapittel 3 A skal lyde: (there is a § 45 a already)
   LOV-2023-06-02-18: Etter § 8 skal nytt kapittel 2 A lyde: (not understood)
   LOV-2023-12-20-111: § 14 femte ledd første punktum skal lyde: (an earlier change of § 14 was left out)
@@ -382,12 +391,14 @@ Beslutning om utelukkelse skal treffes av enhetsleder eller den som enhetsleder 
 Innsatte som er utelukket, skal gis anledning til å kontakte advokat.
 Ved innsettelse i fengsel kan en innsatt utelukkes fra fellesskap med andre innsatte i inntil syv dager dersom det er nødvendig for å kartlegge den innsattes behov eller sikkerhetsmessige forhold og det ikke fremstår som et uforholdsmessig inngrep.
 En innsatt som gjennomfører straff i avdeling som nevnt i § 10 annet ledd, kan utelukkes fra fellesskap med andre innsatte dersom det av hensyn til sikkerhet, den innsatte selv eller andre innsatte er nødvendig og det ikke fremstår som et uforholdsmessig inngrep. For innsatt i slik avdeling som ikke har fellesskap med andre innsatte, skal kriminalomsorgen kontinuerlig vurdere om det kan legges til rette for at den innsatte kan ha kontakt med én eller flere andre innsatte. For innsatte i avdeling med særlig høyt sikkerhetsnivå skal kriminalomsorgen kontrollere kontakt etter bestemmelsen her.
+[usikker: LOV-2014-02-28-3, LOV-2016-04-22-3]
 
 § 38. Generelle regler for bruk av tvangsmidler
 Kriminalomsorgen kan benytte tvangsmidlene nevnt i §§ 38 a til 38 d når vilkårene er oppfylt og Kriminalomsorgsdirektoratet har godkjent tvangsmiddelet til bruk i kriminalomsorgen.
 Et tvangsmiddel kan bare brukes når mindre inngripende tiltak forgjeves har vært forsøkt eller åpenbart vil være utilstrekkelige. Tvangsmiddelet kan bare brukes når behovet klart overstiger de negative konsekvensene som tvangsbruken kan innebære for den innsatte.
 Et tvangsmiddel skal ikke brukes lenger enn det som er strengt nødvendig for å oppnå formålet. Kriminalomsorgen skal fortløpende vurdere om det fortsatt er grunnlag for tvangsbruken. Tvangsmidler skal brukes med varsomhet, slik at ingen blir påført unødig skade eller lidelse. Det skal ikke brukes mer fysisk makt enn det som er strengt nødvendig for å gjennomføre tiltaket.
 Beslutning om bruk av tvangsmiddel skal treffes av enhetsleder eller den som enhetsleder gir slik myndighet. Beslutningen skal nedtegnes skriftlig og begrunnes.
+[usikker: LOV-2014-02-28-3, LOV-2021-03-26-15]
 
 § 40. Reaksjon på brudd ved gjennomføring av fengselsstraff og forvaring
 Kriminalomsorgen kan ilegge reaksjon etter denne bestemmelse dersom innsatte forsettlig eller uaktsomt har brutt reglene for ro, orden og disiplin eller forutsetninger og vilkår fastsatt i eller i medhold av denne loven. Dette omfatter brudd som er begått under midlertidig fravær fra fengsel eller under transport til og fra fengsel. Reaksjon kan også besluttes overfor den som har medvirket til brudd.

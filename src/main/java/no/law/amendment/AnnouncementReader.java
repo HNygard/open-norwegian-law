@@ -53,16 +53,19 @@ public class AnnouncementReader {
     private static final Pattern NUMBERED = pattern("^\\s*(?:\\(?\\d{1,3}[.)]|[a-zæøå]\\))\\s+");
     private static final String FOLLOWING = "(?:følgende|følge(?:ne)?|følgjande|føljande|fylgjande|følgande|disse|desse|denne|slike?)";
     private static final String CHANGES = "(?:endr?ing\\w*|forandring\\w*|føresegn\\w*|bestemmelse\\w*|paragraf\\w*|regl\\w*)";
+    private static final String PART_OF_ACT = "(?:lovens?\\s+)?(?:(?:del|avsnitt|kapittel)\\s+(?:[IVXL]+|\\d+)(?!\\w)|endring(?:en|a|ene|ane)(?!\\w)|overgangsregl\\w+)";
     /** "... gjøres følgende endringer:" */
     private static final Pattern OPENING = pattern(
-            "(?:(?:gjøres|gjerast|gjer\\s+ein|(?:blir|vert)\\s+(?:det\\s+)?(?:elles\\s+)?gjort|foretas|skal)\\s+(?:det\\s+)?(?:\\w+\\s+)?"
+            "(?:(?:gjøres|gjerast|gjer\\s+ein|(?:blir|vert)\\s+(?:det\\s+)?(?:elles\\s+)?gjort|foretas|skal)\\s+(?:det\\s+)?(?:\\w+\\s+|i\\s+" + PART_OF_ACT + "\\s+)?"
                     + FOLLOWING + "(?:\\s+" + CHANGES + ")?(?:\\s+(?:lyde|lyda|gjøres|gjerast))?(?:\\s+slik)?"
                     + "|(?:blir|vert)\\s+" + FOLLOWING + "\\s+" + CHANGES + "\\s+gjor(?:t|d|de)"
                     + "|(?:endres|endrast|(?:blir|vert)\\s+endr(?:a|e|et))\\s+(?:slik(?:\\s+at)?|som\\s+følg\\w+)"
-                    + "|endrast(?=:))(?:\\s+som\\s+trer\\s+i\\s+kraft\\s[^.:§]+)?\\s*:?\\s*$");
+                    + "|endrast(?=:))(?:\\s+(?:i|under)\\s+" + PART_OF_ACT + "[^§:]{0,150}(?=:))?(?:\\s+som\\s+trer\\s+i\\s+kraft\\s[^.:§]+)?\\s*:?\\s*$");
     /** "... gjøres følgende endringer i" and then the law */
     private static final Pattern OPENING_BEFORE_LAW = pattern("(?:følgende|følgjande|følgande|disse|desse|denne|slike?)\\s+endring\\w*\\s+"
             + "(?:(?:blir\\s+|vert\\s+)?gjort\\s+)?i\\s+(?=lov\\s)");
+    /** "I nr. 34 gjøres følgende endringer i endringene i lov ...:" */
+    private static final Pattern CHANGES_OF_CHANGES = pattern("^I\\s+nr\\.?\\s+\\d+\\s+gjøres\\s+(?:det\\s+)?følgende\\s+endringer\\s+i\\s+endringene\\s+i\\s+(?=lov\\s)");
     private static final Pattern LISTS_PROVISIONS = pattern("lyd[ea]|føresegn|bestemmelse|paragraf");
     private static final Pattern REPEALED = pattern("(?<!\\w)(?:oppheves|opphevast|opph[ae]ves|(?:blir|vert|er)\\s+(?:\\w+\\s+)?opphev[ae]t?)(?!\\w)");
     /** "I lov ... oppheves følgende bestemmelser:" and then a list */
@@ -636,6 +639,12 @@ public class AnnouncementReader {
     private boolean readLawLine(String text) {
         String bare = withoutNumber(text);
         if (readOpeningBeforeLaw(bare)) {
+            return true;
+        }
+        Matcher changes = CHANGES_OF_CHANGES.matcher(bare);
+        Matcher changed = changes.find() ? startsWithLaw(bare.substring(changes.end())) : null;
+        if (changed != null) {
+            changeLaw(LawIds.id(changed));
             return true;
         }
         Matcher law = findLaw(bare);

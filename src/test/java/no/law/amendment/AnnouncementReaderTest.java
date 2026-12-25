@@ -497,6 +497,28 @@ public class AnnouncementReaderTest {
         }
     }
 
+    /** LOV-2005-06-17-84: "24." is not part of the text of "23.", and what comes after it is about the law it names. */
+    @Test
+    void changesOfTheChangesInALaw() {
+        Announcement out = read("LOV-2005-06-17-84", "! 23. I nr. 33 skal endringen i plan- og bygningslov 14. juni 1985 nr. 77 § 59 annet ledd lyde:", "Ny.",
+                "24. I nr. 34 gjøres følgende endringer i endringene i lov 26. juni 1992 nr. 86 om tvangsfullbyrdelse:", "! Endringen av § 2-2 første ledd skal lyde:", "Ny.");
+        assertAmendments(out, "LOV-1985-06-14-77: replace § 59/ledd 2");
+        assertEquals("LOV-1992-06-26-86", out.unknown.get(0).lawId);
+    }
+
+    /** LOV-2014-06-20-24, LOV-2019-12-20-110, LOV-2009-12-11-112, LOV-1992-01-24-11: the changes are in the act, not in the law that act changes. */
+    @Test
+    void openingOfTheChangesInAPartOfAnAct() {
+        String act = "I lov 5. juni 2009 nr. 32 om endringer i folketrygdloven (ny alderspensjon) ";
+        for (String opening : new String[]{"gjøres følgende endringer i del I:", "gjøres i del II følgende endringer:", "vert gjort følgjande endringar i del I:",
+                "gjøres følgende endringer under lovens del IV:", "gjøres følgende endringer i overgangsreglene:", "gjøres disse endringene i loven del II:",
+                "gjøres i avsnitt I følgende endringer i endringene i lov 28. februar 1997 nr. 19 om folketrygd:"}) {
+            Announcement a = read("LOV-2009-12-11-112", act + opening, "! Endringen av § 19-8 skal lyde:", "Ny.", "! § 19-9 oppheves.");
+            assertAmendments(a, "LOV-2009-06-05-32: repeal § 19-9");
+            assertUnknown(a, "LOV-2009-06-05-32: Endringen av § 19-8 skal lyde: (not understood)");
+        }
+    }
+
     /** LOV-1991-07-04-49 */
     @Test
     void rulesOfALawThatShallRead() {

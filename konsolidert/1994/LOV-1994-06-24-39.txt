@@ -8,7 +8,7 @@ Endringslover: LOV-1995-03-17-13, LOV-1995-04-07-15, LOV-1995-06-23-34, LOV-1995
 
 Lov om sjøfarten (sjøloven).
 
-IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 86 endringer er ikke satt inn:
   LOV-1995-12-08-65: § 1 fyrste ledd skal lyde: (1 places, 2 texts)
   LOV-1995-12-08-65: § 4 fyrste ledd skal lyde: (1 places, 2 texts)
   LOV-1995-12-08-65: § 28 fyrste ledd nytt fjerde punktum skal lyde: (1 places, 2 texts)
@@ -84,6 +84,9 @@ IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
   LOV-2018-12-20-115: Nytt kapittel 10 a skal lyde: (there is a § 210 already)
   LOV-2018-12-20-115: § 506 femte ledd skal lyde: (an earlier change of § 506 was left out)
   LOV-2018-12-20-115: Kapittel 18 overskriften og nytt avsnitt I med ny § 471 skal lyde: (not understood)
+  LOV-2018-12-20-115: Ny endring etter endringen av § 193 skal lyde: (it changes LOV-2015-05-12-30, which changed the same §)
+  LOV-2018-12-20-115: Ny § 503 a blir ny § 503 b. Ledeteksten og paragrafoverskriften skal lyde: (it changes LOV-2015-05-12-30, which changed the same §)
+  LOV-2018-12-20-115: Ny endring etter endringen av § 505 annet punktum skal lyde: (it changes LOV-2015-05-12-30, which changed the same §)
   LOV-2020-04-17-28: § 1 nye sjette og syvende ledd skal lyde: (an earlier change of § 1 was left out)
   LOV-2020-04-17-28: § 1 nye sjette og syvende ledd skal lyde: (an earlier change of § 1 was left out)
   LOV-2020-04-17-28: § 4 nye tredje og fjerde ledd skal lyde: (an earlier change of § 4 was left out)
@@ -840,6 +843,7 @@ Erstatningskrav for forurensningsskade kan ikke gjøres gjeldende mot:
   e) noen som treffer tiltak for å avverge eller begrense skade eller tap som er omfattet av § 191, eller
   f) ansatte hos personer som er omfattet av bokstav b, c, d og e, eller andre som personer som nevnt i bokstav b, c, d eller e svarer for, unntatt person som selv har voldt skaden ved forsett eller grov uaktsomhet, og med forståelse av at slik skade sannsynligvis ville oppstå.
 Regressansvar for forurensningsskade kan ikke gjøres gjeldende mot noen som omfattes av reglene i andre ledd bokstav a, b, d, e eller f, med mindre vedkommende har voldt skaden forsettlig eller grovt uaktsomt og med forståelse av at slik skade sannsynligvis ville oppstå. For regress ellers gjelder alminnelige rettsregler.
+[usikker: LOV-2018-12-20-115]
 
 § 194. Ansvarsbegrensning
 Eierens ansvar etter § 191 er begrenset til 4.510.000 SDR for skip med tonnasje som ikke overstiger 5000 tonn. For skip med tonnasje på mer enn 5000 tonn økes ansvarsgrensen med 631 SDR pr. tonn over 5000 tonn. Ansvarsgrensen kan likevel ikke i noe tilfelle overstige 89.770.000 SDR.
@@ -2276,6 +2280,7 @@ I. Definisjon av SDR
 
 § 505. Definisjon av SDR
 Med SDR menes i loven her den spesielle trekkrettighet som er fastsatt av Det internasjonale valutafond. Den skal omregnes til norske penger etter kronens verdi uttrykt i SDR den dag da betaling finner sted eller begrensningsfond opprettes etter kapittel 9, 10 eller 11.
+[usikker: LOV-2018-12-20-115]
 
 II. Sjøveisregler m m
 
@@ -2560,3 +2565,4 @@ Kongen kan gi utfyllende forskrifter til kapittel 18 avsnitt II.
 § 503 a. Foreldelse etter kapittel 10 a
 Krav om dekning av kostnader til lokalisering, merking og fjerning av vrak etter reglene i kapittel 10 a faller bort dersom ikke søksmål er reist innen tre år fra den dagen da rette myndighet, i tråd med vrakfjerningskonvensjonens regler, fastslo at vraket utgjorde en fare.
 Krav kan ikke i noe tilfelle reises senere enn seks år fra dagen for sjøulykken som forårsaket vraket. Dersom sjøulykken bestod i en serie hendelser, skal fristen løpe fra dagen for den første hendelsen.
+[usikker: LOV-2018-12-20-115]
