@@ -36,6 +36,17 @@ public class InstructionReader {
     private static final Pattern ASIDE = Pattern.compile("^De\\s+delene\\s+av\\s+(?=§)|(?<=§\\s?\\d{1,4})\\s+i\\s+lov\\s+\\d+\\.\\s+\\w+\\s+\\d{4}\\s+nr\\.?\\s*\\d+"
             + "(?:\\s+som\\s+ikke\\s+allerede\\s+er\\s+satt\\s+i\\s+kraft,)?(?=\\s+blir\\s+§)|\\s+som\\s+innleder\\s+\\w+\\s+del\\s+og(?=\\s+som\\s+skal)"
             + "|\\s+plasseres\\s+i\\s+\\w+\\s+del,\\s+og(?=\\s+skal)", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS);
+    private static String withoutParentheses(String line) {
+        if (line.contains("«") || line.contains("\"")) {
+            return line;
+        }
+        String out = NUMBER_IN_PARENTHESES.matcher(line).replaceAll("$1 $2. ledd");
+        out = LETTER_IN_PARENTHESES.matcher(out).replaceAll("$1 bokstav $2");
+        return LETTERS_IN_PARENTHESES.matcher(out).find() ? out.replaceAll("\\(([a-zæøå])\\)", "$1") : out;
+    }
+
+    /** "Nåværende bokstav (b), (c) og (d) blir ny (c), (d) og (e)." */
+    private static final Pattern LETTERS_IN_PARENTHESES = Pattern.compile("bokstav\\w* \\([a-zæøå]\\)");
     private static final String PROVISION = "(§\\s?\\d+(?:-\\d+)*(?:\\s?[a-z](?!\\w))?)\\s*";
     /** "§ 2-9 (3) skal lyde:", but not "§ 3 (2) første ledd skal lyde:" */
     private static final Pattern NUMBER_IN_PARENTHESES = Pattern.compile(PROVISION + "\\((\\d{1,2})\\)(?!\\s*(?:nytt?\\s+)?" + Token.ANY_ORDINAL + "\\s+ledd)", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS);
@@ -64,7 +75,7 @@ public class InstructionReader {
         try {
             String trimmed = ASIDE.matcher(WITH_PARAGRAPHS.matcher(line.trim()).replaceFirst("$1")).replaceAll("");
             trimmed = TITLE.matcher(trimmed).replaceFirst("$1");
-            trimmed = LETTER_IN_PARENTHESES.matcher(NUMBER_IN_PARENTHESES.matcher(trimmed).replaceAll("$1 $2. ledd")).replaceAll("$1 bokstav $2");
+            trimmed = withoutParentheses(trimmed);
             Matcher words = WORDS.matcher(trimmed);
             List<Operation> operations = words.matches() ? readWords(words, context) : readClauses(trimmed, context);
             return operations.isEmpty() ? Optional.empty() : Optional.of(operations);

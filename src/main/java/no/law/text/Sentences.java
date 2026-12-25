@@ -19,7 +19,7 @@ public class Sentences {
     private static final String AND = "(?:, | og | til | eller | – |–|-)";
     /** "§ 5. Departementet ...", "§§ 9 og 18. Hvis ..." and "i 2020. Kongen ...": a year or a § number does end it. */
     private static final Pattern ENDS_ANYWAY = Pattern.compile("(?:\\b(?:19|20)\\d\\d|\\bledd"
-            + "|(?:§|\\b(?:nr\\.?|[Kk]apittel|[Kk]apitlet)) ?" + NUMBER + "(?:" + AND + NUMBER + ")*"
+            + "|(?:§|\\b(?:nr\\.?|[Kk]apittel|[Kk]apitlet|[Kk]ap\\.)) ?" + NUMBER + "(?:" + AND + NUMBER + ")*"
             + "|\\b(?:bokstav(?:ene|er|ane|ar)?|litra) [a-zæøå](?:" + AND + "[a-zæøå])*)\\.$", Pattern.UNICODE_CHARACTER_CLASS);
     private static final Pattern MONTH = Pattern.compile("(?:januar|februar|mars|april|mai|juni|juli|august|september|oktober|november|desember)\\b", FLAGS);
     private static final Pattern LAST_WORD = Pattern.compile("[\\w.]+$", Pattern.UNICODE_CHARACTER_CLASS);

@@ -21,6 +21,8 @@ public class SentencesTest {
 
     @Test
     void chapterAndNumberWithLetterEndASentence() {
+        assertSentences(2, "Loven gjelder ikke for partrederier etter sjøloven kap. 3. Den gjelder heller ikke for samarbeidsavtaler."); // LOV-1985-06-21-83 § 1-1
+        assertSentences(1, "Reglene i kap. 3 og kap. IV gjelder.");
         assertSentences(2, "Ytelser gis etter kapittel 12. Barnepensjonen faller bort.");
         assertSentences(2, "Full pensjon etter kapittel 8 eller 11. Det gjelder ikke andre.");
         assertSentences(2, "Avskrivning skjer etter satsene i § 44 A-7. Ved salg gjelder andre regler.");
