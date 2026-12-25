@@ -211,6 +211,37 @@ public class AnnouncementReaderTest {
         assertEquals("Et annet.", a.amendments.get(1).unit.allText());
     }
 
+    /** LOV-2018-06-15-35, LOV-2022-11-25-86: the page says what is an instruction (morTag_am), also when we do not understand it. */
+    @Test
+    void instructionThatIsNotUnderstoodInsideQuotedProvision() {
+        for (String line : new String[]{"Nåværende del 5 blir ny del 8.", "I innholdsfortegnelsen i kapittel 4 skal nytt andre strekpunkt lyde:"}) {
+            Announcement a = AnnouncementReader.read(LawPage.read("<div id='documentMeta'><h1>Lov om endringer i testloven</h1></div><div id='documentBody'>"
+                    + "<p>" + Pages.TEST_LAW + "</p><p>§ 5 skal lyde:</p><div class='display-only paragraf'><a>§ 5</a>. <em>Fem</em><p class='morTag_a'>Ett ledd.</p>"
+                    + "<p class='morTag_am avsnitt'>" + line + "</p><p class='morTag_am avsnitt'>§ 7 oppheves. Nåværende § 8 blir § 7.</p></div></div>"),
+                    "LOV-2000-01-01-1", Collections.emptyMap());
+            assertAmendments(a, "LOV-1990-02-01-7: replace § 5", "LOV-1990-02-01-7: repeal § 7", "LOV-1990-02-01-7: renumber § 8 -> § 7");
+            assertEquals(Collections.singletonList("Ett ledd."), list(a.amendments.get(0).provision.ledd, Unit::allText));
+            assertEquals(Collections.singletonList(line), list(a.unknown, u -> u.instruction));
+        }
+    }
+
+    /** LOV-2021-06-18-135: a ledd with that class. */
+    @Test
+    void lawTextMarkedAsAnInstruction() {
+        Announcement a = AnnouncementReader.read(LawPage.read("<div id='documentMeta'><h1>Lov om endringer i testloven</h1></div><div id='documentBody'>"
+                + "<p>" + Pages.TEST_LAW + "</p><p>§ 5 skal lyde:</p><div class='display-only paragraf'><a>§ 5</a>. <em>Fem</em><p class='morTag_a'>Ett ledd.</p>"
+                + "<p class='morTag_am avsnitt'>Tilsvarende gjelder for pelsdyroppdrettere som leide anlegg.</p></div></div>"), "LOV-2000-01-01-1", Collections.emptyMap());
+        assertEquals(2, a.amendments.get(0).provision.ledd.size());
+    }
+
+    /** LOV-2025-12-22-119: that is no law called "Deloverskriften til testloven". */
+    @Test
+    void headingInALawCalledByName() {
+        Announcement a = AnnouncementReader.read(Pages.page("Lov om endringer i ymse lover", Pages.TEST_LAW, "! Deloverskriften til testloven §§ 5 til 6 skal lyde:",
+                "# Ny overskrift", "! § 7 oppheves."), "LOV-2000-01-01-1", Collections.singletonMap("testloven", "LOV-1990-02-01-7"));
+        assertAmendments(a, "LOV-1990-02-01-7: repeal § 7");
+    }
+
     // ---- What is not understood is said, with its text
 
     @Test
@@ -512,6 +543,17 @@ public class AnnouncementReaderTest {
             assertEquals("§ 5 oppheves.", a.amendments.get(a.amendments.size() - 1).instruction);
             assertEquals("§ 6 oppheves.", a.unknown.get(a.unknown.size() - 1).instruction);
         }
+    }
+
+    /** LOV-2018-06-15-35: we do not understand the line, but the chapters after it are its text, and not a new law. */
+    @Test
+    void chaptersAfterALineThatIsNotUnderstood() {
+        Announcement a = changesInMoreThanOneLaw("! Etter kapittel 10 skal del 4 til 6 lyde:", "# Del 4. Regulerte markeder", "# Kapittel 11. Krav", "§ 11-1 Lov", "En.",
+                "# Del 5. Rapportering", "§ 12-1 Mer", "To.", "! § 5 oppheves.", "# II", "! § 6 oppheves.");
+        assertAmendments(a, "LOV-1990-02-01-7: repeal § 5");
+        assertEquals(Arrays.asList("Etter kapittel 10 skal del 4 til 6 lyde:", "§ 6 oppheves."), list(a.unknown, u -> u.instruction));
+        assertEquals("LOV-1990-02-01-7", a.unknown.get(0).lawId);
+        assertEquals(false, a.newLaw);
     }
 
     /** LOV-2003-09-05-91: the chapters get Arabic numbers. */

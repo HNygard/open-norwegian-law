@@ -43,7 +43,11 @@ public class AnnouncementReader {
     private static final Pattern LIKE_INSTRUCTION = pattern(INSTRUCTION + "|\\blyd[ea]\\b.{0,20}:$");
     private static final Pattern STARTS_LIKE_INSTRUCTION = Pattern.compile("^(?:I\\s|§|Ny|Nå|Gjeld|No|Kap|Overskr|Endring)");
     private static final Pattern MOVE = pattern("^(?:§[^.]{1,60})?(?:nåværende|noverande|nåverende|någjeldende|någjeldande|gjeldende)"
-            + "\\s.{2,200}\\s(?:blir|vert|flytt\\w+)\\s");
+            + "\\s.{2,200}\\s(?:blir|vert|flytt\\w+)\\s"
+            + "|^I\\s+(?:ny\\w*\\s+)?(?:del|avsnitt)\\s+\\w+\\s+(?:blir|vert)\\s");
+    /** "I ny del 8 blir nåværende kapittel 15 til 17 nytt kapittel 19 til 21." */
+    private static final Pattern CHAPTER_MOVE = pattern("^(?!.*(?:«|§|\\bledd\\b|innh[oa]ld|strekpunkt|overskrift|avsnitt|\\bnr\\b))(?=.*\\b(?:blir|vert|flytt\\w+)\\b)"
+            + ".*\\bkap(?:ittel|itla)?\\b.*\\bkap(?:ittel|itla)?\\b");
     /** "1. ", "a) " in front of a line. */
     private static final Pattern NUMBERED = pattern("^\\s*(?:\\(?\\d{1,3}[.)]|[a-zæøå]\\))\\s+");
     /** "... gjøres følgende endringer:" */
@@ -82,6 +86,8 @@ public class AnnouncementReader {
     private static final Pattern SAYS_SOMETHING = pattern("(?<!\\w)(?:gjelder|gjeld|får|kommer|kjem|skal|kan|er)(?!\\w)");
     /** "Overskriften til kapittel IV skal lyde:" */
     private static final Pattern HEADING_FOLLOWS = pattern("(?:overskrift|tittel).*\\blyd[ea](?:\\s+slik)?\\s*:?$");
+    /** "Etter kapittel 10 skal del 4 til 6 lyde:" */
+    private static final Pattern CHAPTERS_FOLLOW = pattern("\\b(?:kap\\w*|del|avsnitt)(?!\\w).*\\blyd[ea]\\s*:?$");
     private static final Pattern HEADING_NUMBER = pattern("^kap\\S*\\s+(\\S+?)\\.?(?:\\s|$)");
     private static final Pattern PART_NUMBER = Pattern.compile("^[IVXL]+\\b");
     private static final Pattern NAMED_PART = Pattern.compile("^[IVXL]+\\b\\W*\\w");
@@ -282,6 +288,9 @@ public class AnnouncementReader {
         if (done.why == null) {
             out.amendments.addAll(amendments);
         } else {
+            if (CHAPTER_MOVE.matcher(done.line).find()) {
+                done.provisions.addChapters(done.line);
+            }
             done.blocks.stream().filter(b -> b.type == Block.Type.PROVISION).forEach(b -> done.provisions.add(b.provision.number()));
             out.unknown.add(new Unknown(done.part, done.lawId, done.line, done.why, done.blocks.stream()
                     .map(b -> b.type == Block.Type.PROVISION ? b.provision.toString() : b.unit.allText()).collect(Collectors.joining("\n")), done.provisions));
@@ -376,7 +385,8 @@ public class AnnouncementReader {
             }
         }
         boolean insideChapter = !PART_NUMBER.matcher(name).find() || beforeProvision && NAMED_PART.matcher(name).find();
-        if (takesText() && insideChapter && open.isAbout(Kind.KAPITTEL, Kind.AVSNITT)) {
+        if (takesText() && insideChapter
+                && (open.isAbout(Kind.KAPITTEL, Kind.AVSNITT) || open.why != null && CHAPTERS_FOLLOW.matcher(open.line).find())) {
             open.blocks.add(Block.heading(new Unit(name)));
             return;
         }
@@ -555,7 +565,7 @@ public class AnnouncementReader {
             if (!law.find()) {
                 return false;
             }
-            name = law.group(1).toLowerCase().replaceFirst("^i\\s+", "");
+            name = law.group(1).toLowerCase().replaceFirst("^i\\s+|^\\w*(?:overskrift|tittel)\\w*\\s+(?:til|i|på)\\s+", "");
             if (name.matches("(?:.*\\s)?(?:loven|lova)")) {
                 return false;
             }

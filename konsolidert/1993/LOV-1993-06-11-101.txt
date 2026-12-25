@@ -8,7 +8,7 @@ Endringslover: LOV-1994-03-11-3, LOV-1994-06-24-39, LOV-1996-11-22-67, LOV-1997-
 
 Lov av 11. juni 1993 nr. 101 om luftfart (luftfartsloven)
 
-IKKE FULLSTENDIG: 44 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 47 endringer er ikke satt inn:
   LOV-1994-03-11-3: I kapittel III skal nytt avsnitt F med §§ 3-50, 3-51 og 3-52 lyde: (not understood)
   LOV-1996-11-22-67: I følgende bestemmelser skal «bank som eies av staten ved Postverket» endres til «Postbanken BA»: (not understood)
   LOV-1998-01-09-5: Lov om endringer i lov 29. november 1996 nr 73 om formidling av landsdekkende postsendinger (postloven) og i enkelte andre lover. (listed as changed, but no change was read)
@@ -30,7 +30,6 @@ IKKE FULLSTENDIG: 44 endringer er ikke satt inn:
   LOV-2007-01-26-3: § 13-2 fjerde ledd skal lyde: (an earlier change of § 13-2 was left out)
   LOV-2007-04-20-15: Ny § 13-4 skal lyde: (there is a § 13-4 already)
   LOV-2007-04-20-15: Nytt underkapittel G i kapittel X skal lyde: (not understood)
-  LOV-2007-06-29-95: Kapittel XVI overskriften skal lyde: (no chapter XVI)
   LOV-2010-11-12-58: 2. I lov 11. juni 1993 nr. 101 om luftfart (luftfartsloven) tilføyes det et nytt avsnitt G i lovens kapittel III som skal lyde: (the chapter's text does not start with its heading)
   LOV-2012-08-10-63: Ny § 7-4 a skal lyde: (there is a § 7-4a already)
   LOV-2012-08-10-63: Mellom kapittel XIII og kapittel XIV skal et nytt kapittel XIII a lyde: (not understood)
@@ -43,16 +42,20 @@ IKKE FULLSTENDIG: 44 endringer er ikke satt inn:
   LOV-2017-06-21-103: § 13 a-5 nr. 6 skal lyde: (no § 13a-5)
   LOV-2020-05-20-42: § 13 a-5 første ledd nr. 9 skal lyde: (no § 13a-5)
   LOV-2020-05-20-42: § 13 a-5 første ledd nr. 10 skal lyde: (no § 13a-5)
+  LOV-2020-12-18-149: § 3-24 annet ledd første punktum skal lyde: (an earlier change of § 3-24 was left out)
+  LOV-2020-12-18-149: § 3-25 annet ledd skal lyde: (an earlier change of § 3-25 was left out)
   LOV-2024-06-25-70: Nytt § 11-1 fjerde ledd skal lyde: (§ 11-1 has no ledd 4)
   LOV-2024-06-25-70: § 13 a-6 første ledd skal lyde: (no § 13a-6)
   LOV-2024-06-25-70: Nytt § 15-3 tredje ledd skal lyde: (§ 15-3 has no ledd 3)
   LOV-2024-06-25-70: Overskriften til kapittel I endres til: (not understood)
-  LOV-2024-06-25-70: Overskriften til kapittel VI skal lyde: (1 places, no text)
   LOV-2024-06-25-70: Kapittel XIV skal ha følgende overskrift: (not understood)
   LOV-2025-04-25-12: § 13 a-4 første ledd tredje punktum oppheves. (no § 13a-4)
   LOV-2025-04-25-12: § 13 a-5 fjerde ledd skal lyde: (no § 13a-5)
   LOV-2025-04-25-12: § 13 a-8 andre ledd skal lyde: (no § 13a-8)
   LOV-2026-06-19-45: § 3-52 første ledd skal lyde: (no § 3-52)
+  LOV-2026-06-19-48: § 3-31 annet ledd første punktum skal lyde: (an earlier change of § 3-31 was left out)
+  LOV-2026-06-19-48: § 3-31 tredje ledd første punktum skal lyde: (an earlier change of § 3-31 was left out)
+  LOV-2026-06-19-48: § 3-35 fjerde ledd skal lyde: (an earlier change of § 3-35 was left out)
 
 Ot.prp.nr.84 (1992–1993), Innst.O.nr.123 (1992–1993), Besl.O.nr.135 (1992–1993). Odels- og lagtingsvedtak hhv. 2. og 9. juni 1993. Fremmet av Samferdselsdepartementet.
 Innledende bestemmelser
@@ -96,7 +99,7 @@ Når den offentlige sikkerhet krever det, eller under andre ekstraordinære forh
 Luftfart med overlydshastighet innenfor norsk område er forbudt.
 Når særlige grunner taler for det, kan Kongen tillate luftfart med overlydshastighet innenfor norsk område. Det kan settes vilkår for tillatelsen.
 
-Registrering, nasjonalitet og merking. Rettigheter i luftfartøyer m.m.
+Kapittel III. Registrering, nasjonalitet og merking. Rettigheter i luftfartøyer m.m.
 
 A. Registrering av luftfartøyer
 
@@ -104,6 +107,7 @@ A. Registrering av luftfartøyer
 Over norske luftfartøyer skal det føres et register av den myndighet som departementet bestemmer.
 Det skal betales gebyr for registrering i luftfartøyregisteret. Departementet gir forskrifter om fastsettelse av gebyrene.
 Registreringer i Norges luftfartøyregister kan skje i elektronisk register (EDB-register). Det som i lov eller forskrift er bestemt om registrering i dagbok og register, gjelder i så fall tilsvarende for registrering i EDB-registre. Departementet kan gi nærmere forskrifter om bruken av EDB-registre ved tinglysning.
+[usikker: LOV-2010-11-12-58]
 
 § 3-2. Nasjonalitetsvilkår som ikke omfattes av EØS-avtalen på luftfartens område
 Et luftfartøy kan bare bli registrert når det har norsk eier, hvis ikke annet følger av regler i denne lov, jf. særlig § 16-1. Som norsk regnes:
@@ -115,14 +119,17 @@ Et luftfartøy kan bare bli registrert når det har norsk eier, hvis ikke annet 
   6) aksjeselskaper eller allmennaksjeselskaper som har helt norsk styre med sete i Norge, og hvor norske statsborgere eller noen dermed likestilt etter denne paragraf eier aksjer svarende til minst to tredjedeler av aksjekapitalen og kan utøve stemmerett i selskapets generalforsamlinger med minst to tredjedeler av alle stemmer,
   7) andre selskaper som utelukkende består av norske statsborgere eller noen dermed likestilt etter denne paragraf.
      Når forholdene tilsier det, kan departementet tillate at et fartøy blir registrert, selv om eieren ikke oppfyller vilkårene etter første ledd.
+[usikker: LOV-2010-11-12-58]
 
 § 3-3. Luftfartøy innført i utenlandsk register m.v.
 Et luftfartøy som er registrert i fremmed stat, kan ikke registreres her i riket før det er slettet i det utenlandske register. Tilsvarende gjelder for fartøy som tilhører internasjonalt luftfartsforetak. Hviler det på fartøyet registrert rettighet som etter overenskomst med fremmed stat skal anerkjennes her i riket, kan fartøyet ikke overføres til luftfartøyregisteret, med mindre rettighetshaveren er utløst eller samtykker i overføringen, eller rettigheten er falt bort ved tvangssalg.
 Et fartøy som er ført inn i det militære luftfartøyregister (jf. §§ 17-2 og 17-3), kan ikke registreres etter nærværende kapittel før det er slettet i det militære register.
+[usikker: LOV-2010-11-12-58]
 
 § 3-4. Registreringssøknad m.v.
 Registrering skjer på grunnlag av skriftlig søknad fra eieren. Søknaden skal inneholde alle opplysninger som trengs for registreringen, og være ledsaget av bevis for at søkeren er eier av fartøyet og for at vilkårene etter §§ 3-2 og 3-3 er oppfylt. Er det til søkerens eiendomsrett knyttet vilkår eller begrensninger som kan føre til at eiendomsretten går over til en annen, skal dette opplyses i søknaden.
 Dersom søkeren gjør det sannsynlig at han er eier, men ikke kan føre tilstrekkelige bevis for sin adkomst, kan registreringsmyndigheten etter hans begjæring kunngjøre en oppfordring til mulige eiere om å melde seg innen en frist, som settes til minst 2 måneder. Melder ingen seg, kan registreringsmyndigheten godta søkeren som eier.
+[usikker: LOV-2010-11-12-58]
 
 § 3-5. Innføring i luftfartøyregisteret, opplysninger om fartøyene
 Finner registreringsmyndigheten å kunne godta søknaden, registrerer den fartøyet og tildeler det registreringsmerke. I registeret skal innføres:
@@ -131,10 +138,12 @@ Finner registreringsmyndigheten å kunne godta søknaden, registrerer den fartø
   3) opplysninger om eieren og hans erverv av fartøyet og i tilfelle om vilkår eller begrensninger som nevnt i § 3-4 første ledds tredje punktum,
   4) dagen for innføringen,
   5) andre opplysninger etter nærmere bestemmelse av departementet.
+[usikker: LOV-2010-11-12-58]
 
 § 3-6. Melding om endringer
 Skjer det etter registreringen endring i fartøyets eiendomsforhold eller i eierens nasjonalitet, eller undergår fartøyet endring av betydning for dets identifisering, skal eieren uten opphold sende registreringsmyndigheten melding om endringen med nødvendige opplysninger og bevis. Tilsvarende gjelder når det skjer endring i andre registrerte forhold. Ved salg skal meldingen gis av kjøperen, men av selgeren hvis salget medfører at fartøyet ikke lenger er å anse som norsk.
 Finner registreringsmyndigheten å kunne godta meldingen, skal den føres inn i registeret. I tilfelle som nevnt i § 3-7 eller § 3-8 skal fartøyet slettes eller anmerkning gjøres på dets blad i registeret.
+[usikker: LOV-2010-11-12-58]
 
 § 3-7. Slettelse av luftfartøy
 Fartøyet skal slettes i registeret:
@@ -145,38 +154,46 @@ Fartøyet skal slettes i registeret:
   5) når fartøyet er forsvunnet.
 Et fartøy ansees i alle fall som forsvunnet når det er gått 3 måneder etter at siste flyging ble påbegynt, og det ikke foreligger opplysninger om at det fremdeles er i behold.
 Har det inntrådt noe forhold som nevnt foran under første ledd nr. 2-4, skal eieren uten opphold melde det til registreringsmyndigheten, om det ikke allerede er gjort etter § 3-6.
-[usikker: LOV-2001-05-04-18]
+[usikker: LOV-2001-05-04-18, LOV-2010-11-12-58]
 
 § 3-8. Anmerkning istedenfor slettelse av beheftet luftfartøy
 Hviler det registrert heftelse på fartøyet, skal det ikke slettes i registeret uten at rettighetshaveren samtykker. I stedet gjøres anmerkning om det forhold som skulle ha medført slettelse. Slik anmerkning berører ikke heftelsen, men har ellers samme virkning som slettelse.
+[usikker: LOV-2010-11-12-58]
 
 § 3-9. Foreløpig registrering av utenlandsk luftfartøy
 Når et luftfartøy i utlandet eies av noen som oppfyller vilkårene etter § 3-2 og som akter å få det registrert i Norge, kan fartøyet etter søknad fra ham registreres foreløpig i registeret etter forskrifter som departementet fastsetter. Reglene i § 3-3 første ledd gjelder tilsvarende.
+[usikker: LOV-2010-11-12-58]
 
 § 3-10. Foreløpig registrering av luftfartøy under bygging
 Luftfartøy som er under bygging her i riket, kan etter begjæring av eieren registreres foreløpig i registeret, såfremt fartøyet har nådd et slikt byggetrinn at det kan identifiseres, og eieren oppfyller vilkårene etter § 3-2.
+[usikker: LOV-2010-11-12-58]
 
 § 3-11. Virkningen av foreløpig registrering
 Når et fartøy er blitt foreløpig registrert etter § 3-9 eller § 3-10, gjelder bestemmelsene i §§ 3-6 – 3-8 og §§ 3-17 – 3-40 så langt de passer. Blir fartøyet senere endelig registrert, skal de heftelser som er anmerket fortsatt stå ved lag.
+[usikker: LOV-2010-11-12-58]
 
 B. Luftfartøyers nasjonalitet
 
 § 3-12. Utstedelse av nasjonalitets- og registreringsbevis
 Når et luftfartøy er registrert etter § 3-5, har det norsk nasjonalitet.
 Registreringsmyndigheten utsteder nasjonalitets- og registreringsbevis for fartøyet etter forskrifter gitt av departementet.
+[usikker: LOV-2010-11-12-58]
 
 § 3-13. Retur av nasjonalitets- og registreringsbevis
 Når et luftfartøy er slettet i registeret eller anmerkning gjort etter § 3-8, skal fartøyets eier eller – såfremt fartøyet er gått over til eier i utlandet – den tidligere eier uten opphold sende nasjonalitets- og registreringsbeviset tilbake til registreringsmyndigheten. Er det ellers ført inn i registeret endring i noe forhold som omhandles i beviset, skal eieren uten opphold sende inn beviset til registreringsmyndigheten, som gir det påskrift om endringen eller bytter det om med et nytt.
+[usikker: LOV-2010-11-12-58]
 
 § 3-14. Utstedelse av midlertidig nasjonalitets- og registreringsbevis
 Når et luftfartøy er blitt foreløpig registrert etter § 3-9, skal det utstedes midlertidig nasjonalitets- og registreringsbevis for fartøyet etter nærmere regler som departementet gir.
 Fartøyet har norsk nasjonalitet så lenge beviset står ved makt.
 Reglene i § 3-13 gjelder tilsvarende.
+[usikker: LOV-2010-11-12-58]
 
 § 3-15. Krav om nasjonalitets- og registreringsbevis
 Norsk fartøy som brukes til luftfart etter denne lov, skal ha norsk nasjonalitets- og registreringsbevis i samsvar med reglene i dette kapittel.
 Utenlandsk fartøy skal ved luftfart innenfor norsk område ha nasjonalitets- og registreringsbevis eller tilsvarende dokument fra fremmed stat som har overenskomst med Norge om rett til slik luftfart. Tilsvarende gjelder for fartøy som tilhører internasjonalt luftfartsforetak.
 Brukes et fartøy med særskilt tillatelse etter § 2-2 første ledd nr. 3, gjelder det som departementet fastsetter om bevis for slik tillatelse.
+[usikker: LOV-2010-11-12-58]
 
 C. Merking av luftfartøyer
 
@@ -184,6 +201,7 @@ C. Merking av luftfartøyer
 Et luftfartøy som er innført i norsk register etter § 3-5 eller § 3-9, skal merkes med norsk nasjonalitetsmerke og det tildelte registreringsmerke. Disse merker skal fartøyet føre så lenge det står i registeret.
 Fartøy som hører hjemme i fremmed stat som har overenskomst med Norge om rett til luftfart innenfor norsk område, skal ved slik fart være merket i samsvar med reglene i fartøyets hjemland. Tilsvarende gjelder for fartøy som tilhører internasjonalt luftfartsforetak.
 Fartøy som brukes med tillatelse etter § 2-2 første ledd nr. 3, skal være merket i samsvar med forskrifter gitt av departementet.
+[usikker: LOV-2010-11-12-58]
 
 D. Fremgangsmåte ved registrering. Rettigheter m.v.
 
@@ -194,11 +212,13 @@ Registreringsmyndigheten skal føre dagbok for dokumenter som forlanges registre
 Dokument som kreves registrert, skal snarest mulig føres inn i dagboken for den dag det kommer inn til registreringsmyndigheten, og skal ansees som dagbokført denne dag (dagbokføringsdato). Dog skal dokument som kommer inn etter et av departementet fastsatt klokkeslett, føres inn i dagboken for den påfølgende dag.
 Er det åpenbart at et dokument ikke kan registreres, kan det uten dagbokføring returneres til den som har krevet registrering. Han skal samtidig gjøres kjent med hvorfor dokumentet ikke kan registreres, og at det ikke er dagbokført. Likeså skal han gjøres kjent med at dokumentet vil bli dagbokført dersom dette kreves. Fremsettes slikt krav, skal dokumentet dagbokføres den dag kravet kommer inn (jf. annet ledd) og i tilfelle nektes registrert etter § 3-19. Dog kan dagbokføring ikke kreves før gebyr er betalt, med mindre annet er fastsatt av departementet.
 Foreligger vilkårene for registrering, skal dokumentet innføres i luftfartøyregisteret snarest mulig og senest innen 2 uker etter innføringen i dagboken. Dette skjer ved at et kort utdrag av meldingen eller av de viktigste rettsstiftelser føres på vedkommende luftfartøys blad. Deretter skal dokumentet snarest mulig og senest innen 2 uker etter innføringen i luftfartøyregisteret sendes tilbake til den som har levert det inn, eller til den som han utpeker. Like hermed regnes det at dokumentet, etter anmodning fra person som nevnt, blir lagt klart for avhenting på registreringsmyndighetens kontor.
+[usikker: LOV-2010-11-12-58]
 
 § 3-18. Krav til dokumenter, bekreftelse av underskrift m.v.
 Dokument som forlanges registrert, må være skrevet på norsk, dansk, svensk eller engelsk. Departementet kan gi forskrifter om dokumentets avfatning og form (herunder bruk av godkjent blankett).
 Skal et skjøte eller pantedokument som ikke er utstedt av offentlig myndighet, kunne registreres, må underskriften være bekreftet av to myndige personer bosatt i Norge eller i samsvar med forskrifter gitt av departementet. Det skal uttrykkelig bekreftes at underskriften er skrevet eller vedkjent i vedkommendes nærvær, og erklæres om utstederen er over 18 år. Dette gjelder også meddelelse av samtykke etter § 3-24. Nærmere forskrifter om legitimasjon av utstederens identitet, alder og myndighet kan gis av departementet.
 Regler om gjenparter gis i forskrifter av departementet. Med mindre annet er bestemt i forskriftene, må den som forlanger noe registrert, foruten dokumentet innlevere gjenpart eller avskrift av det. Gjenparten oppbevares på den måte som departementet bestemmer.
+[usikker: LOV-2010-11-12-58]
 
 § 3-19. Registreringsnektelse
 Et dokument skal nektes registrert dersom gebyr ikke er betalt, eller dersom dokumentet ikke fyller de krav som er stilt i § 3-18 eller § 3-24, eller det er i strid med innskrenkninger i disposisjonsretten ifølge luftfartøyregisteret, eller dersom registreringsmyndigheten finner at dokumentet åpenbart er ugyldig.
@@ -206,45 +226,53 @@ Et dokument kan nektes registrert dersom det er utydelig eller uklart slik at de
 Spørsmålet om å nekte registrering treffes på grunnlag av dokumentet selv og de andre dokumenter og bevis som foreligger. Når registreringsmyndigheten finner grunn til det, kan den selv innhente opplysninger.
 Blir et dagbokført dokument nektet registrert, gjøres anmerkning om det i dagbok og luftfartøyregister. Den som har forlangt registrering, skal straks i rekommandert brev eller på annen etterviselig måte underrettes om nektelsen og grunnen til den, om klageadgang og klagefrist, og om at søksmål om avgjørelsen ikke kan reises uten at han først har brukt klageadgangen, jf. § 3-21. Er det andre som saken direkte gjelder, skal slik underretning samtidig gis til dem.
 Underretning som nevnt i fjerde ledd skal gis også i andre tilfelle hvor noen har forlangt en forretning og ikke fått medhold ved registreringsmyndighetens avgjørelse.
+[usikker: LOV-2010-11-12-58]
 
 § 3-20. Attest m.v.
 På ethvert dokument som er registrert, gir registreringsmyndigheten attest om registreringen.
 Står det noe i dokumentet om eierforhold, prioritet eller lignende, som avviker fra det som tidligere er registrert, skal det i attesten gjøres anmerkning om det. Er dokumentet en pantobligasjon eller et skadesløsbrev, skal det dessuten gjøres anmerkning om registrerte heftelser som kan øve innflytelse på panthaverens rett.
 Enhver skal på begjæring få utskrift eller kopi av dagbok, luftfartøyregister (attestert registerutskrift) og arkiverte gjenparter.
 Departementet kan gi nærmere forskrifter om registreringsattesters form og innhold og om utskrifter (herunder masseutskrifter). Det kan bestemmes at attestert registerutskrift kan tre istedenfor anmerkning som nevnt i annet ledd.
+[usikker: LOV-2010-11-12-58]
 
 § 3-21. Retting av feil, klage over registreringsmyndighetens avgjørelser
 Blir registreringsmyndigheten oppmerksom på at et dokument er innført i luftfartøyregisteret på uriktig måte, skal den rette feilen. Har noen på grunn av feilen fått uriktig opplysning, skal registreringsmyndigheten såvidt mulig underrette ham om rettingen i rekommandert brev.
 Avgjørelser av registreringsmyndigheten kan påklages til departementet av enhver som har rettslig klageinteresse i saken.
 Klagefristen er 3 uker, om ikke registreringsmyndigheten i særlige tilfelle setter en lengre frist. For den som har fått underretning om avgjørelsen, regnes fristen fra den dag da underretningen ble sendt. For andre regnes fristen fra den dag da vedkommende har fått eller burde ha skaffet seg kjennskap til avgjørelsen. Ved oversittelse av klagefristen gjelder reglene i forvaltningslovens § 31.
 De innskrenkninger i adgangen til å ta anke til følge som er fastsatt i tinglysingsloven §§ 10 a og 10 b, gjelder tilsvarende ved klage over registreringsmyndighetens avgjørelser.
+[usikker: LOV-2010-11-12-58]
 
 2. Rettighetsregistrering
 
 § 3-22. Hvilke rettsstiftelser som kan registreres
 I luftfartøyregisteret kan anmerkes dokument som går ut på å stifte, forandre, overdra, behefte, anerkjenne eller oppheve en rett som har et registrert luftfartøy til gjenstand.
 Når et søksmål, som er brakt inn for herreds- eller byretten eller en høyere rett, gjelder rettighet som etter sin art kan registreres etter første ledd, kan retten ved kjennelse beslutte at stevningen eller et utdrag av den skal registreres. Det samme gjelder beslutning om en midlertidig forføyning i medhold av tvisteloven kapittel 32 og 34.
+[usikker: LOV-2010-11-12-58]
 
 § 3-23. Registerhjemmel m.v.
 Registerhjemmel som eier av et luftfartøy har den luftfartøyregisteret utpeker som eier eller berettiget til å råde som eier. Tilsvarende gjelder for registerhjemmel med hensyn til andre rettigheter.
 Den som har registerhjemmel til luftfartøyet, har også hjemmel til motorer, propeller, utstyr, instrumenter og annet som hører til fartøyet, når ikke registeret utpeker en annen som berettiget til disse.
 Når en rettighet omfatter et luftfartøy med motorer og annet som er nevnt i annet ledd faller retten til disse ting ikke bort om tingene midlertidig blir skilt fra fartøyet.
+[usikker: LOV-2010-11-12-58]
 
 § 3-24. Registerhjemmel som vilkår for registrering
 Dokument som gir uttrykk for frivillig rettsstiftelse, kan ikke registreres med mindre utstederen har registerhjemmel ved dagbokføringen eller samtykke fra den som da er hjemmelshaver. Dersom utstederen eller den som har samtykket er død, kan dokumentet likevel registreres, hvis han ved dagbokføringen står som hjemmelshaver. Dette gjelder selv om det er registrert attest eller melding etter annet eller tredje ledd.
-Dokument utstedt av arvingene som har overtatt boet til privat skifte mens privat skifte av hjemmelshaverens dødsbo pågår, kan registreres når det senest samtidig registreres attest fra tingretten om at boet er overtatt til privat skifte. Dette gjelder bare i inntil 2 år fra hjemmelshaverens død, med mindre skifteretten forlenger fristen.
+Dokument utstedt av loddeierne mens privat skifte av hjemmelshaverens dødsbo pågår, kan registreres når det senest samtidig registreres attest fra skifteretten om at boet er overtatt til privat skifte. Dette gjelder bare i inntil 2 år fra hjemmelshaverens død, med mindre skifteretten forlenger fristen.
 Dokument utstedt av tingretten mens offentlig skifte av hjemmelshaverens bo pågår, kan registreres når det senest samtidig registreres melding om at tingretten har overtatt boet som dødsbo eller til skifte av felleseie eller har åpnet konkurs.
 Tvangssalgsskjøte kan ikke registreres med mindre tvangssalget etter norsk rett er bindende for hjemmelshaveren. Dom, kjennelse eller voldgiftsdom kan ikke registreres med mindre de etter norsk rett er bindende for hjemmelshaveren.
+[usikker: LOV-2010-11-12-58, LOV-2020-12-18-149]
 
 § 3-25. Overføring av registerhjemmel
 Ved registrering av dokument som gjelder en frivillig rettsstiftelse, overføres registerhjemmelen når dokumentet gir uttrykk for et ubetinget eiendoms- eller rettighetserverv. Gir dokumentet uttrykk for et betinget erverv, går hjemmelen over når det blir registrert bevis for eller er en vitterlig kjensgjerning at den betingelse som ervervet er gjort avhengig av, er oppfylt.
-Bestemmelsen i første ledd gjelder også dokument utstedt av arvinger eller tingrett i medhold av § 3-24 annet eller tredje ledd. Arvinger som ønsker selv å overta registrert luftfartøy som de har arvet, får registerhjemmel ved registrering av erklæring om overtagelsen. Blir boet overtatt av gjenlevende ektefelle alene i medhold av arveloven §§ 8 og 9, går hjemmelen over til gjenlevende ektefelle ved registrering av attest fra retten om at boet er overtatt av den gjenlevende.
+Bestemmelsen i første ledd gjelder også dokument utstedt av loddeiere eller skifterett i medhold av § 3-24 annet eller tredje ledd. Loddeiere som ønsker selv å overta registrert luftfartøy som de har arvet, får registerhjemmel ved registrering av erklæring om overtagelsen. Blir boet overtatt av gjenlevende ektefelle alene i medhold av lov 3. mars 1972 nr. 5 om arv m.m. § 6, går hjemmelen over til gjenlevende ektefelle ved registrering av attest fra skifteretten om at boet er overtatt av den gjenlevende.
 Ved registrering av dom, kjennelse eller voldgiftsdom som stadfester eller gir uttrykk for et ubetinget eiendoms- eller rettighetserverv, overføres registerhjemmelen. Er ervervet i henhold til avgjørelsen betinget, gjelder det samme når det registreres bevis for eller er en vitterlig kjensgjerning at betingelsen er oppfylt.
+[usikker: LOV-2010-11-12-58, LOV-2020-12-18-149]
 
 § 3-26. Hovedregler om prioritet
 Når et dokument er dagbokført, går rettsstiftelser som dokumentet gir uttrykk for, foran rettsstiftelse som ikke er dagbokført.
 Kolliderer rettsstiftelser etter flere dagbokførte dokumenter, bestemmes rekkefølgen etter dagen for innføringen i dagboken. Rettsstiftelser etter dokumenter innført samme dag er likestillet; dog går utleggs- og arrestforretninger foran andre rettsstiftelser. Er flere utleggsforretninger innført samme dag, går den eldste foran.
 Reglene i denne paragraf medfører ingen endring i det som er bestemt i pantelovens § 3-18 om rettsvern for salgspant i deler og tilbehør. Departementet kan gi nærmere regler om registrering av slikt salgspant.
+[usikker: LOV-2010-11-12-58]
 
 § 3-27. Unntak fra prioritetsreglene m.v.
 En eldre rettsstiftelse går uten hensyn til reglene i § 3-26 foran en yngre, dersom:
@@ -258,25 +286,30 @@ Bestemmelsene i § 3-26 får ikke anvendelse på:
   2) håndpantsettelse av pantobligasjon som følger reglene for omsetningsgjeldsbrev,
   3) pantsettelse av panterett som er knyttet til et innløsningspapir som ikke er omsetningsgjeldsbrev, eller
   4) utlegg i panterett knyttet til dokument som nevnt i nr. 2 eller 3.
+[usikker: LOV-2010-11-12-58]
 
 § 3-28. Prioritetsendringer
 Prioritet for en registrert heftelse kan endres ved at den berettigede viker for en likestillet eller etterstående heftelse, forutsatt at hjemmelshaveren til det beheftede luftfartøy og rettighetshavere etter registrerte rettsstiftelser med mellomliggende prioritet samtykker.
 Samtykke fra rettighetshaverne er dog ikke nødvendig hvor en panterett viker for en annen panterett som ikke lyder på større beløp enn det vikelsen gjelder.
 Den som viker for en heftelse, får prioritet etter mulige heftelser med mellomliggende prioritet, med mindre rettighetshaverne samtykker i å stå tilbake.
 Samtykke som nevnt i første ledd er ikke noe vilkår for å få registrert en prioritetsvikelse.
+[usikker: LOV-2010-11-12-58]
 
 § 3-29. Opptrinnsrett
 Når ikke annet er avtalt eller følger av stiftelsesgrunnlaget eller av § 3-30, rykker etterstående rettsstiftelser opp, uten endring av den innbyrdes prioritet, i den utstrekning en foranstående heftelse faller bort ved innfrielse. Bortfall av rettsvernet etter § 3-34 ansees ikke som innfrielse.
+[usikker: LOV-2010-11-12-58]
 
 § 3-30. Opplåning og ombytting av pantobligasjoner m.v.
 En helt eller delvis innfridd pantobligasjon kan etter avtale med hjemmelshaveren til det beheftede luftfartøy gjenopplånes (utnyttes påny), slik at den gir sikkerhet for det nye beløp med samme prioritet som det innfridde beløp. Dette gjelder dog ikke hvor innfrielsen er registrert eller det er gitt påtegning på obligasjonen om innfrielsen. Heller ikke kan en obligasjon opplånes eller gjenopplånes etter at det er registrert utlegg som panthaveren har fått varsel om eller på annen måte kjennskap til, med mindre panthaveren ikke godt kan avbryte kredittforholdet uten å risikere å lide tap.
 Hvor en pantobligasjon slettes og det senest samtidig registreres en ny pantobligasjon (ombytting), får den nye samme prioritet som den slettede, forutsatt at utstederen har avgitt erklæring om dette og den nye obligasjonen ikke lyder på et større beløp enn den slettede.
 Skadesløsbrev er likestillet med pantobligasjoner i denne paragraf.
+[usikker: LOV-2010-11-12-58]
 
 § 3-31. Rettsvern ved konkurs og rekonstruksjonsforhandling
 For at en frivillig stiftet rett skal ha rettsvern i konkurs, må retten være dagbokført senest dagen før konkursåpningen. Likevel har rettserverv som nevnt i § 3-27 tredje, fjerde og femte ledd rettsvern i konkurs uten hensyn til om og når ervervet er dagbokført.
-Har det vært åpnet konkurs etter en umiddelbart forutgående rekonstruksjonsforhandling, jf. lov om fordringshavernes dekningsrett § 1-4 femte ledd, må retten være dagbokført senest dagen før åpningen av rekonstruksjonsforhandlingen. Når retten er stiftet med samtykke av gjeldsnemnda, er dog dens rettsvern overfor konkursboet ikke avhengig av registrering.
-For at en frivillig stiftet rett skal ha rettsvern ved en rekonstruksjonsforhandling, må retten være dagbokført senest dagen før åpningen av rekonstruksjonsforhandlingen. Unntaket i første ledds annet punktum gjelder tilsvarende.
+Har det vært åpnet forhandling om tvangsakkord under en umiddelbart forutgående gjeldsforhandling, jf. lov om fordringshavernes dekningsrett § 1-4 sjette ledd, må retten være dagbokført senest dagen før åpningen av forhandling om tvangsakkord. Når retten er stiftet med samtykke av gjeldsnemnda, er dog dens rettsvern overfor konkursboet ikke avhengig av registrering.
+For at en frivillig stiftet rett skal ha rettsvern ved tvangsakkord, må retten være dagbokført senest dagen før åpningen av forhandling om tvangsakkord. Unntaket i første ledds annet punktum gjelder tilsvarende.
+[usikker: LOV-2010-11-12-58, LOV-2026-06-19-48]
 
 § 3-32. Prioritet i tilfelle av registreringsfeil m.v.
 Blir et dokument innført på uriktig måte i luftfartøyregisteret, kan det likevel gjøres gjeldende i samsvar med sitt innhold overfor et senere registrert rettserverv.
@@ -287,10 +320,12 @@ Ved dom kan det imidlertid bestemmes at et senere registrert frivillig rettserve
 Tilsvarende gjelder når et dokument ikke er innført i luftfartøyregisteret innen 2 uker etter at det ble dagbokført.
 Blir det i luftfartøyregisteret innført et dokument som ikke først er dagbokført, får dette også den virkning som en innføring i dagboken har.
 Når et dokument som er dagbokført, senere nektes registrert, blir det ved anvendelsen av reglene i §§ 3-26, 3-27 og 3-31 å anse som om det ikke hadde vært innført.
+[usikker: LOV-2010-11-12-58]
 
 § 3-33. Mangler ved medkontrahentens hjemmel m.v.
 Den som mener å være eier eller rettighetshaver, eller medberettiget som sådan, uten å avlede dette fra hjemmelshaveren, kan ikke overfor tredjemann gjøre gjeldende at hjemmelshaveren var uberettiget til å inngå en avtale med tredjemann, dersom avtalen er registrert og tredjemann var i god tro ved dagbokføringen.
 Det som er sagt i første ledd, gjelder ikke hvor hjemmelen skyldes et dokument som er ugyldig på grunn av falsk, forfalskning, mindreårighet eller tvang som nevnt i avtalelovens § 28.
+[usikker: LOV-2010-11-12-58]
 
 3. Foreldelse av rettsvern m.v.
 
@@ -299,35 +334,41 @@ Dersom en registrert heftelse skal hvile på luftfartøyet i en klart bestemt ti
 For panterett stiftet ved utleggsforretning faller virkningen av registreringen bort 5 år etter at dokumentet ble dagbokført. For arrestforretning og annen midlertidig forføyning under tvangsfullbyrdelse er fristen 2 år.
 Skal en heftelse ikke hvile på luftfartøyet for alltid, uten at reglene i første eller annet ledd kommer til anvendelse, faller virkningene av registreringen bort 10 år etter at dokumentet ble dagbokført, men ikke før 5 år etter minstetidens utløp dersom dokumentet angir en minstetid.
 Virkningen av registreringen faller ikke bort dersom ny registrering skjer før fristens utløp. Registrering av påtegning på et tidligere registrert dokument avbryter ikke fristen, med mindre påtegningen inneholder en uttrykkelig gjentagelse av rettsstiftelsen. Som sådan regnes forhøyelse av beløpet i pantedokument. Fra ny registrering løper en ny frist av samme lengde som den opprinnelige.
+[usikker: LOV-2010-11-12-58]
 
 § 3-35. Slettelse av heftelser
 En heftelse skal slettes av luftfartøyregisteret når det blir registrert bevis for at den er falt bort eller for at den berettigede samtykker i slettelse.
 For at en pantobligasjon som er omsetningsgjeldsbrev, skal kunne slettes, må dokumentet sammen med kvittering eller samtykke leveres inn til registreringsmyndigheten. Er det umulig eller uforholdsmessig vanskelig å få kvittering eller samtykke, kan registreringsmyndigheten, når dokumentet innleveres og det sannsynliggjøres at heftelsen er falt bort eller ikke består, på hjemmelshaverens forlangende kunngjøre en oppfordring til mulige rettighetshavere om å melde seg innen 2 måneder. Melder ingen seg, slettes heftelsen.
 En heftelse som er falt bort ved tvangssalg eller annet salg etter tvangsfullbyrdelsesloven, eller ved salg etter konkursloven § 117a, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres skjøte som viser at heftelsen er falt bort. Tilsvarende gjelder når det godtgjøres at en heftelse er falt bort ved tvangssalg av fartøyet i utlandet, forutsatt at tvangssalget etter norske interlegale rettsregler er bindende for rettighetshaveren.
-En pantheftelse som er falt bort ved en rekonstruksjonsforhandling, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres en stadfestelseskjennelse etter konkursloven § 49, jf. § 56, som viser at heftelsen er falt bort.
+En pantheftelse som er falt bort ved tvangsakkord, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres en stadfestelseskjennelse etter konkursloven § 52, jf. § 53, som viser at heftelsen er falt bort.
 Enhver heftelse som er over 10 år gammel, kan slettes etter oppfordring som nevnt i annet ledds annet punktum når det sannsynliggjøres at den er opphørt.
 Heftelse som registreringsmyndigheten finner er åpenbart opphørt, skal den slette av eget tiltak. Det samme skal gjøres når virkningen av registreringen er bortfalt etter reglene i § 3-34.
 I tilfelle av uriktig slettelse gjelder § 3-32 tilsvarende.
+[usikker: LOV-2010-11-12-58, LOV-2026-06-19-48]
 
 4. Forskjellige bestemmelser
 
 § 3-36. Erverv av registerhjemmel etter kunngjøring
 Når det gjøres sannsynlig at eiendomsretten til et registrert fartøy er gått over til en annen enn den som har registerhjemmel, og at erververen ikke kan skaffe seg hjemmel i samsvar med reglene i §§ 3-24 – 3-25, gjelder reglene foran i § 3-4, annet ledd tilsvarende.
+[usikker: LOV-2010-11-12-58]
 
 § 3-37. Overføring av heftelser
 Dersom det ved registreringen av et fartøy påhviler dette rettsbeskyttet panterett eller annen heftelse som er stiftet her i riket og som etter regelen i dette kapittel trenger registrering for å få rettsvern, beholder heftelsen sin prioritet, såfremt dokumentet kommer inn til registrering innen 3 måneder etter at fartøyet ble ført inn i registeret. Er fartøyet foreløpig ført inn etter § 3-9 eller § 3-10, regnes fristen fra den dag dette skjedde.
 Er heftelsen tinglyst, kan registreringsmyndigheten slette den når dokumentet er registrert eller fristen etter første ledd er utløpt.
+[usikker: LOV-2010-11-12-58]
 
 § 3-38. Overføring fra utenlandsk register
 Når et fartøy blir overført til norsk register fra utenlandsk register, skal registrerte heftelser som hviler på fartøyet og som etter overenskomst med fremmed stat skal anerkjennes her i riket, føres over til dets blad i registeret.
 Andre utenlandske heftelser kan bare registreres med samtykke av eieren og da med prioritet etter reglene i §§ 3-26 flg.
 Rettigheter som ikke rettsgyldig kan stiftes etter norsk lov, kan ikke føres over til norsk register.
+[usikker: LOV-2010-11-12-58]
 
 § 3-39. Pantsetting av reservedeler
 Pantsetting av et registrert luftfartøy kan også omfatte reservedeler som til enhver tid er lagret på bestemte steder her i riket, når de tilhører eieren av luftfartøyet, og deres art og omtrentlige antall framgår av pantebrevet. Det samme gjelder lagre i en fremmed stat som har sluttet seg til den internasjonale konvensjon om anerkjennelse av rettigheter i luftfartøyer. Hvert lager skal ha et oppslag som gir opplysning om panteretten og panthaverens navn og adresse.
 Til reservedeler reknes deler av et luftfartøy, motorer, propeller, utstyr, instrumenter og andre ting som holdes lagret for å erstatte deler av fartøyet eller tilbehør som blir utskiftet.
 Sikkerheten i reservedeler som avhendes og bortføres fra lageret, faller ikke bort dersom erververen forsto eller burde forstå at avhendelsen var uberettiget av hensyn til panthaveren.
 Ved utleggsforretning kan eieren av luftfartøyet kreve at reservedeler som hører til fartøyet og er lagret her i riket, skal tas med som tilbehør. Den som har panterett i fartøyet med reservedeler, kan motsette seg at det blir tatt særskilt utlegg i reservedelene.
+[usikker: LOV-2010-11-12-58]
 
 § 3-40. Statens erstatningsansvar
 Staten skal erstatte tap som noen lider uforskyldt ved:
@@ -335,11 +376,13 @@ Staten skal erstatte tap som noen lider uforskyldt ved:
   2) at et dokument ikke er blitt registrert eller at det er blitt dagbokført for sent, eller at det ikke snarest mulig og senest innen 4 uker etter innføringen i dagboken er blitt sendt tilbake eller lagt klart for avhenting, jf. § 3-17 fjerde ledd,
   3) at et dokument etter § 3-32 må stå tilbake for et senere registrert dokument eller,
   4) at et dokument som nevnt i § 3-33 annet ledd er blitt registrert og noen i god tro har fått dagbokført en rett han har ervervet ved avtale i tillit til at det registrerte dokument var gyldig.
+[usikker: LOV-2010-11-12-58]
 
 § 3-41. Forskrifter. Beregning av frister m.v.
 Departementet kan gi de forskrifter som finnes påkrevet til gjennomføring av reglene foran i dette kapittel.
 Om beregning av frister gjelder reglene i domstolsloven.
 Med pantobligasjon forstås gjeldsbrev som gir panterett. Med pantedokument forstås ethvert dokument som gir uttrykk for en panterett stiftet ved avtale.
+[usikker: LOV-2010-11-12-58]
 
 E. Anerkjennelse av rettigheter i utenlandske luftfartøyer i henhold til konvensjon av 19. juni 1948
 
@@ -347,6 +390,7 @@ E. Anerkjennelse av rettigheter i utenlandske luftfartøyer i henhold til konven
 Bestemmelsene i dette avsnitt gjelder utenlandske luftfartøyer som er innført i nasjonalitetsregister i en stat som har ratifisert eller tiltrådt konvensjonen av 19. juni 1948 om internasjonal anerkjennelse av rettigheter i luftfartøyer. Bestemmelsene i § 3-47 skal dog også gjelde norske luftfartøyer.
 Like med en konvensjonsstat regnes ethvert territorium som en konvensjonsstat har ratifisert eller tiltrådt konvensjonen for, såfremt det føres særskilt nasjonalitetsregister for luftfartøyer i territoriet.
 Et luftfartøys hjemland er den stat eller det territorium hvor det er innført i nasjonalitetsregister.
+[usikker: LOV-2010-11-12-58]
 
 § 3-43. Anerkjennelse av rettigheter
 Følgende rettigheter i et luftfartøy skal anerkjennes her i riket, såfremt de er gyldig stiftet i samsvar med loven i en konvensjonsstat hvor fartøyet var registrert på stiftelsestiden, og dessuten er innført i et offentlig rettighetsregister i hjemlandet:
@@ -356,28 +400,35 @@ Følgende rettigheter i et luftfartøy skal anerkjennes her i riket, såfremt de
   4) panterett og andre rettigheter som grunner seg på avtale og skal sikre betalingen av et pengekrav på eller inntil et bestemt beløp.
 Andre rettigheter i et luftfartøy enn lovbestemt panterett for krav som er nevnt i § 3-47, kan ikke anerkjennes eller stiftes her i riket med prioritet foran de under nr. 1-4 nevnte rettigheter.
 Til luftfartøyet regnes også motorer og annet som er nevnt i § 3-23 annet ledd, selv om tingene midlertidig er skilt fra fartøyet.
+[usikker: LOV-2010-11-12-58]
 
 § 3-44. Rettigheters prioritet og gyldighet
 Rettighetenes innbyrdes prioritet og de virkninger som registreringen ellers har i forhold til tredjemann, bedømmes etter loven i den konvensjonsstat hvor rettigheten er registrert.
 Blir en rettighet senere overført til en annen konvensjonsstats register, bedømmes hver registrerings gyldighet etter loven i den stat som ved registreringen var fartøyets hjemland.
+[usikker: LOV-2010-11-12-58]
 
 § 3-45. Prioritetens rekkevidde
 Den prioritet som tilkommer en panterett eller annen i § 3-43 nr. 4 nevnt rettighet, omfatter alle beløp som rettigheten skal sikre.
 Prioritet for renter anerkjennes dog ikke for så vidt de er påløpt mer enn 3 år før tvangsfullbyrdelse er påbegynt.
+[usikker: LOV-2010-11-12-58]
 
 § 3-46. Rettigheter i reservedeler m.v.
 Skal en registrert rettighet som anerkjennes etter § 3-43, sikre betalingen av et pengekrav, og omfatter rettigheten etter loven i fartøyets hjemland tillike reservedeler, anerkjennes også retten i reservedeler som til enhver tid er lagret her i riket, såfremt lagringsstedet er nevnt i stiftelsesdokumentet, og en fortegnelse som viser arten og det omtrentlige antall av de reservedeler rettigheten omfatter, er tatt inn i eller heftet ved dokumentet. Hvert lager skal ha et oppslag som gir opplysning om den registrerte rettighet og om innehaverens navn og adresse.
 Bestemmelsene i § 3-39 annet og tredje ledd gjelder tilsvarende.
+[usikker: LOV-2010-11-12-58]
 
 § 3-47. Bergelønn m.v.
 Dersom et krav på bergelønn eller erstatning for ekstraordinære utgifter som har vært nødvendige for å bevare et luftfartøy som er forulykket eller stedt i nød, har panterett i fartøyet etter loven i en konvensjonsstat hvor arbeidet ble avsluttet, skal panteretten anerkjennes her i riket med prioritet foran alle andre rettigheter i fartøyet. Er det flere slike panterettigheter, går de som grunner seg på en senere hendelse, foran dem som grunner seg på en tidligere.
 Panteretten kan dog ikke anerkjennes dersom det er gått 3 måneder uten at den er anmerket i fartøyets rettighetsregister og beløpet godkjent eller sak reist om panteretten. Om søksmålsfristen er overholdt, bedømmes etter loven i den stat hvor saken er reist.
+[usikker: LOV-2010-11-12-58]
 
 § 3-48. Tvangsforretning
 Blir et luftfartøy eller en rettighet i fartøyet gjenstand for arrest, utlegg eller tvangssalg, og saksøkte med kjennskap til forfølgningen overdrar eller stifter en rettighet som nevnt i § 3-43, kan overdragelsen eller rettigheten ikke anerkjennes til skade for saksøkeren eller tvangssalgskjøperen.
+[usikker: LOV-2010-11-12-58]
 
 § 3-49. Inndragning m.v.
 Bestemmelsene i dette avsnitt er ikke til hinder for inndragning, tilbakeholdelse eller andre forholdsregler som er eller blir fastsatt for å sikre overholdelsen av lover om inn- og utførsel, innvandring eller luftfart.
+[usikker: LOV-2010-11-12-58]
 
 Kapittel IV. Luftdyktighet og miljødyktighet
 
@@ -473,7 +524,7 @@ Sertifikatinnehaveren er pliktig til når som helst å underkaste seg de unders�
 § 5-9. Unntak
 Luftfartsmyndigheten kan tillate at et luftfartøy brukes til luftfart i utdanningsøyemed og ellers når det foreligger særlig grunn, selv om fartøyet ikke er bemannet på den måte som er fastsatt i eller i medhold av dette kapittel.
 
-Kapittel VI. Fartøysjefen og tjenesten ombord
+Kapittel VI. Fartøysjefen og tjenesten
 
 § 6-1. Fartøysjefen
 Norsk fartøy som brukes til luftfart etter denne lov, skal ha en fartøysjef.
@@ -989,7 +1040,7 @@ Ved tilsyn med at reglene om passasjerrettigheter følges, har tilsynsmyndighete
   e) å ilegge overtredelsesgebyr som nevnt i § 13 a-5 der denne viser til bestemmelsen her, og
   f) å begjære fjerning av digitalt nettinnhold etter reglene i markedsføringsloven §§ 43 til 43 c.
 
-Ansvar og forsikring for skade og tap på tredjeperson
+Kapittel XI. Ansvar og forsikring for skade og tap på tredjeperson
 
 § 11-1. Objektivt ansvar for skade på tredjeperson mv
 Eieren av et luftfartøy er uansett skyld ansvarlig for skade eller tap som oppstår utenfor fartøyet som følge av at fartøyet brukes til luftfart. Dersom fartøyet er registrert i luftfartøyregisteret, anses den som eier som står oppført i registeret som luftfartøyets eier.
@@ -1278,7 +1329,7 @@ Departementet kan bestemme at kompetanse til å fatte enkeltvedtak etter bestemm
 § 15-4
 Departementet kan gi forskrift om saksbehandlingsregler til utfylling av reglene i tjenesteloven for godkjennelse av autorisert verksted, herunder om saksbehandlingsfrist og rettsvirkninger av fristoverskridelse. Unntak fra tjenesteloven § 11 annet ledd kan bare gjøres når det er begrunnet ut fra tvingende allmenne hensyn, herunder hensynet til privatpersoners beskyttelsesverdige interesser. Saksbehandlingsreglene kan fravike reglene i forvaltningsloven.
 
-Særlige regler om gjennomføring av EØS-avtalen og EFTA-konvensjonen
+Kapittel XVI. Særlige regler om gjennomføring av EØS-avtalen, EFTA-konvensjonen og ECAA-avtalen
 
 § 16-1. Forskriftsfullmakt – EØS-avtalen
 Kongen kan gi forskrifter om gjennomføring av EØS-avtalen på luftfartens område, herunder regler om krav om lisens, markedsadgang (anbud for regional luftfart), tidsluker, takster og rater i lufttrafikk, erstatningsordning ved nektelse av ombordstigning i regelbundet luftfart, harmonisering av tekniske krav og administrative fremgangsmåter, fraktflygning og om deling av setekapasitet mellom luftfartsselskaper.

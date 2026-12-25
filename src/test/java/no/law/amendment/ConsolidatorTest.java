@@ -395,6 +395,31 @@ public class ConsolidatorTest {
         assertOutline(result, "Kapittel 8. Refselse og straff: § 65, § 66, § 84");
     }
 
+    /** LOV-2018-06-15-35: chapter 17 becomes 21 in a line we do not understand, and the new § 17-2 is not the old one. */
+    @Test
+    void changeInAChapterWithAMoveThatIsNotUnderstood() {
+        StructuredLaw law = law(new Chapter("Kapittel 17. Sanksjoner", 1), provision("§ 17-2", null, new Unit("Vinningsavståelse.")));
+        Chapter other = new Chapter("Kapittel 3. Krav", 1);
+        other.provisions.add(provision("§ 3-1", null, new Unit("Krav.")));
+        law.chapters.add(0, other);
+        Consolidated result = Consolidator.consolidate(law, Collections.singletonList(read("LOV-2000-01-01-1", Pages.TEST_LAW,
+                "! Nåværende del 5 blir ny del 8.", "! I ny del 8 blir nåværende kapittel 15 til 17 nytt kapittel 19 til 21.",
+                "! § 17-2 skal lyde:", "§ 17-2 Myndighet", "Tilsyn.", "! § 3-1 første ledd skal lyde:", "Nye krav.")), null);
+        assertLedd(result, "§ 17-2", "Vinningsavståelse.");
+        assertLedd(result, "§ 3-1", "Nye krav.");
+        assertNotApplied(result, "a move of the chapter of § 17-2 was not understood", "not understood", "not understood");
+        assertEquals(Collections.singletonList("LOV-2000-01-01-1"), result.law.provision("17-2").uncertain);
+    }
+
+    /** LOV-2024-06-25-70 */
+    @Test
+    void headingWithoutItsRomanNumber() {
+        for (String name : new String[]{"Kapittel VI. Tjenesten", "Kap. VI. Tjenesten"}) {
+            Consolidated result = change(law(new Chapter(name, 1), provision("§ 5", null, new Unit("En."))), "! Overskriften til kapittel VI skal lyde:", "Fartøysjefen");
+            assertOutline(result, name.replace("Tjenesten", "Fartøysjefen") + ": § 5");
+        }
+    }
+
     /** A law with a convention in it has two § 5: we cannot know which, so both are marked. */
     @Test
     void severalWithTheSameNumber() {

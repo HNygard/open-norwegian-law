@@ -10,7 +10,7 @@ Lov om finansavtaler og finansoppdrag (finansavtaleloven).
 
 OPPHEVET ved LOV-2020-12-18-146
 
-IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2009-06-19-81: § 9 første og annet ledd skal lyde: (§ 9 has no ledd 5)
   LOV-2009-06-19-81: § 9 første og annet ledd skal lyde: (§ 9 has no ledd 5)
@@ -19,21 +19,20 @@ IKKE FULLSTENDIG: 24 endringer er ikke satt inn:
   LOV-2009-06-19-81: § 9 fjerde til sjette ledd skal lyde: (§ 9 has no ledd 5)
   LOV-2009-06-19-81: I avsnitt I skal ny § 14 a lyde: (not understood)
   LOV-2009-06-19-81: Overskriften til avsnitt III i kapittel 2 skal lyde: (not understood)
+  LOV-2009-06-19-81: Overskriften til avsnitt IV i kapittel 2 skal lyde: (not understood)
+  LOV-2009-06-19-81: I avsnitt IV skal ny § 33 a lyde: (not understood)
+  LOV-2009-06-19-81: I avsnitt VI skal ny § 39 a, ny § 39 b og ny § 39 c lyde: (not understood)
   LOV-2010-01-15-2: Lov om endringar i domstolloven mv. (sidegjeremål for dommarar m.m.) (listed as changed, but no change was read)
   LOV-2010-05-07-15: § 60 annet ledd annet, tredje og fjerde punktum skal lyde: (§ 60 ledd 2 has no punktum 3)
   LOV-2010-05-07-15: § 60 annet ledd annet, tredje og fjerde punktum skal lyde: (§ 60 ledd 2 has no punktum 3)
   LOV-2010-05-07-15: § 60 annet ledd annet, tredje og fjerde punktum skal lyde: (§ 60 ledd 2 has no punktum 3)
   LOV-2010-05-07-15: §§ 58 til 60, 63 til 65 og 67 til 74 endres slik at: (not understood)
   LOV-2010-05-07-15: Overskrift II i kapittel 5 skal lyde: (not understood)
-  LOV-2011-11-18-42: I lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag skal § 35 sjette ledd tredje punktum lyde: (§ 35 ledd 6 has no punktum 3)
   LOV-2014-06-20-27: 3. I lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag skal § 39 b første ledd lyde: (no § 39b)
   LOV-2014-06-20-29: I lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag skal § 9 tredje ledd lyde: (an earlier change of § 9 was left out)
-  LOV-2015-06-19-65: § 91 første ledd skal lyde: (§ 91 has no ledd 3)
-  LOV-2015-06-19-65: § 91 tredje ledd oppheves. (§ 91 has no ledd 3)
   LOV-2015-12-04-96: I lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag skal § 9 tredje ledd lyde: (an earlier change of § 9 was left out)
   LOV-2016-06-17-29: § 33 a sjette ledd første punktum skal lyde: (no § 33a)
   LOV-2016-12-16-91: Lov om endringer i lov om EØS-finanstilsyn, lov om kredittvurderingsbyråer, lov om forvaltning av alternative investeringsfond og verdipapirhandelloven (oppfølging av EØS-finanstilsyn) (listed as changed, but no change was read)
-  LOV-2018-06-15-37: 11. I lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag skal § 35 sjette ledd tredje punktum lyde: (an earlier change of § 35 was left out)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
 
 Ot.prp.nr.41 (1998–1999), Innst.O.nr.84 (1998–1999), Besl.O.nr.81 (1998–1999). Odels- og lagtingsvedtak hhv. 8. og 15. juni 1999. Jf. EØS-avtalen vedlegg XIX punkt 4 (Rdir. 1987/102/EØF). Fremmet av Justis- og politidepartementet.
@@ -260,10 +259,17 @@ Dersom betalingsordren for en enkeltstående betalingstransaksjon gis ved bruk a
 
 III Bruk av konto, betalingsoppdrag m.v.
 
-§ 24. Disponering av konto
-Kontohaveren kan bruke kontoen til innskudd, uttak og betalingsoverføringer i samsvar med kontoavtalen.
-Innskudd på brukskonto som nevnt i § 30 annet ledd annet punktum kan disponeres når det er godskrevet kontoen. Innskudd i kontanter på slik konto kan straks heves på institusjonens ekspedisjonssteder.
-For andre typer innskuddskontoer enn nevnt i annet ledd kan kontoavtalen fastsette oppsigelsestid og bindingstid for innskudd.
+§ 24. Disponering av konto. Samtykke til betalingstransaksjoner
+Kunden kan bruke konto og betalingsinstrument til innskudd, uttak og andre betalingstransaksjoner i samsvar med rammeavtalen.
+En betalingstransaksjon anses bare som autorisert dersom betaleren har gitt samtykke til transaksjonen. Samtykket kan gis før betalingstransaksjonen gjennomføres, eller, dersom det er avtalt mellom betaleren og dennes institusjon, etter gjennomføringen.
+Samtykke til å gjennomføre en betalingstransaksjon eller gjentatte betalingstransaksjoner gis i den form og på den måte som er avtalt mellom betaleren og dennes institusjon.
+Samtykket kan tilbakekalles, men ikke senere enn tidspunktene angitt i § 28. Et samtykke til å gjennomføre gjentatte betalingstransaksjoner kan tilbakekalles slik at fremtidige transaksjoner anses som uautoriserte, jf. også § 26 femte ledd.
+
+§ 24 a. Belastningsgrenser for betalingsinstrument. Sperring
+Det kan avtales belastningsgrenser for et betalingsinstrument som benyttes til å samtykke til en betalingstransaksjon.
+Institusjonen kan i rammeavtalen forbeholde seg rett til å sperre et betalingsinstrument av saklige grunner knyttet til betalingsinstrumentets sikkerhet eller mistanke om uautorisert eller svikaktig bruk. For betalingsinstrument det er knyttet kreditt til, kan institusjonen også forbeholde seg rett til å sperre instrumentet ved vesentlig forhøyet risiko for at betaleren ikke kan oppfylle sin betalingsforpliktelse.
+Institusjonen skal på avtalt måte varsle kunden om sperring etter annet ledd og om årsaken til sperringen. Varsel skal gis før betalingsinstrumentet sperres, eller, dersom dette er umulig, umiddelbart etter sperringen, med mindre varsel ville skade saklig begrunnede sikkerhetshensyn eller stride mot lov eller bestemmelser fastsatt i medhold av lov.
+Når årsaken til sperring er bortfalt, skal institusjonen oppheve sperringen av betalingsinstrumentet eller erstatte det med et nytt.
 
 § 25. Kontohaver under vergemål
 En mindreårig som har fylt 15 år, kan inngå avtale om innskuddskonto for midler han eller hun har rett til å disponere over, jf. vergemålsloven § 12. Den mindreårige kan selv disponere over en slik konto, med mindre institusjonen har fått melding fra fylkesmannen om at den mindreårige er fratatt rådigheten over midlene etter vergemålsloven § 12 tredje ledd.
@@ -273,39 +279,68 @@ Har en kontohaver under vergemål flere verger, disponerer de kontoen i fellessk
 Opplysninger som institusjonen etter loven her skal meddele kontohaveren, skal gis verge med mindre opplysningene gjelder midler personen under vergemål har rett til å disponere over på egen hånd. Kongen kan i forskrift fastsette at de samme opplysningene også skal gis fylkesmannen, eller at fylkesmannen skal gis en kontoutskrift for disse kontoene ved årets slutt.
 
 § 26. Avtale om belastningsfullmakt
-Denne bestemmelsen gjelder for
-  a) avtale mellom kontohaveren og institusjonen om fast betalingsoppdrag der belastning skal kunne skje etter krav fra betalingsmottakeren eller foretas av institusjonen av eget tiltak
-  b) avtale mellom kontohaveren og betalingsmottakeren om at kontoen gjentatte ganger skal kunne belastes etter krav fra betalingsmottakeren.
-Kontohaveren skal gi institusjonen skriftlig melding om avtale som nevnt i første ledd bokstav b.
+Denne bestemmelsen gjelder for avtale om gjentatte direkte debiteringer eller fast betalingsordre der belastning skal kunne foretas av institusjonen av eget tiltak.
+Kunden skal gi institusjonen skriftlig melding om avtale om gjentatt direkte debitering inngått med betalingsmottakeren eller betalingsmottakerens institusjon.
 Institusjonen skal påse at de belastninger som foretas, ligger innenfor avtalens grenser.
 Avtalen skal på en entydig måte identifisere betalingsmottakeren. For hver betalingsmottaker skal avtalen angi en høyeste belastningsgrense og det tidsrommet belastningsgrensen knytter seg til.
-Dersom ikke annet er uttrykkelig avtalt, skal institusjonen sørge for at varsel sendes til kontohaveren senest sju virkedager før belastningen finner sted. Varslet skal opplyse om tidspunktet for når belastningen vil finne sted, om betalingsmottakeren og om beløpets størrelse. Varslet kan tas med i kontoutskrift som nevnt i § 30 annet ledd annet punktum.
-Kontohaveren kan endre eller tilbakekalle fullmakten ved melding til institusjonen. Institusjonen skal gjennomføre endringen eller tilbakekallet senest første virkedag etter at meldingen er kommet fram.
+Kunden kan endre eller tilbakekalle fullmakten ved melding til institusjonen, jf. § 24 fjerde ledd annet punktum. Institusjonen skal gjennomføre endringen eller tilbakekallet senest første virkedag etter at meldingen er kommet fram.
+Bestemmelsene i annet til femte ledd kan fravikes ved avtale om innenlandske direkte debiteringer i euro og ved avtaler om direkte debitering til eller fra utlandet.
 
-§ 27. Renteberegning ved godskriving og belastning av konto
-Ved innskudd i kontanter skal renter av beløpet godskrives senest fra og med første kalenderdag etter at innskuddet ble foretatt. Ved annen godskriving av konto skal renter av beløpet godskrives fra og med oppgjørsdagen.
-Ved uttak i kontanter skal renter av beløpet godskrives til og med siste kalenderdag før uttaket. Ved uttak i kontanter på lørdag, helligdag eller offentlig høytidsdag skal renter av beløpet godskrives til og med siste kalenderdag før siste virkedag før uttaket. Ved annen belastning av konto skal renter av beløpet godskrives til og med kalenderdagen før oppgjørsdagen.
-Med oppgjørsdagen menes den kalenderdagen da godskriving eller belastning av kontoer kan inngå i oppgjøret mellom institusjonene og Norges Bank eller på annen måte gjøres opp institusjonene imellom. Ved overføring innen samme institusjon forstås med oppgjørsdag den dag godskriving og belastning av kontoene skjer.
-Kongen kan gi forskrift med regler om renteberegning på særlige områder og regler til utfylling og avgrensning av paragrafen her.
+§ 26 a. Mottak av betalingsordre
+En betalingsordre, enten denne er gitt direkte av betaleren eller av eller via betalingsmottakeren, anses mottatt på det tidspunktet betalerens institusjon mottar betalingsordren. Institusjonen kan fastsette at betalingsordre som mottas på et tidspunkt nær slutten av en virkedag, skal anses mottatt først den påfølgende virkedagen.
+Dersom kunden som iverksetter en betalingsordre, og dennes institusjon har avtalt at betalingsordren først skal gjennomføres på en bestemt dag eller ved utløpet av en bestemt periode eller på den dagen da betaleren har stilt midler til rådighet for sin institusjon, skal betalingsordren ved anvendelsen av § 26 c anses mottatt den avtalte dagen hvis dette er en virkedag, og ellers den påfølgende virkedagen.
 
-§ 28. Tilbakekall og endring
-Tilbakekaller eller endrer betaleren et betalingsoppdrag, skal den institusjonen som forestår betalingsoverføringen, medvirke til dette. For en bestemt type betalingsoppdrag kan det likevel avtales at betaleren ikke skal kunne kreve tilbakekall eller endring.
-Et betalingsoppdrag kan ikke tilbakekalles eller endres etter at betaling har skjedd, jf. § 39 første ledd.
-For tilbakekall av sjekker gjelder reglene i sjekkloven.
+§ 26 b. Avvisning av betalingsordre
+Ved avvisning av betalingsordre skal kunden underrettes om avvisningen og, om mulig, om grunnen til den og om fremgangsmåten for å rette eventuelle faktiske feil som ledet til avvisning, med mindre noe annet er bestemt i lov eller i medhold av lov.
+Underretningen skal gis eller gjøres tilgjengelig snarest mulig på avtalt måte og innenfor fristene etter § 26 c. Institusjonen kan kreve gebyr for underretning hvis dette følger av rammeavtalen og avvisningen er objektivt begrunnet.
+For småpengeinstrumenter kan det avtales at institusjonen ikke må underrette kunden om avvisning av betalingsordre hvis avvisningen fremgår tydelig av sammenhengen.
+Institusjonen kan ikke nekte å gjennomføre en autorisert betalingsordre hvis alle vilkårene i betalerens rammeavtale er oppfylt, med mindre noe annet er fastsatt i lov eller i medhold av lov.
+En betalingsordre som er avvist, regnes ikke som mottatt etter bestemmelsene i § 26 c, jf. § 40.
+
+§ 26 c. Overføringstid
+Betalerens institusjon skal sørge for at beløpet overføres til betalingsmottakerens institusjon senest innen utløpet av virkedagen etter at betalingsordren ble mottatt. Overføringstiden kan forlenges med én virkedag for papirbaserte betalingstransaksjoner. For innenlandske betalingstransaksjoner i norske kroner skal beløpet dessuten godskrives betalingsmottakerens institusjon samme dag som betalerens konto belastes.
+Når en betalingsordre er iverksatt av eller via betalingsmottakeren, skal betalingsmottakerens institusjon oversende betalingsordren til betalerens institusjon innen fristen avtalt med betalingsmottakeren, ved direkte debiteringer slik at oppgjør kan skje på avtalt forfallsdag.
+Dersom betalingsmottakeren ikke har konto hos institusjonen som mottar beløpet på dennes vegne, skal institusjonen stille de overførte midlene til rådighet innen fristen etter første ledd. Dersom betalingsmottakeren har konto, skal midlene stilles til rådighet i samsvar med § 27 annet ledd.
+For småpengeinstrumenter kan det avtales andre overføringstider enn dem som er fastsatt i første til tredje ledd.
+Reglene i første til tredje ledd kan ikke fravikes ved avtale for innenlandske betalingstransaksjoner i norske kroner, betalingstransaksjoner i euro der både betalerens og mottakerens institusjon er etablert innenfor Det europeiske økonomiske samarbeidsområdet, eller for betalingstransaksjoner innenfor Det europeiske økonomiske samarbeidsområdet som bare omfatter en valutaomregning mellom euro og norske kroner der valutaomregningen foretas i Norge og en eventuell grensekryssende overføring skjer i euro. For andre betalingstransaksjoner kan det avtales lengre overføringstid, men likevel ikke mer enn fire virkedager fra mottak av betalingsordren for betalingstransaksjoner innenfor Det europeiske økonomiske samarbeidsområdet. Ved betalingstransaksjoner til land utenfor Det europeiske økonomiske samarbeidsområdet skal overføringstiden være høyst åtte virkedager fra mottak av betalingsordren dersom det ikke er avtalt en annen tidsramme.
+
+§ 27. Renteberegning ved godskriving og belastning av konto (valutering) mv.
+Ved innbetaling i kontanter på konto tilhørende en forbruker skal institusjonen stille beløpet til rådighet for kunden med valuteringsdag umiddelbart etter at institusjonen har mottatt midlene. Dersom kunden ikke er forbruker, skal beløpet stilles til rådighet med valuteringsdag senest virkedagen etter at beløpet er mottatt.
+Ved annen godskriving av konto skal valuteringsdagen for godskrivingen ikke være senere enn virkedagen når beløpet blir godskrevet institusjonens konto, og beløpet skal stilles til rådighet umiddelbart etter at det er godskrevet institusjonens konto.
+Valuteringsdagen for belastning av konto skal ikke være tidligere enn tidspunktet når beløpet belastes kontoen.
+
+§ 28. Tilbakekall
+Kunden kan ikke tilbakekalle en betalingsordre etter at ordren er mottatt av betalerens institusjon, med mindre noe annet følger av annet til fjerde ledd.
+Når en betalingstransaksjon iverksettes av eller via betalingsmottakeren, kan betaleren ikke tilbakekalle betalingsordren etter at betaleren har gitt sin betalingsordre eller meddelt sitt samtykke til transaksjonen til betalingsmottakeren. Ved direkte debitering kan betaleren likevel tilbakekalle betalingsordren senest innen utgangen av virkedagen før den avtalte belastningsdagen.
+I tilfeller som nevnt i § 26 a annet ledd kan kunden tilbakekalle betalingsordren senest innen utgangen av virkedagen før den avtalte dagen.
+Etter utløpet av fristene etter første til tredje ledd kan en betalingsordre bare tilbakekalles hvis det er avtalt mellom kunden og dennes institusjon. I tilfeller som nevnt i annet ledd kreves i tillegg samtykke fra betalingsmottakeren. Institusjonen kan kreve gebyr for tilbakekallet hvis det er avtalt i rammeavtalen.
+For småpengeinstrumenter kan det avtales at en betalingsordre ikke kan tilbakekalles etter at ordren er avgitt, eller etter at betaleren har gitt samtykke til gjennomføring av betalingstransaksjonen til betalingsmottakeren.
 
 § 29. Tilbakeholdsrett og motregning
 Institusjonen kan ikke utøve tilbakeholdsrett eller foreta motregning i innestående på konto, unntatt for forfalte krav som springer ut av kontoavtalen. Institusjonen kan likevel utøve tilbakeholdsrett eller foreta motregning for krav som er oppstått som følge av et straffbart forhold.
-Institusjonen kan ikke utøve tilbakeholdsrett eller foreta motregning i betalingsmidler som institusjonen har til disposisjon for å utføre betalingsoppdrag.
+Institusjonen kan ikke utøve tilbakeholdsrett eller foreta motregning i betalingsmidler som institusjonen har til disposisjon for å utføre en betalingsordre. Institusjoner og andre involvert i betalingstransaksjoner skal overføre hele beløpet for transaksjonen uten å trekke fra gebyrer. Betalingsmottakeren kan likevel avtale med sin institusjon at institusjonen skal trekke fra sine gebyrer fra det overførte beløpet før det godskrives betalingsmottakeren. I så fall skal beløpet for transaksjonen og gebyrene skilles fra hverandre i opplysningene som gis betalingsmottakeren. Dersom gebyrer trekkes fra det overførte beløpet i andre tilfeller enn nevnt i tredje punktum, skal betalerens institusjon dersom betalingstransaksjonen er iverksatt av betaleren, eller betalingsmottakerens institusjon dersom betalingstransaksjonen er iverksatt av eller via betalingsmottakeren, sørge for at betalingsmottakeren mottar det fulle beløpet for transaksjonen.
 Retting av feilaktige godskrivinger reguleres av § 31.
 Reglene i paragrafen her er ikke til hinder for at det etter ellers gjeldende regler stiftes særskilt sikkerhetsrett i innskudd.
 
 IV Føring av konto
 
-§ 30. Kontoinformasjon
+§ 30. Informasjon om konto og betalingstransaksjoner
 Institusjonen skal jevnlig, og minst én gang i året, skriftlig informere kunden om rente- og gebyrsatser for alternative typer kontoer som institusjonen tilbyr, samt opplysninger om innskuddsgaranti i samsvar med finansforetaksloven § 16-5.
-Kontoutskrift skal sendes kontohaveren etter årets utgang. For lønnskonto, driftskonto og lignende brukskonto skal kontoutskrift sendes minst hver måned dersom det har vært bevegelse på kontoen.
-Hver kontoutskrift skal inneholde saldo, alle bevegelser på kontoen siden forrige utskrift, tidspunkter for renteberegninger for de enkelte bevegelser, gebyrer siden forrige utskrift og samlet fra siste årsskifte, påløpte renter og de rente- og gebyrsatser som gjelder for kontoforholdet. Navn på betalingsmottakere skal om mulig opplyses.
-Dersom kontohaveren har fått uriktige opplysninger om disponibelt beløp på kontoen og i god tro har belastet kontoen for større beløp enn disponibelt, kan institusjonen ikke kreve overtrekksrente av kontohaveren før kontohaveren har fått rimelig tid til å rette på forholdet.
+Etter at et beløp er belastet betalerens konto, eller, dersom betaleren ikke har konto, etter mottak av betalingsordren, skal institusjonen på måten fastsatt i § 15 tredje ledd uten ugrunnet opphold opplyse betaleren om
+  a) en referanse så betaleren kan identifisere hver betalingstransaksjon, og, når det er relevant, informasjon om betalingsmottakeren
+  b) beløpet for betalingstransaksjonen i den valuta det har blitt overført fra betalerens konto eller i valutaen anvendt i betalingsordren
+  c) eventuelle gebyrer for betalingstransaksjonen eller renten som betaleren skal betale, og, når det er relevant, med en spesifikasjon av enkeltelementene i gebyrene
+  d) når det er relevant, vekslingskursen betalerens institusjon har benyttet i betalingstransaksjonen og det overførte beløp etter valutaomregningen
+  e) valuteringsdatoen, jf. § 27 tredje ledd, eller datoen da betalingsordren ble mottatt.
+Etter at en betalingstransaksjon er gjennomført, skal betalingsmottakerens institusjon på måten fastsatt i § 15 tredje ledd uten ugrunnet opphold opplyse betalingsmottakeren om
+  a) en referanse så betalingsmottakeren kan identifisere betalingstransaksjonen, og, når det er relevant, informasjon om betaleren, samt eventuelle ytterligere opplysninger som fulgte transaksjonen
+  b) beløpet for betalingstransaksjonen i den valutaen betalingsmottakerens konto ble godskrevet
+  c) eventuelle gebyrer for betalingstransaksjonen eller renten som betalingsmottakeren skal betale, og, når det er relevant, med en spesifikasjon av enkeltelementene i gebyrene
+  d) når det er relevant, vekslingskursen benyttet av betalingsmottakerens institusjon og det mottatte beløp før valutaomregningen
+  e) valuteringsdatoen, jf. § 27 annet ledd tredje punktum.
+For småpengeinstrumenter kan det avtales at institusjonen bare skal opplyse om eller stille til rådighet en referanse som gjør det mulig for kunden å identifisere betalingstransaksjonen, det overførte beløp og gebyrene. Dersom det er tale om flere betalingstransaksjoner av samme art til samme betalingsmottaker, skal det bare opplyses om det samlede beløp og de samlede gebyrer. Det er ikke nødvendig å gi opplysninger som nevnt i første og annet punktum dersom småpengeinstrumentet brukes anonymt eller det ikke er teknisk mulig for institusjonen å gi opplysningene. Institusjonen må likevel gi kunden mulighet til å kontrollere instrumentets saldo.
+Rammeavtalen kan fastsette at opplysninger som nevnt i annet til fjerde ledd skal gis eller stilles til rådighet periodisk minst hver måned på en avtalt måte som gjør det mulig for kunden å lagre og reprodusere informasjonen uendret.
+Dersom kunden har fått uriktige opplysninger om disponibelt beløp på kontoen og i god tro har belastet kontoen for større beløp enn disponibelt, kan institusjonen ikke kreve overtrekksrente av kunden før kunden har fått rimelig tid til å rette på forholdet.
 
 § 31. Feilaktig godskriving av konto
 Hvis institusjonen ved en feil har godskrevet uriktig konto eller uriktig beløp, kan institusjonen rette feilen ved å belaste kontoen innen utløpet av tredje virkedag deretter. Det samme gjelder dersom en institusjon ved en feil har godskrevet en konto i annen institusjon for så vidt den har adgang til å rette feilen i forhold til denne institusjonen.
@@ -323,34 +358,31 @@ Oppdager institusjonen at en konto er feilaktig godskrevet eller belastet, skal 
 
 V Andres misbruk av konto og betalingsinstrument
 
-§ 34. Andres misbruk av konto m.v.
-Kontohaveren er ikke ansvarlig for andres urettmessige uttak eller annen belastning med mindre den som har foretatt disposisjonen, har legitimert seg i samsvar med reglene i kontoavtalen, og belastningen har vært mulig som følge av forsett eller grov uaktsomhet fra kontohaveren eller fra noen som etter kontoavtalen har rett til å belaste kontoen.
-Ansvaret etter første ledd er begrenset til disponibelt beløp på kontoen på belastningstidspunktet. Er misbruk skjedd ved bruk av elektroniske betalingsinstrumenter innenlands, kan ansvaret heller ikke overskride belastningsgrenser som gjelder for den eller de bruksmåter som er benyttet. Begrensningene i leddet her gjelder ikke dersom kontohaveren eller noen som etter kontoavtalen har rett til å belaste kontoen, har medvirket forsettlig til at vedkommende kunne legitimere seg.
-Kontohaveren svarer ikke for andres urettmessige bruk som finner sted etter at institusjonen har fått varsel om forhold som skaper særlig fare for misbruk, som f.eks. at et betalingsinstrument er kommet bort eller at kode eller annen sikkerhetsprosedyre kan ha blitt tilgjengelig for uvedkommende. Kontohaveren er likevel ansvarlig dersom kontohaveren eller noen som etter kontoavtalen har rett til å belaste kontoen, forsettlig har muliggjort bruken.
-Uten hensyn til reglene i denne paragrafen er kontohaveren i alle tilfelle ansvarlig for tap som skyldes at kontohaveren eller noen som etter kontoavtalen har rett til å belaste kontoen, har utvist eller medvirket til svik mot institusjonen.
-Ansvaret ved misbruk av betalingskort er regulert i § 35.
+§ 34. Plikter ved bruk av betalingsinstrument
+En kunde som har rett til å bruke et betalingsinstrument, skal bruke det i samsvar med vilkårene for utstedelse og bruk, og skal herunder ta alle rimelige forholdsregler for å beskytte de personlige sikkerhetsanordningene knyttet til betalingsinstrumentet så snart instrumentet er mottatt. I tillegg skal kunden uten ugrunnet opphold underrette institusjonen, eller den institusjonen har oppgitt, dersom kunden blir oppmerksom på tap, tyveri eller uberettiget tilegnelse av betalingsinstrumentet, eller på uautorisert bruk.
+Institusjonen som utsteder et betalingsinstrument, skal, uten at det har betydning for kundens plikter etter første ledd, sørge for at de personlige sikkerhetsanordningene knyttet til et betalingsinstrument ikke er tilgjengelige for andre enn den kunden som har rett til å bruke betalingsinstrumentet. I tillegg skal institusjonen sørge for at kunden til enhver tid kan foreta underretning som nevnt i første ledd annet punktum eller be om at eventuell sperring av betalingsinstrumentet oppheves, jf. § 24a fjerde ledd. Institusjonen skal også sørge for at kunden i 18 måneder fra underretning som nevnt i forrige punktum kan dokumentere å ha foretatt slik underretning, og skal dessuten hindre enhver bruk av et betalingsinstrument etter at underretning etter første ledd annet punktum er foretatt.
+Det kan avtales at første ledd annet punktum og annet ledd tredje punktum ikke skal gjelde for småpengeinstrumenter hvis det ikke er mulig å sperre instrumentet for bruk.
+Institusjonen skal ikke sende betalingsinstrument uoppfordret, bortsett fra til utskiftning av betalingsinstrument som tidligere er utlevert til kunden. Institusjonen har risikoen for sending av betalingsinstrument til kunden og personlige sikkerhetsanordninger knyttet til instrumentet.
 
-§ 35. Misbruk av betalingskort
-Kontohaveren svarer med inntil kr 800 for tap som skyldes andres urettmessige bruk av betalingskort når tilhørende personlig kode eller annen lignende sikkerhetsprosedyre er brukt.
-Kontohaveren svarer med inntil kr 8.000 for tap som skyldes andres urettmessige bruk av betalingskort dersom
-  a) kontohaveren eller noen betalingskortet er overlatt til, ved grov uaktsomhet har muliggjort misbruket, eller
-  b) misbruket er muliggjort fordi kontohaveren eller noen betalingskortet er overlatt til, har unnlatt å underrette institusjonen snarest mulig etter å ha fått kjennskap til at betalingskortet er kommet bort eller innen rimelig tid etter at dette burde vært oppdaget.
-Er misbruk av elektronisk betalingskort skjedd innenlands, kan ansvaret etter annet ledd ikke overskride de belastningsgrenser som gjelder for den eller de bruksmåter som er benyttet.
-Begrensningene i annet og tredje ledd gjelder ikke dersom kontohaveren eller noen kortet er overlatt til, forsettlig har muliggjort bruken av kortet. Begrensningene gjelder heller ikke for tap som er oppstått som følge av at kontohaveren eller noen kortet er overlatt til, har unnlatt å underrette institusjonen snarest mulig etter å ha fått kjennskap til irregulær bruk av kortet.
-§ 34 tredje og fjerde ledd gjelder tilsvarende for kontohaverens ansvar etter paragrafen her.
-Kongen kan i forskrift bestemme at reglene i paragrafen her skal gjelde helt eller delvis for andre typer betalingsinstrumenter.
-[usikker: LOV-2011-11-18-42, LOV-2018-06-15-37]
+§ 35. Misbruk av konto og betalingsinstrument
+Institusjonen er ansvarlig for tap som skyldes uautoriserte betalingstransaksjoner, med mindre noe annet følger av paragrafen her. En betalingstransaksjon er uautorisert dersom kunden ikke har gitt samtykke til transaksjonen, jf. § 24.
+Kunden svarer med inntil kr 1 200 for tap ved uautoriserte betalingstransaksjoner som skyldes bruk av et tapt eller stjålet betalingsinstrument dersom personlig sikkerhetsanordning er brukt, eller som skyldes uberettiget tilegnelse av et betalingsinstrument dersom kunden har mislyktes i å beskytte de personlige sikkerhetsanordningene og personlig sikkerhetsanordning er brukt.
+Kunden svarer for hele tapet ved uautoriserte betalingstransaksjoner dersom tapet skyldes at kunden ved grov uaktsomhet har unnlatt å oppfylle en eller flere av sine forpliktelser etter § 34 første ledd. Dersom betalingstransaksjonen har skjedd ved bruk av et elektronisk betalingsinstrument, svarer kunden likevel bare med inntil kr 12 000. Dersom tapet skyldes at kunden forsettlig har unnlatt å oppfylle forpliktelsene etter § 34 første ledd, skal kunden bære hele tapet. Det samme gjelder dersom tapet skyldes at kunden har opptrådt svikaktig.
+Kunden svarer ikke for tap som skyldes bruk av tapt, stjålet eller uberettiget tilegnet betalingsinstrument etter at kunden har underrettet institusjonen i samsvar med § 34 første ledd annet punktum, med mindre kunden har opptrådt svikaktig. Kunden svarer heller ikke for tap som nevnt i første punktum hvis institusjonen ikke har sørget for at kunden kan foreta slik underretning, jf. § 34 annet ledd annet punktum.
+Dersom kunden nekter for å ha autorisert en betalingstransaksjon, jf. § 24 annet ledd, skal bruken av et betalingsinstrument ikke i seg selv anses som tilstrekkelig bevis for at kunden har samtykket til transaksjonen, eller for at kunden har opptrådt svikaktig eller forsettlig eller grovt uaktsomt unnlatt å oppfylle en eller flere av sine forpliktelser etter § 34 første ledd. Det påhviler institusjonen å bevise at transaksjonen er autentisert, korrekt registrert og bokført og ikke rammet av teknisk svikt eller annen feil.
+Det kan avtales at bestemmelsene i første til tredje ledd samt femte ledd ikke skal gjelde for småpengeinstrumenter som anvendes anonymt, eller dersom institusjonen av andre grunner knyttet til betalingsinstrumentets karakter ikke vil kunne bevise at en betalingstransaksjon ble autorisert. Det kan avtales at fjerde ledd ikke skal gjelde for småpengeinstrumenter som ikke kan sperres for bruk. For elektroniske penger som definert i finansforetaksloven § 2-4 annet ledd gjelder likevel første til fjerde ledd med mindre institusjonen ikke kan sperre kontoen eller betalingsinstrumentet.
 
-§ 36. Lemping av kontohaverens ansvar
-Ansvaret etter §§ 34 og 35 kan lempes dersom måten kontoen kan disponeres på ikke er betryggende, eller dersom betalings- eller kontokortsystemet ikke oppfyller forsvarlige standarder for identifikasjons-, kontroll- og varslingsrutiner, og den urettmessige belastning eller misbruket har sammenheng med dette. Det kan også tas hensyn til manglende aktsomhet eller andre forhold på institusjonens side som har medvirket til at den urettmessige belastningen eller misbruket kunne skje.
-Kontohaverens ansvar kan også nedsettes dersom en leverandør av varer eller tjenester som har mottatt betalingen, forsto eller burde forstå at bruken av betalingsinstrumentet var urettmessig.
+§ 36. Lemping av kundens ansvar
+Kundens ansvar etter § 35 kan lempes dersom måten kontoen kan disponeres på ikke er betryggende, eller dersom betalings- eller kontokortsystemet ikke oppfyller forsvarlige standarder for identifikasjons-, kontroll- og varslingsrutiner, og den uautoriserte betalingstransaksjonen har sammenheng med dette. Det kan også tas hensyn til arten av de personlige sikkerhetsanordningene knyttet til betalingsinstrumentet som ble benyttet ved den uautoriserte transaksjonen, og omstendighetene knyttet til hvordan instrumentet ble tapt, stjålet eller uberettiget tilegnet, samt til manglende aktsomhet eller andre forhold på institusjonens side som har medvirket til at den uautoriserte transaksjonen kunne skje. Lemping kan ikke skje hvis tapet ved den uautoriserte betalingstransaksjonen skyldes at kunden har opptrådt svikaktig eller forsettlig unnlatt å oppfylle sine forpliktelser etter § 34 første ledd.
+Kundens ansvar kan også nedsettes dersom en leverandør av varer eller tjenester som har mottatt betalingen, forsto eller burde forstå at bruken av betalingsinstrumentet var urettmessig. Første ledd tredje punktum gjelder tilsvarende.
 
 § 37. Reklamasjon. Tilbakeføring
-I den utstrekning kontohaveren ut fra reglene i § 34 eller § 35 bestrider å ha ansvar for en belastning, skal institusjonen tilbakeføre beløpet og erstatte rentetap fra belastningstidspunktet, forutsatt at kontohaveren setter frem krav om tilbakeføring uten ugrunnet opphold etter at denne ble eller burde ha blitt kjent med forholdet. Plikten til tilbakeføring etter første punktum gjelder ikke for egenandel etter § 35 første ledd.
+I den utstrekning kunden ut fra reglene i § 35 bestrider å ha ansvar for en uautorisert betalingstransaksjon, skal institusjonen tilbakeføre beløpet og erstatte rentetap fra belastningstidspunktet, forutsatt at kunden setter frem krav om tilbakeføring uten ugrunnet opphold etter at denne ble eller burde ha blitt kjent med forholdet, og senest 13 måneder etter belastningstidspunktet. Fristen på 13 måneder gjelder ikke der institusjonen ikke har gitt kunden de opplysninger om betalingstransaksjonen som kreves etter loven her. Plikten til tilbakeføring etter første punktum gjelder ikke for egenandel etter § 35 annet ledd.
 Første ledd gjelder ikke dersom
-  a) kontohaveren skriftlig har erkjent ansvar for belastningen, eller
+  a) kunden skriftlig har erkjent ansvar for betalingstransaksjonen, eller
   b) institusjonen innen fire uker fra mottakelse av skriftlig innsigelse fra kunden har anlagt søksmål eller brakt saken inn for en utenrettslig tvisteløsningsordning godkjent i medhold av lov.
 Blir saken avvist av en nemnd eller en domstol, løper en ny frist på fire uker, fra den dagen institusjonen ble kjent med avvisningen.
+Institusjonen kan kreve at en tredjeperson tilbakebetaler betalingsmidler som vedkommende urettmessig har mottatt som følge av en uautorisert betalingstransaksjon. Tilbakebetalt beløp som overstiger institusjonens tap, skal benyttes til å dekke kundens andel av tapet.
 
 VI Forholdet mellom betaler og mottaker ved betalingsoverføringer
 
@@ -362,30 +394,39 @@ En forbruker har alltid rett til å foreta oppgjør med tvungne betalingsmidler 
 § 39. Tid og sted for betaling
 Dersom betaleren har rett til å foreta oppgjør ved overføring til mottakerens konto, anses betalingen for å være skjedd når beløpet er godskrevet mottakerens institusjon. Ved overføring innen samme institusjon anses betaling for å være skjedd når beløpet er godskrevet mottakerens konto. Når oppgjør skal skje ved utbetaling i kontanter, anses betalingen for å ha skjedd når beløpet er stilt til mottakerens disposisjon gjennom bank på mottakerens sted og melding om dette er kommet frem til mottakeren.
 Dersom ikke annet er avtalt, anses dessuten en fastsatt betalingsfrist for å være avbrutt
-  a) ved betaling fra forbruker når betalerens oppdrag er mottatt av en finansinstitusjon
+  a) ved betaling fra forbruker når betalerens betalingsordre er mottatt av en finansinstitusjon
   b) når mottakeren mottar og aksepterer sjekk eller annet betalingsmiddel.
-Dersom et mottatt betalingsoppdrag ikke skal utføres straks, regnes avbruddet av betalingsfristen fra den avtalte betalingsdagen.
-Betalingsfristen avbrytes ikke dersom betalingsoppdraget ikke blir gjennomført og dette skyldes betalerens eget forhold. Institusjonen skal i så fall varsle betaleren om dette uten ugrunnet opphold, med mindre annet er bestemt i eller i medhold av lov.
+Dersom en mottatt betalingsordre ikke skal utføres straks, regnes avbruddet av betalingsfristen fra den avtalte betalingsdagen.
+Betalingsfristen avbrytes ikke dersom betalingstransaksjonen ikke blir gjennomført og dette skyldes betalerens eget forhold. Institusjonen skal i så fall varsle betaleren om dette i samsvar med § 26 b.
 
 VII Forsinkelse av betalingsoverføringer
 
-§ 40. Ansvar for betalingsmidler
-Den institusjonen som har påtatt seg betalingsoppdraget, er ansvarlig overfor betaleren for det beløp som skal overføres fra betalingsmidlene er stilt til disposisjon og inntil betalingen anses å være skjedd etter § 39.
+§ 40. Ansvar for betalingstransaksjoner som ikke gjennomføres korrekt
+Ved betalingstransaksjoner som er iverksatt av betaleren, er betalerens institusjon ansvarlig overfor betaleren for korrekt gjennomføring av betalingstransaksjonen, med mindre institusjonen kan bevise at mottakerens institusjon har mottatt beløpet for transaksjonen innen utløpet av overføringstiden, jf. § 26 c første ledd. Er institusjonen ansvarlig etter første punktum, skal den uten ugrunnet opphold overføre beløpet for betalingstransaksjonen til betaleren og eventuelt gjenopprette tilstanden på betalerens konto slik den ville vært om den mangelfullt gjennomførte betalingstransaksjonen ikke hadde funnet sted. Etter at betalingsmottakerens institusjon har mottatt beløpet, er denne institusjonen ansvarlig overfor mottakeren for korrekt gjennomføring av transaksjonen, og skal i tilfelle umiddelbart sørge for at beløpet for transaksjonen gjøres disponibelt for betalingsmottakeren, eventuelt godskrives dennes konto.
+Ved betalingstransaksjoner som er iverksatt av eller via betalingsmottakeren, er mottakerens institusjon overfor mottakeren ansvarlig for korrekt oversending av betalingsordren til betalerens institusjon, jf. § 26 c annet ledd, og skal i tilfelle umiddelbart oversende betalingsordren til betalerens institusjon på nytt. Betalingsmottakerens institusjon er også ansvarlig overfor betalingsmottakeren for oppfyllelse av sine forpliktelser etter § 27 annet ledd, og skal sørge for at beløpet for betalingstransaksjonen gjøres disponibelt for betalingsmottakeren umiddelbart etter at det er godskrevet institusjonens konto. Dersom betalingsmottakerens institusjon ikke er ansvarlig etter første og annet punktum, er betalerens institusjon ansvarlig overfor betaleren og skal i så fall overføre beløpet for betalingstransaksjonen til denne uten ugrunnet opphold og gjenopprette tilstanden på betalerens konto til slik den ville vært om den mangelfullt gjennomførte betalingstransaksjonen ikke hadde funnet sted.
+Ansvar etter første og annet ledd omfatter i tillegg til det overførte beløp gebyrer og renter som må betales, og rentetap som skyldes at en betalingstransaksjon ikke er blitt korrekt gjennomført.
+§ 37 første ledd om reklamasjon fra kunden gjelder tilsvarende.
+Ved betalingstransaksjoner som er iverksatt av betaleren, skal betalerens institusjon på forespørsel umiddelbart forsøke å spore betalingstransaksjonen og melde fra til betaleren om utfallet. Ved betalingstransaksjoner som er iverksatt av eller via betalingsmottakeren, skal mottakerens institusjon på forespørsel umiddelbart forsøke å spore betalingstransaksjonen og melde fra til mottakeren om utfallet.
+Dersom kunden hevder at en betalingstransaksjon ikke er korrekt gjennomført, påhviler det institusjonen å bevise at transaksjonen er korrekt registrert og bokført og ikke rammet av teknisk svikt eller andre feil.
 
-§ 41. Rentetap
-De institusjonene som forestår betalingsoverføringen, er ansvarlige for rentetap som betaleren eller mottakeren har lidt som følge av at betalingsoverføringen forsinkes.
-Skal beløpet godskrives mottakerens konto, får reglene i § 27 første ledd annet punktum om renteberegning tilsvarende anvendelse. Dersom rentetapet overstiger de renter som er gitt i medhold av § 27 første ledd annet punktum, kan mottakeren kreve mertapet erstattet.
-En institusjon som har erstattet rentetap, kan kreve tapet dekket av den institusjonen som har forårsaket forsinkelsen.
-Dersom mottakeren krever forsinkelsesrente eller annen erstatning av betaleren på grunn av forsinket betaling, skal det i kravet gjøres fradrag for renter som mottakeren har mottatt fra institusjonen.
-
-§ 42. Annet tap
-De institusjonene som forestår betalingsoverføringen, er ansvarlige for annet direkte tap, herunder kurstap, inkassogebyrer o.l., som betaleren eller mottakeren er påført som følge av forsinket betalingsoverføring. Dette gjelder likevel ikke dersom institusjonen godtgjør at forsinkelsen skyldes en hindring utenfor dens kontroll som den ikke med rimelighet kunne ventes å ha tatt i betraktning på avtaletiden eller unngå eller overvinne følgene av. Ansvarsfriheten etter foregående punktum gjelder så lenge hindringen varer.
-Har institusjonen gitt en medhjelper i oppdrag å medvirke til gjennomføringen av et betalingsoppdrag og feilen eller forsinkelsen skyldes medhjelperen, blir institusjonen fri for ansvar bare om også medhjelperen vil være fritatt etter reglene i første ledd.
-For indirekte tap som betaleren eller mottakeren har lidt, er institusjonen ansvarlig dersom tapet er voldt ved grov uaktsomhet eller forsett fra institusjonens side.
+§ 41. Annet tap
+De institusjonene som forestår betalingstransaksjonen, er i samsvar med ansvarsfordelingen fastsatt i § 40, ansvarlige for annet direkte tap, herunder kurstap, inkassogebyrer o.l., som betaleren eller mottakeren er påført som følge av at en betalingstransaksjon ikke er blitt korrekt gjennomført.
+For indirekte tap som betaleren eller mottakeren har lidt, er institusjonen ansvarlig dersom tapet er voldt ved grov uaktsomhet eller forsett fra institusjonens side. Ved betalingstransaksjoner til og fra utlandet gjelder første punktum bare dersom tapet er voldt ved grov uaktsomhet eller forsett fra institusjonen selv.
 Dersom institusjonen særskilt har påtatt seg ubetinget ansvar for at betaling skal være kommet fram til mottakeren innen en bestemt frist, kan kunden uten hensyn til reglene i paragrafen her kreve tapet erstattet av institusjonen.
 
-§ 43. Lemping av institusjonens ansvar
-Dersom betaleren eller mottakeren har medvirket til at betalingsoverføringen forsinkes, kan institusjonens ansvar etter §§ 40 til 42 lempes.
+§ 42. Omstendigheter utenfor kontroll. Regress
+Institusjonen kan ikke gjøres ansvarlig etter §§ 40 og 41 for tap som skyldes usedvanlige omstendigheter utenfor institusjonens kontroll som institusjonen ikke kunne forutse eller unngå følgene av, selv med enhver anstrengelse for å unngå dem, eller som skyldes plikter pålagt institusjonen etter annen lov eller i medhold av lov.
+En institusjon som har erstattet tap etter §§ 40 eller 41 som skyldes forhold hos en annen institusjon eller mellomledd, kan kreve tilbakeføring hos denne.
+
+§ 43. Feil unik identifikasjonskode mv.
+En betalingsordre som er gjennomført i samsvar med den unike identifikasjonskoden, skal anses som korrekt gjennomført når det gjelder betalingsmottakeren den unike identifikasjonskoden utpeker.
+Institusjonen kan ikke gjøres ansvarlig etter §§ 40 til 41 dersom den unike identifikasjonskoden kunden har oppgitt, ikke er korrekt. Dersom kunden i tillegg til identifikasjonskoden har oppgitt ytterligere informasjon, skal institusjonen likevel bare være ansvarlig for gjennomføring av betalingsordren i samsvar med den unike identifikasjonskoden kunden har oppgitt.
+Selv om institusjonen ikke kan gjøres ansvarlig for at betalingstransaksjonen ikke gjennomføres korrekt, skal institusjonen likevel treffe rimelige tiltak for å få beløpet tilbakeført. Det kan kreves gebyr for dette hvis det er avtalt i rammeavtalen. § 37 fjerde ledd første punktum gjelder tilsvarende overfor en tredjeperson som urettmessig har mottatt betalingsmidler som følge av at kunden har oppgitt uriktig informasjon i betalingsordren.
+
+§ 43 a. Erstatningsansvar for manglende sikkerhet i nettbaserte betalingstjenester
+Har kunden ved bruk av personlig kode eller annen lignende sikkerhetsanordning knyttet til en nettbasert betalingstjeneste gitt en betalingsordre som ved en feil har fått et annet innhold enn tilsiktet, kan kunden kreve at institusjonen erstatter tap som følge av at betalingsordren blir gjennomført dersom institusjonens nettbaserte betalingstjeneste ikke gir den sikkerhet mot slik feilbruk som en kunde eller allmennheten med rimelighet kunne vente.
+Institusjonen er ikke ansvarlig etter første ledd for tap som skyldes at kunden da betalingsordren ble gitt, bevisst har oversett en særskilt varslingsordning etablert for å hindre slik feilbruk. Det samme gjelder tap som skyldes forsettlig eller grovt uaktsom feilbruk fra kundens side.
+Ved avgjørelsen av om tapet skyldes grov uaktsomhet fra kundens side, skal det blant annet legges vekt på om slike krav til forsiktighet og egenkontroll som med rimelighet kan stilles til brukere av nettbaserte betalingstjenester er blitt klart tilsidesatt, og i hvilken utstrekning den nettbaserte betalingstjenesten gir slik sikkerhet mot feilbruk som en kunde eller allmennheten med rimelighet kunne vente.
 
 Kapittel 3. Kredittavtaler mv.
 
@@ -746,25 +787,26 @@ Kunden kan kreve erstatning av meglerforetaket for tap som følge av feil eller 
 
 II Megling av lån
 
-§ 81. Opplysningsplikt om låneforholdet
-Før en avtale om lån inngås, skal meglerforetaket, så langt bestemmelsene passer, skriftlig gi en långiver som er forbruker, opplysninger som bestemt i § 15 og en låntaker som er forbruker, opplysninger som bestemt i § 46.
-Overfor en låntaker som vil bli belastet med eventuell garantiprovisjon, skal meglerforetaket også oppgi den effektive renten inklusive garantikostnader som vil påløpe.
+§ 81. Opplysningsplikt om kredittforholdet
+Meglerforetaket skal i reklame og skriftlig kommunikasjon med kunden forsikre seg om at kunden er kjent med omfanget av foretakets kompetanse, herunder at foretaket opptrer som megler, der oppdraget helt eller delvis er knyttet til avtaler om kreditt, jf. § 75 første ledd bokstav b.
+Før en avtale om kreditt inngås, skal meglerforetaket, så langt bestemmelsene passer, skriftlig gi en kredittgiver som er forbruker, opplysninger som bestemt i § 15 og en kredittkunde som er forbruker, opplysninger som bestemt i § 46 a.
+Overfor en kredittkunde som vil bli belastet med eventuell garantiprovisjon, skal meglerforetaket også oppgi den effektive renten inklusive garantikostnader som vil påløpe.
 
 § 82. Avtalen
-En avtale om lån skal meglerforetaket opprette skriftlig. Avtalen skal inneholde partenes navn og adresser.
-Reglene i § 48 første ledd annet punktum og annet ledd gjelder tilsvarende.
+En avtale om kreditt skal meglerforetaket opprette skriftlig. Avtalen skal inneholde partenes navn og adresser.
+Reglene i § 48 annet og tredje ledd gjelder tilsvarende.
 Avtalen skal utleveres til begge parter eller på annen måte gjøres tilgjengelig for dem.
 
-§ 83. Særregler når låntakeren eller långiveren er finansinstitusjon eller lignende institusjon
+§ 83. Særregler når kredittkunden eller kredittgiveren er finansinstitusjon eller lignende institusjon
 Innenfor rammen av meglerforetakets oppdrag skal foretaket sørge for at institusjonens plikter overfor den annen part blir oppfylt. Hvis pliktene misligholdes, kan den annen part gjøre eventuelle sanksjoner gjeldende mot vedkommende institusjon uten hensyn til om det må anses for å falle inn under meglerforetakets oppdrag for vedkommende institusjon å sørge for oppfyllelse av pliktene.
 Dersom den annen part vil bli belastet med eventuelle garantikostnader, skal institusjonen før avtale inngås, også oppgi rente som inkluderer slike kostnader.
-Når låntakeren eller långiveren er en finansinstitusjon eller en lignende institusjon, gjelder ikke §§ 81 og 82.
+Når kredittkunden eller kredittgiveren er en finansinstitusjon eller en lignende institusjon, gjelder ikke §§ 81 og 82.
 
-§ 84. Garanti m.v. knyttet til låneforholdet
-Dersom det til låneforholdet knyttes kausjon, garanti e.l., skal meglerforetaket før avtalene inngås gi partene i låneforholdet skriftlige opplysninger om dette.
-Meglerforetaket skal i nødvendig utstrekning legge forholdene til rette for at långiveren før avtalene inngås, kan vurdere garantiens dekningsområde. Herunder skal meglerforetaket særskilt opplyse om det er vesentlige begrensninger i dekningen i forhold til det som långiveren med rimelighet kan vente er dekket under garantien.
-Dersom en forbruker stiller kausjon i låneforholdet og långiveren ikke er en finansinstitusjon eller en lignende institusjon, skal meglerforetaket sørge for at pliktene etter § 59 blir oppfylt.
-Meglerforetaket skal sørge for at avtale om garanti for lån opprettes skriftlig og har et slikt innhold som loven krever. Garantiavtalen skal være tilgjengelig for partene i låneforholdet.
+§ 84. Garanti m.v. knyttet til kredittforholdet
+Dersom det til kredittforholdet knyttes kausjon, garanti e.l., skal meglerforetaket før avtalene inngås gi partene i kredittforholdet skriftlige opplysninger om dette.
+Meglerforetaket skal i nødvendig utstrekning legge forholdene til rette for at kredittgiveren før avtalene inngås, kan vurdere garantiens dekningsområde. Herunder skal meglerforetaket særskilt opplyse om det er vesentlige begrensninger i dekningen i forhold til det som kredittgiveren med rimelighet kan vente er dekket under garantien.
+Dersom en forbruker stiller kausjon i kredittforholdet, og kredittgiveren ikke er en finansinstitusjon eller en lignende institusjon, skal meglerforetaket sørge for at pliktene etter § 59 blir oppfylt.
+Meglerforetaket skal sørge for at avtale om garanti for kreditt opprettes skriftlig og har et slikt innhold som loven krever. Garantiavtalen skal være tilgjengelig for partene i kredittforholdet.
 
 Kapittel 6 Agent- og rådgivningsoppdrag
 
@@ -773,16 +815,16 @@ I Alminnelige regler
 § 85. Virkeområde
 Bestemmelsene i §§ 86 til 88 gjelder for finansagenters oppdrag når oppdraget helt eller delvis er knyttet til
   a) avtaler om innskudd, jf. §§ 9 og 10
-  b) avtaler om lån, jf. § 44
-  c) avtaler om kausjon, jf. § 57.
-Bestemmelsene i §§ 89 og 90 gjelder for finansrådgiveres oppdrag når oppdraget helt eller delvis er knyttet til avtaler som nevnt i første ledd.
-Bestemmelsene gjelder tilsvarende når en annen institusjon som nevnt i § 1 første ledd, opptrer som agent for slik institusjon eller som uavhengig rådgiver.
+  b) avtaler om kreditt, jf. § 44
+  c) avtaler om kausjon, jf. § 57
+Bestemmelsene i §§ 89, 89 a og 90 gjelder for finansrådgiveres oppdrag når oppdraget helt eller delvis er knyttet til avtaler som nevnt i første ledd.
+Bestemmelsene gjelder tilsvarende når en annen institusjon som nevnt i § 1 første ledd opptrer som agent for slik institusjon eller som uavhengig rådgiver.
 Kongen kan gi forskrift med bestemmelser om gjennomføring, utfylling og avgrensning av reglene i dette kapitlet.
 
 II Finansagenter
 
 § 86. Opplysningsplikt
-Før agenten påtar seg et oppdrag, skal agenten forsikre seg om at kunden kjenner til hvilke institusjoner representasjonsforholdet omfatter.
+Agenten skal i reklame og skriftlig kommunikasjon med kunden forsikre seg om at kunden er kjent med omfanget av agentens kompetanse, herunder særlig hvilke institusjoner representasjonsforholdet omfatter.
 
 § 87. Institusjonens plikter
 Agenten skal innenfor rammen av det oppdrag institusjonen har gitt, se til at institusjonens plikter overfor kunden blir oppfylt.
@@ -797,15 +839,18 @@ III Finansrådgivere
 Rådgiveren plikter innenfor lovens ramme og etter beste evne å ivareta klientens interesser uten tanke på utenforliggende hensyn.
 Rådgiveren må ikke påta seg et oppdrag dersom rådgiverens personlige eller økonomiske interesse kan komme i konflikt med klientens interesse eller på annen måtte ha innflytelse på dennes stilling som rådgiver.
 
+§ 89 a. Opplysningsplikt
+Før rådgiveren påtar seg et oppdrag, og i reklame og skriftlig kommunikasjon med kunden, skal rådgiveren forsikre seg om at kunden kjenner til omfanget av rådgiverens kompetanse, herunder at rådgiveren opptrer som rådgiver, der oppdraget helt eller delvis er knyttet til avtaler om kreditt, jf. § 85 annet ledd, jf. første ledd bokstav b.
+
 § 90. Rådgiverens vederlagskrav
-Rådgiveren kan ikke kreve vederlag fra andre enn den klienten som har gitt oppdraget.
+Rådgiveren kan ikke kreve vederlag fra andre enn den klienten som har gitt oppdraget. Dersom klienten er forbruker, er vederlagskravet betinget av at vederlag er avtalt skriftlig mellom rådgiveren og klienten.
+Dersom klienten er forbruker og rådgiverens oppdrag helt eller delvis er knyttet til avtaler om kreditt, jf. § 85 annet ledd og første ledd bokstav b, skal rådgiveren opplyse kredittgiveren om vederlag som nevnt i denne bestemmelsens første ledd.
 
 Kapittel 7 Straff
 
 § 91. Straff
-(1) Den som overtrer § 14 eller § 55 annet ledd, straffes med bøter eller under særlig skjerpende omstendigheter med fengsel inntil tre måneder. På samme måte straffes den som unnlater å gi opplysninger som nevnt i §§ 15, 46, 59, 81 og 86, eller i bestemmelser gitt i medhold av disse paragrafene.
-Den som uaktsomt overtrer bestemmelser som nevnt i første ledd, straffes med bøter.
-[usikker: LOV-2015-06-19-65]
+Den som overtrer § 14, § 55 annet ledd eller § 46, straffes med bøter eller under særlig skjerpende omstendigheter med fengsel inntil tre måneder. På samme måte straffes den som unnlater å gi opplysninger som nevnt i §§ 15, 46 a, 59, 81 og 86, eller i bestemmelser gitt i medhold av disse paragrafene.
+Den som uaktsomt overtrer bestemmelser nevnt i første ledd, straffes med bøter.
 
 Kapittel 8 Ikrafttredelse. Overgangsbestemmelser. Endringer i andre lover
 

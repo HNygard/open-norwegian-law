@@ -8,8 +8,10 @@ Endringslover: LOV-2015-06-19-65, LOV-2016-06-17-29, LOV-2016-12-16-90, LOV-2016
 
 Lov om forvaltning av alternative investeringsfond
 
-IKKE FULLSTENDIG: 7 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 9 endringer er ikke satt inn:
   LOV-2021-06-18-101: Nåværende § 9-5 blir § 9-8. Ny § 9-5 til § 9-7 skal lyde: (not understood)
+  LOV-2022-06-22-79: § 9-6 første ledd bokstav e og ny bokstav f) skal lyde: (no § 9-6)
+  LOV-2022-06-22-79: § 9-6 første ledd bokstav e og ny bokstav f) skal lyde: (no § 9-6)
   LOV-2024-06-21-40: § 7-1 første ledd annet punktum bokstav b skal lyde: (§ 7-1 ledd 1 punktum 2 has no bokstav b)
   LOV-2024-06-25-60: § 9-5 første ledd skal lyde: (an earlier change of § 9-5 was left out)
   LOV-2024-06-25-60: § 9-6 første ledd bokstav f og ny bokstav g skal lyde: (no § 9-6)
@@ -215,7 +217,6 @@ Departementet kan i forskrift gi nærmere regler om finansiell giring.
 Forvalteren skal for hvert alternativt investeringsfond den forvalter, bortsett fra for lukkede fond som ikke kan benytte seg av finansiell giring, ha et hensiktsmessig system for likviditetsstyring og retningslinjer for å overvåke likviditetsrisikoen for fondet og for å sikre at likviditetsprofilen til fondets investeringer svarer til fondets forpliktelser. Forvalteren skal regelmessig, både i normale og ekstraordinære situasjoner, foreta stresstester som gjør det mulig for forvalteren å vurdere og å overvåke fondenes likviditetsrisiko.
 Forvalteren skal for hvert alternativt investeringsfond den forvalter, sørge for at investeringsstrategien, likviditetsprofilen og innløsningsadgangen stemmer overens.
 Departementet kan i forskrift gi nærmere regler om likviditetsstyring.
-Overskriften i kapittel 6 skal lyde:
 
 § 3-10. Verdivurdering
 Forvalteren skal ha retningslinjer for korrekt og uavhengig verdivurdering av eiendeler tilhørende fond under forvaltning.
@@ -338,7 +339,7 @@ Ved tap som nevnt i første ledd skal depotmottakeren uten ugrunnet opphold over
 Depotmottakeren er ansvarlig overfor det alternative investeringsfondet og dets investorer for ethvert annet tap disse måtte lide som følge av at depotmottakeren uaktsomt eller forsettlig har misligholdt sine forpliktelser etter loven.
 Departementet kan i forskrift gi nærmere regler om depotmottakerens ansvar og depotmottakerens adgang til å fraskrive seg ansvar.
 
-Kapittel 6. Markedsføring til profesjonelle investorer
+Kapittel 6. Markedsføring mv.
 
 § 6-1. Markedsføring i Norge av alternativt investeringsfond etablert i EØS
 En forvalter med tillatelse etter § 2-2 skal gi melding til Finanstilsynet før forvalteren starter markedsføring av alternativt investeringsfond under forvaltning som er etablert i Norge eller annen EØS-stat til profesjonelle investorer i Norge. Meldingen skal inneholde følgende opplysninger:
@@ -350,9 +351,9 @@ Forvalter skal skriftlig informere Finanstilsynet om vesentlige endringer i oppl
 Dersom fondet som skal markedsføres, er et tilføringsfond, må også mottakerfondet og mottakerfondets forvalter være etablert i en EØS-stat.
 
 § 6-2. Markedsføring i andre EØS-stater av alternative investeringsfond etablert i EØS
-En forvalter med tillatelse etter § 2-2 skal gi melding til Finanstilsynet før forvalteren starter markedsføring av alternativt investeringsfond under forvaltning som er etablert i Norge eller annen EØS-stat til profesjonelle investorer i en annen EØS-stat enn Norge. Meldingen skal være på engelsk og inneholde opplysninger som nevnt i § 6-1 første ledd. I tillegg skal meldingen inneholde en angivelse av hvilken EØS-stat fondet skal markedsføres i og informasjon om hvordan fondet skal markedsføres.
-Finanstilsynet skal innen 20 virkedager etter at fullstendig melding er mottatt, videresende meldingen til tilsynsmyndighetene i de stater der fondet skal markedsføres. Finanstilsynet skal vedlegge en bekreftelse på at forvalteren har tillatelse til å forvalte fond med fondets investeringsstrategi. Meldingen skal bare videresendes dersom forvalterens virksomhet og forvaltning av fondet er i samsvar med loven. Finanstilsynet skal underrette forvalteren om at melding er videresendt. Forvalteren kan starte markedsføringen av fondet når slik underretning er mottatt. Dersom fondet er etablert i en annen EØS-stat, skal også fondets hjemstatsmyndighet underrettes om markedsføringstillatelsen.
-§ 6-1 tredje ledd første, annet og fjerde punktum og fjerde ledd gjelder tilsvarende. Dersom forvalterens virksomhet eller forvaltningen av fondet etter endringen er i samsvar med loven, skal Finanstilsynet uten ugrunnet opphold informere forvalterens vertsstat. Dersom endringen vil medføre at forvalterens virksomhet eller forvaltningen av fondet ikke vil være i samsvar med nasjonal lovgivning som gjennomfører Europaparlamentets og rådets direktiv 2011/61/EU, skal Finanstilsynet uten ugrunnet opphold informere forvalteren om at endringen ikke må iverksettes.
+En forvalter med tillatelse etter § 2-2 skal gi melding til Finanstilsynet før forvalteren starter markedsføring av alternativt investeringsfond under forvaltning som er etablert i Norge eller annen EØS-stat til profesjonelle investorer i en annen EØS-stat enn Norge. Meldingen skal være på engelsk og inneholde opplysninger som nevnt i § 6-1 første ledd. I tillegg skal meldingen inneholde en angivelse av hvilken EØS-stat fondet skal markedsføres i, og informasjon om hvordan fondet skal markedsføres. Meldingen skal også inneholde nødvendige opplysninger for å kunne kreve inn gebyrer, herunder fakturaadresse.
+Finanstilsynet skal innen 20 virkedager etter at fullstendig melding er mottatt, videresende meldingen til tilsynsmyndighetene i de stater der fondet skal markedsføres. Finanstilsynet skal vedlegge en bekreftelse på at forvalteren har tillatelse til å forvalte fond med fondets investeringsstrategi. Meldingen skal bare videresendes dersom forvalterens virksomhet og forvaltning av fondet er i samsvar med loven. Finanstilsynet skal underrette forvalteren om at melding er videresendt. Forvalteren kan starte markedsføringen av fondet når slik underretning er mottatt. Dersom fondet er etablert i en annen EØS-stat, skal også fondets hjemstatsmyndighet underrettes om markedsføringstillatelsen
+§ 6-1 tredje ledd første, annet og fjerde punktum og fjerde ledd gjelder tilsvarende. Dersom forvalterens virksomhet eller forvaltningen av fondet etter endringen er i samsvar med loven, skal Finanstilsynet innen én måned informere forvalterens vertsstat. Dersom endringen vil medføre at forvalterens virksomhet eller forvaltningen av fondet ikke vil være i samsvar med nasjonal lovgivning som gjennomfører Europaparlamentets og rådets direktiv 2011/61/EU, skal Finanstilsynet innen 15 virkedager informere forvalteren om at endringen ikke må iverksettes, samt informere tilsynsmyndigheten i vertsstaten. Dersom endringen likevel gjennomføres, skal Finanstilsynet iverksette nødvendige tiltak, herunder om nødvendig forby markedsføring av fondet, og uten ugrunnet opphold informere vertslandet om tiltakene.
 
 § 6-3. Markedsføring i Norge av alternative investeringsfond etablert i EØS som forvaltes av forvalter etablert i annen EØS-stat
 En forvalter etablert i annen EØS-stat kan markedsføre alternativt investeringsfond som er etablert i EØS og som forvalteren forvalter til profesjonelle investorer i Norge fra det tidspunkt tilsynsmyndighetene i forvalterens hjemstat har underrettet forvalteren om at melding om markedsføring er sendt til Finanstilsynet.
@@ -377,7 +378,35 @@ En forvalter etablert utenfor EØS som forvalter alternativt investeringsfond, k
 § 6-6. Forskriftshjemmel
 Departementet kan i forskrift gi nærmere regler om markedsføring av alternative investeringsfond.
 
-Kapittel 7. Markedsføring av alternative investeringsfond som ikke er nasjonale fond til ikke-profesjonelle investorer
+§ 6-6 a. Markedssondering
+En forvalter kan foreta markedssondering etter de regler som følger av denne paragraf og § 6-7, uten at fondet er meldt for markedsføring etter § 6-1 eller § 6-2. Forvalter kan benytte verdipapirforetak, tilknyttede agenter av verdipapirforetak, kredittinstitusjoner, forvaltningsselskaper eller andre forvaltere av alternative investeringsfond til å utføre markedssonderinger. Kravene til markedssondering gjelder tilsvarende for disse foretakene.
+Informasjon som benyttes ved markedssonderingen, skal ikke
+  a) være tilstrekkelig til at potensielle investorer kan forplikte seg til å investere i fondet,
+  b) utgjøre tegningsdokument eller lignende, heller ikke i form av utkast, eller
+  c) utgjøre stiftelsesdokument, prospekt eller tilbudsdokument til et alternativt investeringsfond som ikke er etablert.
+Utkast til prospekt og tilbudsdokument kan ikke være så fullstendig at investorer kan treffe en investeringsbeslutning. Utkast skal tydelig angi at dokumentasjonen ikke utgjør tilbud eller invitasjon til å tegne andeler, og at den er ufullstendig og kan endres.
+Forvalteren skal sørge for at investorer ikke erverver andeler i fondet i forbindelse med markedssonderinger. Investorer som er kontaktet i forbindelse med markedssondering, kan kun erverve andeler i fondet etter at fondet er meldt for markedsføring etter § 6-1 eller § 6-2.
+Enhver tegning fra investorer i fond som har vært gjenstand for markedssondering, eller i fond som er etablert som følge av markedssonderingen, skal inntil 18 måneder etter at markedssonderingen startet, regnes som resultat av markedsføring, og krever forutgående melding etter relevante bestemmelser i denne loven § 6-1 og § 6-2.
+Markedssonderingen skal dokumenteres på en slik måte at Finanstilsynet kan kontrollere at reglene om markedssondering er fulgt.
+Dersom et alternativt investeringsfond tidligere har vært markedsført i en annen EØS-stat etter § 6-2, kan en forvalter ikke utføre markedssondering for det samme fondet eller fond med lignende investeringsstrategier i den aktuelle staten før 36 måneder etter at melding om opphør av markedsføring ble sendt etter § 6-9 annet ledd.
+Forvaltere etablert i tredjeland kan ikke foreta markedssondering i Norge. Det kan heller ikke foretas markedssondering i Norge av et fond som enten er etablert eller planlegges etablert i et tredjeland, eller av norske tilføringsfond til slike fond.
+
+§ 6-7. Melding om markedssondering
+Forvalter skal sende Finanstilsynet melding om markedssondering innen to uker etter oppstart. Meldingen skal angi i hvilke medlemsstater og i hvilken periode markedssonderingen skal foregå. Meldingen skal inneholde en kortfattet beskrivelse av markedssonderingen, herunder investeringsstrategier eller ideer, og en eventuell liste over aktuelle alternative investeringsfond eller andelsklasser.
+Finanstilsynet skal uten ugrunnet opphold informere tilsynsmyndighetene i eventuelle andre EØS-stater der det skal foretas markedssonderinger. Forvalter skal på anmodning gi ytterligere opplysninger om markedssonderingen.
+
+§ 6-8. Opphør av markedsføring i Norge av alternative investeringsfond etablert i EØS som forvaltes av forvalter etablert i annen EØS-stat
+Ved opphør av markedsføring av et alternativt investeringsfond etablert i EØS som forvaltes av forvalter etablert i annen EØS-stat, skal det fremsettes individuelt tilbud om vederlagsfri innløsning eller gjenkjøp av andeler til alle investorer i Norge med kjent identitet, enten direkte eller gjennom tredjeparter. Dette gjelder ikke for alternative investeringsfond som ikke gir andelseierne innløsningsrett og europeiske langsiktige investeringsfond. Tilbudet må være fremsatt og offentlig tilgjengelig i minimum 30 virkedager. Informasjon om avvikling av markedsføringen må gjøres kjent på egnet måte, herunder ved bruk av elektronisk kommunikasjon.
+Direkte og indirekte tilbud om investering i fondet skal opphøre senest på tidspunktet for Finanstilsynets oversendelse av melding som nevnt i § 6-7 annet ledd. Avtaler med tredjeparter om distribusjon av fondsandeler skal være endret eller terminert senest på samme tidspunkt.
+Gjenværende investorer i fondet skal motta informasjon som nevnt i lovens kapittel 4 med forskrifter.
+
+§ 6-9. Melding om opphør av markedsføring av alternative investeringsfond i andre EØS-stater som forvaltes av forvalter etablert i Norge
+Opphør av markedsføring av alternative investeringsfond markedsført i andre EØS-stater skal meldes til Finanstilsynet. Meldingen skal inneholde informasjon som viser at krav tilsvarende det som følger av § 6-8 første og annet ledd, er oppfylt.
+Finanstilsynet skal innen 15 virkedager fra komplett melding etter første ledd er mottatt, oversende meldingen til vedkommende myndighet i de stater der markedsføringen skal opphøre. Finanstilsynet skal uten ugrunnet opphold informere forvalteren om at markedsføringen er avregistrert og at meldingen er videresendt.
+Direkte og indirekte tilbud om investering i fondet skal opphøre senest på tidspunktet for Finanstilsynets oversendelse av opphørsmelding etter annet ledd. Avtaler med tredjeparter om distribusjon av fondsandeler skal være endret eller terminert senest på samme tidspunkt.
+Forvalteren skal sørge for at eventuelle gjenværende investorer i fondet mottar informasjon som nevnt i artikkel 22 og 23 i Europaparlamentets og rådets direktiv 2011/61/EU.
+
+Kapittel 7. Markedsføring mv. av alternative investeringsfond som ikke er nasjonale fond til ikke-profesjonelle investorer
 
 § 7-1. Markedsføring av alternative investeringsfond som ikke er nasjonale fond til ikke-profesjonelle investorer
 En forvalter med tillatelse i Norge eller annen EØS-stat kan markedsføre alternativt investeringsfond som ikke er nasjonalt fond, jf. verdipapirfondloven § 1-2 første ledd nr. 5, som forvalteren forvalter til ikke-profesjonelle investorer i Norge etter tillatelse fra Finanstilsynet. Søknad om tillatelse skal inneholde følgende opplysninger:
@@ -394,6 +423,20 @@ Departementet kan i forskrift gi regler om klagebehandling, herunder at forvalte
 Departementet kan i forskrift gi nærmere regler om markedsføring av alternative investeringsfond til ikke-profesjonelle investorer i Norge, herunder fastsette unntak fra bestemmelser i loven her.
 [usikker: LOV-2024-06-21-40]
 
+§ 7-1 a. Markedssondering
+Med markedssondering menes i dette kapittelet aktivitet som definert i § 1-2 bokstav m, foretatt overfor ikke-profesjonelle investorer. Markedssonderinger kan bare foretas dersom AIF-et eller investeringsstrategien for et slikt er ment å skulle kunne markedsføres til ikke-profesjonelle investorer.
+En forvalter med tillatelse i Norge eller en annen EØS-stat kan drive markedssondering i Norge dersom vilkårene i denne bestemmelsen er oppfylt. Forvalter kan benytte verdipapirforetak, tilknyttede agenter av verdipapirforetak, kredittinstitusjoner, forvaltningsselskaper eller andre forvaltere av alternative investeringsfond til å utføre markedssonderinger på sine vegne. Kravene til markedssondering gjelder tilsvarende for disse foretakene.
+Forvalter skal sende Finanstilsynet melding om markedssondering innen to uker etter oppstart. Meldingen skal inneholde en kortfattet beskrivelse av markedssonderingen, herunder investeringsstrategier eller ideer, og en eventuell liste over aktuelle alternative investeringsfond eller andelsklasser.
+Informasjon som benyttes ved markedssonderingen, skal ikke
+  a) være tilstrekkelig til at potensielle investorer kan forplikte seg til å investere i fondet,
+  b) utgjøre tegningsdokument eller lignende, heller ikke i form av utkast, eller
+  c) utgjøre stiftelsesdokument, prospekt eller tilbudsdokument til et alternativt investeringsfond som ikke er etablert.
+Utkast til prospekt og tilbudsdokument kan ikke være så fullstendig at investorer kan treffe en investeringsbeslutning. Utkast skal tydelig angi at dokumentasjonen ikke utgjør tilbud eller invitasjon til å tegne andeler, og at den er ufullstendig og kan endres.
+Forvalteren skal sørge for at investorer ikke erverver andeler i fondet i forbindelse med markedssonderinger. Investorer som er kontaktet i forbindelse med markedssondering, kan kun erverve andeler i fondet etter at fondet er tillatt markedsført etter § 7-1.
+Enhver tegning fra investorer i fond som har vært gjenstand for markedssondering, eller i fond som er etablert som følge av markedssonderingen, skal inntil 18 måneder etter at markedssonderingen startet, regnes som resultat av markedsføring, og krever tillatelse etter § 7-1.
+Dersom et alternativt investeringsfond tidligere har vært markedsført i en annen EØS-stat etter § 7-1, kan en forvalter ikke utføre markedssondering for det samme fondet eller fond med lignende investeringsstrategier i den aktuelle staten før 36 måneder etter at melding om opphør av markedsføring ble sendt.
+Forvaltere etablert i tredjeland kan ikke foreta markedssondering i Norge. Det kan heller ikke foretas markedssondering av et fond som enten er etablert eller planlegges etablert i et tredjeland, eller av norske tilføringsfond til slike fond.
+
 § 7-2
 Ved markedsføring eller salg av alternative investeringsfond til ikke-profesjonell investor gjelder reglene i PRIIPs-loven med forskrifter.
 Departementet kan i forskrift gi nærmere regler om nøkkelinformasjon, herunder innhold, format og fremstilling.
@@ -402,10 +445,21 @@ Departementet kan i forskrift gi nærmere regler om nøkkelinformasjon, herunder
 Ved markedsføring av alternative investeringsfond til ikke-profesjonelle investorer skal krav til vurdering av egnethet som nevnt i verdipapirhandelloven § 10-15 første ledd med tilhørende forskrifter overholdes.
 
 § 7-4. Dokumentasjonsplikt
-Rådgivning og markedsføring knyttet til alternative investeringsfond til ikke-profesjonelle investorer skal dokumenteres. Dokumentasjonen skal minst være så grundig at Finanstilsynet kan kontrollere om reglene er fulgt. Slik dokumentasjon skal oppbevares i minst fem år.
+Rådgivning, markedsføring og markedssondering knyttet til alternative investeringsfond til ikke-profesjonelle investorer skal dokumenteres. Dokumentasjonen skal minst være så grundig at Finanstilsynet kan kontrollere om reglene er fulgt. Slik dokumentasjon skal oppbevares i minst fem år.
 
 § 7-5. Språk
 Opplysninger eller informasjon som skal gis til ikke-profesjonelle investorer etter denne loven eller i medhold av denne loven, skal gis på norsk, med mindre departementet i forskrift eller Finanstilsynet ved enkeltvedtak bestemmer noe annet.
+
+§ 7-6. Fasiliteter
+Ved markedsføring av alternative investeringsfond til ikke-profesjonelle investorer skal forvalter tilby fasiliteter som sikrer at det kan foretas tegninger, utbetalinger til andelseierne, innløsninger og eventuelt gjenkjøp av andeler i fondet i samsvar med fondsdokumentasjonen. Fasilitetene skal fungere som kontaktpunkt for Finanstilsynet.
+Forvalter skal sørge for at investorer gis informasjon om hvordan tegninger skal kunne foretas og hvordan innløsningskrav, og eventuelt krav om gjenkjøp av andeler, vil bli utbetalt. Forvalter skal videre sørge for at investorene får den informasjon som kreves i forvalterens hjemland og som følger av det å være investor i fondet. Pliktig informasjon etter kapittel 4 skal gjøres tilgjengelig for investorene, herunder ved kopier.
+Tjenester rettet mot investorer i Norge må ytes direkte fra hovedkontoret til forvalter, gjennom et representasjonskontor i Norge, gjennom en forvalter av alternative investeringsfond eller gjennom et verdipapirforetak med rett til å yte de aktuelle tjenestene i Norge. Dersom tjenestene tilbys av tredjeparter, skal dette følge av skriftlig avtale som spesifiserer hvilke tjenester som ikke utøves av fondet, og som sikrer at tredjeparten mottar all relevant informasjon og dokumenter.
+De tjenester som skal tilbys investorene etter denne bestemmelsen, skal tilbys på norsk og fremgå av et varig medium. Tjenesten kan tilbys elektronisk.
+
+§ 7-7. Opphør av markedsføring i Norge av alternative investeringsfond etablert i EØS som forvaltes av forvalter etablert i annen EØS-stat
+Ved opphør av markedsføring av et alternativt investeringsfond etablert i EØS som forvaltes av forvalter etablert i annen EØS-stat, skal det fremsettes individuelt tilbud om vederlagsfri innløsning eller gjenkjøp av andeler til alle investorer i Norge med kjent identitet, enten direkte eller gjennom tredjeparter. Dette gjelder ikke for alternative investeringsfond som ikke gir andelseierne innløsningsrett og europeiske langsiktige investeringsfond. Tilbudet må være fremsatt og offentlig tilgjengelig i minimum 30 virkedager. Informasjon om avvikling av markedsføringen må gjøres kjent på egnet måte, herunder ved bruk av elektronisk kommunikasjon.
+Opphør av markedsføring skal meldes til Finanstilsynet. Direkte og indirekte tilbud om investering i fondet skal opphøre senest på tidspunktet for slik meddelelse. Avtaler med tredjeparter om distribusjon av fondsandeler skal være endret eller terminert senest på samme tidspunkt.
+Gjenværende investorer i fondet skal motta informasjon som nevnt i lovens kapittel 4 med forskrifter.
 
 Kapittel 8. Grensekryssende forvaltning
 
@@ -416,7 +470,7 @@ Meldingen om etablering av filial skal i tillegg inneholde følgende opplysninge
   b) adresse i fondets hjemstat der dokumenter kan innhentes,
   c) navnet på og kontaktinformasjon til de personene som utgjør filialens ledelse.
 Finanstilsynet skal innen én måned etter at fullstendig melding som nevnt i første ledd, eller innen to måneder etter at fullstendig melding som nevnt i annet ledd, er mottatt, videresende meldingen til tilsynsmyndighetene i forvalterens vertsstat. Finanstilsynet skal vedlegge en bekreftelse på at forvalteren har tillatelse til å drive virksomhet i henhold til Europaparlamentets og rådets direktiv 2011/61/EU. Finanstilsynet skal umiddelbart underrette forvalteren om oversendelsen. Forvalteren kan starte utøvelsen av sin virksomhet fra det tidspunktet slik underretning er mottatt.
-Forvalteren skal skriftlig informere Finanstilsynet om endringer i opplysningene som nevnt i første og annet ledd minst én måned før gjennomføring av endringen, eller umiddelbart etter at en ikke planlagt endring har funnet sted. § 6-1 tredje ledd tredje og fjerde punktum gjelder tilsvarende. Dersom endringen ikke vil påvirke forvalterens overholdelse av lovens bestemmelser, skal Finanstilsynet uten ugrunnet opphold informere forvalterens vertsstat om endringen.
+Forvalteren skal skriftlig informere Finanstilsynet om endringer i opplysningene som nevnt i første og annet ledd minst én måned før gjennomføring av endringen, eller umiddelbart etter at en ikke planlagt endring har funnet sted. § 6-1 tredje ledd tredje og fjerde punktum gjelder tilsvarende. Dersom endringen ikke vil påvirke forvalterens overholdelse av lovens bestemmelser, skal Finanstilsynet uten ugrunnet opphold informere forvalterens vertsstat om endringen. Dersom endringen vil medføre at forvalterens virksomhet eller forvaltningen av fondet ikke vil være i samsvar med nasjonal lovgivning som gjennomfører Europaparlamentets og rådets direktiv 2011/61/EU, skal Finanstilsynet innen 15 virkedager informere forvalteren om at endringen ikke må iverksettes.
 
 § 8-2. Forvaltere etablert i annen EØS-stat
 Forvaltere etablert i annen EØS-stat med tillatelse til å forvalte alternative investeringsfond eller yte tjenester som nevnt i § 2-2 tredje og fjerde ledd, kan forvalte alternativt investeringsfond etablert i Norge eller yte tjenester som nevnt i § 2-2 tredje og fjerde ledd, fra det tidspunktet tilsynsmyndighetene i forvalterens hjemstat har underrettet forvalteren om at melding om virksomhet i Norge er sendt til Finanstilsynet.
@@ -476,7 +530,7 @@ Finanstilsynet kan til statistisk bruk pålegge en utenlandsk forvalter som driv
 Finanstilsynet kan kreve de opplysninger fra utenlandske forvaltere som anses nødvendige for å kontrollere at reglene som gjelder for virksomheten her i landet, overholdes.
 
 § 10-2. Pålegg om retting mv.
-Finanstilsynet kan gi en forvalter som driver virksomhet, herunder markedsføring, etter § 6-3, § 6-4, § 6-5, § 7-1 eller § 8-2, pålegg om retting, herunder opphør av virksomhet her i landet, dersom virksomheten drives i strid med lov eller forskrift.
+Finanstilsynet kan gi en forvalter som driver virksomhet, herunder markedsføring, etter § 6-3, § 6-4, § 6-5, § 6-8, § 7-1, § 7-7 eller § 8-2, pålegg om retting, herunder opphør av virksomhet her i landet, dersom virksomheten drives i strid med lov eller forskrift.
 Før det gis pålegg etter første ledd skal tilsynsmyndighetene i forvalterens hjemstat varsles og gis anledning til å treffe tiltak for å bringe det lovstridige forholdet til opphør.
 Hvis tiltak etter annet ledd ikke er tilstrekkelige til å bringe det lovstridige forholdet til opphør, kan Finanstilsynet treffe nødvendige tiltak, herunder for å hindre nye overtredelser. Før vedtak fattes skal Finanstilsynet varsle tilsynsmyndighetene i forvalterens hjemstat.
 Finanstilsynet kan treffe nødvendige tiltak for å sikre finansiell stabilitet, markedets integritet eller beskytte investorer i Norge, dersom regler i forvalters hjemstat ikke følges. Før tiltak treffes skal tilsynsmyndighetene i forvalterens hjemstat varsles og gis anledning til å treffe tiltak for å bringe det lovstridige forholdet til opphør.

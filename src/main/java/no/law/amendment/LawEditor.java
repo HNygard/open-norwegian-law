@@ -50,9 +50,11 @@ final class LawEditor {
     private static final Pattern MOVE_INSIDE = Pattern.compile("(?iu)\\b(?:blir|vert|flytt\\w+)\\b.*\\b(?:ledd|punktum|bokstav\\w*|nr|strekpunkt)\\b");
     private static final Pattern CHANGES_OTHER_LAWS = Pattern.compile("(?iu)^lov(?:\\s+(?:av\\s+)?\\d[\\w. ]*)?\\s+om\\s+(?:mellombelse?\\s+|midlertidige?\\s+)?endring");
     private final List<Unknown> unreadMoves;
+    private final List<Unknown> unread;
 
     private LawEditor(StructuredLaw law, List<Unknown> unread) {
         this.law = law;
+        this.unread = unread;
         this.unreadMoves = unread.stream().filter(u -> MOVE_INSIDE.matcher(u.instruction).find()).collect(Collectors.toList());
     }
 
@@ -112,6 +114,10 @@ final class LawEditor {
     /** "§ 5 annet ledd" is not the same place when an earlier change of § 5 is missing. */
     private boolean dependsOnLeftOutChange(Amendment amendment) {
         List<Place> steps = insideLaw(amendment.operation.place);
+        if (!steps.isEmpty() && steps.get(0).kind == Kind.PARAGRAF && unread.stream().anyMatch(u -> u.provisions.hasChapterOf(Provision.number(steps.get(0).value)))) {
+            failed.put(amendment, "a move of the chapter of § " + steps.get(0).value + " was not understood");
+            return true;
+        }
         if (steps.size() < 2 || steps.get(0).kind != Kind.PARAGRAF || kind(amendment) == Kind.OVERSKRIFT) {
             return false;
         }
@@ -296,11 +302,11 @@ final class LawEditor {
                     throw new CannotApply("ambiguous chapter number");
                 }
             }
-            Matcher prefix = Pattern.compile("(?iu)^kapittel\\s+\\d+\\.?\\s+").matcher(chapter.name);
+            Matcher prefix = Pattern.compile("(?iu)^kap(?:ittel|\\.)?\\s+(?:\\d+|[ivxlc]+)(?:\\s?[a-h])?(?:\\.\\s*|\\s+)").matcher(chapter.name);
             if (prefix.find() && NewTexts.chapterNumber(text) == null
-                    && outer.value.equals(NewTexts.chapterNumber(prefix.group()))) {
+                    && Provision.number(outer.value).equals(NewTexts.chapterNumber(prefix.group()))) {
                 text = prefix.group() + text;
-                if (!outer.value.equals(NewTexts.chapterNumber(text))) {
+                if (!Provision.number(outer.value).equals(NewTexts.chapterNumber(text))) {
                     throw new CannotApply("ambiguous chapter number");
                 }
             }

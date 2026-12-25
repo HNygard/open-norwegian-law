@@ -24,6 +24,9 @@ public class LawPage {
     private static final String PLACE = "(?:§§? ?\\d|[Kk]ap(?:ittel|\\.) ?(?:\\d|[IVXL]+\\b))";
     private static final Pattern NEXT_INSTRUCTION = Pattern.compile("(?:Nye? |Nytt |I |Nåværende |Noverande |Gjeldende |Någjeldende |Overskrift(?:en|a) til )?"
             + PLACE + ".{0,200}(?:\\bskal (?:lyde|lyda):?|\\b(?:oppheves|(?:blir|vert) oppheva)\\.?|\\b(?:blir|vert) (?:ny[et]* )?" + PLACE + "[^.]{0,40}\\.?)");
+    /** In a line that the page marks as an instruction. */
+    private static final Pattern CHANGES_SOMETHING = Pattern.compile("\\b(?:lyde|lyda|blir|vert|bli|endres|endrast|erstattes|fjernes|innsettes|tilføyes|innholdsfortegnelsens?)\\b"
+            + "|\\bopph[eæ]v|\\bfell bort\\b|\\b(?:gjøres|gjerast) (?:følgende|følgjande)\\b", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS);
     private static final String[] BUTTONS_AND_ANCHORS = {"share-paragraf", "break", "namedAnchor", "documentPart_scrollMargin"};
 
     private final String title;
@@ -182,6 +185,7 @@ public class LawPage {
 
     /** A § inside a quoted § is the next one, and the paragraph before it is its instruction. So is "§ 7 skal lyde:". */
     private static int endOfQuotedProvision(List<Object> children) {
+        boolean afterLedd = false;
         for (int i = 0; i < children.size(); i++) {
             if (is(children, i, Node.PROVISION)) {
                 while (i > 0 && is(children, i - 1, Node.PARAGRAPH)) {
@@ -189,11 +193,18 @@ public class LawPage {
                 }
                 return i;
             }
-            if (is(children, i, Node.PARAGRAPH) && NEXT_INSTRUCTION.matcher(((Node) children.get(i)).line()).matches()) {
+            if (is(children, i, Node.PARAGRAPH) && (NEXT_INSTRUCTION.matcher(((Node) children.get(i)).line()).matches()
+                    || afterLedd && isMarkedAsInstruction((Node) children.get(i)))) {
                 return i;
             }
+            afterLedd |= is(children, i, Node.LEDD) || is(children, i, Node.NUMBERED_LEDD);
         }
         return children.size();
+    }
+
+    /** Now and then a ledd has the class too. */
+    private static boolean isMarkedAsInstruction(Node paragraph) {
+        return paragraph.has("morTag_am") && paragraph.line().length() < 400 && CHANGES_SOMETHING.matcher(paragraph.line()).find();
     }
 
     private static boolean is(List<Object> children, int i, String kind) {

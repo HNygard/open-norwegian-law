@@ -8,7 +8,7 @@ Endringslover: LOV-1999-07-16-65, LOV-1999-07-16-67, LOV-2000-02-25-12, LOV-2001
 
 Lov om politiet (politiloven).
 
-IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 86 endringer er ikke satt inn:
   LOV-2002-06-28-54: § 17 b første ledd nr. 5 første punktum skal lyde: (a list in the middle of § 17b ledd 1 nr 5)
   LOV-2002-12-20-107: Nytt kapittel II a skal lyde: (not a place in a §)
   LOV-2003-07-04-74: § 14 første ledd nr. 1 nytt annet punktum skal lyde: (1 places, 5 texts)
@@ -30,6 +30,7 @@ IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
   LOV-2005-06-17-84: Lov om endringer i lov 25. juni 2004 nr. 53 om endringer i rettergangslovgivningen m.m. (organiseringen av den sivile rettspleie på grunnplanet). (listed as changed, but no change was read)
   LOV-2005-06-17-87: Nytt kapittel III A skal lyde: (the chapter's text does not start with its heading)
   LOV-2005-12-21-130: Overskriften til kapittel III A, plassert umiddelbart foran § 17a, skal lyde: (not understood)
+  LOV-2005-12-21-130: Overskriften Kapittel III A. Adgangen for Politiets sikkerhetstjeneste til å bruke tvangsmidler i forebyggende øyemed, oppheves. (not understood)
   LOV-2008-12-19-114: Lov om endring i straffeloven 1902 mv. (straffebud mot oppfordring, rekruttering og opplæring til terrorhandlinger) (listed as changed, but no change was read)
   LOV-2009-04-24-21: § 19 første ledd skal lyde: (an earlier change of § 19 was left out)
   LOV-2009-04-24-21: § 20 første ledd første punktum skal lyde: (an earlier change of § 20 was left out)
@@ -76,7 +77,9 @@ IKKE FULLSTENDIG: 83 endringer er ikke satt inn:
   LOV-2017-06-21-94: I lov 4. august 1995 nr. 53 om politiet skal § 14 tredje ledd lyde: (an earlier change of § 14 was left out)
   LOV-2018-04-20-8: § 20 fjerde ledd første punktum skal lyde: (an earlier change of § 20 was left out)
   LOV-2018-06-22-81: I lov 4. august 1995 nr. 53 om politiet skal § 29 første ledd lyde: (an earlier change of § 29 was left out)
-  LOV-2019-06-21-50: Kapittel III a overskriften skal lyde: (1 places, no text)
+  LOV-2019-06-21-50: Kapittel III a overskriften skal lyde: (a heading of bokstav)
+  LOV-2019-06-21-50: § 17 b første ledd nr. 5 første punktum skal lyde: (an earlier change of § 17b was left out)
+  LOV-2019-06-21-50: I kapittel III a skal nye §§ 17 g til 17 l lyde: (several kinds of places)
   LOV-2021-04-16-18: 1. I lov 4. august 1995 nr. 53 om politiet skal § 17 b første ledd nr. 4 lyde: (an earlier change of § 17b was left out)
   LOV-2021-06-18-123: § 19 tredje ledd skal lyde: (an earlier change of § 19 was left out)
   LOV-2021-06-18-123: § 19 sjette ledd skal lyde: (an earlier change of § 19 was left out)
@@ -272,7 +275,7 @@ Politiets sikkerhetstjeneste skal forebygge og etterforske
   5) sabotasje og politisk motivert vold eller tvang. Åpen etterforsking i slike saker foretas likevel av det øvrige politi, med mindre annet bestemmes av overordnet påtalemyndighet.
 Politiets sikkerhetstjeneste kan etter anmodning bistå det øvrige politi i saker som nevnt i første ledd nr. 5 annet punktum.
 Departementet kan bestemme at Politiets sikkerhetstjeneste skal tillegges et ansvar i saker som gjelder organisert kriminalitet, forbrytelser mot menneskeheten, folkemord og grove krigsforbrytelser.
-[usikker: LOV-2002-06-28-54, LOV-2009-06-19-74, LOV-2015-06-19-65, LOV-2016-06-17-52, LOV-2021-04-16-18]
+[usikker: LOV-2002-06-28-54, LOV-2009-06-19-74, LOV-2015-06-19-65, LOV-2016-06-17-52, LOV-2019-06-21-50, LOV-2021-04-16-18]
 
 § 17 c. Særlige oppgaver for den sentrale enhet i Politiets sikkerhetstjeneste
 Den sentrale enhet i Politiets sikkerhetstjeneste skal
@@ -340,8 +343,8 @@ Taushetsplikten gjelder for enhver som utfører tjeneste eller arbeid for politi
 Forvaltningsloven § 13 a nr. 1 gjelder ikke for opplysninger som kan skade politiets arbeid med å forebygge eller avdekke lovbrudd eller opprettholde ro og orden dersom de blir gjort kjent.
 Taushetsplikt etter forvaltningsloven § 13 er ikke til hinder for at opplysninger fra politiets forvaltningsvirksomhet og sivile gjøremål gjøres kjent for andre tjenestemenn i politiet og påtalemyndigheten i den utstrekning tjenestemessige behov tilsier det, med mindre formålet med behandlingen av opplysningene er begrenset i lov eller i forskrift gitt i medhold av lov.
 
-§ 24 a. Politidirektoratets personale
-Denne lovs bestemmelser om statsborgerskap, vandel, bierverv og taushetsplikt kommer tilsvarende til anvendelse på alle embets- og tjenestemenn i Politidirektoratet.
+§ 24 a
+Politihøgskolen er den sentrale utdanningsinstitusjon for politiet. Politihøgskolen er underlagt Justisdepartementet og har et styre som øverste organ. Sjefen for Politihøgskolen har på vegne av styret det overordnede ansvaret for og ledelsen av høgskolens virksomhet. Departementet gir nærmere regler om valg til styret, styremedlemmenes oppnevning, sammensetning og oppgaver, og om høgskolens oppgaver, organisering og virksomhet.
 
 Kapittel V. Forskjellige bestemmelser
 

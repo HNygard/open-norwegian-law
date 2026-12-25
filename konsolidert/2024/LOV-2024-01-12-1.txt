@@ -8,16 +8,19 @@ Endringslover: LOV-2024-06-25-66, LOV-2024-12-20-92, LOV-2025-12-22-123, LOV-202
 
 Lov om suppleringsskatt på underbeskattet inntekt i konsern (suppleringsskatteloven)
 
-IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 17 endringer er ikke satt inn:
   LOV-2024-06-25-66: § 3-5 fyrste ledd fyrste punktum skal lyde: (the sentence has a list)
   LOV-2024-06-25-66: § 7-1 fyrste ledd fyrste punktum skal lyde: (the sentence has a list)
   LOV-2024-06-25-66: § 7-1 fyrste ledd bokstav b nr. 2 skal lyde: (2 wanted, -, 2 given)
   LOV-2024-06-25-66: § 7-1 fyrste ledd bokstav c nr. 2 skal lyde: (2 wanted, -, 2 given)
   LOV-2024-12-20-92: Ny deloverskrift til §§ 2-1 til 2-5 skal lyde: (not understood)
   LOV-2024-12-20-92: Ny deloverskrift til nye §§ 2-10 til 2-14 skal lyde: (not understood)
+  LOV-2024-12-20-92: Ny deloverskrift til ny § 2-20 skal lyde: (not understood)
   LOV-2025-12-22-123: § 1-3 andre ledd første punktum skal lyde: (the sentence has a list)
   LOV-2025-12-22-123: § 2-4 tredje ledd bokstav c skal lyde: (an earlier change of § 2-4 was left out)
   LOV-2025-12-22-123: § 2-4 tredje ledd bokstav d skal lyde: (an earlier change of § 2-4 was left out)
+  LOV-2025-12-22-123: § 2-20 første ledd nytt tredje punktum skal lyde: (an earlier change of § 2-20 was left out)
+  LOV-2025-12-22-123: § 2-20 tredje ledd bokstav c skal lyde: (an earlier change of § 2-20 was left out)
   LOV-2025-12-22-123: § 3-5 første ledd skal lyde: (an earlier change of § 3-5 was left out)
   LOV-2025-12-22-123: § 3-5 fjerde ledd skal lyde: (an earlier change of § 3-5 was left out)
   LOV-2025-12-22-123: § 7-1 første ledd bokstav c nr. 1 skal lyde: (an earlier change of § 7-1 was left out)
@@ -152,18 +155,18 @@ Fysiske eiendeler i andre ledd bokstav b omfatter fysiske eiendeler som tilhøre
   a) fysiske eiendeler som tilhører investeringsenheter som ikke er unntatte enheter
   b) felleskontrollert virksomhet eller dens underenheter.
 Denne paragrafen gjelder ikke for regnskapsår som starter senere enn fem år etter den første dagen i det første regnskapsåret som konsernet opprinnelig faller innenfor anvendelsesområdet til suppleringsskattereglene. For konsern som er innenfor anvendelsesområdet til suppleringsskattereglene når disse trer i kraft, skal femårsperioden anses å begynne når skattefordelingsregelen trer i kraft.
-Ny deloverskrift til ny § 2-20 skal lyde:
 [usikker: LOV-2024-12-20-92]
 
 § 2-20. Nasjonal suppleringsskatt
-Konsernenheter som er lokalisert i Norge, skal svare nasjonal suppleringsskatt dersom konsernets effektive skattesats i Norge beregnet etter § 5-2 er lavere enn 15 prosent. Plikten til å svare nasjonal suppleringsskatt gjelder også felleskontrollert virksomhet og dens underenheter lokalisert i Norge. Faller plikt til å svare nasjonal suppleringsskatt på en verdipapiriseringsenhet, og det er andre konsernenheter lokalisert i Norge, skal plikten i stedet legges på en slik annen konsernenhet.
+Konsernenheter som er lokalisert i Norge, skal svare nasjonal suppleringsskatt dersom konsernets effektive skattesats i Norge beregnet etter § 5-2 er lavere enn 15 prosent. Plikten til å svare nasjonal suppleringsskatt gjelder også felleskontrollert virksomhet og dens underenheter lokalisert i Norge.
 Nasjonal suppleringsskatt beregnes på samme måte som suppleringsskatt etter reglene i og gitt i medhold av denne loven, med mindre annet er presisert. Der suppleringsskatteloven eller forskrift til suppleringsskatteloven gir konsernet en valgadgang, skal samme valg benyttes ved beregningen av suppleringsskatt og nasjonal suppleringsskatt. Ved beregningen etter § 5-1 andre ledd skal beregnet nasjonal suppleringsskatt ikke fradras. Bestemmelsen i § 2-14 gjelder ikke ved beregningen av nasjonal suppleringsskatt.
 Ved beregningen av nasjonal suppleringsskatt skal følgende omfattede skatter ikke medregnes ved beregningen av konsernenhetens effektive skattesats:
   a) skatt betalt av konsernenhetens eiende konsernenhet etter regler om beskatning av inntekt i kontrollerte utenlandske selskaper, for inntekt opptjent av konsernenheten,
   b) skatt betalt av en hovedenhet for inntekt opptjent av konsernenheten, dersom denne er et fast driftssted,
-  c) skatt betalt av konsernenhetens eiende konsernenhet, dersom konsernenheten er en hybrid enhet eller omvendt hybrid enhet lokalisert i Norge,
+  c) skatt betalt av konsernenhetens eiende konsernenhet, dersom konsernenheten er en hybrid enhet lokalisert i Norge,
   d) skatt betalt av konsernenhetens eiende konsernenhet, unntatt kildeskatter ilagt i Norge, på utdelinger fra konsernenheten.
 Den enkelte konsernenheten, samt felleskontrollert virksomhet og dens underenheter, skal svare sin andel av den nasjonale suppleringsskatten for regnskapsåret beregnet etter § 5-1 tredje ledd.
+[usikker: LOV-2024-12-20-92, LOV-2025-12-22-123]
 
 Kapittel 3 Beregning av en konsernenhets inntekt
 

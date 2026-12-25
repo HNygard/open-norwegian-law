@@ -8,7 +8,7 @@ Endringslover: LOV-1999-07-02-61, LOV-2000-06-23-56, LOV-2001-05-18-24, LOV-2001
 
 Lov om vern mot smittsomme sykdommer.
 
-IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 14 endringer er ikke satt inn:
   LOV-2000-06-23-56: Lov om helsemessig og sosial beredskap. (listed as changed, but no change was read)
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2011-06-24-29: § 4-10 tredje ledd oppheves. (a move in § 4-10 was not understood)
@@ -17,6 +17,7 @@ IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
   LOV-2011-06-24-30: § 7-2 andre ledd bokstav a skal lyde: (a wanted, 1 given)
   LOV-2015-12-18-121: Lov om endringer i helselovgivningen (Nasjonalt klageorgan for helsetjenesten mv.) (listed as changed, but no change was read)
   LOV-2017-03-03-8: § 4-10 første ledd skal lyde: (an earlier change of § 4-10 was left out)
+  LOV-2019-06-21-46: § 8-2 oppheves. (no § 8-2)
   LOV-2019-06-21-46: Kapitel 7 tittelen skal lyde: (not understood)
   LOV-2020-03-27-17: Midlertidig lov om forskriftshjemmel for å avhjelpe konsekvenser av utbrudd av Covid-19 mv. (koronaloven) (listed as changed, but no change was read)
   LOV-2020-04-24-34: Lov om endringer i midlertidig lov om forskriftshjemmel for å avhjelpe konsekvenser av utbrudd av Covid-19 mv. (koronaloven) (listed as changed, but no change was read)
@@ -308,7 +309,7 @@ Departementet kan gi forskrift om at tjenester eller tiltak etter loven skal væ
 
 Kap. 7. Administrative organer og deres myndighet
 
-§ 7-1. Kommunens oppgaver
+§ 7-1. Kommunen
 Kommunen skal sørge for at alle som bor eller midlertidig oppholder seg i kommunen med hensyn til smittsom sykdom er sikret nødvendige forebyggende tiltak, undersøkelsesmuligheter, behandling og pleie utenfor institusjon og pleie i sykehjem eller annen kommunal helseinstitusjon.
 Kommunen skal også utføre de oppgaver innen smittevernet som pålegges i loven her eller bestemmelser i medhold av loven, herunder skaffe seg oversikt over arten og omfanget av de smittsomme sykdommer som forekommer i kommunen, drive opplysning om smittsomme sykdommer og gi råd og veiledning om hvordan de forebygges, sørge for at individuelt forebyggende tiltak blir satt i verk, sørge for at andre tiltak etter loven her, folkehelseloven eller helse- og omsorgstjenesteloven blir satt i verk.
 Tiltak og tjenester for å forebygge smittsomme sykdommer eller motvirke at de blir overført skal utgjøre et eget område i planen for kommunens helse- og omsorgstjeneste. Helse- og omsorgstjenesten i kommunen skal samarbeide med myndigheter som har oppgaver av betydning for tiltakene.
@@ -316,7 +317,7 @@ Kommunen skal føre tilsyn og sørge for at reglene i loven blir overholdt og at
 Ved iverksetting av tiltak etter §§ 3-1 og 3-8 kan kommunen mot vederlag bruke og om nødvendig skade andres eiendom.
 Kommunens myndighet etter denne lov kan delegeres etter reglene i kommuneloven eller til et interkommunalt organ.
 
-§ 7-2. Kommunelegens oppgaver
+§ 7-2. Kommunelegen
 Kommunelegen skal utføre de oppgaver innen smittevernet som pålegges i loven her. I kommuner med flere kommuneleger skal kommunestyret utpeke en av dem til å utføre disse oppgavene. Det bør også utpekes en stedfortreder for denne. I store bykommuner med bydelsforvaltning skal kommunestyret utpeke en lege til å utføre de av kommunelegenes oppgaver som angår hele kommunen eller store områder.
 Kommunelegen skal
   a) utarbeide forslag til plan for helsetjenestens arbeid med vern mot smittsomme sykdommer, herunder beredskapsplaner og -tiltak, og organisere og lede dette arbeidet,
@@ -329,15 +330,15 @@ Departementet kan i forskrift bestemme at kommunelegen også skal ha andre oppga
 Når kommunen har lagt smittevernoppgavene til et interkommunalt organ, jf. § 7-1 sjette ledd, kan kommunestyret delegere kommunelegens myndighet etter denne lov til en eller flere leger ansatt i dette organet.
 [usikker: LOV-2011-06-24-30]
 
-§ 7-3. Det regionale helseforetakets ansvar
+§ 7-3. Det regionale helseforetaket
 Det regionale helseforetaket skal sørge for at befolkningen i helseregionen med hensyn til smittsom sykdom er sikret nødvendig spesialistundersøkelse, laboratorieundersøkelse, poliklinisk behandling og sykehusbehandling, forsvarlig isolering i sykehus, og annen spesialisthelsetjeneste.
 Det regionale helseforetaket skal utarbeide en plan om det regionale helseforetakets tiltak og tjenester for å forebygge smittsomme sykdommer eller motvirke at de blir overført.
-Det regionale helseforetaket skal utpeke en sykehuslege som kan gjøre vedtak etter §§ 4-2 og 5-8 sammen med kommunelegen.
+Det regionale helseforetaket skal sørge for at det finnes et regionalt kompetansesenter i smittevern i helsetjenesten. Departementet kan i forskrift gi bestemmelser om senterets oppgaver.
 
-§ 7-4. Fylkesmannens oppgaver
-Fylkesmannen skal ha særlig oppmerksomhet rettet mot allmennfarlige smittsomme sykdommer, og skal holde Statens helsetilsyn og Helsedirektoratet orientert om forholdene i fylket, jf. helsetilsynsloven.
+§ 7-4. Fylkesmannen
+Fylkesmannen skal ha særlig oppmerksomhet rettet mot smittevernet i fylket, herunder ha oversikt over og kunnskap om lokale planer om smittevern, samt yte bistand ved behov.
 
-§ 7-5. Smittevernnemndas myndighetsområde
+§ 7-5. Smittevernnemnda
 Gjennomføring av tiltak med tvang etter denne lovs §§ 5-2 og 5-3 avgjøres av smittevernnemnda. Smittevernnemnda er den av barneverns- og helsenemndene, jf. barnevernsloven § 14-1, som departementet utpeker til denne oppgaven. Når det foreligger et alvorlig utbrudd av allmennfarlig smittsom sykdom, jf. § 1-3 nr. 4, kan flere nemnder utpekes til smittevernnemnder.
 Reglene i barnevernsloven kapittel 14 gjelder i den utstrekning annet ikke fremgår av loven her.
 Departementet kan bestemme at smittevernnemnda også skal behandle andre saker etter loven her.
@@ -354,14 +355,14 @@ I den enkelte sak skal smittevernnemnda være sammensatt av lederen pluss to med
 Folkehelseinstituttet er statens smitteverninstitutt. Folkehelseinstituttet skal overvåke den nasjonale epidemiologiske situasjonen og delta i overvåkingen av den internasjonale epidemiologiske situasjonen, utføre helseanalyser og drive forskning på smittevernområdet. Folkehelseinstituttet kan behandle helseopplysninger og andre personopplysninger som er nødvendig for å gjennomføre disse oppgavene.
 Folkehelseinstituttet skal gi smittevernfaglige råd og bistand til helsepersonell, kommuner, fylkeskommuner og statlige virksomheter i forbindelse med oppklaring og kontroll av utbrudd av smittsomme sykdommer.
 
-§ 7-10. Sosial- og helsedirektoratets oppgaver
+§ 7-10. Helsedirektoratet
 Helsedirektoratet skal, ved å utføre myndighetsoppgaver, medvirke til at befolkningens behov for tjenester og tiltak blir dekket i forbindelse med smittsomme sykdommer.
-Når det er nødvendig for å sikre et effektivt og forsvarlig smittevern, kan Sosial- og helsedirektoratet bestemme at kommuner, fylkeskommuner eller statlige institusjoner skal organisere eller utføre nærmere bestemte tjenester eller tiltak, samarbeide, eller følge nærmere bestemte retningslinjer.
+Helsedirektoratet kan bestemme at kommuner, fylkeskommuner eller statlige institusjoner skal organisere eller utføre nærmere bestemte tjenester eller tiltak, samarbeide, eller følge nærmere bestemte retningslinjer når det er nødvendig for å sikre et effektivt og forsvarlig smittevern.
 På tilsvarende måte som etter foregående ledd kan Sosial- og helsedirektoratet pålegge helsepersonell å følge nærmere bestemte faglige retningslinjer.
 
-§ 7-10 a. Statens helsetilsyns oppgaver
+§ 7-10 a. Statens helsetilsyn
 Statens helsetilsyn skal ha det overordnede tilsynet med at den kommunale, fylkeskommunale og statlige virksomheten er i samsvar med loven og med forskrift eller enkeltvedtak med hjemmel i loven.
-Dersom virksomheten drives på en måte som er i strid med loven, forskriftene eller enkeltvedtak med hjemmel i loven, og dette kan ha skadelige følger for pasienter eller andre, eller på andre måter er uheldige eller uforsvarlige, kan Statens helsetilsyn gi pålegg om å rette forholdene.
+Statens helsetilsyn kan gi pålegg om retting eller stenging i samsvar med helsetilsynsloven.
 Kommuneloven kapittel 30 gjelder når det føres tilsyn med kommuner.
 
 § 7-11. Forskrifter om organisering, samarbeid, oppgaver, utgiftsfordeling og smittevernberedskap
