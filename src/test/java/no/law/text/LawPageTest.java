@@ -33,7 +33,7 @@ public class LawPageTest {
         String quoted = "<div class='display-only paragraf'><h3 class='paragrafHeader'>§ 4A-8. <em>Reservasjonsrett</em></h3>";
         assertEquals(Arrays.asList("PROVISION § 4A-8. Reservasjonsrett", "TEXT Lov 9. februar 1973 nr. 6 opphevast."),
                 blocks(quoted + "<p class='morTag_a'>Helsepersonell kan reservere seg.</p>" + change + "</div>"));
-        assertEquals("OWN_PROVISION ", blocks(quoted + change + "</div>").get(0));
+        assertEquals("OWN_PROVISION § 4A-8", blocks(quoted + change + "</div>").get(0));
     }
 
     /** § 7-5 in LOV-2022-03-11-8: the repeals after it were printed as its last ledd. */

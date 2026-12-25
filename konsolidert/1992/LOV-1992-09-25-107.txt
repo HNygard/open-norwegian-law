@@ -10,7 +10,7 @@ Lov om kommuner og fylkeskommuner (kommuneloven).
 
 OPPHEVET ved LOV-2018-06-22-83
 
-IKKE FULLSTENDIG: 133 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 135 endringer er ikke satt inn:
   LOV-1993-01-08-20: § 62 nytt nr. 5 skal lyde: (1 places, no text)
   LOV-1997-01-10-8: § 3 nytt nr. 5 skal lyde: (§ 3 has 2 lists)
   LOV-1997-01-10-8: § 9 nr. 1 fjerde og nytt femte punktum skal lyde: (§ 9 has 3 lists)
@@ -142,8 +142,10 @@ IKKE FULLSTENDIG: 133 endringer er ikke satt inn:
   LOV-2016-06-17-60: § 62 nr. 2 skal lyde: (an earlier change of § 62 was left out)
   LOV-2016-06-17-60: § 68 nr. 2 skal lyde: (no § 68)
   LOV-2016-06-17-60: § 70 nytt femte punktum skal lyde: (no § 70)
-  LOV-2017-06-16-51: Lov om likestilling og forbud mot diskriminering (likestillings- og diskrimineringsloven) (listed as changed, but no change was read)
   LOV-2017-12-15-109: I lov 25. september 1992 nr. 107 om kommuner og fylkeskommuner skal § 3 nytt nr. 6 lyde: (an earlier change of § 3 was left out)
+  LOV-2017-12-19-115: § 48 nr. 5 fjerde punktum skal lyde: (§ 48 nr 5 has no punktum 4)
+  LOV-2017-12-19-115: § 44 nr. 1 oppheves. (it changes § 44 of LOV-2017-06-16-51, which changed § 48)
+  LOV-2017-12-19-115: § 44 nr. 1 oppheves. (it changes § 44 of LOV-2017-06-16-51, which changed § 48)
 
 Ot.prp.nr.42 (1991–1992), Innst.O.nr.95 (1991–1992), Besl.O.nr.133 (1991–1992). Odels- og lagtingsvedtak hhv. 17. og 22. september 1992. Fremmet av Kommunaldepartementet.
 Opphevelse av følgende lover:
@@ -622,8 +624,9 @@ Kapittel 8. Økonomiplan, årsbudsjett, årsregnskap og rapportering.
   2) Årsregnskapet skal omfatte alle økonomiske midler som disponeres for året, og anvendelsen av midlene. Alle kjente utgifter og inntekter i året skal tas med i årsregnskapet for vedkommende år, enten de er betalt eller ikke når årsregnskapet avsluttes. Årsregnskapet skal føres i overensstemmelse med god kommunal regnskapsskikk.
   3) Kommunestyret og fylkestinget vedtar selv årsregnskapet. Vedtaket treffes på grunnlag av innstilling fra formannskapet eller fylkesutvalget. Ved parlamentarisk styreform skal rådet avgi innstilling som nevnt. Vedtaket må angi disponering av regnskapsmessig overskudd eller dekning av regnskapsmessig underskudd.
   4) Underskudd på årsregnskapet som ikke kan dekkes på budsjettet i det år regnskapet legges fram, skal føres opp til dekning i det følgende års budsjett. Under særlige forhold kan kommunestyret og fylkestinget, etter å ha foretatt de nødvendige endringer i økonomiplanen, vedta at underskuddet skal dekkes over inntil ytterligere to år. I tilfeller der de samfunnsmessige og økonomiske konsekvensene av at kommunen eller fylkeskommunen skal dekke underskudd etter første og annet punktum vil bli uforholdsmessig store, kan departementet godkjenne vedtak om at underskuddet dekkes over mer enn fire år. Underskudd kan likevel ikke dekkes over mer enn ti år.
-  5) I årsberetningen skal det gis opplysninger om forhold som er viktige for å bedømme kommunens eller fylkeskommunens økonomiske stilling og resultatet av virksomheten, som ikke fremgår av årsregnskapet, samt om andre forhold av vesentlig betydning for kommunen eller fylkeskommunen. Det skal også redegjøres for tiltak som er iverksatt og tiltak som planlegges iverksatt for å sikre betryggende kontroll og en høy etisk standard i virksomheten. Det skal redegjøres for den faktiske tilstanden når det gjelder likestilling i fylkeskommunen eller kommunen. Det skal også redegjøres for tiltak som er iverksatt, og tiltak som planlegges iverksatt for å fremme likestilling og for å hindre forskjellsbehandling i strid med likestillings- og diskrimineringsloven, samt for å fremme formålene i likestillings- og diskrimineringsloven når det gjelder etnisitet, religion, livssyn, funksjonsnedsettelse, seksuell orientering, kjønnsidentitet og kjønnsuttrykk.
+  5) I årsberetningen skal det gis opplysninger om forhold som er viktige for å bedømme kommunens eller fylkeskommunens økonomiske stilling og resultatet av virksomheten, som ikke fremgår av årsregnskapet, samt om andre forhold av vesentlig betydning for kommunen eller fylkeskommunen. Det skal også redegjøres for tiltak som er iverksatt og tiltak som planlegges iverksatt for å sikre betryggende kontroll og en høy etisk standard i virksomheten.
   6) Departementet kan gi forskrift med nærmere regler om årsregnskapet, årsberetningen og regnskapsføringen.
+[usikker: LOV-2017-12-19-115]
 
 § 49
 § 49. Rapportering fra kommuner og fylkeskommuner.

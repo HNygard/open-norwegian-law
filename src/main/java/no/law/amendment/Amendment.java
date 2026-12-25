@@ -19,6 +19,9 @@ public class Amendment {
      */
     public final boolean listed;
 
+    /** Where in the announced law the change is made, when that is a law with §§ of its own: "§ 44/nr 1" */
+    public final List<Place> madeIn;
+
     // One of these has the new text of a replace or insert
     /** For a § */
     public Provision provision;
@@ -27,12 +30,13 @@ public class Amendment {
     /** For everything smaller, and for headings */
     public Unit unit;
 
-    Amendment(String part, String lawId, Operation operation, String instruction, boolean listed) {
+    Amendment(String part, String lawId, Operation operation, String instruction, boolean listed, List<Place> madeIn) {
         this.part = part;
         this.lawId = lawId;
         this.operation = operation;
         this.instruction = instruction;
         this.listed = listed;
+        this.madeIn = madeIn;
     }
 
     public boolean hasNewText() {

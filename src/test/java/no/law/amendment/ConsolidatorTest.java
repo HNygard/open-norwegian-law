@@ -906,6 +906,34 @@ public class ConsolidatorTest {
         assertEquals(Collections.emptyList(), result.law.provision("6").uncertain);
     }
 
+    /** LOV-2017-12-19-115: "§ 44 nr. 1 oppheves." in LOV-2017-06-16-51 took back the change that nr. 1 made in LOV-1992-09-25-107 § 48. */
+    @Test
+    void changeInANewLawThatWasTakenBack() {
+        Announcement first = AnnouncementReader.read(Pages.page("Lov om likestilling", "# Kapittel 7", "= § 44. Endringer i andre lover",
+                "Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover:", "! 1. Lov 1. februar 1990 nr. 7 om testing:", "! § 5 første ledd skal lyde:", "Ny.",
+                "! 2. Lov 3. februar 1990 nr. 9 om annet § 1 første ledd skal lyde:", "Ny.", "! 3. Lov 1. februar 1990 nr. 7 om testing:", "! § 6 første ledd skal lyde:", "Ny."),
+                "LOV-2010-12-10-72", Collections.emptyMap());
+        Announcement second = AnnouncementReader.read(Pages.page("Lov om endringer", "I lov 10. desember 2010 nr. 72 om likestilling gjøres følgende endringer:",
+                "! § 44 nr. 1 oppheves.", "! § 5 oppheves.", "! § 44 annet ledd skal lyde:", "Ny."), "LOV-2011-01-01-1", Collections.emptyMap());
+        Consolidated result = Consolidator.consolidate(threeLedd(), Arrays.asList(first, second), null);
+        assertNotApplied(result, "it changes § 44 of LOV-2010-12-10-72, which changed § 5");
+        assertEquals(Collections.singletonList("LOV-2011-01-01-1"), result.law.provision("5").uncertain);
+        assertEquals(Collections.emptyList(), result.law.provision("6").uncertain);
+    }
+
+    /** LOV-2005-06-17-94 changed a word in LOV-2003-06-06-39 § 14-12 nr. 8, which had changed many §§ of LOV-1992-06-26-86. */
+    @Test
+    void wordsInAChangeThatANewLawMade() {
+        Announcement first = AnnouncementReader.read(Pages.page("Lov om burettslag", "# Kapittel 14", "= § 14-12. Endringer i andre lover",
+                "Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover:", "! 1. I lov 1. februar 1990 nr. 7 om testing gjøres følgende endringer:",
+                "! § 5 første ledd skal lyde:", "Et register.", "! § 6 første ledd skal lyde:", "En bok."), "LOV-2010-12-10-72", Collections.emptyMap());
+        Announcement second = AnnouncementReader.read(Pages.page("Lov om endringer", "I lov 10. desember 2010 nr. 72 om burettslag gjøres følgende endringer:",
+                "! I § 14-12 nr. 1 skal ordet «register» erstattes med «arkiv»."), "LOV-2011-01-01-1", Collections.emptyMap());
+        Consolidated result = Consolidator.consolidate(threeLedd(), Arrays.asList(first, second), null);
+        assertNotApplied(result, "it changes § 14-12 of LOV-2010-12-10-72, which changed § 5");
+        assertEquals(Collections.emptyList(), result.law.provision("6").uncertain);
+    }
+
     // ---- A real law
 
     /**

@@ -8,20 +8,17 @@ Endringslover: LOV-1996-12-20-106, LOV-1997-06-13-43, LOV-2000-11-24-82, LOV-200
 
 Lov om avhending av fast eigedom (avhendingslova).
 
-IKKE FULLSTENDIG: 15 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 12 endringer er ikke satt inn:
   LOV-1996-12-20-106: Lov om tomtefeste. (listed as changed, but no change was read)
   LOV-1997-06-13-43: Lov om avtalar med forbrukar om oppføring av ny bustad m.m. (bustadoppføringslova). (listed as changed, but no change was read)
   LOV-2000-11-24-82: Ny § 3-6 a (Grunn ved vassdrag) skal lyde: (not understood)
-  LOV-2003-06-06-39: Lov om burettslag (burettslagslova). (listed as changed, but no change was read)
   LOV-2008-04-25-11: § 1-2 andre ledd andre punktum skal lyde: (§ 1-2 ledd 2 has no punktum 2)
-  LOV-2010-09-03-54: § 1-1a nytt annet ledd skal lyde: (no § 1-1a)
-  LOV-2010-09-03-54: Nåværende annet og tredje ledd blir nytt tredje og fjerde ledd. (no § 1-1a)
-  LOV-2010-09-03-54: Nåværende annet og tredje ledd blir nytt tredje og fjerde ledd. (no § 1-1a)
   LOV-2010-09-03-54: § 1-2 annet ledd annet punktum skal lyde: (an earlier change of § 1-2 was left out)
   LOV-2010-12-10-74: § 1-1 nytt fjerde ledd skal lyde: (§ 1-1 has no ledd 5)
   LOV-2010-12-10-74: § 1-1 fjerde og femte ledd blir nytt femte og sjette ledd. (§ 1-1 has no ledd 5)
   LOV-2010-12-10-74: § 1-1 fjerde og femte ledd blir nytt femte og sjette ledd. (§ 1-1 has no ledd 5)
   LOV-2012-01-20-7: I lov 3. juli 1992 nr. 93 om avhending av fast eigedom skal § 2-6 første ledd andre punktum lyde: (§ 2-6 ledd 1 has no punktum 2)
+  LOV-2012-01-20-7: I lov 3. september 2010 nr. 56 om infrastruktur for geografisk informasjon skal § 11 nr. 2 oppheves. (it changes § 11 of LOV-2010-09-03-56, which changed § 2-6)
   LOV-2019-04-10-13: § 2-6 første ledd tredje punktum skal lyde: (an earlier change of § 2-6 was left out)
   LOV-2019-06-07-20: § 1-1 første ledd andre punktum skal lyde: (an earlier change of § 1-1 was left out)
 
@@ -37,6 +34,12 @@ Ved samansett avtale som gjeld avhending av fast eigedom saman med oppføring av
 Ved byte vert kvar part rekna som seljar av den eigedomen parten let frå seg og kjøpar av den eigedomen som kjem i byte.
 Ved gåve gjeld berre §§ 1-3, 2-1, 2-3, 2-4 tredje ledd, 2-5 og 5-3 andre, fjerde og femte ledd. For givaren gjeld det som er fastsett for seljar, og for mottakaren det som er fastsett for kjøpar.
 [usikker: LOV-2010-12-10-74, LOV-2019-06-07-20]
+
+§ 1-1 a. Andel i burettslag
+Lova gjeld tilsvarande for avtalar om avhending av andel i burettslag og avtalar om rett til bustad som er knytt til eller skal knytast til andel i burettslag. Overføring eller teikning av andel i burettslaget skal reknast som heimelsoverføring dersom burettslaget har heimel til eigedommen.
+Dersom seljaren har gjort avtalen som ledd i næringsverksemd, skal avtalen opplyse om kontantvederlag, andel fellesgjeld i burettslaget og den samla summen av desse beløpa.
+Likt med andel i burettslag skal reknast registrert rett til bustad etter lov om burettslag § 2-13 andre ledd.
+Pantetrygd etter § 2-9 skal gjelde andelen. Panteretten får rettsvern etter same reglar som for rettsstiftingar i andelen elles.
 
 § 1-2. Høvet til å fråvike lova, forbrukarkjøp
 Når ikkje anna er særskilt sagt i lova, kan lova fråvikast ved avtale.

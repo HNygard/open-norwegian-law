@@ -68,6 +68,9 @@ public class AnnouncementReader {
     /** "I lov ... oppheves følgende bestemmelser:" and then a list */
     private static final Pattern REPEALED_PROVISIONS = pattern("^I\\s+(lov\\s.*)\\soppheves\\s+følgende\\s+(?:bestemmelser|paragrafer)\\s*:$");
     private static final Pattern LIST_ITEM_END = pattern("(?:\\s|,|\\.|;|\\sog)+$");
+    private static final Pattern ITEM_NUMBER = pattern("^\\s*\\(?(\\d{1,3})[.)]");
+    /** "I lov 15. juni 2001 nr. 62 om endringer i domstolloven" */
+    private static final Pattern ABOUT_CHANGES = pattern("^\\s+om\\s+endring");
     private static final Pattern NOT_THE_LAW_ITSELF = pattern("(?:endring\\w*|tillegg|opphevelse\\w*|oppheving\\w*|gjennomføring\\w*)\\s+(?:i|av|til)\\s+$"
             + "|vedtatt\\s+(?:ved|i)\\s+$");
     private static final Pattern OTHER_THAN_LAWS = pattern("(?:forskrift|vedtak|tillatelse)\\w*\\s+(?:gitt|fastsatt|som)");
@@ -81,7 +84,7 @@ public class AnnouncementReader {
     private static final Pattern LAW_BY_NAME = pattern("^(?:I\\s+)?((?:[\\w-]+\\s+){0,4}?[\\w-]*(?:loven|lova))"
             + "(?=\\s+(?:§|skal|gjøres|gjerast|blir|vert|kap))");
     private static final Pattern INSTRUCTION_START = pattern("(?<!\\w)(?:skal|oppheves|kapittel|nytt?|nye)(?!\\w)|§+");
-    private static final Pattern SENTENCE_OR_COLON = Pattern.compile("[a-zæøå]\\.\\s+[A-ZÆØÅ]|:$");
+    private static final Pattern SENTENCE = Pattern.compile("[a-zæøå]\\.\\s+[A-ZÆØÅ]");
     private static final Pattern TEXT_ON_SAME_LINE = Pattern.compile("^(.{3,200}?(?<!\\w)(?:lyde|lyda)(?:\\s+slik)?\\s*:)\\s+(\\S.*)$",
             Pattern.UNICODE_CHARACTER_CLASS);
     private static final Pattern PROVISION_HEADER = Pattern.compile("^§\\s*(\\d[\\d-]*(?:\\s?[a-zæøå](?!\\w))?)\\.?\\s+([A-ZÆØÅ(].*)$",
@@ -155,6 +158,10 @@ public class AnnouncementReader {
     private String lawId;
     /** In a § of the announced law that changes another law: a heading there is a heading in that law. */
     private boolean inOwnProvision;
+    /** The § of the act itself that we are in, and the number in it: "§ 44/nr 1" */
+    private List<Place> madeIn = Collections.emptyList();
+    /** In a part about an act that changes laws. The names of those laws are headings in it. */
+    private boolean inAmendingAct;
     private String part;
     private List<Place> context = Collections.emptyList();
     /** The §§ of the line before, also when it was not understood. */
@@ -223,7 +230,7 @@ public class AnnouncementReader {
 
     /** A law named first in the text. */
     private static Matcher startsWithLaw(String text) {
-        for (Pattern pattern : new Pattern[]{LawIds.LAW, LawIds.LAW_WITH_NAME}) {
+        for (Pattern pattern : new Pattern[]{LawIds.LAW, LawIds.LAW_WITH_NAME, LawIds.LAW_WITH_DATE_LAST}) {
             Matcher law = pattern.matcher(text);
             if (law.lookingAt()) {
                 return law;
@@ -279,7 +286,7 @@ public class AnnouncementReader {
             return;
         }
         List<Amendment> amendments = done.operations.stream().filter(o -> o.action != Action.CONTEXT)
-                .map(o -> new Amendment(done.part, done.lawId, o, done.line, done.listed)).collect(Collectors.toList());
+                .map(o -> new Amendment(done.part, done.lawId, o, done.line, done.listed, madeIn)).collect(Collectors.toList());
         List<Amendment> wanting = amendments.stream().filter(Amendment::hasNewText).collect(Collectors.toList());
         if (done.why == null && done.lawId == null) {
             done.why = "which law?";
@@ -411,6 +418,7 @@ public class AnnouncementReader {
                 close();
                 out.newLaw = true;
                 inOwnProvision = true;
+                madeIn = Collections.singletonList(new Place(Kind.PARAGRAF, Provision.number(block.name)));
                 break;
             case PROVISION:
                 readProvision(block);
@@ -452,7 +460,9 @@ public class AnnouncementReader {
         context = Collections.emptyList();
         listing = Listing.NONE;
         inOwnProvision &= !ENDS_OWN_PROVISION.matcher(name).matches();
+        inAmendingAct = false;
         if (!inOwnProvision) {
+            madeIn = Collections.emptyList();
             lawId = onlyLaw;
         }
         if (!name.isEmpty()) {
@@ -486,6 +496,7 @@ public class AnnouncementReader {
             close();
             inOwnProvision = false;
             out.newLaw = true;
+            madeIn = Collections.singletonList(new Place(Kind.PARAGRAF, block.provision.number()));
         }
     }
 
@@ -652,6 +663,8 @@ public class AnnouncementReader {
         }
         close();
         lawId = name != null ? lawNames.get(name) : LawIds.id(law);
+        madeInNumberOf(text);
+        inAmendingAct = opens && !NUMBERED.matcher(text).find() && ABOUT_CHANGES.matcher(rest).find();
         if (part == null) { // before part I: for every part that names no other
             onlyLaw = lawId;
         }
@@ -694,11 +707,25 @@ public class AnnouncementReader {
         String bare = withoutNumber(text);
         Matcher law = startsWithLaw(bare);
         if (law == null || bare.length() > 300 || LIKE_INSTRUCTION.matcher(bare).find()
-                || SENTENCE_OR_COLON.matcher(bare.substring(law.end())).find()) {
+                || SENTENCE.matcher(bare.substring(law.end())).find()
+                || bare.endsWith(":") && SAYS_SOMETHING.matcher(bare).find()) {
             return false;
         }
+        if (inAmendingAct) {
+            close();
+            return true;
+        }
         changeLaw(LawIds.id(law));
+        madeInNumberOf(text);
         return true;
+    }
+
+    private void madeInNumberOf(String text) {
+        if (madeIn.isEmpty()) {
+            return;
+        }
+        Matcher number = ITEM_NUMBER.matcher(text);
+        madeIn = number.find() ? Arrays.asList(madeIn.get(0), new Place(Kind.NR, number.group(1))) : madeIn.subList(0, 1);
     }
 
     /** The lines after this are about another law. */
@@ -749,7 +776,7 @@ public class AnnouncementReader {
     private void repealLaws(String text, List<String> lawIds) {
         close();
         lawIds.forEach(id -> out.amendments.add(
-                new Amendment(part, id, Operation.of(Action.REPEAL_LAW, Collections.emptyList()), text, false)));
+                new Amendment(part, id, Operation.of(Action.REPEAL_LAW, Collections.emptyList()), text, false, madeIn)));
     }
 
     private boolean readRepealedListItem(Block block, String text) {

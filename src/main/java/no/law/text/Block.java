@@ -34,8 +34,9 @@ public class Block {
         return new Block(Type.PART, name, null, null, false);
     }
 
-    public static Block ownProvision() {
-        return new Block(Type.OWN_PROVISION, null, null, null, false);
+    /** @param name "§ 44" */
+    public static Block ownProvision(String name) {
+        return new Block(Type.OWN_PROVISION, name, null, null, false);
     }
 
     public static Block provision(Provision provision) {

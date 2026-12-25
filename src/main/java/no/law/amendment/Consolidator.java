@@ -45,13 +45,17 @@ public class Consolidator {
     public static Consolidated consolidate(StructuredLaw law, List<Announcement> announcements, String until) {
         Consolidated out = new Consolidated(law.copy());
         Map<String, Set<String>> changedBefore = new HashMap<>();
+        Map<String, List<Amendment>> changedByNewLaws = new HashMap<>();
         announcements.stream()
                 .filter(a -> until == null || day(a.lawId).compareTo(until) <= 0)
                 .sorted(Comparator.comparing((Announcement a) -> day(a.lawId)).thenComparing(a -> number(a.lawId)))
                 .forEach(a -> {
                     apply(out, a);
                     changesOfAmendingLaws(out, a, changedBefore);
-                    if (!a.newLaw) {
+                    changesOfNewLaws(out, a, changedByNewLaws);
+                    if (a.newLaw) {
+                        changedByNewLaws.put(a.lawId, a.amendments.stream().filter(m -> law.lawId.equals(m.lawId) && !m.madeIn.isEmpty()).collect(Collectors.toList()));
+                    } else {
                         changedBefore.put(a.lawId, a.amendments.stream().filter(m -> law.lawId.equals(m.lawId))
                                 .flatMap(m -> provisions(m.operation).stream()).collect(Collectors.toSet()));
                     }
@@ -78,6 +82,34 @@ public class Consolidator {
                 mark(out.law, numbers::contains, by, false, true);
             }
         }
+    }
+
+    /** "§ 44 nr. 1 oppheves." in a new law, where § 44 nr. 1 has a change that was made here. */
+    private static void changesOfNewLaws(Consolidated out, Announcement announcement, Map<String, List<Amendment>> changedBefore) {
+        for (Amendment amendment : announcement.amendments) {
+            for (Amendment before : changedBefore.getOrDefault(amendment.lawId, Collections.emptyList())) {
+                Set<String> numbers = isAbout(amendment, before.madeIn) ? provisions(before.operation) : new HashSet<>();
+                if (amendment.operation.action == Action.REPLACE_WORDS) {
+                    numbers.removeIf(number -> !hasWords(out.law.provision(number), amendment.operation.oldWords));
+                }
+                if (!numbers.isEmpty()) {
+                    String why = "it changes " + before.madeIn.get(0) + " of " + amendment.lawId + ", which changed § " + String.join(", § ", numbers);
+                    out.notApplied.add(new Change(announcement.lawId, amendment.instruction, inForce(announcement, amendment.part), why));
+                    mark(out.law, numbers::contains, announcement.lawId, false, true);
+                }
+            }
+        }
+    }
+
+    private static boolean hasWords(Provision provision, String words) {
+        return provision != null && provision.ledd.stream().anyMatch(ledd -> ledd.allText().toLowerCase().contains(words.toLowerCase()));
+    }
+
+    /** Is it about that very number in the §? What else changes in the § may be about when the law takes effect. */
+    private static boolean isAbout(Amendment amendment, List<Place> madeIn) {
+        List<Place> place = amendment.operation.place;
+        return madeIn.size() == 2 && place.size() > 1 && place.get(0).kind == Kind.PARAGRAF
+                && Provision.number(place.get(0).value).equals(madeIn.get(0).value) && place.contains(madeIn.get(1));
     }
 
     private static String whyNotHere(String amendingLaw) {

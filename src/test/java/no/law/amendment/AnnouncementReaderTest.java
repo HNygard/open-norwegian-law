@@ -530,6 +530,44 @@ public class AnnouncementReaderTest {
         assertUnknown(a, "LOV-1992-06-26-86: vedlegget (not understood)");
     }
 
+    /** LOV-1992-06-05-51, LOV-2001-12-14-98 and others */
+    @Test
+    void lawNameWithAColon() {
+        assertAmendments(read("LOV-1992-06-05-51", "2. Lov av 27. mai 1932 nr. 3 om chekker:", "! § 54 skal lyde:", "Ny.",
+                "Lov 13. august 1915 nr. 5 om domstolene (domstolloven):", "! § 5 oppheves."),
+                "LOV-1932-05-27-3: replace § 54", "LOV-1915-08-13-5: repeal § 5");
+    }
+
+    /** LOV-1992-06-05-51: the date stands after the name. */
+    @Test
+    void lawNameWithTheDateLast() {
+        assertAmendments(read("LOV-1992-06-05-51", "8. Lov av 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs (konkursloven):", "! § 142 femte ledd skal lyde:", "Ny.",
+                "9. Lov om tilsattes representasjon i offentlige virksomheters styrende organer av 5. juni 1981 nr. 45:", "! § 1 annet ledd skal lyde:", "Ny."),
+                "LOV-1984-06-08-58: replace § 142/ledd 5", "LOV-1981-06-05-45: replace § 1/ledd 2");
+    }
+
+    /** "Lov om midlertidig tillegg til lov av 10. juni 1988 nr. 40 ..." is another law than the one of 1988. */
+    @Test
+    void lawAboutAnotherLawWithItsDateLast() {
+        assertAmendments(read("LOV-2001-12-14-98", "Lov om midlertidig tillegg til lov av 10. juni 1988 nr. 40 om finansieringsvirksomhet:", "! § 3 oppheves."));
+    }
+
+    /** LOV-2001-12-14-98: the act of 2001 changes the act of 1915, and what is changed here is the act of 2001. */
+    @Test
+    void lawNameInAPartAboutAnAmendingAct() {
+        assertAmendments(read("LOV-2001-12-14-98", "I lov 15. juni 2001 nr. 62 om endringer i domstolloven m.m. gjøres følgende endringer:", "Lov 13. august 1915 nr. 5 om domstolene:",
+                "! § 10 oppheves.", "# II", "1. I lov 15. juni 2001 nr. 63 om endringer i straffeprosessloven gjøres følgende endringer:", "! § 4 oppheves.",
+                "2. Lov 13. august 1915 nr. 5 om domstolene:", "! § 11 oppheves."),
+                "LOV-2001-06-15-62: repeal § 10", "LOV-2001-06-15-63: repeal § 4", "LOV-1915-08-13-5: repeal § 11");
+    }
+
+    /** A ledd may name a law and end with a colon. */
+    @Test
+    void lawNameWithAColonInTheTextOfAProvision() {
+        assertAmendments(Pages.changes("! § 5 skal lyde:", "Lov 13. august 1915 nr. 5 om domstolene gjelder med disse unntakene:", "Ny.", "! § 6 oppheves."),
+                "LOV-1990-02-01-7: replace § 5", "LOV-1990-02-01-7: repeal § 6");
+    }
+
     @Test
     void repealOfAnAmendmentEndsPreviousProvision() {
         String next = "4) I lov av 26. juni 1992 nr. 86 om tvangsfullbyrdelse og midlertidig sikring "
