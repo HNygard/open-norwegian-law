@@ -17,8 +17,8 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
   - Fullstendige: 238
   - Ikke fullstendige: 611
 - Uten endringer funnet: 4182
-- Endringer satt inn: 29129
-- Endringer utelatt: 8381
+- Endringer satt inn: 29173
+- Endringer utelatt: 8337
 
 ## Per år
 
@@ -74,14 +74,14 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 
 | Grunn | Antall | Eksempler |
 |---|---:|---|
-| an earlier change of § X was left out | 2998 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
+| an earlier change of § X was left out | 2974 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
 | not understood | 1301 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-86 |
-| no § X | 1294 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1984-06-08-58 |
+| no § X | 1278 | LOV-1982-11-19-66, LOV-1982-12-17-72, LOV-1984-06-08-58 |
 | listed as changed, but no change was read | 547 | LOV-1982-03-26-3, LOV-1982-05-21-25, LOV-1982-05-21-29 |
 | § X has no ledd N | 315 | LOV-1985-05-24-28, LOV-1985-06-14-61, LOV-1985-06-21-78 |
 | it changes LOV-N-N-N-N, which changed the same § | 255 | LOV-1984-06-08-58, LOV-1988-06-24-64, LOV-1989-06-02-27 |
-| § X ledd N has no punktum N | 143 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
-| there is a § X already | 138 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-78 |
+| § X ledd N has no punktum N | 142 | LOV-1982-11-19-66, LOV-1982-12-17-86, LOV-1984-06-08-58 |
+| there is a § X already | 134 | LOV-1982-05-21-25, LOV-1982-11-19-66, LOV-1982-12-17-78 |
 | § X has N lists | 132 | LOV-1982-12-17-86, LOV-1983-03-04-3, LOV-1983-03-04-7 |
 | N places, M texts | 112 | LOV-1982-11-19-66, LOV-1982-11-19-68, LOV-1982-12-17-86 |
 | § X has text between its ledd | 87 | LOV-1984-06-08-51, LOV-1985-06-14-77, LOV-1987-11-27-71 |
@@ -164,6 +164,7 @@ Det er ikke sjekket mot offisiell tekst, og en endringslov som mangler i kilden
 | a heading of ledd | 1 | LOV-1992-06-26-86 |
 | a list in the middle of § X | 1 | LOV-1999-03-26-14 |
 | a list in the middle of § X nr N | 1 | LOV-1991-07-20-65 |
+| a move of chapter X was not understood | 1 | LOV-1999-03-26-14 |
 | a text in the chapter that is neither a heading nor a ledd | 1 | LOV-1994-06-24-39 |
 | b wanted, a given | 1 | LOV-2003-05-23-35 |
 | chapter X is repealed, and gets new §§ | 1 | LOV-2016-06-17-29 |

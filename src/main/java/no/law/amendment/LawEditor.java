@@ -860,7 +860,7 @@ final class LawEditor {
         }
         mustBeChapter(amendment);
         List<Chapter> text = readChapter(amendment.blocks, value(amendment));
-        List<Chapter> old = is(amendment, Action.REPLACE) ? withParts(chapter(value(amendment))) : Collections.emptyList();
+        List<Chapter> old = is(amendment, Action.REPLACE) ? withParts(chapter(value(amendment))) : rewritten(value(amendment), numbers(text));
         if (numbers(text).isEmpty() && !numbers(old).isEmpty()) {
             throw new CannotApply("the text of chapter " + value(amendment) + " has no §§");
         }
@@ -882,6 +882,26 @@ final class LawEditor {
         Set<String> inText = numbers(text);
         old.stream().flatMap(c -> c.provisions.stream()).filter(p -> moved.contains(p.number()) && !inText.contains(p.number()))
                 .forEach(p -> placeIn(text, p));
+    }
+
+    /** The chapter that "nytt kapittel 9" takes the place of: one with that number is still there, and all its §§ are in the new one. */
+    private List<Chapter> rewritten(String value, Set<String> inText) {
+        String number = Provision.number(value);
+        List<Chapter> same = law.chapters.stream().filter(c -> !c.repealed && number.equals(NewTexts.chapterNumber(c.name))).collect(Collectors.toList());
+        if (same.size() != 1 || numbers(withParts(same.get(0))).isEmpty()) {
+            return Collections.emptyList();
+        }
+        Set<String> old = numbers(withParts(same.get(0)));
+        if (!inText.containsAll(old)) {
+            return Collections.emptyList();
+        }
+        if (unread.stream().anyMatch(u -> u.provisions.hasChapter(number))) {
+            throw new CannotApply("a move of chapter " + value + " was not understood");
+        }
+        if (old.stream().anyMatch(moved::contains)) {
+            throw new CannotApply("a § moves into chapter " + value + ", and has a new text there");
+        }
+        return withParts(same.get(0));
     }
 
     /** The §§ of a new chapter may be instructions of their own, and are put in before it. */

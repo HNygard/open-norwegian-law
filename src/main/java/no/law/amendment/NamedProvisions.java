@@ -104,7 +104,11 @@ final class NamedProvisions {
 
     boolean hasChapterOf(String number) {
         int hyphen = number.indexOf('-');
-        return hyphen > 0 && chapters.stream().anyMatch(s -> s.contains(number.substring(0, hyphen)));
+        return hyphen > 0 && hasChapter(number.substring(0, hyphen));
+    }
+
+    boolean hasChapter(String number) {
+        return chapters.stream().anyMatch(s -> s.contains(number));
     }
 
     boolean isEmpty() {

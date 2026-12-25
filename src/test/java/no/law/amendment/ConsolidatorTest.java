@@ -852,6 +852,35 @@ public class ConsolidatorTest {
         }
     }
 
+    /** Folketrygdloven chapter 9 in LOV-1997-12-19-99: "Nytt kapittel 9" is the old one rewritten, when all the old §§ are in it. */
+    @Test
+    void newChapterInTheOldOnesPlace() {
+        Consolidated result = change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Ny slutt", "§ 8 Åtte", "Ny åtte.", "§ 9 Ni", "Ny ni.", "§ 10 Ti", "Ti.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Ny slutt: § 8, § 9, § 10");
+        assertLedd(result, "§ 8", "Ny åtte.");
+        assertNotApplied(change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Ny slutt", "§ 8 Åtte", "Ny åtte."), "there is a § 8 already");
+    }
+
+    /** LOV-2023-06-16-44: the old chapter 19 of skatteloven moves, in a line that is not understood. */
+    @Test
+    void newChapterForOneThatMovesInAnUnreadLine() {
+        assertNotApplied(Consolidator.consolidate(twoChapters(), Collections.singletonList(read("LOV-2010-12-10-72", Pages.TEST_LAW,
+                "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Ny", "§ 8 Åtte", "Ny.", "§ 9 Ni", "Ny.",
+                "! Nåværende kapittel 2 og 3 blir nytt kapittel 3 og kapittel 4. Tilhørende paragrafer omnummereres tilsvarende.")), null),
+                "a move of chapter 2 was not understood", "not understood");
+    }
+
+    /** Straffegjennomføringsloven has a chapter 3 A from LOV-2021-12-17-149, which was in force for a time, and one from LOV-2023-06-20-78. */
+    @Test
+    void oldChapterBesideANewOneWithItsNumberIsUncertain() {
+        Consolidated result = change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Ny", "§ 7 Sju", "Ny.");
+        assertNotApplied(result);
+        assertEquals(Collections.singletonList("LOV-2000-01-01-1"), result.law.provision("8").uncertain);
+        assertEquals(Collections.emptyList(), result.law.provision("7").uncertain);
+        assertEquals(Collections.emptyList(), result.law.provision("1").uncertain);
+    }
+
     @Test
     void insertChapterAndRenumber() {
         Consolidated result = change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Nytt", "§ 5 Fem", "Fem.",
