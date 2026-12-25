@@ -743,6 +743,30 @@ public class ConsolidatorTest {
         assertNotApplied(change(threeLedd(), "! § 5 annet ledd oppheves.", "! § 5 fjerde ledd skal lyde:", "Ny."), "§ 5 has no ledd 4", "§ 5 has no ledd 4");
     }
 
+    /** LOV-2006-05-19-16: its item 23 is about another law, and we took § 13 for that of item 22. */
+    @Test
+    void nextLeddInAnotherProvisionThanTheActMeans() {
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 13", null, new Unit("Foretaket skal være registrert i Foretaksregisteret innen tre måneder.")));
+        assertNotApplied(change(law, "! § 13 første og annet ledd skal lyde:", "Enhver har rett til å få miljøinformasjon fra et offentlig organ.",
+                "Organet bestemmer hvordan informasjonen gjøres kjent."), "§ 13 has no ledd 2", "§ 13 has no ledd 2");
+    }
+
+    /** LOV-2023-06-16-36: the old ledd is there, after a new one. */
+    @Test
+    void nextLeddWhenTheOldOneIsPushedDown() {
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 13", null, new Unit("Foretaket skal være registrert i Foretaksregisteret innen tre måneder.")));
+        assertLedd(change(law, "! § 13 første og annet ledd skal lyde:", "Enhver har rett til å få miljøinformasjon fra et offentlig organ.",
+                "Foretaket skal være registrert i Foretaksregisteret innen to måneder."),
+                "§ 13", "Enhver har rett til å få miljøinformasjon fra et offentlig organ.", "Foretaket skal være registrert i Foretaksregisteret innen to måneder.");
+    }
+
+    /** LOV-2020-05-20-42: ledd 3 is one of the new § 41. */
+    @Test
+    void nextLeddWhenTheNumberGetsAnotherProvision() {
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 41", null, new Unit("En.")), provision("§ 42", null, new Unit("To."), new Unit("Tre.")));
+        assertNotApplied(change(law, "! Gjeldende § 41 oppheves. Gjeldende § 42 blir § 41.", "! § 41 annet ledd skal lyde:", "Ny."), "§ 41 has no ledd 2");
+    }
+
     /** Its text is somewhere else, or we could not read it. */
     @Test
     void firstLeddOfAnEmptyProvision() {

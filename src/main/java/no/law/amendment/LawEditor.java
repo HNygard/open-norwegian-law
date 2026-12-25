@@ -45,6 +45,8 @@ final class LawEditor {
     /** Those that are not done yet. */
     private final Map<String, String> provisionMoves = new HashMap<>();
     private final Set<String> moved = new HashSet<>();
+    /** Numbers that another § gets, or none has any more. */
+    private final Set<String> newHolders = new HashSet<>();
     /** The §§ that got a new text or number. */
     private final Set<String> written = new HashSet<>();
 
@@ -102,6 +104,12 @@ final class LawEditor {
         each(only(others, a -> kind(a).isWithoutValue()), this::replaceHeading);
         only(others, a -> is(a, Action.RENUMBER) && kind(a) == Kind.KAPITTEL)
                 .forEach(a -> chapterMoves.put(Provision.number(value(a)), newNumber(a)));
+        only(others, a -> kind(a) == Kind.PARAGRAF && !a.hasNewText()).forEach(a -> {
+            newHolders.add(Provision.number(value(a)));
+            if (is(a, Action.RENUMBER)) {
+                newHolders.add(newNumber(a));
+            }
+        });
         applyInside(only(others, a -> !kind(a).isWithoutValue() && !kind(a).isOuter() && kind(a) != Kind.AVSNITT));
         applyProvisions(only(others, a -> kind(a) == Kind.PARAGRAF));
         applyChapters(only(others, a -> kind(a) == Kind.KAPITTEL || kind(a) == Kind.AVSNITT));
@@ -385,7 +393,7 @@ final class LawEditor {
         // the innermost first: their places are told in the numbers before the change
         lists.values().stream()
                 .sorted(Comparator.comparing(group -> -group.get(0).operation.place.size()))
-                .forEach(group -> attempt(group, () -> siblings(group.get(0).operation.place).change(group)));
+                .forEach(group -> attempt(group, () -> siblings(group.get(0).operation.place).change(group, !newHolders.contains(Provision.number(insideLaw(group.get(0).operation.place).get(0).value)))));
     }
 
     // ---- Whole §§

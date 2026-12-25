@@ -10,13 +10,8 @@ Lov om finansavtaler og finansoppdrag (finansavtaleloven).
 
 OPPHEVET ved LOV-2020-12-18-146
 
-IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 16 endringer er ikke satt inn:
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
-  LOV-2009-06-19-81: § 9 første og annet ledd skal lyde: (§ 9 has no ledd 5)
-  LOV-2009-06-19-81: § 9 første og annet ledd skal lyde: (§ 9 has no ledd 5)
-  LOV-2009-06-19-81: § 9 fjerde til sjette ledd skal lyde: (§ 9 has no ledd 5)
-  LOV-2009-06-19-81: § 9 fjerde til sjette ledd skal lyde: (§ 9 has no ledd 5)
-  LOV-2009-06-19-81: § 9 fjerde til sjette ledd skal lyde: (§ 9 has no ledd 5)
   LOV-2009-06-19-81: I avsnitt I skal ny § 14 a lyde: (not understood)
   LOV-2009-06-19-81: Overskriften til avsnitt III i kapittel 2 skal lyde: (not understood)
   LOV-2009-06-19-81: Overskriften til avsnitt IV i kapittel 2 skal lyde: (not understood)
@@ -29,8 +24,6 @@ IKKE FULLSTENDIG: 23 endringer er ikke satt inn:
   LOV-2010-05-07-15: §§ 58 til 60, 63 til 65 og 67 til 74 endres slik at: (not understood)
   LOV-2010-05-07-15: Overskrift II i kapittel 5 skal lyde: (not understood)
   LOV-2014-06-20-27: 3. I lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag skal § 39 b første ledd lyde: (no § 39b)
-  LOV-2014-06-20-29: I lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag skal § 9 tredje ledd lyde: (an earlier change of § 9 was left out)
-  LOV-2015-12-04-96: I lov 25. juni 1999 nr. 46 om finansavtaler og finansoppdrag skal § 9 tredje ledd lyde: (an earlier change of § 9 was left out)
   LOV-2016-06-17-29: § 33 a sjette ledd første punktum skal lyde: (no § 33a)
   LOV-2016-12-16-91: Lov om endringer i lov om EØS-finanstilsyn, lov om kredittvurderingsbyråer, lov om forvaltning av alternative investeringsfond og verdipapirhandelloven (oppfølging av EØS-finanstilsyn) (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
@@ -105,11 +98,12 @@ Kapittel 2. Innskudd og betalingstjenester
 I Innledende bestemmelser
 
 § 9. Virkeområde
-Dette kapitlet gjelder for avtaler om innskudd og for bruk av innskuddskonto i finansinstitusjoner eller lignende institusjoner som nevnt i § 1 annet ledd. Dersom det er knyttet en kredittordning til en innskuddskonto, gjelder også reglene i kapittel 3.
-Bestemmelsene i avsnitt VI gjelder forholdet mellom betaleren og mottakeren ved betalingsoverføringer.
-EØS-avtalen vedlegg XII nr. 3 (forordning (EF) nr. 2560/2001) om grensekryssende betalinger i euro gjelder som lov med de tilpasninger som følger av vedlegg XII, protokoll 1 til avtalen og avtalen for øvrig. Departementet kan gi forskrift om at disse reglene også gjelder for annen valuta.
-Kongen kan i forskrift fastsette særlige regler om innenlandske valutatransaksjoner. § 27 og § 41 annet ledd gjelder bare ved innenlandske valutatransaksjoner dersom det er bestemt i en slik forskrift.
-[usikker: LOV-2009-06-19-81, LOV-2014-06-20-29, LOV-2015-12-04-96]
+Dette kapitlet gjelder for rammeavtaler om innskudd og betalingstjenester, jf. § 11, med finansinstitusjoner eller lignende institusjoner som nevnt i § 1 annet ledd. Dersom det er knyttet en kredittordning til en rammeavtale, gjelder også reglene i kapittel 3.
+Bestemmelsene i avsnitt VI gjelder forholdet mellom betaleren og mottakeren ved betalingsoverføringer mv.
+EØS-avtalen vedlegg XII nr. 3 (forordning (EF) nr. 924/2009) om betalinger på tvers av landegrensene i Fellesskapet og oppheving av forordning (EF) nr. 2560/2001 og EØS-avtalen vedlegg XII nr. 3a (forordning (EU) nr. 260/2012 og forordning (EU) nr. 248/2014) om tekniske og forretningsmessige krav til kredittoverføringer og direkte debiteringer i euro, og om endring av forordning (EF) nr. 924/2009 gjelder som lov med de tilpasninger som følger av vedlegg XII, protokoll 1 til avtalen og avtalen for øvrig. Departementet kan gi forskrift om at forordning (EF) nr. 924/2009 også skal gjelde for annen valuta, samt nærmere regler om forordningenes krav til utenrettslig klagebehandling og tvisteløsning.
+Bestemmelsene i § 29 annet ledd annet til femte punktum, § 39 c og § 42 annet ledd gjelder bare for betalingstransaksjoner der både betalerens og betalingsmottakerens institusjon er etablert innenfor Det europeiske økonomiske samarbeidsområdet, og dersom tjenesten ytes i euro eller i valutaen i en stat innenfor Det europeiske økonomiske samarbeidsområdet som ikke er euro. Bestemmelsene i § 27 gjelder bare for betalingstransaksjoner i euro eller i valutaen i en stat innenfor Det europeiske økonomiske samarbeidsområdet som ikke er euro. Bestemmelsene i § 29 annet ledd første punktum, § 38 og § 39 gjelder ikke for betalingstransaksjoner til og fra utlandet.
+Kongen kan i forskrift fastsette særlige regler om betalingstransaksjoner til og fra land utenfor Det europeiske økonomiske samarbeidsområdet og for innenlandske valutatransaksjoner i andre valutaer enn euro eller valutaen i en stat innenfor Det europeiske økonomiske samarbeidsområdet som ikke er euro.
+Bestemmelsene i § 23 gjelder betalingstjenester som består i enkeltstående betalingstransaksjoner som ikke er omfattet av en rammeavtale. § 11, § 12, § 13, § 14, § 14 a, § 24 annet til fjerde ledd, § 24 a, § 26 a, § 26 c, § 28, § 29 annet ledd, § 33 a og avsnitt V, VI og VII gjelder tilsvarende for slike betalingstransaksjoner.
 
 § 9 a. Forskrift om betalingstjenester
 Kongen kan i forskrift gi regler om betalingstjenester som nevnt i vedlegg I nr. 7 og nr. 8 til Europaparlaments- og rådsdirektiv (EU) 2015/2366 av 25. november 2015 om betalingstjenester i det indre marked, om endring av direktiv 2002/65/EF, 2009/110/EF og 2013/36/EU og forordning (EU) nr. 1093/2010 og oppheving av direktiv 2007/64/EF. I forskriften kan det bestemmes at slike tjenester skal anses som betalingstjenester etter denne loven, og bestemmelsene kan helt eller delvis fravike reglene i denne loven.

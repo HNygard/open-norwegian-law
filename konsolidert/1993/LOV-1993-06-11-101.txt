@@ -8,7 +8,7 @@ Endringslover: LOV-1994-03-11-3, LOV-1994-06-24-39, LOV-1996-11-22-67, LOV-1997-
 
 Lov av 11. juni 1993 nr. 101 om luftfart (luftfartsloven)
 
-IKKE FULLSTENDIG: 47 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 45 endringer er ikke satt inn:
   LOV-1994-03-11-3: I kapittel III skal nytt avsnitt F med §§ 3-50, 3-51 og 3-52 lyde: (not understood)
   LOV-1996-11-22-67: I følgende bestemmelser skal «bank som eies av staten ved Postverket» endres til «Postbanken BA»: (not understood)
   LOV-1998-01-09-5: Lov om endringer i lov 29. november 1996 nr 73 om formidling av landsdekkende postsendinger (postloven) og i enkelte andre lover. (listed as changed, but no change was read)
@@ -44,9 +44,7 @@ IKKE FULLSTENDIG: 47 endringer er ikke satt inn:
   LOV-2020-05-20-42: § 13 a-5 første ledd nr. 10 skal lyde: (no § 13a-5)
   LOV-2020-12-18-149: § 3-24 annet ledd første punktum skal lyde: (an earlier change of § 3-24 was left out)
   LOV-2020-12-18-149: § 3-25 annet ledd skal lyde: (an earlier change of § 3-25 was left out)
-  LOV-2024-06-25-70: Nytt § 11-1 fjerde ledd skal lyde: (§ 11-1 has no ledd 4)
   LOV-2024-06-25-70: § 13 a-6 første ledd skal lyde: (no § 13a-6)
-  LOV-2024-06-25-70: Nytt § 15-3 tredje ledd skal lyde: (§ 15-3 has no ledd 3)
   LOV-2024-06-25-70: Overskriften til kapittel I endres til: (not understood)
   LOV-2024-06-25-70: Kapittel XIV skal ha følgende overskrift: (not understood)
   LOV-2025-04-25-12: § 13 a-4 første ledd tredje punktum oppheves. (no § 13a-4)
@@ -1048,7 +1046,7 @@ Når luftfartøyet i henhold til en leieavtale godkjent av luftfartsmyndigheten 
 Første og annet ledd gjelder ikke:
   1) skade på annet luftfartøy, eller på person eller ting i slikt fartøy,
   2) skade på person eller ting som faller innenfor området for fraktførerens ansvar etter kapittel X.
-[usikker: LOV-2024-06-25-70]
+Departementet kan gi forskrift om at første og annet ledd ikke skal gjelde for luftfartøy med begrenset skadeevne. Den begrensede skadeevnen kan skyldes fartøyets egne egenskaper, måten det brukes på, hvor det brukes, av hvem det brukes og andre forhold som kan tale mot ansvar uten skyld.
 
 § 11-2. Forsikringsplikt mv.
 Når ikke annet blir bestemt av departementet, skal det for fartøy som brukes til luftfart etter denne lov, foreligge godkjent forsikring eller annen sikkerhet til dekning av erstatningsplikt som nevnt i § 11-1.
@@ -1324,7 +1322,7 @@ Departementet kan bestemme at visse bestemmelser i loven og forskriftene som gje
 § 15-3
 Departementet bestemmer hvilken myndighet som skal være luftfartsmyndighet etter denne lov.
 Departementet kan bestemme at kompetanse til å fatte enkeltvedtak etter bestemmelser gitt i eller i medhold av denne lov, kan delegeres til luftfartsforeninger, selskaper som er direkte eller indirekte heleid av staten, samt private sakkyndige. I tilknytning til delegasjon etter første punktum, skal det samtidig utpekes et organ i den ordinære luftfartsforvaltningen som er klageinstans for slike enkeltvedtak.
-[usikker: LOV-2024-06-25-70]
+Luftfartsmyndigheten kan la besiktigelse og tilsyn bli foretatt av norsk eller utenlandsk sakkyndig som den oppnevner, eller ved utenlandsk myndighet.
 
 § 15-4
 Departementet kan gi forskrift om saksbehandlingsregler til utfylling av reglene i tjenesteloven for godkjennelse av autorisert verksted, herunder om saksbehandlingsfrist og rettsvirkninger av fristoverskridelse. Unntak fra tjenesteloven § 11 annet ledd kan bare gjøres når det er begrunnet ut fra tvingende allmenne hensyn, herunder hensynet til privatpersoners beskyttelsesverdige interesser. Saksbehandlingsreglene kan fravike reglene i forvaltningsloven.
