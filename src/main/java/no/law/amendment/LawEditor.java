@@ -449,6 +449,36 @@ final class LawEditor {
                 });
     }
 
+    /** Some older pages have the ledd "(1) ..." and "(2) ..." of a § as one list without a text before it. */
+    private void makeLeddOfList(List<Amendment> amendments) {
+        Provision provision = amendments.isEmpty() ? null : law.provision(insideLaw(amendments.get(0).operation.place).get(0).value);
+        if (provision == null || provision.ledd.size() != 1 || !isListOfNumbers(provision.ledd.get(0)) || amendments.stream().noneMatch(a -> isAboutItem(a, provision.ledd.get(0).items))) {
+            return;
+        }
+        List<Unit> items = provision.ledd.get(0).items;
+        provision.ledd.clear();
+        for (Unit item : items) {
+            item.marker = null;
+            provision.ledd.add(item);
+        }
+    }
+
+    /** Whether the ledd it changes is one of the items: "første ledd nr. 2" may also be the second item. */
+    private static boolean isAboutItem(Amendment amendment, List<Unit> items) {
+        List<Place> place = insideLaw(amendment.operation.place);
+        if (place.size() < 2 || place.get(1).kind != Kind.LEDD) {
+            return false;
+        }
+        boolean isFirst = place.get(1).value.equals("1");
+        boolean isNumber = place.size() > 2 && place.get(2).kind == Kind.NR;
+        boolean isList = amendment.unit != null && amendment.unit.text.isEmpty();
+        return !isFirst || (isNumber ? items.get(0).items.stream().anyMatch(i -> "1".equals(i.marker)) : !isList);
+    }
+
+    private static boolean isListOfNumbers(Unit ledd) {
+        return ledd.text.isEmpty() && ledd.after == null && !ledd.items.isEmpty() && "1".equals(ledd.items.get(0).marker);
+    }
+
     /** An act may change a § whose new text is passed, but not in force. Then its text is like the old one, and not like the new one. */
     private boolean changesOldText(List<Amendment> amendments) {
         Place place = insideLaw(amendments.get(0).operation.place).get(0);
@@ -480,6 +510,7 @@ final class LawEditor {
     /** When a move of ledd is left out, "tredje ledd første punktum" next to it may be in another ledd, and is left out too. */
     private void applyInsideProvision(List<Amendment> amendments) {
         StructuredLaw before = law.copy();
+        makeLeddOfList(amendments);
         applyLists(amendments);
         List<Amendment> unsure = only(amendments, a -> !failed.containsKey(a) && amendments.stream()
                 .anyMatch(b -> failed.containsKey(b) && !is(b, Action.REPLACE) && isInside(a, listOf(b))));
@@ -718,10 +749,17 @@ final class LawEditor {
     /** An act may be written for the numbers from before an earlier act's move: then its text is of the § that moved from there. */
     private void mustNotBeOfAnother(Provision text, Provision old) {
         Set<String> words = words(text.ledd);
+        String title = plainTitle(text);
+        boolean isRenamed = title != null && plainTitle(old) != null && !title.equals(plainTitle(old));
         law.chapters.stream().flatMap(c -> c.provisions.stream()).filter(p -> p != old && old.number().equals(p.movedFrom) && !moved.contains(p.number()))
-                .filter(p -> isOfOldText(words, words(p.ledd), words(old.ledd))).findFirst().ifPresent(p -> {
+                .filter(p -> isRenamed && title.equals(plainTitle(p)) || isOfOldText(words, words(p.ledd), words(old.ledd))).findFirst().ifPresent(p -> {
                     throw new CannotApply("the text is of " + p.name);
                 });
+    }
+
+    /** "(Klage)" and "Klage" are the same title. */
+    private static String plainTitle(Provision provision) {
+        return provision.title == null ? null : provision.title.replaceAll("[().]", "").trim().toLowerCase();
     }
 
     /** "11-1" goes with the other §§ 11-, or into an empty chapter 11. */

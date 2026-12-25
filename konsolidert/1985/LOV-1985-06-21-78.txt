@@ -10,7 +10,7 @@ Lov om registrering av foretak (foretaksregisterloven)
 
 OPPHEVET ved LOV-2025-06-20-106
 
-IKKE FULLSTENDIG: 132 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 125 endringer er ikke satt inn:
   LOV-1991-08-30-71: § 3-9 (statsforetak) (ny) skal lyde: (not understood)
   LOV-1991-08-30-71: § 4-4 (b) skal lyde: (not understood)
   LOV-1991-08-30-71: Nåværende bokstav (b), (c), (d) og (e) blir ny (c), (d), (e) og (f). (not understood)
@@ -91,9 +91,7 @@ IKKE FULLSTENDIG: 132 endringer er ikke satt inn:
   LOV-2005-02-18-10: § 3-2 andre ledd noverande nr. 2-7 blir nr. 3-8. (§ 3-2 ledd 2 has no nr 2-7)
   LOV-2005-02-18-10: § 4-4 første ledd bokstav f skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2005-02-18-10: § 6-2 andre ledd andre punktum skal lyde: (an earlier change of § 6-2 was left out)
-  LOV-2005-02-18-10: § 4-3 (underskrift) skal lyde: (not understood)
-  LOV-2005-02-18-10: § 10-2 (dokumentopplysninger) skal lyde: (not understood)
-  LOV-2005-02-18-10: § 10-6 (lovens anvendelse på Svalbard og Jan Mayen) skal lyde: (not understood)
+  LOV-2005-02-18-10: § 10-6 (lovens anvendelse på Svalbard og Jan Mayen) skal lyde: (no § 10-6)
   LOV-2005-04-01-14: § 2-1 første ledd nytt nr. 2 skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2005-04-01-14: § 6-2 nytt annet ledd skal lyde: (an earlier change of § 6-2 was left out)
   LOV-2005-04-01-14: Nåværende annet til femte ledd blir nye tredje til sjette ledd. (an earlier change of § 6-2 was left out)
@@ -106,21 +104,16 @@ IKKE FULLSTENDIG: 132 endringer er ikke satt inn:
   LOV-2006-06-30-50: § 2-1 første ledd nr. 11 og 12 skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2006-06-30-50: § 2-1 første ledd nr. 11 og 12 skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2006-06-30-50: § 6-2 annet ledd skal lyde: (an earlier change of § 6-2 was left out)
-  LOV-2006-06-30-58: § 4-3 nytt andre ledd skal lyde: (an earlier change of § 4-3 was left out)
   LOV-2006-06-30-58: § 4-4 første ledd bokstav a-c skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2006-06-30-58: § 4-4 første ledd bokstav a-c skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2006-06-30-58: § 4-4 første ledd bokstav a-c skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2006-06-30-58: § 6-2 sjette ledd skal lyde: (an earlier change of § 6-2 was left out)
-  LOV-2006-06-30-58: § 10-2 første ledd første punktum skal lyde: (an earlier change of § 10-2 was left out)
-  LOV-2006-06-30-58: § 10-2 andre ledd første punktum skal lyde: (an earlier change of § 10-2 was left out)
-  LOV-2006-06-30-58: § 10-2 andre ledd annet punktum blir oppheva. (an earlier change of § 10-2 was left out)
   LOV-2007-06-15-36: § 3-6 annet ledd oppheves. (an earlier change of § 3-6 was left out)
   LOV-2007-06-15-36: Nåværende tredje og fjerde ledd blir nye annet og tredje ledd. (an earlier change of § 3-6 was left out)
   LOV-2007-06-15-36: Nåværende tredje og fjerde ledd blir nye annet og tredje ledd. (an earlier change of § 3-6 was left out)
   LOV-2007-06-29-81: § 2-1 første ledd skal lyde: (an earlier change of § 2-1 was left out)
   LOV-2007-06-29-81: § 4-4 bokstav a skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2007-06-29-81: § 4-4 bokstav e skal lyde: (an earlier change of § 4-4 was left out)
-  LOV-2009-06-19-58: 5. I lov 21. juni 1985 nr. 78 om registrering av foretak skal § 10-2 første ledd annet punktum lyde: (an earlier change of § 10-2 was left out)
   LOV-2011-12-16-63: § 4-4 bokstav e første punktum skal lyde: (an earlier change of § 4-4 was left out)
   LOV-2013-06-14-40: Nåværende § 10-6 blir ny § 10-7. (no § 10-6)
   LOV-2015-04-10-17: Lov om finansforetak og finanskonsern (finansforetaksloven) (listed as changed, but no change was read)
@@ -342,7 +335,6 @@ For utenlandsk foretak påhviler meldeplikten styret og daglig leder for virksom
 § 4-3. (signering)
 Melding til registeret etter § 4-1 skal være signert av samtlige meldepliktige eller av signaturberettiget.
 Departementet kan i forskrift gjøre unntak fra signeringskravene i første ledd for elektroniske meldinger.
-[usikker: LOV-2005-02-18-10, LOV-2006-06-30-58]
 
 § 4-4. (vedlegg til melding)
 Som vedlegg til melding etter § 4-1 skal følge:
@@ -449,10 +441,10 @@ For disposisjoner som har funnet sted før den sekstende dagen etter dagen for k
 Meldepliktige forhold som ikke er meldt, og som er i strid med det som er registrert, kan ikke gjøres gjeldende overfor en tredjeperson, med mindre denne kjente eller burde kjent forholdet.
 
 § 10-2. (dokumentopplysninger)
-Et aksjeselskaps og et allmennaksjeselskaps brev, kunngjøringer og andre dokumenter skal angi det register der selskapet er registrert samt inneholde selskapets organisasjonsnummer, selskapsform, hovedkontor og eventuelt at selskapet er under avvikling. Er aksjekapitalen angitt på disse dokumenter skal den tegnede og innbetalte aksjekapital angis.
-For filial av utenlandsk foretak, jf. § 3-8, skal filialens brev, kunngjøringer og andre dokumenter angi det register filialen er registrert i samt foretaksnummer. I tillegg skal det angis opplysninger om hovedforetaket som nevnt i første ledd.
-Dersom et foretaks dokumenter ikke inneholder opplysninger som pålagt i første og annet ledd, kan registerfører ilegge foretaket og de som har meldeplikt etter § 4-2 første ledd løpende tvangsmulkt inntil dokumentene er i samsvar med denne bestemmelse. Departementet kan gi regler om fastsettelse og beregning av tvangsmulkt og om ettergivelse av ilagt mulkt. Vedtak om tvangsmulkt er tvangsgrunnlag for utlegg.
-[usikker: LOV-2005-02-18-10, LOV-2006-06-30-58, LOV-2009-06-19-58]
+Et foretaks hjemmesider på Internett, brev og forretningsdokumenter, uavhengig av hvilket medium de forefinnes på, skal inneholde foretakets organisasjonsnummer og foretaksnavn. For foretak som er registrert i Merverdiavgiftsregisteret, skal salgsdokumenter i tillegg inneholde bokstavene MVA plassert bak organisasjonsnummeret.
+Et aksjeselskaps og et allmennaksjeselskaps hjemmesider på Internett, brev og forretningsdokumenter, uavhengig av hvilket medium de forefinnes på, skal i tillegg angi det register der selskapet er registrert, selskapsform, hovedkontor og eventuelt at selskapet er under avvikling.
+For filial av utenlandsk foretak, jf. § 3-8, skal filialens brev, kunngjøringer og andre dokumenter i tillegg angi det register filialen er registrert i. I tillegg skal det angis opplysninger om hovedforetaket som nevnt i andre ledd.
+Dersom et foretaks dokumenter ikke inneholder opplysninger som pålagt i første, andre og tredje ledd, kan registerfører ilegge foretaket og de som har meldeplikt etter § 4-2 første ledd løpende tvangsmulkt inntil dokumentene er i samsvar med denne bestemmelsen. Det samme gjelder opplysninger som nevnt i forordning (EØF) nr. 2137/85 art. 25, jf. EØFG-loven § 1. Departementet kan gi regler om fastsettelse og beregning av tvangsmulkt og om ettergivelse av ilagt mulkt. Vedtak om tvangsmulkt er tvangsgrunnlag for utlegg.
 
 § 10-3. (erstatningsansvar)
 Dersom foretaksregisteret gir feil opplysning ved utskrift, attest eller kunngjøring, har den som uforskyldt lider tap rett til erstatning av staten så fremt tapet skyldes:

@@ -10,13 +10,8 @@ Lov om Enhetsregisteret.
 
 OPPHEVET ved LOV-2025-06-20-105
 
-IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 3 endringer er ikke satt inn:
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
-  LOV-2005-02-18-10: § 23 Dokumentopplysninger skal lyde: (not understood)
-  LOV-2005-02-18-10: § 26 Sletting av opphørte enheter skal lyde: (not understood)
-  LOV-2006-01-27-4: § 26 nytt fjerde ledd skal lyde: (an earlier change of § 26 was left out)
-  LOV-2006-06-30-58: § 23 første punktum skal lyde: (an earlier change of § 23 was left out)
-  LOV-2009-06-19-58: § 23 tredje punktum skal lyde: (an earlier change of § 23 was left out)
   LOV-2023-12-20-114: § 6 første ledd bokstav b og c skal lyde: (§ 6 ledd 1 has no bokstav b)
   LOV-2023-12-20-114: § 6 første ledd bokstav b og c skal lyde: (§ 6 ledd 1 has no bokstav b)
 
@@ -186,9 +181,8 @@ Departementet kan i forskrift gi nærmere regler om at Enhetsregisteret skal gj�
 
 Kapittel 7. Forskjellige bestemmelser.
 
-§ 23. Dokumentopplysninger.
-En registreringsenhets brev og forretningsdokumenter skal inneholde enhetens organisasjonsnummer i Enhetsregisteret. For enheter registrert i Merverdiavgiftsmanntallet skal salgsdokumenter i tillegg inneholde bokstavene MVA plassert bak organisasjonsnummeret.
-[usikker: LOV-2005-02-18-10, LOV-2006-06-30-58, LOV-2009-06-19-58]
+§ 23. Dokumentopplysninger
+En registreringsenhets hjemmesider på Internett, brev og forretningsdokumenter uavhengig av hvilket medium de forefinnes på, skal inneholde enhetens organisasjonsnummer og navn. Dette gjelder ikke for enkeltpersoner som ikke er innehaver av enkeltpersonforetak. For enheter registrert i Merverdiavgiftsregisteret skal salgsdokumenter i tillegg inneholde bokstavene MVA plassert bak organisasjonsnummeret.
 
 § 24. Legitimasjonsvirkninger
 Når det følger av rettsregler at det er avgjørende for en tredjepersons rettsstilling om denne kjente til et forhold eller ikke, skal det som er registrert i Enhetsregisteret, anses for å ha kommet til tredjepersonens kunnskap.
@@ -199,10 +193,11 @@ Dersom en innføring i Enhetsregisteret er uriktig eller det på annen måte er 
 Gjelder feilen en opplysning som et tilknyttet register har kontrollmyndighet for, skal dette registeret sørge for at feilen blir rettet.
 Dersom det er uklart hvordan feilen skal rettes, eller den av andre grunner ikke kan rettes uten etter ny melding fra enheten, kan registerføreren ta inn en opplysning om feilen i registeret. Samtidig skal han pålegge enheten å gi ny melding innen en bestemt frist.
 
-§ 26. Sletting av opphørte enheter.
+§ 26. Sletting av opphørte enheter
 Dersom registerføreren har grunn til å tro at en enhet er opphørt, skal han varsle enheten eller den meldepliktige kontaktperson om at enheten kan bli slettet dersom det ikke innen en nærmere angitt frist fremkommer opplysninger som gjør det sannsynlig at den fortsatt består.
-Bestemmelsen i første ledd gjelder ikke dersom et tilknyttet register etter særlovgivningen er tillagt ansvar for sletting av opphørte enheter.
-[usikker: LOV-2005-02-18-10, LOV-2006-01-27-4]
+Har Enhetsregisteret mottatt melding etter konkursloven § 138 andre ledd om at bobehandlingen er avsluttet i medhold av konkursloven § 128 eller § 135 i registrert foretak med ubegrenset ansvar, skal registerføreren gi de registreringspliktige varsel om at dersom de ikke innen ett år gir opplysninger om at enheten fortsatt består, vil enheten bli slettet. Gis det ikke slike opplysninger innen fristen, skal enheten slettes av registeret.
+Bestemmelsene i første og andre ledd gjelder ikke dersom et tilknyttet register etter særlovgivningen er tillagt ansvar for sletting av opphørte enheter.
+Har Enhetsregisteret mottatt underretning etter konkursloven § 138 andre ledd første punktum, skal det registrerte konkursboet slettes av registeret.
 
 § 27. Erstatning.
 Dersom Enhetsregisteret gir feil opplysning ved utskrift eller på annen dokumenterbar måte, har den som uforskyldt lider tap rett til erstatning av staten så fremt tapet skyldes:

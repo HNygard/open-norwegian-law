@@ -503,4 +503,21 @@ public class InstructionReaderTest {
     void chapterHeadingIsNotTheActTitle() {
         assertReads("I kapittel 2a skal kapitteloverskriften lyde:", "replace kapittel 2a/overskrift");
     }
+
+    /** LOV-1990-06-15-19, LOV-1994-07-15-53, LOV-2008-12-12-105, LOV-1997-02-28-20 */
+    @Test
+    void titleOfTheProvision() {
+        assertReads("§ 2-10 Høyeste engasjement med en enkelt kunde skal lyde:", "replace § 2-10");
+        assertReads("§ 5-2 (Tilskudd fra staten) første og andre ledd skal lyde:", "replace § 5-2/ledd 1", "replace § 5-2/ledd 2");
+        assertReads("§ 11-1 Særskilte ansettelsesbestemmelser for statlige universiteter og høyskoler tredje og fjerde ledd skal lyde:", "replace § 11-1/ledd 3", "replace § 11-1/ledd 4");
+        assertReads("Ny § 5-2 Pålegg og tvangstiltak skal lyde:", "insert § 5-2");
+        assertReads("§ 15-10 Fødselsstønad til enslig mor oppheves.", "repeal § 15-10");
+        assertReads("Ny § 11 b Handel med terminer skal lyde:", "insert § 11b");
+        assertUnknown("§ 2-38. Overgangsregel E annet ledd skal lyde:");
+        assertUnknown("§ 26 Tilskotsregel nr. 4 skal lyde:");
+        assertUnknown("§ 2-3 Eiendomsmeglerbrev og tittelen eiendomsmegler Overskriften skal lyde:");
+        assertReads("§ 5 Første ledd skal lyde:", "replace § 5/ledd 1");
+        assertReads("§ 5 Nytt tredje ledd skal lyde:", "insert § 5/ledd 3");
+        assertUnknown("§ 20 Paragrafens overskrift skal lyde: kommunenes gjennomføring av loven.");
+    }
 }

@@ -10,7 +10,7 @@ Lov om utlendingers adgang til riket og deres opphold her (utlendingsloven) og e
 
 OPPHEVET ved LOV-2008-05-15-35
 
-IKKE FULLSTENDIG: 82 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 81 endringer er ikke satt inn:
   LOV-1991-07-20-68: § 41 nåværende tredje ledd blir annet ledd nytt annet punktum. (not understood)
   LOV-1992-07-03-94: Tredje ledd skal lyde: (not understood)
   LOV-1992-07-03-94: Nytt fjerde ledd skal lyde: (not understood)
@@ -84,8 +84,7 @@ IKKE FULLSTENDIG: 82 endringer er ikke satt inn:
   LOV-2006-01-06-1: Nåværende § 58 femte til åttende ledd blir fjerde til syvende ledd. (no § 58)
   LOV-2006-06-30-37: § 37 femte ledd skal lyde: (ledd 5 may be the end of ledd 4)
   LOV-2007-06-15-20: Ny § 37 f DNA-testing skal lyde: (not understood)
-  LOV-2007-06-15-20: Ny § 37 g Aldersundersøkelse skal lyde: (not understood)
-  LOV-2007-06-29-41: § 37 d Utlendingsinternat skal lyde: (not understood)
+  LOV-2007-06-29-41: § 37 d Utlendingsinternat skal lyde: (no § 37d)
   LOV-2009-01-09-1: § 37 fjerde ledd annet punktum skal lyde: (an earlier change of § 37 was left out)
   LOV-2009-01-09-1: I lov 30. juni 2006 nr. 37 om endringar i utlendingslova vert endringa i lov 24. juni 1988 nr. 64 om utlendingers adgang til riket og deres opphold her (utlendingsloven) § 37 femte ledd oppheva. (it changes LOV-2006-06-30-37, which changed the same §)
   LOV-2009-06-19-74: § 47 femte, sjette og åttende ledd oppheves. (an earlier change of § 47 was left out)
@@ -433,6 +432,11 @@ Som ledd i samarbeidet i henhold til avtalene mellom Norge, Island og Det europe
   c) oppholder seg ulovlig i riket.
 Sammen med fingeravtrykkene kan det samles inn følgende opplysninger: Dato for den dag fingeravtrykkene ble tatt, sted og dato for fremleggelsen av asylsøknad, kjønn og opprinnelsesstat. Opplysningene skal overføres til en sentralenhet for fingeravtrykksopplysninger.
 Personopplysningsloven gjelder for behandlingen av opplysningene hvis ikke annet er bestemt i lov eller forskrift. Kongen kan i forskrift gi nærmere regler om behandling av opplysningene, herunder om overføring av opplysninger til sentralenheten, lagring, sammenlikning med andre opplysninger, overføring av resultatene av slik sammenlikning, sikkerhet, sperring og sletting av opplysninger, samt regler for å sikre korrekte og oppdaterte opplysninger.
+
+§ 37 g. Aldersundersøkelse
+Dersom det i en sak om asyl eller i en sak om arbeidstillatelse eller oppholdstillatelse for et familiemedlem ikke er mulig å fastslå med rimelig sikkerhet om utlendingen er over eller under 18 år, kan utlendingen anmodes om å la seg undersøke for å klargjøre alderen. Resultatet av undersøkelsen skal vurderes i forhold til de øvrige opplysningene i saken.
+Avslår utlendingen å la seg undersøke, skal utlendingen gjøres oppmerksom på at dette kan få betydning for vurderingen av saken.
+Kongen kan i forskrift gi nærmere regler om gjennomføring av aldersundersøkelse.
 
 § 37 h. Beslag, meldeplikt og bestemt oppholdssted for utlending som ikke kan sendes tilbake til hjemlandet.
 Det kan foretas beslag av reisedokumenter til utlending hvis eneste grunnlag for opphold i riket er vernet mot utsendelse etter § 15 eller etter internasjonale regler som Norge er bundet av. Tilsvarende gjelder utlending som er funnet å utgjøre en trussel mot rikets sikkerhet, og som av andre grunner enn nevnt i første punktum ikke har innrettet seg etter vedtak om at vedkommende må forlate riket, eller dersom tvangsretur for øvrig ikke lar seg gjennomføre. Reglene i § 37 a gjelder tilsvarende.

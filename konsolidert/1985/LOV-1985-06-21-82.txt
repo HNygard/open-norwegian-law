@@ -10,19 +10,10 @@ Lov om kredittkjøp m.m.
 
 OPPHEVET ved LOV-2010-05-07-15
 
-IKKE FULLSTENDIG: 17 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-1986-06-27-48: Lov om endringer i rettergangslovgivningen. (listed as changed, but no change was read)
   LOV-1992-11-27-113: Overskriften til nytt kapittel V skal lyde: (the heading is for a new chapter V)
-  LOV-1992-11-27-113: § 5 Opplysningsplikt ved kontokredittavtale skal lyde: (not understood)
-  LOV-1992-11-27-113: Ny § 5a Kredittavtalen skal lyde: (not understood)
-  LOV-1992-11-27-113: Ny § 5b Melding om endring i kredittkostnadene skal lyde: (not understood)
-  LOV-1992-11-27-113: § 6 Opplysningsplikt ved markedsføring skal lyde: (not understood)
-  LOV-1992-11-27-113: Ny § 6a Beregning av effektiv rente skal lyde: (not understood)
-  LOV-1992-11-27-113: Ny § 8a Kjøperens innsigelser ved overdragelse eller pantsetting av kredittyterens fordring skal lyde: (not understood)
-  LOV-1992-11-27-113: § 9 Forbud mot bruk av veksel m m skal lyde: (not understood)
   LOV-1992-11-27-113: I nytt kapittel V skal ny § 27a Forbrukertjenester på kreditt lyde: (not understood)
-  LOV-1992-11-27-113: § 28 Forskrifter om opplysningsplikt skal lyde: (not understood)
-  LOV-2007-06-15-36: I lov 21. juni 1985 nr. 82 om kredittkjøp m.m. skal § 6 første punktum lyde: (an earlier change of § 6 was left out)
   LOV-2008-06-20-45: § 27 a bokstav i, j, k og l skal lyde: (no § 27a)
   LOV-2008-06-20-45: § 27 a bokstav i, j, k og l skal lyde: (no § 27a)
   LOV-2008-06-20-45: § 27 a bokstav i, j, k og l skal lyde: (no § 27a)
@@ -88,13 +79,36 @@ Bestemmelsene i første ledd gjelder ikke for kontokjøp, og ellers bare når de
 
 § 5. Opplysningsplikt ved kontokredittavtale
 Før det blir inngått kontokredittavtale for forbrukerkredittkjøp, skal kredittyteren skriftlig opplyse om
-  a) renter, gebyrer og andre kredittkostnader som i alt belastes kontohaveren
-  b) effektiv rente, slik at det går fram hva renten blir ved ulike måter å utnytte kreditten på.
-[usikker: LOV-1992-11-27-113]
+  a) kredittens eventuelle maksimumsbeløp
+  b) den årlige nominelle rente, gebyrer og andre kredittkostnader som i alt belastes kontohaveren
+  c) effektiv rente, beregnet etter reglene i § 6a, jf § 28, slik at det går fram hva renten blir ved ulike måter å utnytte kreditten på
+  d) vilkårene for forfall av kjøperens ytelser etter avtalen
+  e) de avtalebestemmelser som kan føre til forandringer i nominell eller effektiv rente, gebyrer og andre kostnader
+  f) betingelsene for avslutning av avtaleforholdet.
+
+§ 5 a. Kredittavtalen
+Ved forbrukerkredittkjøp skal avtale om kreditt inngås skriftlig og være underskrevet av kjøperen. Kjøperen skal få utlevert et eksemplar av avtalen. Den skriftlige avtalen skal inneholde de viktigste avtalevilkårene.
+De skriftlige opplysningene som kjøperen før inngåelsen av kredittavtalen har mottatt etter reglene i §§ 4 eller 5, skal regnes som en del av kredittavtalen.
+Den skriftlige kredittavtalen skal dessuten angi hvilke kostnader som kjøperen under visse omstendigheter skal betale, og som etter § 6a første ledd bokstavene b til f ikke inngår i beregningsgrunnlaget for den effektive renten. Disse omstendighetene skal angis nøyaktig. Er summen av kostnadene kjent, skal den opplyses. I motsatt fall angis om mulig en måte å beregne summen på etter det mest realistiske skjønn.
+Bestemmelsene i første til tredje ledd gjelder bare når det gis kreditt for mer enn 30 dager regnet fra utløpet av leveringsmåneden. Bestemmelsene gjelder ikke hvis kreditten ytes rente- og kostnadsfritt.
+
+§ 5 b. Melding om endring i kredittkostnadene
+Kjøperen skal sendes melding med opplysning om enhver endring i renter eller andre kredittkostnader minst en uke før endringen iverksettes.
 
 § 6. Opplysningsplikt ved markedsføring
-Når det som ledd i næringsvirksomhet opplyses om kredittvilkår i annonse eller annen skriftlig markedsføring som helt eller delvis retter seg til forbrukerkjøper, skal det også opplyses om den effektive rente etter §§ 4 eller 5. Gjelder tilbudet en bestemt vare, skal også kontantprisen og kredittkjøpsprisen opplyses.
-[usikker: LOV-1992-11-27-113, LOV-2007-06-15-36]
+Når det som ledd i næringsvirksomhet markedsføres kreditt som helt eller delvis retter seg til forbrukerkjøper, skal det også opplyses om den effektive rente etter §§ 4 eller 5. Hvis det er den eneste hensiktsmessige fremgangsmåten, skal den effektive renten angis ved bruk av minst ett representativt eksempel. Gjelder tilbudet en bestemt vare, skal også kontantprisen og kredittkjøpsprisen opplyses.
+
+§ 6 a. Beregning av effektiv rente
+Beregningen av den effektive renten skal skje i samsvar med en matematisk formel som fastsettes av Kongen i forskrift. Den effektive renten uttrykkes i prosent pr år av den del av kontantprisen som kjøperen får kreditt for, og i tilfelle under hensyn til nedbetalingen av kredittbeløpet. Den effektive renten skal beregnes på grunnlag av alle kostnader som forbrukeren skal betale for kreditten. Det skal likevel ses bort fra følgende kostnader:
+  a) misligholdskostnader,
+  b) kostnader ved pengetransaksjoner, unntatt når kjøperen ikke har rimelige valgmuligheter når det gjelder bruk av slike tjenester og slike kostnader er unormalt høye,
+  c) kostnader ved å føre en konto til bruk ved tilbakebetaling av kreditten og betaling av renter og andre kostnader, unntatt når kjøperen ikke har rimelige valgmuligheter når det gjelder tilbakebetalingsmåten og slike kostnader er unormalt høye; kostnader ved innkrevning av betalingene skal likevel tas med i beregningsgrunnlaget,
+  d) kostnader for innmelding i foreninger eller sammenslutninger som pådras i henhold til en annen avtale enn kredittavtalen, selv om disse kostnadene har innvirkning på kredittvilkårene,
+  e) forsikrings- eller garantikostnader; likevel medtas slike som i tilfelle av kjøperens død, invaliditet, sykdom eller arbeidsløshet skal sikre kredittyteren hel eller delvis tilbakebetaling av den samlede kreditt med renter og andre kostnader, og som kredittyteren forlanger som betingelse for ytelse av kreditten,
+  f) kostnader i tillegg til kjøpesummen, som skal betales uavhengig av om det gjøres opp kontant eller ved kreditt.
+Den effektive renten beregnes med utgangspunkt i forholdene på tidspunktet når kredittavtalen blir inngått. Beregningen foretas ut fra at kredittavtalen løper i det avtalte tidsrom, og at kredittyteren og kjøperen oppfyller sine forpliktelser etter avtalen.
+For kredittavtaler som gir adgang til å endre størrelsen av kostnader som inngår i beregningen av den effektive renten, skal utgangspunktet for beregningen være at størrelsen på kostnadene ikke endres i kredittavtalens løpetid.
+Hvis ikke noe annet er angitt, skal ved beregningen av den effektive rente kreditten regnes å bli stilt til rådighet og tilbakebetalingen å skje på det tidligste tidspunkt dette kan skje etter avtalebestemmelsene.
 
 § 7. Minste kontantinnsats
 For forbrukerkredittkjøp kan Kongen gi forskrifter om at minst 20 pst av varens kontantpris skal betales kontant.
@@ -105,9 +119,11 @@ Ved forbrukerkredittkjøp kan kjøperen overfor annen kredittyter enn selgeren g
 Har kjøperen pengekrav som etter første ledd kan gjøres gjeldende mot kredittyteren, er kredittyterens ansvar begrenset til det beløp han har mottatt av kjøperen i anledning av kjøpet
 Reglene i paragrafen her gjelder ikke for kjøperens innsigelser eller pengekrav mot en kredittyter som har fått seg overført fordringen på kjøperen.
 
+§ 8 a. Kjøperens innsigelser ved overdragelse eller pantsetting av kredittyterens fordring
+Ved overdragelse eller pantsetting av kredittyterens fordring kan kjøperen ved forbrukerkredittkjøp, hvis ikke noe annet er fastsatt i lov, gjøre gjeldende overfor erververen eller panthaveren de samme innsigelser og motkrav som han kunne gjort gjeldende overfor den opprinnelige kreditor på grunnlag av kjøpet eller kredittforholdet.
+
 § 9. Forbud mot bruk av veksel m m
-For en fordring i forbindelse med forbrukerkredittkjøp må det ikke utstedes veksel. Det samme gjelder annen skylderklæring som ved overdragelse eller Pantsetting avskjærer eller innskrenker kjøperens rett til å gjøre gjeldende innsigelser på grunnlag av kjøpet overfor den som i god tro har ervervet dokumentet.
-[usikker: LOV-1992-11-27-113]
+For en fordring i forbindelse med forbrukerkredittkjøp må det ikke utstedes veksel. Det samme gjelder annen skylderklæring som ved overdragelse eller pantsetting avskjærer eller innskrenker kjøperens rett til å gjøre gjeldende innsigelser eller pengekrav han, på grunnlag av kjøpet eller kredittavtalen, kunne gjort gjeldende mot den opprinnelige kredittyter, overfor den som i god tro har ervervet dokumentet.
 
 Forbrukerkredittkjøp og andre kredittkjøp
 
@@ -161,8 +177,7 @@ Reglene i første ledd er ikke til hinder for at kredittyteren ved salgspant som
 Kap VI Nærmere forskrifter. Tilsyn. Straff
 
 § 28. Forskrifter om opplysningsplikt
-Kongen kan gi utfyllende forskrifter om hvordan opplysningsplikten etter §§ 4, 5 og 6 skal oppfylles. I forskriftene kan det bl a gis bestemmelser om bruk og godkjenning av formularer, om beregning av effektiv rente og om samordning med eventuelle regler om fradrag for renter og kostnader ved kredittkjøp etter skattelovgivningen.
-[usikker: LOV-1992-11-27-113]
+Kongen kan gi utfyllende forskrifter om beregningen av den effektive renten, jf § 6a og § 27a. Blant annet kan det gis bestemmelser om beregningen dersom det i avtalen ikke er fastsatt noe om tilbakebetalingstiden eller om maksimumsstørrelsen for en kreditt. Videre kan det gis forskrifter om hvordan opplysningsplikten etter §§ 4, 5 og 6, jf § 27a, skal oppfylles. I forskriftene kan det bl a gis bestemmelser om bruk og godkjenning av formularer, og om samordning med eventuelle regler om fradrag for renter og kostnader ved kredittkjøp etter skattelovgivningen.
 
 § 29. Forskrifter om forbrukerleie
 Kongen kan gi forskrifter om forbrukerleie som i realiteten tjener til å sikre et avhendingsvederlag, eller som ellers i det vesentlige fyller samme økonomiske funksjon som kredittsalg, selv om det ikke er meningen at leieren skal bli eier eller ha rett til å bli eier. I forskriftene kan det gis bestemmelser om:
