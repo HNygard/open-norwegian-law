@@ -374,7 +374,7 @@ final class Siblings {
         return before.stream().filter(words::contains).count() * 2 < Math.min(words.size(), before.size());
     }
 
-    private static Set<String> words(Unit unit) {
+    static Set<String> words(Unit unit) {
         return Pattern.compile("\\W+", Pattern.UNICODE_CHARACTER_CLASS).splitAsStream(unit.allText().toLowerCase())
                 .filter(word -> word.length() > 3).collect(Collectors.toSet());
     }

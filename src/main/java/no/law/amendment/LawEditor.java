@@ -440,7 +440,39 @@ final class LawEditor {
 
     private void applyInside(List<Amendment> amendments) {
         amendments.stream().collect(Collectors.groupingBy(a -> insideLaw(a.operation.place).get(0), LinkedHashMap::new, Collectors.toList()))
-                .values().forEach(this::applyInsideProvision);
+                .values().forEach(group -> {
+                    if (!changesOldText(group)) {
+                        applyInsideProvision(group);
+                    }
+                });
+    }
+
+    /** An act may change a § whose new text is passed, but not in force. Then its text is like the old one, and not like the new one. */
+    private boolean changesOldText(List<Amendment> amendments) {
+        Place place = insideLaw(amendments.get(0).operation.place).get(0);
+        Provision provision = law.provision(place.value);
+        if (place.kind != Kind.PARAGRAF || provision == null || provision.before.isEmpty()) {
+            return false;
+        }
+        Set<List<Place>> movesAway = amendments.stream().filter(a -> is(a, Action.RENUMBER)).map(a -> insideLaw(a.operation.place)).collect(Collectors.toSet());
+        List<Amendment> ofOldText = only(amendments, a -> is(a, Action.REPLACE) && a.unit != null && !movesAway.contains(insideLaw(a.operation.place))
+                && isOfOldText(Siblings.words(a.unit), words(provision.before), words(provision.ledd)));
+        if (ofOldText.isEmpty()) {
+            return false;
+        }
+        amendments.forEach(a -> failed.put(a, ofOldText.contains(a) ? "it changes the text " + place + " had before it was written anew"
+                : "another change of " + place + " was left out"));
+        return true;
+    }
+
+    private static boolean isOfOldText(Set<String> words, Set<String> before, Set<String> now) {
+        long inBefore = words.stream().filter(before::contains).count();
+        long inNow = words.stream().filter(now::contains).count();
+        return words.size() >= 8 && inBefore * 100 >= words.size() * 85 && (inBefore - inNow) * 100 >= words.size() * 30;
+    }
+
+    private static Set<String> words(List<Unit> ledd) {
+        return ledd.stream().flatMap(l -> Siblings.words(l).stream()).collect(Collectors.toSet());
     }
 
     /** When a move of ledd is left out, "tredje ledd første punktum" next to it may be in another ledd, and is left out too. */
@@ -665,6 +697,7 @@ final class LawEditor {
                         throw new CannotApply("there is a § " + value(amendment) + " already");
                     }
                     text.headingBefore = old.headingBefore;
+                    text.before = old.ledd;
                     text.changedBy.addAll(old.changedBy);
                     text.uncertain.addAll(old.uncertain);
                     chapter.provisions.set(i, text);
@@ -842,6 +875,8 @@ final class LawEditor {
             at = law.chapters.indexOf(old.get(0));
             text.get(0).parent = old.get(0).parent;
         }
+        text.stream().flatMap(c -> c.provisions.stream()).forEach(p -> old.stream().flatMap(c -> c.provisions.stream())
+                .filter(o -> o.number().equals(p.number())).forEach(o -> p.before = o.ledd));
         law.chapters.addAll(at, text);
         law.chapters.removeAll(old);
         Set<String> inText = numbers(text);
@@ -906,6 +941,8 @@ final class LawEditor {
         }
     }
 
+    private static final Pattern PROVISION_HEADER = Pattern.compile("(§ ?\\d+(?:[A-Z](?=-))?(?:-\\d+)?(?: ?[a-z])?)\\.\\s+(.*[^.;:,])");
+
     /** The text of a whole chapter: its heading, its §§, and its parts ("I. ...") with theirs. */
     private static List<Chapter> readChapter(List<Block> blocks, String number) {
         if (blocks.isEmpty() || !Provision.number(number).equals(NewTexts.chapterNumber(blocks.get(0).text()))) {
@@ -916,13 +953,13 @@ final class LawEditor {
         for (Block block : blocks.subList(1, blocks.size())) {
             List<Provision> provisions = out.get(out.size() - 1).provisions;
             Provision last = provisions.isEmpty() ? null : provisions.get(provisions.size() - 1);
+            Matcher header = PROVISION_HEADER.matcher(block.text());
             if (block.type == Block.Type.PROVISION) {
                 provisions.add(block.provision.copy());
+            } else if (block.items().isEmpty() && block.text().length() < 200 && header.matches()) { // older pages have it as a line
+                provisions.add(new Provision(header.group(1), header.group(2)));
             } else if (block.lawText || !block.items().isEmpty() && block.text().isEmpty()) {
-                if (last == null) {
-                    throw new CannotApply("text before the first § of the chapter");
-                }
-                NewTexts.addUnit(last.ledd, block.unit);
+                NewTexts.addUnit(last == null ? out.get(out.size() - 1).texts : last.ledd, block.unit);
             } else if (block.text().length() < 200 && block.items().isEmpty() && (last == null || !last.ledd.isEmpty())) {
                 Chapter part = new Chapter(block.text().replaceAll("\\s+", " "), 2);
                 part.parent = out.get(0);

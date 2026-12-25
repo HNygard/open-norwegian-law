@@ -809,6 +809,49 @@ public class ConsolidatorTest {
         assertEquals(result.law.chapters.get(1), result.law.chapters.get(2).parent);
     }
 
+    /** Folketrygdloven chapter 4 in LOV-1998-06-18-38 starts with "Bestemmelser om - formål står i § 4-1". */
+    @Test
+    void textBeforeTheFirstProvisionOfAChapter() {
+        Consolidated result = change(twoChapters(), "! Kapittel 2 skal lyde:", "! Kapittel 2. Ny slutt", "Bestemmelser om", "a) formål står i § 8", "b) klage står i § 10",
+                "§ 8 Åtte", "Ett.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Ny slutt: § 8");
+        assertEquals(Collections.singletonList("Bestemmelser om\na) formål står i § 8\nb) klage står i § 10"),
+                result.law.chapters.get(1).texts.stream().map(Unit::allText).collect(Collectors.toList()));
+        assertLedd(result, "§ 8", "Ett.");
+    }
+
+    /** LOV-2001-06-15-82, chapter 5A: older pages have "§ 5A-1. (Systemansvaret)" as a line of its own, and no header. */
+    @Test
+    void provisionHeadersThatAreLinesInAChapter() {
+        Consolidated result = change(twoChapters(), "! Nytt kapittel 3A skal lyde:", "! Kapittel 3A. Ansvar", "! § 3A-1. (Ansvaret)", "Ett.", "To.", "! I. Del", "! § 3A-2 a. Klage", "Tre.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 2. Slutt: § 8, § 9", "Kapittel 3A. Ansvar: § 3A-1", "I. Del: § 3A-2 a");
+        assertEquals("(Ansvaret)", result.law.provision("3a-1").title);
+        assertLedd(result, "§ 3A-1", "Ett.", "To.");
+        assertNotApplied(change(twoChapters(), "! Nytt kapittel 3 skal lyde:", "! Kapittel 3. Ansvar", "! § 10. Ansvaret", "! § 9. Klage", "Tre."), "§ 10 has no text");
+    }
+
+    /** Folketrygdloven § 14-16: LOV-2006-06-16-21 still changes the old §, as the chapter from LOV-2006-04-21-10 is not in force yet. */
+    @Test
+    void changeOfTheTextFromBeforeTheNewOne() {
+        String old = "Adopsjonspenger kan ytes gradert dersom begge foreldrene arbeider deltid gjennom stønadsperioden";
+        StructuredLaw law = law(new Chapter("Kapittel 1. Stønad", 1), provision("§ 5", null, new Unit(old + "."), new Unit("Andre.")));
+        for (String[] whole : new String[][]{{"! § 5 skal lyde:"}, {"! Kapittel 1 skal lyde:", "! Kapittel 1. Stønad"}}) {
+            List<String> first = new ArrayList<>(Arrays.asList(whole));
+            first.add(0, Pages.TEST_LAW);
+            first.addAll(Arrays.asList("§ 5 Fem", "Foreldrepenger følger arbeidstakerens uttak.", "To."));
+            Announcement written = read("LOV-2010-12-10-72", first.toArray(new String[0]));
+            Consolidated result = Consolidator.consolidate(law.copy(), Arrays.asList(written,
+                    read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 5 første ledd skal lyde:", old + " samlet.", "! § 5 annet ledd skal lyde:", "Ny to.")), null);
+            assertNotApplied(result, "it changes the text § 5 had before it was written anew", "another change of § 5 was left out");
+            assertLedd(result, "§ 5", "Foreldrepenger følger arbeidstakerens uttak.", "To.");
+            assertNotApplied(Consolidator.consolidate(law.copy(), Arrays.asList(written,
+                    read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 5 første ledd skal lyde:", old + " samlet.", "! Nåværende første og annet ledd blir annet og tredje ledd.")), null));
+            assertNotApplied(Consolidator.consolidate(law.copy(), Arrays.asList(written, read("LOV-2011-01-01-1", Pages.TEST_LAW, "! § 5 første ledd skal lyde:", "Adopsjonspenger kan ytes.")), null));
+        }
+    }
+
     @Test
     void insertChapterAndRenumber() {
         Consolidated result = change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Nytt", "§ 5 Fem", "Fem.",
