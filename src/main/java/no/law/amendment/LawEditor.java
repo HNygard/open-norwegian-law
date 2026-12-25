@@ -193,6 +193,20 @@ final class LawEditor {
     }
 
     /** The list that the last step of a place is in. */
+    /** "bokstav c skal lyde" may be a new one after b: not when the § is another after this act, or c starts a list further down. */
+    private boolean canBeNext(List<Amendment> group) {
+        Provision provision = provision(insideLaw(group.get(0).operation.place).get(0).value);
+        Set<String> numbers = group.stream().map(a -> Provision.number(value(a))).collect(Collectors.toSet());
+        return !newHolders.contains(provision.number()) && (kind(group.get(0)) == Kind.LEDD
+                || provision.ledd.stream().noneMatch(l -> startsLaterInList(l, numbers)));
+    }
+
+    private static boolean startsLaterInList(Unit unit, Set<String> numbers) {
+        String first = unit.items.isEmpty() || unit.items.get(0).marker == null ? "1" : Provision.number(unit.items.get(0).marker);
+        return !first.equals("1") && !first.equals("a") && numbers.contains(first)
+                || unit.items.stream().anyMatch(i -> startsLaterInList(i, numbers));
+    }
+
     private Siblings siblings(List<Place> place) {
         List<Place> steps = insideLaw(place);
         if (steps.size() < 2 || steps.get(0).kind != Kind.PARAGRAF) {
@@ -393,7 +407,7 @@ final class LawEditor {
         // the innermost first: their places are told in the numbers before the change
         lists.values().stream()
                 .sorted(Comparator.comparing(group -> -group.get(0).operation.place.size()))
-                .forEach(group -> attempt(group, () -> siblings(group.get(0).operation.place).change(group, !newHolders.contains(Provision.number(insideLaw(group.get(0).operation.place).get(0).value)))));
+                .forEach(group -> attempt(group, () -> siblings(group.get(0).operation.place).change(group, canBeNext(group))));
     }
 
     // ---- Whole §§

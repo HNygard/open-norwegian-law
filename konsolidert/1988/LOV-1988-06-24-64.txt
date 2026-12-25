@@ -10,7 +10,7 @@ Lov om utlendingers adgang til riket og deres opphold her (utlendingsloven) og e
 
 OPPHEVET ved LOV-2008-05-15-35
 
-IKKE FULLSTENDIG: 91 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
   LOV-1991-07-20-68: § 41 nåværende tredje ledd blir annet ledd nytt annet punktum. (not understood)
   LOV-1992-07-03-94: Tredje ledd skal lyde: (not understood)
   LOV-1992-07-03-94: Nytt fjerde ledd skal lyde: (not understood)
@@ -44,9 +44,6 @@ IKKE FULLSTENDIG: 91 endringer er ikke satt inn:
   LOV-1999-04-30-22: § 47 første ledd første del av første punktum skal lyde: (not understood)
   LOV-1999-04-30-22: § 47 annet ledd første del av første punktum skal lyde: (not understood)
   LOV-1999-04-30-22: § 57 første ledd første del av første punktum og bokstav c skal lyde: (not understood)
-  LOV-1999-07-16-67: § 27 første ledd bokstav c skal lyde: (§ 27 ledd 1 has no bokstav j)
-  LOV-1999-07-16-67: § 27 første ledd bokstav i og j skal lyde: (§ 27 ledd 1 has no bokstav j)
-  LOV-1999-07-16-67: § 27 første ledd bokstav i og j skal lyde: (§ 27 ledd 1 has no bokstav j)
   LOV-1999-07-16-67: § 47 tredje ledd skal lyde: (an earlier change of § 47 was left out)
   LOV-1999-07-16-67: Nåværende tredje til sjette ledd blir nye fjerde til syvende ledd. (an earlier change of § 47 was left out)
   LOV-1999-07-16-67: Nåværende tredje til sjette ledd blir nye fjerde til syvende ledd. (an earlier change of § 47 was left out)
@@ -87,16 +84,12 @@ IKKE FULLSTENDIG: 91 endringer er ikke satt inn:
   LOV-2006-01-06-1: Nåværende § 58 femte til åttende ledd blir fjerde til syvende ledd. (no § 58)
   LOV-2006-01-06-1: Nåværende § 58 femte til åttende ledd blir fjerde til syvende ledd. (no § 58)
   LOV-2006-01-06-1: Nåværende § 58 femte til åttende ledd blir fjerde til syvende ledd. (no § 58)
-  LOV-2006-06-30-37: § 27 første ledd bokstav j skal lyde: (an earlier change of § 27 was left out)
   LOV-2006-06-30-37: § 37 femte ledd skal lyde: (an earlier change of § 37 was left out)
-  LOV-2007-06-15-20: § 27 første ledd bokstav j skal lyde: (an earlier change of § 27 was left out)
   LOV-2007-06-15-20: Ny § 37 f DNA-testing skal lyde: (not understood)
   LOV-2007-06-15-20: Ny § 37 g Aldersundersøkelse skal lyde: (not understood)
   LOV-2007-06-29-41: § 37 d Utlendingsinternat skal lyde: (not understood)
   LOV-2009-01-09-1: § 37 fjerde ledd annet punktum skal lyde: (an earlier change of § 37 was left out)
   LOV-2009-01-09-1: I lov 30. juni 2006 nr. 37 om endringar i utlendingslova vert endringa i lov 24. juni 1988 nr. 64 om utlendingers adgang til riket og deres opphold her (utlendingsloven) § 37 femte ledd oppheva. (it changes LOV-2006-06-30-37, which changed the same §)
-  LOV-2009-06-19-38: § 45 første ledd bokstav h og bokstav i skal lyde: (§ 45 ledd 1 has no bokstav i)
-  LOV-2009-06-19-38: § 45 første ledd bokstav h og bokstav i skal lyde: (§ 45 ledd 1 has no bokstav i)
   LOV-2009-06-19-74: § 47 femte, sjette og åttende ledd oppheves. (an earlier change of § 47 was left out)
   LOV-2009-06-19-74: § 47 femte, sjette og åttende ledd oppheves. (an earlier change of § 47 was left out)
   LOV-2009-06-19-74: § 47 femte, sjette og åttende ledd oppheves. (an earlier change of § 47 was left out)
@@ -357,17 +350,17 @@ Kapittel 5. Bortvisning og utvisning
 Ved innreise eller innen sju dager etter innreise i riket kan det treffes vedtak om å bortvise utlending
   a) som ikke viser gyldig pass eller annet godkjent reisedokument eller visum når dette er nødvendig,
   b) som er utvist fra riket eller fra annet nordisk land med innreiseforbud som ennå gjelder, og utlendingen ikke har fått adgang til riket etter søknad,
-  c) som mangler slik tillatelse som er nødvendig etter kapittel 2,
+  c) som mangler slik tillatelse som er nødvendig etter kapittel 2 eller ikke kan sannsynliggjøre det oppgitte formålet med oppholdet,
   d) som ikke kan sannsynliggjøre å ha eller være sikret tilstrekkelige midler til opphold i riket og til hjemreise,
   e) som er straffet som nevnt i § 29 første ledd bokstav b eller c, eller når andre omstendigheter gir særlig grunn til å frykte at utlendingen her i riket eller i annet nordisk land vil begå straffbar handling som kan føre til fengselsstraff i mer enn tre måneder,
   f) i samsvar med reglene i den nordiske passkontrolloverenskomsten artikkel 6, når det er sannsynlig at utlendingen vil reise inn i annet nordisk land og trolig vil bli bortvist der fordi pass eller visum som er gyldig for innreise i landet mangler, eller det for øvrig foreligger bortvisningsgrunn i vedkommende land,
   g) som ifølge kompetent helsepersonell åpenbart lider av alvorlige psykiske forstyrrelser,
   h) som ikke har dekket utgifter som er blitt påført det offentlige i forbindelse med at utlendingen tidligere er ført ut av riket, jfr. § 46 første ledd,
-  i) når hensynet til rikets sikkerhet eller tvingende samfunnsmessige hensyn gjør det nødvendig.
+  i) som er innmeldt i Schengen informasjonssystem (SIS) med henblikk på ikke å tillate innreise,
+  j) når det er nødvendig av hensyn til Norges eller annet Schengen-lands nasjonale sikkerhet, offentlige orden, folkehelse eller internasjonale forbindelser.
 Sjudagersfristen anses overholdt dersom sak om bortvisning er reist innen sju dager.
 Påberoper en utlending seg å være flyktning eller for øvrig gir opplysninger som tyder på at beskyttelsesreglene i § 15 første ledd vil komme til anvendelse, skal saken forelegges Utlendingsdirektoratet til behandling og avgjørelse.
 Kongen kan ved forskrift gi regler om unntak fra bestemmelsene i første ledd for innehaver av visum eller oppholdstillatelse utstedt av land som deltar i Schengensamarbeidet. Med oppholdstillatelse menes her tillatelse som nevnt i § 34a første ledd.
-[usikker: LOV-1999-07-16-67, LOV-2006-06-30-37, LOV-2007-06-15-20]
 
 § 28. Bortvisning etter innreise
 Utlending kan bortvises etter reglene i § 27 første ledd også etter utløpet av sjudagersfristen.
@@ -547,10 +540,10 @@ Kongen kan gi bestemmelser om:
   e) at Arbeids- og velferdsetaten skal gi melding til politiet om de utlendinger som søker eller får arbeid,
   f) at folkeregistermyndigheten skal gi melding til politiet om utlendinger som meldes inn og ut,
   g) at utdanningsinstitusjoner etter anmodning skal gi politiet fortegnelse over utenlandske elever eller studenter,
-  h) at offentlig myndighet etter anmodning skal gi utlendingsmyndighetene opplysninger til bruk i sak etter loven her om utlendingers navn og adresse uten hinder av taushetsplikt etter lov av 13. desember 1991 nr. 81 om sosiale tjenester m.v. § 8-8 eller lov av 17. juli 1992 nr. 100 om barneverntjenester § 6-7.
+  h) at offentlig myndighet etter anmodning skal gi utlendingsmyndighetene opplysninger til bruk i sak etter loven her om utlendingers navn og adresse uten hinder av taushetsplikt etter lov av 13. desember 1991 nr. 81 om sosiale tjenester m.v. § 8-8 eller lov av 17. juli 1992 nr. 100 om barneverntjenester § 6-7,
+  i) at offentlig myndighet etter anmodning skal gi utlendingsmyndighetene opplysninger om referansepersonen i en sak om familieinnvandring har mottatt økonomisk stønad etter sosialtjenesteloven det siste året før opplysningene avgis. Opplysningene gis uten hinder av taushetsplikt i sosialtjenesteloven § 8-8.
 Kongen kan gi nærmere regler om hvilke opplysninger fortegnelsene skal inneholde og om innholdet av opplysningsplikten etter denne paragrafen.
 Den det skal gis melding om, plikter å gi de opplysninger som er nødvendige for at meldeplikten kan bli oppfylt.
-[usikker: LOV-2009-06-19-38]
 
 § 46. Ansvar for utgifter m.v.
 Utlending som i medhold av loven føres ut av riket, plikter å betale utgiftene ved sin egen utreise. Utlendingen skal også betale utgifter til vakthold når dette er nødvendig fordi utlendingen ikke vil forlate riket frivillig. Kravet er tvangsgrunnlag for utlegg og kan dessuten gi grunnlag for bortvisning ved senere innreise, jfr. § 27 første ledd bokstav h. Politiet kan beslaglegge billetter hos utlendingen til bruk ved utreise.

@@ -10,10 +10,7 @@ Lov om verdipapirhandel.
 
 OPPHEVET ved LOV-1997-06-19-79
 
-IKKE FULLSTENDIG: 50 endringer er ikke satt inn:
-  LOV-1989-06-09-28: § 1 første ledd bokstav e)-g) skal lyde: (§ 1 ledd 1 has no bokstav f)
-  LOV-1989-06-09-28: § 1 første ledd bokstav e)-g) skal lyde: (§ 1 ledd 1 has no bokstav f)
-  LOV-1989-06-09-28: § 1 første ledd bokstav e)-g) skal lyde: (§ 1 ledd 1 has no bokstav f)
+IKKE FULLSTENDIG: 46 endringer er ikke satt inn:
   LOV-1989-06-09-28: § 35 første setning skal lyde: (§ 35 has 4 ledd)
   LOV-1989-06-09-28: § 2 Andre definisjoner bokstav e)-i) skal lyde: (not understood)
   LOV-1989-06-09-28: Nåværende bokstav e) og f) blir ny bokstav j) og k). (not understood)
@@ -27,7 +24,6 @@ IKKE FULLSTENDIG: 50 endringer er ikke satt inn:
   LOV-1991-11-08-75: § 49 Ugyldighet ved misbruk av fortrolig selskapsinformasjon oppheves (not understood)
   LOV-1993-01-08-1: § 5 B annet ledd skal lyde: (no § 5b)
   LOV-1993-06-11-83: 35. I lov av 14. juni 1985 nr. 61 om verdipapirhandel skal § 5c fjerde ledd fjerde punktum lyde: (no § 5c)
-  LOV-1993-12-20-140: § 1 bokstav b skal lyde: (an earlier change of § 1 was left out)
   LOV-1993-12-20-140: § 4 tredje, fjerde og femte ledd skal lyde: (§ 4 has no ledd 4)
   LOV-1993-12-20-140: § 4 tredje, fjerde og femte ledd skal lyde: (§ 4 has no ledd 4)
   LOV-1993-12-20-140: § 4 tredje, fjerde og femte ledd skal lyde: (§ 4 has no ledd 4)
@@ -73,12 +69,14 @@ Kap. 1 Alminnelige bestemmelser
 § 1-1. Verdipapirer
 I denne lov forstås med verdipapir
   a) norske eller utenlandske obligasjoner – ihendehaverobligasjoner eller andre omsetningsgjeldsbrev hvorav det utstedes eller registreres mange i sammenheng og med lik tekst (mengdegjeldsbrev) – unntatt obligasjoner tilknyttet leierett til bolig;
-  b) norske eller utenlandske aksjer eller lignende papirer som gir rett til forholdsmessig andel i kapital i et aksjeselskap, kommandittaksjeselskap, aksjefond eller lignende selskap – unntatt aksjer og andeler i boligselskap;
+  b) norske eller utenlandske aksjer eller lignende papirer som gir rett til forholdsmessig andel i kapital i et aksjeselskap, kommandittaksjeselskap, verdipapirfond eller lignende selskap – unntatt aksjer og andeler som går inn under lov av 16. juni 1989 nr. 53 om eiendomsmegling § 1-1 første ledd nr. 3 og 4.
   c) tegningsrettsbevis, tildelingsbevis, interimsbevis eller lignende bevis på rett til verdipapirer som nevnt 1 bokstavene a og b;
   d) rente- og utbyttekuponger knyttet til verdipapirer som nevnt i bokstavene a og b;
-  e) andre verdipapirer etter departementets bestemmelse.
+  e) opsjoner knyttet til verdipapirer som nevnt i bokstavene a) eller b) og som er beregnet på alminnelig omsetning.
+  f) indeksopsjoner som er beregnet på alminnelig omsetning.
+  g) andre verdipapirer eller lignende fondsaktiver som er beregnet på alminnelig omsetning, etter departementets bestemmelse.
 Kongen kan bestemme at en eller flere av denne lovens bestemmelser skal få anvendelse på andeler i andre selskaper eller foretak enn dem som er nevnt i første ledd, bokstav b.
-[usikker: LOV-1989-06-09-28, LOV-1993-12-20-140, LOV-1996-06-07-25]
+[usikker: LOV-1996-06-07-25]
 
 § 1-2. Andre definisjoner
 I denne lov forstås med

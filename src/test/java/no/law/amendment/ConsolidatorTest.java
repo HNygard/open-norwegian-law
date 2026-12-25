@@ -767,10 +767,34 @@ public class ConsolidatorTest {
         assertNotApplied(change(law, "! Gjeldende § 41 oppheves. Gjeldende § 42 blir § 41.", "! § 41 annet ledd skal lyde:", "Ny."), "§ 41 has no ledd 2");
     }
 
+    /** LOV-1992-04-10-42: the list of § 9-3 is split here, and its nr. 2 stands under a later ledd. */
+    @Test
+    void nextNumberThatStartsAnotherList() {
+        Unit first = new Unit("Fordringer:");
+        first.items.add(new Unit("1", "Lønn."));
+        Unit second = new Unit("Lønn forfaller hver måned.");
+        second.items.add(new Unit("2", "Feriepenger."));
+        second.items.add(new Unit("3", "Pensjon."));
+        assertNotApplied(change(law(new Chapter(null, 0), provision("§ 5", null, first, second)), "! § 5 første ledd nr. 2 skal lyde:", "2. Feriepenger for fjoråret."),
+                "§ 5 ledd 1 has no nr 2");
+    }
+
     /** Its text is somewhere else, or we could not read it. */
     @Test
     void firstLeddOfAnEmptyProvision() {
         assertNotApplied(change(law(new Chapter(null, 0), provision("§ 5", null)), "! § 5 første ledd skal lyde:", "Ny."), "§ 5 has no ledd 1");
+    }
+
+    /** LOV-2016-06-17-58: "bokstav d til f skal lyde:" in a list that ends with d. */
+    @Test
+    void nextLetterWithoutTheWordNew() {
+        List<String> more = change(withList(), "! § 5 første ledd bokstav b til d skal lyde:", "b) B", "c) C", "d) D")
+                .law.provision("5").ledd.get(0).items.stream().map(i -> i.marker + " " + i.text).collect(Collectors.toList());
+        assertEquals(Arrays.asList("a ah", "b B", "c C", "d D"), more);
+        assertNotApplied(change(withList(), "! § 5 første ledd bokstav e skal lyde:", "e) E"), "§ 5 ledd 1 has no bokstav e");
+        assertNotApplied(change(threeLedd(), "! § 5 første ledd bokstav a skal lyde:", "a) A"), "§ 5 ledd 1 has no bokstav a");
+        assertNotApplied(change(withList(), "! § 5 første ledd bokstav b oppheves.", "! § 5 første ledd bokstav d skal lyde:", "d) D"),
+                "§ 5 ledd 1 has no bokstav d", "§ 5 ledd 1 has no bokstav d");
     }
 
     /** The act counts otherwise than we do: its fourth ledd is the third one here. */
