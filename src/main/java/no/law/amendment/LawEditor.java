@@ -868,12 +868,12 @@ final class LawEditor {
         if (old.isEmpty() && numbers(text).isEmpty()) {
             takeProvisions(text.get(0), Provision.number(value(amendment)) + "-");
         }
-        int at;
-        if (old.isEmpty()) {
-            at = positionOfChapter(Provision.number(value(amendment)));
-        } else {
-            at = law.chapters.indexOf(old.get(0));
-            text.get(0).parent = old.get(0).parent;
+        Chapter lower = old.isEmpty() ? lowerChapter(Provision.number(value(amendment))) : null;
+        int at = old.isEmpty() ? positionAfter(lower) : law.chapters.indexOf(old.get(0));
+        Chapter beside = old.isEmpty() ? lower : old.get(0);
+        if (beside != null) {
+            text.get(0).parent = beside.parent;
+            text.forEach(c -> c.level += beside.level - 1);
         }
         text.stream().flatMap(c -> c.provisions.stream()).forEach(p -> old.stream().flatMap(c -> c.provisions.stream())
                 .filter(o -> o.number().equals(p.number())).forEach(o -> p.before = o.ledd));
@@ -924,17 +924,29 @@ final class LawEditor {
         }
     }
 
-    /** After the last chapter with a lower number and its parts. */
-    private int positionOfChapter(String number) {
-        int at = law.chapters.size();
-        for (int i = law.chapters.size() - 1; i >= 0; i--) {
-            String other = NewTexts.chapterNumber(law.chapters.get(i).name);
-            if (other != null && law.chapters.get(i).level <= 1 && NumberOrder.CHAPTERS.compare(other, number) < 0) {
-                at = i + 1;
-                break;
+    /** The chapter with the highest lower number, or null. Chapters may stand inside "Del I", and have parts "I. ..." of their own. */
+    private Chapter lowerChapter(String number) {
+        boolean named = law.chapters.stream().anyMatch(LawEditor::isCalledChapter);
+        Chapter lower = null;
+        for (Chapter chapter : law.chapters) {
+            String other = NewTexts.chapterNumber(chapter.name);
+            if (other != null && (named ? isCalledChapter(chapter) : chapter.level <= 1) && NumberOrder.CHAPTERS.compare(other, number) < 0
+                    && (lower == null || NumberOrder.CHAPTERS.compare(other, NewTexts.chapterNumber(lower.name)) > 0)) {
+                lower = chapter;
             }
         }
-        while (at < law.chapters.size() && (law.chapters.get(at).parent != null || NewTexts.chapterNumber(law.chapters.get(at).name) == null)) {
+        return lower;
+    }
+
+    private static boolean isCalledChapter(Chapter chapter) {
+        return chapter.name != null && chapter.name.toLowerCase().startsWith("kap");
+    }
+
+    /** After the chapter and its parts, and after what has no number and stands beside it. */
+    private int positionAfter(Chapter chapter) {
+        int at = chapter == null ? law.chapters.size() : law.chapters.indexOf(chapter) + 1;
+        while (at < law.chapters.size() && (law.chapters.get(at).level > chapter.level
+                || chapter.parent == null && NewTexts.chapterNumber(law.chapters.get(at).name) == null)) {
             at++;
         }
         return at;
