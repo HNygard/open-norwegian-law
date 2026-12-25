@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-15-97, LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-200
 
 Lov om foretakspensjon.
 
-IKKE FULLSTENDIG: 62 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 70 endringer er ikke satt inn:
   LOV-2000-12-21-107: § 1-2 første ledd ny bokstav i til l skal lyde: (§ 1-2 has text between its ledd)
   LOV-2000-12-21-107: § 1-2 første ledd ny bokstav i til l skal lyde: (§ 1-2 has text between its ledd)
   LOV-2000-12-21-107: § 1-2 første ledd ny bokstav i til l skal lyde: (§ 1-2 has text between its ledd)
@@ -59,10 +59,18 @@ IKKE FULLSTENDIG: 62 endringer er ikke satt inn:
   LOV-2010-12-17-83: § 5-6 første ledd bokstav b skal lyde: (an earlier change of § 5-6 was left out)
   LOV-2010-12-17-83: § 5-7 tredje ledd og nytt fjerde ledd skal lyde: (an earlier change of § 5-7 was left out)
   LOV-2010-12-17-83: § 5-7 tredje ledd og nytt fjerde ledd skal lyde: (an earlier change of § 5-7 was left out)
-  LOV-2010-12-17-83: Kapittel 5 nytt avsnitt II a skal lyde: (1 places, no text)
+  LOV-2010-12-17-83: § 5-13 første og annet ledd oppheves. Nåværende tredje ledd blir første ledd. (an earlier change of § 5-13 was left out)
+  LOV-2010-12-17-83: § 5-13 første og annet ledd oppheves. Nåværende tredje ledd blir første ledd. (an earlier change of § 5-13 was left out)
+  LOV-2010-12-17-83: § 5-13 første og annet ledd oppheves. Nåværende tredje ledd blir første ledd. (an earlier change of § 5-13 was left out)
+  LOV-2010-12-17-83: Gjeldende § 6-8 blir § 6-7. (there is a § 6-7 already)
+  LOV-2010-12-17-83: § 9-2 første ledd skal lyde: (an earlier change of § 9-2 was left out)
+  LOV-2010-12-17-83: § 9-3 annet ledd skal lyde: (an earlier change of § 9-3 was left out)
+  LOV-2010-12-17-83: § 9-3 fjerde ledd skal lyde: (an earlier change of § 9-3 was left out)
+  LOV-2010-12-17-83: § 9-5 tredje ledd skal lyde: (an earlier change of § 9-5 was left out)
+  LOV-2010-12-17-83: § 9-6 første ledd skal lyde: (an earlier change of § 9-6 was left out)
+  LOV-2010-12-17-83: § 15-5 sjette ledd skal lyde: (an earlier change of § 15-5 was left out)
   LOV-2012-12-14-84: § 2-3 annet ledd nytt annet punktum skal lyde: (an earlier change of § 2-3 was left out)
   LOV-2012-12-14-84: § 5-6 annet ledd første punktum skal lyde: (an earlier change of § 5-6 was left out)
-  LOV-2012-12-14-84: § 5-7 d tredje ledd nytt annet punktum skal lyde: (no § 5-7d)
   LOV-2013-12-13-106: § 2-9 skal lyde: (no § 2-9)
   LOV-2013-12-13-106: § 2-11 første ledd skal lyde: (no § 2-11)
   LOV-2015-12-04-96: § 2-2 annet ledd første punktum skal lyde: (an earlier change of § 2-2 was left out)
@@ -409,6 +417,32 @@ Endring i lønn som følge av særskilt avtale eller av den alminnelige lønnsut
 (3) I de siste to år før et medlem vil nå pensjonsalderen og i det år dette skjer, kan grensen for medlemmets samlede pensjonsytelser etter paragrafen her ikke beregnes på grunnlag av høyere lønn enn gjennomsnittet av medlemmets årslønn i disse tre årene.
 [usikker: LOV-2000-12-21-107, LOV-2010-12-17-83]
 
+II a Uttak av alderspensjon mv.
+
+§ 5-7 a. Alder ved uttak av alderspensjon
+En arbeidstaker kan tidligst ta ut alderspensjon ved fylte 62 år. Kongen kan fastsette regler om uttak av alderspensjon før fylte 62 år for stillinger som:
+  a) medfører uvanlig fysisk eller psykisk belastning for de ansatte, eller
+  b) krever at de ansatte har særlige fysiske eller psykiske egenskaper for at arbeidet skal bli tilfredsstillende utført på forsvarlig måte.
+Det kan ikke stilles som vilkår i regelverket at alderspensjon bare kan eller må tas ut samtidig med uttak av alderspensjon fra folketrygden. Det kan heller ikke stilles som vilkår at arbeidstakeren ikke har heltids- eller deltidsstilling i foretaket eller hos annen arbeidsgiver.
+
+§ 5-7 b. Uttak av alderspensjon
+Medlem skal gi pensjonsinnretningen melding som angir fra hvilket tidspunkt alderspensjon skal utbetales. Dersom det ikke er sendt melding om uttak av alderspensjon innen fylte 75 år, skal pensjonen uansett utbetales.
+Medlem kan i meldingen bestemme at uttaket av alderspensjon bare skal gjelde en del av pensjonsytelsen. Graden av uttak kan likevel ikke være mindre enn det som er nødvendig for at samlet årlig pensjon utgjør om lag 20 prosent av folketrygdens grunnbeløp.
+Uttaksgraden kan på ethvert tidspunkt etter uttak fram til fylte 75 år endres til fullt uttak av pensjon. Uttaksgraden kan for øvrig endres ved nådd opptjeningsalder og deretter på tidspunkter fastsatt i regelverket. Ved fylte 75 år skal uttaket uansett endres til fullt uttak.
+Medlem som mottar uførepensjon etter § 6-1, kan ikke samtidig ta ut alderspensjon i den utstrekning samlet uførepensjon og alderspensjon overstiger en pensjonsgrad på 100 prosent. Blir arbeidstaker ufør etter uttak av alderspensjon, reduseres alderspensjonsutbetalingen slik at pensjonsgraden ikke overskrider 100 prosent.
+
+§ 5-7 c. Forsikringsteknisk omregning av pensjonsytelser
+Dersom et medlem tar ut alderspensjon enten før eller etter nådd opptjeningsalder, skal alderspensjonen omregnes på forsikringsteknisk grunnlag ut fra beregningsgrunnlaget på uttakstidspunktet og lengden av utbetalingsperioden.
+Dersom uttaksgraden, utbetalingstiden eller opphørstidspunktet senere endres av medlemmet, skal alderspensjonen omregnes på forsikringsteknisk grunnlag ut fra beregningsgrunnlaget på endringstidspunktet. Endringer i utbetalingstiden og opphørstidspunktet kan ikke gjøres etter fylte 75 år. Alderspensjon som skal ytes så lenge medlemmet lever, kan heller ikke omdannes av medlemmet til opphørende alderspensjonsytelse.
+Ved omregning av alderspensjon etter første eller annet ledd skal forsikringsteknisk kontantverdi av ytelsene være den samme før og etter omregningen. Ved uttak av pensjon før opptjeningsalder kan likevel institusjonen gjøre et standardfradrag i premiereserven. Standardfradraget kan i tilfelle være inntil 0,5 prosent av premiereserven ved uttak ved 62 år og skal reduseres forholdsmessig per år ved senere uttak fram til opptjeningsalder, med mindre Kongen ved forskrift har fastsatt andre regler for beregning av standardsatser for fradraget.
+
+§ 5-7 d. Opplysningsplikt om pensjonsytelser
+Pensjonsinnretningen skal i løpet av det året en arbeidstaker fyller 61 år gi vedkommende informasjon om beregnet årlig pensjonsytelse ved uttak av pensjon fra hvert av årene fra fylte 62 år til opptjeningsalder, henholdsvis med og uten fortsatt opptjening fram til opptjeningsalder. Det skal også gis informasjon om retten til pensjonsopptjening ved arbeid etter opptjeningsalder.
+Dersom pensjonsinnretningen krever et standardfradrag i henhold til § 5-7 c tredje ledd, skal det opplyses om størrelsen på fradraget og betydningen av dette.
+Første og annet ledd gjelder tilsvarende når pensjonsinnretningen mottar melding etter § 5-7 b om uttak av pensjon før nådd opptjeningsalder. Er utbetalingstiden for pensjonen redusert i forhold til pensjonsplanen, skal pensjonsinnretningen gi fripoliseinnehaveren skriftlig informasjon om eventuelle muligheter til å redusere uttaket fra andre pensjonsleverandører, herunder adgangen til å redusere uttaksgraden for alderspensjonen fra folketrygden frem til fylte 75 år.
+Informasjonen etter denne bestemmelsen skal gis skriftlig og på en oversiktlig og lett forståelig måte.
+Kongen kan gi nærmere regler om opplysningsplikt for pensjonsinnretninger.
+
 II Endringer i pensjonsplanen m.v.
 
 § 5-8. Endring av pensjonsytelsene
@@ -438,7 +472,7 @@ II Endringer i pensjonsplanen m.v.
 (1) Årlig utbetaling av alderspensjon kan ikke overstige differansen mellom 10,2 G og beregnet folketrygd etter § 5-5 første ledd for lønnsgrunnlag lik 12 G, der grunnpensjonen settes til grunnbeløpet.
 (2) Gir premiereserven grunnlag for større årlige utbetalinger enn det som framkommer av første ledd, skal utbetaling av alderspensjon fordeles over flere år.
 (3) Dersom institusjonen ikke garanterer alderspensjonen, skal pensjonen i ett enkelt år ikke være større enn at samme alderspensjon etter beregningsgrunnlaget vil kunne utbetales hvert år i gjenværende utbetalingsperiode.
-[usikker: LOV-2000-12-21-107]
+[usikker: LOV-2000-12-21-107, LOV-2010-12-17-83]
 
 Kapittel 6 Uførepensjon. Premiefritak ved uførhet
 
@@ -448,16 +482,18 @@ Foretaket skal tegne forsikring som gir rett til premie- og innskuddsfritak unde
 § 6-7. Premiefritak under uførhet
 (1) Det kan i regelverket fastsettes at det for medlemmer som blir uføre, skal være premiefritak under uførhet i samsvar med uføregraden. Regelverket skal ha slike regler når pensjonsordningen omfatter uførepensjon.
 Reglene om uførepensjon i §§ 6-1 første og tredje ledd, 6-2 og 6-3 første ledd gjelder tilsvarende.
+[usikker: LOV-2010-12-17-83]
 
 § 6-8. Alminnelige regler
 (1) Bestemmelsene i §§ 5-2 til 5-9 gjelder tilsvarende for uførepensjoner så langt de passer.
+[usikker: LOV-2010-12-17-83]
 
 Kapittel 7 Pensjoner til etterlatte
 
 § 7-1. Barnepensjon
 (1) Omfatter pensjonsordningen barnepensjon, skal det i regelverket fastsettes regler om vilkårene for slik pensjon. Pensjonsordningen kan gi rett til barnepensjon til barn som medlemmet ved sin død pliktet å forsørge eller forsørget.
 (2) Barnepensjonen skal løpe fra medlemmets død og skal senest opphøre når barnet fyller 21 år. Er barnet blitt ufør før opphørstidspunktet, utbetales barnepensjon så lenge uførheten varer.
-(3) Barnepensjonen skal fastsettes som en del av medlemmets alderspensjon eller lønn ved medlemmets død. Dør medlemmet før pensjonsalderen er oppnådd, skal den tjenestetid som følger av § 4-3 tredje ledd legges til grunn. Det kan likevel fastsettes regler om minstebeløp for pensjon til hvert barn, beregning av ytelsene etter antall barn, og høyere ytelser til foreldreløse barn.
+Barnepensjonen skal fastsettes som en del av medlemmets alderspensjon eller lønn ved medlemmets død. Dør medlemmet før nådd opptjeningsalder, skal den tjenestetid som følger av § 4-3 tredje ledd legges til grunn. Det kan likevel fastsettes regler om minstebeløp for pensjon til hvert barn, beregning av ytelsene etter antall barn, og høyere ytelser til foreldreløse barn.
 
 § 7-2. Ektefellepensjon
 (1) Omfatter pensjonsordningen ektefellepensjon, skal det i regelverket fastsettes regler om vilkårene for slik pensjon. Det kan ikke fastsettes forskjellige regler for ektefeller av ulike kjønn.
@@ -467,7 +503,7 @@ Kapittel 7 Pensjoner til etterlatte
 (1) Fraskilt ektefelles rett til etterlattpensjon bestemmes av reglene i ekteskapslovgivningen.
 
 § 7-4. Ektefellepensjonens størrelse
-(1) Ektefellepensjonen skal fastsettes som en del av medlemmets alderspensjon eller lønn ved medlemmets død. Dør medlemmet før fastsatt pensjonsalder, skal den tjenestetid som følger av § 4-3 tredje ledd legges til grunn.
+Ektefellepensjonen skal fastsettes som en del av medlemmets alderspensjon eller lønn ved medlemmets død. Dør medlemmet før nådd opptjeningsalder, skal den tjenestetid som følger av § 4-3 tredje ledd legges til grunn.
 (2) I regelverket kan det fastsettes at det skal gjøres fradrag i ektefellepensjonen etter reglene om forventet og faktisk ervervsinntekt i §§ 7-5 og 7-6.
 
 § 7-5. Ektefelle som ikke har fylt 67 år
@@ -475,7 +511,7 @@ Kapittel 7 Pensjoner til etterlatte
 (2) Er forventet årlig ervervsinntekt fastsatt i folketrygden, skal denne legges til grunn. For øvrig skal ervervsinntekten settes til det beløp som ektefellen ut fra alder, ervervsevne, foreliggende ervervsmuligheter og omstendighetene ellers må antas å kunne skaffe seg. Endrer forholdene seg vesentlig, skal forventet ervervsinntekt fastsettes på nytt.
 
 § 7-6. Ektefelle som er mellom 67 og 70 år
-(1) I etterlattpensjon til ektefelle som har nådd folketrygdens pensjonsalder, men ikke folketrygdens aldersgrense, skal fradrag ved ervervsprøving utgjøre 40 prosent av den del av årlig faktisk ervervsinntekt som overstiger 8 ganger grunnbeløpet i folketrygden. Det skal likevel ikke gjøres fradrag i årlig pensjon for beløp som er mindre enn 10 prosent av grunnbeløpet.
+I etterlattepensjon til ektefelle som har fylt 67 år, men ikke 70 år, skal fradrag ved ervervsprøving utgjøre 40 prosent av den del av årlig faktisk ervervsinntekt som overstiger 8 ganger grunnbeløpet i folketrygden. Det skal likevel ikke gjøres fradrag i årlig pensjon for beløp som er mindre enn 10 prosent av grunnbeløpet.
 
 § 7-7. Etterlattpensjon til registrert partner
 (1) Omfatter pensjonsordningen ektefellepensjon, skal den også omfatte etterlattpensjon til registrert partner.
@@ -495,7 +531,7 @@ Del 3 Pensjonsordningens midler
 Kapittel 8 Alminnelige regler
 
 § 8-1. Midler knyttet til pensjonsordningen
-(1) En pensjonsordnings midler omfatter premiereserve til sikring av opptjent pensjon til enhver tid, premiefond og pensjonistenes overskuddsfond. Bufferfond knyttet til pensjonsordningen inngår også i pensjonsordningens midler.
+En pensjonsordnings midler omfatter premiereserve til sikring av opptjent pensjon til enhver tid, premiefond og pensjonistenes overskuddsfond. Bufferfond knyttet til pensjonsordningen inngår også i pensjonsordningens midler.
 Midler knyttet til fripolise omfattes ikke av pensjonsordningens midler.
 
 § 8-2. Rådighet over pensjonsordningens midler
@@ -514,13 +550,13 @@ Midler knyttet til fripolise omfattes ikke av pensjonsordningens midler.
 
 § 8-5. Fordeling av overskudd
 (1) Midler som tilføres pensjonsordningen som overskudd etter forsikringsvirksomhetsloven § 8-1 med tilhørende forskrifter, unntatt overskudd som nevnt i annet ledd, skal godskrives foretaket og overføres til premiefondet.
-Overskudd på premiereserve knyttet til pensjoner under utbetaling, skal tilføres pensjonistenes overskuddsfond. Inneholder regelverket bestemmelse som nevnt i § 5-10 tredje ledd, skal også overskudd på premiereserve knyttet til rett til alderspensjon for medlemmer som mottar uførepensjon, tilføres fondet.
+Overskudd på premiereserve knyttet til pensjoner under hel eller delvis utbetaling, skal tilføres pensjonistenes overskuddsfond. Inneholder regelverket bestemmelse som nevnt i § 5-10 tredje ledd, skal også overskudd på premiereserve knyttet til rett til alderspensjon for medlemmer som mottar uførepensjon, tilføres fondet.
 (3) Bestemmelsene i paragrafen her gjelder ikke for så vidt annet følger av regler gitt med hjemmel i § 9-7 eller av reglene om avkastning av investeringsportefølje i kapittel 11.
 
 § 8-6. Særregler for pensjonskasser
 (1) Avkastningen på midler som er tilført en pensjonskasse som ansvarlig kapital, skal ikke overstige en rente som står i rimelig forhold til størrelsen av innskutt kapital og den risiko som knytter seg til innskuddet.
 (2) Vedtektene for en pensjonskasse kan fastsette at en del av overskuddet etter § 8-1 i lov om forsikringsvirksomhet av 10. juni 1988 nr. 39, skal tilbakeholdes i pensjonskassen.
-(3) Bestemmelsene i § 8-3 første og annet ledd gjelder tilsvarende for forholdet mellom foretaket og sikkerhetsfond og egenkapital i pensjonskassen.
+Bestemmelsene i § 8-3 første og annet ledd gjelder tilsvarende for forholdet mellom foretaket og risikoutjevningsfond og egenkapital i pensjonskassen.
 
 § 8-7. Flytting av pensjonsordningen
 Midler knyttet til en foretakspensjonsordning kan overføres til annen pensjonsinnretning etter reglene i forsikringsvirksomhetsloven kapittel 6.
@@ -534,14 +570,14 @@ Kapittel 9 Premie. Premiereserve
 (1) Pensjonsordningen skal hvert år tilføres en premie som etter beregningsgrunnlaget for ordningen vil være tilstrekkelig til å sikre den rett til pensjon som medlemmene opptjener i løpet av året, med tillegg av årets risikopremier og kostnader etter beregningsgrunnlaget.
 (2) Er årets premie som følge av lønnsøkning høyere enn to ganger gjennomsnittet av premiene i de tre foregående år, kan en firedel av det beløp som overstiger premiefondet, innbetales neste år.
 (3) Fastsettes det ved opprettelsen av en pensjonsordning regler om medregning av tidligere tjenestetid i foretaket, kan den premiereserve som trengs for å sikre den rett til pensjon slik medregning innebærer, innbetales som premietillegg med en tredel i hvert år deretter.
-[usikker: LOV-2000-12-21-107]
+[usikker: LOV-2000-12-21-107, LOV-2010-12-17-83]
 
 § 9-3. Premieberegningen
 (1) Årets premie for pensjonsordningen skal beregnes etter de retningslinjer (beregningsgrunnlaget) som selskapet eller pensjonskassen har meddelt Kredittilsynet. Grunnlagsrenten for ordningen skal være i samsvar med regler fastsatt av departementet.
 (2) Er pensjonsalderen for en gruppe medlemmer satt høyere enn den laveste tillatte pensjonsalder, kan premien beregnes slik at premiebetaling opphører ved den laveste tillatte pensjonsalder. Omfatter pensjonsordningen premiefritak ved uførhet, skal premien beregnes slik at det ikke skal betales premie for medlemmer som blir uføre, likevel slik at premiefritaket skal reduseres forholdsmessig etter uføregraden.
 (3) Omfatter pensjonsordningen uførepensjon, skal premien beregnes slik at det ikke skal betales premie for medlemmer som får utbetalt uførepensjon. For medlemmer som får utbetalt delvis uførepensjon, reduseres premiefritaket forholdsmessig.
 (4) Omfatter pensjonsordningen etterlattpensjon, skal det legges til grunn at foretaket ikke skal betale premie for etterlattpensjon for medlemmer som dør før pensjonsalderen nås.
-[usikker: LOV-2000-12-21-107, LOV-2003-12-19-121]
+[usikker: LOV-2000-12-21-107, LOV-2003-12-19-121, LOV-2010-12-17-83]
 
 § 9-4. Arbeidstakernes tilskudd
 (1) Skal arbeidstakerne betale tilskudd til pensjonsordningen, kan det årlige tilskudd for hver arbeidstaker ikke settes høyere enn 4 prosent av arbeidstakerens lønn beregnet etter § 5-4.
@@ -552,13 +588,13 @@ Kapittel 9 Premie. Premiereserve
 (1) Kredittilsynet kan kreve at beregningsgrunnlaget for pensjonsordningen endres dersom beregningsgrunnlaget ikke gir betryggende sikkerhet for medlemmenes opptjente pensjon.
 (2) Det nye beregningsgrunnlaget skal legges til grunn ved beregning av premier som forfaller etter Kredittilsynets vedtak. Inndekning av manglende premiereserve etter det nye beregningsgrunnlaget kan fordeles over tre år med en tredel hvert år.
 (3) Regelverket skal inneholde forbehold om rett til endring av premien eller andre vilkår dersom vesentlige forutsetninger for beregningsgrunnlaget blir endret.
-[usikker: LOV-2000-12-21-107]
+[usikker: LOV-2000-12-21-107, LOV-2010-12-17-83]
 
 § 9-6. Innskuddspremie m.v.
 (1) Pensjonsordningen skal tilføres innskuddspremie for medlemmene i samsvar med det som er fastsatt i innskuddspremieplanen.
 (2) Omfatter pensjonsordningen også uførepensjon og etterlattpensjon, skal pensjonsordningen hvert år også tilføres årets premier for slike ytelser, jf. § 9-2 første ledd. § 9-3 tredje og fjerde ledd gjelder tilsvarende.
 (3) Kostnader etter beregningsgrunnlaget skal dekkes i tillegg til premie etter første og annet ledd.
-[usikker: LOV-2000-12-21-107, LOV-2005-06-10-45]
+[usikker: LOV-2000-12-21-107, LOV-2005-06-10-45, LOV-2010-12-17-83]
 
 § 9-7. Avkastning
 (1) Kongen kan fastsette at premiereserven for opptjent alderspensjon, i tillegg til midler tilført etter beregningsgrunnlaget, årlig skal tilføres en bestemt del av overskudd eller annen avkastning som tilføres pensjonsordningen.
@@ -585,17 +621,14 @@ Kapittel 10 Premiefond
   e) for meget betalt forskuddspremie for medlemmer som slutter i foretaket i løpet av året.
 
 § 10-3. Bruk av premiefondet
-(1) Premiefondet kan bare brukes til dekning av:
+Premiefondet kan bare brukes til dekning av:
   a) årets premie for pensjonsordning etter § 9-2 og § 9-6,
   b) overføring til pensjonistenes overskuddsfond etter § 5-11,
-  c) uførepensjon til medlemmer, dersom pensjonsordningen ikke omfatter uførepensjon,
-  d) alderspensjon til arbeidstaker som ikke har nådd den fastsatte pensjonsalder i ordningen, men som har fylt 67 år eller i tilfelle en lavere alder fastsatt etter § 4-1 annet ledd.
-  e) overføring som nevnt i § 11-1 fjerde ledd.
-  f) kostnad i henhold til §§ 15-5 syvende ledd og 15-6 femte ledd.
-  g) kostnad i henhold til § 2-12 fjerde ledd.
-Foretaket kan ikke bruke midler i premiefondet til formål som nevnt i første ledd bokstav b til d, f og g, med mindre premiefondet fortsatt vil være tilstrekkelig til å sikre at årets premie og premien for neste år blir betalt.
-(3) Pensjonsytelser som nevnt i første ledd bokstav c og d skal så langt det passer fastsettes i samsvar med reglene i loven her.
-(4) Har en pensjonskasse tapt sin ansvarlige kapital, kan midler i premiefondet også benyttes til å dekke manglende premiereserve.
+  c) overføring som nevnt i § 11-1 fjerde ledd,
+  d) kostnad i henhold til §§ 15-5 syvende ledd og 15-6 femte ledd,
+  e) kostnad i henhold til § 2-12 fjerde ledd.
+Foretaket kan ikke bruke midler i premie-fondet til formål som nevnt i første ledd bokstav b, d og e, med mindre premiefondet fortsatt vil være tilstrekkelig til å sikre at årets premie og premien for neste år blir betalt.
+Har en pensjonskasse tapt sin ansvarlige kapital, kan midler i premiefondet også benyttes til å dekke manglende premiereserve.
 
 § 10-4. Overføring til foretaket
 Er premiefondet ved årets utgang større enn seks ganger gjennomsnittet av årets premie og premiene for de to foregående år for den eller de pensjonsordninger foretaket har, skal foretaket sørge for at det overskytende beløp tilbakeføres til foretaket.
@@ -612,7 +645,7 @@ Før foretaket inngår avtale etter første ledd eller endrer sammensetningen av
 § 11-1 a. Engangsbetalt foretakspensjon med kollektivt investeringsvalg
 Er det fastsatt i regelverket at midler tilsvarende pensjonsordningens premiereserve for alderspensjon skal forvaltes med kollektivt investeringsvalg, skal foretaket inngå avtale med institusjonen om hvordan investeringsporteføljen skal sammensettes og hvilken adgang foretaket skal ha til å endre sammensetningen. Før foretaket gjør dette, skal styringsgruppen gis anledning til å uttale seg.
 Avkastning og tap ved forvaltningen av investeringsporteføljen skal årlig tilordnes porteføljen og fordeles mellom medlemmene etter opptjent premiereserve.
-Det kan i regelverket fastsettes at medlemmenes premiereserve for alderspensjon skal forvaltes i ulike eller i samme investeringsportefølje. Utskillingen skal i tilfelle foretas på bakgrunn av medlemmets alder eller antall år igjen til pensjonsalder. Dersom annet ikke er fastsatt i regelverket, skal foretaket inngå avtale med institusjonen om at opptjent premiereserve for alle de medlemmer som har sju år eller færre igjen til pensjonsalder, skal utskilles fra pensjonsordningens øvrige kapital og forvaltes som en egen investeringsportefølje. Investeringsporteføljene skal settes sammen med henblikk på at premiereserven for medlemmer med få år igjen til pensjonsalder blir forvaltet på en særlig betryggende måte. Første og annet ledd gjelder tilsvarende for hver enkelt portefølje.
+Det kan i regelverket fastsettes at medlemmenes premiereserve for alderspensjon skal forvaltes i ulike eller i samme investeringsportefølje. Utskillingen skal i tilfelle foretas på bakgrunn av medlemmets alder slik at opptjent premiereserve for medlemmer med få år igjen til rett til uttak av pensjon blir forvaltet på en særlig betryggende måte.
 
 § 11-2. Individuell investeringsportefølje
 (1) Når pensjonsordningen har engangsbetalt alderspensjon, kan foretaket i samsvar med bestemmelse i regelverket avtale at det skal opprettes egen pensjonskonto for hvert medlem og at hver pensjonskonto skal tilordnes en investeringsportefølje tilsvarende premiereserven for den alderspensjon medlemmet har opptjent.
@@ -630,7 +663,7 @@ Når medlemmet slutter i foretaket med rett til straks begynnende alderspensjon,
   a) andeler i verdipapirfond,
   b) andeler i en særskilt investeringsportefølje, og
   c) kontanter og tilsvarende likvider.
-(2) En særskilt investeringsportefølje sammensettes etter retningslinjer fastsatt av institusjonen. Verdipapirfondloven §§ 4-6 til 4-9 gjelder tilsvarende så langt de passer.
+En særskilt investeringsportefølje sammensettes av institusjonen i samsvar med retningslinjene for kapitalforvaltningen i livsforsikringsselskaper og pensjonsforetak.
 
 § 11-5. Registrering og endring av investeringsportefølje
 (1) Eiendeler tilordnet den enkelte investeringsportefølje skal registreres slik at det til enhver tid er klart hvilke eiendeler som inngår i porteføljen.
@@ -666,15 +699,14 @@ Kapittel 12 Konsernforhold m.v.
 
 § 12-6
 Ved utskillelsen skal den del av den felles pensjonsordnings midler som knytter seg til medlemmene i foretakets gruppe, tilordnes foretaket. Er foretaket solgt eller konsernforholdet opphørt på annen måte, kan premiefondet unntas fra fordeling dersom foretakets gruppe av arbeidstakere med medlemskap utgjør mindre enn en tredel av de arbeidstakere som er medlemmer i den felles pensjonsordningen.
-Skal foretaket utskilles fra felles pensjonsordning i pensjonskasse, skal foretaket også tilordnes:
-  a) en del av sikkerhetsfondet, beregnet etter forholdet mellom premiereserven for medlemmene i foretakets gruppe og premiereserven for de øvrige medlemmene i pensjonsordningen,
-  b) egenkapital som det utskilte foretaket har tilført pensjonskassen, samt en del av den egenkapital i pensjonskassen som ikke er innskutt egenkapital, beregnet på samme måte som fastsatt i bokstav a,
-med mindre foretaket er solgt eller konsernforholdet opphørt på annen måte og foretakets gruppe av arbeidstakere med medlemskap utgjør mindre enn en tredel av de arbeidstakere som er medlemmer i pensjonsordningen.
+Skal foretaket utskilles fra felles pensjonsordning i pensjonskasse, skal foretaket også tilordnes
+  a) en del av risikoutjevningsfondet beregnet etter forholdet mellom premiereserven for medlemmene i foretakets gruppe og premiereserven for de øvrige medlemmene i pensjonsordningen
+  b) egenkapital som det utskilte foretaket har tilført pensjonskassen, samt en del av den egenkapital i pensjonskassen som ikke er innskutt egenkapital, beregnet etter forholdet mellom premiereserven for medlemmene i foretakets gruppe og premiereserven for de øvrige medlemmene i pensjonsordningen, med mindre foretaket er solgt eller konsernforholdet opphørt på annen måte og foretakets gruppe av arbeidstakere med medlemskap utgjør mindre enn en tredel av de arbeidstakere som er medlemmer i pensjonsordningen.
 
 § 12-7. Anvendelsen av midler tilordnet det utskilte foretaket
 (1) De midler som er tilordnet det utskilte foretaket etter reglene i § 12-6, skal anvendes for å sikre medlemmene av foretakets gruppe tilsvarende rett til pensjon etter reglene i paragrafen her.
-(2) Skal medlemmene av foretakets gruppe sikres rett til pensjon i ny pensjonsordning i annen pensjonsinnretning, skal de tilordnede midlene overføres til pensjonsinnretningen etter reglene i § 8-7. Er den nye pensjonsordningen opprettet i livsforsikringsselskap og er foretaket tilordnet midler etter § 12-6 annet ledd, skal likevel
-  a) tilordnet del av sikkerhetsfondet overføres til premiefond,
+Skal medlemmene av foretakets gruppe sikres rett til pensjon i ny pensjonsordning i annen pensjonsinnretning, skal de tilordnede midlene overføres til pensjonsinnretningen etter reglene i § 8-7. Er den nye pensjonsordningen opprettet i livsforsikringsselskap og er foretaket tilordnet midler etter § 12-6 annet ledd, skal likevel
+  a) tilordnet del av risikoutjevningsfondet overføres til premiefond
   b) tilordnet egenkapital tilbakeføres til foretaket.
 (3) Skal pensjonsordningen for medlemmene i foretakets gruppe opphøre, skal medlemmene sikres rett til pensjon etter reglene i § 15-3. Er foretaket tilordnet midler etter § 12-6 annet ledd, gjelder annet ledd annet punktum tilsvarende.
 
@@ -724,7 +756,7 @@ Kapittel 14 Deling av foretak m.v.
 § 14-1. Deling av foretaket
 (1) Blir et foretak delt opp i to eller flere nye foretak, skal pensjonsordningen deles på samme måte etter reglene i paragrafen her, med mindre pensjonsordningen videreføres som felles pensjonsordning for de nye foretakene etter reglene i kapittel 12. De medlemmer som skal overføres til hvert av foretakene, skal anses som en egen gruppe.
 (2) Pensjonsordningens midler skal fordeles og overføres til pensjonsordningene for de nye foretakene på grunnlag av premiereserven for hver gruppes rett til pensjon. Før delingen av midlene skal overskudd i pensjonsordningen være fordelt etter reglene i §§ 5-10, 5-12 og 8-5. Premiefondet skal fordeles forholdsmessig etter gjennomsnittet for hver av gruppene av årspremiene i delingsåret og de tre følgende år, beregnet ut fra pensjonsytelsene og lønnsforholdene ved delingen.
-(3) Har det foretak som deles pensjonsordning i pensjonskasse, skal pensjonskassen avvikles etter § 15-4, likevel slik at sikkerhetsfond og egenkapital deles og tilordnes hvert av de nye foretakene på grunnlag av premiereserven for hvert foretaks gruppe av medlemmer.
+Har det foretak som deles pensjonsordning i pensjonskasse, skal pensjonskassen avvikles etter § 15-4, likevel slik at risikoutjevningsfond og egenkapital deles og tilordnes hvert av de nye foretakene på grunnlag av premiereserven for hvert foretaks gruppe av medlemmer.
 (4) Hvert av de nye foretakene skal benytte midler tilordnet foretaket og dens gruppe av medlemmer for å sikre medlemmene tilsvarende pensjonsordning i annen pensjonsinnretning. Medlemmer i pensjonsordningen som ikke skal overføres til de nye foretakene, skal sikres rett til opptjent pensjon etter reglene i §§ 4-7 til 4-9. Blir en del av foretakets virksomhet avviklet i forbindelse med delingen, gjelder § 14-3 tilsvarende.
 (5) Blir et foretak etablert ved delingen og deretter sluttet sammen med et annet foretak, gjelder reglene i kapittel 13.
 
@@ -735,7 +767,7 @@ Blir en del av foretaket utskilt til eget foretak, og skal en del av medlemmene 
 (2) Blir virksomhet i foretaket utskilt og overført til annet foretak, og skal en del av medlemmene i foretakets pensjonsordning overføres til dette foretaket, gjelder første ledd tilsvarende. Har dette foretaket egen pensjonsordning, gjelder reglene i §§ 13-2 til 13-4 tilsvarende. For øvrig skal midlene tilordnet denne gruppen av medlemmer benyttes til å sikre rett til pensjon etter § 13-5 eller §§ 4-7 til 4-9.
 
 § 14-3. Avvikling av virksomhet i foretaket
-(1) Blir en virksomhet i foretaket utskilt og avviklet, skal midlene knyttet til pensjonsordningen fordeles mellom den gruppe av medlemmer som må slutte i foretaket, og den gruppe av medlemmer som blir tilbake i foretaket, etter reglene i § 14-1 annet ledd. Er pensjonsordningen i pensjonskassen, skal sikkerhetsfondet fordeles etter § 14-1 tredje ledd.
+Blir en virksomhet i foretaket utskilt og avviklet, skal midlene knyttet til pensjonsordningen fordeles mellom den gruppe av medlemmer som må slutte i foretaket, og den gruppe av medlemmer som blir tilbake i foretaket, etter reglene i § 14-1 annet ledd. Er pensjonsordningen i pensjonskasse, skal risikoutjevningsfondet fordeles etter reglene § 14-1 tredje ledd.
 Medfører avviklingen av virksomhet at mindre enn to tredeler av de arbeidstakere som er medlemmer i pensjonsordningen må slutte i foretaket, skal likevel
   a) premiefondet ikke inngå i fordelingen etter første ledd,
   b) fordeling etter § 14-1 tredje ledd unnlates.
@@ -756,11 +788,11 @@ Skal mindre enn to tredeler av de arbeidstakere som er medlemmer i foretakets pe
 § 15-3. Avvikling av pensjonsordningen
 (1) Når en pensjonsordning opphører, skal midlene knyttet til ordningen fordeles og anvendes i samsvar med bestemmelsene i paragrafen her, med mindre annet er særskilt fastsatt i loven. Fordelingen av midlene skal fastsettes på grunnlag av beregninger foretatt av ansvarshavende aktuar.
 (2) Midlene knyttet til ordningen skal fordeles på medlemmene på tidspunktet for opphør av ordningen. Før fordelingen skal overskudd være fordelt etter reglene i §§ 5-10, 5-12 og 8-5.
-(3) Pensjonsordningens midler skal fordeles på grunnlag av premiereserven for hvert medlem. Premiefondet fordeles mellom de medlemmer som på opphørstidspunktet ikke har rett til løpende pensjon, etter gjennomsnittet av årspremiene i opphørsåret og de tre følgende år for hvert medlem, beregnet ut fra pensjonsytelsene og lønnsforholdene på opphørstidspunktet. Ingen skal likevel tildeles mer fra premiefondet enn det som trengs for å sikre fortsatt premiebetaling i inntil fem år eller i tilfelle en kortere periode fram til oppnådd pensjonsalder. Resten av premiefondet skal i tilfelle overføres til foretaket.
+Pensjonsordningens midler skal fordeles på grunnlag av premiereserven for hvert medlem. Premiefondet fordeles mellom de medlemmer som på opphørstidspunktet ikke har rett til løpende pensjon, etter gjennomsnittet av årspremiene i opphørsåret og de tre følgende år for hvert medlem, beregnet ut fra pensjonsytelsene og lønnsforholdene på opphørstidspunktet. Ingen skal likevel tildeles mer fra premiefondet enn det som trengs for å sikre fortsatt premiebetaling i inntil fem år eller i tilfelle en kortere periode fram til nådd opptjeningsalder. Resten av premiefondet skal i tilfelle overføres til foretaket.
 (4) Midler tildelt et medlem skal benyttes til å sikre medlemmets rett til pensjon etter reglene i §§ 4-7 til 4-9 og fortsatt premiebetaling.
 
 § 15-4. Særregler for pensjonskasser
-(1) Når en pensjonskasse opphører og skal avvikles, skal midler i sikkerhetsfondet overføres til premiefondet.
+Når en pensjonskasse opphører og avvikles, skal midler i risikoutjevningsfondet overføres til premiefondet.
 (2) Egenkapitalen i pensjonskassen etter sluttregnskapet skal anvendes som fastsatt i vedtektene. For øvrig kan egenkapitalen med Kredittilsynets samtykke utbetales til foretaket.
 
 § 15-5. Omdanning
@@ -771,7 +803,7 @@ Skal mindre enn to tredeler av de arbeidstakere som er medlemmer i foretakets pe
 Ved opprettelse av ordning med engangsbetalt alderspensjon kan foretaket velge å videreføre ytelsesbasert foretakspensjonsordning for arbeidstakere som er medlem av denne ordningen på tidspunktet for opprettelsen. Arbeidstakerne skal kunne velge å gå over til ny ordning med engangsbetalt alderspensjon. Den videreførte ordningen kan ikke endres slik at utformingen av rett til alderspensjon, uførepensjon og etterlattepensjon i de to ordningene gir ytelser som står i et mindre rimelig forhold til hverandre enn på tidspunktet for opprettelsen av ny ordning.
 Foretaket kan velge å kun videreføre ytelsesbasert foretakspensjonsordning for arbeidstakere som er medlem av ordningen på tidspunktet for opprettelse av ny foretakspensjonsordning med engangsbetalt alderspensjon, og som da har 15 år eller mindre igjen til oppnådd pensjonsalder. Ved slik videreføring av foretakspensjonsordning, omfattes ikke disse arbeidstakere av femte ledd annet punktum. Femte ledd tredje punktum gjelder tilsvarende.
 Dersom pensjonsordningens administrasjonsreserve ikke er tilstrekkelig til å dekke kostnadene knyttet til utstedelse av fripoliser ved omdanning og lukking etter paragrafen her, skal de resterende kostnadene først dekkes av midler i premiefondet og deretter ved innbetaling fra foretaket dersom midlene i premiefondet ikke er tilstrekkelige.
-[usikker: LOV-2001-06-15-41]
+[usikker: LOV-2001-06-15-41, LOV-2010-12-17-83]
 
 § 15-6. Omdanning til innskuddspensjonsordning eller tjenestepensjonsordning og lukking
 Et foretak som har pensjonsordning etter loven her og som i stedet vil opprette pensjonsordning etter innskuddspensjonsloven eller tjenestepensjonsloven, skal avvikle pensjonsordningen etter reglene i kapitlet her. Premiefond knyttet til pensjonsordningen kan likevel overføres som innskuddsfond for den nye pensjonsordningen.

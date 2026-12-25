@@ -862,6 +862,46 @@ public class ConsolidatorTest {
         assertNotApplied(change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Ny slutt", "§ 8 Åtte", "Ny åtte."), "there is a § 8 already");
     }
 
+    /** LOV-2004-07-02-60 and LOV-2002-12-20-107: "Kapittel IV A" and "Kapittel II a" of politiloven. */
+    @Test
+    void newChapterWithARomanNumberAndALetter() {
+        StructuredLaw law = law(new Chapter("Kapittel I. Formål", 1), provision("§ 1", null, new Unit("En.")));
+        law.chapters.add(new Chapter("Kapittel II. Regler", 1));
+        law.chapters.get(1).provisions.add(provision("§ 2", null, new Unit("To.")));
+        Consolidated result = change(law, "! Nytt kapittel I A skal lyde:", "! Kapittel I A. Fører", "§ 1 a Krav", "x", "! Nytt kapittel II a skal lyde:", "! Kapittel II a – regler om identitet",
+                "§ 2 a Navn", "y");
+        assertNotApplied(result);
+        result = change(result.law, "! I kapittel I A skal ny § 1 b lyde:", "§ 1 b Alder", "z");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel I. Formål: § 1", "Kapittel I A. Fører: § 1 a, § 1 b", "Kapittel II. Regler: § 2", "Kapittel II a – regler om identitet: § 2 a");
+    }
+
+    /** LOV-2004-07-02-60: the line about the §§ is not the text of the new chapter. */
+    @Test
+    void newChapterThatGathersProvisions() {
+        Consolidated result = Consolidator.consolidate(twoChapters(), Collections.singletonList(read("LOV-2010-12-10-72", Pages.TEST_LAW,
+                "! Nytt kapittel I A skal lyde:", "! Kapittel I A. Tjenesten", "! § 8 og § 9 samles i nytt kapittel I A.")), null);
+        assertNotApplied(result, "not understood");
+        assertTrue(result.law.chapters.stream().allMatch(c -> c.texts.isEmpty()));
+    }
+
+    /** LOV-1997-12-19-99: legemiddelloven gets "Kap. VIII a", and "Ny § 25a skal lyde:" on a line of its own. */
+    @Test
+    void newChapterWithItsProvisionsOnTheNextLines() {
+        Consolidated result = change(twoChapters(), "! Nytt kapittel 1 a skal lyde:", "! Kapittel 1 a. Stoffer", "! Ny § 1 a skal lyde:", "x", "! Ny § 1 b skal lyde:", "y", "! § 8 skal lyde:", "z", "! Ny § 10 skal lyde:", "w");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1", "Kapittel 1 a. Stoffer: § 1 a, § 1 b", "Kapittel 2. Slutt: § 8, § 9, § 10");
+        assertOutline(change(twoChapters(), "! Ny § 1 a skal lyde:", "x", "! Nytt kapittel 1 a skal lyde:", "! Kapittel 1 a. Stoffer"), "Kapittel 1. Formål: § 1, § 1 a", "Kapittel 1 a. Stoffer: ", "Kapittel 2. Slutt: § 8, § 9");
+    }
+
+    /** LOV-1996-06-07-25: § 9 and § 11 a of verdipapirhandelloven stand in the chapters 2 and 2 a, and become § 2-1 and § 2a-1. */
+    @Test
+    void provisionThatGetsTheNumberOfItsChapter() {
+        Consolidated result = change(twoChapters(), "! § 1 blir ny § 1-1.", "! § 8 blir ny § 2-1.", "! § 9 blir ny § 2-2.");
+        assertNotApplied(result);
+        assertOutline(result, "Kapittel 1. Formål: § 1-1", "Kapittel 2. Slutt: § 2-1, § 2-2");
+    }
+
     /** LOV-2023-06-16-44: the old chapter 19 of skatteloven moves, in a line that is not understood. */
     @Test
     void newChapterForOneThatMovesInAnUnreadLine() {

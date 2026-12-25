@@ -8,12 +8,8 @@ Endringslover: LOV-2012-12-14-90, LOV-2013-01-11-3, LOV-2015-06-19-65, LOV-2016-
 
 Lov om sivil beskyttelse og beredskap (sivilbeskyttelsesloven)
 
-IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
-  LOV-2012-12-14-90: Nytt kapittel VI A skal lyde: (the chapter's text does not start with its heading)
-  LOV-2019-06-21-52: 9. I lov 25. juni 2010 nr. 45 om kommunal beredskapsplikt, sivile beskyttelsestiltak og Sivilforsvaret skal § 24 d fjerde ledd lyde: (no § 24d)
-  LOV-2021-04-16-20: Nytt kapittel V A skal lyde: (the chapter's text does not start with its heading)
+IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
   LOV-2021-04-16-20: Overskriften i § 18 skal lyde: (more text than the heading)
-  LOV-2025-06-20-77: Nytt kapittel VII A skal lyde: (the chapter's text does not start with its heading)
 
 Prop.91 L (2009–2010), Innst.311 L (2009–2010), Lovvedtak 60 (2009–2010). Stortingets første og andre gangs behandling hhv. 8. og 14. juni 2010. Fremmet av Justis- og politidepartementet.
 Følgende lov oppheves:
@@ -153,6 +149,14 @@ Beredskapsplanen skal inneholde en oversikt over hvilke tiltak kommunen har forb
 Beredskapsplanen skal være oppdatert og revideres minimum én gang per år. Kommunen skal sørge for at planen blir jevnlig øvet.
 Departementet kan gi forskrifter med nærmere bestemmelser om beredskapsplanens innhold og øvrige krav etter denne bestemmelsen.
 
+Kapittel V A. Behandling av opplysninger som følge av uønskede hendelser
+
+§ 15 a. Direktoratet for samfunnssikkerhet og beredskap sin adgang til å behandle opplysninger
+Direktoratet for samfunnssikkerhet og beredskap kan innhente, foreta vurderinger, analyser og sammenstillinger av og på annen måte behandle personopplysninger og andre opplysninger, når dette er nødvendig for å forebygge og redusere konsekvensene av uønskede hendelser, herunder for å understøtte kommunenes arbeid med risiko- og sårbarhetsanalyser etter § 14.
+Etter pålegg fra Direktoratet for samfunnssikkerhet og beredskap plikter forsikringsselskaper og organer som administrerer offentlige forsikringsordninger uten hinder av taushetsplikt å gi Direktoratet for samfunnssikkerhet og beredskap personopplysninger og andre opplysninger om skader og skadeoppgjør som følge av uønskede hendelser. Opplysningsplikten gjelder bare opplysninger som er nødvendige for formålet angitt i første ledd.
+Direktoratet for samfunnssikkerhet og beredskap kan tilgjengeliggjøre opplysninger innhentet etter andre ledd for andre offentlige organer uten hinder av lovbestemt taushetsplikt, når dette er nødvendig for formålet angitt i første ledd.
+Departementet kan gi forskrift om innhenting, tilgjengeliggjøring og annen behandling av opplysninger etter bestemmelsen her. Det kan blant annet gis forskrift om hvilke personopplysninger og andre opplysninger som kan kreves fra forsikringselskaper og organer som administrerer offentlige forsikringsordninger, hvilke personopplysninger som kan behandles, formålet med behandlingen, hvordan personopplysninger og andre opplysninger skal utleveres og behandles og hvilke offentlige organer som kan få tilgang til personopplysninger og andre opplysninger.
+
 Kapittel VI Sivile beskyttelsestiltak
 
 § 16. Varsling
@@ -208,6 +212,39 @@ Departementet kan gi forskrifter om egenbeskyttelse og systematisk helse-, milj�
 Eier og bruker av fast eiendom kan pålegges å forberede og sette i verk egenbeskyttelsestiltak for eiendommen.
 Departementet kan gi forskrifter om egenbeskyttelse for fast eiendom.
 
+Kapittel VI A Beskyttelse av europeisk kritisk infrastruktur
+
+§ 24 a. Identifisering og utpeking av europeisk kritisk infrastruktur
+Hvert enkelt departement skal identifisere og utpeke europeisk kritisk infrastruktur innen sitt myndighetsområde og som omfattes av virkeområdet til direktiv 2008/114/EF.
+Eier eller operatør av objektet plikter overfor departementet å foreslå hvilke objekter som potensielt kan være europeisk kritisk infrastruktur.
+Vurderingen skal skje på bakgrunn av sektorbaserte kriterier som tar hensyn til de særlige kjennetegn for de enkelte sektorer av europeisk kritisk infrastruktur.
+Videre skal vurderingen skje på bakgrunn av følgende kriterier:
+  a) det potensielle antall omkomne eller sårede,
+  b) størrelsen på det økonomiske tapet og forringelse av varer og tjenester, herunder potensielle miljømessige konsekvenser, og
+  c) konsekvensene med hensyn til befolkningens tillit, fysiske lidelser og forstyrrelser i hverdagen, herunder bortfall av vesentlige tjenester.
+For infrastrukturer som leverer viktige tjenester skal det tas hensyn til akseptabel tidsperiode for funksjonssvikt og mulighet til å gjenopprette funksjonaliteten.
+Utpekingen skal skje på grunnlag av avtale med de EØS-statene som kan bli berørt i betydelig grad.
+Kongen kan gi forskrifter med nærmere bestemmelser om utpeking av europeisk kritisk infrastruktur og hvilke sektorer som skal omfattes.
+
+§ 24 b. Operatørsikkerhetsplan
+Utpekt europeisk kritisk infrastruktur skal ha en operatørsikkerhetsplan. Operatørsikkerhetsplanen skal identifisere kritiske aktiva samt presisere hvilke sikkerhetsløsninger som er eller skal bli iverksatt med henblikk på å beskytte disse.
+Prosedyren ved utarbeidelse av operatørsikkerhetsplanen skal minst dekke følgende:
+  a) identifisering av viktige aktiva,
+  b) gjennomføring av en risikoanalyse med grunnlag i alvorlige trussel scenarioer, hver aktivas sårbarhet og potensielle konsekvenser,
+  c) identifisering, utvelgelse og prioritering av mottiltak og prosedyrer med en vurdering mellom permanente og graderte sikkerhetstiltak.
+Operatørsikkerhetsplanen skal være iverksatt senest ett år etter at en infrastruktur er blitt utpekt som europeisk kritisk infrastruktur.
+Operatørsikkerhetsplanen skal oppdateres jevnlig.
+
+§ 24 c. Sikkerhetskontakt
+Eier eller operatør av utpekt europeisk kritisk infrastruktur skal ha en sikkerhetskontakt.
+Sikkerhetskontakten skal fungere som et kontaktpunkt i forbindelse med sikkerhetsmessige spørsmål mellom eier eller operatør av europeisk kritisk infrastruktur og departementet med ansvar i den aktuelle sektor.
+
+§ 24 d. Rapportering
+Departementene skal foreta en vurdering av risiko, trusler og sårbarhet i sektoren hvor en europeisk kritisk infrastruktur er utpekt senest ett år etter utpekingen.
+Departementene skal hvert annet år utarbeide en generell rapport om de typer risiko, trusler og sårbarhet som er registrert mot sektorer hvor det er utpekt europeisk kritisk infrastruktur. Rapporten skal videre inneholde opplysninger om antallet utpekte infrastrukturer og antall EØS-stater som er avhengig av den utpekte infrastrukturen. Rapporten skal sendes til den myndighet Kongen utpeker.
+Virksomheter som eier utpekt europeisk infrastruktur skal bistå departementene med opplysninger for å oppfylle rapporteringsplikten.
+Dersom det kan skade nasjonale sikkerhetsinteresser om informasjon i rapportene blir kjent for uvedkommende, skal slik informasjon sikkerhetsgraderes etter sikkerhetsloven § 5-3.
+
 Kapittel VII Rekvisisjon av fast eiendom, løsøre og rettigheter
 
 § 25. Rekvisisjon
@@ -233,6 +270,51 @@ Departementet kan gi forskrifter om erstatning ved rekvisisjon. Slike regler kan
 
 § 28. Samordning av rekvisisjoner
 Når militære myndigheter har rekvisisjonsrett etter lov 29. juni 1951 nr. 19 om militære rekvisisjoner, får § 8 i samme lov tilsvarende anvendelse for krav om avståelse etter loven her i den utstrekning departementet bestemmer.
+
+Kapittel VII A. Sivil arbeidskraftberedskap
+
+§ 28 a. Når fullmaktsbestemmelsene i dette kapittelet gjelder
+Når riket er i krig, krig truer eller rikets selvstendighet er i fare, kan Kongen i statsråd beslutte at §§ 28 c til 28 f får anvendelse for å understøtte forsvaret av landet, beskytte sivilbefolkningen eller ivareta samfunnets grunnleggende funksjonalitet.
+
+§ 28 b. Grunnleggende krav til vedtak om sivil arbeidskraftberedskap
+Forskrifter etter §§ 28 c til 28 f skal være nødvendige for å oppnå formål angitt i § 28 a, og de skal være forholdsmessige. De skal blant annet begrenses til de virksomhetene, bransjene, etatene og områdene der det trengs. Forskriftene skal meddeles Stortinget snarest mulig etter at de er vedtatt og kan tidligst tre i kraft 48 timer etter meddelelse, med mindre det er fare ved opphold. Forskriftene kan bare gjelde for inntil tre måneder om gangen.
+Nødvendighets- og forholdsmessighetskravet gjelder tilsvarende for enkeltvedtak fattet med hjemmel i forskrifter som nevnt i første ledd. Plikter som pålegges i enkeltvedtakene, faller bort når forskriften slutter å gjelde, med mindre noe annet er fastsatt i forskriften.
+Forskrifter etter §§ 28 c til 28 f skal forelegges partene i arbeidslivet for uttalelse før de vedtas, med mindre det er åpenbart unødvendig eller vil medføre en uforsvarlig forsinkelse.
+
+§ 28 c. Regulering av adgangen til å etablere og avslutte arbeids- og tjenesteforhold
+Kongen kan gi forskrift om adgangen til å etablere og avslutte arbeids- og tjenesteforhold, blant annet krav om tillatelse fra offentlige myndigheter. Gjeldende lover eller privat regulering av betydning for etablering og avslutning av arbeids- og tjenesteforhold, kan fravikes i den utstrekning det er påkrevd for gjennomføring av tiltak etter første punktum.
+
+§ 28 d. Regulering av arbeids- og tjenesteforhold
+Kongen kan gi forskrift som utfyller, supplerer eller fraviker offentlig og privat regulering av arbeids- og tjenesteforhold. Forskriften kan blant annet fravike offentlig, kollektiv eller individuell regulering av arbeidstid, helse, miljø og sikkerhet og retten til ferie og permisjon og gi regler om stans av forestående eller pågående arbeidskamp. Forskriften kan også fastsette unntak fra kvalifikasjons- og sikkerhetskrav.
+Forskriften skal så langt som mulig ivareta arbeidsmiljøet og sikkerheten i virksomheten og sikre arbeidstakernes fysiske og psykiske helse og velferd.
+
+§ 28 e. Pålegg om arbeidsplikt
+Kongen kan gi forskrift om at myndige personer mellom 18 og 72 år pålegges å fortsette i eller etablere et arbeidsforhold (arbeidsplikt). Arbeidsplikt kan bare pålegges norske statsborgere og andre som har tilknytning til Norge. Stortingsrepresentanter og embetsdommere kan ikke pålegges arbeidsplikt. Det samme gjelder personer som er eller har vært statsborgere av et land Norge er i krig med.
+Forskriften skal inneholde nødvendige fritak fra og begrensninger i arbeidsplikten, herunder for gravide, personer med særlige omsorgsoppgaver og personer med nedsatt arbeidsevne som følge av egen helsesituasjon. Det samme gjelder nødvendige fritak og begrensninger som følge av annen lovpålagt tjenesteplikt. Forskriften kan inneholde bestemmelser om arbeidspliktens nærmere innhold og virkninger, blant annet om forholdet til ordinær arbeidsgiver og stilling. Gjeldende lover og privat regulering som er til hinder for den konkrete reguleringen av arbeidsplikten, kan fravikes i den utstrekning det er påkrevd.
+Personer som pålegges arbeidsplikt, skal så langt som mulig ha minst like gode vilkår som personer i ordinære arbeidsforhold i sammenlignbar stilling. Arbeidsplikten kan ikke omfatte oppgaver som etter folkeretten anses som direkte deltakelse i fiendtligheter.
+Kongen i statsråd kan bestemme at arbeidsplikt etter denne paragrafen går foran annen lovpålagt tjenesteplikt, med unntak av tjenesteplikt etter forsvarsloven.
+
+§ 28 f. Saksbehandlingsregler og unntak fra forvaltningsloven og personopplysningsloven
+Kongen kan gi forskrift om saksbehandlingsregler for vedtak som treffes med hjemmel i dette kapittelet, og om at forvaltningsloven og personopplysningsloven helt eller delvis ikke skal gjelde.
+
+§ 28 g. Forhåndsutpeking, øvelser og registrering
+For å forberede pålegg om arbeidsplikt etter § 28 e kan Kongen gi forskrift om at personer på forhånd kan pekes ut til arbeidsplikt i stillinger som vil inngå i det sivile kriseledelsesapparatet, eller i andre stillinger som vil være av betydning for ivaretakelse av formålene nevnt i § 28 a.
+Forhåndsutpekte personer kan pålegges å delta på kortvarige kurs og øvelser. Forhåndsutpekte personer som vil inngå i det sivile kriseledelsesapparatet, kan pålegges å delta på kurs og øvelser av lengre varighet.
+For å gjennomføre forhåndsutpekingen, tilrettelegge for arbeidsplikt eller gjennomføre øvelser kan personer pålegges å melde seg til registrering ved personlig fremmøte, og ved behov å gjennomføre nødvendige prøver og undersøkelser, herunder helseundersøkelser.
+Kongen kan gi forskrift om gjennomføringen av forberedelser etter denne paragrafen, blant annet om hvem som kan forhåndsutpeke, om saksbehandlingen, om føring av oversikter over tilgjengelig arbeidskraft og forhåndsutpekt personell og om gjennomføring av øvelser og godtgjøring. I forskriften kan forhåndsutpekte personer pålegges begrensede plikter for å ivareta rollen som forhåndsutpekt, blant annet å møte opp på et bestemt sted ved krigsutbrudd.
+Forskrifter etter denne paragrafen skal forelegges partene i arbeidslivet etter reglene i forvaltningsloven § 37 annet til fjerde ledd.
+
+§ 28 h. Opplysningsplikt
+Enkeltpersoner, virksomheter og offentlige organer plikter uten hinder av taushetsplikt å gi opplysninger som er nødvendige for gjennomføringen av vedtak etter dette kapittelet. Dette gjelder ikke opplysninger som nevnt i straffeprosessloven § 119 første ledd og tvisteloven § 22-5 første ledd.
+
+§ 28 i. Behandling av personopplysninger
+For å utføre oppgaver fastsatt i eller i medhold av dette kapittelet kan offentlige organer og private behandle personopplysninger, herunder personopplysninger som nevnt i personvernforordningen artikkel 9 og 10.
+Kongen kan gi forskrift om behandlingen, blant annet om formålet med behandlingen, behandlingsansvar, hvilke typer personopplysninger som kan behandles, hvem det kan behandles personopplysninger om, automatiserte avgjørelser, adgangen til viderebehandling og utlevering, registerføring og tilgang til registre.
+
+§ 28 j. Erstatning og kompensasjon
+Enhver som lider vesentlig tap eller ulempe som følge av vedtak gitt i medhold av dette kapittelet, har så langt som mulig krav på rimelig erstatning og kompensasjon.
+Kongen kan gi forskrift om erstatning og kompensasjon etter første ledd, herunder at privat arbeidsgiver skal yte erstatning og kompensasjon.
+Den som på grunn av vedtak gitt i medhold av §§ 28 c til 28 e blir ute av stand til å oppfylle andre offentlige eller private forpliktelser, fritas for betalingsplikt som manglende oppfyllelse ellers ville ha medført. Kongen kan gi forskrift om slikt fritak.
 
 Kapittel VIII Tilsyn, håndheving og sanksjon med mer
 

@@ -8,24 +8,11 @@ Endringslover: LOV-1995-06-23-38, LOV-2001-06-15-84, LOV-2002-05-03-14, LOV-2002
 
 Lov om anlegg og drift av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m. (jernbaneloven).
 
-IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 6 endringer er ikke satt inn:
   LOV-2005-06-03-34: I noten under tittelen tilføyes: (not understood)
-  LOV-2005-06-10-55: Nytt kapittel II A med §§ 8a til 8f skal lyde: (the chapter's text does not start with its heading)
   LOV-2005-06-10-55: Ny § 7b skal § lyde: (not understood)
-  LOV-2006-05-05-13: Nytt kapittel I A skal lyde: (the chapter's text does not start with its heading)
-  LOV-2009-06-19-107: § 3 d skal lyde: (no § 3d)
-  LOV-2009-06-19-107: § 3 e blir ny § 3 g og skal lyde: (no § 3e)
-  LOV-2009-06-19-107: § 3 e blir ny § 3 g og skal lyde: (no § 3g)
   LOV-2015-06-19-65: § 22 annet ledd annet punktum oppheves. (§ 22 ledd 2 has no punktum 2)
-  LOV-2016-12-16-101: § 8 a skal lyde: (no § 8a)
-  LOV-2016-12-16-101: § 8 c vert oppheva. (no § 8c)
-  LOV-2016-12-16-101: § 8 d vert oppheva. (no § 8d)
-  LOV-2016-12-16-101: § 8 e vert oppheva. (no § 8e)
-  LOV-2016-12-16-101: § 8 f blir ny § 8 c. (no § 8f)
-  LOV-2016-12-16-102: § 3 a skal lyde: (no § 3a)
-  LOV-2016-12-16-102: § 3 c skal lyde: (no § 3c)
   LOV-2017-06-09-40: § 7 b skal lyde: (no § 7b)
-  LOV-2021-06-11-87: § 8 d fjerde ledd skal lyde: (an earlier change of § 8d was left out)
   LOV-2021-06-11-87: Ny § 13 a skal lyde: (there is a § 13a already)
   LOV-2024-06-07-29: § 7 b annet ledd skal lyde: (no § 7b)
 
@@ -56,13 +43,52 @@ I denne lov menes med:
   d) jernbanevirksomhet: drift av kjørevei, trafikkstyring og trafikkvirksomhet.
 Departementet kan gi utfyllende bestemmelser om hva som menes med kjørevei, trafikkstyring og trafikkvirksomhet.
 
+Kapittel I A. Fører og annet personell ved jernbane mv.
+
+§ 3 a. (Ruspåvirkning mv.)
+Ingen må føre eller forsøke å føre rullende materiell eller utføre eller forsøke å utføre oppgaver knyttet til sikkerheten ved jernbane
+  1) med en alkoholkonsentrasjon i blodet som er større enn 0,2 promille, eller en alkoholmengde i kroppen som kan føre til så stor alkoholkonsentrasjon i blodet,
+  2) med en større alkoholkonsentrasjon i utåndingsluft enn 0,1 milligram per liter luft,
+  3) under påvirkning av et annet berusende eller bedøvende middel enn alkohol, eller
+  4) når sykdom, legemidler, tretthet eller lignende årsak gjør han eller hun uskikket til å utføre tjenesten på betryggende måte.
+Overskrider konsentrasjon i blodet av annet berusende eller bedøvende middel grenser fastsatt i forskrift gitt med hjemmel i vegtrafikkloven § 22 sjette ledd, eller en mengde slikt middel i kroppen som kan føre til så stor konsentrasjon av slikt middel i blodet, regnes vedkommende i alle tilfeller for påvirket etter første ledd nr. 3.
+Bruk av legemiddel i tråd med helsekrav og medisinske krav som er fastsatt i eller med hjemmel i loven, skal ikke medføre at en person regnes som påvirket.
+Villfarelse med hensyn til alkoholkonsentrasjonens størrelse fritar ikke for straff. Det samme gjelder villfarelse med hensyn til størrelsen av konsentrasjonen av annet berusende eller bedøvende middel.
+Den som forbudet i første ledd gjelder for, må ikke nyte alkohol eller ta annet berusende eller bedøvende middel i de første seks timer etter at tjenesten er avsluttet, når vedkommende forstår eller må forstå at det kan bli politietterforskning på grunn av utførelsen av tjenesten. Dette forbudet gjelder likevel ikke etter at blodprøve eller utåndingsprøve er tatt, eller politiet har avgjort at slik prøve ikke skal tas.
+Departementet kan gi nærmere forskrifter om hvem som omfattes av første ledd.
+
+§ 3 b. (Pliktmessig avhold mv.)
+Den som fører rullende materiell, må i tjenestetiden ikke nyte alkohol eller annet berusende eller bedøvende middel. Tjenestetiden omfatter tidsrommet fra vedkommende i henhold til sine tjenesteplikter påbegynner utførelsen av slikt arbeid som stillingen krever og inntil arbeidet avsluttes. Forbudet gjelder tilsvarende for den som utfører eller forsøker å utføre oppgaver knyttet til sikkerheten ved jernbane.
+Forbudet gjelder også i et tidsrom av 8 timer før tjenesten begynner.
+Departementet kan gi nærmere forskrifter om hvem som omfattes av denne bestemmelsen.
+
+§ 3 c. (Testing av ruspåvirkning)
+Politiet kan ta alkotest (foreløpig blåseprøve) og foreløpig test av om en person er påvirket av annet berusende eller bedøvende middel når
+  1) det er grunn til å tro at personen har overtrådt bestemmelsene i § 3 a eller § 3 b,
+  2) personen med eller uten skyld er innblandet i en jernbaneulykke eller jernbanehendelse, eller
+  3) det blir krevd som ledd i kontroll av jernbanedriften.
+Dersom testresultatet eller andre forhold gir grunn til å tro at bestemmelsene i § 3 a eller § 3 b er overtrådt, kan politiet foreta særskilt undersøkelse av om det forekommer tegn eller symptomer på ruspåvirkning og fremstille personen for utåndingsprøve, blodprøve, spyttprøve og klinisk legeundersøkelse for å søke å fastslå påvirkningen. Slik fremstilling skal i alminnelighet finne sted når personen nekter å medvirke til alkotest eller foreløpig test av om personen er påvirket av annet berusende eller bedøvende middel.
+Utåndingsprøve tas av politiet. Blodprøve og spyttprøve kan tas av lege, sykepleier, helsesekretær eller bioingeniør. Klinisk legeundersøkelse foretas når det er mistanke om påvirkning av andre midler enn alkohol eller andre særlige grunner taler for det.
+Departementet kan gi nærmere forskrifter om undersøkelser som nevnt i paragrafen her.
+
+§ 3 d. (Krav til personell med oppgaver knyttet til sikkerheten ved jernbane samt behandling av opplysninger mv.)
+Fører av rullende materiell og annet personell som skal utføre oppgaver knyttet til sikkerheten ved jernbane må oppfylle de vilkår som tilsynsmyndigheten fastsetter om kvalifikasjoner, alder, helse, fysisk og psykisk skikkethet, vandel, edruskap, utdanning, opplæring og trening m.m. Tilsynsmyndigheten kan kreve at personell nevnt i første punktum skal ha sertifisering som viser at de oppfyller vilkårene. Sertifiseringen kan bestå av en offentlig godkjenning og en intern godkjenning gitt av den som driver jernbanevirksomhet.
+Tilsynsmyndigheten kan behandle opplysninger om forhold nevnt i første ledd samt gi nærmere forskrifter om behandlingen av personopplysninger knyttet til sertifisering av personell.
+Tilsynsmyndigheten kan gi nærmere forskrifter om hvilke personellgrupper som skal omfattes av første ledd, og om utstedelse, fornyelse og tilbakekall mv. av intern godkjenning gitt av den som driver jernbanevirksomhet.
+
 § 3 e. (Krav til leger og psykologer mv.)
 Tilsynsmyndigheten kan i forskrift gi nærmere bestemmelser om godkjenning av leger og psykologer som skal vurdere om personell nevnt i § 3 d første ledd, oppfyller de kravene til helse, fysisk og psykisk skikkethet som er gitt med hjemmel i § 3 d.
 Personer med godkjenning etter første ledd plikter uavhengig av annen lovpålagt taushetsplikt å rapportere til tilsynsmyndigheten om forhold som er av betydning for å oppnå eller inneha godkjenning etter § 3 d. Enhver som utfører tjeneste eller arbeid for tilsynsmyndigheten og som i slike tilfeller mottar eller behandler opplysninger som er undergitt strengere taushetsplikt enn det som følger av forvaltningsloven, er underlagt tilsvarende strenge taushetsplikt.
-[usikker: LOV-2009-06-19-107]
 
 § 3 f. (Opplæring mv.)
 Tilsynsmyndigheten kan i forskrift stille nærmere krav til personer og virksomheter som driver opplæring, eksaminering og evaluering mv. av personell som er omfattet av § 3 d.
+
+§ 3 g. (Tilbakekall av offentlig godkjenning mv.)
+Tilsynsmyndigheten kan tilbakekalle den offentlige godkjenningen etter § 3 d første ledd for bestemt tid, inntil videre eller for resten av gyldighetstiden, dersom innehaveren i eller utenfor tjeneste gjør seg skyldig i forseelse av betydning for tjenesten eller om han ellers ikke oppfyller vilkårene for den offentlige godkjenningen.
+Den offentlige godkjenningen skal tilbakekalles for minst ett år dersom innehaveren blir ilagt straff for overtredelse av forbudet i §§ 3 a eller 3 b. Dersom innehaveren i de siste 5 år er ilagt straff for en av de nevnte overtredelser, skal den offentlige godkjenningen tilbakekalles for alltid.
+Når tilsynsmyndigheten finner grunn til å anta at det foreligger et forhold som kan begrunne tilbakekall, kan den straks sette den offentlige godkjenningen ut av kraft inntil spørsmålet om tilbakekall er avgjort. Er det innledet politietterforskning mot innehaveren, har politiet tilsvarende adgang til å sette den offentlige godkjenningen ut av kraft, men ikke for lenger tid enn 3 uker uten samtykke fra tilsynsmyndigheten.
+Tilsynsmyndigheten kan fastsette nærmere bestemmelser om tilbakekall av den offentlige godkjenningen etter paragrafen her, samt i enkeltvedtak sette ned tilbakekallstiden under minstetiden fastsatt i annet ledd, når det foreligger særdeles formildende omstendigheter og tilbakekall for så lang tid som fastsatt vil virke urimelig hardt.
+Når den offentlige godkjenningen er tilbakekalt eller satt ut av kraft, skal dokumentet innleveres til tilsynsmyndigheten.
 
 Kapittel II Godkjenningsordninger, tillatelser m.v.
 
@@ -140,12 +166,23 @@ Departementet kan gi forskrift om gjennomføring og utfylling av EØS-avtalen ve
 Jernbaneforetak som har tillatelse til å drive trafikkvirksomhet etter § 6, har rett til å trafikkere kjørevei som er en del av det nasjonale jernbanenettet. Departementetkan i forskrift gi regler om vilkårene for å utøve trafikkvirksomhet, herunder avgiftsprinsipper og sportilgang mv. Departementet kan i forskrift også gi regler om vilkår for tilgang, herunder sportilgang, til serviceanlegg knyttet til jernbanenettet og tjenester i disse.
 Retten til å utøve persontransport etter første ledd kan begrenses dersom trafikkvirksomheten vil kunne bringe i fare den økonomiske likevekten i inngåtte avtaler om offentlig kjøp av persontransport med jernbane. Departementet kan i forskrift gi regler om prøving av økonomisk likevekt.
 
+Kapittel II A. Konkurranse om avtaler om persontransport med jernbane
+
+§ 8 a
+Departementet gir forskrifter om tilretteleggelse for og gjennomføring av konkurranse om avtaler om persontransport med jernbane, herunder utfylling av bestemmelsene i §§ 8 b til 8 d.
+
+§ 8b. (Konkurranse på like og ikke-diskriminerende vilkår)
+Konkurranse om avtaler om persontransport med jernbane skal gjennomføres på like og ikke-diskriminerende vilkår. Departementet skal ved tilretteleggelse for og gjennomføring av konkurranse sørge for at hensynet til forutberegnelighet, gjennomsiktighet og etterprøvbarhet ivaretas.
+Departementet kan gi pålegg om at tilbyderfunksjonen hos virksomhet som deltar i konkurranse om avtaler om persontransport med jernbane, skal være en separat økonomisk enhet.
+
+§ 8 c. (Utlevering av informasjon)
+Departementet kan pålegge enhver virksomhet som driver persontransport med jernbane, å utlevere slik informasjon som anses nødvendig for tilrettelegging for, og gjennomføring av, konkurranser om persontransport samt planlegging og styring av jernbanesektoren.
+
 § 8 d. (Arbeidstakernes rettigheter ved konkurranse om avtale om persontransport med jernbane, herunder sporvei, tunnelbane og forstadsbane)
 Reglene i arbeidsmiljøloven §§ 16-2 til 16-7 om arbeidstakernes rettigheter ved virksomhetsoverdragelse gjelder tilsvarende ved konkurranse om avtale om persontransport med jernbane, dersom virksomheten etter konkurransen blir drevet med samme type transportmiddel som før.
 Oppdragsgiveren skal informere de som vil delta i konkurransen, om hvor mange ansatte i den virksomheten som driver den transporten oppdraget gjelder, som blir berørt av konkurransen, og om deres ansiennitet, alder og lønns- og arbeidsvilkår.
 Fylkeskommunen kan i forbindelse med slik konkurranse kreve informasjonen nevnt i andre ledd, utlevert fra enhver virksomhet som driver persontransport med jernbane.
-Den som får tildelt avtale om persontransport med jernbane gjennom konkurranse, må forplikte seg til å sikre at de ansatte som direkte medvirker til å oppfylle kontrakten, får lønns- og arbeidsvilkår som ikke er dårligere enn det som følger av gjeldende landsomfattende tariffavtale, eller det som ellers er normalt for vedkommende sted og yrke. Tilsvarende plikt gjelder også for underleverandører.
-[usikker: LOV-2016-12-16-101, LOV-2021-06-11-87]
+Oppdragsgiveren skal i sine kontrakter stille krav om at ansatte hos leverandører og eventuelle underleverandører som direkte medvirker til å oppfylle kontrakten, har lønns- og arbeidsvilkår i samsvar med anskaffelsesloven med forskrifter.
 
 Kapittel III Allmennhetens plikter m.v.
 

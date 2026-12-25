@@ -299,6 +299,7 @@ public class InstructionReaderTest {
 
     @Test
     void chapterWithItsParagraphsNamed() {
+        assertReads("Nytt kapittel II a skal lyde:", "insert kapittel IIa"); // LOV-2002-12-20-107
         assertReads("Nytt kapittel V A med nye §§ 19 a til 19 h skal lyde:",
                 "insert kapittel VA");
         assertReads("Kapittel 11 nytt avsnitt III med §§ 11-16 til 11-20 skal lyde:",

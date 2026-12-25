@@ -62,6 +62,7 @@ final class LawEditor {
     private final List<Unknown> unreadMoves;
     private final List<Unknown> unread;
     private String partLeftOut;
+    private List<Amendment> inOrder;
 
     private LawEditor(StructuredLaw law, List<Unknown> unread) {
         this.law = law;
@@ -101,6 +102,7 @@ final class LawEditor {
     }
 
     private void apply(List<Amendment> all) {
+        inOrder = all;
         List<Amendment> afterMoves = only(all, a -> isAfterMoves(a, all));
         List<Amendment> amendments = only(all, a -> !afterMoves.contains(a) && !failed.containsKey(a) && !dependsOnLeftOutChange(a));
         changeWords(amendments);
@@ -705,7 +707,8 @@ final class LawEditor {
     }
 
     private boolean becomesChapter(Chapter chapter, String number) {
-        return chapter != null && (number.equals(chapterMoves.get(NewTexts.chapterNumber(chapter.name))) || becomesChapter(chapter.parent, number));
+        String now = chapter == null ? null : NewTexts.chapterNumber(chapter.name);
+        return chapter != null && (number.equals(chapterMoves.getOrDefault(now, now)) || becomesChapter(chapter.parent, number));
     }
 
     /** "11" of "11-1", and "" of "5". */
@@ -937,6 +940,9 @@ final class LawEditor {
             takeProvisions(text.get(0), Provision.number(value(amendment)) + "-");
         }
         Chapter lower = old.isEmpty() ? lowerChapter(Provision.number(value(amendment))) : null;
+        if (lower != null && numbers(text).isEmpty()) {
+            takeLast(withParts(lower), text.get(0), newProvisionsAfter(amendment));
+        }
         int at = old.isEmpty() ? positionAfter(lower) : law.chapters.indexOf(old.get(0));
         Chapter beside = old.isEmpty() ? lower : old.get(0);
         if (beside != null) {
@@ -981,6 +987,26 @@ final class LawEditor {
             List<Provision> own = other.provisions.stream().filter(p -> p.number().startsWith(prefix)).collect(Collectors.toList());
             chapter.provisions.addAll(own);
             other.provisions.removeAll(own);
+        }
+    }
+
+    /** "Nytt kapittel VIII a skal lyde: ..." and then "Ny § 25a skal lyde:": the new §§ of the lines right after. */
+    private Set<String> newProvisionsAfter(Amendment chapter) {
+        Set<String> out = new HashSet<>();
+        for (Amendment next : inOrder.subList(inOrder.indexOf(chapter) + 1, inOrder.size())) {
+            if (kind(next) != Kind.PARAGRAF || !is(next, Action.INSERT) || !next.hasNewText() || failed.containsKey(next)) {
+                break;
+            }
+            out.add(Provision.number(value(next)));
+        }
+        return out;
+    }
+
+    /** Moves the §§ with these numbers that stand last in the chapters before. */
+    private static void takeLast(List<Chapter> from, Chapter to, Set<String> numbers) {
+        List<Provision> last = from.stream().map(c -> c.provisions).filter(p -> !p.isEmpty()).reduce((a, b) -> b).orElse(new ArrayList<>());
+        while (!last.isEmpty() && numbers.contains(last.get(last.size() - 1).number())) {
+            to.provisions.add(0, last.remove(last.size() - 1));
         }
     }
 

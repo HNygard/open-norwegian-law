@@ -79,7 +79,7 @@ final class Token {
 
         Type(String regex) {
             pattern = regex == null
-                    ? Pattern.compile("[IVXLC]+(?:\\s?[A-Z])?" + END, Pattern.UNICODE_CHARACTER_CLASS)
+                    ? Pattern.compile("[IVXLC]+(?:\\s?[A-Za-h])?" + END, Pattern.UNICODE_CHARACTER_CLASS)
                     : Pattern.compile(regex, Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CHARACTER_CLASS);
         }
 
