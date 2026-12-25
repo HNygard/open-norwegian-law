@@ -81,7 +81,7 @@ public class AnnouncementReader {
     private static final Pattern LAW_BY_NAME = pattern("^(?:I\\s+)?((?:[\\w-]+\\s+){0,4}?[\\w-]*(?:loven|lova))"
             + "(?=\\s+(?:§|skal|gjøres|gjerast|blir|vert|kap))");
     private static final Pattern INSTRUCTION_START = pattern("(?<!\\w)(?:skal|oppheves|kapittel|nytt?|nye)(?!\\w)|§+");
-    private static final Pattern SENTENCE_OR_COLON = Pattern.compile("[a-zæøå]\\.\\s+[A-ZÆØÅ]|:$");
+    private static final Pattern SENTENCE = Pattern.compile("[a-zæøå]\\.\\s+[A-ZÆØÅ]");
     private static final Pattern TEXT_ON_SAME_LINE = Pattern.compile("^(.{3,200}?(?<!\\w)(?:lyde|lyda)(?:\\s+slik)?\\s*:)\\s+(\\S.*)$",
             Pattern.UNICODE_CHARACTER_CLASS);
     private static final Pattern PROVISION_HEADER = Pattern.compile("^§\\s*(\\d[\\d-]*(?:\\s?[a-zæøå](?!\\w))?)\\.?\\s+([A-ZÆØÅ(].*)$",
@@ -223,7 +223,7 @@ public class AnnouncementReader {
 
     /** A law named first in the text. */
     private static Matcher startsWithLaw(String text) {
-        for (Pattern pattern : new Pattern[]{LawIds.LAW, LawIds.LAW_WITH_NAME}) {
+        for (Pattern pattern : new Pattern[]{LawIds.LAW, LawIds.LAW_WITH_NAME, LawIds.LAW_WITH_DATE_LAST}) {
             Matcher law = pattern.matcher(text);
             if (law.lookingAt()) {
                 return law;
@@ -694,7 +694,8 @@ public class AnnouncementReader {
         String bare = withoutNumber(text);
         Matcher law = startsWithLaw(bare);
         if (law == null || bare.length() > 300 || LIKE_INSTRUCTION.matcher(bare).find()
-                || SENTENCE_OR_COLON.matcher(bare.substring(law.end())).find()) {
+                || SENTENCE.matcher(bare.substring(law.end())).find()
+                || bare.endsWith(":") && SAYS_SOMETHING.matcher(bare).find()) {
             return false;
         }
         changeLaw(LawIds.id(law));

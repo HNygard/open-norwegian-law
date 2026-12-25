@@ -17,13 +17,15 @@ public final class LawIds {
     public static final Pattern LAW = Pattern.compile("\\b(?:lov|lova|loven)\\s*(?:av\\s+)?" + DATE_AND_NUMBER, FLAGS);
     /** "straffeloven 22. mai 1902 nr. 10" */
     public static final Pattern LAW_WITH_NAME = Pattern.compile("\\b\\w+(?:loven|lova|lov)\\s+(?:av\\s+)?" + DATE_AND_NUMBER, FLAGS);
+    /** "Lov om vern mot tobakkskader av 9. mars 1973 nr. 14" */
+    public static final Pattern LAW_WITH_DATE_LAST = Pattern.compile("\\blov\\s+om\\s+[^:§\\d]{3,200}?\\sav\\s+" + DATE + ",?\\s*nr\\.?\\s*(\\d+)", FLAGS);
     public static final Pattern DAY = Pattern.compile("\\b" + DATE, FLAGS);
     private static final Pattern PATH = Pattern.compile("^(lov|forskrift)/(\\d{4}-\\d{2}-\\d{2}(?:-\\w+)?)");
 
     private LawIds() {
     }
 
-    /** @param matcher that has found {@link #LAW} or {@link #LAW_WITH_NAME} */
+    /** @param matcher that has found {@link #LAW}, {@link #LAW_WITH_NAME} or {@link #LAW_WITH_DATE_LAST} */
     public static String id(Matcher matcher) {
         return "LOV-" + day(matcher) + (matcher.group(4) == null ? "" : "-" + matcher.group(4));
     }
