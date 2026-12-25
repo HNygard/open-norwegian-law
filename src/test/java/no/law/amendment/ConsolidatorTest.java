@@ -414,6 +414,7 @@ public class ConsolidatorTest {
         assertLedd(change(withList(), "! § 5 første ledd bokstav b og nytt tredje ledd skal lyde:", "b) ny be", "Nytt ledd."),
                 "§ 5", withList().provision("5").ledd.get(0).allText().replace("b) be", "b) ny be"), "Andre.", "Nytt ledd.");
         assertWhy("2 places, 1 texts", "! § 5 første ledd første punktum og annet ledd skal lyde:", "Bare en.");
+        assertWhy("1 places, 2 sentences", "! § 5 første ledd nytt fjerde punktum og nytt fjerde ledd skal lyde:", "Tre. Fire.", "Nytt ledd.");
         assertWhy("2 places, 1 sentences", "! § 5 første ledd annet og tredje punktum og annet ledd skal lyde:", "Bare en.", "Nytt ledd.");
     }
 
@@ -424,6 +425,12 @@ public class ConsolidatorTest {
         assertEquals("Oppgaver", result.law.provision("5").title);
         assertLedd(result, "§ 5", "Ny en. To. Tre.", "Andre.", "Tredje.");
         assertWhy("not understood", "! § 5 første ledd og overskriften skal lyde:", "Ny en.", "Oppgaver");
+    }
+
+    /** LOV-1999-01-15-2, aksjeloven § 7-2: the ledd that should move in were left out, and the heading got lost. */
+    @Test
+    void headingOfARepealedProvision() {
+        assertNotApplied(change(threeLedd(), "! § 5 oppheves.", "! § 5 overskriften skal lyde:", "Ny."), "§ 5 is repealed by the same act");
     }
 
     /** LOV-2009-06-05-32, § 3-16: bokstav a was read as the place of the sentence, or the other way round, and one of them got lost. */

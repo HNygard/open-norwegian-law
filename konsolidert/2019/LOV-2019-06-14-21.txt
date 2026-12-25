@@ -8,7 +8,8 @@ Endringslover: LOV-2020-12-18-149, LOV-2021-05-07-34, LOV-2022-06-22-81, LOV-202
 
 Lov om arv og dødsboskifte (arveloven)
 
-IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 3 endringer er ikke satt inn:
+  LOV-2020-12-18-149: § 43 annet ledd blir nytt femte ledd i § 42. (moves to another place)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2023-03-31-5: I lov 14. juni 2019 nr. 21 om arv og dødsboskifte skal § 96 fjerde ledd nytt tredje punktum lyde: (several § 96)
 
@@ -231,10 +232,12 @@ Et testament skal være skriftlig. Testator skal underskrive dokumentet. To vitn
 Vitnene skal ha fylt 18 år, være habile etter reglene i § 44 og ikke være i en tilstand som nevnt i § 41 annet ledd.
 Hvis reglene i første og annet ledd ikke er fulgt, er testamentet ugyldig.
 Testamentet bør dateres.
+[usikker: LOV-2020-12-18-149]
 
 § 43. Påtegning på testamentet om formkrav mv.
 Testamentsvitnene bør i påtegning på testamentet opplyse om reglene i § 42 er fulgt, om testator har opprettet testamentet av fri vilje, og om testator var ved sans og samling. Påtegningen bør dateres, og vitnene bør oppgi sine fødselsdatoer. Påtegningen skal anses som bevis nok for de forhold den omfatter, om ikke særlige forhold gir grunn til å tvile på den.
 Kongen kan i forskrift gi regler om at testamenter kan opprettes digitalt, og om hvilke krav som i så fall må være oppfylt for at slike testamenter skal være gyldige. I forskriften kan det gjøres unntak fra første og tredje ledd.
+[usikker: LOV-2020-12-18-149]
 
 § 44. Ugyldighet ved testasjon til fordel for testamentsvitne mv.
 En disposisjon i testamentet til fordel for et av testamentsvitnene er ugyldig. Det samme gjelder en disposisjon til fordel for følgende personer som står vitnet nær:

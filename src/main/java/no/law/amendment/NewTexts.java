@@ -230,7 +230,12 @@ final class NewTexts {
                 text = text.copy();
                 text.text = "";
             }
-            assignSame(last(rest.get(0)).kind, rest, Collections.singletonList(text));
+            Kind kind = last(rest.get(0)).kind;
+            int sentences = kind == Kind.PUNKTUM && rest.size() == 1 ? Sentences.split(text.text).size() : 1;
+            if (sentences > 1) { // may repeat the old ones
+                throw new NotUnderstood("1 places, " + sentences + " sentences");
+            }
+            assignSame(kind, rest, Collections.singletonList(text));
         }
     }
 

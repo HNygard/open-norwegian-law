@@ -8,7 +8,7 @@ Endringslover: LOV-1997-02-28-20, LOV-1997-06-06-35, LOV-1997-06-06-36, LOV-1997
 
 Lov om folketrygd (folketrygdloven).
 
-IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 1196 endringer er ikke satt inn:
   LOV-1997-02-28-20: Innholdsoversikten innledningsvis i kapittel 15 skal lyde: (not understood)
   LOV-1997-02-28-20: § 15-8 Refusjon i underholdsbidrag blir ny § 15-10 Refusjon i underholdsbidrag. (not understood)
   LOV-1997-02-28-20: § 15-10 Fødselsstønad til enslig mor oppheves. (not understood)
@@ -26,7 +26,6 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-1997-06-19-86: § 15-14 første ledd andre punktum skal lyde: (it changes LOV-1997-02-28-20, which changed the same §)
   LOV-1997-12-19-99: Nytt kapittel 9 skal lyde: (text before the first § of the chapter)
   LOV-1997-12-19-99: I § 3-26 femte ledd bokstavene b og c erstattes tallet 25 med tallet 30. (not understood)
-  LOV-1997-12-19-99: § 8-12 første ledd og andre ledd første punktum skal lyde: (several kinds of places)
   LOV-1997-12-19-99: § 3-21 første ledd skal lyde: (it changes LOV-1997-02-28-20, which changed the same §)
   LOV-1997-12-19-99: § 3-21 sjette ledd skal lyde: (it changes LOV-1997-02-28-20, which changed the same §)
   LOV-1997-12-19-99: § 10-14 bokstav b skal lyde: (it changes LOV-1997-02-28-20, which changed the same §)
@@ -45,7 +44,8 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-1998-11-27-69: Folketrygdloven § 12-5 tredje ledd andre punktum skal lyde: (it changes LOV-1998-03-27-21, which changed the same §)
   LOV-1998-12-18-81: § 23-3 fjerde ledd skal lyde: (an earlier change of § 23-3 was left out)
   LOV-1998-12-18-86: § 9-5 andre ledd skal lyde: (an earlier change of § 9-5 was left out)
-  LOV-1998-12-18-86: § 9-11 første ledd første punktum og andre ledd skal lyde: (several kinds of places)
+  LOV-1998-12-18-86: § 9-11 første ledd første punktum og andre ledd skal lyde: (an earlier change of § 9-11 was left out)
+  LOV-1998-12-18-86: § 9-11 første ledd første punktum og andre ledd skal lyde: (an earlier change of § 9-11 was left out)
   LOV-1999-06-25-44: Innledningen til kapittel 14 skal lyde: (1 places, 2 texts)
   LOV-1999-12-10-84: § 3-26 tredje ledd bokstav c skal lyde: (an earlier change of § 3-26 was left out)
   LOV-1999-12-10-84: § 10-14 nytt første ledd skal lyde: (an earlier change of § 10-14 was left out)
@@ -79,8 +79,6 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2001-06-15-90: § 11-8 andre ledd skal lyde: (it changes LOV-2000-06-30-57, which changed the same §)
   LOV-2001-06-15-93: § 5-4 annet ledd første punktum skal lyde: (an earlier change of § 5-4 was left out)
   LOV-2001-12-21-99: I lov 28. februar 1997 nr. 19 om folketrygd (folketrygdloven) skal § 4-7 annet ledd lyde: (no § 4-7)
-  LOV-2001-12-21-118: § 8-12 første ledd første punktum skal lyde: (an earlier change of § 8-12 was left out)
-  LOV-2001-12-21-118: § 8-12 andre ledd andre punktum skal lyde: (an earlier change of § 8-12 was left out)
   LOV-2001-12-21-118: § 15-14 andre ledd oppheves. (an earlier change of § 15-14 was left out)
   LOV-2001-12-21-118: I § 3-26 femte ledd bokstav b og c skal tallet «30» endres til «40». I bokstav c skal tallet «75» endres til «85». (not understood)
   LOV-2001-12-21-118: Innholdsfortegnelse i kapittel 10 skal lyde: (not understood)
@@ -129,7 +127,6 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2003-06-20-54: I § 3-26 femte ledd bokstav a skal tallet «25» endres til «15». (an earlier change of § 3-26 was left out)
   LOV-2003-06-20-55: I § 2-6 andre ledd, § 2-9 første ledd bokstav b, § 4-24 andre ledd bokstav d og § 4-25 første ledd bokstav d skal ordet «uførepensjon» endres til «tidsbegrenset uførestønad eller uførepensjon». (no § 4-24)
   LOV-2003-06-20-55: I § 2-6 andre ledd, § 2-9 første ledd bokstav b, § 4-24 andre ledd bokstav d og § 4-25 første ledd bokstav d skal ordet «uførepensjon» endres til «tidsbegrenset uførestønad eller uførepensjon». (no § 4-25)
-  LOV-2003-06-20-55: § 8-12 tredje ledd skal lyde: (an earlier change of § 8-12 was left out)
   LOV-2003-06-20-55: § 10-16 andre ledd bokstav a skal lyde: (an earlier change of § 10-16 was left out)
   LOV-2003-06-20-55: § 11-18 andre ledd bokstav a skal lyde: (an earlier change of § 11-18 was left out)
   LOV-2003-06-20-55: I § 12-1, § 12-2 første ledd, § 12-3 første ledd, § 12-4, § 12-5 første ledd og tredje ledd første punktum, § 12-6 første og andre ledd og § 12-7 første ledd skal ordet «uførepensjon» endres til «ytelser etter dette kapitlet». (an earlier change of § 12-5 was left out)
@@ -311,7 +308,6 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2008-12-19-106: Etter kapitteloverskriften i kapittel 12 skal ny innholdsfortegnelse lyde: (not understood)
   LOV-2008-12-19-106: I innholdsfortegnelsen til kapittel 21 oppheves 14. strekpunkt. (not understood)
   LOV-2008-12-19-106: § 23-3 annet ledd nr. 1 bokstavene b-d og 2 skal lyde: (not understood)
-  LOV-2008-12-19-107: § 8-12 fjerde ledd skal lyde: (an earlier change of § 8-12 was left out)
   LOV-2008-12-19-107: § 9-16 første ledd andre punktum skal lyde: (no § 9-16)
   LOV-2008-12-19-107: § 12-12 femte ledd nytt andre punktum skal lyde: (§ 12-12 has no ledd 5)
   LOV-2008-12-19-107: § 12-13 nr. 2 sjette ledd skal lyde: (§ 12-13 has 0 lists)
@@ -330,6 +326,7 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2009-06-05-32: § 19-14 skal lyde: (no § 19-14)
   LOV-2009-06-05-32: § 19-15 skal lyde: (no § 19-15)
   LOV-2009-06-05-32: Kapittel 20 skal lyde: (text before the first § of the chapter)
+  LOV-2009-06-05-32: § 3-16 første ledd første setning og bokstav a skal lyde: (not understood)
   LOV-2009-06-05-32: Etter kapitteloverskriften i kapittel 19 skal ny innholdsfortegnelse lyde: (not understood)
   LOV-2009-06-05-32: Ved en inkurie ble to strekpunkter i innholdsfortegnelsen til kapittel 20 slått sammen. Kapittel 20 innholdsfortegnelsen skal lyde: (not understood)
   LOV-2009-06-05-33: § 12-9 første ledd skal lyde: (no § 12-9)
@@ -354,7 +351,6 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2009-12-18-131: § 4-6 første ledd annet punktum femte strekpunkt skal lyde: (no § 4-6)
   LOV-2009-12-18-131: § 14-13 første ledd bokstav g skal lyde: (an earlier change of § 14-13 was left out)
   LOV-2009-12-18-131: § 23-3 andre ledd nr. 2 bokstav f skal lyde: (an earlier change of § 23-3 was left out)
-  LOV-2009-12-18-133: § 8-12 fjerde ledd første punktum skal lyde: (an earlier change of § 8-12 was left out)
   LOV-2009-12-18-133: § 19-4 andre og tredje ledd oppheves. (§ 19-4 has no ledd 2)
   LOV-2009-12-18-133: § 19-4 andre og tredje ledd oppheves. (§ 19-4 has no ledd 2)
   LOV-2009-12-18-133: § 21-4 c femte ledd skal lyde: (an earlier change of § 21-4c was left out)
@@ -364,11 +360,13 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2010-02-19-5: Någjeldende §§ 19-10 og 19-11 blir nye §§ 19-19 og 19-20. (it changes LOV-2009-06-05-32, which changed the same §)
   LOV-2010-04-09-11: § 9-11 nytt fjerde ledd skal lyde: (an earlier change of § 9-11 was left out)
   LOV-2010-06-04-17: § 3-30 tredje ledd første punktum skal lyde: (an earlier change of § 3-30 was left out)
+  LOV-2010-06-04-17: § 20-4 første ledd bokstav d og e og andre ledd skal lyde: (no § 20-4)
+  LOV-2010-06-04-17: § 20-4 første ledd bokstav d og e og andre ledd skal lyde: (no § 20-4)
+  LOV-2010-06-04-17: § 20-4 første ledd bokstav d og e og andre ledd skal lyde: (no § 20-4)
   LOV-2010-06-04-17: § 20-8 tredje ledd skal lyde: (no § 20-8)
   LOV-2010-06-04-17: § 20-18 tiende ledd skal lyde: (no § 20-18)
   LOV-2010-06-04-17: § 20-21 nytt fjerde ledd skal lyde: (no § 20-21)
   LOV-2010-06-04-17: Nåværende fjerde ledd blir nytt femte ledd. (no § 20-21)
-  LOV-2010-06-04-17: § 20-4 første ledd bokstav d og e og andre ledd skal lyde: (several kinds of places)
   LOV-2010-06-04-17: Någjeldende § 19-11 blir ny § 19-20 og skal lyde: (it changes LOV-2009-06-05-32, which changed the same §)
   LOV-2010-06-04-17: Någjeldende § 19-11 blir ny § 19-20 og skal lyde: (it changes LOV-2009-06-05-32, which changed the same §)
   LOV-2010-06-04-17: I lov 11. desember 2009 nr. 112 om endringer i folketrygdloven mv. (tilpasninger i folketrygdens regelverk som følge av pensjonsreformen) del I skal § 3-23 nytt fjerde ledd lyde: (it changes LOV-2009-12-11-112, which changed the same §)
@@ -427,7 +425,6 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2010-12-17-80: § 4-25 første ledd bokstav e skal opphevast. (no § 4-25)
   LOV-2010-12-17-80: § 4-25 tredje ledd skal lyde: (no § 4-25)
   LOV-2010-12-17-80: § 4-26 første ledd bokstav d skal lyde: (no § 4-26)
-  LOV-2010-12-17-80: § 8-12 fjerde ledd skal lyde: (an earlier change of § 8-12 was left out)
   LOV-2010-12-17-80: § 11-13 tredje ledd skal lyde: (an earlier change of § 11-13 was left out)
   LOV-2010-12-17-80: § 11-14 første ledd andre punktum skal lyde: (an earlier change of § 11-14 was left out)
   LOV-2010-12-17-80: § 11-23 andre ledd skal lyde: (no § 11-23)
@@ -449,7 +446,7 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2010-12-17-80: Noverande femte til nittande strekpunktet blir sjette til tjuande strekpunktet. (not a place in a §)
   LOV-2010-12-17-80: Noverande femte til nittande strekpunktet blir sjette til tjuande strekpunktet. (not a place in a §)
   LOV-2010-12-17-80: Innleiinga til folketrygdlova («Hvordan folketrygdloven er oppbygd»), Del IV Ytelser ved sjukdom m.m. åttande punkt i oppramsinga skal lyde: (not understood)
-  LOV-2010-12-17-80: Nytt femte strekpunkt i innleiinga i kapittel 22 skal lyde: (several kinds of places)
+  LOV-2010-12-17-80: Nytt femte strekpunkt i innleiinga i kapittel 22 skal lyde: (2 places, 1 texts)
   LOV-2010-12-17-81: Sjette og sjuende strekpunkt i innholdsfortegnelsen til loven kapittel 2 skal lyde: (not understood)
   LOV-2011-06-10-15: § 14-9 første og andre ledd skal lyde: (an earlier change of § 14-9 was left out)
   LOV-2011-06-10-15: § 14-9 første og andre ledd skal lyde: (an earlier change of § 14-9 was left out)
@@ -468,7 +465,7 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2011-06-24-18: Nåværende sjette til femtende strekpunkt blir sjuende til sekstende strekpunkt. (not a place in a §)
   LOV-2011-06-24-18: § 25-3 femte ledd skal lyde: (an earlier change of § 25-3 was left out)
   LOV-2011-06-24-18: § 25-5 første ledd andre punktum oppheves. (an earlier change of § 25-5 was left out)
-  LOV-2011-06-24-18: Nytt sjette strekpunkt i innledningen i kapittel 25 skal lyde: (several kinds of places)
+  LOV-2011-06-24-18: Nytt sjette strekpunkt i innledningen i kapittel 25 skal lyde: (2 places, 1 texts)
   LOV-2011-06-24-30: § 5-4 andre ledd skal lyde: (an earlier change of § 5-4 was left out)
   LOV-2011-06-24-30: § 23-3 andre ledd nr. 2 bokstav f skal lyde: (an earlier change of § 23-3 was left out)
   LOV-2011-06-24-30: Strekpunkt fem i innledningen til kapittel 21 om saksbehandling i trygdesaker skal lyde: (not understood)
@@ -505,6 +502,7 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2011-12-16-59: § 3-5 femte ledd bokstav a oppheves. Nåværende bokstavene b og c blir bokstavene a og b. (a move in § 3-5 was not understood)
   LOV-2011-12-16-59: § 3-5 nåværende åttende ledd blir sjuende ledd og skal lyde: (a move in § 3-5 was not understood)
   LOV-2011-12-16-59: § 3-5 nåværende åttende ledd blir sjuende ledd og skal lyde: (a move in § 3-5 was not understood)
+  LOV-2011-12-16-59: § 3-16 tredje ledd skal lyde: (an earlier change of § 3-16 was left out)
   LOV-2011-12-16-59: § 3-26 tredje ledd bokstav a skal lyde: (an earlier change of § 3-26 was left out)
   LOV-2011-12-16-59: § 3-26 nåværende femte ledd oppheves. (an earlier change of § 3-26 was left out)
   LOV-2011-12-16-59: § 3-26 nåværende sjette ledd blir femte ledd. Innledningen skal lyde: (an earlier change of § 3-26 was left out)
@@ -535,7 +533,6 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2011-12-16-59: Nåværende femte til sjuende strekpunkt blir sjuende til niende strekpunkt. (not understood)
   LOV-2011-12-16-59: Nåværende åttende strekpunkt i innholdsfortegnelsen til kapittel 3 oppheves. (not understood)
   LOV-2011-12-16-59: § 3-5 nåværende niende ledd blir åttende ledd og første punktum skal lyde: (not understood)
-  LOV-2011-12-16-59: § 3-12 andre ledd og tredje ledd første punktum skal lyde: (several kinds of places)
   LOV-2011-12-16-59: Deloverskrift III til kapittel 3 skal lyde: (not understood)
   LOV-2011-12-16-59: § 3-24 første ledd oppheves. Nåværende andre til fjerde ledd blir første til tredje ledd. I bokstavene b og c i andre ledd erstattes ordet «uførepensjon» med «uføretrygd». (not understood)
   LOV-2011-12-16-59: § 12-4 første og andre ledd skal lyde: (2 places, 1 texts)
@@ -582,7 +579,6 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2014-06-20-24: § 3-2 fjerde ledd bokstav b skal lyde: (an earlier change of § 3-2 was left out)
   LOV-2014-06-20-24: I § 4-24 andre ledd bokstav c og § 4-25 første ledd bokstav c skal ordet «uførepensjon» erstattes med ordet «uføretrygd». (no § 4-24)
   LOV-2014-06-20-24: I § 4-24 andre ledd bokstav c og § 4-25 første ledd bokstav c skal ordet «uførepensjon» erstattes med ordet «uføretrygd». (no § 4-25)
-  LOV-2014-06-20-24: § 8-12 tredje ledd skal lyde: (an earlier change of § 8-12 was left out)
   LOV-2014-06-20-24: I § 11-13 andre ledd bokstav c, § 13-2 andre ledd sjuende strekpunkt og § 15-14 første punktum skal ordet «uførepensjon» erstattes med «uføretrygd». (an earlier change of § 11-13 was left out)
   LOV-2014-06-20-24: § 17-3 sjuende ledd første punktum skal lyde: (an earlier change of § 17-3 was left out)
   LOV-2014-06-20-24: § 19-8 tredje ledd skal lyde: (an earlier change of § 19-8 was left out)
@@ -946,7 +942,6 @@ IKKE FULLSTENDIG: 1201 endringer er ikke satt inn:
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-05-21-38: § 8-8 andre og nytt tredje ledd skal lyde: (an earlier change of § 8-8 was left out)
   LOV-2021-05-21-38: § 8-8 andre og nytt tredje ledd skal lyde: (an earlier change of § 8-8 was left out)
-  LOV-2021-05-21-38: § 8-12 første ledd tredje punktum skal lyde: (an earlier change of § 8-12 was left out)
   LOV-2021-05-21-38: § 9-16 første ledd skal lyde: (no § 9-16)
   LOV-2021-05-21-38: § 9-16 tredje ledd oppheves. Nåværende fjerde til sjette ledd blir tredje til femte ledd. (no § 9-16)
   LOV-2021-05-21-38: § 9-16 tredje ledd oppheves. Nåværende fjerde til sjette ledd blir tredje til femte ledd. (no § 9-16)
@@ -1581,13 +1576,11 @@ Sluttpoengtallet er gjennomsnittet av de 20 høyeste poengtallene, se § 3-12 tr
 § 3-12. Pensjonspoeng
 Pensjonspoeng er en faktor som brukes ved beregning av tilleggspensjon.
 Ved beregningen av tilleggspensjonen regnes det med
-  a) faktiske pensjonspoeng, som er opptjent ved pensjonsgivende inntekt, se §§ 3-13 og 3-14,
-  b) framtidige pensjonspoeng som benyttes ved beregning av uførepensjon, og som gis for hvert år fra og med det året inntektsevnen/arbeidsevnen ble nedsatt, til og med det året vedkommende fyller 66 år, se §§ 3-17, 3-18 og 3-21,
-  c) framtidige pensjonspoeng som benyttes ved beregning av pensjon og overgangsstønad til gjenlevende ektefelle, og som gis for hvert år fra og med året for dødsfallet til og med året da den avdøde ville ha fylt 66 år
-  d) godskrevne pensjonspoeng som gis for hvert år vedkommende har mottatt uførepensjon med tilleggspensjon beregnet på grunnlag av framtidige pensjonspoeng, se bokstav b og § 3-19,
-  e) godskrevne pensjonspoeng som gis for enkelte år vedkommende har utført omsorgsarbeid, se § 3-16.
-En person får fastsatt et pensjonspoengtall for hvert år han eller hun har opptjent pensjonspoeng i (§§ 3-13 og 3-14) og/eller er godskrevet pensjonspoeng for (§§ 3-16 og 3-19). Med de begrensninger som følger av §§ 3-14 og 3-16, utgjør pensjonspoengtallet summen av opptjente og godskrevne pensjonspoeng. Det regnes bare med pensjonspoengtall opp til 7,00.
-[usikker: LOV-2011-12-16-59]
+  a) faktiske pensjonspoeng som er opptjent ved pensjonsgivende inntekt, se §§ 3-13 og 3-14,
+  b) framtidige pensjonspoeng som benyttes ved beregning av pensjon og overgangsstønad til gjenlevende ektefelle, og som gis for hvert år fra og med året for dødsfallet til og med året da den avdøde ville ha fylt 66 år,
+  c) godskrevne pensjonspoeng som gis for hvert år vedkommende har mottatt uføretrygd, se § 3-17,
+  d) godskrevne pensjonspoeng som gis for enkelte år vedkommende har utført omsorgsarbeid, se § 3-16.
+En person får fastsatt et pensjonspoengtall for hvert år han eller hun har opptjent pensjonspoeng i (§§ 3-13 og 3-14) og/eller er godskrevet pensjonspoeng for (§§ 3-16 og 3-17). Med de begrensninger som følger av §§ 3-14 og 3-16, utgjør pensjonspoengtallet summen av opptjente og godskrevne pensjonspoeng. Det regnes bare med pensjonspoengtall opp til 7,00.
 
 § 3-13. Opptjening av pensjonspoeng – hovedregler
 Et medlem opptjener pensjonspoeng for hvert kalenderår vedkommende har en pensjonsgivende inntekt (§ 3-15) som overstiger grunnbeløpet.
@@ -1621,11 +1614,12 @@ Departementet gir forskrifter om pensjonsgivende inntekt for frivillige medlemme
 
 § 3-16. Godskriving av pensjonspoeng for omsorgsarbeid
 For år da et medlem har utført omsorgsarbeid, godskrives det tre pensjonspoeng i følgende tilfeller:
-  a) Medlemmet har minst halve året hatt den daglige omsorgen for et barn som ikke har fylt seks år innen årets utgang. For barnets fødselsår godskrives tre og et halvt pensjonspoeng selv om omsorgen har vart mindre enn et halvt år. Pensjonspoengene godskrives den som mottar barnetrygd for barnet etter barnetrygdloven, dersom ikke noe annet er bestemt i forskrift.
+  a) Medlemmet har minst halve året hatt den daglige omsorgen for et barn som ikke har fylt sju år innen årets utgang. For barnets fødselsår godskrives tre pensjonspoeng selv om omsorgen har vart mindre enn et halvt år. Pensjonspoengene godskrives den som mottar barnetrygd for barnet etter barnetrygdloven, dersom ikke noe annet er bestemt i forskrift.
   b) Medlemmet har minst halve året utført omsorgsarbeid for en syk, en funksjonshemmet eller en eldre person som selv er medlem i eller mottar pensjon fra folketrygden. Omsorgsarbeidet må utgjøre minst 22 timer pr. uke. Dersom omsorgsarbeidet tar slutt på grunn av varig institusjonsopphold eller dødsfall, skal det godskrives pensjonspoeng selv om omsorgsarbeidet avsluttes før halve året er gått. Det er forutsatt at det er godskrevet pensjonspoeng for omsorgsarbeidet i de tre umiddelbart foregående årene.
 Det kan godskrives pensjonspoeng etter første ledd fra og med det året vedkommende fyller 17 år, til og med det året vedkommende fyller 69 år.
-Poengtallet etter første ledd reduseres med poengtall som for det enkelte år er opptjent etter §§ 3-13 og 3-14 eller godskrevet etter § 3-17.
+Poengtallet etter første ledd reduseres med poengtall som for det enkelte år er opptjent etter §§ 3-13 og 3-14 eller godskrevet etter § 3-19.
 Departementet gir forskrifter om gjennomføringen av bestemmelsene i denne paragrafen. Det kan herunder gis bestemmelser om godskriving av pensjonspoeng når foreldrene deler omsorgen for barn, om hvilke omsorgsforhold bestemmelsene i første ledd bokstav b skal gjelde for, om dokumentasjon av omsorgsforholdet, og om plikt for offentlige organer til å bistå med å skaffe dokumentasjon.
+[usikker: LOV-2009-06-05-32, LOV-2011-12-16-59]
 
 III Særregler for tilleggspensjon til uførepensjonister
 
@@ -2078,11 +2072,10 @@ Bestemmelser om fastsetting av sykepengegrunnlaget står i §§ 8-28 til 8-30 fo
 Trygden yter sykepenger for alle dagene i uken unntatt lørdag og søndag.
 
 § 8-12. Antall sykepengedager
-Når et medlem har mottatt sykepenger fra trygden i til sammen 250 sykepengedager i de siste tre årene, opphører retten til sykepenger fra trygden. Dersom trygden yter sykepenger i de første to ukene, ytes det sykepenger i opptil 260 dager.
-Et medlem som har vært helt arbeidsfør i 26 uker etter at vedkommende sist fikk sykepenger fra trygden, får igjen rett til sykepenger fra trygden i 250 eller 260 sykepengedager. Ved vurderingen av om medlemmet har vært helt arbeidsfør, ses det bort fra perioder da vedkommende har mottatt sykepenger i arbeidsgiverperioden eller fra forsikringen for selvstendig næringsdrivende og frilansere for de første 14 dagene.
-Bestemmelsen i andre ledd gjelder tilsvarende når medlemmet mottar gradert uførepensjon eller foreløpig uførestønad, og vedkommende har vært helt arbeidsfør med den gjenværende arbeidsevnen i 26 uker etter at pensjonen begynte å løpe.
-Til et medlem som mottar gradert alderspensjon, ytes det sykepenger bare i 90 sykepengedager, se § 8-51. Bestemmelsen i andre ledd om ny rett til sykepenger gjelder tilsvarende.
-[usikker: LOV-1997-12-19-99, LOV-2001-12-21-118, LOV-2003-06-20-55, LOV-2008-12-19-107, LOV-2009-12-18-133, LOV-2010-12-17-80, LOV-2014-06-20-24, LOV-2021-05-21-38]
+Når en arbeidstaker, selvstendig næringsdrivende eller frilanser har mottatt sykepenger fra trygden i til sammen 248 dager i de siste tre årene, opphører retten til sykepenger fra trygden. Når andre medlemmer har mottatt sykepenger fra trygden i til sammen 250 dager i de siste tre årene, opphører retten til sykepenger fra trygden. Dersom trygden yter sykepenger i de første 16 kalenderdagene, ytes det sykepenger i opptil 260 dager.
+Et medlem som har vært helt arbeidsfør i 26 uker etter at vedkommende sist fikk sykepenger fra trygden, får igjen rett til sykepenger fra trygden i 248, 250 eller 260 sykepengedager. Ved vurderingen av om medlemmet har vært helt arbeidsfør, ses det bort fra perioder der vedkommende har mottatt sykepenger i arbeidsgiverperioden eller fra forsikringen for selvstendig næringsdrivende og frilansere for de første 16 kalenderdagene.
+Bestemmelsen i andre ledd gjelder tilsvarende når medlemmet mottar uføretrygd, og vedkommende har vært arbeidsfør med arbeidsinntekt i 26 sammenhengende uker etter at ytelsen begynte å løpe.
+Til medlem mellom 67 og 70 år ytes sykepenger fra trygden i 60 sykepengedager, se § 8-51. Bestemmelsen i andre ledd om ny rett til sykepenger gjelder tilsvarende.
 
 § 8-13. Graderte sykepenger
 Dersom medlemmet er delvis arbeidsufør, kan det ytes graderte sykepenger. Det er et vilkår at evnen til å utføre inntektsgivende arbeid er nedsatt med minst 20 prosent.

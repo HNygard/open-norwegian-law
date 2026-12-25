@@ -8,7 +8,7 @@ Endringslover: LOV-1999-06-18-41, LOV-1999-12-17-93, LOV-2000-03-10-15, LOV-2000
 
 Lov om årsregnskap m.v. (regnskapsloven).
 
-IKKE FULLSTENDIG: 79 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 78 endringer er ikke satt inn:
   LOV-2003-09-05-91: Lov om endringer i lov om enerett til firma og andre forretningskjennetegn mv. (listed as changed, but no change was read)
   LOV-2003-12-19-122: § 3-3 nytt åttende ledd skal lyde: (a move in § 3-3 was not understood)
   LOV-2003-12-19-122: Nåværende åttende og niende ledd blir nye niende og tiende ledd, der tiende ledd skal lyde: (not understood)
@@ -41,7 +41,6 @@ IKKE FULLSTENDIG: 79 endringer er ikke satt inn:
   LOV-2005-06-10-46: § 6-2 første ledd D III nr. 7 oppheves. Nåværende nr. 8 blir nytt nr. 7. (not understood)
   LOV-2005-06-10-46: Nåværende første ledd blir nytt annet ledd, der nytt tredje punktum skal lyde: (not understood)
   LOV-2005-06-10-46: I lov 19. november 2004 nr. 73 om bokføring (bokføringsloven) skal § 18 nr. 2 tredje ledd lyde: (it changes § 18 of LOV-2004-11-19-73, which changed § 4-6)
-  LOV-2006-12-15-88: Nåværende syvende ledd blir nytt åttende ledd. (ledd 7 became 7, not 8)
   LOV-2007-06-29-81: § 7-25 tredje ledd skal lyde: (an earlier change of § 7-25 was left out)
   LOV-2008-06-20-42: Nytt § 3-3 syvende ledd skal lyde: (an earlier change of § 3-3 was left out)
   LOV-2008-06-20-42: Nåværende § 3-3 syvende og åttende ledd blir nytt åttende og niende ledd. (an earlier change of § 3-3 was left out)
@@ -923,7 +922,6 @@ Allmennaksjeselskaper som skal utarbeide retningslinjer om fastsettelse av lønn
 Opplysningene etter paragrafen her og i tilfelle også opplysningene etter § 7-32 første ledd, kan i stedet for i noter gis i en rapport om godtgjørelse til ledende personer. Rapporten skal inngå i årsberetningen.
 Når en eller flere opplysninger som nevnt i femte eller niende ledd ikke gis fordi den regnskapspliktige ikke har hatt slike utgifter eller forpliktelser, skal det opplyses særskilt om dette.
 For allmennaksjeselskaper med aksjer tatt opp til handel på regulert marked, kan opplysninger etter denne paragrafen og eventuelt § 7-32 første ledd i stedet for i noter til årsregnskapet, gis i rapport etter allmennaksjeloven § 6-16 b.
-[usikker: LOV-2006-12-15-88]
 
 § 7-32. Lån og sikkerhetsstillelse til ledende personer, aksjeeiere m.v.
 Lån til eller sikkerhetsstillelse til fordel for daglig leder og leder av styret skal spesifiseres. For hvert lån skal det opplyses om hvilke vilkår som gjelder, herunder rentesatsen og avdragsplanen.

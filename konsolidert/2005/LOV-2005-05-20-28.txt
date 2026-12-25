@@ -8,7 +8,7 @@ Endringslover: LOV-2005-12-21-131, LOV-2006-06-30-45, LOV-2007-01-26-3, LOV-2007
 
 Lov om straff (straffeloven).
 
-IKKE FULLSTENDIG: 244 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 239 endringer er ikke satt inn:
   LOV-2005-12-21-131: § 28 a sjette ledd skal lyde: (no § 28a)
   LOV-2005-12-21-131: § 29 femte ledd skal lyde: (§ 29 has no ledd 5)
   LOV-2005-12-21-131: § 33 femte ledd skal lyde: (§ 33 has no ledd 5)
@@ -179,7 +179,6 @@ IKKE FULLSTENDIG: 244 endringer er ikke satt inn:
   LOV-2020-12-04-135: § 352 første ledd bokstav c skal lyde: (no § 352)
   LOV-2020-12-04-135: § 355 skal lyde: (no § 355)
   LOV-2020-12-04-135: § 374 skal lyde: (no § 374)
-  LOV-2020-12-04-135: § 91 første ledd tredje punktum og nytt annet ledd skal lyde: (several kinds of places)
   LOV-2021-03-05-6: § 196 første ledd c) skal lyde: (no § 196)
   LOV-2021-03-05-6: § 253 første ledd skal lyde: (no § 253)
   LOV-2021-04-16-18: 3. I lov 20. mai 2005 nr. 28 om straff skal § 5 første ledd nr. 11, 12 og nytt nr. 13 lyde: (an earlier change of § 5 was left out)
@@ -223,9 +222,6 @@ IKKE FULLSTENDIG: 244 endringer er ikke satt inn:
   LOV-2025-06-20-83: § 37 første ledd bokstav j skal lyde: (an earlier change of § 37 was left out)
   LOV-2025-06-20-83: § 53 fjerde ledd andre punktum skal lyde: (an earlier change of § 53 was left out)
   LOV-2025-06-20-83: § 231 nytt tredje ledd skal lyde: (no § 231)
-  LOV-2025-06-20-86: § 91 første ledd andre og tredje punktum skal lyde: (an earlier change of § 91 was left out)
-  LOV-2025-06-20-86: § 91 første ledd andre og tredje punktum skal lyde: (an earlier change of § 91 was left out)
-  LOV-2025-06-20-86: § 91 første ledd nåværende tredje punktum blir nytt fjerde punktum. (an earlier change of § 91 was left out)
   LOV-2025-06-20-86: § 196 første ledd bokstav a skal lyde: (no § 196)
   LOV-2025-06-20-86: § 279 overskriften skal lyde: (no § 279)
   LOV-2025-06-20-86: § 287 første ledd bokstav b skal lyde: (no § 287)
@@ -239,7 +235,6 @@ IKKE FULLSTENDIG: 244 endringer er ikke satt inn:
   LOV-2025-06-20-86: § 301 andre ledd bokstav e andre punktum oppheves. (no § 301)
   LOV-2025-06-20-86: § 303 andre ledd bokstav c andre punktum oppheves. (no § 303)
   LOV-2025-12-22-115: I lov 20. mai 2005 nr. 28 om straff skal § 261 første ledd tredje punktum lyde: (no § 261)
-  LOV-2026-04-10-13: § 91 første ledd skal lyde: (an earlier change of § 91 was left out)
   LOV-2026-04-10-13: § 293 skal lyde: (no § 293)
   LOV-2026-04-10-13: § 294 skal lyde: (no § 294)
   LOV-2026-06-12-28: § 68 første ledd oppheves. (the text is like ledd 1, not ledd 4 or 3)
@@ -916,8 +911,8 @@ Avbrytes fristen overfor noen som har handlet på vegne av et foretak, gjelder a
 Foreldelsesfristen for overtredelse av §§ 392 til 394 og kapittel 31 om kreditorvern løper ikke under konkurs eller gjeldsforhandling etter loven. Fristen kan likevel ikke forlenges med mer enn 5 år etter denne paragraf.
 
 § 91
-Den som overtrer § 14, § 55 annet ledd eller § 46, straffes med bøter eller under særlig skjerpende omstendigheter med fengsel inntil tre måneder. Straffansvaret for fullbyrdede overtredelser av §§ 275, 291, 299 og 302 foreldes ikke. Straffansvaret for overtredelser av § 355 første handlingsalternativ foreldes heller ikke såfremt noen omkommer på grunn av lovbruddet. På samme måte straffes den som unnlater å gi opplysninger som nevnt i §§ 15, 46 a, 59, 81 og 86, eller i bestemmelser gitt i medhold av disse paragrafene.
-[usikker: LOV-2020-12-04-135, LOV-2025-06-20-86, LOV-2026-04-10-13]
+Straffansvaret for folkemord, forbrytelser mot menneskeheten, krigsforbrytelser og terrorhandlinger foreldes ikke dersom handlingene kan straffes med fengsel i 15 år eller mer. Straffansvaret for fullbyrdede overtredelser av §§ 275, 291 andre ledd, 293, 299 og 302 foreldes ikke. Straffansvaret for overtredelser av §§ 175, 175 b og 355 a foreldes heller ikke såfremt en dødsfølge inngår i vurderingen av om lovbruddet er grovt.
+Har noen i samme handling begått flere lovbrudd hvorav ett ikke foreldes etter første ledd, foreldes ingen av lovbruddene.
 
 § 92. Foreldelsesfristen for inndragningsansvar
 For foreldelse av inndragningsansvar gjelder foreldelsesfristene i § 86, men fristen skal ikke være kortere enn 5 år. For inndragning etter §§ 67 og 68 skal fristen ikke være kortere enn 10 år. For selvstendig inndragning etter § 68 a gjelder det ingen foreldelsesfrist.

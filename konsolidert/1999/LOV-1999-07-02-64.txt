@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-21-127, LOV-2001-05-18-24, LOV-2001-06-15-93, LOV-200
 
 Lov om helsepersonell m.v. (helsepersonelloven).
 
-IKKE FULLSTENDIG: 31 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 29 endringer er ikke satt inn:
   LOV-2000-12-21-127: § 77 andre ledd nr. 5 oppheves. (§ 77 has text between its ledd)
   LOV-2000-12-21-127: § 77 andre ledd nr. 6 skal lyde: (§ 77 has text between its ledd)
   LOV-2000-12-21-127: § 42 nr. 2 andre punktum skal lyde: (§ 42 has 0 lists)
@@ -34,12 +34,10 @@ IKKE FULLSTENDIG: 31 endringer er ikke satt inn:
   LOV-2021-06-18-122: § 67 a første ledd annet punktum skal lyde: (no § 67a)
   LOV-2022-03-25-14: § 48 første ledd skal lyde: (an earlier change of § 48 was left out)
   LOV-2022-05-20-29: § 67 a oppheves. (no § 67a)
-  LOV-2022-05-20-29: § 65 a første ledd innledningen og bokstav a skal lyde: (several kinds of places)
   LOV-2022-12-20-115: Lov om endringar i lovgjevinga som følgje av innføring av ny kjønnsnøytral tittel på Sivilombodsmannen (listed as changed, but no change was read)
   LOV-2023-12-20-110: I lov 2. juli 1999 nr. 64 om helsepersonell mv. skal § 12 tredje ledd første punktum lyde: (an earlier change of § 12 was left out)
   LOV-2025-06-20-39: Lov om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet) (listed as changed, but no change was read)
   LOV-2025-06-20-71: § 29 b skal lyde: (no § 29b)
-  LOV-2026-01-23-1: § 32 første ledd og andre ledd første punktum skal lyde: (several kinds of places)
 
 Ot.prp.nr.13 (1998–1999), Innst.O.nr.58 (1998–1999), Besl.O.nr.64 (1998–1999). Odels- og lagtingsvedtak hhv. 22. og 27. april 1999. Fremmet av Sosial- og helsedepartementet.
 Opphevelse av følgende lover:
@@ -316,10 +314,9 @@ Helsepersonell skal forklare seg for Statens undersøkelseskommisjon for helse- 
 Helsepersonell skal varsle politi og brannvesen dersom dette er nødvendig for å avverge alvorlig skade på person eller eiendom.
 
 § 32. Opplysninger til den kommunale helse- og omsorgstjenesten
-Den som yter helsehjelp, skal i sitt arbeid være oppmerksom på forhold som bør føre til tiltak fra den kommunale helse- og omsorgstjenesten, og skal av eget tiltak gi den kommunale helse- og omsorgstjenesten opplysninger om slike forhold etter å ha innhentet samtykke fra pasienten, eller så langt opplysningene ellers kan gis uten hinder av taushetsplikt etter § 21.
-Uten hinder av taushetsplikt etter § 21 skal helsepersonell av eget tiltak gi opplysninger til den kommunale helse- og omsorgstjenesten, når det er grunn til å tro at en gravid kvinne misbruker rusmidler på en slik måte at det er overveiende sannsynlig at barnet vil bli født med skade, jf. helse- og omsorgstjenesteloven § 10-3. Også etter pålegg fra de organer som er ansvarlige for gjennomføringen av den kommunale helse- og omsorgstjenesteloven, skal helsepersonell gi slike opplysninger.
+Den som yter helsehjelp, skal i sitt arbeid være oppmerksom på forhold som bør føre til tiltak fra den kommunale helse- og omsorgstjenesten, og skal av eget tiltak gi den kommunale helse- og omsorgstjenesten opplysninger om slike forhold etter å ha innhentet samtykke fra pasienten, eller så langt opplysningene ellers kan gis uten hinder av taushetsplikt.
+Uten hinder av taushetsplikt skal helsepersonell av eget tiltak gi opplysninger til den kommunale helse- og omsorgstjenesten, når det er grunn til å tro at en gravid kvinne misbruker rusmidler på en slik måte at det er overveiende sannsynlig at barnet vil bli født med skade, jf. helse- og omsorgstjenesteloven § 10-3. Også etter pålegg fra de organer som er ansvarlige for gjennomføringen av den kommunale helse- og omsorgstjenesteloven, skal helsepersonell gi slike opplysninger.
 I helseinstitusjoner skal det utpekes en person som skal ha ansvaret for utleveringen av slike opplysninger.
-[usikker: LOV-2026-01-23-1]
 
 § 33. Opplysningsplikt til barnevernet
 Den som yter helsehjelp, skal i sitt arbeid være oppmerksom på forhold som kan føre til tiltak fra barnevernstjenesten.
@@ -566,15 +563,14 @@ Hvis det finnes forsvarlig, kan Statens helsetilsyn etter søknad gi helseperson
 Avslag på slik søknad er enkeltvedtak etter forvaltningsloven.
 
 § 65 a. Reaksjoner overfor midlertidige yrkesutøvere
-Statens helsetilsyn kan ilegge følgende reaksjoner til helsepersonell som utøver yrket midlertidig i Norge uten norsk autorisasjon, lisens eller spesialistgodkjenning, jf. § 52 første ledd:
-  a) advarsel
+Tilsynsmyndighetene kan ilegge følgende reaksjoner til helsepersonell som utøver yrket midlertidig i Norge uten norsk autorisasjon, lisens eller spesialistgodkjenning, jf. § 52 første ledd:
+  a) faglig pålegg
   b) tilbakekall av retten til å utøve yrket midlertidig
   c) suspensjon av retten til å utøve yrket midlertidig
   d) begrensning av retten til å utøve yrket midlertidig
   e) hel eller delvis tilbakekall av retten til å rekvirere legemidler i gruppe A og B.
   f) suspensjon av retten til å rekvirere legemidler i gruppe A og B.
 Reaksjonene ilegges på samme vilkår og etter samme regler som ileggelse av tilsvarende reaksjoner i §§ 56-59 a og §§ 63-64.
-[usikker: LOV-2022-05-20-29]
 
 § 66. Informasjon til arbeidsgiver og til andre land
 Tilsynsmyndighetene skal varsle arbeidsgiver ved faglig pålegg, tilbakekall, frivillig avkall eller suspensjon av autorisasjon, lisens, spesialistgodkjenning eller rekvireringsrett, begrensning av autorisasjon eller forbud mot å yte helsehjelp. Med arbeidsgiver menes også offentlig myndighet som har driftsavtale med helsepersonellet.

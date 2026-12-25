@@ -47,6 +47,8 @@ final class LawEditor {
     private final Set<String> moved = new HashSet<>();
     /** Numbers that another § gets, or none has any more. */
     private final Set<String> newHolders = new HashSet<>();
+    /** The §§ that the act repeals. */
+    private final Set<String> repealed = new HashSet<>();
     /** The §§ that got a new text or number. */
     private final Set<String> written = new HashSet<>();
 
@@ -103,6 +105,7 @@ final class LawEditor {
         List<Amendment> others = only(amendments, a -> !is(a, Action.REPLACE_WORDS));
         List<Amendment> repealsFirst = only(others, a -> is(a, Action.REPEAL) && kind(a) == Kind.KAPITTEL && !losesProvisionsBefore(a, others));
         each(repealsFirst, this::repealChapter);
+        only(others, a -> is(a, Action.REPEAL) && kind(a) == Kind.PARAGRAF).forEach(a -> repealed.add(Provision.number(value(a))));
         others.removeAll(repealsFirst);
         each(only(others, a -> kind(a).isWithoutValue()), this::replaceHeading);
         only(others, a -> is(a, Action.RENUMBER) && kind(a) == Kind.KAPITTEL)
@@ -405,6 +408,9 @@ final class LawEditor {
                 around.storeBack();
             }
         } else if (outer.kind == Kind.PARAGRAF) {
+            if (repealed.contains(Provision.number(outer.value))) {
+                throw new CannotApply("§ " + outer.value + " is repealed by the same act");
+            }
             provision(outer.value).title = text;
         } else if (outer.kind == Kind.KAPITTEL) {
             if (is(amendment, Action.INSERT)) {
