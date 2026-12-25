@@ -8,7 +8,7 @@ Endringslover: LOV-1991-07-20-66, LOV-1992-06-26-86, LOV-1992-11-27-119, LOV-199
 
 Om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven)
 
-IKKE FULLSTENDIG: 40 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 37 endringer er ikke satt inn:
   LOV-1993-06-11-98: § 6-2 første ledd første og annet punktum skal lyde: (a move in § 6-2 was not understood)
   LOV-1993-06-11-98: § 6-2 første ledd første og annet punktum skal lyde: (a move in § 6-2 was not understood)
   LOV-1993-06-11-98: Nåværende første ledd annet og tredje punktum blir nytt annet ledd. Nåværende annet og tredje ledd blir nytt tredje og fjerde ledd. (not understood)
@@ -44,9 +44,6 @@ IKKE FULLSTENDIG: 40 endringer er ikke satt inn:
   LOV-2023-06-16-69: § 10-7 første ledd nr. 1 skal lyde: (an earlier change of § 10-7 was left out)
   LOV-2024-03-22-12: § 6-1 tredje ledd første punktum skal lyde: (no § 6-1)
   LOV-2024-03-22-12: § 6-2 fjerde ledd skal lyde: (no § 6-2)
-  LOV-2024-06-14-32: Nåværende § 10-2 annet ledd blir nytt fjerde ledd. (ledd 2 became 2, not 4)
-  LOV-2024-06-14-32: § 10-2 annet og nytt tredje ledd skal lyde: (2 places, 3 texts)
-  LOV-2025-06-20-46: § 10-2 første ledd skal lyde: (an earlier change of § 10-2 was left out)
   LOV-2025-06-20-46: § 10-7 første og annet ledd skal lyde: (an earlier change of § 10-7 was left out)
   LOV-2025-06-20-46: § 10-7 første og annet ledd skal lyde: (an earlier change of § 10-7 was left out)
 
@@ -476,9 +473,14 @@ Konsesjonsmyndigheten kan i driftsperioden pålegge konsesjonæren å utføre og
 Undersøkelsesrapportene med tilhørende materiale skal stilles til rådighet for konsesjonsmyndigheten.
 
 § 10-2. (Tilbaketrekking av tillatelse)
-Departementet eller reguleringsmyndigheten kan trekke tilbake en konsesjon eller annen tillatelse dersom rettighetshaveren har gitt uriktige eller ufullstendige opplysninger om forhold av vesentlig betydning for vedtaket. Det samme gjelder dersom rettighetshaveren ikke lenger anses skikket til å utøve virksomheten etter grovt eller gjentatte brudd på loven eller bestemmelser eller pålegg gitt i medhold av loven.
+Departementet eller reguleringsmyndigheten kan trekke tilbake en konsesjon eller annen tillatelse dersom rettighetshaveren har gitt uriktige eller ufullstendige opplysninger om forhold av vesentlig betydning for vedtaket. Det samme gjelder dersom rettighetshaveren ikke lenger anses skikket til å utøve virksomheten etter grovt eller gjentatte brudd på denne loven eller bestemmelser eller pålegg gitt i medhold av loven. En konsesjon kan også trekkes tilbake ved oversittelse av frister som er gitt i eller i medhold av denne loven, og som er knyttet til fremdriften av tiltaket.
+Reguleringsmyndigheten kan, uavhengig av første ledd, helt eller delvis trekke tilbake en omsetningskonsesjon etter § 4-1 ved grovt eller gjentatte brudd på bestemmelser gitt i eller i medhold av loven her, samt i
+  a) avtaleloven § 38 b
+  b) markedsføringsloven § 6, § 10, § 11, § 12, § 13, § 13 a, § 14 første ledd, § 15, § 16, § 16 a første ledd bokstav a, § 17, § 17 a, § 18, § 20 annet ledd og § 22, eller forskrift gitt i medhold av § 6 femte ledd eller § 10 annet og tredje ledd
+  c) angrerettloven §§ 8 til 24 a, § 25 annet ledd annet punktum og § 27, eller forskrift gitt i medhold av § 8.
+Første punktum gjelder likevel bare når lovbruddet gir rimelig grunn til å tro at fortsatt virksomhet kan skade sluttbrukere eller tilliten til strømmarkedet eller aktørene i strømmarkedet.
+Departementet kan gi forskrift om at også brudd på andre bestemmelser gitt i eller i medhold av lov skal kunne gi grunnlag for å trekke tilbake en omsetningskonsesjon.
 Blir konsesjon for et anlegg etter kapittel 3 eller kapittel 5 trukket tilbake, skal departementet fastsette en frist til å sørge for at anlegget blir overtatt av andre som lovlig kan drive det. Bestemmelsene i lov 28. november 2003 nr. 98 om konsesjon ved erverv av fast eiendom (konsesjonsloven) mv. § 19 gjelder tilsvarende dersom fristen oversittes. For fjernvarmeanlegg kan det kreves at anlegget nedlegges. Ved nedleggelse får bestemmelsene i § 5-7 tilsvarende anvendelse.
-[usikker: LOV-2024-06-14-32, LOV-2025-06-20-46]
 
 § 10-3. (Tvangsmulkt og direkte gjennomføring)
 Ved overtredelse av denne lov eller bestemmelser eller pålegg gitt i medhold av loven, kan departementet eller reguleringsmyndigheten fastsette en tvangsmulkt etter reglene i forvaltningsloven § 51.

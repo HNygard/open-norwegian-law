@@ -185,6 +185,8 @@ final class NewTexts {
             texts = sentences(units.get(0), amendments.size());
         } else if (kind == Kind.STREKPUNKT && units.size() == 1 && units.get(0).text.isEmpty()) {
             texts = units.get(0).items;
+        } else if (kind == Kind.LEDD && units.size() > amendments.size()) {
+            texts = withTextAfterLists(units, amendments.size());
         }
         if (texts.size() != amendments.size()) {
             throw misfit(amendments.size(), texts.size());
@@ -192,6 +194,24 @@ final class NewTexts {
         for (int i = 0; i < amendments.size(); i++) {
             amendments.get(i).unit = texts.get(i);
         }
+    }
+
+    private static final Pattern NOT_AFTER_LIST = Pattern.compile("^(?:[IVX]+|\\d+)[.)]|\\b(?:held\\s+opp|opphe[vb]\\w*|(?:vert|blir?)\\b.*\\b(?:nytt?|nye|endr[ae]t?))\\b", FLAGS);
+
+    /** What comes after a list is the end of that ledd, when the number of ledd then is the one the act says. Else they are given back as they were. */
+    private static List<Unit> withTextAfterLists(List<Unit> units, int places) {
+        List<Unit> out = new ArrayList<>();
+        for (Unit unit : units) {
+            Unit last = out.isEmpty() ? null : out.get(out.size() - 1);
+            boolean isAfter = last != null && !last.items.isEmpty() && last.after == null && !unit.hasMore() && unit.marker == null
+                    && !unit.text.isEmpty() && !NOT_AFTER_LIST.matcher(unit.text).find();
+            if (isAfter) {
+                out.set(out.size() - 1, chain(last, Collections.singletonList(unit)));
+            } else {
+                out.add(unit);
+            }
+        }
+        return out.size() == places ? out : units;
     }
 
     private static NotUnderstood misfit(int places, int texts) {

@@ -8,7 +8,7 @@ Endringslover: LOV-2000-12-15-97, LOV-2000-12-21-107, LOV-2001-06-15-40, LOV-200
 
 Lov om foretakspensjon.
 
-IKKE FULLSTENDIG: 75 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 68 endringer er ikke satt inn:
   LOV-2000-12-21-107: § 1-2 første ledd ny bokstav i til l skal lyde: (§ 1-2 has text between its ledd)
   LOV-2000-12-21-107: § 1-2 første ledd ny bokstav i til l skal lyde: (§ 1-2 has text between its ledd)
   LOV-2000-12-21-107: § 1-2 første ledd ny bokstav i til l skal lyde: (§ 1-2 has text between its ledd)
@@ -46,7 +46,6 @@ IKKE FULLSTENDIG: 75 endringer er ikke satt inn:
   LOV-2007-06-15-28: § 5-10 første ledd skal lyde: (an earlier change of § 5-10 was left out)
   LOV-2007-06-15-28: § 5-10 nytt tredje ledd skal lyde: (an earlier change of § 5-10 was left out)
   LOV-2007-06-15-28: Nåværende tredje ledd blir nytt fjerde ledd. (an earlier change of § 5-10 was left out)
-  LOV-2007-06-15-28: § 3-7 annet ledd skal lyde: (1 places, 2 texts)
   LOV-2008-06-27-53: I lov 24. mars 2000 nr. 16 om foretakspensjon skal § 1-2 annet ledd bokstav e lyde: (an earlier change of § 1-2 was left out)
   LOV-2009-06-19-48: § 2-2 første ledd innledningen skal lyde: (an earlier change of § 2-2 was left out)
   LOV-2009-06-19-48: § 2-2 tredje ledd første punktum skal lyde: (an earlier change of § 2-2 was left out)
@@ -77,13 +76,7 @@ IKKE FULLSTENDIG: 75 endringer er ikke satt inn:
   LOV-2016-05-27-14: § 2-6 første og annet ledd skal lyde: (an earlier change of § 2-6 was left out)
   LOV-2019-12-13-79: I lov 24. mars 2000 nr. 16 om foretakspensjon skal § 2-8 nytt tredje ledd lyde: (an earlier change of § 2-8 was left out)
   LOV-2019-12-13-79: Nåværende tredje ledd blir nytt fjerde ledd. (an earlier change of § 2-8 was left out)
-  LOV-2020-04-17-20: I lov 24. mars 2000 nr. 16 om foretakspensjon skal § 3-7 nytt fjerde og femte ledd lyde: (an earlier change of § 3-7 was left out)
-  LOV-2020-04-17-20: I lov 24. mars 2000 nr. 16 om foretakspensjon skal § 3-7 nytt fjerde og femte ledd lyde: (an earlier change of § 3-7 was left out)
-  LOV-2021-12-22-164: § 4-7 a. nytt sjette ledd skal lyde: (1 places, 2 texts)
-  LOV-2023-06-16-43: § 4-7 a første ledd tredje punktum skal lyde: (an earlier change of § 4-7a was left out)
   LOV-2023-06-16-43: § 11-2 femte ledd skal lyde: (an earlier change of § 11-2 was left out)
-  LOV-2026-05-07-16: § 4-7 a femte ledd tredje punktum skal lyde: (an earlier change of § 4-7a was left out)
-  LOV-2026-05-07-16: § 4-7 a syvende ledd skal lyde: (an earlier change of § 4-7a was left out)
 
 Ot.prp.nr.47 (1998–1999), Innst.O.nr.50 (1999–2000) og Besl.O.nr.55 (1999–2000). Odels- og lagtingsvedtak hhv. 24. februar og 7. mars 2000. Fremmet av Finansdepartementet.
 Endringer i følgende lover:
@@ -228,11 +221,13 @@ Opptjent pensjon for arbeidstaker i deltidsstilling skal utgjøre en forholdsmes
 
 § 3-6. Arbeidstakere med permisjon
 (1) Arbeidstaker som har permisjon for et fastsatt tidsrom og som forutsettes å gjenoppta arbeid i foretaket etter endt permisjon, skal være medlem av pensjonsordningen i permisjonstiden.
-(2) Bestemmelsene i første ledd kan fravikes for permisjon i henhold til avtale ved at det i regelverket fastsettes:
+Bestemmelsene i første ledd kan fravikes for permisjon i henhold til avtale ved at det i regelverket fastsettes:
   a) særlige regler om opptjening av pensjon mens permisjonen varer, eller
   b) at medlemskapet skal opphøre fra permisjonstidspunktet.
+Det samme gjelder for permisjon i henhold til lov dersom arbeidstakeren er medlem av en annen pensjonsordning i permisjonstiden.
 (3) Regelverket kan fastsette at arbeidstakere som er permitterte som følge av driftsinnskrenkninger m.v. skal være medlemmer av pensjonsordningen.
-[usikker: LOV-2007-06-15-28, LOV-2020-04-17-20]
+Foretak som ikke har bestemmelser i regelverket som nevnt i tredje ledd, kan beslutte at arbeidstakere likevel skal være medlem av pensjonsordningen under permitteringen. Foretaket har ikke plikt til å betale premie for pensjonssparing, forsikring som gir rett til premiefritak ved uførhet, eller eventuelle uføre- og etterlatteforsikringer for de permitterte arbeidstakerne.
+Adgangen til å beholde medlemskap under permittering som nevnt i fjerde ledd, gjelder så lenge arbeidstaker er lovlig permittert fra foretaket. Arbeidstaker som blir sykemeldt under permittering og fortsatt er sykemeldt når permitteringsperioden avsluttes, skal likevel beholde medlemskapet i pensjonsordningen frem til vedkommende gjeninntrer i arbeidsforholdet eller arbeidsforholdet opphører. Arbeidstakeren skal beholde medlemskapet i pensjonsordningen under permittering selv om arbeidstakeren meldes inn i ny pensjonsordning hos annen arbeidsgiver.
 
 § 3-7. Arbeidstakere som ikke er arbeidsføre
 (1) Arbeidstaker som ikke er arbeidsfør på den tid arbeidstakeren ellers skulle opptas som medlem, skal først bli medlem av pensjonsordningen når arbeidstakeren begynner å arbeide i stillingen, med mindre annet er fastsatt i regelverket.
@@ -302,19 +297,18 @@ Når et medlem slutter i foretaket med rett til opptjent pensjon, skal pensjonsi
 (2) Fripolise i henhold til foretakspensjonsforsikring skal utstedes av livsforsikringsselskapet som har tegnet forsikringen. Er pensjonsordningen i en pensjonskasse, utstedes fripolise etter reglene i § 4-8. Fripolise kan utstedes elektronisk dersom arbeidstakeren uttrykkelig godtar dette.
 
 § 4-7 a. Fripolise med investeringsvalg
-Ved utstedelse av fripolise kan fripoliseinnehaveren og pensjonsinnretningen avtale at midler som angitt i tredje punktum skal forvaltes som en egen investeringsportefølje tilordnet fripolisen. Avtalen skal angi hvordan porteføljen skal settes sammen og hvilken adgang fripoliseinnehaveren har til å endre sammensetningen. En slik avtale kan bare omfatte midler tilsvarende premiereserven knyttet til alderspensjon med tilhørende tilleggsavsetninger og administrasjonsreserve knyttet til fripolisen.
+Ved utstedelse av fripolise kan fripoliseinnehaveren og pensjonsinnretningen avtale at midler som angitt i tredje punktum skal forvaltes som en egen investeringsportefølje tilordnet fripolisen. Avtalen skal angi hvordan porteføljen skal settes sammen og hvilken adgang fripoliseinnehaveren har til å endre sammensetningen. En slik avtale kan bare omfatte midler tilsvarende premiereserven knyttet til alderspensjon med tilhørende bufferfond og administrasjonsreserve knyttet til fripolisen.
 Avtale etter første ledd kan også omfatte kompensasjon fra pensjonsinnretningen til fripoliseinnehaveren for bortfall av rentegarantien. Kompensasjonen skal reflektere verdien av rentegarantien på avtaletidspunktet, basert på realistiske forutsetninger om fremtidig renteutvikling. Kompensasjonen skal tilføres investeringsporteføljen tilknyttet fripoliseinnehaveren.
 Fripolisekontoen skal tilordnes avkastningen av investeringsporteføljen. Fripoliseinnehaveren bærer risikoen for at verdien av investeringsporteføljen blir redusert, hvis ikke noe annet er fastsatt i avtale med pensjonsinnretningen.
 Pensjonsinnretningen kan kreve vederlag for administrasjon og forvaltning av fripolisen, for fripoliseinnehaverens bruk av rett til å endre investeringsporteføljen, samt for eventuell avkastningsgaranti knyttet til fripolisen. Kongen kan gi nærmere regler i forskrift om vederlag knyttet til fripolisen og om dekning av vederlag ved belastning av fripolisekontoen.
-Ved uttak av alderspensjon gjelder reglene i §§ 5-7 a til 5-7 d. Årlig alderspensjon beregnes med utgangspunkt i investeringsporteføljens verdi på uttakstidspunktet. Midlene knyttet til fripolisen skal på uttakstidspunktet overføres til alminnelig forvaltning i kollektivporteføljen, med mindre fripoliseinnehaveren krever at midlene knyttet til fripolisen fortsatt skal forvaltes som egen investeringsportefølje. Hvis fripolisen fortsatt skal forvaltes som egen investeringsportefølje, skal årlig alderspensjon beregnes ut fra investeringsporteføljens verdi ved hver utbetaling. Kongen kan gi nærmere regler om beregning og utbetaling av årlig alderspensjon fra fripolisen i forskrift.
+Ved uttak av alderspensjon gjelder reglene i §§ 5-7 a til 5-7 d. Årlig alderspensjon beregnes med utgangspunkt i investeringsporteføljens verdi på uttakstidspunktet. Midlene knyttet til fripolisen skal på uttakstidspunktet fortsatt forvaltes som egen investeringsportefølje, med mindre fripoliseinnehaveren krever at midlene knyttet til fripolisen overføres til alminnelig forvaltning i kollektivporteføljen. Hvis fripolisen fortsatt skal forvaltes som egen investeringsportefølje, skal årlig alderspensjon beregnes ut fra investeringsporteføljens verdi ved hver utbetaling. Kongen kan gi nærmere regler om beregning og utbetaling av årlig alderspensjon fra fripolisen i forskrift.
 Før det inngås avtale om utstedelse av fripolise tilordnet egen investeringsportefølje, skal pensjonsinnretningen skriftlig opplyse fripoliseinnehaveren om at:
   a) investeringsporteføljen tilordnet fripolisen vil bli forvaltet for fripoliseinnehaverens regning og risiko,
   b) pensjonsytelsene bestemmes ut fra verdien av porteføljen på tidspunktet for uttak av pensjon,
   c) pensjonsinnretningens ansvar for avkastningsresultatet og verdiutviklingen over tid bortfaller med mindre annet er avtalt, og at
-  d) pensjonsinnretningen har rett til vederlag som nevnt i tredje ledd.
-For hvert forhold det opplyses om etter bokstav a til d skal det samtidig opplyses skriftlig om hvilke vilkår som gjelder for en fripolise som undergis alminnelig forvaltning.
-Pensjonsinnretningen har plikt til å kartlegge fripoliseinnehaverens behov og ønske om risiko og til å opplyse om eventuelle forhold som tilsier at en avtale om forvaltning av fripolisen i en egen investeringsportefølje ikke vil være i fripoliseinnehaverens interesse. Før det inngås avtale om utstedelse av fripolise tilordnet en egen investeringsportefølje, skal pensjonsinnretningen i alle tilfelle gi fripoliseinnehaveren råd om sammensetningen av investeringsporteføljen tilpasset blant annet gjenstående tid til uttak av alderspensjon og størrelsen av midlene knyttet til fripolisen. Når fripoliseinnehaveren har nådd en alder med få år igjen til uttak av pensjon, skal pensjonsinnretningen gi råd om risikoreduserende tiltak. En skriftlig sammenfatning av de opplysninger og råd som pensjonsinnretningen gir etter leddet her, skal sendes fripoliseinnehaveren. Kongen kan gi nærmere regler om pliktig informasjon og rådgivning i forskrift.
-[usikker: LOV-2021-12-22-164, LOV-2023-06-16-43, LOV-2026-05-07-16]
+  d) pensjonsinnretningen har rett til vederlag som nevnt i fjerde ledd.
+For hvert forhold det opplyses om etter bokstav a til d skal det samtidig opplyses skriftlig om hvilke vilkår som gjelder for en fripolise som undergis alminnelig forvaltning. Hvis avtalen omfatter kompensasjon etter annet ledd skal det gis skriftlig informasjon om hvordan kompensasjonen er beregnet.
+Pensjonsinnretningen har plikt til å kartlegge fripoliseinnehaverens behov og ønske om risiko. Pensjonsinnretningen skal opplyse både om eventuelle forhold som taler for at en avtale om forvaltning av fripolisen i en egen investeringsportefølje vil være i fripoliseinnehaverens interesse, og om eventuelle forhold som taler mot. Før det inngås avtale om utstedelse av fripolise tilordnet en egen investeringsportefølje, skal pensjonsinnretningen gi fripoliseinnehaveren råd om sammensetningen av investeringsporteføljen. Når fripoliseinnehaveren har nådd en alder med få år igjen til uttak av pensjon, skal pensjonsinnretningen informere om risikoreduserende tiltak. En skriftlig sammenfatning av de opplysninger og råd som pensjonsinnretningen gir etter leddet her, skal sendes fripoliseinnehaveren. Kongen kan gi nærmere regler om pliktig informasjon og rådgivning i forskrift.
 
 § 4-7 b. Investeringsvalg knyttet til utstedte fripoliser
 Er det utstedt fripolise med kontraktsfastsatte ytelser, kan fripoliseinnehaveren og pensjonsinnretningen avtale at midler som angitt i tredje punktum skal forvaltes som en egen investeringsportefølje tilordnet fripolisen. Avtalen skal angi hvordan porteføljen skal settes sammen og hvilken adgang fripoliseinnehaveren har til å endre sammensetningen. En slik avtale kan bare omfatte midler tilsvarende premiereserven knyttet til alderspensjon med tilhørende bufferfond og administrasjonsreserve knyttet til fripolisen.

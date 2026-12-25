@@ -8,14 +8,12 @@ Endringslover: LOV-2015-12-04-96, LOV-2016-06-17-29, LOV-2016-12-09-88, LOV-2016
 
 Lov om finansforetak og finanskonsern (finansforetaksloven)
 
-IKKE FULLSTENDIG: 45 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 43 endringer er ikke satt inn:
   LOV-2015-12-04-96: § 2-1 femte ledd skal lyde: (several § 2-1)
   LOV-2015-12-04-96: § 2-4 første ledd første punktum skal lyde: (several § 2-4)
   LOV-2015-12-04-96: § 2-8 annet punktum skal lyde: (several § 2-8)
-  LOV-2015-12-04-96: § 21-9 første ledd skal lyde: (1 places, 2 texts)
   LOV-2016-06-17-29: § 2-10 fjerde ledd første punktum skal lyde: (several § 2-10)
   LOV-2016-06-17-29: § 2-11 tredje ledd skal lyde: (several § 2-11)
-  LOV-2018-03-23-2: § 21-9 annet ledd skal lyde: (an earlier change of § 21-9 was left out)
   LOV-2018-03-23-2: § 14-6 tredje ledd første punktum og annet punktum innledningen skal lyde: (several kinds of places)
   LOV-2018-03-23-2: § 21-1 første ledd innledningssetningen skal lyde: (not understood)
   LOV-2018-06-15-35: § 2-8 første ledd bokstav b skal lyde: (an earlier change of § 2-8 was left out)
@@ -2674,11 +2672,11 @@ Gjeldsforhandling eller konkurs etter konkursloven kan ikke åpnes i foretak som
 § 21-9. Soliditetssvikt
 Har Finanstilsynet grunn til å anta:
   a) at et foretak ikke klarer å oppfylle sine forpliktelser etter hvert som de forfaller,
-  b) at et foretak ikke er i stand til å oppfylle gjeldende kapitaldekningskrav i samsvar med pålegg fra Finanstilsynet, eller
-  c) at et foretaks eiendeler og inntekter til sammen ikke er tilstrekkelige til fullt ut å dekke forpliktelsene, skal det straks gis slik melding som angitt i annet ledd.
-Gjelder det en bank eller en annen kredittinstitusjon, skal Finanstilsynet gi melding til Norges Bank og til Bankenes sikringsfond. Gjelder det et forsikrings- eller pensjonsforetak, skal Finanstilsynet gi melding til Norges Bank og til garantiordningen som omfatter foretaket.
+  b) at et foretak ikke er i stand til å oppfylle gjeldende krav til ansvarlig kapital i samsvar med pålegg fra Finanstilsynet, eller
+  c) at et foretaks eiendeler og inntekter til sammen ikke er tilstrekkelige til fullt ut å dekke forpliktelsene,
+skal det straks gis slik melding som angitt i annet ledd.
+Finanstilsynet skal gi melding til Norges Bank og til garantiordningen som omfatter foretaket.
 De organer som har mottatt melding etter annet ledd, skal gi Finanstilsynet sin vurdering av om foretaket kan sikres tilstrekkelig økonomisk grunnlag for videre forsvarlig drift. Tilbys støtte, skal det gjøres rede for arten og omfanget av denne.
-[usikker: LOV-2015-12-04-96, LOV-2018-03-23-2]
 
 § 21-10. Melding til departementet
 Antar Finanstilsynet at foretaket ikke kan sikres økonomisk grunnlag for videre forsvarlig drift, skal dette straks meldes til departementet. Meldingen skal inneholde en vurdering av om foretaket bør settes under offentlig administrasjon.

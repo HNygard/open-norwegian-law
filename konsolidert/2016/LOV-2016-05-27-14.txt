@@ -8,7 +8,7 @@ Endringslover: LOV-2016-12-09-88, LOV-2016-12-20-120, LOV-2017-05-11-26, LOV-201
 
 Lov om skatteforvaltning (skatteforvaltningsloven)
 
-IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 82 endringer er ikke satt inn:
   LOV-2016-12-20-120: § 7-10 bokstav e og ny bokstav f skal lyde: (several § 7-10)
   LOV-2016-12-20-120: § 7-10 bokstav e og ny bokstav f skal lyde: (several § 7-10)
   LOV-2016-12-20-120: § 14-4 bokstav d skal lyde: (several § 14-4)
@@ -17,7 +17,6 @@ IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
   LOV-2016-12-20-120: § 10-51 nytt annet og tredje ledd skal lyde: (no § 10-51)
   LOV-2016-12-20-120: § 10-53 nytt tredje ledd skal lyde: (no § 10-53)
   LOV-2016-12-20-120: Ny § 16-51 skal lyde: (there is a § 16-51 already)
-  LOV-2016-12-20-120: § 7-3 første ledd skal lyde: (1 places, 2 texts)
   LOV-2016-12-20-120: Endringene i § 24-5 oppheves. (not understood)
   LOV-2016-12-20-120: § 16-3 nr. 19 om endringer i lov 13. juni 1997 nr. 53 om eierskap i medier oppheves. (not understood)
   LOV-2016-12-20-120: Endringene i § 14-6 oppheves. (not understood)
@@ -41,11 +40,10 @@ IKKE FULLSTENDIG: 84 endringer er ikke satt inn:
   LOV-2016-12-20-120: Endringen i § 4-40 skal lyde: (not understood)
   LOV-2016-12-20-120: Endringen i § 14-81 skal lyde: (not understood)
   LOV-2017-06-21-86: § 2-10 bokstav c skal lyde: (several § 2-10)
-  LOV-2017-06-21-86: § 7-3 andre ledd bokstav f skal lyde: (an earlier change of § 7-3 was left out)
   LOV-2017-06-21-86: § 8-11 tredje ledd siste punktum skal lyde: (§ 8-11 ledd 3 goes on after its list)
   LOV-2017-06-21-86: § 8 C-1 tredje ledd skal lyde: (no § 8c-1)
-  LOV-2017-12-19-128: § 7-3 annet ledd fjerde punktum skal lyde: (an earlier change of § 7-3 was left out)
-  LOV-2017-12-19-128: Nåværende fjerde punktum blir nytt femte punktum. (an earlier change of § 7-3 was left out)
+  LOV-2017-12-19-128: § 7-3 annet ledd fjerde punktum skal lyde: (§ 7-3 ledd 2 goes on after its list)
+  LOV-2017-12-19-128: Nåværende fjerde punktum blir nytt femte punktum. (§ 7-3 ledd 2 goes on after its list)
   LOV-2017-12-19-128: § 7-11 annet ledd første punktum skal lyde: (several § 7-11)
   LOV-2019-03-15-6: 25. Lov 27. mai 2016 nr. 14 om skatteforvaltning § 7-3 første ledd bokstav h og i skal lyde: (an earlier change of § 7-3 was left out)
   LOV-2019-03-15-6: 25. Lov 27. mai 2016 nr. 14 om skatteforvaltning § 7-3 første ledd bokstav h og i skal lyde: (an earlier change of § 7-3 was left out)
@@ -407,17 +405,20 @@ Lønnsopplysningene skal omfatte
 
 § 7-3. Finansielle forhold og forsikringer
 Plikt til å gi opplysninger om finansielle forhold og forsikringer har
-  a) finansinstitusjoner, jf. finansieringsvirksomhetsloven § 1-3
-  b) e-pengeforetak, jf. finansieringsvirksomhetsloven kapittel 4c
-  c) verdipapirforetak, jf. verdipapirhandelloven § 2-3 første ledd
-  d) verdipapirregistre, jf. verdipapirregisterloven § 1-3
-  e) pensjonskasser, jf. forsikringsvirksomhetsloven kapittel 7
-  f) forsikringsselskaper, jf. forsikringsvirksomhetsloven kapittel 1, og forsikringsselskaps eierselskap
-  g) verdipapirfond og forvaltningsselskaper, jf. verdipapirfondloven § 1-2 første ledd nr. 1 og 2
-  h) alternative investeringsfond og forvalter, jf. AIF-loven § 1-2 bokstav a og b
-  i) innretning som primært, og som ledd i sin forretningsvirksomhet, investerer, administrerer eller forvalter finansielle aktiva eller penger for andres regning
-  j) innretning hvis bruttoinntekt primært kan henføres til investering, reinvestering eller handel med finansielle aktiva, når innretningen styres, forvaltes eller på annen måte ledes av en annen innretning som omfattes av dette leddet
-  k) andre som har penger til forvaltning eller driver utlånsvirksomhet eller låneformidling som næring, samt andre som tar del i forvaltningen eller omsetningen av finansielle instrumenter eller andre finansielle produkter for andres regning som ledd i sin forretningsvirksomhet.
+  a) banker, jf. finansforetaksloven § 2-7
+  b) kredittforetak, jf. finansforetaksloven § 2-8
+  c) finansieringsforetak, jf. finansforetaksloven § 2-9
+  d) e-pengeforetak, jf. finansforetaksloven § 2-11
+  e) forsikringsforetak, jf. finansforetaksloven § 2-12, og forsikringsforetaks eierselskap
+  f) pensjonskasser, jf. finansforetaksloven § 2-16
+  g) låneformidlingsforetak, jf. finansforetaksloven § 2-18
+  h) verdipapirforetak, jf. verdipapirhandelloven § 2-3 første ledd
+  i) verdipapirregistre, jf. verdipapirregisterloven § 1-3
+  j) verdipapirfond og forvaltningsselskaper, jf. verdipapirfondloven § 1-2 første ledd nr. 1 og 2
+  k) alternative investeringsfond og forvalter, jf. AIF-loven § 1-2 bokstav a og b
+  l) innretning som primært, og som ledd i sin forretningsvirksomhet, investerer, administrerer eller forvalter finansielle aktiva eller penger for andres regning
+  m) innretning hvis bruttoinntekt primært kan henføres til investering, reinvestering eller handel med finansielle aktiva, når innretningen styres, forvaltes eller på annen måte ledes av en annen innretning som omfattes av dette leddet
+  n) andre som har penger til forvaltning eller driver utlånsvirksomhet eller låneformidling som næring, samt andre som tar del i forvaltningen eller omsetningen av finansielle instrumenter eller andre finansielle produkter for andres regning som ledd i sin forretningsvirksomhet.
 Departementet kan gi forskrift om opplysningspliktiges registreringsplikt hos utenlandske skattemyndigheter.
 Det skal blant annet gis opplysninger om
   a) innskuddskonti og lånekonti
@@ -425,12 +426,12 @@ Det skal blant annet gis opplysninger om
   c) innskudd og andre interesser i innretninger som nevnt i første ledd bokstav l og m
   d) finansielle instrumenter og andre finansielle produkter
   e) forsikringer
-  f) individuelle pensjonsavtaler
+  f) individuelle pensjonsavtaler og avtaler om individuell sparing til pensjon
   g) innskuddspensjonsordninger.
 Opplysningene skal blant annet vise saldo eller verdi, avkastning, utbetalinger, erverv og realisasjon. Utbetalinger knyttet til individuelle pensjonsavtaler og innskuddspensjonsordninger følger reglene i § 7-2. Departementet kan gi forskrift om opplysningsplikt ved formidling av bestemte betalinger, og om at opplysningspliktige som nevnt i første ledd bokstav a, skal gi opplysninger om kontonummer som er aktuelle for overføring av eventuelle tilgodebeløp etter skatteavregning.
 Det skal gis opplysninger som nevnt i annet ledd, for blant annet den enkelte kontohaver, disponent, investor, forsikringstaker, forsikrede og mottaker av utbetalinger og reelle rettighetshaver. Opplysningspliktige skal identifisere kontohavere mv. som nevnt i første punktum. Departementet kan gi forskrift om framgangsmåten ved slik identifisering, herunder om innhenting av egenerklæring om skattemessig bosted mv. Det kan gis forskrift om konsekvensene av at pliktig egenerklæring ikke er innhentet ved opprettelse av ny kontoavtale, herunder at slik kontoavtale ikke kan inngås. Det kan også gis forskrift om at opplysningspliktige skal oppbevare opplysninger og dokumentasjon benyttet i forbindelse med identifisering.
 Dersom opplysningspliktig etter denne bestemmelsen innretter seg for å unngå at opplysninger blir utvekslet etter overenskomst med fremmed stat, skal pliktene etter denne bestemmelsen likevel gjelde. Opplysningspliktig som har grunn til å tro at kontohaver eller annen person har innrettet seg for å unngå at opplysninger blir utvekslet etter overenskomst med fremmed stat, skal foreta undersøkelser for å avkrefte eller bekrefte mistanken. Dersom mistanken ikke kan avkreftes, skal den opplysningspliktige gi de opplysningene som foreligger, herunder om de forholdene som har medført mistanke.
-[usikker: LOV-2016-12-20-120, LOV-2017-06-21-86, LOV-2017-12-19-128, LOV-2019-03-15-6, LOV-2025-06-20-64]
+[usikker: LOV-2017-12-19-128, LOV-2019-03-15-6, LOV-2025-06-20-64]
 
 § 7-4. Fordringer og gjeld i selskapsforhold
 Aksjeselskap, allmennaksjeselskap samt likestilt selskap og sammenslutning som nevnt i skatteloven § 10-1, og selskap med deltakerfastsetting, jf. skatteloven § 10-40, plikter å gi opplysninger om gjeld og rentebetalinger til personlig skattepliktig. Opplysningene spesifiseres slik at lånesaldo ved inngangen til hver kalendermåned framgår. Bestemmelsen gjelder ikke for lån knyttet til mengdegjeldsbrev og innskudd i bank.

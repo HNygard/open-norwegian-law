@@ -8,10 +8,7 @@ Endringslover: LOV-2004-12-17-100, LOV-2006-05-19-16, LOV-2007-01-26-3, LOV-2008
 
 Lov om konkurranse mellom foretak og kontroll med foretakssammenslutninger (konkurranseloven).
 
-IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
-  LOV-2004-12-17-100: § 18 annet ledd skal lyde: (1 places, 2 texts)
-  LOV-2008-06-20-43: § 18 første ledd skal lyde: (an earlier change of § 18 was left out)
-  LOV-2008-06-20-43: § 18 andre ledd skal lyde: (1 places, 2 texts)
+IKKE FULLSTENDIG: 38 endringer er ikke satt inn:
   LOV-2013-06-14-35: § 18 a skal lyde: (no § 18a)
   LOV-2013-06-14-35: §§ 32 til 34 flyttes til kapittel 7 og skal lyde: (not understood)
   LOV-2015-06-19-65: § 32 tredje ledd oppheves. Nåværende fjerde ledd blir tredje ledd og skal lyde: (no § 32)
@@ -49,7 +46,6 @@ IKKE FULLSTENDIG: 42 endringer er ikke satt inn:
   LOV-2024-12-20-100: Nåværende §§ 41 til 43 blir nye §§ 48 til 50. (no § 41)
   LOV-2024-12-20-100: Nåværende §§ 41 til 43 blir nye §§ 48 til 50. (no § 42)
   LOV-2024-12-20-100: Nåværende §§ 41 til 43 blir nye §§ 48 til 50. (no § 43)
-  LOV-2024-12-20-100: § 9 første ledd skal lyde: (1 places, 2 texts)
   LOV-2024-12-20-100: I nytt kapittel 10 med §§ 48 til 50 skal overskriften lyde: (not understood)
 
 Ot.prp.nr.6 (2003–2004), Innst.O.nr.50 (2003–2004) og Besl.O.nr.56 (2003–2004). Odels- og lagtingsvedtak hhv. 26. februar og 2. mars 2004. Fremmet av Arbeids- og administrasjonsdepartementet.
@@ -102,14 +98,15 @@ Kongen eller departementet kan ikke av eget tiltak omgjøre Konkurransetilsynets
 Kongen kan gi nærmere bestemmelser om Konkurransetilsynets organisasjon og virksomhet.
 
 § 9. Konkurransetilsynets oppgaver
-Konkurransetilsynet skal føre tilsyn med konkurransen i de forskjellige markeder, herunder ved å
-  a) kontrollere at lovens forbud og påbud overholdes,
-  b) foreta nødvendige inngrep mot foretakssammenslutninger,
-  c) iverksette tiltak for å øke markedenes gjennomsiktighet,
-  d) håndheve EØS-avtalen artikkel 53 og 54 og
-  e) påpeke konkurranseregulerende virkninger av offentlige tiltak, eventuelt ved å fremme forslag med sikte på å styrke konkurransen og lette adgangen for nye konkurrenter. Dersom Konkurransetilsynet krever det, skal det organ som forestår tiltaket, svare Konkurransetilsynet innen en nærmere angitt frist. I svaret skal det blant annet redegjøres for hvordan de konkurransemessige hensyn vil bli ivaretatt.
+Konkurransetilsynet skal føre tilsyn med konkurransen i de forskjellige markeder, blant annet ved å
+  a) kontrollere at lovens forbud og påbud overholdes
+  b) foreta nødvendige inngrep mot foretakssammenslutninger
+  c) iverksette tiltak for å øke markedenes gjennomsiktighet
+  d) håndheve EØS-avtalen artikkel 53 og 54
+  e) påpeke konkurranseregulerende virkninger av offentlige tiltak, eventuelt ved å fremme forslag med sikte på å styrke konkurransen og lette adgangen for nye konkurrenter
+  f) gjennomføre markedsetterforskning i samsvar med kapittel 9.
+Hvis Konkurransetilsynet krever det, skal organet som forestår tiltaket som nevnt i første punktum bokstav e, svare tilsynet innen en nærmere angitt frist. I svaret skal det blant annet redegjøres for hvordan konkurransemessige hensyn vil bli ivaretatt.
 Konkurransetilsynet plikter å veilede foretak vedrørende forståelse av denne lov, lovens rekkevidde og dens anvendelse i enkeltsaker.
-[usikker: LOV-2024-12-20-100]
 
 Kapittel 3 Forbudte konkurransebegrensninger
 
@@ -197,7 +194,6 @@ Foretakssammenslutninger som er unntatt fra meldeplikten etter annet ledd, og er
 Melding i henhold til første, tredje, femte og sjette ledd anses som mottatt først når kravene i § 18 b er oppfylt. Tilsvarende gjelder for forenklet melding i henhold til forskrift i medhold av § 18 a fjerde ledd.
 En foretakssammenslutning som er omfattet av reglene om kontroll med foretakssammenslutninger i EØS-avtalen artikkel 57, er unntatt fra den alminnelige meldeplikten i første ledd.
 Kongen kan gi forskrift om beregning av omsetning etter annet ledd, meldeplikt for foretakssammenslutninger som er unntatt fra meldeplikten etter annet ledd i næringer hvor særlige hensyn begrunner meldeplikt og om offentliggjøring av meldingene.
-[usikker: LOV-2004-12-17-100, LOV-2008-06-20-43]
 
 § 18 b. Taushetsbelagte opplysninger
 Den som i behandlingen av en foretakssammenslutning, eller et minoritetserverv, gir opplysninger underlagt lovbestemt taushetsplikt til konkurransemyndighetene i henhold til § 18 og § 24 første ledd, eller i forslag til avhjelpende tiltak etter § 16 annet ledd, skal klart angi eller merke slike opplysninger og begrunne sin oppfatning. Avgiver skal samtidig fremlegge forslag til offentlig versjon. Dersom første punktum ikke er oppfylt, kan konkurransemyndighetene legge til grunn at avsender ikke motsetter seg at det gis innsyn i opplysningene.

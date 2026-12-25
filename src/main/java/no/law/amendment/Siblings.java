@@ -256,6 +256,7 @@ final class Siblings {
             putTextsOnMoved(amendments, old, moved, texts);
         }
         if (kind == Kind.LEDD) {
+            checkEnds(old, texts, gone, replaced);
             replaced.retainAll(texts.keySet());
             checkPlaces(old.keySet(), moved, repealed, texts.keySet(), replaced);
         }
@@ -316,6 +317,27 @@ final class Siblings {
         old.put(at, text);
     }
 
+    /** What comes after a list may stand in the law as a ledd of its own, or the other way round. With a new text for one of them it would be there twice. */
+    private void checkEnds(Map<String, Unit> old, Map<String, Unit> texts, Set<String> gone, Set<String> replaced) {
+        for (String at : replaced) {
+            Unit text = texts.get(at);
+            if (text == null || !old.containsKey(at)) {
+                continue;
+            }
+            Unit before = old.get(String.valueOf(Integer.parseInt(at) - 1));
+            if (before != null && before.after != null && isNearlySame(words(text), words(before.after))) {
+                throw new CannotApply("ledd " + at + " may be the end of ledd " + (Integer.parseInt(at) - 1));
+            }
+            if (text.after != null && old.get(at).after == null) {
+                String next = String.valueOf(Integer.parseInt(at) + 1);
+                old.keySet().stream().filter(o -> o.equals(next) ? isLike(words(text.after), words(old.get(o)))
+                        : !gone.contains(o) && isNearlySame(words(text.after), words(old.get(o)))).findFirst().ifPresent(o -> {
+                    throw new CannotApply("ledd " + o + " may be the end of ledd " + at);
+                });
+            }
+        }
+    }
+
     /** What is added without the word "ny" must come right after what is there: 1, 2 and then 3, or a, b and then c. */
     private void checkNext(Set<String> old, Set<String> added) {
         List<String> all = new ArrayList<>(old);
@@ -338,6 +360,10 @@ final class Siblings {
 
     private static boolean isLike(Set<String> words, Set<String> other) {
         return other.stream().filter(words::contains).count() * 2 > Math.min(words.size(), other.size());
+    }
+
+    private static boolean isNearlySame(Set<String> words, Set<String> other) {
+        return other.stream().filter(words::contains).count() * 4 >= Math.max(words.size(), other.size()) * 3;
     }
 
     /** The new texts have nothing of the old ones: we may be in another § than the act means. */

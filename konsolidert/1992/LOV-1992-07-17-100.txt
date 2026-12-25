@@ -10,7 +10,7 @@ Lov om barneverntjenester (barnevernloven)
 
 OPPHEVET ved LOV-2021-06-18-97
 
-IKKE FULLSTENDIG: 60 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 59 endringer er ikke satt inn:
   LOV-1993-05-07-44: § 4-24 første ledd første punktum skal lyde: (1 places, 2 texts)
   LOV-1993-06-11-70: § 4-24 annet ledd første punktum skal lyde: (an earlier change of § 4-24 was left out)
   LOV-2003-07-04-84: § 6-4 tredje ledd skal lyde: (1 places, 3 texts)
@@ -68,7 +68,6 @@ IKKE FULLSTENDIG: 60 endringer er ikke satt inn:
   LOV-2021-06-18-96: Nåværende første punktum blir nytt annet punktum. (an earlier change of § 4-3 was left out)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
   LOV-2022-03-25-13: § 6-7 tredje ledd skal lyde: (an earlier change of § 6-7 was left out)
-  LOV-2022-06-10-35: § 4-4 a nytt tredje ledd skal lyde: (1 places, 2 texts)
   LOV-2022-06-10-39: Lov om endringer i friskolelova (nytt navn på loven og oppheving av to godkjenningsgrunnlag) (listed as changed, but no change was read)
   LOV-2023-06-02-17: Lov om endringer i lov om midlertidige endringer i lovverket som følge av ankomst av fordrevne fra Ukraina (videreføring mv.) (listed as changed, but no change was read)
 
@@ -272,7 +271,11 @@ Barneverntjenesten kan beslutte at et barn skal plasseres i et konkret fosterhje
   f) Gjennomføringen av tilsyn, oppfølging av barnet og utgiftsfordeling i forbindelse med plasseringen er avtalt med myndighetene i den staten som barnet ønskes plassert i.
   g) Vilkår for plassering etter artikkel 33 i konvensjon 19. oktober 1996 om jurisdiksjon, lovvalg, anerkjennelse, fullbyrdelse og samarbeid vedrørende foreldremyndighet og tiltak for beskyttelse av barn er oppfylt.
 Barneverntjenesten kan samtykke i plassering av et barn i et konkret fosterhjem eller en institusjon i Norge etter en anmodning fra en stat som har tiltrådt konvensjon 19. oktober 1996 om jurisdiksjon, lovvalg, anerkjennelse, fullbyrdelse og samarbeid vedrørende foreldremyndighet og tiltak for beskyttelse av barn. Samtykke kan bare gis dersom vilkårene i første ledd er oppfylt. Barneverntjenesten skal søke Utlendingsdirektoratet om oppholdstillatelse for barnet når dette er nødvendig. Barneverntjenesten kan ikke samtykke i plasseringen før barnet har fått oppholdstillatelse.
-[usikker: LOV-2022-06-10-35]
+Når det som følge av krigen i Ukraina er nødvendig å evakuere barn som er under omsorg av ukrainske myndigheter, kan barneverntjenesten samtykke i plassering av barn i et fosterhjem eller en institusjon i Norge etter en anmodning fra ukrainske myndigheter dersom:
+  a) Plasseringen er forsvarlig og til barnets beste.
+  b) Det er inngått en avtale med kompetente ukrainske myndigheter.
+  c) Vilkår for plassering etter artikkel 33 i konvensjon 19. oktober 1996 om jurisdiksjon, lovvalg, anerkjennelse, fullbyrdelse og samarbeid vedrørende foreldremyndighet og tiltak for beskyttelse av barn, er oppfylt.
+Barneverntjenesten skal sørge for at barnet registreres med søknad om beskyttelse eller søknad om opphold hos utlendingsmyndighetene. Dersom barnet har vanlig bosted i Norge når den ekstraordinære situasjonen opphører, skal barneverntjenesten vurdere om vilkårene for å anmode om en overføring av jurisdiksjon til barnets tidligere bostedsstat er oppfylt.
 
 § 4-5. Oppfølging av hjelpetiltak
 Når hjelpetiltak vedtas, skal barneverntjenesten utarbeide en tidsavgrenset tiltaksplan. Barneverntjenesten skal holde seg orientert om hvordan det går med barnet og foreldrene, og vurdere om hjelpen er tjenlig, eventuelt om det er nødvendig med nye tiltak.

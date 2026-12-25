@@ -8,18 +8,13 @@ Endringslover: LOV-2001-06-15-64, LOV-2001-06-15-93, LOV-2001-12-14-98, LOV-2001
 
 Lov om etablering og gjennomføring av psykisk helsevern (psykisk helsevernloven).
 
-IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 21 endringer er ikke satt inn:
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2006-06-30-45: Ny § 4-10 skal lyde: (there is a § 4-10 already)
   LOV-2006-06-30-45: I følgende bestemmelser skal uttrykket «nærmeste» endres til «nærmeste pårørende»: § 4-3 nytt tredje ledd («nærmeste» is not there)
   LOV-2009-12-18-131: 3. I lov 2. juli 1999 nr. 62 om pasientrettigheter skal § 8-2 første ledd lyde: (1 places, 2 texts)
   LOV-2011-06-24-30: § 22 andre og tredje ledd skal lyde: (no § 22)
   LOV-2011-06-24-30: § 22 andre og tredje ledd skal lyde: (no § 22)
-  LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
-  LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
-  LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
-  LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
-  LOV-2017-02-10-6: § 4-2 første, andre og tredje ledd skal lyde: (3 places, 4 texts)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2022-12-20-115: Lov om endringar i lovgjevinga som følgje av innføring av ny kjønnsnøytral tittel på Sivilombodsmannen (listed as changed, but no change was read)
   LOV-2025-04-25-13: § 3-3 a fjerde til sjette ledd skal lyde: (§ 3-3a has no ledd 6)
@@ -177,7 +172,15 @@ Dersom en person har behov for tilbud både etter loven her og etter helse- og o
 Kongen i statsråd kan i forskrift gi nærmere bestemmelser om hvilke pasientgrupper plikten omfatter etter første ledd, og om innholdet i individuelle planer.
 
 § 4-2. Vern om personlig integritet
-Restriksjoner og tvang skal innskrenkes til det strengt nødvendige, og det skal så langt det er mulig tas hensyn til pasientens syn på slike tiltak. Det kan bare benyttes tiltak som gir en så gunstig virkning at den klart oppveier ulempene med tiltaket.
+Restriksjoner og tvang skal innskrenkes til det strengt nødvendige, og det skal så langt det er mulig tas hensyn til pasientens syn på slike tiltak. Det kan bare benyttes tiltak som gir en så gunstig virkning at den klart oppveier ulempene med tiltaket. Er mindre inngripende tiltak tilstrekkelig, skal disse benyttes.
+Før det treffes vedtak etter lovens kapittel 4, skal pasienten gis anledning til å uttale seg der dette er mulig. Opplysningene skal nedtegnes og ligge til grunn for vedtaket. Det skal legges særlig vekt på pasientens uttalelser om tidligere erfaring med bruk av tvang.
+Bruk av følgende tiltak skal evalueres sammen med pasienten så snart som mulig etter at tiltaket er avsluttet:
+  1) skjerming som pasienten motsetter seg, jf. § 4-3,
+  2) undersøkelse og behandling uten eget samtykke, jf. § 4-4,
+  3) undersøkelse av rom og eiendeler og kroppsvisitasjon etter § 4-6 første ledd og undersøkelse etter § 4A-4 andre og tredje ledd,
+  4) rusmiddeltesting uten pasientens samtykke, jf. § 4-7a andre ledd og
+  5) bruk av tvangsmidler, jf. § 4-8.
+Pasienten skal tilbys minst én samtale om hvordan vedkommende har opplevd tvangsbruken. Pasientens syn på iverksatte tiltak skal journalføres.
 Ved psykisk helsevern i institusjon skal oppholdet så langt det er forenlig med formålet og den enkeltes tilstand gjennomføres slik at pasientens mulighet til å bestemme over seg selv blir ivaretatt.
 Med de begrensninger som er nevnt, skal forholdene legges til rette for at pasientene får:
   a) delta i utformingen av institusjonens daglige liv og andre forhold som berører den enkelte pasient,
@@ -186,7 +189,6 @@ Med de begrensninger som er nevnt, skal forholdene legges til rette for at pasie
   d) anledning til daglige uteaktiviteter.
 Det skal også tas hensyn til den enkeltes livssyn og kulturelle bakgrunn.
 Kongen kan gi nærmere forskrifter om husordensreglement for institusjoner for psykisk helsevern.
-[usikker: LOV-2017-02-10-6]
 
 § 4-2 a. Løpende vurdering av om lovens vilkår er oppfylt
 Lovens vilkår for tvangsbruk skal være oppfylt hele tiden mens vedtaket gjennomføres. Dersom vilkårene ikke lenger er oppfylt, skal tiltaket avbrytes straks og vedtaket oppheves.
