@@ -10,9 +10,7 @@ Lov om telekommunikasjon (teleloven).
 
 OPPHEVET ved LOV-2003-07-04-83
 
-IKKE FULLSTENDIG: 29 endringer er ikke satt inn:
-  LOV-1998-06-26-53: Ny § 2-2 første ledd innledningen skal lyde: (no list to introduce)
-  LOV-1998-06-26-53: Ny § 2-2 første ledd bokstav h) skal lyde: (§ 2-2 ledd 1 has no bokstav h)
+IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
   LOV-1998-06-26-53: bokstav d) bruker blir ny bokstav b) og skal lyde: (not understood)
   LOV-1998-06-26-53: bokstav e) telenett blir ny bokstav c) og skal lyde: (not understood)
   LOV-1998-06-26-53: bokstav h) leid samband blir ny bokstav f) og skal lyde: (not understood)
@@ -26,7 +24,6 @@ IKKE FULLSTENDIG: 29 endringer er ikke satt inn:
   LOV-2001-06-15-83: § 1-6 bokstav b, c, g, h, j og k skal lyde: (an earlier change of § 1-6 was left out)
   LOV-2001-06-15-83: § 1-6 bokstav b, c, g, h, j og k skal lyde: (an earlier change of § 1-6 was left out)
   LOV-2001-06-15-83: § 1-6 bokstav b, c, g, h, j og k skal lyde: (an earlier change of § 1-6 was left out)
-  LOV-2001-06-15-83: § 2-2 første ledd bokstav f skal lyde: (an earlier change of § 2-2 was left out)
   LOV-2001-06-15-83: § 3-4 første ledd bokstav d, e, g, m og ny bokstav n skal lyde: (§ 3-4 ledd 1 has no bokstav d)
   LOV-2001-06-15-83: § 3-4 første ledd bokstav d, e, g, m og ny bokstav n skal lyde: (§ 3-4 ledd 1 has no bokstav d)
   LOV-2001-06-15-83: § 3-4 første ledd bokstav d, e, g, m og ny bokstav n skal lyde: (§ 3-4 ledd 1 has no bokstav d)
@@ -110,17 +107,16 @@ Telemyndigheten kan ved forskrift fastsette nærmere bestemmelser om etablering 
 Bestemmelsene i §§ 3-2 til 3-7 får anvendelse på konsesjonspliktig virksomhet så langt de passer.
 
 § 2-2. Konsesjonsvilkår
-Det kan knyttes vilkår til konsesjon etter §§ 2-1 og 2-2. Slike vilkår kan gjelde:
+Det kan knyttes vilkår til konsesjon etter § 2-1. Slike vilkår kan gjelde:
   a) geografisk dekningsområde for telenett eller teletjeneste
   b) sammenknytning og samordning av telenett eller teletjenester
   c) bruk av nummer, adresser m.v. i samsvar med nummerplaner
   d) bruk av standarder
   e) beregning av priser og prisfastsetting og krav til regnskapssystem
-  f) krav til abonnementsvilkår og unntak fra offentliggjorte vilkår
+  f) krav til leveringsvilkår og unntak fra offentliggjorte vilkår
   g) tilknytning mellom jordbundet og ikke-jordbundet telenett på nærmere bestemte vilkår
-  h) avgifter for tilgang til telenett eller teletjeneste som drives av annen teleoperatør. Kongen kan knytte andre vilkår til konsesjonen.
+  h) betaling for tilgang til telenett eller teletjeneste som drives av annen tilbyder av tilgang til offentlig telenett eller offentlig teletjeneste
 Telemyndigheten kan gi forskrifter om konsesjonsvilkår, herunder om vederlaget for tilgang til nett og tjenester som nevnt under bokstav h).
-[usikker: LOV-1998-06-26-53, LOV-2001-06-15-83]
 
 § 2-3. Tilgang til offentlig telenett og offentlig teletjeneste
 Tilgang til offentlig telenett, offentlig telefontjeneste eller overføringskapasitet skal tilbys allmennheten av tilbyder som har sterk markedsstilling for vedkommende nett og tjeneste. Leveringsvilkårene skal ikke diskriminere noen, være bygget på saklige kriterier og være lett tilgjengelige for allmennheten.
