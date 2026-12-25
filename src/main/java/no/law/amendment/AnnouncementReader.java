@@ -50,17 +50,18 @@ public class AnnouncementReader {
     private static final Pattern CHAPTER_MOVE = pattern("^(?!.*(?:«|§|\\bledd\\b|innh[oa]ld|strekpunkt|overskrift|avsnitt|\\bnr\\b))(?=.*\\b(?:blir|vert|flytt\\w+)\\b)"
             + ".*\\bkap(?:ittel|itla)?\\b.*\\bkap(?:ittel|itla)?\\b");
     /** "1. ", "a) " in front of a line. */
-    private static final Pattern NUMBERED = pattern("^\\s*(?:\\(?\\d{1,3}[.)]|[a-zæøå]\\))\\s+");
+    private static final Pattern NUMBERED = pattern("^\\s*(?:(?:\\(?\\d{1,3}[.)]|[a-zæøå]\\))\\s+|(?:\\d{1,3}|[IVXL]+\\.?)\\s+(?-i:(?=Lov))(?=Lov\\s+(?:av\\s+)?\\d))");
     private static final String FOLLOWING = "(?:følgende|følge(?:ne)?|følgjande|føljande|fylgjande|følgande|disse|desse|denne|slike?)";
     private static final String CHANGES = "(?:endr?ing\\w*|forandring\\w*|føresegn\\w*|bestemmelse\\w*|paragraf\\w*|regl\\w*)";
     private static final String PART_OF_ACT = "(?:lovens?\\s+)?(?:(?:del|avsnitt|kapittel)\\s+(?:[IVXL]+|\\d+)(?!\\w)|endring(?:en|a|ene|ane)(?!\\w)|overgangsregl\\w+)";
     /** "... gjøres følgende endringer:" */
     private static final Pattern OPENING = pattern(
-            "(?:(?:gjøres|gjerast|gjer\\s+ein|(?:blir|vert)\\s+(?:det\\s+)?(?:elles\\s+)?gjort|foretas|skal)\\s+(?:det\\s+)?(?:\\w+\\s+|i\\s+" + PART_OF_ACT + "\\s+)?"
+            "(?:(?:gjøres|gjerast|gjer\\s+ein|(?:blir|vert)\\s+(?:det\\s+)?(?:elles\\s+)?gjort|foretas|skal)\\s+(?:det\\s+)?(?:\\w+\\s+|i\\s+" + PART_OF_ACT + "\\s+(?:om\\s[^:]{1,150}?\\s)?)?"
                     + FOLLOWING + "(?:\\s+" + CHANGES + ")?(?:\\s+(?:lyde|lyda|gjøres|gjerast))?(?:\\s+slik)?"
+                    + "|(?:blir|vert)\\s+det\\s+" + FOLLOWING + "\\s+" + CHANGES + "|skal(?=$)"
                     + "|(?:blir|vert)\\s+" + FOLLOWING + "\\s+" + CHANGES + "\\s+gjor(?:t|d|de)"
                     + "|(?:endres|endrast|(?:blir|vert)\\s+endr(?:a|e|et))\\s+(?:slik(?:\\s+at)?|som\\s+følg\\w+)"
-                    + "|endrast(?=:))(?:\\s+(?:i|under)\\s+" + PART_OF_ACT + "[^§:]{0,150}(?=:))?(?:\\s+som\\s+trer\\s+i\\s+kraft\\s[^.:§]+)?\\s*:?\\s*$");
+                    + "|endrast(?=:))(?:\\s+(?:i|under)\\s+" + PART_OF_ACT + "[^§:]{0,150}(?=:))?(?:\\s+som\\s+trer\\s+i\\s+kraft\\s[^.:§]+)?\\s*[:.]?\\s*$");
     /** "... gjøres følgende endringer i" and then the law */
     private static final Pattern OPENING_BEFORE_LAW = pattern("(?:følgende|følgjande|følgande|disse|desse|denne|slike?)\\s+endring\\w*\\s+"
             + "(?:(?:blir\\s+|vert\\s+)?gjort\\s+)?i\\s+(?=lov\\s)");
@@ -68,6 +69,8 @@ public class AnnouncementReader {
     private static final Pattern CHANGES_OF_CHANGES = pattern("^I\\s+nr\\.?\\s+\\d+\\s+gjøres\\s+(?:det\\s+)?følgende\\s+endringer\\s+i\\s+endringene\\s+i\\s+(?=lov\\s)");
     private static final Pattern LISTS_PROVISIONS = pattern("lyd[ea]|føresegn|bestemmelse|paragraf");
     private static final Pattern REPEALED = pattern("(?<!\\w)(?:oppheves|opphevast|opph[ae]ves|(?:blir|vert|er)\\s+(?:\\w+\\s+)?opphev[ae]t?)(?!\\w)");
+    private static final Pattern OTHER_LAWS_CHANGE = pattern("\\b(?:endring\\w*|endres|endrast)\\b.*:\\s*$");
+    private static final Pattern NAMES_A_PLACE = pattern("§|^(?:Nytt?|Nye|Kap|Overskrift)");
     /** "I lov ... oppheves følgende bestemmelser:" and then a list */
     private static final Pattern REPEALED_PROVISIONS = pattern("^I\\s+(lov\\s.*)\\soppheves\\s+følgende\\s+(?:bestemmelser|paragrafer)\\s*:$");
     private static final Pattern LIST_ITEM_END = pattern("(?:\\s|,|\\.|;|\\sog)+$");
@@ -185,7 +188,7 @@ public class AnnouncementReader {
      */
     public static Announcement read(LawPage page, String lawId, Map<String, String> lawNames) {
         AnnouncementReader reader = new AnnouncementReader(new Announcement(lawId, page.getTitle(), page.getChangedLaws()), lawNames);
-        List<Block> blocks = page.blocks(AnnouncementReader::changesLaw);
+        List<Block> blocks = withLawNamesApart(page.blocks(AnnouncementReader::changesLaw));
         for (int i = 0; i < blocks.size(); i++) {
             int end = reader.inlineChapter(blocks, i);
             end = end == i ? reader.wordsInFollowingPlaces(blocks, i) : end;
@@ -194,6 +197,66 @@ public class AnnouncementReader {
         }
         reader.close();
         return reader.out;
+    }
+
+    /**
+     * The pages have the numbered names of the laws in lists of one: "2. Lov av 4. februar 1960 nr. 2 om borettslag". In front of a change such a
+     * name is a line of its own, and not the end of the text before it.
+     */
+    private static List<Block> withLawNamesApart(List<Block> blocks) {
+        List<Block> out = new ArrayList<>();
+        for (int i = 0; i < blocks.size(); i++) {
+            Block block = blocks.get(i);
+            Unit last = lastUnit(block);
+            Unit name = last != null && i + 1 < blocks.size() && isChangeWithoutLaw(blocks.get(i + 1)) ? lawNameAtTheEnd(last) : null;
+            if (name == null) {
+                out.add(block);
+                continue;
+            }
+            Block rest = block.type == Block.Type.PROVISION ? Block.provision(block.provision.copy()) : Block.text(block.unit.copy(), block.lawText);
+            removeLastItem(lastUnit(rest));
+            if (block.type == Block.Type.PROVISION || !rest.text().isEmpty() || !rest.items().isEmpty()) {
+                out.add(rest);
+            }
+            out.add(Block.text(new Unit(name.text), true));
+        }
+        return out;
+    }
+
+    private static Unit lastUnit(Block block) {
+        if (block.type == Block.Type.PROVISION) {
+            List<Unit> ledd = block.provision.ledd;
+            return ledd.isEmpty() ? null : ledd.get(ledd.size() - 1);
+        }
+        return block.type == Block.Type.TEXT ? block.unit : null;
+    }
+
+    private static boolean isChangeWithoutLaw(Block block) {
+        String text = block.type == Block.Type.TEXT && !block.lawText ? oneLine(block.text()) : "";
+        return NAMES_A_PLACE.matcher(text).find() && LIKE_INSTRUCTION.matcher(text).find() && findLaw(text) == null;
+    }
+
+    /** Null when there is none, or when it is one of the laws in a list of laws, or of what the text before the list is about. */
+    private static Unit lawNameAtTheEnd(Unit unit) {
+        if (unit.items.isEmpty() || unit.after != null) {
+            return null;
+        }
+        Unit last = unit.items.get(unit.items.size() - 1);
+        if (last.hasMore()) {
+            return lawNameAtTheEnd(last);
+        }
+        boolean isInList = unit.items.size() > 1 && startsWithLaw(unit.items.get(unit.items.size() - 2).text) != null
+                || unit.items.size() == 1 && unit.text.trim().endsWith(":") && !OTHER_LAWS_CHANGE.matcher(unit.text).find();
+        return !isInList && startsWithLaw(last.text) != null && !SAYS_SOMETHING.matcher(last.text).find() ? last : null;
+    }
+
+    private static void removeLastItem(Unit unit) {
+        Unit last = unit.items.get(unit.items.size() - 1);
+        if (last.hasMore()) {
+            removeLastItem(last);
+        } else {
+            unit.items.remove(last);
+        }
     }
 
     /** The one law an amending law is about, for lines that do not say which. */
