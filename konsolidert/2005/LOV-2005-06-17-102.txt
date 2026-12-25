@@ -8,19 +8,11 @@ Endringslover: LOV-2013-02-01-6, LOV-2015-06-19-65, LOV-2020-04-17-27, LOV-2021-
 
 Lov om visse forhold vedrørende de politiske partiene (partiloven).
 
-IKKE FULLSTENDIG: 13 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
   LOV-2013-02-01-6: § 19 fjerde ledd og femte ledd skal lyde: (§ 19 has text between its ledd)
   LOV-2013-02-01-6: § 19 fjerde ledd og femte ledd skal lyde: (§ 19 has text between its ledd)
-  LOV-2013-02-01-6: § 24 andre til sjuande ledd skal lyde: (§ 24 has no ledd 3)
-  LOV-2013-02-01-6: § 24 andre til sjuande ledd skal lyde: (§ 24 has no ledd 3)
-  LOV-2013-02-01-6: § 24 andre til sjuande ledd skal lyde: (§ 24 has no ledd 3)
-  LOV-2013-02-01-6: § 24 andre til sjuande ledd skal lyde: (§ 24 has no ledd 3)
-  LOV-2013-02-01-6: § 24 andre til sjuande ledd skal lyde: (§ 24 has no ledd 3)
-  LOV-2013-02-01-6: § 24 andre til sjuande ledd skal lyde: (§ 24 has no ledd 3)
-  LOV-2015-06-19-65: § 24 sjette ledd skal lyde: (an earlier change of § 24 was left out)
   LOV-2020-04-17-27: Midlertidig lov om unntak fra kommuneloven, IKS-loven og partiloven (tiltak for å avhjelpe konsekvensene av utbruddet av Covid-19) (listed as changed, but no change was read)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
-  LOV-2021-06-18-127: I lov 17. juni 2005 nr. 102 om visse forhold vedrørende de politiske partiene skal § 24 sjuende ledd andre punktum lyde: (an earlier change of § 24 was left out)
   LOV-2025-06-20-94: § 17 a første og andre ledd skal lyde: (2 places, 3 texts)
 
 Ot.prp.nr.84 (2004–2005), Innst.O.nr.129 (2004–2005) og Besl.O.nr.130 (2004–2005). Odels- og lagtingsvedtak hhv. 14. og 17. juni 2005. Fremmet av Moderniseringsdepartementet.
@@ -231,12 +223,17 @@ Kapittel 5 Nemnd for kontroll med partifinansieringen, klagebehandling mv.
 
 § 24. Nemnd for kontroll med partifinansieringen og klagebehandling
 Partilovnemnda er et uavhengig forvaltningsorgan administrativt underordnet Kongen og departementet. Kongen og departementet kan ikke gi instruks om eller omgjøre Partilovnemndas utøving av myndighet i enkelttilfeller etter loven.
-Partilovnemnda skal:
-  a) tolke det aktuelle regelverket
-  b) fatte vedtak om tilbakeholdelse av støtte
-  c) avgjøre klager over vedtak om registrering, jf. § 8
-  d) avgjøre klager over vedtak om tildeling av statlig støtte, jf. § 15
-[usikker: LOV-2013-02-01-6, LOV-2015-06-19-65, LOV-2021-06-18-127]
+Partilovnemnda gis myndighet til å:
+  a) tolke reglene i denne loven og i forskrift gitt med hjemmel i loven
+  b) kontrollere at finansieringsbestemmelsene i loven overholdes
+  c) fatte vedtak om bruk av administrative sanksjoner og inndragning
+  d) avgjøre klager over vedtak om registrering, jf. § 8
+  e) avgjøre klager over vedtak om tildeling av statlig støtte, jf. § 15
+Partilovnemnda kan kreve at partiet eller partileddet legger fram all dokumentasjon av betydning for etterlevelse av plikter i kapittel 4 i denne loven som nemnda finner grunnlag for å vurdere særskilt.
+Hvis Partilovnemnda finner det nødvendig, kan partiets eller partileddets etterlevelse av plikter i kapittel 4 kontrolleres. Slik kontroll utføres av et særskilt oppnevnt kontrollorgan, Partirevisjonsutvalget. Utvalget kan kreve at partiet eller partileddet legger fram all dokumentasjon av betydning for ovennevnte forhold. Forhold knyttet til revisjonsvirksomheten som utvalget mener kan være i strid med revisorloven eller § 21 a i denne loven, skal rapporteres til Finanstilsynet.
+Partirevisjonsutvalget skal på anmodning fra Partilovnemnda i år utenom valgår gjennomføre rutinekontroll av innberetningspliktige partiers eller partiledds etterlevelse av pliktene i kapittel 4. Kontrollen skal være politisk nøytral og ikke omfatte områder som berører partiets eller partileddets selvstendighet eller politiske handlefrihet. Partirevisjonsutvalget skal veilede partiet eller partileddet om forståelsen av pliktene i kapittel 4.
+Revisorloven § 6-1 om taushetsplikt er ikke til hinder for at Partirevisjonsutvalget legger fram opplysninger av betydning for etterlevelsen av denne loven eller straffeloven §§ 387 til 389, for Partilovnemnda.
+Enhver som utfører tjeneste eller arbeid for Partilovnemnda eller Partirevisjonsutvalget, plikter å hindre at andre får adgang eller kjennskap til det vedkommende i forbindelse med tjenesten eller arbeidet får vite om partiinterne forhold. Forvaltningsloven § 13 a første ledd nr. 1 til 3 og § 13 b første ledd nr. 2 til 7 får likevel anvendelse.
 
 § 25. Oppnevning av Partilovnemnda. Sammensetning
 Nemndas medlemmer oppnevnes av Kongen i statsråd for seks år av gangen. Departementet kan ved tidsperiodens utløp forlenge mandatet inntil en ny nemnd kan oppnevnes.

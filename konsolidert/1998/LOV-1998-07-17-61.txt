@@ -8,7 +8,7 @@ Endringslover: LOV-1999-04-16-18, LOV-1999-09-17-74, LOV-1999-12-17-97, LOV-2000
 
 Lov om grunnskolen og den vidaregåande opplæringa (opplæringslova).
 
-IKKE FULLSTENDIG: 79 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 77 endringer er ikke satt inn:
   LOV-2000-06-30-63: Nytt kapittel 4A skal lyde: (text before the first § of the chapter)
   LOV-2000-06-30-63: § 3-1 Rett til vidaregåande opplæring skal lyde: (not understood)
   LOV-2000-06-30-63: § 3-4 andre leddet skal lyde: (1 places, 2 texts)
@@ -44,8 +44,6 @@ IKKE FULLSTENDIG: 79 endringer er ikke satt inn:
   LOV-2009-06-19-94: § 4A-2 tredje ledd skal lyde: (no § 4a-2)
   LOV-2009-06-19-94: § 4A-6 skal lyde: (no § 4A-6)
   LOV-2009-06-19-95: 2) I lov 17. juli 1998 nr. 61 om grunnskolen og den vidaregåande opplæringa skal § 4A-4 annet ledd lyde: (no § 4a-4)
-  LOV-2010-06-25-49: § 13-6 andre ledd skal lyde: (§ 13-6 has no ledd 2)
-  LOV-2011-06-24-37: § 13-6 andre ledd skal lyde: (an earlier change of § 13-6 was left out)
   LOV-2012-06-22-53: § 10-2 skal lyde: (no § 10-2)
   LOV-2014-06-20-54: § 3-1 femte ledd nytt fjerde punktum skal lyde: (an earlier change of § 3-1 was left out)
   LOV-2014-06-20-54: § 3-1 nytt ellevte og tolvte ledd skal lyde: (an earlier change of § 3-1 was left out)
@@ -814,7 +812,7 @@ Skoleeigaren har hovudansvaret for samarbeidet og skal utarbeide ein plan for ov
 
 § 13-6. Musikk- og kulturskoletilbod
 Alle kommunar skal aleine eller i samarbeid med andre kommunar ha eit musikk- og kulturskoletilbod til barn og unge, organisert i tilknyting til skoleverket og kulturlivet elles.
-[usikker: LOV-2010-06-25-49, LOV-2011-06-24-37]
+For krav om politiattest gjeld reglane i § 10-9.
 
 § 13-7. Skolefritidsordninga
 Kommunen skal ha eit tilbod om skolefritidsordning før og etter skoletid for 1.-4. klassetrinn, og for barn med særskilte behov på 1.-7. klassetrinn.

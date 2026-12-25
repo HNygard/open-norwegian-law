@@ -734,6 +734,52 @@ public class ConsolidatorTest {
         }
     }
 
+    /** LOV-2017-12-19-114: "§ 7 annet ledd skal lyde:" in a § with one ledd. The word "nytt" is missing. */
+    @Test
+    void nextLeddWithoutTheWordNew() {
+        assertLedd(change(threeLedd(), "! § 5 fjerde ledd skal lyde:", "Ny."), "§ 5", "En. To. Tre.", "Andre.", "Tredje.", "Ny.");
+        assertLedd(change(threeLedd(), "! § 5 tredje til femte ledd skal lyde:", "A.", "B.", "C."), "§ 5", "En. To. Tre.", "Andre.", "A.", "B.", "C.");
+        assertNotApplied(change(threeLedd(), "! § 5 femte ledd skal lyde:", "Ny."), "§ 5 has no ledd 5");
+        assertNotApplied(change(threeLedd(), "! § 5 annet ledd oppheves.", "! § 5 fjerde ledd skal lyde:", "Ny."), "§ 5 has no ledd 4", "§ 5 has no ledd 4");
+    }
+
+    /** LOV-2006-05-19-16: its item 23 is about another law, and we took § 13 for that of item 22. */
+    @Test
+    void nextLeddInAnotherProvisionThanTheActMeans() {
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 13", null, new Unit("Foretaket skal være registrert i Foretaksregisteret innen tre måneder.")));
+        assertNotApplied(change(law, "! § 13 første og annet ledd skal lyde:", "Enhver har rett til å få miljøinformasjon fra et offentlig organ.",
+                "Organet bestemmer hvordan informasjonen gjøres kjent."), "§ 13 has no ledd 2", "§ 13 has no ledd 2");
+    }
+
+    /** LOV-2023-06-16-36: the old ledd is there, after a new one. */
+    @Test
+    void nextLeddWhenTheOldOneIsPushedDown() {
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 13", null, new Unit("Foretaket skal være registrert i Foretaksregisteret innen tre måneder.")));
+        assertLedd(change(law, "! § 13 første og annet ledd skal lyde:", "Enhver har rett til å få miljøinformasjon fra et offentlig organ.",
+                "Foretaket skal være registrert i Foretaksregisteret innen to måneder."),
+                "§ 13", "Enhver har rett til å få miljøinformasjon fra et offentlig organ.", "Foretaket skal være registrert i Foretaksregisteret innen to måneder.");
+    }
+
+    /** LOV-2020-05-20-42: ledd 3 is one of the new § 41. */
+    @Test
+    void nextLeddWhenTheNumberGetsAnotherProvision() {
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 41", null, new Unit("En.")), provision("§ 42", null, new Unit("To."), new Unit("Tre.")));
+        assertNotApplied(change(law, "! Gjeldende § 41 oppheves. Gjeldende § 42 blir § 41.", "! § 41 annet ledd skal lyde:", "Ny."), "§ 41 has no ledd 2");
+    }
+
+    /** Its text is somewhere else, or we could not read it. */
+    @Test
+    void firstLeddOfAnEmptyProvision() {
+        assertNotApplied(change(law(new Chapter(null, 0), provision("§ 5", null)), "! § 5 første ledd skal lyde:", "Ny."), "§ 5 has no ledd 1");
+    }
+
+    /** The act counts otherwise than we do: its fourth ledd is the third one here. */
+    @Test
+    void nextLeddThatIsLikeOneThatIsThere() {
+        StructuredLaw law = law(new Chapter(null, 0), provision("§ 5", null, new Unit("En."), new Unit("Departementet kan gi forskrift om gebyr for behandling av søknader.")));
+        assertNotApplied(change(law, "! § 5 tredje ledd skal lyde:", "Departementet kan gi forskrift om gebyr og avgift for behandling av søknader."), "§ 5 has no ledd 3");
+    }
+
     /** Words with a full stop can make one sentence two. */
     @Test
     void editAfterSentencesThatWereLeftOut() {

@@ -8,7 +8,7 @@ Endringslover: LOV-2004-12-17-100, LOV-2006-05-19-16, LOV-2007-01-26-3, LOV-2008
 
 Lov om konkurranse mellom foretak og kontroll med foretakssammenslutninger (konkurranseloven).
 
-IKKE FULLSTENDIG: 49 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 46 endringer er ikke satt inn:
   LOV-2004-12-17-100: § 18 annet ledd skal lyde: (1 places, 2 texts)
   LOV-2006-05-19-16: § 18 første ledd skal lyde: (an earlier change of § 18 was left out)
   LOV-2006-05-19-16: § 18 andre ledd skal lyde: (an earlier change of § 18 was left out)
@@ -37,8 +37,6 @@ IKKE FULLSTENDIG: 49 endringer er ikke satt inn:
   LOV-2020-04-17-30: Lov om unntak fra prosessuelle regler i konkurranseloven som følge av utbrudd av covid-19 (listed as changed, but no change was read)
   LOV-2021-06-18-122: § 33 oppheves. (no § 33)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
-  LOV-2022-12-16-94: § 29 femte og sjette ledd skal lyde: (§ 29 has no ledd 6)
-  LOV-2022-12-16-94: § 29 femte og sjette ledd skal lyde: (§ 29 has no ledd 6)
   LOV-2022-12-16-94: § 36 nytt femte ledd skal lyde: (an earlier change of § 36 was left out)
   LOV-2022-12-16-94: Gjeldende § 36 femte og sjette ledd blir sjette og nytt sjuende ledd. (an earlier change of § 36 was left out)
   LOV-2022-12-16-94: Gjeldende § 36 femte og sjette ledd blir sjette og nytt sjuende ledd. (an earlier change of § 36 was left out)
@@ -46,7 +44,6 @@ IKKE FULLSTENDIG: 49 endringer er ikke satt inn:
   LOV-2022-12-16-94: Gjeldende § 37 første ledd blir nytt tredje ledd. (an earlier change of § 37 was left out)
   LOV-2023-06-20-80: § 39 fjerde og nytt femte ledd skal lyde: (no § 39)
   LOV-2023-06-20-80: § 39 fjerde og nytt femte ledd skal lyde: (no § 39)
-  LOV-2024-12-20-100: § 29 første ledd bokstav b skal lyde: (an earlier change of § 29 was left out)
   LOV-2024-12-20-100: § 39 første ledd annet punktum skal lyde: (no § 39)
   LOV-2024-12-20-100: § 39 annet ledd skal lyde: (no § 39)
   LOV-2024-12-20-100: Nåværende § 39 annet til femte ledd blir tredje til nytt sjette ledd. (no § 39)
@@ -292,7 +289,7 @@ Kongen kan ved forskrift fastsette nærmere regler om ileggelse av tvangsmulkt.
 § 29. Overtredelsesgebyr
 Et foretak eller en sammenslutning av foretak kan ilegges overtredelsesgebyr dersom foretaket eller sammenslutningen av foretak eller noen som handler på deres vegne, forsettlig eller uaktsomt
   a) overtrer §§ 10, 11, 18 første ledd eller 19 første ledd,
-  b) overtrer vedtak etter §§ 12, 16, 16 a eller 23,
+  b) overtrer vedtak etter §§ 12, 16, 16 a, 23 eller 42,
   c) unnlater å etterkomme pålegg etter §§ 18 tredje eller femte ledd, 24 eller 25,
   d) gir uriktige eller ufullstendige opplysninger til konkurransemyndighetene,
   e) bryter forsegling foretatt i medhold av § 25,
@@ -301,8 +298,8 @@ Et foretak eller en sammenslutning av foretak kan ilegges overtredelsesgebyr der
 Konkurransetilsynet vedtar overtredelsesgebyr. Ved fastsettelse av gebyrets størrelse, skal det særlig legges vekt på foretakets omsetning, overtredelsens grovhet og varighet, samt lempning etter § 30 og § 31.
 Vedtak om overtredelsesgebyr kan påklages til Konkurranseklagenemnda. Overtredelsesgebyret forfaller til betaling to måneder etter at vedtaket er mottatt. Vedtak om overtredelsesgebyr er tvangsgrunnlag for utlegg. Dersom foretaket klager til Konkurranseklagenemnda eller går til søksmål mot staten for å prøve vedtaket, suspenderes tvangskraften.
 Adgangen til å ilegge gebyr foreldes etter 10 år ved overtredelse av § 10 eller § 11 i denne loven. Andre overtredelser foreldes etter 5 år. Fristen avbrytes ved at Konkurransetilsynet tar skritt til sikring av bevis etter lovens § 25 eller meddeler et foretak at det er mistenkt for overtredelse av loven eller vedtak truffet i medhold av loven.
-Kongen kan ved forskrift gi nærmere regler om utmåling av overtredelsesgebyr.
-[usikker: LOV-2022-12-16-94, LOV-2024-12-20-100]
+Det skal beregnes renter av overtredelsesgebyr etter første ledd i samsvar med forsinkelsesrenteloven fra det tidspunktet Konkurransetilsynets vedtak er endelig eller saken er rettskraftig avgjort. Det skal også beregnes renter av overtredelsesgebyret fra forfallstidspunktet i tredje ledd og frem til forsinkelsesrenten begynner å løpe. Rentesatsen etter andre punktum skal tilsvare den pengepolitiske styringsrenten fastsatt av Norges Bank per 1. januar det aktuelle året tillagt ett prosentpoeng. Konkurransetilsynet kan ettergi renter etter andre punktum helt eller delvis dersom vedtaket ikke er endelig eller saken ikke er rettskraftig avgjort innen tre år fra vedtak om overtredelsesgebyr ble fattet og dette ikke skyldes forhold på foretakets side.
+Kongen kan ved forskrift gi nærmere regler om utmåling av overtredelsesgebyr og beregning av renter etter femte ledd.
 
 § 29 a. Redusert overtredelsesgebyr ved kartellforlik
 Inngåelse av kartellforlik etter paragrafen her innebærer at overtredelsesgebyr etter § 29 ved overtredelse av § 10 reduseres med 10 prosent.

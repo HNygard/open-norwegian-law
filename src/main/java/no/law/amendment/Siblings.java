@@ -14,6 +14,7 @@ import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 import java.util.Set;
 import java.util.TreeMap;
 import java.util.function.Consumer;
@@ -166,8 +167,12 @@ final class Siblings {
         });
     }
 
-    /** All the changes of one announcement to this list, read together. */
-    void change(List<Amendment> amendments) {
+    /**
+     * All the changes of one announcement to this list, read together.
+     *
+     * @param canBeNext "annet ledd skal lyde" may be a new one, when there is one ledd
+     */
+    void change(List<Amendment> amendments, boolean canBeNext) {
         Map<String, Unit> old = new LinkedHashMap<>();
         list.forEach(n -> old.put(n.number, n.unit));
         if (old.size() != list.size()) {
@@ -196,6 +201,7 @@ final class Siblings {
         });
         Set<String> repealed = new HashSet<>(gone);
         boolean isCounted = kind == Kind.LEDD || kind == Kind.PUNKTUM || kind == Kind.STREKPUNKT;
+        boolean onlyTexts = canBeNext && kind == Kind.LEDD && amendments.stream().allMatch(a -> a.operation.action == Action.REPLACE);
         Map<String, Unit> texts = new LinkedHashMap<>();
         Set<String> replaced = new HashSet<>();
         for (Amendment amendment : amendments) {
@@ -209,10 +215,13 @@ final class Siblings {
                 throw new CannotApply("two texts for " + kind.text + " " + at);
             }
             if (amendment.operation.action == Action.REPLACE) {
-                replaced.add(at);
                 if (!old.containsKey(at) && !moved.containsValue(at)) {
-                    throw missing(at);
+                    if (!onlyTexts || old.isEmpty() || isLikeOneThatStays(amendment.unit, old, amendments) || rewritesAnother(old, amendments)) {
+                        throw missing(at);
+                    }
+                    continue; // "annet ledd skal lyde" in a § with one: byPosition checks that it is the next
                 }
+                replaced.add(at);
                 if (old.containsKey(at) && !moved.containsKey(at)) {
                     gone.add(at); // the new text takes its place
                 }
@@ -237,6 +246,29 @@ final class Siblings {
             checkPlaces(old.keySet(), moved, repealed, texts.keySet(), replaced);
         }
         store.accept(isCounted ? byPosition(old, moved, gone, texts, replaced) : byNumber(old, moved, gone, texts));
+    }
+
+    /** Then the act may count otherwise than we do, and mean that one. */
+    private boolean isLikeOneThatStays(Unit unit, Map<String, Unit> old, List<Amendment> amendments) {
+        Set<String> rewritten = amendments.stream().map(a -> resolve(LawEditor.last(a.operation.place).value)).collect(Collectors.toSet());
+        Set<String> words = words(unit);
+        return old.entrySet().stream().filter(e -> !rewritten.contains(e.getKey())).map(e -> words(e.getValue())).anyMatch(other -> {
+            long same = other.stream().filter(words::contains).count();
+            return same * 2 > Math.min(words.size(), other.size());
+        });
+    }
+
+    /** The new texts have nothing of the old ones: we may be in another § than the act means. */
+    private boolean rewritesAnother(Map<String, Unit> old, List<Amendment> amendments) {
+        Set<String> before = amendments.stream().map(a -> old.get(resolve(LawEditor.last(a.operation.place).value))).filter(Objects::nonNull)
+                .flatMap(u -> words(u).stream()).collect(Collectors.toSet());
+        Set<String> words = amendments.stream().flatMap(a -> words(a.unit).stream()).collect(Collectors.toSet());
+        return before.stream().filter(words::contains).count() * 2 < Math.min(words.size(), before.size());
+    }
+
+    private static Set<String> words(Unit unit) {
+        return Pattern.compile("\\W+", Pattern.UNICODE_CHARACTER_CLASS).splitAsStream(unit.allText().toLowerCase())
+                .filter(word -> word.length() > 3).collect(Collectors.toSet());
     }
 
     /** A ledd with a new text, and no word about a move, must keep its number: else it may be the old or the new one. */

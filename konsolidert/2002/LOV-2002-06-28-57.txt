@@ -10,17 +10,9 @@ Lov om valg til Stortinget, fylkesting og kommunestyrer (valgloven)
 
 OPPHEVET ved LOV-2023-06-16-62
 
-IKKE FULLSTENDIG: 19 endringer er ikke satt inn:
-  LOV-2003-01-10-4: § 7-2 andre og tredje ledd skal lyde: (§ 7-2 has no ledd 3)
-  LOV-2003-01-10-4: § 7-2 andre og tredje ledd skal lyde: (§ 7-2 has no ledd 3)
-  LOV-2003-06-20-46: § 7-2 nytt første ledd skal lyde: (an earlier change of § 7-2 was left out)
-  LOV-2003-06-20-46: Nåværende første, annet og tredje ledd blir annet, tredje og nytt fjerde ledd. (an earlier change of § 7-2 was left out)
-  LOV-2003-06-20-46: Nåværende første, annet og tredje ledd blir annet, tredje og nytt fjerde ledd. (an earlier change of § 7-2 was left out)
-  LOV-2003-06-20-46: Nåværende første, annet og tredje ledd blir annet, tredje og nytt fjerde ledd. (an earlier change of § 7-2 was left out)
+IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
   LOV-2003-12-12-113: § 3-3 (3) bokstav b, siste strekpunkt oppheves. (not understood)
   LOV-2003-12-12-113: § 3-3 (3) ny bokstav c skal lyde: (not understood)
-  LOV-2005-04-15-18: § 7-2 første ledd tredje punktum skal lyde: (an earlier change of § 7-2 was left out)
-  LOV-2005-04-15-18: § 7-2 tredje ledd femte punktum skal lyde: (an earlier change of § 7-2 was left out)
   LOV-2005-06-17-102: Loven gjelder fra den tid Kongen bestemmer. Fra samme tid oppheves kapittel 5 i lov 28. juni 2002 nr. 57 om valg til Stortinget, fylkesting og kommunestyrer (valgloven). (which part is repealed?)
   LOV-2011-05-13-14: § 2-7 (2) skal lyde: (not understood)
   LOV-2015-06-19-71: § 3-3 tredje ledd skal lyde: (an earlier change of § 3-3 was left out)
@@ -261,9 +253,10 @@ Ved stortingsvalg og fylkestingsvalg sørger fylkesvalgstyret for at det blir tr
 Ved kommunestyrevalg sørger valgstyret for at det blir trykt stemmesedler for alle godkjente valglister i kommunen før forhåndsstemmegivningen starter 10. august innenriks.
 
 § 7-2. Endringer på stemmeseddelen
+Velgeren kan ved stortingsvalg endre rekkefølgen kandidatene er satt opp i på stemmeseddelen. Dette gjøres ved å sette nummer ved kandidatnavnet. Velgeren kan også stryke kandidatnavn ved å gå frem som angitt på stemmeseddelen.
 Velgeren kan ved fylkestingsvalg og kommunestyrevalg gi kandidater på stemmeseddelen én personstemme. Dette gjøres ved å sette et merke ved kandidatens navn.
-Velgeren kan ved kommunestyrevalg også gi én personstemme til en eller flere kandidater på andre valglister. Dette gjøres ved å føre disse kandidatnavnene opp på stemmeseddelen. Andre endringer på stemmeseddelen teller ikke med ved kandidatkåringen.
-[usikker: LOV-2003-01-10-4, LOV-2003-06-20-46, LOV-2005-04-15-18]
+Velgeren kan ved kommunestyrevalg også gi en personstemme til kandidater på andre valglister. Dette gjøres ved å føre disse kandidatnavnene opp på stemmeseddelen. Slik personstemme kan gis til et antall kandidater som tilsvarer en fjerdedel av det antall medlemmer som skal velges til kommunestyret. Uavhengig av kommunestyrets størrelse kan det likevel alltid gis personstemme til minimum fem kandidater fra andre lister. Når velgeren gir personstemme til valgbare kandidater på andre lister, overføres et tilsvarende antall listestemmer til den eller de listene disse kandidatene står oppført på.
+Andre endringer på stemmeseddelen teller ikke med ved valgoppgjøret.
 
 § 7-3. Forskrift
 Departementet kan gi forskrift om utføring, trykking og utsending av stemmesedler.
