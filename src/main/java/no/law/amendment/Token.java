@@ -52,7 +52,8 @@ final class Token {
         STREKPUNKT("strekpunkt(?:et)?" + END),
         OPEN("(?:gjøres|gjerast|(?:blir|vert)\\s+(?:det\\s+)?gjort)"
                 + "\\s+(?:følgende|følgjande|disse|desse|denne)\\s+endring\\w*"),
-        RENUMBER("(?:blir|vert)(?=\\s+(?:henholdsvis|hhv|ny|nye|nytt|til|§+|kap\\w*|nr|bokstav|" + ANY_ORDINAL + ")" + END + ")"),
+        RENUMBER("(?:blir|vert)(?=\\s+(?:henholdsvis|hhv|ny|nye|nytt|til|§+|kap\\w*|nr|bokstav\\w*|" + ANY_ORDINAL + ")" + END
+                + "|\\s+[a-zæøå]\\)?\\s*(?:$|[,.]|(?:og|til)" + END + "))"),
         RESPECTIVELY("(?:hen?holdsvis|hhv\\.?)" + END),
         REPEAL("(?:(?:blir|vert|er)\\s+)?(?:oppheves|opph[ae]v(?:a|et|ast|es|de)|utgår|går\\s+ut|sløyfes|strykes|slettes)" + END),
         TEXT("(?:(?:skal|som|å)\\s+(?:(?:nå|no|heretter|herefter|for\\s+framtida)\\s+)?)?(?:lyde|lyda|lyder)"
@@ -90,6 +91,11 @@ final class Token {
         this.text = text;
     }
 
+    /** The word "bokstav", for letters that stand without it. */
+    static Token bokstav() {
+        return new Token(Type.BOKSTAV, "bokstav");
+    }
+
     static List<Token> tokens(String line) {
         List<Token> tokens = new ArrayList<>();
         int at = 0;
@@ -120,10 +126,6 @@ final class Token {
             }
             at = matcher.end();
         }
-        if (tokens.stream().anyMatch(t -> t.text.equalsIgnoreCase("bokstaver"))
-                && tokens.stream().anyMatch(t -> t.type == Type.TIL || t.type == Type.NOISE && t.text.equalsIgnoreCase("i"))) {
-            throw new NotUnderstood(line);
-        }
         return tokens;
     }
 
@@ -136,6 +138,9 @@ final class Token {
         int last = before.size() - 1;
         if (is(before, last, Type.BOKSTAV)) {
             return LETTER_BEFORE.matcher(before.get(last).text).matches();
+        }
+        if (is(before, last, Type.RENUMBER) || is(before, last, Type.NEW) && is(before, last - 1, Type.RENUMBER)) {
+            return GOES_ON_AFTER_LETTER.matcher(rest).lookingAt(); // "bokstav h blir ny i"
         }
         return (is(before, last, Type.AND) || is(before, last, Type.TIL)) && is(before, last - 1, Type.LETTER)
                 && GOES_ON_AFTER_LETTER.matcher(rest).lookingAt();

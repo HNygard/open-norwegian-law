@@ -8,8 +8,7 @@ Endringslover: LOV-2008-11-14-80, LOV-2009-06-19-73, LOV-2009-06-19-74, LOV-2011
 
 Lov om medisinsk og helsefaglig forskning (helseforskningsloven)
 
-IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
-  LOV-2025-06-20-71: § 4 bokstav e og f og nye bokstaver g til i skal lyde: (not understood)
+IKKE FULLSTENDIG: 1 endringer er ikke satt inn:
   LOV-2025-06-20-96: 9. I lov 20. juni 2008 nr. 44 om medisinsk og helsefaglig forskning skal § 38 første ledd tredje punktum lyde: (no § 38)
 
 Ot.prp.nr.74 (2006–2007), Innst.O.nr.55 (2007–2008) og Besl.O.nr.83 (2007–2008). Odels- og lagtingsvedtak hhv. 27. mai og 5. juni 2008. Fremmet av Helse- og omsorgsdepartementet.
@@ -37,9 +36,11 @@ I denne loven forstås med:
   b) humant biologisk materiale: organer, deler av organer, celler og vev og bestanddeler av slikt materiale fra levende og døde mennesker,
   c) forskningsbiobank: en samling humant biologisk materiale som anvendes i et forskningsprosjekt eller skal anvendes til forskning,
   d) helseopplysninger: personopplysninger om en fysisk persons fysiske eller psykiske helse, medregnet om ytelse av helsetjenester, som gir informasjon om vedkommendes helsetilstand, jf. personvernforordningen artikkel 4 nr. 15
-  e) forskningsansvarlig: institusjon eller en annen juridisk eller fysisk person som har det overordnede ansvaret for forskningsprosjektet, og som har de nødvendige forutsetningene for å kunne oppfylle den forskningsansvarliges plikter etter denne loven,
-  f) prosjektleder: en fysisk person med ansvar for den daglige driften av forskningsprosjektet, og som har de nødvendige forskningskvalifikasjonene og erfaringer for å kunne oppfylle prosjektlederens plikter etter denne loven.
-[usikker: LOV-2025-06-20-71]
+  e) forskningsansvarlig: den eller de virksomhetene eller en annen juridisk eller fysisk person som har det overordnede ansvaret for forskningsprosjektet, og som har de nødvendige forutsetningene for å kunne oppfylle den forskningsansvarliges plikter etter denne loven,
+  f) prosjektleder: en fysisk person som skal lede prosessen med planlegging og gjennomføring av forskningsprosjektet, og som har de nødvendige forskningskvalifikasjonene og erfaringer for å kunne gjennomføre prosjektlederens oppgaver etter denne loven,
+  g) multisenterstudie: forskningsprosjekter som finner sted ved flere virksomheter samtidig og etter samme forskningsprotokoll,
+  h) koordinerende forskningsansvarlig virksomhet: virksomheten som har det nasjonale overordnede ansvaret for koordinering av multisenterstudien,
+  i) klinisk behandlingsstudie: forskningsprosjekt som kan påvirke pasientforløpet, og som inngår i helsehjelpen.
 
 Kapittel 2 Krav til organisering og utøvelse av medisinsk og helsefaglig forskning
 

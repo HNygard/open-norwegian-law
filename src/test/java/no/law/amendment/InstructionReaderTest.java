@@ -37,12 +37,32 @@ public class InstructionReaderTest {
     void pluralLetters() {
         assertReads("§ 2 bokstav h og i oppheves. Nye bokstaver k og l skal lyde:",
                 "repeal § 2/bokstav h", "repeal § 2/bokstav i", "insert § 2/bokstav k", "insert § 2/bokstav l");
-        assertUnknown("§ 2 bokstaver æ til ø oppheves.");
+        assertReads("§ 2 bokstaver æ til å oppheves.", "repeal § 2/bokstav æ", "repeal § 2/bokstav ø", "repeal § 2/bokstav å");
+        assertReads("§ 2 bokstaver y til æ oppheves.", "repeal § 2/bokstav y", "repeal § 2/bokstav z", "repeal § 2/bokstav æ");
         assertReads("§ 2a-2 nye bokstaver f, g, h og i skal lyde:", "insert § 2a-2/bokstav f", "insert § 2a-2/bokstav g",
                 "insert § 2a-2/bokstav h", "insert § 2a-2/bokstav i");
         assertReads("§ 2-3 første ledd nye bokstaver k, l og m skal lyde:", "insert § 2-3/ledd 1/bokstav k", "insert § 2-3/ledd 1/bokstav l", "insert § 2-3/ledd 1/bokstav m");
     }
 
+
+    @Test
+    void rangeOfCapitals() {
+        assertReads("§§ 6A til 6C oppheves.", "repeal § 6A", "repeal § 6B", "repeal § 6C");
+        assertUnknown("§§ 6A til 6c oppheves.");
+    }
+
+    @Test
+    void lettersWithoutBokstavAfterAMove() {
+        assertReads("§ 5 bokstav f oppheves. Nåværende bokstav g og h blir f og g.",
+                "repeal § 5/bokstav f", "renumber § 5/bokstav g -> § 5/bokstav f", "renumber § 5/bokstav h -> § 5/bokstav g");
+        assertReads("§ 5 nåværende bokstaver d til f blir nye e til g.",
+                "renumber § 5/bokstav d -> § 5/bokstav e", "renumber § 5/bokstav e -> § 5/bokstav f", "renumber § 5/bokstav f -> § 5/bokstav g");
+        assertReads("§ 5 fjerde ledd nåværende bokstav h blir ny i.", "renumber § 5/ledd 4/bokstav h -> § 5/ledd 4/bokstav i");
+        assertReads("§ 5 nåværende bokstav b til d blir c til d og ny e.",
+                "renumber § 5/bokstav b -> § 5/bokstav c", "renumber § 5/bokstav c -> § 5/bokstav d", "renumber § 5/bokstav d -> § 5/bokstav e");
+        assertUnknown("§ 5 annet ledd blir a.");
+        assertUnknown("§ 5 bokstav b blir i § 6 bokstav a.");
+    }
 
     @Test
     void rangeThatNamesTheKindTwice() {

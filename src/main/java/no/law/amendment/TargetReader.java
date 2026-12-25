@@ -273,6 +273,7 @@ final class TargetReader {
         throw new NotUnderstood("an ordinal of nothing");
     }
 
+    private static final String ALPHABET = "abcdefghijklmnopqrstuvwxyzæøå";
     private static final Pattern NUMBER_LAST = Pattern.compile("(.*?)(\\d{1,6})");
     private static final Pattern LETTER_LAST = Pattern.compile("(.*?)([a-zæøå])", Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE);
 
@@ -284,12 +285,13 @@ final class TargetReader {
             Matcher b = pattern.matcher(last);
             if (a.matches() && b.matches() && a.group(1).equals(b.group(1))) {
                 boolean number = pattern == NUMBER_LAST;
-                int from = number ? Integer.parseInt(a.group(2)) : a.group(2).charAt(0);
-                int to = number ? Integer.parseInt(b.group(2)) : b.group(2).charAt(0);
-                if (from < to && to <= from + 60) {
+                String letters = !number && Character.isUpperCase(a.group(2).charAt(0)) ? ALPHABET.toUpperCase() : ALPHABET;
+                int from = number ? Integer.parseInt(a.group(2)) : letters.indexOf(a.group(2));
+                int to = number ? Integer.parseInt(b.group(2)) : letters.indexOf(b.group(2));
+                if (from >= 0 && from < to && to <= from + 60) {
                     List<String> out = new ArrayList<>();
                     for (int n = from + 1; n <= to; n++) {
-                        out.add(a.group(1) + (number ? String.valueOf(n) : String.valueOf((char) n)));
+                        out.add(a.group(1) + (number ? String.valueOf(n) : letters.substring(n, n + 1)));
                     }
                     return out;
                 }
