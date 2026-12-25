@@ -131,7 +131,7 @@ final class TargetReader {
             } else if (valued != null) {
                 at++;
                 List<Value> read = readValues(valued, isNew);
-                enter(valued, token.text.equals("§§") && read.size() == 1 ? openRange(read.get(0)) : read);
+                enter(valued, (token.text.equals("§§") || valued == Kind.KAPITTEL) && read.size() == 1 ? openRange(read.get(0)) : read);
                 isNew = false;
             } else if (token.type == Type.ORDINAL || token.type == Type.NUMBER) {
                 readOrdinals(isNew);

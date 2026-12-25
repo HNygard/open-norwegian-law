@@ -904,6 +904,38 @@ public class ConsolidatorTest {
                 "Kapittel 2 A. Nytt: § 2-7", "Del II Slutt: ", "Kapittel 3: § 3-1", "Kapittel 4: § 4-1", "Kapittel 1 Endringer i andre lover: ");
     }
 
+    /** Plan- og bygningsloven left out chapters 16-18 and 20-33, and LOV-2009-05-08-27 gave them, some in a new "Del". */
+    @Test
+    void severalChaptersWhereTheLawHasNone() {
+        StructuredLaw law = new StructuredLaw("LOV-1990-02-01-7", "Testloven");
+        for (String line : new String[]{"Første del: Start", "Kapittel 1 En", "Tredje del: Slutt", "Kapittel 5 Fem"}) {
+            Chapter chapter = new Chapter(line, line.startsWith("Kap") ? 2 : 1);
+            chapter.parent = chapter.level == 2 ? law.chapters.get(law.chapters.size() - 1) : null;
+            law.chapters.add(chapter);
+        }
+        law.chapters.get(1).provisions.add(provision("§ 1-1", null, new Unit("x")));
+        law.chapters.get(3).provisions.add(provision("§ 5-1", null, new Unit("x")));
+        String[] lines = {"! Kapitlene 2-4 skal lyde:", "! Første del: Start", "! Kapittel 2 To", "§ 2-1 To", "y", "! Andre del: Midt", "! Kapittel 3 Tre", "§ 3-1 Tre", "y",
+                "! Kapittel 4 Fire", "§ 4-1 Fire", "y"};
+        Consolidated result = change(law.copy(), lines);
+        assertNotApplied(result);
+        assertOutline(result, "Første del: Start: ", "Kapittel 1 En: § 1-1", "Kapittel 2 To: § 2-1", "Andre del: Midt: ", "Kapittel 3 Tre: § 3-1", "Kapittel 4 Fire: § 4-1",
+                "Tredje del: Slutt: ", "Kapittel 5 Fem: § 5-1");
+        assertEquals("Andre del: Midt", result.law.chapters.get(5).parent.name);
+        assertNotApplied(change(law.copy(), "! Kapittel 6 skal lyde:", "! Kapittel 6 Seks", "§ 6-1 Seks", "y"), "no chapter 6");
+        assertNotApplied(change(law.copy(), "! I lov 1. februar 1990 nr. 7 om test skal nytt midlertidig kapittel 2 lyde:", "! Kapittel 2 To", "§ 2-1 To", "y"), "no chapter 2");
+        assertNotApplied(change(law.copy(), "! Kapittel 2 skal lyde:", "! Tredje del: Slutt", "! Kapittel 2 To", "§ 2-1 To", "y"), "chapter 2 is not beside the others of Tredje del: Slutt");
+    }
+
+    /** LOV-2022-06-17-69: "Kapittel 1-7 skal lyde:", and LOV-2009-06-19-46: "Nye kapitler 2b og 2c skal lyde:" */
+    @Test
+    void severalChaptersInOneLine() {
+        assertOutline(change(twoChapters(), "! Kapittel 1-2 skal lyde:", "! Kapittel 1. Ny", "§ 1 En", "x", "! Kapittel 2. Nyere", "§ 8 Åtte", "x"),
+                "Kapittel 1. Ny: § 1", "Kapittel 2. Nyere: § 8");
+        assertOutline(change(twoChapters(), "! Nye kapitler 1a og 1b skal lyde:", "! Kapittel 1a. Ny", "§ 2 To", "x", "! Kapittel 1b. Nyere", "§ 3 Tre", "x"),
+                "Kapittel 1. Formål: § 1", "Kapittel 1a. Ny: § 2", "Kapittel 1b. Nyere: § 3", "Kapittel 2. Slutt: § 8, § 9");
+    }
+
     @Test
     void insertChapterAndRenumber() {
         Consolidated result = change(twoChapters(), "! Nytt kapittel 2 skal lyde:", "! Kapittel 2. Nytt", "§ 5 Fem", "Fem.",
