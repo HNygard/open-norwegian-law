@@ -9,7 +9,9 @@ import no.law.text.Unit;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Objects;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -149,8 +151,7 @@ final class NewTexts {
     private static void assignUnits(List<Amendment> all, List<Block> blocks) {
         List<Amendment> amendments = all;
         List<Block> rest = new ArrayList<>(blocks);
-        Kind first = last(all.get(0)).kind;
-        if (first == Kind.OVERSKRIFT || first == Kind.TITTEL) {
+        if (isHeading(all.get(0))) {
             Block heading = rest.remove(0);
             if (heading.type != Block.Type.PROVISION) {
                 all.get(0).unit = new Unit(PROVISION_NUMBER.matcher(heading.text()).replaceFirst(""));
@@ -171,13 +172,18 @@ final class NewTexts {
             }
             return;
         }
-        Kind kind = last(amendments.get(0)).kind;
-        if (amendments.stream().anyMatch(a -> last(a).kind != kind)) {
-            throw new NotUnderstood("several kinds of places");
-        }
         if (units.isEmpty()) {
             throw new NotUnderstood(amendments.size() + " places, no text");
         }
+        Kind kind = last(amendments.get(0)).kind;
+        if (amendments.stream().allMatch(a -> last(a).kind == kind)) {
+            assignSame(kind, amendments, units);
+        } else {
+            assignEachLedd(amendments, units);
+        }
+    }
+
+    private static void assignSame(Kind kind, List<Amendment> amendments, List<Unit> units) {
         List<Unit> texts = units;
         if (kind == Kind.BOKSTAV || kind == Kind.NR) {
             texts = items(amendments.stream().map(a -> last(a).value).collect(Collectors.toList()), units);
@@ -194,6 +200,62 @@ final class NewTexts {
         for (int i = 0; i < amendments.size(); i++) {
             amendments.get(i).unit = texts.get(i);
         }
+    }
+
+    private static boolean isHeading(Amendment amendment) {
+        return last(amendment).kind == Kind.OVERSKRIFT || last(amendment).kind == Kind.TITTEL;
+    }
+
+    /** "første ledd første punktum og andre ledd": one paragraph for each ledd. "første ledd innledningen og bokstav a": one with a list. */
+    private static void assignEachLedd(List<Amendment> amendments, List<Unit> units) {
+        Map<List<Place>, List<Amendment>> byLedd = amendments.stream()
+                .collect(Collectors.groupingBy(NewTexts::toLedd, LinkedHashMap::new, Collectors.toList()));
+        List<Unit> texts = units.size() > byLedd.size() ? withTextAfterLists(units, byLedd.size()) : units;
+        if (amendments.stream().anyMatch(NewTexts::isHeading) || byLedd.values().stream().anyMatch(NewTexts::isMixed)) {
+            throw new NotUnderstood("several kinds of places");
+        }
+        if (texts.size() != byLedd.size()) {
+            throw misfit(byLedd.size(), texts.size());
+        }
+        int at = 0;
+        for (List<Amendment> ofLedd : byLedd.values()) {
+            Unit text = texts.get(at++);
+            List<Amendment> rest = ofLedd;
+            if (last(ofLedd.get(0)).kind == Kind.INNLEDNING && ofLedd.size() > 1) {
+                if (text.text.isEmpty() || text.items.isEmpty()) {
+                    throw new NotUnderstood("no introduction with a list");
+                }
+                ofLedd.get(0).unit = new Unit(text.text);
+                rest = ofLedd.subList(1, ofLedd.size());
+                text = text.copy();
+                text.text = "";
+            }
+            assignSame(last(rest.get(0)).kind, rest, Collections.singletonList(text));
+        }
+    }
+
+    private static List<Place> toLedd(Amendment amendment) {
+        List<Place> place = amendment.operation.place;
+        int end = 0;
+        while (end < place.size() && (place.get(end).kind.isOuter() || place.get(end).kind == Kind.LEDD)) {
+            end++;
+        }
+        return place.subList(0, end);
+    }
+
+    /** All are of one kind, or it is the introduction of a list and then its items. */
+    private static boolean isMixed(List<Amendment> ofLedd) {
+        boolean hasIntroduction = last(ofLedd.get(0)).kind == Kind.INNLEDNING && ofLedd.size() > 1;
+        List<Amendment> rest = hasIntroduction ? ofLedd.subList(1, ofLedd.size()) : ofLedd;
+        Kind kind = last(rest.get(0)).kind;
+        List<Place> list = parent(ofLedd.get(0));
+        return rest.stream().anyMatch(a -> last(a).kind != kind)
+                || hasIntroduction && (kind != Kind.BOKSTAV && kind != Kind.NR || rest.stream().anyMatch(a -> !parent(a).equals(list)));
+    }
+
+    private static List<Place> parent(Amendment amendment) {
+        List<Place> place = amendment.operation.place;
+        return place.subList(0, place.size() - 1);
     }
 
     private static final Pattern NOT_AFTER_LIST = Pattern.compile("^(?:[IVX]+|\\d+)[.)]|\\b(?:held\\s+opp|opphe[vb]\\w*|(?:vert|blir?)\\b.*\\b(?:nytt?|nye|endr[ae]t?))\\b", FLAGS);

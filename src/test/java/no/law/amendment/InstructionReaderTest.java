@@ -472,6 +472,15 @@ public class InstructionReaderTest {
         assertUnknown("§ 5 annet og tredje ledd blir fjerde ledd.");
     }
 
+    /** LOV-2000-06-16-41, after a line about § 28. */
+    @Test
+    void provisionLastInTheLine() {
+        List<Place> before = Collections.singletonList(new Place(Place.Kind.PARAGRAF, "4"));
+        assertReads("Overskriften og første ledd i § 5 skal lyde:", before, "replace § 5/overskrift", "replace § 5/ledd 1");
+        assertReads("Ny bokstav f i § 11 skal lyde:", before, "insert § 11/bokstav f");
+        assertReads("Annet ledd i ny § 10-6 skal lyde:", before, "replace § 10-6/ledd 2");
+    }
+
     private static void assertReads(String line, String... expected) {
         assertReads(line, Collections.emptyList(), expected);
     }
