@@ -8,7 +8,7 @@ Endringslover: LOV-1999-12-03-81, LOV-1999-12-17-94, LOV-1999-12-22-103, LOV-200
 
 Lov om skatt av formue og inntekt (skatteloven).
 
-IKKE FULLSTENDIG: 1072 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 1070 endringer er ikke satt inn:
   LOV-1999-12-17-94: § 6-32 første ledd første punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
   LOV-1999-12-17-94: § 6-32 første ledd nytt fjerde og femte punktum skal lyde: (§ 6-32 ledd 1 has no punktum 5)
@@ -717,7 +717,6 @@ IKKE FULLSTENDIG: 1072 endringer er ikke satt inn:
   LOV-2019-12-20-94: § 10-13 første ledd nåværende annet, tredje og fjerde punktum blir tredje, fjerde og nytt femte punktum. (an earlier change of § 10-13 was left out)
   LOV-2019-12-20-94: § 10-13 første ledd nåværende annet, tredje og fjerde punktum blir tredje, fjerde og nytt femte punktum. (an earlier change of § 10-13 was left out)
   LOV-2019-12-20-94: § 10-13 første ledd annet punktum skal lyde: (an earlier change of § 10-13 was left out)
-  LOV-2019-12-20-94: § 5-13 tredje ledd første punktum skal lyde: (§ 5-13 has no ledd 3)
   LOV-2019-12-20-94: § 8-1 femte ledd første punktum skal lyde: (an earlier change of § 8-1 was left out)
   LOV-2019-12-20-94: § 8-1 femte ledd tredje punktum skal lyde: (an earlier change of § 8-1 was left out)
   LOV-2019-12-20-94: § 8-1 syvende ledd første punktum skal lyde: (an earlier change of § 8-1 was left out)
@@ -1063,7 +1062,6 @@ IKKE FULLSTENDIG: 1072 endringer er ikke satt inn:
   LOV-2026-12-21-95: § 10-13 første ledd femte punktum skal lyde: (an earlier change of § 10-13 was left out)
   LOV-2026-12-21-95: § 18-10 syvende ledd bokstav b fjerde punktum skal lyde: (an earlier change of § 18-10 was left out)
   LOV-2026-12-21-95: § 19-4 tredje ledd skal lyde: (no § 19-4)
-  LOV-2026-12-21-95: § 5-13 første ledd første punktum skal lyde: (an earlier change of § 5-13 was left out)
   LOV-2026-12-21-95: § 5-15 første ledd bokstav f skal lyde: (an earlier change of § 5-15 was left out)
   LOV-2026-12-21-95: § 6-13 første ledd tredje punktum skal lyde: (an earlier change of § 6-13 was left out)
   LOV-2026-12-21-95: § 6-20 tredje ledd andre punktum skal lyde: (an earlier change of § 6-20 was left out)
@@ -1231,7 +1229,7 @@ Eier av norsk-kontrollert aksjeselskap og likestilt selskap og sammenslutning i 
 
 § 2-5. Fylkeskommune og kommune
 Fylkeskommunene har plikt til å svare skatt av
-  a) inntekt og gevinst som nevnt i første ledd a og b,
+  a) inntekt knyttet til produksjon, omsetning, overføring eller distribusjon av vannkraft utover omsetning av konsesjonskraft. Departementet kan gi forskrift til utfylling og gjennomføring av bestemmelsen i forrige punktum, herunder om fordeling av inntekter og kostnader mellom den skattefrie og den skattepliktige delen av kraftomsetningen,
   b) gevinst ved realisasjon av aksjer og andeler i aksjeselskap, allmennaksjeselskap eller annet selskap som er eget skattesubjekt og som på tidspunktet for fylkeskommunens erverv eller senere driver virksomhet som nevnt i a eller direkte eller indirekte eier aksjer og andeler i selskap som driver slik virksomhet.
   c) rederivirksomhet. Det skal likevel ikke svares skatt av rederivirksomhet som drives til lettelse for trafikken til og fra fylket eller innenfor fylket, når fylkeskommunen ikke oppebærer direkte utbytte av virksomheten,
   d) eiendom eller innretning utenfor fylkeskommunens område.
@@ -1709,10 +1707,9 @@ Fordel ved arbeidsgivers premiebetaling til kollektiv livrente fastsettes til de
 Departementet gir forskrift om verdsettelsen av fordelen ved fri eller rimelig bolig på tjenestested i utlandet og utfyllende regler om avgrensning av skatteplikten.
 
 § 5-13. Særlig om privat bruk av arbeidsgivers bil
-Fordel ved privat bruk av arbeidsgivers bil fastsettes til 30 prosent av bilens listepris som ny, inntil et beløp fastsatt av departementet i forskrift, og 20 prosent av overskytende listepris. For biler eldre enn 3 år pr. 1. januar i inntektsåret, regnes det bare med 75 prosent av bilens listepris. Vederlag for bruk av arbeidsgivers bil påvirker ikke fordelsfastsettelsen. Tilsvarende gjelder når arbeidstaker selv dekker bilkostnader.
+Fordel ved privat bruk av arbeidsgivers bil fastsettes til 20 prosent av bilens listepris som ny, tillagt et beløp for kostnader ved bilholdet, som fastsettes av departementet i forskrift. For biler eldre enn 3 år pr. 1. januar i inntektsåret, regnes det bare med 75 prosent av bilens listepris. Vederlag for bruk av arbeidsgivers bil påvirker ikke fordelsfastsettelsen. Tilsvarende gjelder når arbeidstaker selv dekker bilkostnader.
 For privat bruk av arbeidsgivers bil som faller utenfor standardreglene, eller hvor listeprisen ikke står i forhold til fordelen ved den private bruken, gis reglene for forskuddstrekk tilsvarende anvendelse ved skattefastsettingen, jf. skattebetalingsloven § 5-8 annet ledd.
-Departementet kan gi forskrift til utfylling og gjennomføring av første ledd. Herunder kan det gis forskrift om særregler for biler med særlig omfattende yrkeskjøring og for el-biler.
-[usikker: LOV-2019-12-20-94, LOV-2026-12-21-95]
+Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf. Herunder kan det gis forskrift om særregler for biler med særlig omfattende yrkeskjøring og for el-biler.
 
 § 5-14. Særlig om opsjoner og aksjer ervervet ved opsjoner i arbeidsforhold
 For fordel ved opsjon mv. i arbeidsforhold gjelder:

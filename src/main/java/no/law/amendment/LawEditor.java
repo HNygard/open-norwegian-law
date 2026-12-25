@@ -461,6 +461,13 @@ final class LawEditor {
 
     /** Changes of the same list are one change. */
     private void applyLists(List<Amendment> amendments) {
+        List<Amendment> afterMoves = only(amendments, a -> isInsideMoved(a, amendments));
+        // the innermost first: their places are told in the numbers before the change
+        innermostFirst(only(amendments, a -> !afterMoves.contains(a) && !failed.containsKey(a)));
+        innermostFirst(only(afterMoves, a -> !failed.containsKey(a)));
+    }
+
+    private void innermostFirst(List<Amendment> amendments) {
         Map<List<Object>, List<Amendment>> lists = new LinkedHashMap<>();
         for (Amendment amendment : amendments) {
             List<Place> in = listOf(amendment);
@@ -472,10 +479,40 @@ final class LawEditor {
             key.add(kind(amendment));
             lists.computeIfAbsent(key, k -> new ArrayList<>()).add(amendment);
         }
-        // the innermost first: their places are told in the numbers before the change
         lists.values().stream()
                 .sorted(Comparator.comparing(group -> -group.get(0).operation.place.size()))
                 .forEach(group -> attempt(group, () -> siblings(group.get(0).operation.place).change(group, canBeNext(group))));
+    }
+
+    /** Is the change of something in the ledd that gets this number, and not in the one that has it? As for whole §§: the act is read from the start. */
+    private boolean isInsideMoved(Amendment amendment, List<Amendment> all) {
+        List<Place> place = insideLaw(amendment.operation.place);
+        for (int steps = 2; steps < place.size(); steps++) {
+            List<Place> outer = place.subList(0, steps);
+            List<Amendment> comes = only(all, a -> is(a, Action.RENUMBER) && insideLaw(a.operation.to).equals(outer));
+            if (comes.isEmpty()) {
+                continue;
+            }
+            List<Amendment> moves = new ArrayList<>(comes);
+            moves.addAll(only(all, a -> !a.hasNewText() && insideLaw(a.operation.place).equals(outer)));
+            long before = moves.stream().filter(m -> all.indexOf(m) < all.indexOf(amendment)).count();
+            if (before == moves.size() || !isThere(outer)) {
+                return true;
+            }
+            if (before > 0) {
+                failed.put(amendment, "the old or the new " + last(outer) + " in " + place.get(0) + "?");
+            }
+        }
+        return false;
+    }
+
+    private boolean isThere(List<Place> place) {
+        try {
+            siblings(place).get(last(place).value);
+            return true;
+        } catch (CannotApply e) {
+            return false;
+        }
     }
 
     // ---- Whole §§
