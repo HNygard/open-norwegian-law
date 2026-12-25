@@ -10,11 +10,8 @@ Lov om brannvern m.v.
 
 OPPHEVET ved LOV-2002-06-14-20
 
-IKKE FULLSTENDIG: 5 endringer er ikke satt inn:
-  LOV-1993-06-11-85: I § 22, § 23 annet ledd og § 25 endres «brannstyret» til «kommunestyret». («brannstyret» is not there)
-  LOV-1993-06-11-85: I § 22, § 23 annet ledd og § 25 endres «brannstyret» til «kommunestyret». («brannstyret» is not there)
+IKKE FULLSTENDIG: 2 endringer er ikke satt inn:
   LOV-1993-06-11-88: § 36 annet ledd skal lyde: (1 places, 2 texts)
-  LOV-2000-12-08-85: § 25 annet ledd skal lyde: (an earlier change of § 25 was left out)
   LOV-2000-12-08-85: § 36 nytt annet ledd skal lyde: (an earlier change of § 36 was left out)
 
 Ot.prp.nr.43 (1986–1987), Innst.O.nr.66 (1986–1987) og Besl.O.nr.82 (1986–1987). Odels- og Lagtingsvedtak henholdsvis 29. mai og 3. juni 1987. Fremmet av Kommunal- og arbeidsdepartementet.
@@ -132,13 +129,12 @@ Bestemmelsene om brannsjefens myndighet etter dette kapittel gjelder tilsvarende
 Kap. 4. Brannsyn og sikringstiltak.
 
 § 22. Fortegnelse over spesielle bygninger, områder m.v.
-Brannstyret skal føre fortegnelse over:
+Kommunestyret skal føre fortegnelse over:
   a) bygninger til opphold for et større antall mennesker hvor brann kan medføre mer enn alminnelig fare for tap av menneskeliv,
   b) bygninger, anlegg, opplag o.l. som ved sin beskaffenhet eller den virksomhet som foregår i dem, antas å medføre særlig brannfare eller fare for stor brann, eller hvor brann kan medføre store konsekvenser,
   c) større industrielle bedrifter,
   d) bygninger som har kulturhistorisk eller lignende samfunnsmessig verdi,
   e) områder som er særskilt anlagt til bruk for et større antall mennesker, og hvor brann lett kan få store konsekvenser, herunder campingplasser, lystbåthavner, idrettsanlegg, plasser for møtevirksomhet o.l.
-[usikker: LOV-1993-06-11-85]
 
 § 23. Brannsyn i spesielle bygninger, områder m.v.
 Brannsjefen eller kvalifisert personell uttatt av brannsjefen skal utføre brannteknisk inspeksjon (brannsyn) av bygninger, områder m.v. som er nevnt i § 22, for å påse at disse er sikret mot brann etter gjeldende bestemmelser, og for å føre tilsyn med forhold som har betydning for brannsikkerheten og for redning og slokking i branntilfelle.
@@ -151,9 +147,8 @@ I enkelttilfeller kan dette fastsettes av brannsjefen.
 § 23 annet ledd kommer tilsvarende til anvendelse.
 
 § 25. Sikringstiltak for enhver bygning, område m.v.
-Brannstyret kan for enhver bygning, grupper av bygninger, områder m.v. i det enkelte tilfelle fastsette sikringstiltak som finnes påkrevd til vern mot brann, og kan gi pålegg om utførelse av disse tiltak innen en fastsatt frist.
-§ 23 annet ledd siste punktum gjelder tilsvarende.
-[usikker: LOV-1993-06-11-85, LOV-2000-12-08-85]
+Kommunestyret kan for enhver bygning, grupper av bygninger, områder m.v. i det enkelte tilfelle fastsette sikringstiltak som finnes påkrevd til vern mot brann, og kan gi pålegg om utførelse av disse tiltak innen en fastsatt frist.
+Direktoratet for brann- og eksplosjonsvern kan pålegge eier av en vegtunnel, som anses å utgjøre en ekstraordinær risiko innen en kommune, å etablere en egen brann- og ulykkesberedskap eller bekoste og vedlikeholde en nødvendig oppgradering av det kommunale brannvesen.
 
 § 26. Sikringstiltak ved arrangementer o.l.
 Forestillinger, utstillinger, større møter og andre tilstelninger i forsamlingslokaler, telt o.l. skal i god tid meldes til brannsjefen av eieren eller bestyreren av vedkommende lokale. Brannsjefen kan kreve de opplysninger som trengs for vurdering av brannfaren, og fastsetter hvilke brannsikringstiltak som skal gjennomføres, herunder fastsette det maksimale antall personer som kan oppholde seg i lokalet. Brannsjefen kan frita for meldeplikten når det gjelder permanente forsamlingslokaler som er i stadig bruk.

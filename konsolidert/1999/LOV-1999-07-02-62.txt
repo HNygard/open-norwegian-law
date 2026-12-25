@@ -8,10 +8,10 @@ Endringslover: LOV-2001-06-15-64, LOV-2001-06-15-93, LOV-2001-12-14-98, LOV-2001
 
 Lov om etablering og gjennomføring av psykisk helsevern (psykisk helsevernloven).
 
-IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 27 endringer er ikke satt inn:
   LOV-2001-12-14-98: Lov om endringar i rettergangslovgjevinga m.m. (namn på fyrsteinstansdomstolane m.m.). (listed as changed, but no change was read)
   LOV-2006-06-30-45: Ny § 4-10 skal lyde: (there is a § 4-10 already)
-  LOV-2006-06-30-45: I følgende bestemmelser skal uttrykket «nærmeste» endres til «nærmeste pårørende»: (not understood)
+  LOV-2006-06-30-45: I følgende bestemmelser skal uttrykket «nærmeste» endres til «nærmeste pårørende»: § 4-3 nytt tredje ledd («nærmeste» is not there)
   LOV-2009-12-18-131: 3. I lov 2. juli 1999 nr. 62 om pasientrettigheter skal § 8-2 første ledd lyde: (1 places, 2 texts)
   LOV-2011-06-24-30: § 22 andre og tredje ledd skal lyde: (no § 22)
   LOV-2011-06-24-30: § 22 andre og tredje ledd skal lyde: (no § 22)
@@ -19,6 +19,7 @@ IKKE FULLSTENDIG: 26 endringer er ikke satt inn:
   LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
   LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
   LOV-2017-02-10-6: Nåværende andre, tredje, fjerde og femte ledd blir fjerde, femte, sjette og syvende ledd. (ledd 2 became 2, not 4)
+  LOV-2017-02-10-6: § 4-3 andre ledd første punktum skal lyde: (an earlier change of § 4-3 was left out)
   LOV-2017-02-10-6: § 4-2 første, andre og tredje ledd skal lyde: (3 places, 4 texts)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2022-12-20-115: Lov om endringar i lovgjevinga som følgje av innføring av ny kjønnsnøytral tittel på Sivilombodsmannen (listed as changed, but no change was read)
@@ -76,7 +77,7 @@ Alle henvendelser i en klagesak kan gjøres ved fullmektig, og alle meddelelser 
 Ved saker om tvungen observasjon, etablering, opprettholdelse eller opphør av tvungent psykisk helsevern, saker om overføringer, saker som nevnt i §§ 2-1 annet ledd og 2-2 fjerde ledd og ved klage til fylkesmannen over vedtak om undersøkelse og behandling etter § 4-4, har pasienten rett til fri rettshjelp etter lov 13. juni 1980 nr. 35 om fri rettshjelp.
 
 § 1-8. Bruk av elektronisk kommunikasjon
-Bestemmelser i eller i medhold av loven her som krever eller forutsetter skriftlighet eller underskrift, er ikke til hinder for bruk av elektronisk kommunikasjon. Dette gjelder også meldinger, varsel og lignende til pasient eller dennes nærmeste, såfremt vedkommende uttrykkelig har godtatt bruk av elektronisk kommunikasjon.
+Bestemmelser i eller i medhold av loven her som krever eller forutsetter skriftlighet eller underskrift, er ikke til hinder for bruk av elektronisk kommunikasjon. Dette gjelder også meldinger, varsel og lignende til pasient eller dennes nærmeste pårørende, såfremt vedkommende uttrykkelig har godtatt bruk av elektronisk kommunikasjon.
 
 Kapittel 2. Særlige samtykkebestemmelser
 
@@ -194,9 +195,10 @@ Lovens vilkår for tvangsbruk skal være oppfylt hele tiden mens vedtaket gjenno
 
 § 4-3. Skjerming
 Dersom en pasients psykiske tilstand eller utagerende adferd under oppholdet gjør skjerming nødvendig, kan den faglig ansvarlige bestemme at pasienten av behandlingsmessige grunner eller av hensyn til andre pasienter skal holdes helt eller delvis atskilt fra medpasienter og fra personell som ikke deltar i undersøkelse og behandling av og omsorg for pasienten.
-Det skal fattes vedtak hvis pasienten motsetter seg skjerming, eller hvis skjerming opprettholdes ut over 24 timer. Dersom pasienten overføres til skjermet enhet eller liknende som innebærer en betydelig endring av vedkommendes omgivelser eller bevegelsesfrihet, skal det treffes vedtak dersom skjerming opprettholdes ut over 12 timer. Vedtak om skjerming skal nedtegnes uten ugrunnet opphold. Vedtak kan bare treffes for inntil to uker om gangen.
+Det treffes vedtak dersom skjerming opprettholdes ut over 24 timer. Dersom pasienten overføres til skjermet enhet eller liknende som innebærer en betydelig endring av vedkommendes omgivelser eller bevegelsesfrihet, skal det treffes vedtak dersom skjerming opprettholdes ut over 12 timer. Vedtak om skjerming skal nedtegnes uten ugrunnet opphold. Vedtak kan bare treffes for inntil to uker om gangen.
 Vedtak om skjerming og om forlengelse av skjerming kan påklages til kontrollkommisjonen av pasienten og hans eller hennes nærmeste.
 Kongen kan gi nærmere forskrifter om vilkårene for skjerming og gjennomføringen av den.
+[usikker: LOV-2006-06-30-45, LOV-2017-02-10-6]
 
 § 4-4. Vilkår for vedtak om undersøkelse og behandling uten eget samtykke
 En pasient som er under tvungent psykisk helsevern, kan uten eget samtykke undergis slik undersøkelse og behandling som klart er i overensstemmelse med faglig anerkjent psykiatrisk metode og forsvarlig klinisk praksis. Det er et vilkår at pasienten mangler beslutningskompetanse, jf. pasient- og brukerrettighetsloven § 4-3. Vilkår om manglende beslutningskompetanse gjelder ikke ved nærliggende og alvorlig fare for eget liv eller andres liv eller helse.
@@ -239,7 +241,7 @@ Den som har døgnopphold i institusjon for psykisk helsevern, har rett til å mo
 For den som er under tvungent psykisk helsevern i form av døgnopphold i institusjon, kan den faglig ansvarlige vedta innskrenkninger i retten som nevnt i første ledd for inntil 14 dager, i den utstrekning sterke behandlingsmessige eller sterke velferdsmessige hensyn eller sterke hensyn til nærstående person gjør dette nødvendig. Er det vedtatt slike restriksjoner, skal institusjonen sørge for at pasienten får nødvendig informasjon om sine pårørende og forhold utenfor institusjonen som er av betydning for pasienten.
 Utover det som følger av rimelige begrensninger i husordensreglement, kan det ikke vedtas restriksjoner i retten til å kommunisere med kontrollkommisjonen, departementet, Statens helsetilsyn, Fylkesmannen, Stortingets ombudsmann for forvaltningen, pasient- og brukerombud, prest eller tilsvarende sjelesørger, juridisk rådgiver eller den som opptrer på pasientens vegne i en klagesak.
 Ved begrunnet mistanke om at rusmidler, legemidler, skadelige stoffer, rømningshjelpemidler eller farlige gjenstander vil bli forsøkt innført til en pasient, kan den faglig ansvarlige vedta at pasientens post skal åpnes og kontrolleres med henblikk på dette. Om mulig skal dette skje i pasientens nærvær.
-Vedtak om inngrep som er nevnt i annet og fjerde ledd, skal nedtegnes uten ugrunnet opphold. Pasienten eller hans eller hennes nærmeste kan påklage vedtaket til kontrollkommisjonen.
+Vedtak om inngrep som er nevnt i annet og fjerde ledd, skal nedtegnes uten ugrunnet opphold. Pasienten eller hans eller hennes nærmeste pårørende kan påklage vedtaket til kontrollkommisjonen.
 Kongen i statsråd gir forskrifter om adgangen til å foreta slike inngrep som er omtalt i paragrafen her.
 
 § 4-6. Undersøkelse av rom og eiendeler samt kroppsvisitasjon
@@ -251,7 +253,7 @@ Kongen i statsråd kan gi nærmere forskrift om undersøkelse av rom, eiendeler 
 
 § 4-7. Beslag
 Den faglig ansvarlige kan vedta at rusmidler, legemidler, skadelige stoffer, rømningshjelpemidler og farlige gjenstander som blir funnet ved inngrep som nevnt i §§ 4-5 fjerde ledd og 4-6, skal beslaglegges. Den faglig ansvarlige kan dessuten vedta at rusmidler, legemidler, skadelige stoffer eller farlige gjenstander som vedkommende ikke rettmessig kan inneha, skal tilintetgjøres.
-Vedtaket skal nedtegnes uten opphold. Pasienten eller hans eller hennes nærmeste kan påklage vedtaket til kontrollkommisjonen. Vedtak om tilintetgjøring kan ikke gjennomføres før klagesaken er avgjort.
+Vedtaket skal nedtegnes uten opphold. Pasienten eller hans eller hennes nærmeste pårørende kan påklage vedtaket til kontrollkommisjonen. Vedtak om tilintetgjøring kan ikke gjennomføres før klagesaken er avgjort.
 Kongen i statsråd gir nærmere forskrifter om adgangen til å bruke tiltak som nevnt i paragrafen her.
 
 § 4-7 a. Rusmiddeltesting av biologisk materiale

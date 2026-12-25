@@ -8,7 +8,7 @@ Endringslover: LOV-2015-12-04-96, LOV-2016-06-17-29, LOV-2016-12-09-88, LOV-2016
 
 Lov om finansforetak og finanskonsern (finansforetaksloven)
 
-IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 61 endringer er ikke satt inn:
   LOV-2015-12-04-96: § 2-1 femte ledd skal lyde: (several § 2-1)
   LOV-2015-12-04-96: § 2-4 første ledd første punktum skal lyde: (several § 2-4)
   LOV-2015-12-04-96: § 2-8 annet punktum skal lyde: (several § 2-8)
@@ -28,9 +28,6 @@ IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
   LOV-2020-12-18-146: § 2-4 nåværende fjerde ledd blir tredje ledd og skal lyde: (an earlier change of § 2-4 was left out)
   LOV-2020-12-18-146: § 2-10 første ledd annet punktum skal lyde: (an earlier change of § 2-10 was left out)
   LOV-2020-12-18-146: § 2-10 fjerde ledd tredje punktum bokstav a skal lyde: (an earlier change of § 2-10 was left out)
-  LOV-2020-12-18-146: § 3-4 annet ledd annet punktum bokstav a, b og c skal lyde: (§ 3-4 ledd 2 punktum 2 has no bokstav a)
-  LOV-2020-12-18-146: § 3-4 annet ledd annet punktum bokstav a, b og c skal lyde: (§ 3-4 ledd 2 punktum 2 has no bokstav a)
-  LOV-2020-12-18-146: § 3-4 annet ledd annet punktum bokstav a, b og c skal lyde: (§ 3-4 ledd 2 punktum 2 has no bokstav a)
   LOV-2021-04-23-22: Etter § 20-31 skal nytt avsnitt VI A lyde: (not understood)
   LOV-2021-05-07-34: Lov om endringar i lovgjevinga som følgje av innføring av kjønnsnøytral tittel på fylkesmannen (listed as changed, but no change was read)
   LOV-2021-06-18-100: § 20-25 første ledd skal lyde: (ledd 2 became 4, not 3)
@@ -70,7 +67,6 @@ IKKE FULLSTENDIG: 65 endringer er ikke satt inn:
   LOV-2026-06-19-40: § 10-6 første ledd annet punktum skal lyde: (§ 10-6 ledd 1 has no punktum 2)
   LOV-2026-06-19-40: Kapittel 12 avsnitt VI overskriften skal lyde: (a heading of avsnitt)
   LOV-2026-06-19-40: Kapittel 14 avsnitt I overskriften skal lyde: (a heading of avsnitt)
-  LOV-2026-06-19-40: § 14-6 tredje ledd annet punktum bokstav c skal lyde: (§ 14-6 ledd 3 punktum 2 has no bokstav c)
   LOV-2026-06-19-40: § 22-8 annet ledd første punktum skal lyde: (no § 22-8)
   LOV-2026-06-19-40: § 14-6 tredje ledd annet punktum bokstav g og ny bokstav h skal lyde: (2 places, 2 texts)
   LOV-2026-06-19-48: I lov 10. april 2015 nr. 17 om finansforetak og finanskonsern skal § 16-12 annet ledd lyde: (no § 16-12)
@@ -328,16 +324,15 @@ Departementet kan gjøre unntak fra kravet om offentlig tegning av aksjekapitale
 § 3-4. Minstekrav til startkapital
 Banker, kredittforetak og finansieringsforetak skal ha aksjekapital, grunnfondskapital og annen egenkapital (samlet startkapital) som utgjør et beløp i norske kroner som minst svarer til 5 millioner euro.
 E-pengeforetak skal ha samlet startkapital som utgjør et beløp i norske kroner som minst svarer til 350 000 euro. Betalingsforetak skal samlet ha en startkapital som utgjør et beløp i norske kroner som minst svarer til:
-  a) 20 000 euro dersom betalingsforetaket bare yter slik betalingstjeneste som er nevnt i finansavtaleloven § 11 første ledd bokstav d,
+  a) 20 000 euro dersom betalingsforetaket bare yter slik betalingstjeneste som er nevnt i finansavtaleloven § 1-5 første ledd bokstav f,
   b) 50 000 euro dersom betalingsforetaket tilbyr betalingsfullmakttjeneste,
-  c) 125 000 euro når betalingsforetaket yter én eller flere av betalingstjenestene som er nevnt i finansavtaleloven § 11 første ledd bokstav a til c.
+  c) 125 000 euro når betalingsforetaket yter én eller flere av betalingstjenestene som er nevnt i finansavtaleloven § 1-5 første ledd bokstav a til e.
 Forsikringsforetak skal ha en samlet startkapital som utgjør et beløp i norske kroner som minst svarer til:
   a) for livsforsikringsforetak 3,7 millioner euro,
   b) for andre forsikringsforetak 2,5 millioner euro, men 3,7 millioner euro hvis foretaket har overtatt ansvarsforsikringer knyttet til motorvogn, luftfartøy eller skip eller andre ansvarsforsikringer, eller kreditt- eller garantiforsikringer,
   c) for gjenforsikringsforetak 3,6 millioner euro, men 1,2 millioner euro for gjenforsikringsforetak som etter sine vedtekter bare kan overta gjenforsikringer for en bestemt krets av forsikringstakere.
 Pensjonsforetak skal ha en samlet startkapital som minst svarer til 10 ganger folketrygdens grunnbeløp.
 Departementet kan ved forskrift justere minstekravene i samsvar med prisutviklingen og fastsette krav om høyere minstebeløp enn nevnt. For foretak som nevnt i første ledd kan departementet i særlige tilfeller samtykke til lavere samlet startkapital, men ikke mindre enn et beløp som svarer til 1 million euro. Er minstekravene i første til femte ledd ikke oppfylt, kan tillatelse likevel gis dersom den inneholder vilkår om at tillatelsen ikke trer i kraft før kapital lik minstekravet er registrert innbetalt.
-[usikker: LOV-2020-12-18-146]
 
 § 3-5. Krav til ledelsen av foretaket
 Foretaket kan ikke ha styremedlemmer, daglig leder, personer i stillinger som inngår i den faktiske ledelsen av virksomheten eller deler av denne, eller personer med nøkkelfunksjoner som:
@@ -1500,7 +1495,7 @@ Finanstilsynet skal vurdere risikoer som nevnt i § 13-6 knyttet til virksomhete
 Foretak som nevnt i første ledd som ikke oppfyller krav eller bufferkrav i denne loven eller forskrifter fastsatt i medhold av loven, skal straks iverksette nødvendige tiltak for å rette opp dette. Dersom det er, eller det er grunn til å anta at det i nær fremtid vil være, manglende etterlevelse av krav og bufferkrav, kan Finanstilsynet pålegge foretaket:
   a) å endre organiseringen, styringen og kontrollen av virksomheten og de strategier, prosesser, retningslinjer og rutiner som virksomheten drives etter,
   b) å ha mer ren kjernekapital, kjernekapital, og annen ansvarlig kapital enn summen av minstekrav som gjelder for foretaket etter lov og forskrift,
-  c) å endre eller begrense virksomheten,
+  c) å endre eller begrense virksomheten, herunder adgangen til å ta imot innskudd,
   d) å redusere risikoen knyttet til virksomheten, herunder produkter og systemer,
   e) å redusere forskjellen i løpetid mellom foretakets forpliktelser og eiendeler,
   f) å begrense omfanget av prestasjonsbetinget godtgjørelse,

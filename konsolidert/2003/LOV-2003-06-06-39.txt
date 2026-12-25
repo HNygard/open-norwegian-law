@@ -8,11 +8,13 @@ Endringslover: LOV-2003-09-05-92, LOV-2004-06-25-53, LOV-2005-06-03-33, LOV-2005
 
 Lov om burettslag (burettslagslova).
 
-IKKE FULLSTENDIG: 6 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
+  LOV-2005-06-17-94: I § 14-12 nr. 3 og nr. 8 skal begrepet «borettsregisteret» erstattes med «grunnboken». (§ 14-12 has 3 lists)
+  LOV-2005-06-17-94: I § 14-12 nr. 3 og nr. 8 skal begrepet «borettsregisteret» erstattes med «grunnboken». (§ 14-12 has 3 lists)
   LOV-2005-06-17-94: Kapittel 14 nytt avsnitt V skal lyde: (there is a § 14-13 already)
-  LOV-2005-06-17-94: I følgende bestemmelser skal begrepene «burettsregister» og «burettsregisteret» erstattes med «grunnbok» og «grunnboka»: (not understood)
-  LOV-2005-06-17-94: I § 14-12 nr. 3 og nr. 8 skal begrepet «borettsregisteret» erstattes med «grunnboken». (not understood)
+  LOV-2005-06-17-94: I følgende bestemmelser skal begrepene «burettsregister» og «burettsregisteret» erstattes med «grunnbok» og «grunnboka»: §§ 6-2 første ledd, 6-3 første ledd, 6-6 tredje ledd, 6-12 første ledd, 6-13 første ledd, 6-13 tredje ledd, 13-5 åttende ledd og niende ledd første punktum, 14-5 andre ledd, 14-6 andre ledd, 14-9 overskriften og 14-9 tredje ledd (not understood)
   LOV-2005-06-17-94: § 14-1 første og andre ledd skal lyde: (2 places, 1 texts)
+  LOV-2005-12-21-130: § 6-6 fjerde ledd annet punktum skal lyde: (an earlier change of § 6-6 was left out)
   LOV-2020-06-19-90: Midlertidig lov om forlenget frist og unntak fra krav til fysisk generalforsamling og årsmøte mv. i boligbyggelag, borettslag og eierseksjonssameier for å avhjelpe konsekvenser av utbrudd av covid-19 (listed as changed, but no change was read)
   LOV-2020-12-04-137: Kapittel 14 del IV og V blir oppheva. (not understood)
 
@@ -469,11 +471,13 @@ Kongen gir nærare forskrifter om registreringa, og kan i den samanhengen gi fø
 § 6-2. Rettsregistrering
 Rettserverv som knyter seg til ein andel i eit burettslag, kan registrerast i burettsregisteret. Andre opplysningar kan registrerast dersom det er fastsett i lov.
 Stemninga eller eit utdrag av stemninga i eit søksmål som gjeld rett som nemnd i første ledd, kan registrerast dersom retten fastset det i orskurd.
+[usikker: LOV-2005-06-17-94]
 
 § 6-3. Vilkår for registrering
 Rettserverv som byggjer på frivillig disposisjon, kan berre registrerast dersom disposisjonen er gjord av eller med samtykke frå den som ut frå burettsregisteret har rett til å disponere.
 Rettservervet som treng samtykke frå ektemake eller løyve frå tingretten etter ekteskapsloven, kan berre registrerast når samtykke eller endeleg løyve ligg føre.
 Kongen kan fastsetje nærare vilkår for registrering, medrekna vilkår om bruk av godkjende blankettar og om stadfesting av underskrift.
+[usikker: LOV-2005-06-17-94]
 
 § 6-4. Registreringstidspunktet
 Eit rettserverv skal registrerast når krav om registrering kjem inn. Departementet fastset i forskrift eit klokkeslett for når eit rettserverv som ikkje er sendt inn elektronisk, skal reknast som registrert etter lova her.
@@ -490,7 +494,8 @@ Eit eldre rettserverv går utan omsyn til reglane i § 6-5 framom eit yngre ders
   2) det yngre ervervet er skjedd ved arv.
 For lovfastsette rettar har ikkje registrering noko å seie om ikkje anna er fastsett i lov.
 For rettar som følgjer av lagsforholdet, og som går fram av vedtektsføresegn som er registrert i Føretaksregisteret, har ikkje registrering i burettsregisteret noko å seie. Den regelen gjeld ikkje for andre panterettar enn panteretten etter burettslagslova § 5-20 første ledd.
-Ved avhending eller annan overgang av eigedomsrett skal rett som blir utleidd frå den tidlegare eigaren, og som blir registrert seinast same dag som overgangen av eigedomsretten, gå framom rett som er utleidd frå den nye eigaren. Om prioritet for panterett som sikrar lån for erverv ved tvangssal, gjeld tvangsfullbyrdelsesloven § 11-33 andre ledd andre punktum og § 11-51 fjerde ledd tredje punktum.
+Ved avhending eller annan overgang av eigedomsrett skal rett som blir utleidd frå den tidlegare eigaren, og som blir registrert seinast same dag som overgangen av eigedomsretten, gå framom rett som er utleidd frå den nye eigaren. Om prioritet for panterett som sikrar lån for erverv ved tvangssal, gjeld tvangsfullfullbyrdelsesloven § 11-33 andre ledd andre punktum og § 11-51 fjerde ledd tredje punktum.
+[usikker: LOV-2005-06-17-94, LOV-2005-12-21-130]
 
 § 6-7. Særreglar for panterett
 For panterett som ikkje er tinglyst elektronisk, gjeld ikkje føresegnene i § 6-5 for avhending av panteretten til eige eller pant eller for utlegg i panterett.
@@ -519,12 +524,14 @@ Ved dom kan det avgjerast at eit seinare registrert erverv som byggjer på avtal
   1) at ervervaren av den seinare registrerte retten var i god tru da retten blei registrert,
   2) at ervervaren utan eiga skyld ville lide tap ved å lite på registeret om retten skulle stå tilbake for den som var ført feil inn, og
   3) at tapet for ervervaren av den seinare registrerte retten ville vere vesentleg større enn for den andre parten om den retten måtte vike, eller at det ville føre til vesentleg skipling av seinare registrerte rettsforhold om retten som var ført feil inn, skulle gå framom.
+[usikker: LOV-2005-06-17-94]
 
 § 6-13. Manglar ved medkontrahentens heimel o.a.
 Mot eit rettserverv som byggjer på avtale med den som ut frå burettsregisteret hadde rett til å disponere, kan det ikkje gjerast gjeldande at den registrerte rettshavaren likevel mangla rett til å disponere. Vilkåret er at rettservervet er registrert, og ervervaren var i god tru ved registreringa. Konflikten mellom fleire som har utleidd sin rett frå den registrerte rettshavaren, blir regulert av §§ 6-5 til 6-11.
 Det som er sagt i første ledd, gjeld ikkje der nokon er registrert som rettshavar på grunnlag av eit dokument som er ugyldig på grunn av falsk, forfalsking, tvang som nemnd i avtaleloven § 28, eller fordi utferdaren var mindreårig.
 Første og andre leddet gjeld tilsvarande der nokon i god tru har betalt leige eller retta ei oppseiing eller liknande til den som ut frå burettsregisteret er rette mottakar.
 Paragrafen her endrar ikkje det som følgjer av ekteskapsloven § 32, jf. § 35.
+[usikker: LOV-2005-06-17-94]
 
 § 6-14. Forelding av rettsvern
 Dersom ein registrert rett skal hefte på andelen i eit klart fastsett tidsrom eller fram til eit klart fastsett tidspunkt, fell verknaden av registreringa bort fem år etter det. At hovudstol og avdrag går fram for ein registrert panterett, er ikkje nok til at dette leddet kan brukast.
@@ -905,6 +912,7 @@ Når omdanninga er vedteken, og styret har innhenta fullmakter og pantebrev som 
 Selskapskreditorar og medkontrahentar kan ikkje motsetje seg omdanninga dersom eigenkapitalen etter omdanninga er minst like høg som aksjekapitalen.
 Andelane skal snarast råd registrerast i burettsregisteret. Pant i aksjar skal registrerast som pant i den tilsvarande andelen.
 Snarast råd etter registreringa i burettsregisteret skal styret slette tinglyste leigerettar og pantebrev som nemnde i fjerde ledd, og seinast samtidig tinglyse ein panterett som nemnd i § 2-11 første ledd på beste ledige prioritet. Styret skal be om at namneendring blir notert i grunnboka på grunnlag av firmaattest.
+[usikker: LOV-2005-06-17-94]
 
 Kapittel 14 Ikraftsetjing. Overgangsreglar
 

@@ -8,11 +8,9 @@ Endringslover: LOV-2005-06-10-46, LOV-2007-06-29-65, LOV-2009-06-19-74, LOV-2011
 
 Lov om bokføring (bokføringsloven).
 
-IKKE FULLSTENDIG: 6 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 4 endringer er ikke satt inn:
   LOV-2005-06-10-46: I lov 19. november 2004 nr. 73 om bokføring (bokføringsloven) skal § 18 nr. 2 tredje ledd lyde: (§ 18 has 0 lists)
   LOV-2009-06-19-74: 243. I lov 19. november 2004 nr. 73 om bokføring (bokføringsloven) skal § 15 lyde: (1 places, no text)
-  LOV-2012-06-22-35: I § 5 første ledd første punktum skal innledningen lyde: (no list to introduce)
-  LOV-2012-06-22-35: I § 5 annet ledd første punktum skal innledningen lyde: (no list to introduce)
   LOV-2014-06-20-23: Lov om endringer i folketrygdloven og i skattelovgivningen mv. (tilpasning til a-ordningen) (listed as changed, but no change was read)
   LOV-2016-12-20-120: Lov om endringer i lov 27. mai 2016 nr. 14 om skatteforvaltning (skatteforvaltningsloven) (listed as changed, but no change was read)
 
@@ -54,7 +52,7 @@ Bokføring, spesifikasjon, dokumentasjon og oppbevaring av regnskapsopplysninger
   10) God bokføringsskikk: Bokføring, spesifikasjon, dokumentasjon og oppbevaring av regnskapsopplysninger skal skje i samsvar med god bokføringsskikk.
 
 § 5. Spesifikasjoner av pliktig regnskapsrapportering
-For hver periode med pliktig regnskapsrapportering, og ikke sjeldnere enn hver fjerde måned, skal det utarbeides:
+For hver periode med pliktig regnskapsrapportering, og ikke sjeldnere enn hver fjerde måned, skal den bokføringspliktige være i stand til å kunne utarbeide:
   1) bokføringsspesifikasjon,
   2) kontospesifikasjon,
   3) kundespesifikasjon,
@@ -62,13 +60,12 @@ For hver periode med pliktig regnskapsrapportering, og ikke sjeldnere enn hver f
   5) spesifikasjon av uttak til eiere, deltakere og egen virksomhet,
   6) spesifikasjon av salg til eiere og deltakere,
   7) spesifikasjon av salg og andre ytelser til ledende ansatte.
-For hver periode med pliktig regnskapsrapportering skal det i tillegg utarbeides:
+For hver periode med pliktig regnskapsrapportering skal den bokføringspliktige i tillegg være i stand til å kunne utarbeide:
   1) spesifikasjon av merverdiavgift,
   2) spesifikasjon av lønnsoppgavepliktige ytelser,
   3) spesifikasjon av elimineringer og andre posteringer ved utarbeidelse av konsernregnskap.
 Departementet gir i forskrift nærmere regler om innholdet i spesifikasjoner som nevnt i første og annet ledd.
 Regnskapssystemet skal kunne gjengi spesifikasjoner av pliktig regnskapsrapportering som nevnt i første og annet ledd på papir. Departementet kan i forskrift fastsette krav til annen gjengivelse.
-[usikker: LOV-2012-06-22-35]
 
 § 6. Sporbarhet
 Bokførte opplysninger skal lett kunne følges fra dokumentasjonen via spesifikasjoner frem til pliktig regnskapsrapportering. Det skal likeledes på en lett kontrollerbar måte være mulig med utgangspunkt i pliktig regnskapsrapportering å kunne finne tilbake til dokumentasjonen for de enkelte bokførte opplysningene.

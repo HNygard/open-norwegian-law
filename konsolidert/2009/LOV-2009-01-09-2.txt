@@ -8,16 +8,13 @@ Endringslover: LOV-2009-06-19-43, LOV-2010-09-03-53, LOV-2012-05-25-27, LOV-2013
 
 Lov om kontroll med markedsføring og avtalevilkår mv. (markedsføringsloven)
 
-IKKE FULLSTENDIG: 11 endringer er ikke satt inn:
+IKKE FULLSTENDIG: 8 endringer er ikke satt inn:
   LOV-2013-05-31-25: § 48 a skal lyde: (no § 48a)
   LOV-2013-05-31-25: § 412 ny nr. 270 skal lyde: (1 places, no text)
   LOV-2014-05-09-16: Lov om retting av feil i lovverket m.m. (listed as changed, but no change was read)
-  LOV-2020-03-27-15: § 48 b første ledd første punktum innledningen skal lyde: (no list to introduce)
   LOV-2020-05-20-42: § 41 første ledd skal lyde: (§ 41 has no ledd 3)
   LOV-2020-05-20-42: § 41 tredje ledd skal lyde: (§ 41 has no ledd 3)
   LOV-2020-05-20-42: § 39 første ledd skal lyde: (1 places, 2 texts)
-  LOV-2023-06-16-38: § 10 tredje ledd annet punktum bokstav b og ny bokstav c skal lyde: (§ 10 ledd 3 punktum 2 has no bokstav b)
-  LOV-2023-06-16-38: § 10 tredje ledd annet punktum bokstav b og ny bokstav c skal lyde: (§ 10 ledd 3 punktum 2 has no bokstav b)
   LOV-2025-04-25-12: § 41 femte ledd oppheves. § 41 nåværende sjette ledd blir femte ledd. (an earlier change of § 41 was left out)
   LOV-2025-04-25-12: § 41 femte ledd oppheves. § 41 nåværende sjette ledd blir femte ledd. (an earlier change of § 41 was left out)
 
@@ -126,8 +123,8 @@ Den som i næringsvirksomhet selger varer, tjenester eller andre ytelser til for
 Departementet kan ved forskrift gi nærmere regler om gjennomføringen av plikten etter første ledd.
 For å lette kundenes bedømmelse av priser og kvalitet på varer og tjenester kan departementet ved forskrift påby næringsdrivende å iverksette tiltak utover det som følger av påbudet i første ledd. Slik forskrift om informasjonstiltak kan blant annet
   a) påby merking, oppslag eller annen underretning om pris, forretningsvilkår, kvalitet og andre egenskaper,
-  b) gi påbud om sortering og bestemmelser om mål og vekt og opplysning om pris pr. enhet (jamførpris) for varer som frambys for salg.
-[usikker: LOV-2023-06-16-38]
+  b) gi påbud om sortering og bestemmelser om mål og vekt og opplysning om pris pr. enhet (jamførpris) for varer som frambys for salg,
+  c) gi påbud om å opplyse om førpris der prisen på varer markedsføres som nedsatt.
 
 § 10 a. Informasjon om klageorgan mv.
 Næringsdrivende skal på en klar og forståelig måte gi informasjon til forbrukere om klageorgan som kan behandle en sak mellom partene, og som er innmeldt i henhold til godkjenningsloven § 25. Informasjonen skal vise til klageorganenes hjemmesider på Internett. Informasjonen skal som et minimum gis i de generelle avtalevilkårene, hvor slike foreligger, og på den næringsdrivendes hjemmeside på Internett, hvor slik finnes. Informasjonen skal være lett tilgjengelig på hjemmesiden.
@@ -375,14 +372,13 @@ Bestemmelsene om sanksjoner mot varemerkeinngrep i varemerkeloven kapittel 8, bo
 [usikker: LOV-2013-05-31-25]
 
 § 48 b. Vederlag og erstatning ved overtredelse av visse bestemmelser i kapittel 6
-For forsettlig eller uaktsom overtredelse av §§ 28, 29 og 30 skal overtrederen betale til den forurettede:
+For forsettlig eller uaktsom overtredelse av § 30 skal overtrederen betale til den forurettede:
   a) vederlag svarende til en rimelig lisensavgift for utnyttelsen, samt erstatning for skade som følge av overtredelsen som ikke ville oppstått ved lisensiering,
   b) erstatning for skade som følge av overtredelsen, eller
   c) vederlag svarende til vinningen som er oppnådd ved overtredelsen.
 Vederlag og erstatning fastsettes etter det av grunnlagene i bokstav a til c som er gunstigst for den forurettede.
 Første ledd gjelder tilsvarende ved medvirkning.
 Første og annet ledd gjelder tilsvarende ved overtredelse av §§ 25 og 26 som består i etterligning av annens produkt, kjennetegn, reklamemidler eller andre frembringelser.
-[usikker: LOV-2020-03-27-15]
 
 § 48 c. Avhjelpende tiltak for forbrukere
 Har en næringsdrivende handlet i strid med bestemmelsene i kapittel 1 til 5 eller bestemmelser gitt i medhold av § 35, og en forbruker lider skade som følge av overtredelsen, kan forbrukeren ha krav på blant annet erstatning, prisavslag og heving etter kontraktsrettslige, avtalerettslige og erstatningsrettslige regler.

@@ -173,6 +173,7 @@ public class AnnouncementReader {
         List<Block> blocks = page.blocks(AnnouncementReader::changesLaw);
         for (int i = 0; i < blocks.size(); i++) {
             int end = reader.inlineChapter(blocks, i);
+            end = end == i ? reader.wordsInFollowingPlaces(blocks, i) : end;
             if (end == i) reader.readBlock(blocks.get(i), nextIsQuotedProvision(blocks, i));
             i = end;
         }
@@ -342,6 +343,49 @@ public class AnnouncementReader {
             }
         }
         return at;
+    }
+
+    private static final Pattern FOLLOWING_PLACES = pattern("^(?:(?:I|På)\\s+)?(?:følgende|følgjande)\\s+(?:bestemmelser?|paragraf[ae]r|føresegne?r|steder|stader)"
+            + "\\s+(?<words>[^§:]*[«\"][^§:]*)(?::\\s*(?<places>§.*)?)?$");
+    private static final Pattern MORE_THAN_A_PLACE = pattern("[«\":]|\\b(?:skal|blir|vert|oppheves|lyde|lyda)\\b");
+    private static final Pattern PLACE_COUNT = pattern("\\s*\\(\\w+\\s+(?:steder|stader)\\)");
+
+    /** "I følgende bestemmelser endres «x» til «y»:" and the places, each with its own §. Gives the last block it read. */
+    private int wordsInFollowingPlaces(List<Block> blocks, int at) {
+        Matcher line = blocks.get(at).type == Block.Type.TEXT ? FOLLOWING_PLACES.matcher(oneLine(blocks.get(at).text())) : null;
+        if (line == null || !line.matches()) {
+            return at;
+        }
+        List<String> places = new ArrayList<>();
+        int last = at;
+        if (line.group("places") != null) {
+            places.add(line.group("places"));
+        } else {
+            while (last + 1 < blocks.size() && isListOfPlaces(blocks.get(last + 1))) {
+                linesOf(blocks.get(++last)).forEach(places::add);
+            }
+        }
+        if (places.isEmpty()) {
+            return at;
+        }
+        String head = line.group().substring(0, line.end("words"));
+        for (String place : String.join(" ", places).split("(?=(?<!§)§)")) {
+            String bare = PLACE_COUNT.matcher(place).replaceAll("").replaceAll("(?:[\\s,.;]|(?<=\\s)(?:og|samt)(?=\\s*$))+$", "");
+            List<Operation> operations = bare.isEmpty() ? Collections.emptyList() : operations("I " + bare + " " + line.group("words"), Collections.emptyList());
+            start(head + ": " + bare, operations, false, operations.isEmpty() ? "not understood" : null);
+        }
+        close();
+        return last;
+    }
+
+    private static List<String> linesOf(Block block) {
+        return block.text().isEmpty() ? block.items().stream().map(i -> oneLine(i.text)).collect(Collectors.toList())
+                : Collections.singletonList(oneLine(block.text()));
+    }
+
+    private static boolean isListOfPlaces(Block block) {
+        return block.type == Block.Type.TEXT && !linesOf(block).isEmpty()
+                && linesOf(block).stream().allMatch(l -> l.startsWith("§") && !MORE_THAN_A_PLACE.matcher(l).find());
     }
 
     /** After "II. Fond" in a quoted chapter. After "II" in the act comes a line that says what is changed. */

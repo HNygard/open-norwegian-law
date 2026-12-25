@@ -11,6 +11,7 @@ import no.law.text.StructuredLaw;
 import no.law.text.Unit;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.HashMap;
@@ -91,7 +92,9 @@ final class LawEditor {
 
     private void apply(List<Amendment> all) {
         List<Amendment> amendments = only(all, a -> !dependsOnLeftOutChange(a));
-        each(only(amendments, a -> is(a, Action.REPLACE_WORDS)), this::replaceWords);
+        only(amendments, a -> is(a, Action.REPLACE_WORDS)).stream()
+                .collect(Collectors.groupingBy(a -> Arrays.asList(a.instruction, a.operation.place), LinkedHashMap::new, Collectors.toList()))
+                .values().forEach(group -> attempt(group, () -> replaceWords(group)));
         List<Amendment> others = only(amendments, a -> !is(a, Action.REPLACE_WORDS));
         List<Amendment> repealsFirst = only(others, a -> is(a, Action.REPEAL) && kind(a) == Kind.KAPITTEL && !losesProvisionsBefore(a, others));
         each(repealsFirst, this::repealChapter);
@@ -192,7 +195,7 @@ final class LawEditor {
         for (int i = 2; i < steps.size(); i++) {
             Unit unit = siblings.get(steps.get(i - 1).value);
             where.append(' ').append(steps.get(i - 1));
-            siblings = inUnit(unit, steps.get(i).kind, where.toString());
+            siblings = inUnit(unit, steps.get(i).kind, where.toString()).inside(siblings);
         }
         return siblings;
     }
@@ -234,10 +237,29 @@ final class LawEditor {
 
     // ---- Words, headings, and what is inside a §
 
-    private void replaceWords(Amendment amendment) {
+    /** The words of one line in one place. One of them is enough. */
+    private void replaceWords(List<Amendment> amendments) {
+        long found = amendments.stream().filter(this::replaceWords).count();
+        if (found == 0) {
+            throw new CannotApply(amendments.stream().map(a -> "«" + a.operation.oldWords + "»").collect(Collectors.joining(", ")) + " is not there");
+        }
+    }
+
+    private static String replaced(String text, String oldWords, String newWords) {
+        return Pattern.compile("(?<!\\w)" + Pattern.quote(oldWords) + "(?!\\w)", Pattern.UNICODE_CHARACTER_CLASS)
+                .matcher(text).replaceAll(Matcher.quoteReplacement(newWords));
+    }
+
+    private static String capital(String words) {
+        return words.substring(0, 1).toUpperCase() + words.substring(1);
+    }
+
+    private boolean replaceWords(Amendment amendment) {
         Operation operation = amendment.operation;
-        Pattern words = Pattern.compile("(?<!\\w)" + Pattern.quote(operation.oldWords) + "(?!\\w)", Pattern.UNICODE_CHARACTER_CLASS);
-        UnaryOperator<String> replace = text -> words.matcher(text).replaceAll(Matcher.quoteReplacement(operation.newWords));
+        String first = capital(operation.oldWords);
+        UnaryOperator<String> asWritten = text -> replaced(text, operation.oldWords, operation.newWords);
+        UnaryOperator<String> replace = first.equals(operation.oldWords) ? asWritten
+                : text -> replaced(asWritten.apply(text), first, capital(operation.newWords));
         boolean changed = false;
         if (kind(amendment) == Kind.PARAGRAF) {
             Provision provision = provision(value(amendment));
@@ -252,11 +274,9 @@ final class LawEditor {
         } else if (kind(amendment).isWithoutValue()) {
             changed = replaceWordsInHeading(operation.place, replace);
         } else {
-            changed = siblings(operation.place).get(value(amendment)).changeTexts(replace);
+            changed = siblings(operation.place).changeTexts(value(amendment), replace);
         }
-        if (!changed) {
-            throw new CannotApply("«" + operation.oldWords + "» is not there");
-        }
+        return changed;
     }
 
     private boolean replaceWordsInHeading(List<Place> place, UnaryOperator<String> replace) {
@@ -283,11 +303,15 @@ final class LawEditor {
         List<Place> of = parent(amendment.operation.place);
         Place outer = last(of);
         if (kind(amendment) == Kind.INNLEDNING) {
-            Unit unit = outer.kind == Kind.PARAGRAF ? onlyList(provision(outer.value), outer.toString()) : siblings(of).get(outer.value);
+            Siblings around = outer.kind == Kind.PARAGRAF ? null : siblings(of);
+            Unit unit = around == null ? onlyList(provision(outer.value), outer.toString()) : around.get(outer.value);
             if (unit.items.isEmpty()) {
                 throw new CannotApply("no list to introduce");
             }
             unit.text = text;
+            if (around != null) {
+                around.storeBack();
+            }
         } else if (outer.kind == Kind.PARAGRAF) {
             provision(outer.value).title = text;
         } else if (outer.kind == Kind.KAPITTEL) {

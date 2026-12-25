@@ -135,7 +135,6 @@ IKKE FULLSTENDIG: 156 endringer er ikke satt inn:
   LOV-2023-06-02-17: Lov om endringer i lov om midlertidige endringer i lovverket som følge av ankomst av fordrevne fra Ukraina (videreføring mv.) (listed as changed, but no change was read)
   LOV-2023-06-16-73: § 6-4 tredje ledd skal lyde: (a move in § 6-4 was not understood)
   LOV-2023-06-16-73: Nåværende tredje ledd andre punktum blir nytt fjerde ledd og skal lyde: (not understood)
-  LOV-2024-06-21-52: I følgende bestemmelser skal «gjennom elektroniske medier» endres til «på internett»: (not understood)
   LOV-2025-05-27-21: Lov om bevaring og bærekraftig bruk av marint naturmangfold i områder utenfor nasjonal jurisdiksjon (listed as changed, but no change was read)
   LOV-2025-06-20-93: § 6-4 tredje ledd andre punktum skal lyde: (an earlier change of § 6-4 was left out)
   LOV-2025-06-20-93: § 11-8 første ledd andre punktum skal lyde: (an earlier change of § 11-8 was left out)
@@ -159,9 +158,10 @@ IKKE FULLSTENDIG: 156 endringer er ikke satt inn:
   LOV-2025-06-20-93: § 21-4 sjuende ledd skal lyde: (no § 21-4)
   LOV-2025-06-20-93: § 26-1 første punktum skal lyde: (no § 26-1)
   LOV-2025-06-20-93: § 33-1 skal lyde: (no § 33-1)
-  LOV-2025-06-20-93: I følgende bestemmelser skal «grav- og urnelunder» endres til «gravplasser»: (not understood)
-  LOV-2026-06-19-53: § 11-7 andre ledd nr. 5 ny bokstav c skal lyde: (§ 11-7 has text between its ledd)
-  LOV-2026-06-19-53: § 12-5 andre ledd nr. 5 skal lyde: (§ 12-5 has text between its ledd)
+  LOV-2025-06-20-93: I følgende bestemmelser skal «grav- og urnelunder» endres til «gravplasser»: § 11-7 andre ledd nr. 1 (§ 11-7 has text between its ledd)
+  LOV-2025-06-20-93: I følgende bestemmelser skal «grav- og urnelunder» endres til «gravplasser»: § 12-5 andre ledd nr. 1 (§ 12-5 has text between its ledd)
+  LOV-2026-06-19-53: § 11-7 andre ledd nr. 5 ny bokstav c skal lyde: (an earlier change of § 11-7 was left out)
+  LOV-2026-06-19-53: § 12-5 andre ledd nr. 5 skal lyde: (an earlier change of § 12-5 was left out)
   LOV-2026-06-19-53: § 12-7 nr. 14 og ny nr. 15 skal lyde: (there is a nr 15 already)
   LOV-2026-06-19-53: § 12-7 nr. 14 og ny nr. 15 skal lyde: (there is a nr 15 already)
   LOV-2026-06-19-53: § 16-2 nytt syvende ledd skal lyde: (no § 16-2)
@@ -444,7 +444,7 @@ Regional planmyndighet kan fastsette regional planbestemmelse knyttet til retnin
 Forslag om regional planbestemmelse skal utarbeides og behandles i samsvar med reglene i §§ 8-3 og 8-4, og kan fremmes i forbindelse med utarbeiding av en regional plan.
 Regional planmyndighet kan, etter samråd med fylkesmannen og berørte kommuner, forlenge forbudet med fem år av gangen.
 Samtykke til å iverksette tiltak som omfattes av regional planbestemmelse kan gis av regional planmyndighet etter samråd med fylkesmannen og berørte kommuner.
-Regional planbestemmelse skal kunngjøres i Norsk Lovtidend og gjøres tilgjengelig gjennom elektroniske medier. Et eksemplar av planbestemmelsen skal sendes til departementet, fylkesmannen og berørte kommuner og statlige myndigheter.
+Regional planbestemmelse skal kunngjøres i Norsk Lovtidend og gjøres tilgjengelig på internett. Et eksemplar av planbestemmelsen skal sendes til departementet, fylkesmannen og berørte kommuner og statlige myndigheter.
 
 Kapittel 9 Interkommunalt plansamarbeid
 
@@ -551,7 +551,7 @@ Underformål:
      Underformål:
 ferdsel, farleder, fiske, akvakultur, drikkevann, natur- og friluftsområder hver for seg eller i kombinasjon.
 I områder hvor arealplanen bare angir hovedformål for arealbruk, skal det i nødvendig utstrekning gis bestemmelser som klargjør vilkårene for bruk og vern av arealene, jf. §§ 11-9 til 11-11.
-[usikker: LOV-2026-06-19-53]
+[usikker: LOV-2025-06-20-93, LOV-2026-06-19-53]
 
 § 11-8. Hensynssoner
 Kommuneplanens arealdel skal i nødvendig utstrekning vise hensyn og restriksjoner som har betydning for bruken av areal. Hensyn og forhold som inngår i andre ledd bokstav a til f, skal markeres i arealdelen som hensynssoner med tilhørende retningslinjer og bestemmelser. Det kan angis flere soner for samme areal.
@@ -612,19 +612,19 @@ Til arealformålene nr. 5 og 6 i § 11-7 kan det i nødvendig utstrekning gis be
 
 § 11-12. Oppstart av arbeid med kommuneplan
 Kommuneplanen kan utarbeides samlet eller for samfunnsdel og kommuneplanens arealdel hver for seg, jf. §§ 11-2 og 11-5.
-Når planarbeid, herunder revisjon av plan, igangsettes, skal berørte offentlige organer og andre interesserte varsles om formål og viktige problemstillinger for planarbeidet. Det skal alltid kunngjøres en melding om dette i minst én avis som er alminnelig lest på stedet, og gjennom elektroniske medier.
+Når planarbeid, herunder revisjon av plan, igangsettes, skal berørte offentlige organer og andre interesserte varsles om formål og viktige problemstillinger for planarbeidet. Det skal alltid kunngjøres en melding om dette i minst én avis som er alminnelig lest på stedet, og på internett.
 
 § 11-13. Utarbeiding av planprogram
 For kommuneplan skal det utarbeides planprogram etter reglene i § 4-1. Forslag til planprogram skal sendes på høring og legges ut til offentlig ettersyn normalt samtidig med varsel om oppstart og kunngjøring av planarbeidet, og gjøres tilgjengelig på internett. Fristen for å gi uttalelse skal være minst seks uker.
 Planprogrammet fastsettes av kommunestyret. Kommunestyret kan delegere myndigheten i samsvar med kommunelovens regler. Kommuneplaner med retningslinjer eller rammer for framtidig utbygging skal inneholde en særskilt vurdering og beskrivelse av planens virkninger for miljø og samfunn, jf. § 4-2 andre ledd.
 
 § 11-14. Høring av planforslag
-Forslag til kommuneplanens samfunnsdel og kommuneplanens arealdel sendes på høring og legges ut til offentlig ettersyn, kunngjøres i minst én avis som er alminnelig lest på stedet og gjøres tilgjengelig gjennom elektroniske medier. Fristen for å gi uttalelse og eventuelt å fremme innsigelse til kommuneplanens arealdel skal være minst seks uker.
+Forslag til kommuneplanens samfunnsdel og kommuneplanens arealdel sendes på høring og legges ut til offentlig ettersyn, kunngjøres i minst én avis som er alminnelig lest på stedet og gjøres tilgjengelig på internett. Fristen for å gi uttalelse og eventuelt å fremme innsigelse til kommuneplanens arealdel skal være minst seks uker.
 Av saksframlegget skal det framgå hvordan virkningene av planen og innkomne uttalelser til planforslaget har vært vurdert, og hvilken betydning disse er tillagt ved vedtaket, jf. § 11-8 a femte ledd. Det skal også framgå hvordan planen ivaretar nasjonale og regionale hensyn.
 
 § 11-15. Vedtak av kommuneplan
 Kommunestyret selv vedtar kommuneplanen. Dersom kommunestyret vil treffe vedtak om kommuneplanens arealdel som medfører en bruk av arealer som ikke har vært gjenstand for høring under planbehandlingen, må de deler av planen som ønskes endret, tas opp til ny behandling.
-Planen skal kunngjøres og gjøres tilgjengelig gjennom elektroniske medier. Et eksemplar av planen skal sendes til departementet, fylkesmannen, regional planmyndighet og berørte statlige myndigheter.
+Planen skal kunngjøres og gjøres tilgjengelig på internett. Et eksemplar av planen skal sendes til departementet, fylkesmannen, regional planmyndighet og berørte statlige myndigheter.
 Kommunestyrets vedtak om kommuneplan kan ikke påklages.
 
 § 11-16. Innsigelse og vedtak av departementet
@@ -682,7 +682,7 @@ herunder områder for jordbruk, skogbruk, reindrift, naturvern, jordvern, særli
   6) bruk og vern av sjø og vassdrag, med tilhørende strandsone,
 herunder områder for ferdsel, farleder, fiske, akvakultur, drikkevann, natur- og friluftsområder.
 Kongen fastsetter ytterligere underdeling i forskrift.
-[usikker: LOV-2026-06-19-53]
+[usikker: LOV-2025-06-20-93, LOV-2026-06-19-53]
 
 § 12-6. Hensynssoner i reguleringsplan
 De hensynene og restriksjonene som er fastsatt gjennom hensynssoner til kommuneplanens arealdel, jf. §§ 11-8, 11-8 a og 11-10, skal legges til grunn for utarbeiding av reguleringsplan. Hensynssoner kan videreføres i reguleringsplan eller innarbeides i arealformål og bestemmelser som ivaretar formålet med hensynssonen. Hensynssoner etter § 12 A-1 i kommuneplanens arealdel skal alltid videreføres i reguleringsplan.
@@ -710,7 +710,7 @@ I reguleringsplan kan det i nødvendig utstrekning gis bestemmelser til arealfor
 § 12-8. Oppstart av reguleringsplanarbeid
 Når planarbeidet igangsettes, skal berørte offentlige organer og andre interesserte varsles. Når forslagsstilleren er en annen enn planmyndigheten selv, skal planspørsmålet først legges fram for planmyndigheten i møte. Kommunen kan gi råd om hvordan planen bør utarbeides, og kan bistå i planarbeidet. Det skal skrives referat fra møtet. Dersom det er uenighet på vesentlige punkter i oppstartsmøtet om det videre planarbeidet, kan forslagsstilleren kreve spørsmålet forelagt kommunestyret til vurdering.
 Finner kommunen at et privat planinitiativ ikke bør føre frem, kan kommunen beslutte at initiativet skal stoppes. Slik beslutning må tas så tidlig som mulig i oppstartsfasen, og hvis ikke annet er avtalt, senest like etter at oppstartsmøte er avholdt. Beslutningen kan ikke påklages, men forslagsstilleren kan kreve å få den forelagt for kommunestyret til endelig avgjørelse. Forslagsstilleren kan ikke foreta varsling og kunngjøring etter tredje ledd før kommunen har tatt stilling til spørsmålet, og forslagsstilleren har mottatt skriftlig underretning.
-Forslagsstilleren skal alltid kunngjøre en melding om oppstart av planarbeidet i minst én avis som er alminnelig lest på stedet, og gjennom elektroniske medier. Registrerte grunneiere og festere i planområdet, og så vidt mulig andre rettighetshavere i planområdet samt naboer til planområdet, skal når de blir direkte berørt, på hensiktsmessig måte underrettes om at planarbeidet tas opp.
+Forslagsstilleren skal alltid kunngjøre en melding om oppstart av planarbeidet i minst én avis som er alminnelig lest på stedet, og på internett. Registrerte grunneiere og festere i planområdet, og så vidt mulig andre rettighetshavere i planområdet samt naboer til planområdet, skal når de blir direkte berørt, på hensiktsmessig måte underrettes om at planarbeidet tas opp.
 Ved varsel om oppstart og kunngjøring skal avgrensningen av planområdet angis.
 
 § 12-9. Behandling av planprogram for planer med vesentlige virkninger
@@ -719,7 +719,7 @@ Forslag til planprogram skal sendes på høring og legges ut til offentlig etter
 Kommunen avgjør om planprogram skal fastsettes. Planprogrammet fastsettes ordinært av kommunestyret. Kommunestyret kan delegere myndigheten til å fastsette planprogram i samsvar med kommunelovens regler. Beslutning om ikke å fastsette planprogram kan ikke påklages, men forslagsstilleren kan kreve å få den forelagt for kommunestyret til endelig avgjørelse.
 
 § 12-10. Behandling av reguleringsplanforslag
-Forslag til reguleringsplan sendes på høring og legges ut til offentlig ettersyn. Planforslaget gjøres tilgjengelig gjennom elektroniske medier. Frist for å gi uttalelse og eventuelt fremme innsigelse skal være minst seks uker. Dersom reguleringsplan er underlagt krav om konsekvensutredning etter § 4-2, skal konsekvensutredningen følge planforslaget.
+Forslag til reguleringsplan sendes på høring og legges ut til offentlig ettersyn. Planforslaget gjøres tilgjengelig på internett. Frist for å gi uttalelse og eventuelt fremme innsigelse skal være minst seks uker. Dersom reguleringsplan er underlagt krav om konsekvensutredning etter § 4-2, skal konsekvensutredningen følge planforslaget.
 Registrerte grunneiere og festere og så vidt mulig andre rettighetshavere i planområdet samt naboer, skal når de blir direkte berørt, på hensiktsmessig måte underrettes om forslag til reguleringsplan med opplysning om hvor det er tilgjengelig.
 Når fristen er ute, tar kommunen saken opp til behandling med de merknader som er kommet inn. Forslaget bør være ferdigbehandlet for vedtak innen tolv uker. Fristen kan forlenges med ytterligere seks uker dersom det er nødvendig i store og kompliserte saker og der det er behov for ytterligere avklaring mv.
 For private reguleringsforslag gjelder i tillegg § 12-11.
@@ -733,7 +733,7 @@ Når forslag til reguleringsplan er ferdigbehandlet, legges det fram for kommune
 Kommunestyret kan delegere myndighet til å vedta mindre reguleringsplaner i samsvar med kommunelovens regler når planen er i samsvar med rammer i kommuneplanens arealdel, og det er mindre enn fire år siden den ble vedtatt av kommunestyret.
 Kommunestyrets endelige vedtak om reguleringsplan kan påklages, jf. § 1-9.
 Når planen er vedtatt, skal registrerte grunneiere og festere i planområdet, og så vidt mulig andre rettighetshavere i planområdet og naboer til planområdet, når de blir direkte berørt underrettes særskilt ved brev. Underretningen skal inneholde opplysninger om klageadgangen og frist for klage.
-Planen med planbeskrivelse skal kunngjøres i minst én avis som er alminnelig lest på stedet og gjøres tilgjengelig gjennom elektroniske medier.
+Planen med planbeskrivelse skal kunngjøres i minst én avis som er alminnelig lest på stedet og gjøres tilgjengelig på internett.
 
 § 12-13. Innsigelse og vedtak av departementet
 For innsigelse til reguleringsplan gjelder §§ 5-4 til 5-6. Dersom innsigelsen knytter seg til klart avgrensede deler av planen, kan kommunestyret likevel vedta at de øvrige delene av reguleringsplanen skal ha rettsvirkning.
@@ -775,7 +775,7 @@ Er planspørsmålet ikke endelig avgjort senest fire år etter at forbud er nedl
 
 § 13-3. Fristforlengelse
 Kommunen kan i særlige tilfeller forlenge fristen. Vedtak må treffes innen fristens utløp.
-Ved fristforlengelse kan kommunen eller departementet bestemme at berørte grunneiere, straks eller fra et bestemt tidspunkt, gis rett til å kreve innløsning som om eiendommen – eller den del av eiendommen som berøres av byggeforbudet – var blitt regulert til offentlig trafikkområde, friområde, fellesområde eller område angitt til omforming og fornyelse samt til statens, regionens og kommunens bygninger og grav- og urnelunder. Bestemmelsene i § 15-2 gis tilsvarende anvendelse.
+Ved fristforlengelse kan kommunen eller departementet bestemme at berørte grunneiere, straks eller fra et bestemt tidspunkt, gis rett til å kreve innløsning som om eiendommen – eller den del av eiendommen som berøres av byggeforbudet – var blitt regulert til offentlig trafikkområde, friområde, fellesområde eller område angitt til omforming og fornyelse samt til statens, regionens og kommunens bygninger og gravplasser. Bestemmelsene i § 15-2 gis tilsvarende anvendelse.
 
 § 13-4. Statlig bygge- og deleforbud
 I forbindelse med statlig planlegging etter §§ 6-3 og 6-4, herunder i forbindelse med vurdering av regional planbestemmelse, og for øvrig når særlige grunner foreligger, kan departementet treffe vedtak som nevnt i § 13-1 første ledd. Bestemmelsene i forvaltningsloven §§ 16 og 27 første og andre ledd gjelder i så fall tilsvarende i forhold til vedkommende kommune.
@@ -812,10 +812,10 @@ Tredje del: Gjennomføring
 Kapittel 15 Innløsning og erstatning
 
 § 15-1. Grunneierens rett til å kreve innløsning ved kommuneplanens arealdel
-Blir ubebygd eiendom eller større del av slik eiendom i kommuneplanens arealdel angitt som areal til offentlige trafikkområder, offentlige friområder, fellesområder, fornyelsesområder eller til statens, fylkets og kommunens bygninger og grav- og urnelunder, og eiendommen innen fire år ikke blir regulert eller angitt til annet formål i arealdelen, kan grunneieren eller festeren kreve erstatning etter skjønn, eller at ekspropriasjon straks blir foretatt, hvis båndleggingen medfører at eiendommen ikke lenger kan nyttes på regningssvarende måte. Er grunnen bebygd, har eieren eller festeren samme krav når bebyggelsen er fjernet.
+Blir ubebygd eiendom eller større del av slik eiendom i kommuneplanens arealdel angitt som areal til offentlige trafikkområder, offentlige friområder, fellesområder, fornyelsesområder eller til statens, fylkets og kommunens bygninger og gravplasser, og eiendommen innen fire år ikke blir regulert eller angitt til annet formål i arealdelen, kan grunneieren eller festeren kreve erstatning etter skjønn, eller at ekspropriasjon straks blir foretatt, hvis båndleggingen medfører at eiendommen ikke lenger kan nyttes på regningssvarende måte. Er grunnen bebygd, har eieren eller festeren samme krav når bebyggelsen er fjernet.
 
 § 15-2. Grunneierens rett til å kreve innløsning ved reguleringsplan
-Medfører en reguleringsplan at kommunen, eller annet rettssubjekt med samtykke av kommunen, etter § 16-2 har rett til å ekspropriere en ubebygd eiendom i dens helhet, kan grunneieren eller festeren kreve at ekspropriasjon straks blir foretatt når vedtaket gjelder grunn som i planen er angitt til offentlige trafikkområder, offentlige friområder, fellesområder, fornyelsesområder samt til statens, fylkets og kommunens bygninger og grav- og urnelunder.
+Medfører en reguleringsplan at kommunen, eller annet rettssubjekt med samtykke av kommunen, etter § 16-2 har rett til å ekspropriere en ubebygd eiendom i dens helhet, kan grunneieren eller festeren kreve at ekspropriasjon straks blir foretatt når vedtaket gjelder grunn som i planen er angitt til offentlige trafikkområder, offentlige friområder, fellesområder, fornyelsesområder samt til statens, fylkets og kommunens bygninger og gravplasser.
 Det samme gjelder når retten til ekspropriasjon omfatter ubebygd del av en eiendom, dersom ekspropriasjonen vil føre til at eiendommen ikke lenger kan anses skikket til å nyttes på en, etter hele eiendommens størrelse, beliggenhet eller etter øvrige forhold regningssvarende måte.
 Krav etter første ledd må være satt fram senest tre år etter at reguleringsplanen er gjort kjent etter § 12-12 fjerde ledd, eller vedtak er kunngjort etter § 12-12 femte ledd. Er grunnen bebygd, har eieren eller festeren det samme krav når bebyggelsen er fjernet. Kravet må i så fall være satt fram senest tre år etter dette tidspunkt.
 

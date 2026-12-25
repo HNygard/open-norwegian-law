@@ -87,7 +87,7 @@ IKKE FULLSTENDIG: 86 endringer er ikke satt inn:
   LOV-2021-06-18-123: § 20 andre og tredje ledd skal lyde: (an earlier change of § 20 was left out)
   LOV-2021-06-18-127: Lov om endringer i forvaltningsloven m.m. (utvidet adgang til informasjonsdeling) (listed as changed, but no change was read)
   LOV-2024-05-31-25: I lov 4. august 1995 nr. 53 om politiet skal § 17 d første ledd bokstav b lyde: (no § 17d)
-  LOV-2026-06-19-45: I følgende bestemmelser erstattes uttrykket «politi- og lensmannsetaten» av «politiet»: (not understood)
+  LOV-2026-06-19-45: I følgende bestemmelser erstattes uttrykket «politi- og lensmannsetaten» av «politiet»: §§ 1, 18, 21 og 24 b (not understood)
   LOV-2026-06-19-46: § 17 f annet ledd bokstav e, f og ny bokstav g skal lyde: (no § 17f)
   LOV-2026-06-19-46: § 17 f annet ledd bokstav e, f og ny bokstav g skal lyde: (no § 17f)
   LOV-2026-06-19-46: § 17 f annet ledd bokstav e, f og ny bokstav g skal lyde: (no § 17f)
@@ -122,6 +122,7 @@ Kapittel I. Mål, oppgaver m.v.
 § 1. Ansvar og mål
 Staten skal sørge for den polititjeneste som samfunnet har behov for. Polititjenesten utføres av politi- og lensmannsetaten.
 Politiet skal gjennom forebyggende, håndhevende og hjelpende virksomhet være et ledd i samfunnets samlede innsats for å fremme og befeste borgernes rettssikkerhet, trygghet og alminnelige velferd for øvrig.
+[usikker: LOV-2026-06-19-45]
 
 § 2. Politiets oppgaver
 Politiet skal
@@ -289,6 +290,7 @@ Kapittel IV. Politiets administrasjon og personale
 Den som skal ansettes i politi- og lensmannsetaten, herunder i Politidirektoratet, må ha plettfri vandel og være skikket for tjeneste i politiet. Til bruk for vandelskontrollen skal søkeren fremlegge uttømmende og utvidet politiattest, jf. politiregisterloven § 41. Ansatte med alminnelig politimyndighet må være norske statsborgere.
 Politiet kan kreve fremleggelse av uttømmende og utvidet politiattest, jf. politiregisterloven § 41, av personer som skal utføre arbeid eller tjeneste for politiet eller for en tjenesteleverandør for politiet.
 Departementet fastsetter krav for ansettelse i stillinger tillagt alminnelig politimyndighet.
+[usikker: LOV-2026-06-19-45]
 
 § 19. Ansettelse mv.
 Direktøren for Politidirektoratet beskikkes av Kongen på åremål for et tidsrom av inntil 6 år om gangen med mulighet for forlengelse i ytterligere en periode på 3 år.
@@ -318,6 +320,7 @@ Embetsmenn utnevnes og polititjenestepersoner ansettes i alminnelighet for å gj
 Embets- og tjenestemenn i politi- og lensmannsetaten kan beordres til midlertidig å gjøre tjeneste i annet distrikt, i et av politiets særorganer, i departementet, i Politidirektoratet eller til å tjenestegjøre uten hensyn til distriktsgrenser, samt til å gjennomgå kurs ved Politihøgskolen eller annen utdanning for polititjenesten. På samme måte kan embets- og tjenestemenn i Politidirektoratet beordres til midlertidig tjeneste i et politidistrikt, i et særorgan eller i departementet.
 Når det bestemmes i medhold av § 16 at visse politigjøremål eller en bestemt politiaksjon skal utføres under felles ledelse for flere politidistrikter, kan departementet pålegge embets- og tjenestemenn i politi- og lensmannsetaten å utføre den felles ledelse eller andre oppgaver knyttet til oppdraget.
 Bestemmelsene i denne paragrafen gjelder ikke for personell uten politimyndighet, hvis ikke bestemmelsene uttrykkelig er gjort gjeldende i ansettelsesvilkårene.
+[usikker: LOV-2026-06-19-45]
 
 § 22. Boplikt, tjenesteplikt i fritiden og bierverv
 Embets- og tjenestemenn med politimyndighet plikter å bosette seg i tjenestemessig forsvarlig avstand til tjenestestedet. De plikter dessuten i særlige tilfeller å gjøre tjeneste i sin fritid. Kongen gir nærmere regler om dette.
