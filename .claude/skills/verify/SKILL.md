@@ -18,7 +18,7 @@ mvn test
 
 ## 2. Consolidate every law
 
-For a change in `no.law.amendment` (the classes in `CLAUDE.md`). Needs a clone of
+For any change in `no.law.amendment`, readers and editors too. Needs a clone of
 norsk-lovtidend; about 5 minutes. The script pulls that clone first.
 
 ```bash
